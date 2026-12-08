@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Tổng Riemann tiến tới tích phân xác định</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  button { padding: 5px 11px; border: 1px solid #cbd5e1; border-radius: 6px; background: #1e3a8a; color: #fff; cursor: pointer; }
+  svg { width: 100%; height: 220px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.94rem; font-weight: 700; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <button type="button" id="anim">Chia nhỏ dần (n = 2 → 40)</button>
+    <label>Số hình chữ nhật n = <b id="nv">6</b>
+      <input type="range" id="n" min="2" max="40" value="6">
+    </label>
+  </div>
+  <svg id="svg" viewBox="0 0 380 220"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  function f(x) { return 0.25 * x * x + 0.5; } // integral on [0, 3] = 0.25*27/3 + 1.5 = 2.25 + 1.5 = 3.75
+  var running = false, nCur = 6;
+  function render() {
+    var n = Math.round(nCur);
+    document.getElementById("n").value = n;
+    document.getElementById("nv").textContent = n;
+    var ox = 55, oy = 190, ux = 85, uy = 50;
+    var h = '';
+    var dx = 3 / n, sum = 0;
+    for (var i = 0; i < n; i++) {
+      var xMid = (i + 0.5) * dx;
+      var yMid = f(xMid);
+      sum += yMid * dx;
+      var rx = ox + i * dx * ux, rw = dx * ux, rh = yMid * uy;
+      h += '<rect x="'+rx+'" y="'+(oy-rh)+'" width="'+rw+'" height="'+rh+'" fill="#93c5fd" fill-opacity="0.7" stroke="#1d4ed8" stroke-width="0.8"/>';
+    }
+    var d = "";
+    for (var x = 0; x <= 3.1; x += 0.08) {
+      d += (d===""?"M":"L") + (ox+x*ux).toFixed(1) + "," + (oy-f(x)*uy).toFixed(1) + " ";
+    }
+    h += '<path d="'+d+'" fill="none" stroke="#dc2626" stroke-width="2.6"/>';
+    h += '<line x1="30" y1="'+oy+'" x2="355" y2="'+oy+'" stroke="#334155" stroke-width="1.5"/>';
+    h += '<line x1="'+ox+'" y1="15" x2="'+ox+'" y2="205" stroke="#334155" stroke-width="1.5"/>';
+    document.getElementById("svg").innerHTML = h;
+    document.getElementById("out").textContent =
+      "Tổng diện tích " + n + " hình chữ nhật ≈ " + sum.toFixed(4) + "  |  Diện tích đúng ∫₀³ (0,25x² + 0,5)dx = 3,7500";
+  }
+  function tick() {
+    if (running) {
+      nCur += 0.25;
+      if (nCur >= 40) { nCur = 40; running = false; document.getElementById("anim").textContent = "Chạy lại (n = 2 → 40)"; }
+      render();
+    }
+    requestAnimationFrame(tick);
+  }
+  document.getElementById("anim").onclick = function () { nCur = 2; running = true; this.textContent = "Đang chia mịn..."; };
+  document.getElementById("n").oninput = function () { running = false; nCur = parseInt(this.value, 10); render(); };
+  render();
+  tick();
+</script>
+</body>
+</html>

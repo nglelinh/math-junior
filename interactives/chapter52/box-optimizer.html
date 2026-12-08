@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Bài toán tối ưu cắt góc bìa gấp hộp</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 660px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  .grid { display: grid; grid-template-columns: 200px 1fr; gap: 12px; align-items: center; }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+  svg { width: 100%; height: 200px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.94rem; font-weight: 700; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <label>Cạnh hình vuông cắt góc x = <b id="xv">2.0</b> cm (từ tấm bìa 12×12 cm)
+      <input type="range" id="x" min="0.2" max="5.8" step="0.1" value="2">
+    </label>
+  </div>
+  <div class="grid">
+    <svg id="sheet" viewBox="0 0 200 200"></svg>
+    <svg id="graph" viewBox="0 0 320 200"></svg>
+  </div>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  function V(x) { return x * (12 - 2*x) * (12 - 2*x); }
+  function render() {
+    var x = parseFloat(document.getElementById("x").value);
+    document.getElementById("xv").textContent = x.toFixed(1);
+    var s = 13, ox = 22, oy = 22, W = 12 * s, C = x * s;
+    var hs = '<rect x="'+ox+'" y="'+oy+'" width="'+W+'" height="'+W+'" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>';
+    // 4 cut corners
+    hs += '<rect x="'+ox+'" y="'+oy+'" width="'+C+'" height="'+C+'" fill="#fee2e2" stroke="#dc2626" stroke-dasharray="3"/>';
+    hs += '<rect x="'+(ox+W-C)+'" y="'+oy+'" width="'+C+'" height="'+C+'" fill="#fee2e2" stroke="#dc2626" stroke-dasharray="3"/>';
+    hs += '<rect x="'+ox+'" y="'+(oy+W-C)+'" width="'+C+'" height="'+C+'" fill="#fee2e2" stroke="#dc2626" stroke-dasharray="3"/>';
+    hs += '<rect x="'+(ox+W-C)+'" y="'+(oy+W-C)+'" width="'+C+'" height="'+C+'" fill="#fee2e2" stroke="#dc2626" stroke-dasharray="3"/>';
+    hs += '<rect x="'+(ox+C)+'" y="'+(oy+C)+'" width="'+(W-2*C)+'" height="'+(W-2*C)+'" fill="#93c5fd" stroke="#1e3a8a" stroke-dasharray="4"/>';
+    document.getElementById("sheet").innerHTML = hs;
+
+    var gx = 35, gy = 175, ux = 44, uy = 1.05;
+    var hg = '<line x1="25" y1="'+gy+'" x2="305" y2="'+gy+'" stroke="#334155" stroke-width="1.4"/>';
+    hg += '<line x1="'+gx+'" y1="15" x2="'+gx+'" y2="185" stroke="#334155" stroke-width="1.4"/>';
+    var d = "";
+    for (var t = 0; t <= 6; t += 0.1) {
+      d += (d===""?"M":"L") + (gx+t*ux).toFixed(1) + "," + (gy-V(t)*uy).toFixed(1) + " ";
+    }
+    hg += '<path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="2.4"/>';
+    hg += '<circle cx="'+(gx+2*ux)+'" cy="'+(gy-128*uy)+'" r="4.5" fill="#16a34a"/>';
+    var vx = V(x);
+    hg += '<circle cx="'+(gx+x*ux)+'" cy="'+(gy-vx*uy)+'" r="6" fill="#dc2626"/>';
+    document.getElementById("graph").innerHTML = hg;
+
+    document.getElementById("out").textContent =
+      "V(x) = x(12 − 2x)² = " + vx.toFixed(1) + " cm³  " +
+      (Math.abs(x - 2) < 0.08 ? "→ ĐẠT CỰC ĐẠI V_max = 128 cm³ tại x = 2 cm!" : "(Đỉnh tối ưu tại x = 2 cm cho V_max = 128 cm³)");
+  }
+  document.getElementById("x").oninput = render;
+  render();
+</script>
+</body>
+</html>

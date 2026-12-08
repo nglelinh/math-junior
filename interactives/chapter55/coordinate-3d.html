@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Hệ trục toạ độ Oxyz và mặt cầu</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  button { padding: 5px 11px; border: 1px solid #cbd5e1; border-radius: 6px; background: #1e3a8a; color: #fff; cursor: pointer; }
+  svg { width: 100%; height: 240px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.92rem; font-weight: 600; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <button type="button" id="toggle">Tạm dừng xoay Oxyz</button>
+    <span>Mặt cầu tâm I(1; 1; 1), bán kính R = 1,2 và mặt phẳng z = 1</span>
+  </div>
+  <svg id="svg" viewBox="0 0 540 240"></svg>
+  <div class="out" id="out">Hệ trục Oxyz gồm 3 trục Ox, Oy, Oz đôi một vuông góc; giao tuyến mặt cầu và mặt phẳng là đường tròn!</div>
+</div>
+<script>
+  var playing = true, yaw = 0.6;
+  function proj(x, y, z) {
+    var x1 = x * Math.cos(yaw) - y * Math.sin(yaw);
+    var y1 = x * Math.sin(yaw) + y * Math.cos(yaw);
+    var tilt = 0.42;
+    var sy = z * Math.cos(tilt) - y1 * Math.sin(tilt);
+    return {x: 270 + x1 * 55, y: 140 - sy * 55};
+  }
+  function render() {
+    var O = proj(0,0,0), X = proj(2.5,0,0), Y = proj(0,2.5,0), Z = proj(0,0,2.2);
+    var h = '';
+    h += '<line x1="'+O.x+'" y1="'+O.y+'" x2="'+X.x+'" y2="'+X.y+'" stroke="#dc2626" stroke-width="2"/><text x="'+X.x+'" y="'+X.y+'" font-size="12" font-weight="700" fill="#dc2626">x</text>';
+    h += '<line x1="'+O.x+'" y1="'+O.y+'" x2="'+Y.x+'" y2="'+Y.y+'" stroke="#16a34a" stroke-width="2"/><text x="'+Y.x+'" y="'+Y.y+'" font-size="12" font-weight="700" fill="#16a34a">y</text>';
+    h += '<line x1="'+O.x+'" y1="'+O.y+'" x2="'+Z.x+'" y2="'+Z.y+'" stroke="#2563eb" stroke-width="2"/><text x="'+Z.x+'" y="'+(Z.y-4)+'" font-size="12" font-weight="700" fill="#2563eb">z</text>';
+
+    // plane z = 0.8 quad
+    var q = [proj(-0.2,-0.2,0.8), proj(2.2,-0.2,0.8), proj(2.2,2.2,0.8), proj(-0.2,2.2,0.8)];
+    h += '<polygon points="'+q.map(function(p){return p.x+","+p.y;}).join(" ")+'" fill="#fde68a" fill-opacity="0.4" stroke="#d97706"/>';
+
+    // sphere center I(1,1,1), R=1.2
+    var I = proj(1,1,1);
+    h += '<circle cx="'+I.x+'" cy="'+I.y+'" r="66" fill="#93c5fd" fill-opacity="0.35" stroke="#1d4ed8" stroke-width="2"/>';
+    // intersection circle z=0.8
+    var pts = [];
+    for (var a = 0; a <= Math.PI*2 + 0.1; a += 0.25) {
+      var rInt = Math.sqrt(1.2*1.2 - 0.2*0.2);
+      var p = proj(1 + rInt*Math.cos(a), 1 + rInt*Math.sin(a), 0.8);
+      pts.push(p.x.toFixed(1)+","+p.y.toFixed(1));
+    }
+    h += '<polyline points="'+pts.join(" ")+'" fill="none" stroke="#dc2626" stroke-width="2"/>';
+    h += '<circle cx="'+I.x+'" cy="'+I.y+'" r="4" fill="#1e3a8a"/><text x="'+(I.x+6)+'" y="'+(I.y-4)+'" font-size="11" font-weight="700">I(1;1;1)</text>';
+    document.getElementById("svg").innerHTML = h;
+  }
+  function tick() {
+    if (playing) { yaw += 0.014; render(); }
+    requestAnimationFrame(tick);
+  }
+  document.getElementById("toggle").onclick = function () { playing = !playing; this.textContent = playing ? "Tạm dừng xoay Oxyz" : "Xoay Oxyz"; };
+  tick();
+</script>
+</body>
+</html>

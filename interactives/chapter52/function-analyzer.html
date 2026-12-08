@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Dấu đạo hàm f'(x) và cực trị của f(x)</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 660px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  button { padding: 5px 11px; border: 1px solid #cbd5e1; border-radius: 6px; background: #1e3a8a; color: #fff; cursor: pointer; }
+  svg { width: 100%; height: 240px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.92rem; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <button type="button" id="toggle">Tạm dừng</button>
+    <label>Điểm x = <b id="xv">-1.5</b>
+      <input type="range" id="x" min="-2.1" max="2.1" step="0.05" value="-1.5">
+    </label>
+  </div>
+  <svg id="svg" viewBox="0 0 380 240"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  var playing = true, dir = 1, xVal = -1.8;
+  function f(x) { return x*x*x - 3*x; }
+  function df(x) { return 3*x*x - 3; }
+  function render() {
+    document.getElementById("x").value = xVal.toFixed(2);
+    document.getElementById("xv").textContent = xVal.toFixed(2);
+    var ox = 190, oy = 120, ux = 65, uy = 24;
+    var h = '';
+    h += '<line x1="20" y1="'+oy+'" x2="360" y2="'+oy+'" stroke="#475569" stroke-width="1.4"/>';
+    h += '<line x1="'+ox+'" y1="10" x2="'+ox+'" y2="230" stroke="#475569" stroke-width="1.4"/>';
+    var d1 = "", d2 = "";
+    for (var x = -2.3; x <= 2.3; x += 0.08) {
+      d1 += (d1===""?"M":"L") + (ox+x*ux).toFixed(1) + "," + (oy-f(x)*uy).toFixed(1) + " ";
+      d2 += (d2===""?"M":"L") + (ox+x*ux).toFixed(1) + "," + (oy-df(x)*uy).toFixed(1) + " ";
+    }
+    h += '<path d="'+d2+'" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="5,3"/>';
+    h += '<path d="'+d1+'" fill="none" stroke="#2563eb" stroke-width="2.6"/>';
+    // extrema (-1, 2) and (1, -2)
+    h += '<circle cx="'+(ox-ux)+'" cy="'+(oy-2*uy)+'" r="4.5" fill="#16a34a"/>';
+    h += '<circle cx="'+(ox+ux)+'" cy="'+(oy+2*uy)+'" r="4.5" fill="#16a34a"/>';
+
+    var fx = f(xVal), dfx = df(xVal);
+    var col = dfx > 0.05 ? "#16a34a" : (dfx < -0.05 ? "#dc2626" : "#d97706");
+    h += '<line x1="'+(ox+xVal*ux)+'" y1="10" x2="'+(ox+xVal*ux)+'" y2="230" stroke="'+col+'" stroke-dasharray="3"/>';
+    h += '<circle cx="'+(ox+xVal*ux)+'" cy="'+(oy-fx*uy)+'" r="6" fill="'+col+'"/>';
+    h += '<circle cx="'+(ox+xVal*ux)+'" cy="'+(oy-dfx*uy)+'" r="4.5" fill="#d97706"/>';
+    document.getElementById("svg").innerHTML = h;
+
+    var out = document.getElementById("out");
+    out.style.color = col;
+    out.textContent = "f(x) = x³ − 3x (xanh) | f'(x) = " + dfx.toFixed(2) + " (vàng) → " +
+      (dfx > 0.05 ? "f'(x) > 0: Hàm số ĐỒNG BIẾN (đi lên)" : (dfx < -0.05 ? "f'(x) < 0: Hàm số NGHỊCH BIẾN (đi xuống)" : "f'(x) ≈ 0: Điểm CỰC TRỊ!"));
+  }
+  function tick() {
+    if (playing) {
+      xVal += 0.012 * dir;
+      if (xVal >= 2.0) { xVal = 2.0; dir = -1; }
+      if (xVal <= -2.0) { xVal = -2.0; dir = 1; }
+      render();
+    }
+    requestAnimationFrame(tick);
+  }
+  document.getElementById("toggle").onclick = function () { playing = !playing; this.textContent = playing ? "Tạm dừng" : "Chạy tự động"; };
+  document.getElementById("x").oninput = function () { playing = false; document.getElementById("toggle").textContent = "Chạy tự động"; xVal = parseFloat(this.value); render(); };
+  tick();
+</script>
+</body>
+</html>

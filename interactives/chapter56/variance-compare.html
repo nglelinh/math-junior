@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: So sánh độ lệch chuẩn hai mẫu ghép nhóm</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  svg { width: 100%; height: 200px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.92rem; font-weight: 600; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <span>Hai khoản đầu tư có cùng mức sinh lời trung bình 10%, nhưng độ phân tán (rủi ro) khác nhau:</span>
+  </div>
+  <svg id="svg" viewBox="0 0 540 200"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  // Bins: [0;5), [5;10), [10;15), [15;20) -> midpoints 2.5, 7.5, 12.5, 17.5
+  var mids = [2.5, 7.5, 12.5, 17.5];
+  var A = [2, 18, 18, 2];   // stable (mean 10)
+  var B = [12, 8, 8, 12];   // risky (mean 10)
+  function stats(arr) {
+    var n = arr.reduce(function(a,b){return a+b;}, 0);
+    var m = arr.reduce(function(s,c,i){return s + c*mids[i];}, 0) / n;
+    var v = arr.reduce(function(s,c,i){return s + c*(mids[i]-m)*(mids[i]-m);}, 0) / n;
+    return {m: m, sd: Math.sqrt(v)};
+  }
+  var sA = stats(A), sB = stats(B);
+  var h = '<line x1="40" y1="165" x2="500" y2="165" stroke="#334155" stroke-width="1.5"/>';
+  var labels = ["[0; 5)", "[5; 10)", "[10; 15)", "[15; 20)"];
+  for (var i = 0; i < 4; i++) {
+    var x = 65 + i * 110;
+    var hA = A[i] * 7, hB = B[i] * 7;
+    h += '<rect x="'+x+'" y="'+(165-hA)+'" width="34" height="'+hA+'" fill="#2563eb" rx="2"/>';
+    h += '<rect x="'+(x+38)+'" y="'+(165-hB)+'" width="34" height="'+hB+'" fill="#dc2626" rx="2"/>';
+    h += '<text x="'+(x+36)+'" y="184" text-anchor="middle" font-size="11" fill="#334155">'+labels[i]+'</text>';
+  }
+  h += '<rect x="350" y="18" width="12" height="12" fill="#2563eb"/><text x="368" y="28" font-size="11.5">Quỹ A (ổn định)</text>';
+  h += '<rect x="350" y="36" width="12" height="12" fill="#dc2626"/><text x="368" y="46" font-size="11.5">Quỹ B (rủi ro cao)</text>';
+  document.getElementById("svg").innerHTML = h;
+  document.getElementById("out").textContent =
+    "Quỹ A: TB = " + sA.m.toFixed(1) + "%, Độ lệch chuẩn s = " + sA.sd.toFixed(2) + "%  |  Quỹ B: TB = " + sB.m.toFixed(1) + "%, Độ lệch chuẩn s = " + sB.sd.toFixed(2) + "%";
+</script>
+</body>
+</html>
