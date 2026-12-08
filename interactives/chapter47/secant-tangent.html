@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Từ cát tuyến đến tiếp tuyến (Đạo hàm)</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  button { padding: 5px 11px; border: 1px solid #cbd5e1; border-radius: 6px; background: #1e3a8a; color: #fff; cursor: pointer; }
+  svg { width: 100%; height: 230px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.94rem; font-weight: 700; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <button type="button" id="toggle">Tạm dừng</button>
+    <label>Khoảng h = <b id="hv">1.50</b>
+      <input type="range" id="h" min="0.05" max="2.0" step="0.05" value="1.5">
+    </label>
+  </div>
+  <svg id="svg" viewBox="0 0 380 230"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  var playing = true, dir = -1, hVal = 1.6;
+  function f(x) { return 0.35 * x * x; }
+  function render() {
+    document.getElementById("h").value = hVal.toFixed(2);
+    document.getElementById("hv").textContent = hVal.toFixed(2);
+    var ox = 70, oy = 195, u = 65;
+    var h = '';
+    h += '<line x1="25" y1="'+oy+'" x2="360" y2="'+oy+'" stroke="#334155" stroke-width="1.4"/>';
+    h += '<line x1="'+ox+'" y1="15" x2="'+ox+'" y2="215" stroke="#334155" stroke-width="1.4"/>';
+
+    var d = "";
+    for (var x = -0.5; x <= 4.2; x += 0.1) {
+      d += (d===""?"M":"L") + (ox+x*u).toFixed(1) + "," + (oy-f(x)*u).toFixed(1) + " ";
+    }
+    h += '<path d="'+d+'" fill="none" stroke="#2563eb" stroke-width="2.5"/>';
+
+    var x0 = 1.2, y0 = f(x0);
+    var x1 = x0 + hVal, y1 = f(x1);
+    var slope = (y1 - y0) / hVal;
+    var tanSlope = 0.7 * x0; // f'(x) = 0.7x
+
+    // tangent line (dashed green)
+    h += '<line x1="'+(ox+(x0-1.1)*u)+'" y1="'+(oy-(y0-1.1*tanSlope)*u)+'" x2="'+(ox+(x0+2)*u)+'" y2="'+(oy-(y0+2*tanSlope)*u)+'" stroke="#16a34a" stroke-width="2" stroke-dasharray="5,3"/>';
+    // secant line (red)
+    h += '<line x1="'+(ox+(x0-1)*u)+'" y1="'+(oy-(y0-1*slope)*u)+'" x2="'+(ox+(x1+0.8)*u)+'" y2="'+(oy-(y1+0.8*slope)*u)+'" stroke="#dc2626" stroke-width="2.4"/>';
+
+    h += '<circle cx="'+(ox+x0*u)+'" cy="'+(oy-y0*u)+'" r="5.5" fill="#16a34a"/><text x="'+(ox+x0*u-14)+'" y="'+(oy-y0*u-10)+'" font-size="12" font-weight="700" fill="#15803d">P</text>';
+    h += '<circle cx="'+(ox+x1*u)+'" cy="'+(oy-y1*u)+'" r="5.5" fill="#dc2626"/><text x="'+(ox+x1*u+8)+'" y="'+(oy-y1*u-6)+'" font-size="12" font-weight="700" fill="#dc2626">Q</text>';
+    document.getElementById("svg").innerHTML = h;
+    document.getElementById("out").textContent =
+      "Hệ số góc cát tuyến PQ = " + slope.toFixed(3) + "  |  Khi h → 0, PQ tiến sát tiếp tuyến (đạo hàm f'(x₀) = " + tanSlope.toFixed(3) + ")";
+  }
+  function tick() {
+    if (playing) {
+      hVal += 0.012 * dir;
+      if (hVal <= 0.05) { hVal = 0.05; dir = 1; }
+      if (hVal >= 1.8) { hVal = 1.8; dir = -1; }
+      render();
+    }
+    requestAnimationFrame(tick);
+  }
+  document.getElementById("toggle").onclick = function () { playing = !playing; this.textContent = playing ? "Tạm dừng" : "Chạy tự động"; };
+  document.getElementById("h").oninput = function () { playing = false; document.getElementById("toggle").textContent = "Chạy tự động"; hVal = parseFloat(this.value); render(); };
+  tick();
+</script>
+</body>
+</html>

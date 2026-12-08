@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Đường tròn lượng giác</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  button { padding: 5px 11px; border: 1px solid #cbd5e1; border-radius: 6px; background: #1e3a8a; color: #fff; cursor: pointer; }
+  svg { width: 100%; height: 240px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.93rem; font-weight: 600; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <button type="button" id="toggle">Tạm dừng</button>
+    <label>Góc α = <b id="degVal">45°</b>
+      <input type="range" id="deg" min="0" max="360" value="45">
+    </label>
+  </div>
+  <svg id="svg" viewBox="0 0 540 240"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  var playing = true, deg = 45;
+  function render() {
+    document.getElementById("deg").value = Math.round(deg);
+    document.getElementById("degVal").textContent = Math.round(deg) + "°";
+    var rad = deg * Math.PI / 180;
+    var cx = 270, cy = 120, R = 85;
+    var mx = cx + R * Math.cos(rad), my = cy - R * Math.sin(rad);
+    var h = '';
+    h += '<line x1="150" y1="'+cy+'" x2="390" y2="'+cy+'" stroke="#64748b" stroke-width="1.4"/>';
+    h += '<line x1="'+cx+'" y1="15" x2="'+cx+'" y2="225" stroke="#64748b" stroke-width="1.4"/>';
+    h += '<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="none" stroke="#1e3a8a" stroke-width="2.2"/>';
+    // projections
+    h += '<line x1="'+mx+'" y1="'+my+'" x2="'+mx+'" y2="'+cy+'" stroke="#dc2626" stroke-width="2" stroke-dasharray="4"/>';
+    h += '<line x1="'+mx+'" y1="'+my+'" x2="'+cx+'" y2="'+my+'" stroke="#16a34a" stroke-width="2" stroke-dasharray="4"/>';
+    h += '<line x1="'+cx+'" y1="'+cy+'" x2="'+mx+'" y2="'+cy+'" stroke="#16a34a" stroke-width="3.5"/>';
+    h += '<line x1="'+cx+'" y1="'+cy+'" x2="'+cx+'" y2="'+my+'" stroke="#dc2626" stroke-width="3.5"/>';
+    h += '<line x1="'+cx+'" y1="'+cy+'" x2="'+mx+'" y2="'+my+'" stroke="#2563eb" stroke-width="2.2"/>';
+    h += '<circle cx="'+mx+'" cy="'+my+'" r="6" fill="#2563eb"/><text x="'+(mx+8)+'" y="'+(my-6)+'" font-size="12" font-weight="700" fill="#2563eb">M</text>';
+    document.getElementById("svg").innerHTML = h;
+
+    var s = Math.sin(rad), c = Math.cos(rad);
+    document.getElementById("out").innerHTML =
+      'α = ' + Math.round(deg) + '° (' + (deg/180).toFixed(2) + 'π rad) &nbsp;|&nbsp; ' +
+      '<span style="color:#16a34a">cos α = ' + c.toFixed(3) + '</span> &nbsp;|&nbsp; ' +
+      '<span style="color:#dc2626">sin α = ' + s.toFixed(3) + '</span>';
+  }
+  function tick() {
+    if (playing) {
+      deg = (deg + 0.6) % 360;
+      render();
+    }
+    requestAnimationFrame(tick);
+  }
+  document.getElementById("toggle").onclick = function () { playing = !playing; this.textContent = playing ? "Tạm dừng" : "Chạy tự động"; };
+  document.getElementById("deg").oninput = function () { playing = false; document.getElementById("toggle").textContent = "Chạy tự động"; deg = parseFloat(this.value); render(); };
+  tick();
+</script>
+</body>
+</html>

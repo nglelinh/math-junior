@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Sơ đồ cây quy tắc cộng và nhân xác suất</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  svg { width: 100%; height: 210px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.92rem; font-weight: 600; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <label>P(A) = <b id="pav">0.6</b> <input type="range" id="pa" min="0.1" max="0.9" step="0.1" value="0.6"></label>
+    <label>P(B) = <b id="pbv">0.5</b> <input type="range" id="pb" min="0.1" max="0.9" step="0.1" value="0.5"></label>
+    <span>(Hai biến cố A, B độc lập)</span>
+  </div>
+  <svg id="svg" viewBox="0 0 540 210"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  function render() {
+    var pa = parseFloat(document.getElementById("pa").value);
+    var pb = parseFloat(document.getElementById("pb").value);
+    document.getElementById("pav").textContent = pa.toFixed(1);
+    document.getElementById("pbv").textContent = pb.toFixed(1);
+    var qa = 1 - pa, qb = 1 - pb;
+    var h = '';
+    var branches = [
+      {x1:55, y1:105, x2:210, y2:55, lbl:"A ("+pa.toFixed(1)+")", col:"#2563eb"},
+      {x1:55, y1:105, x2:210, y2:155, lbl:"Ā ("+qa.toFixed(1)+")", col:"#64748b"},
+      {x1:210, y1:55, x2:380, y2:30, lbl:"B ("+pb.toFixed(1)+") → P(AB)="+(pa*pb).toFixed(2), col:"#16a34a"},
+      {x1:210, y1:55, x2:380, y2:80, lbl:"B̄ ("+qb.toFixed(1)+") → P(AB̄)="+(pa*qb).toFixed(2), col:"#64748b"},
+      {x1:210, y1:155, x2:380, y2:130, lbl:"B ("+pb.toFixed(1)+") → P(ĀB)="+(qa*pb).toFixed(2), col:"#64748b"},
+      {x1:210, y1:155, x2:380, y2:180, lbl:"B̄ ("+qb.toFixed(1)+") → P(ĀB̄)="+(qa*qb).toFixed(2), col:"#dc2626"}
+    ];
+    branches.forEach(function (b) {
+      h += '<line x1="'+b.x1+'" y1="'+b.y1+'" x2="'+b.x2+'" y2="'+b.y2+'" stroke="'+b.col+'" stroke-width="2.2"/>';
+      if (b.x2 > 300) {
+        h += '<text x="'+(b.x2+8)+'" y="'+(b.y2+4)+'" font-size="11.5" font-weight="700" fill="'+b.col+'">'+b.lbl+'</text>';
+      } else {
+        h += '<text x="'+((b.x1+b.x2)/2-10)+'" y="'+((b.y1+b.y2)/2-8)+'" font-size="11.5" font-weight="700" fill="'+b.col+'">'+b.lbl+'</text>';
+      }
+    });
+    h += '<circle cx="55" cy="105" r="5" fill="#0f172a"/>';
+    document.getElementById("svg").innerHTML = h;
+    var pUnion = pa + pb - pa*pb;
+    document.getElementById("out").textContent =
+      "P(A ∩ B) = " + (pa*pb).toFixed(2) + "  |  P(A ∪ B) = P(A) + P(B) − P(AB) = " + pUnion.toFixed(2);
+  }
+  document.getElementById("pa").oninput = render;
+  document.getElementById("pb").oninput = render;
+  render();
+</script>
+</body>
+</html>

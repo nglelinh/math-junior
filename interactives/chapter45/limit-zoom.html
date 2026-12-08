@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Giới hạn hàm số khi x tiến tới x₀</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  button { padding: 5px 11px; border: 1px solid #cbd5e1; border-radius: 6px; background: #1e3a8a; color: #fff; cursor: pointer; }
+  svg { width: 100%; height: 220px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.93rem; font-weight: 600; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <button type="button" id="toggle">Tạm dừng</button>
+    <label>Kéo x tiến sát tới 1: <b id="xv">0.50</b>
+      <input type="range" id="x" min="0.05" max="1.95" step="0.02" value="0.5">
+    </label>
+  </div>
+  <svg id="svg" viewBox="0 0 400 220"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  var playing = true, dir = 1, xVal = 0.2;
+  function render() {
+    if (Math.abs(xVal - 1) < 0.015) xVal += 0.02 * dir;
+    document.getElementById("x").value = xVal.toFixed(2);
+    document.getElementById("xv").textContent = xVal.toFixed(2);
+
+    var ox = 80, oy = 190, ux = 130, uy = 50;
+    var h = '';
+    h += '<line x1="30" y1="'+oy+'" x2="380" y2="'+oy+'" stroke="#475569" stroke-width="1.4"/>';
+    h += '<line x1="'+ox+'" y1="15" x2="'+ox+'" y2="205" stroke="#475569" stroke-width="1.4"/>';
+    // y = (x^2 - 1)/(x - 1) = x + 1 with hole at (1, 2)
+    h += '<line x1="'+ox+'" y1="'+(oy-1*uy)+'" x2="'+(ox+2.2*ux)+'" y2="'+(oy-3.2*uy)+'" stroke="#2563eb" stroke-width="2.5"/>';
+    var hx = ox + 1*ux, hy = oy - 2*uy;
+    h += '<circle cx="'+hx+'" cy="'+hy+'" r="5.5" fill="#fff" stroke="#2563eb" stroke-width="2.5"/>';
+    h += '<text x="'+(hx+10)+'" y="'+(hy+14)+'" font-size="11" fill="#475569">Lỗ thủng (1; 2)</text>';
+
+    var yVal = xVal + 1;
+    var px = ox + xVal*ux, py = oy - yVal*uy;
+    h += '<line x1="'+px+'" y1="'+oy+'" x2="'+px+'" y2="'+py+'" stroke="#dc2626" stroke-dasharray="3"/>';
+    h += '<line x1="'+ox+'" y1="'+py+'" x2="'+px+'" y2="'+py+'" stroke="#dc2626" stroke-dasharray="3"/>';
+    h += '<circle cx="'+px+'" cy="'+py+'" r="5.5" fill="#dc2626"/>';
+    document.getElementById("svg").innerHTML = h;
+    document.getElementById("out").textContent =
+      "f(x) = (x² − 1)/(x − 1): Tại x = " + xVal.toFixed(2) + " → f(x) = " + yVal.toFixed(2) + " (Khi x → 1 từ hai phía thì f(x) → 2)";
+  }
+  function tick() {
+    if (playing) {
+      xVal += 0.008 * dir;
+      if (xVal >= 1.85) { xVal = 1.85; dir = -1; }
+      if (xVal <= 0.15) { xVal = 0.15; dir = 1; }
+      render();
+    }
+    requestAnimationFrame(tick);
+  }
+  document.getElementById("toggle").onclick = function () { playing = !playing; this.textContent = playing ? "Tạm dừng" : "Chạy tự động"; };
+  document.getElementById("x").oninput = function () { playing = false; document.getElementById("toggle").textContent = "Chạy tự động"; xVal = parseFloat(this.value); render(); };
+  tick();
+</script>
+</body>
+</html>

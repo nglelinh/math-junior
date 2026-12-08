@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Hàm số mũ và hàm số logarit đối xứng qua y = x</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  svg { width: 100%; height: 240px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.92rem; font-weight: 600; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <label>Cơ số a = <b id="av">2.0</b>
+      <input type="range" id="a" min="0.4" max="3.5" step="0.1" value="2">
+    </label>
+  </div>
+  <svg id="svg" viewBox="0 0 360 240"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  function render() {
+    var a = parseFloat(document.getElementById("a").value);
+    if (Math.abs(a - 1) < 0.15) a = 1.2;
+    document.getElementById("av").textContent = a.toFixed(1);
+    var ox = 150, oy = 130, u = 26;
+    var h = '';
+    for (var i = -5; i <= 7; i++) h += '<line x1="'+(ox+i*u)+'" y1="10" x2="'+(ox+i*u)+'" y2="230" stroke="#e2e8f0"/>';
+    for (var j = -4; j <= 4; j++) h += '<line x1="15" y1="'+(oy-j*u)+'" x2="345" y2="'+(oy-j*u)+'" stroke="#e2e8f0"/>';
+    h += '<line x1="15" y1="'+oy+'" x2="345" y2="'+oy+'" stroke="#334155" stroke-width="1.5"/>';
+    h += '<line x1="'+ox+'" y1="10" x2="'+ox+'" y2="230" stroke="#334155" stroke-width="1.5"/>';
+    // y = x
+    h += '<line x1="'+(ox-4*u)+'" y1="'+(oy+4*u)+'" x2="'+(ox+4*u)+'" y2="'+(oy-4*u)+'" stroke="#94a3b8" stroke-dasharray="5,3" stroke-width="1.5"/>';
+
+    var d1 = "", d2 = "";
+    for (var x = -4.5; x <= 4.5; x += 0.12) {
+      var y = Math.pow(a, x);
+      if (y <= 4.5 && y >= -4) d1 += (d1===""?"M":"L") + (ox+x*u).toFixed(1) + "," + (oy-y*u).toFixed(1) + " ";
+    }
+    for (var x2 = 0.08; x2 <= 7; x2 += 0.12) {
+      var y2 = Math.log(x2) / Math.log(a);
+      if (y2 <= 4.5 && y2 >= -4) d2 += (d2===""?"M":"L") + (ox+x2*u).toFixed(1) + "," + (oy-y2*u).toFixed(1) + " ";
+    }
+    h += '<path d="'+d1+'" fill="none" stroke="#2563eb" stroke-width="2.5"/>';
+    h += '<path d="'+d2+'" fill="none" stroke="#dc2626" stroke-width="2.5"/>';
+    h += '<circle cx="'+ox+'" cy="'+(oy-u)+'" r="4" fill="#2563eb"/><circle cx="'+(ox+u)+'" cy="'+oy+'" r="4" fill="#dc2626"/>';
+    document.getElementById("svg").innerHTML = h;
+    document.getElementById("out").innerHTML =
+      '<span style="color:#2563eb">y = '+a.toFixed(1)+'^x</span> (qua (0; 1)) đối xứng với <span style="color:#dc2626">y = log_'+a.toFixed(1)+'(x)</span> (qua (1; 0)) qua đường thẳng y = x. ' +
+      (a > 1 ? "(Cả hai đều đồng biến)" : "(Cả hai đều nghịch biến)");
+  }
+  document.getElementById("a").oninput = render;
+  render();
+</script>
+</body>
+</html>
