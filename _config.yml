@@ -1,28 +1,28 @@
 # ─────────────────────────────────────────────────────────────────────
-# New course? Change the lines marked CHANGE ME (see README.md checklist).
+# Toán phổ thông 6–12 (math-junior)
 # ─────────────────────────────────────────────────────────────────────
 
 # Setup
-title:               "Your Course Title"                      # CHANGE ME
-description:         'Your Course Description'                # CHANGE ME
-url:                 https://nglelinh.github.io               # CHANGE ME if the repo is not under nglelinh
-baseurl:             '/your-repo-name'                        # CHANGE ME: '/<repo-name>'
-imgurl:              https://nglelinh.github.io/your-repo-name/img   # CHANGE ME
-repository:          nglelinh/your-repo-name                  # CHANGE ME: GitHub "owner/repo" (header link)
+title:               "Toán phổ thông 6–12"
+description:         "Tự học Toán phổ thông lớp 6–12 theo chương trình GDPT 2018: trực giác, hình động, minh hoạ tương tác và bài tập có lời giải."
+url:                 https://nglelinh.github.io
+baseurl:             '/math-junior'
+imgurl:              https://nglelinh.github.io/math-junior/img
+repository:          nglelinh/math-junior
 paginate:            5
 permalink:           pretty
 
 # Multi-language support (vi/en). Lessons in contents/vi/... and contents/en/...
-languages:           ["en", "vi"]
-default_lang:        "en"
+languages:           ["vi", "en"]
+default_lang:        "vi"
 exclude_from_localization: ["javascript", "images", "css", "public"]
 parallel_localization: true
 
 # UI strings. `{% t key %}` picks the string for the page's `lang`.
 t:
   en:
-    title: "Your Course Title"                                 # CHANGE ME
-    description: "Your Course Description"                     # CHANGE ME
+    title: "High School Math (Grades 6–12)"
+    description: "Self-learning Mathematics for Grades 6–12: visual intuition, interactive explainers, and worked examples."
     home: "Home"
     chapters: "Chapters"
     language: "Language"
@@ -39,8 +39,8 @@ t:
     content_updating: "Content is being updated..."
     open_interactive: "Open the interactive in a new window"
   vi:
-    title: "Tên khoá học"                                      # CHANGE ME
-    description: "Mô tả khoá học"                              # CHANGE ME
+    title: "Toán phổ thông 6–12"
+    description: "Tự học Toán lớp 6–12 theo Chương trình GDPT 2018: trực giác, minh hoạ tương tác và bài tập có đáp án."
     home: "Trang chủ"
     chapters: "Các chương"
     language: "Ngôn ngữ"
@@ -57,7 +57,6 @@ t:
     content_updating: "Nội dung đang được cập nhật..."
     open_interactive: "Mở minh hoạ ở cửa sổ riêng"
 
-
 # Gems
 plugins:
   - jekyll-paginate
@@ -72,14 +71,12 @@ collections:
     permalink: /:categories/:title/
 
 # Custom vars
-version:             0.0.1
+version:             0.1.0
 markdown: kramdown
 
 # Analytics (empty = off)
 google_analytics_id: ""
 
-# Not part of the site. Private data (grades, attendance, student codes) never goes in the repo at all:
-# keep it in a gitignored folder such as 2026/ or private/.
 exclude:
   - manim
   - explainers
@@ -101,14 +98,9 @@ exclude:
   - MEZON_LOGIN.md
   - scripts/mezon
 
-# Login with Mezon (Cloudflare Pages Functions in functions/; see MEZON_LOGIN.md).
-# _config.cloudflare.yml turns it on for the Cloudflare build.
 mezon_login:
   enabled: false
   auth_base: ""
-  # Page gate (client-side, _includes/mezon-gate.html). Pages readable without login, matched on page.url;
-  # a trailing * matches a prefix (e.g. "/contents/en/free/*"). The login page is always public, home-page
-  # pagination follows "/", and a page can also set `mezon_public: true` in its front matter.
   public_paths: ["/", "/index.html", "/404.html"]
 
 include:

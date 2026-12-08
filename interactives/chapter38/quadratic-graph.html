@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Đồ thị hàm số bậc hai y = ax² + bx + c</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 720px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 10px; font-size: 0.94rem; }
+  label { display: flex; align-items: center; gap: 6px; }
+  svg { width: 100%; max-width: 520px; height: auto; display: block; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .readout { margin-top: 10px; font-size: 0.96rem; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="controls">
+    <label>a = <b id="va">1.0</b> <input id="sa" type="range" min="-2.5" max="2.5" step="0.25" value="1.0"></label>
+    <label>b = <b id="vb">-4.0</b> <input id="sb" type="range" min="-6" max="6" step="0.5" value="-4.0"></label>
+    <label>c = <b id="vc">3.0</b> <input id="sc" type="range" min="-5" max="5" step="0.5" value="3.0"></label>
+  </div>
+  <svg id="svg" viewBox="0 0 420 320"></svg>
+  <div class="readout" id="out"></div>
+</div>
+<script>
+  function draw() {
+    var a = +document.getElementById("sa").value;
+    if (Math.abs(a) < 0.1) a = 0.25;
+    var b = +document.getElementById("sb").value;
+    var c = +document.getElementById("sc").value;
+    document.getElementById("va").textContent = a.toFixed(2);
+    document.getElementById("vb").textContent = b.toFixed(1);
+    document.getElementById("vc").textContent = c.toFixed(1);
+
+    var W = 420, H = 320, cx = 210, cy = 160, sx = 28, sy = 24;
+    function px(x) { return cx + x * sx; }
+    function py(y) { return cy - y * sy; }
+
+    var html = "";
+    for (var gx = -7; gx <= 7; gx++) {
+      html += '<line x1="'+px(gx)+'" y1="0" x2="'+px(gx)+'" y2="'+H+'" stroke="#e2e8f0" stroke-width="1"/>';
+    }
+    for (var gy = -6; gy <= 6; gy++) {
+      html += '<line x1="0" y1="'+py(gy)+'" x2="'+W+'" y2="'+py(gy)+'" stroke="#e2e8f0" stroke-width="1"/>';
+    }
+    html += '<line x1="0" y1="'+cy+'" x2="'+W+'" y2="'+cy+'" stroke="#64748b" stroke-width="1.5"/>';
+    html += '<line x1="'+cx+'" y1="0" x2="'+cx+'" y2="'+H+'" stroke="#64748b" stroke-width="1.5"/>';
+
+    var xv = -b / (2 * a);
+    var yv = a * xv * xv + b * xv + c;
+    // Axis of symmetry
+    html += '<line x1="'+px(xv)+'" y1="0" x2="'+px(xv)+'" y2="'+H+'" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="5,4"/>';
+
+    // Parabola polyline
+    var pts = [];
+    for (var x = -7.5; x <= 7.51; x += 0.15) {
+      var y = a * x * x + b * x + c;
+      if (y >= -10 && y <= 10) pts.push(px(x).toFixed(1) + "," + py(y).toFixed(1));
+    }
+    html += '<polyline points="'+pts.join(" ")+'" fill="none" stroke="#2563eb" stroke-width="2.8"/>';
+    // Vertex
+    html += '<circle cx="'+px(xv)+'" cy="'+py(yv)+'" r="5.5" fill="#dc2626"/>';
+    // y-intercept
+    html += '<circle cx="'+px(0)+'" cy="'+py(c)+'" r="4.5" fill="#059669"/>';
+
+    var delta = b * b - 4 * a * c;
+    var rootTxt = "vô nghiệm thực (Δ = " + delta.toFixed(2) + " < 0)";
+    if (Math.abs(delta) < 1e-6) {
+      var r0 = -b / (2 * a);
+      html += '<circle cx="'+px(r0)+'" cy="'+py(0)+'" r="5" fill="#7c3aed"/>';
+      rootTxt = "nghiệm kép x = " + r0.toFixed(2);
+    } else if (delta > 0) {
+      var r1 = (-b - Math.sqrt(delta)) / (2 * a);
+      var r2 = (-b + Math.sqrt(delta)) / (2 * a);
+      html += '<circle cx="'+px(r1)+'" cy="'+py(0)+'" r="5" fill="#7c3aed"/>';
+      html += '<circle cx="'+px(r2)+'" cy="'+py(0)+'" r="5" fill="#7c3aed"/>';
+      rootTxt = "hai giao điểm trục hoành x₁ = " + r1.toFixed(2) + ", x₂ = " + r2.toFixed(2);
+    }
+
+    document.getElementById("svg").innerHTML = html;
+    document.getElementById("out").innerHTML =
+      "<b>Đỉnh I</b>(" + xv.toFixed(2) + ", " + yv.toFixed(2) + ") · " +
+      "<b>Trục đối xứng:</b> x = " + xv.toFixed(2) + " · " +
+      "<b>Bề lõm:</b> " + (a > 0 ? "hướng lên (a > 0)" : "hướng xuống (a < 0)") + "<br>" +
+      "<b>Giao trục Ox:</b> " + rootTxt;
+  }
+  ["sa","sb","sc"].forEach(function(id) { document.getElementById(id).addEventListener("input", draw); });
+  draw();
+</script>
+</body>
+</html>

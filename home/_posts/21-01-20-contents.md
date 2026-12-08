@@ -1,65 +1,18 @@
 ---
 layout: post
-title: contents
+title: "Mục lục toàn khoá (Lớp 6–12)"
 chapter: home
 order: 1
 ---
 
-A comprehensive introduction to [your course subject], covering fundamental concepts, practical applications, and advanced topics.
+Khoá học gồm **57 chương** chia đều theo **7 khối lớp** từ Lớp 6 đến Lớp 12 (209 bài học theo Chương trình GDPT 2018), kết hợp các **Minh hoạ tương tác** và **Video ngắn**.
 
-# Course Objectives
+## Lộ trình theo khối lớp
 
-- Provide students with a solid foundation in [subject area] to support their learning and professional development.
-
-- Enable students to understand key concepts and apply them to solve real-world problems.
-
-- Develop analytical and critical thinking skills through hands-on exercises and projects.
-
-- Prepare students for advanced study or professional work in [related field].
-
-## Course Outline
-
-The course is divided into the following chapters:
-
-### Chapter 0: Introduction
-- Overview of the course
-- Fundamental concepts
-- Course structure and expectations
-
-### Chapter 1: [Topic 1]
-- Subtopic 1.1
-- Subtopic 1.2
-- Practical applications
-
-### Chapter 2: [Topic 2]
-- Subtopic 2.1
-- Subtopic 2.2
-- Case studies
-
-### Chapter 3: [Topic 3]
-- Advanced concepts
-- Integration with previous topics
-- Real-world examples
-
-*Add more chapters as needed for your course*
-
-## Main Textbooks
-
-- [Author Name], [Book Title], [Publisher], [Year].
-
-- [Author Name], [Book Title], [Publisher], [Year].
-
-## References
-
-- [Author Name], [Book Title], [Publisher], [Year].
-
-- [Author Name], [Book Title], [Publisher], [Year].
-
-- [Author Name], [Book Title], [Publisher], [Year].
-
-## Additional Resources
-
-- Online tutorials and documentation
-- Video lectures (if available)
-- Practice problems and solutions
-- Community forums and discussion groups
+- **Lớp 6 (Chương 01–07):** Số tự nhiên, Số nguyên, Phân số và số thập phân, Hình phẳng trong thực tiễn, Tính đối xứng, Hình hình học cơ bản, Dữ liệu và xác suất thực nghiệm.
+- **Lớp 7 (Chương 08–15):** Số hữu tỉ, Số thực, Tỉ lệ thức và đại lượng tỉ lệ, Biểu thức đại số và đa thức một biến, Góc và đường thẳng song song, Tam giác bằng nhau, Hình khối trong thực tiễn, Dữ liệu và xác suất.
+- **Lớp 8 (Chương 16–24):** Đa thức nhiều biến, Phân thức đại số, Phương trình bậc nhất một ẩn, Hàm số và đồ thị, Tứ giác, Định lí Thalès, Tam giác đồng dạng và định lí Pythagore, Hình chóp đều, Dữ liệu và xác suất.
+- **Lớp 9 (Chương 25–33):** Hệ hai phương trình bậc nhất hai ẩn, Bất đẳng thức và bất phương trình, Căn bậc hai và căn bậc ba, Hệ thức lượng trong tam giác vuông, Đường tròn, Đường tròn ngoại tiếp – nội tiếp – đa giác đều, Hàm số $y = ax^2$ và phương trình bậc hai, Hình trụ – nón – cầu, Thống kê và xác suất.
+- **Lớp 10 (Chương 34–42):** Mệnh đề và tập hợp, Bất phương trình bậc nhất hai ẩn, Hệ thức lượng trong tam giác, Vectơ, Hàm số bậc hai, Toạ độ trong mặt phẳng, Đại số tổ hợp, Thống kê, Xác suất cổ điển.
+- **Lớp 11 (Chương 43–51):** Lượng giác, Dãy số – cấp số cộng – cấp số nhân, Giới hạn và hàm số liên tục, Mũ và logarit, Đạo hàm, Quan hệ song song và vuông góc trong không gian, Mẫu số liệu ghép nhóm, Quy tắc tính xác suất.
+- **Lớp 12 (Chương 52–57):** Ứng dụng đạo hàm khảo sát hàm số, Nguyên hàm và tích phân, Vectơ và toạ độ trong không gian $Oxyz$, Số đặc trưng độ phân tán, Xác suất có điều kiện và công thức Bayes.
