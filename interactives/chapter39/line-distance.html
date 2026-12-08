@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Khoảng cách từ điểm đến đường thẳng</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { margin-bottom: 8px; font-size: 0.9rem; }
+  svg { width: 100%; height: 220px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; cursor: crosshair; }
+  .out { margin-top: 8px; font-size: 0.95rem; font-weight: 700; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">Bấm lên đồ thị để đặt điểm M(x₀; y₀) và xem đường vuông góc tới đường thẳng Δ: 3x − 4y + 4 = 0:</div>
+  <svg id="svg" viewBox="0 0 380 220"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  var mx = 1, my = 4;
+  var svg = document.getElementById("svg");
+  function render() {
+    var ox = 190, oy = 125, u = 22;
+    var h = '';
+    for (var i = -8; i <= 8; i++) h += '<line x1="'+(ox+i*u)+'" y1="8" x2="'+(ox+i*u)+'" y2="212" stroke="#e2e8f0"/>';
+    for (var j = -4; j <= 5; j++) h += '<line x1="10" y1="'+(oy-j*u)+'" x2="370" y2="'+(oy-j*u)+'" stroke="#e2e8f0"/>';
+    h += '<line x1="10" y1="'+oy+'" x2="370" y2="'+oy+'" stroke="#334155" stroke-width="1.4"/>';
+    h += '<line x1="'+ox+'" y1="8" x2="'+ox+'" y2="212" stroke="#334155" stroke-width="1.4"/>';
+
+    // 3x - 4y + 4 = 0 => y = (3x + 4)/4
+    var x1 = -8, x2 = 8;
+    h += '<line x1="'+(ox+x1*u)+'" y1="'+(oy-((3*x1+4)/4)*u)+'" x2="'+(ox+x2*u)+'" y2="'+(oy-((3*x2+4)/4)*u)+'" stroke="#2563eb" stroke-width="2.5"/>';
+
+    // projection of (mx, my) on 3x - 4y + 4 = 0
+    var t = (3*mx - 4*my + 4) / 25;
+    var hx = mx - 3*t, hy = my + 4*t;
+    var px = ox + mx*u, py = oy - my*u, qx = ox + hx*u, qy = oy - hy*u;
+    h += '<line x1="'+px+'" y1="'+py+'" x2="'+qx+'" y2="'+qy+'" stroke="#dc2626" stroke-width="2" stroke-dasharray="4"/>';
+    h += '<circle cx="'+qx+'" cy="'+qy+'" r="4" fill="#dc2626"/>';
+    h += '<circle cx="'+px+'" cy="'+py+'" r="6" fill="#dc2626"/><text x="'+(px+8)+'" y="'+(py-6)+'" font-size="12" font-weight="700" fill="#dc2626">M('+mx+'; '+my+')</text>';
+    svg.innerHTML = h;
+
+    var num = Math.abs(3*mx - 4*my + 4);
+    document.getElementById("out").textContent = "d(M, Δ) = |3·("+mx+") − 4·("+my+") + 4| / √(3² + 4²) = " + num + "/5 = " + (num/5).toFixed(2);
+  }
+  svg.onclick = function (e) {
+    var r = svg.getBoundingClientRect();
+    mx = Math.round(((e.clientX-r.left)*380/r.width - 190)/22);
+    my = Math.round((125 - (e.clientY-r.top)*220/r.height)/22);
+    render();
+  };
+  render();
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Giải tam giác bằng định lí Cosin và Sin</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 660px; }
+  .grid { display: grid; grid-template-columns: 1fr 220px; gap: 12px; align-items: center; }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+  svg { width: 100%; height: 220px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; touch-action: none; }
+  .info { font-size: 0.88rem; line-height: 1.55; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="grid">
+    <svg id="svg" viewBox="0 0 340 220"></svg>
+    <div class="info" id="info"></div>
+  </div>
+</div>
+<script>
+  var pts = [{x: 150, y: 45, l: "A"}, {x: 65, y: 185, l: "B"}, {x: 280, y: 185, l: "C"}];
+  var drag = -1, svg = document.getElementById("svg");
+  function dist(p, q) { return Math.hypot(p.x - q.x, p.y - q.y) / 30; }
+  function render() {
+    var A = pts[0], B = pts[1], C = pts[2];
+    var h = '<polygon points="'+A.x+','+A.y+' '+B.x+','+B.y+' '+C.x+','+C.y+'" fill="#dbeafe" fill-opacity="0.55" stroke="#1e3a8a" stroke-width="2.2"/>';
+    pts.forEach(function (p) {
+      h += '<circle cx="'+p.x+'" cy="'+p.y+'" r="6.5" fill="#dc2626" cursor="grab"/><text x="'+(p.x-5)+'" y="'+(p.y-11)+'" font-size="13" font-weight="700">'+p.l+'</text>';
+    });
+    svg.innerHTML = h;
+    var a = dist(B, C), b = dist(A, C), c = dist(A, B);
+    var cosA = Math.max(-1, Math.min(1, (b*b + c*c - a*a) / (2*b*c)));
+    var angA = Math.acos(cosA) * 180 / Math.PI;
+    var p = (a + b + c) / 2;
+    var S = Math.sqrt(Math.max(0, p*(p-a)*(p-b)*(p-c)));
+    var R = a / (2 * Math.sin(angA * Math.PI / 180));
+    document.getElementById("info").innerHTML =
+      '<b>Kéo đỉnh A, B, C:</b><br>' +
+      'a = BC = <b>' + a.toFixed(2) + '</b><br>' +
+      'b = AC = <b>' + b.toFixed(2) + '</b><br>' +
+      'c = AB = <b>' + c.toFixed(2) + '</b><br>' +
+      'Góc A = <b>' + angA.toFixed(1) + '°</b><br>' +
+      'Diện tích S = <b>' + S.toFixed(2) + '</b><br>' +
+      'Bán kính ngoại tiếp R = <b>' + (isFinite(R)?R.toFixed(2):"—") + '</b>';
+  }
+  svg.onpointerdown = function (e) {
+    var r = svg.getBoundingClientRect(), x = (e.clientX-r.left)*340/r.width, y = (e.clientY-r.top)*220/r.height;
+    pts.forEach(function (p, i) { if (Math.hypot(p.x-x, p.y-y) < 20) drag = i; });
+  };
+  window.onpointermove = function (e) {
+    if (drag < 0) return;
+    var r = svg.getBoundingClientRect();
+    pts[drag].x = Math.max(20, Math.min(320, (e.clientX-r.left)*340/r.width));
+    pts[drag].y = Math.max(20, Math.min(205, (e.clientY-r.top)*220/r.height));
+    render();
+  };
+  window.onpointerup = function () { drag = -1; };
+  render();
+</script>
+</body>
+</html>

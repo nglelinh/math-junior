@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Tối ưu tuyến tính trên miền đa giác</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 660px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  button { padding: 5px 11px; border: 1px solid #cbd5e1; border-radius: 6px; background: #1e3a8a; color: #fff; cursor: pointer; }
+  svg { width: 100%; height: 240px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.94rem; font-weight: 700; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <button type="button" id="toggle">Tạm dừng</button>
+    <label>Trượt đường mức F = x + 2y = <b id="fv">4</b>
+      <input type="range" id="f" min="0" max="14" step="0.2" value="4">
+    </label>
+  </div>
+  <svg id="svg" viewBox="0 0 380 240"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  var playing = true, dir = 1, F = 4;
+  // Feasible polygon: x>=0, y>=0, x+y<=6, x<=4 => vertices (0,0), (4,0), (4,2), (0,6)
+  var verts = [{x:0,y:0},{x:4,y:0},{x:4,y:2},{x:0,y:6}];
+  function render() {
+    document.getElementById("f").value = F.toFixed(1);
+    document.getElementById("fv").textContent = F.toFixed(1);
+    var ox = 70, oy = 205, u = 28;
+    var h = '';
+    for (var i = 0; i <= 8; i++) h += '<line x1="'+(ox+i*u)+'" y1="15" x2="'+(ox+i*u)+'" y2="205" stroke="#e2e8f0"/>';
+    for (var j = 0; j <= 6; j++) h += '<line x1="70" y1="'+(oy-j*u)+'" x2="320" y2="'+(oy-j*u)+'" stroke="#e2e8f0"/>';
+    h += '<line x1="55" y1="'+oy+'" x2="335" y2="'+oy+'" stroke="#334155" stroke-width="1.6"/>';
+    h += '<line x1="'+ox+'" y1="12" x2="'+ox+'" y2="220" stroke="#334155" stroke-width="1.6"/>';
+
+    var pts = verts.map(function (v) { return (ox + v.x*u) + "," + (oy - v.y*u); }).join(" ");
+    h += '<polygon points="'+pts+'" fill="#bbf7d0" fill-opacity="0.6" stroke="#15803d" stroke-width="2.2"/>';
+    verts.forEach(function (v) {
+      h += '<circle cx="'+(ox+v.x*u)+'" cy="'+(oy-v.y*u)+'" r="4.5" fill="#15803d"/>';
+    });
+    // Level line x + 2y = F => y = (F - x)/2
+    var x1 = -0.5, x2 = 8.5;
+    h += '<line x1="'+(ox+x1*u)+'" y1="'+(oy-((F-x1)/2)*u)+'" x2="'+(ox+x2*u)+'" y2="'+(oy-((F-x2)/2)*u)+'" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,3"/>';
+    if (Math.abs(F - 12) < 0.25) {
+      h += '<circle cx="'+(ox+0*u)+'" cy="'+(oy-6*u)+'" r="8" fill="none" stroke="#dc2626" stroke-width="2.5"/>';
+    }
+    document.getElementById("svg").innerHTML = h;
+    document.getElementById("out").textContent =
+      Math.abs(F - 12) < 0.25
+        ? "Đạt giá trị lớn nhất F_max = 12 tại đỉnh (0; 6)!"
+        : (F > 12.1 ? "F = " + F.toFixed(1) + " > 12: Đường mức đã rời khỏi miền nghiệm đa giác!" : "Đường mức x + 2y = " + F.toFixed(1) + " cắt miền nghiệm; trượt lên đỉnh (0; 6) đạt F_max = 12.");
+  }
+  function tick() {
+    if (playing) {
+      F += 0.06 * dir;
+      if (F >= 13.5) { F = 13.5; dir = -1; }
+      if (F <= 1.0) { F = 1.0; dir = 1; }
+      render();
+    }
+    requestAnimationFrame(tick);
+  }
+  document.getElementById("toggle").onclick = function () { playing = !playing; this.textContent = playing ? "Tạm dừng" : "Chạy tự động"; };
+  document.getElementById("f").oninput = function () { playing = false; document.getElementById("toggle").textContent = "Chạy tự động"; F = parseFloat(this.value); render(); };
+  tick();
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Tứ phân vị, biểu đồ hộp và độ lệch chuẩn</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; font-size: 0.88rem; }
+  input[type="text"] { flex: 1; min-width: 240px; padding: 5px 8px; border: 1px solid #cbd5e1; border-radius: 6px; }
+  button { padding: 5px 11px; border: 1px solid #cbd5e1; border-radius: 6px; background: #1e3a8a; color: #fff; cursor: pointer; }
+  svg { width: 100%; height: 140px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.9rem; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <span>Số liệu:</span>
+    <input type="text" id="raw" value="4, 5, 6, 6, 7, 7, 8, 9, 10, 12">
+    <button type="button" id="run">Tính toán</button>
+  </div>
+  <svg id="svg" viewBox="0 0 540 140"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  function med(arr) {
+    var m = Math.floor(arr.length / 2);
+    return arr.length % 2 ? arr[m] : (arr[m - 1] + arr[m]) / 2;
+  }
+  function render() {
+    var arr = document.getElementById("raw").value.split(/[\s,;]+/).map(Number).filter(function(x){return !isNaN(x);}).sort(function(a,b){return a-b;});
+    if (arr.length < 4) return;
+    var n = arr.length;
+    var q2 = med(arr);
+    var lo = arr.slice(0, Math.floor(n/2)), hi = arr.slice(Math.ceil(n/2));
+    var q1 = med(lo), q3 = med(hi);
+    var mean = arr.reduce(function(s,x){return s+x;}, 0) / n;
+    var sd = Math.sqrt(arr.reduce(function(s,x){return s+(x-mean)*(x-mean);}, 0) / n);
+
+    var min = arr[0], max = arr[n-1], span = Math.max(1, max - min);
+    function sx(v) { return 45 + ((v - min) / span) * 450; }
+    var h = '<line x1="45" y1="108" x2="495" y2="108" stroke="#64748b"/>';
+    h += '<line x1="'+sx(min)+'" y1="60" x2="'+sx(q1)+'" y2="60" stroke="#1e3a8a" stroke-width="2"/>';
+    h += '<line x1="'+sx(q3)+'" y1="60" x2="'+sx(max)+'" y2="60" stroke="#1e3a8a" stroke-width="2"/>';
+    h += '<line x1="'+sx(min)+'" y1="45" x2="'+sx(min)+'" y2="75" stroke="#1e3a8a" stroke-width="2"/>';
+    h += '<line x1="'+sx(max)+'" y1="45" x2="'+sx(max)+'" y2="75" stroke="#1e3a8a" stroke-width="2"/>';
+    h += '<rect x="'+sx(q1)+'" y="35" width="'+Math.max(2, sx(q3)-sx(q1))+'" height="50" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>';
+    h += '<line x1="'+sx(q2)+'" y1="35" x2="'+sx(q2)+'" y2="85" stroke="#dc2626" stroke-width="3"/>';
+    [[min,"Min"],[q1,"Q₁"],[q2,"Q₂"],[q3,"Q₃"],[max,"Max"]].forEach(function (p) {
+      h += '<text x="'+sx(p[0])+'" y="125" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">'+p[1]+'='+p[0]+'</text>';
+    });
+    document.getElementById("svg").innerHTML = h;
+    document.getElementById("out").innerHTML =
+      'Trung bình = <b>'+mean.toFixed(2)+'</b> | Khoảng biến thiên R = <b>'+(max-min)+'</b> | Khoảng tứ phân vị ΔQ = <b>'+(q3-q1)+'</b> | Độ lệch chuẩn s = <b>'+sd.toFixed(2)+'</b>';
+  }
+  document.getElementById("run").onclick = render;
+  render();
+</script>
+</body>
+</html>

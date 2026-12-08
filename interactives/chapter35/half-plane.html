@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Miền nghiệm bất phương trình bậc nhất hai ẩn</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  button { padding: 5px 10px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; cursor: pointer; }
+  button.active { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+  svg { width: 100%; height: 240px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; cursor: crosshair; }
+  .out { margin-top: 8px; font-size: 0.94rem; font-weight: 600; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <span>Bất phương trình x + 2y</span>
+    <button type="button" class="active" id="le">≤ 4</button>
+    <button type="button" id="ge">≥ 4</button>
+    <span>(Bấm vào đồ thị để thử điểm M!)</span>
+  </div>
+  <svg id="svg" viewBox="0 0 380 240"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  var isLe = true, mx = 1, my = 1;
+  var svg = document.getElementById("svg");
+  function render() {
+    var ox = 190, oy = 135, u = 22;
+    var h = '';
+    for (var i = -8; i <= 8; i++) h += '<line x1="'+(ox+i*u)+'" y1="10" x2="'+(ox+i*u)+'" y2="230" stroke="#e2e8f0"/>';
+    for (var j = -4; j <= 5; j++) h += '<line x1="10" y1="'+(oy-j*u)+'" x2="370" y2="'+(oy-j*u)+'" stroke="#e2e8f0"/>';
+    // Line x + 2y = 4 => y = (4 - x)/2
+    var pL = {x: ox - 8*u, y: oy - ((4 - (-8))/2)*u};
+    var pR = {x: ox + 8*u, y: oy - ((4 - 8)/2)*u};
+    var polyPts = isLe
+      ? pL.x+","+pL.y+" "+pR.x+","+pR.y+" 370,230 10,230"
+      : pL.x+","+pL.y+" "+pR.x+","+pR.y+" 370,10 10,10";
+    h += '<polygon points="'+polyPts+'" fill="#bfdbfe" fill-opacity="0.55"/>';
+    h += '<line x1="10" y1="'+oy+'" x2="370" y2="'+oy+'" stroke="#334155" stroke-width="1.5"/>';
+    h += '<line x1="'+ox+'" y1="10" x2="'+ox+'" y2="230" stroke="#334155" stroke-width="1.5"/>';
+    h += '<line x1="'+pL.x+'" y1="'+pL.y+'" x2="'+pR.x+'" y2="'+pR.y+'" stroke="#1d4ed8" stroke-width="2.5"/>';
+
+    var val = mx + 2 * my;
+    var ok = isLe ? (val <= 4) : (val >= 4);
+    var px = ox + mx*u, py = oy - my*u;
+    h += '<circle cx="'+px+'" cy="'+py+'" r="6" fill="'+(ok?"#16a34a":"#dc2626")+'"/>';
+    h += '<text x="'+(px+8)+'" y="'+(py-6)+'" font-size="12" font-weight="700" fill="'+(ok?"#15803d":"#dc2626")+'">M('+mx+'; '+my+')</text>';
+    svg.innerHTML = h;
+    document.getElementById("out").textContent =
+      "Thử M(" + mx + "; " + my + "): " + mx + " + 2·(" + my + ") = " + val + (isLe ? " ≤ 4 → " : " ≥ 4 → ") + (ok ? "THUỘC miền nghiệm (vùng xanh)!" : "KHÔNG thuộc miền nghiệm.");
+  }
+  svg.onclick = function (e) {
+    var rect = svg.getBoundingClientRect();
+    mx = Math.round(((e.clientX - rect.left) * 380 / rect.width - 190) / 22);
+    my = Math.round((135 - (e.clientY - rect.top) * 240 / rect.height) / 22);
+    render();
+  };
+  document.getElementById("le").onclick = function () { isLe = true; this.classList.add("active"); document.getElementById("ge").classList.remove("active"); render(); };
+  document.getElementById("ge").onclick = function () { isLe = false; this.classList.add("active"); document.getElementById("le").classList.remove("active"); render(); };
+  render();
+</script>
+</body>
+</html>

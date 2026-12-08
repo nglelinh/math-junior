@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Phép toán tập hợp trên biểu đồ Venn</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  button { padding: 5px 11px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; cursor: pointer; font-size: 0.9rem; }
+  button.active { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+  svg { width: 100%; height: 220px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.95rem; font-weight: 600; color: #1e3a8a; }
+  .region { transition: opacity 0.35s ease; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <button type="button" class="active" data-op="inter">A ∩ B (Giao)</button>
+    <button type="button" data-op="union">A ∪ B (Hợp)</button>
+    <button type="button" data-op="diffAB">A \ B (Hiệu)</button>
+    <button type="button" data-op="diffBA">B \ A (Hiệu)</button>
+  </div>
+  <svg viewBox="0 0 540 220">
+    <defs>
+      <clipPath id="clipA"><circle cx="215" cy="110" r="76"/></clipPath>
+      <clipPath id="clipB"><circle cx="325" cy="110" r="76"/></clipPath>
+      <mask id="notB"><rect width="540" height="220" fill="#fff"/><circle cx="325" cy="110" r="76" fill="#000"/></mask>
+      <mask id="notA"><rect width="540" height="220" fill="#fff"/><circle cx="215" cy="110" r="76" fill="#000"/></mask>
+    </defs>
+    <g id="rUnion" class="region" opacity="0">
+      <circle cx="215" cy="110" r="76" fill="#3b82f6" fill-opacity="0.45"/>
+      <circle cx="325" cy="110" r="76" fill="#3b82f6" fill-opacity="0.45"/>
+    </g>
+    <circle id="rInter" class="region" cx="325" cy="110" r="76" fill="#2563eb" fill-opacity="0.65" clip-path="url(#clipA)" opacity="1"/>
+    <circle id="rDiffAB" class="region" cx="215" cy="110" r="76" fill="#16a34a" fill-opacity="0.55" mask="url(#notB)" opacity="0"/>
+    <circle id="rDiffBA" class="region" cx="325" cy="110" r="76" fill="#d97706" fill-opacity="0.55" mask="url(#notA)" opacity="0"/>
+    <circle cx="215" cy="110" r="76" fill="none" stroke="#1e3a8a" stroke-width="2.5"/>
+    <circle cx="325" cy="110" r="76" fill="none" stroke="#1e3a8a" stroke-width="2.5"/>
+    <text x="155" y="114" font-size="14" font-weight="700" fill="#0f172a">1, 2</text>
+    <text x="270" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">3, 4</text>
+    <text x="365" y="114" font-size="14" font-weight="700" fill="#0f172a">5, 6</text>
+    <text x="170" y="30" font-size="14" font-weight="700" fill="#1e3a8a">Tập A</text>
+    <text x="345" y="30" font-size="14" font-weight="700" fill="#1e3a8a">Tập B</text>
+  </svg>
+  <div class="out" id="out">A = {1, 2, 3, 4}, B = {3, 4, 5, 6} → A ∩ B = {3, 4}</div>
+</div>
+<script>
+  var desc = {
+    inter: "A = {1, 2, 3, 4}, B = {3, 4, 5, 6} → A ∩ B = {3, 4} (Phần tử thuộc cả A và B)",
+    union: "A = {1, 2, 3, 4}, B = {3, 4, 5, 6} → A ∪ B = {1, 2, 3, 4, 5, 6} (Phần tử thuộc A hoặc B)",
+    diffAB: "A = {1, 2, 3, 4}, B = {3, 4, 5, 6} → A \\ B = {1, 2} (Thuộc A nhưng không thuộc B)",
+    diffBA: "A = {1, 2, 3, 4}, B = {3, 4, 5, 6} → B \\ A = {5, 6} (Thuộc B nhưng không thuộc A)"
+  };
+  document.querySelectorAll("button[data-op]").forEach(function (b) {
+    b.onclick = function () {
+      document.querySelectorAll("button[data-op]").forEach(function (x) { x.classList.remove("active"); });
+      b.classList.add("active");
+      var op = b.dataset.op;
+      document.getElementById("rInter").setAttribute("opacity", op === "inter" ? "1" : "0");
+      document.getElementById("rUnion").setAttribute("opacity", op === "union" ? "1" : "0");
+      document.getElementById("rDiffAB").setAttribute("opacity", op === "diffAB" ? "1" : "0");
+      document.getElementById("rDiffBA").setAttribute("opacity", op === "diffBA" ? "1" : "0");
+      document.getElementById("out").textContent = desc[op];
+    };
+  });
+</script>
+</body>
+</html>

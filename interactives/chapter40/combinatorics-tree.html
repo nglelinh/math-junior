@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Tam giác Pascal và nhị thức Newton</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  .tri { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; text-align: center; }
+  .row { margin: 4px 0; }
+  .num { display: inline-block; min-width: 30px; padding: 3px 6px; margin: 0 3px; background: #dbeafe; color: #1e3a8a; font-weight: 700; border-radius: 5px; font-size: 0.88rem; }
+  .out { margin-top: 8px; font-size: 0.94rem; font-weight: 700; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <label>Bậc n = <b id="nv">4</b>
+      <input type="range" id="n" min="1" max="5" value="4">
+    </label>
+  </div>
+  <div class="tri" id="tri"></div>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  function render() {
+    var n = parseInt(document.getElementById("n").value, 10);
+    document.getElementById("nv").textContent = n;
+    var rows = [[1]];
+    for (var i = 1; i <= n; i++) {
+      var prev = rows[i - 1], cur = [1];
+      for (var j = 1; j < i; j++) cur.push(prev[j - 1] + prev[j]);
+      cur.push(1);
+      rows.push(cur);
+    }
+    document.getElementById("tri").innerHTML = rows.map(function (r, idx) {
+      return '<div class="row"><span style="font-size:0.78rem;color:#64748b;margin-right:8px;">n='+idx+'</span>' +
+        r.map(function (x) { return '<span class="num">' + x + '</span>'; }).join("") + '</div>';
+    }).join("");
+    var last = rows[n];
+    var terms = last.map(function (c, k) {
+      var aPow = n - k, bPow = k;
+      var s = (c > 1 ? c : "");
+      if (aPow > 0) s += "a" + (aPow > 1 ? "^" + aPow : "");
+      if (bPow > 0) s += "b" + (bPow > 1 ? "^" + bPow : "");
+      return s;
+    });
+    document.getElementById("out").textContent = "(a + b)^" + n + " = " + terms.join(" + ");
+  }
+  document.getElementById("n").oninput = render;
+  render();
+</script>
+</body>
+</html>
