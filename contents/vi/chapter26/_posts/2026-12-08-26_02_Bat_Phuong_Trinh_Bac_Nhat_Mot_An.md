@@ -48,7 +48,7 @@ $$2(2x + 1) > 3(x - 2) \iff 4x + 2 > 3x - 6 \iff x > -8.$$
 
 ## Minh hoạ tương tác
 
-{% include interactive-frame.html path="interactives/chapter26/inequality-line.html" title="Minh hoạ: Miền nghiệm bất phương trình ax + b > 0" description="Thử đổi dấu a âm và dương để quan sát chiều của tia nghiệm đảo ngược trên trục số." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter26/inequality-line.html" title="Minh hoạ: Miền nghiệm bất phương trình ax + b > 0" description="Thử đổi dấu a âm và dương để quan sát chiều của tia nghiệm đảo ngược trên trục số." height="450px" %}
 
 ## Bài tập
 

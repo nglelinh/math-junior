@@ -49,7 +49,7 @@ Suy ra $\triangle OAC = \triangle OBD$ (c.g.c). Do đó $AC = BD$ (hai cạnh t�
 
 Hãy bấm chọn từng trường hợp (`c.c.c`, `c.g.c`, `g.c.g` và `g.g.g`) để thấy điều kiện nào khoá chặt hai tam giác bằng nhau và tại sao `g.g.g` thì không:
 
-{% include interactive-frame.html path="interactives/chapter13/triangle-congruence.html" title="Minh hoạ: Các trường hợp bằng nhau của tam giác" description="So sánh trực quan c.c.c, c.g.c, g.c.g với g.g.g." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter13/triangle-congruence.html" title="Minh hoạ: Các trường hợp bằng nhau của tam giác" description="So sánh trực quan c.c.c, c.g.c, g.c.g với g.g.g." height="450px" %}
 
 ## Bài tập
 

@@ -45,7 +45,7 @@ Cặp $(x_0; y_0)$ là **nghiệm của hệ** khi nó đồng thời là nghi�
 
 Hãy chuyển qua lại giữa $3$ trường hợp (cắt nhau, song song, trùng nhau) và kéo thanh trượt để quan sát nghiệm của hệ trên đồ thị:
 
-{% include interactive-frame.html path="interactives/chapter25/linear-system-graph.html" title="Minh hoạ: Hệ hai phương trình bậc nhất hai ẩn" description="Quan sát giao điểm của hai đường thẳng ứng với nghiệm duy nhất, vô nghiệm và vô số nghiệm." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter25/linear-system-graph.html" title="Minh hoạ: Hệ hai phương trình bậc nhất hai ẩn" description="Quan sát giao điểm của hai đường thẳng ứng với nghiệm duy nhất, vô nghiệm và vô số nghiệm." height="450px" %}
 
 ## Bài tập
 

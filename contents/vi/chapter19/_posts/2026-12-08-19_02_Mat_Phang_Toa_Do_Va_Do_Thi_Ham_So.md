@@ -46,7 +46,7 @@ Mỗi điểm $M$ trên mặt phẳng được xác định bởi một cặp s�
 
 Hãy bấm vào bất kì vị trí nào trên lưới toạ độ để đặt điểm $M(x_0; y_0)$ và xem hoành độ, tung độ cùng góc phần tư tương ứng:
 
-{% include interactive-frame.html path="interactives/chapter19/coordinate-plane.html" title="Minh hoạ: Mặt phẳng toạ độ Oxy" description="Bấm lên lưới để xác định toạ độ điểm M(x₀; y₀) và vị trí góc phần tư." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter19/coordinate-plane.html" title="Minh hoạ: Mặt phẳng toạ độ Oxy" description="Bấm lên lưới để xác định toạ độ điểm M(x₀; y₀) và vị trí góc phần tư." height="450px" %}
 
 ## Bài tập
 

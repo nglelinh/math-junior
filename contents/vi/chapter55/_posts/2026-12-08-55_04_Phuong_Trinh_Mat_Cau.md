@@ -42,7 +42,7 @@ Tâm $I(1; -2; 3)$, bán kính $R = \sqrt{1^2 + (-2)^2 + 3^2 - (-2)} = \sqrt{1 +
 
 Hãy quan sát mặt cầu tâm $I(1; 1; 1)$ bán kính $R = 1{,}2$ bị cắt bởi mặt phẳng ngang $z = 0{,}8$ trong hệ trục toạ độ $Oxyz$ xoay mượt:
 
-{% include interactive-frame.html path="interactives/chapter55/coordinate-3d.html" title="Minh hoạ: Hệ trục Oxyz và mặt cầu 3D" description="Xoay hệ trục Oxyz để quan sát mặt cầu và đường tròn giao tuyến với mặt phẳng." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter55/coordinate-3d.html" title="Minh hoạ: Hệ trục Oxyz và mặt cầu 3D" description="Xoay hệ trục Oxyz để quan sát mặt cầu và đường tròn giao tuyến với mặt phẳng." height="450px" %}
 
 ## Bài tập
 

@@ -42,7 +42,7 @@ Một xưởng bao bì có tấm bìa hình vuông cạnh $12\text{ cm}$ muốn 
 
 Hãy kéo thanh trượt độ dài cạnh cắt góc $x$ để thấy hình dạng tấm bìa thay đổi đồng thời chấm đỏ chạy tới đỉnh $V_{\max} = 128\text{ cm}^3$ trên đồ thị:
 
-{% include interactive-frame.html path="interactives/chapter52/box-optimizer.html" title="Minh hoạ: Tối ưu cắt góc bìa gấp hộp" description="Kéo cạnh cắt x để tìm thể tích lớn nhất của hộp chữ nhật không nắp." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter52/box-optimizer.html" title="Minh hoạ: Tối ưu cắt góc bìa gấp hộp" description="Kéo cạnh cắt x để tìm thể tích lớn nhất của hộp chữ nhật không nắp." height="450px" %}
 
 ## Bài tập
 

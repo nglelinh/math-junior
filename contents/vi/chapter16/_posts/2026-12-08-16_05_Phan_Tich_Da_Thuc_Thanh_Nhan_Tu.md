@@ -40,7 +40,7 @@ Nếu phép nhân đa thức là "mở gói" một tích thành tổng, thì **p
 
 Hãy chọn một đa thức bậc hai để thấy cách các miếng diện tích $x^2$, $x$ và $1$ xếp vừa khít thành một hình chữ nhật — hai cạnh của hình chữ nhật chính là hai nhân tử:
 
-{% include interactive-frame.html path="interactives/chapter16/factor-tiles.html" title="Minh hoạ: Phân tích đa thức thành nhân tử" description="Quan sát cách ghép các miếng đa thức thành hình chữ nhật để tìm hai nhân tử." height="300px" %}
+{% include interactive-frame.html path="interactives/chapter16/factor-tiles.html" title="Minh hoạ: Phân tích đa thức thành nhân tử" description="Quan sát cách ghép các miếng đa thức thành hình chữ nhật để tìm hai nhân tử." height="450px" %}
 
 ## Bài tập
 

@@ -45,7 +45,7 @@ thì $a$ và $b$ **song song** với nhau ($a \parallel b$).
 
 Hãy kéo thanh trượt để thay đổi độ nghiêng của đường cắt và quan sát mối quan hệ giữa các góc so le trong và trong cùng phía:
 
-{% include interactive-frame.html path="interactives/chapter12/parallel-angles.html" title="Minh hoạ: Góc tạo bởi hai đường thẳng song song" description="Thay đổi góc nghiêng cát tuyến để kiểm tra cặp góc so le trong bằng nhau và trong cùng phía bù nhau." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter12/parallel-angles.html" title="Minh hoạ: Góc tạo bởi hai đường thẳng song song" description="Thay đổi góc nghiêng cát tuyến để kiểm tra cặp góc so le trong bằng nhau và trong cùng phía bù nhau." height="450px" %}
 
 ## Bài tập
 

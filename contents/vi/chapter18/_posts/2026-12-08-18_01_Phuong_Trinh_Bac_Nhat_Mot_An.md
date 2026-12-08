@@ -44,7 +44,7 @@ Một đẳng thức chứa chữ số chưa biết như $2x + 3 = x + 7$ giốn
 
 Hãy bấm từng bước để thấy phép chuyển vế thực chất là bớt cùng một lượng ở cả hai bên đĩa cân:
 
-{% include interactive-frame.html path="interactives/chapter18/balance-scale.html" title="Minh hoạ: Mô hình cái cân giải phương trình" description="Quan sát từng bước bỏ bớt 3 và x ở hai đĩa cân để tìm nghiệm x = 4." height="300px" %}
+{% include interactive-frame.html path="interactives/chapter18/balance-scale.html" title="Minh hoạ: Mô hình cái cân giải phương trình" description="Quan sát từng bước bỏ bớt 3 và x ở hai đĩa cân để tìm nghiệm x = 4." height="450px" %}
 
 ## Bài tập
 

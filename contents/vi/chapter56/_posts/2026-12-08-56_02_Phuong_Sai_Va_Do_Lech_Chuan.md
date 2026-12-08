@@ -63,7 +63,7 @@ Tính số trung bình $\bar{x}$, phương sai $s^2$ và độ lệch chuẩn $s
 
 Hãy điều chỉnh độ phân tán của hai quỹ đầu tư có cùng mức lợi nhuận trung bình để xem phương sai và độ lệch chuẩn thay đổi ra sao trên biểu đồ phân phối:
 
-{% include interactive-frame.html path="interactives/chapter56/variance-compare.html" title="Minh hoạ: So sánh phương sai hai quỹ" description="Điều chỉnh độ trải rộng của hai quỹ để quan sát thay đổi của phương sai và độ lệch chuẩn." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter56/variance-compare.html" title="Minh hoạ: So sánh phương sai hai quỹ" description="Điều chỉnh độ trải rộng của hai quỹ để quan sát thay đổi của phương sai và độ lệch chuẩn." height="450px" %}
 
 ## Bài tập
 

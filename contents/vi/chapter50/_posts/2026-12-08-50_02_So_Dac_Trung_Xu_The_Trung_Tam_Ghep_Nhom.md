@@ -47,7 +47,7 @@ $[10; 20)$ ($8$ em); $[20; 30)$ ($18$ em); $[30; 40)$ ($14$ em). Tính $\overlin
 
 ## Minh hoạ tương tác
 
-{% include interactive-frame.html path="interactives/chapter50/grouped-histogram.html" title="Minh hoạ: Biểu đồ tần số ghép nhóm & Số trung bình" description="Điều chỉnh tần số các nhóm để thấy vạch số trung bình x̄ và nhóm mốt thay đổi trực tiếp." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter50/grouped-histogram.html" title="Minh hoạ: Biểu đồ tần số ghép nhóm & Số trung bình" description="Điều chỉnh tần số các nhóm để thấy vạch số trung bình x̄ và nhóm mốt thay đổi trực tiếp." height="450px" %}
 
 ## Bài tập
 

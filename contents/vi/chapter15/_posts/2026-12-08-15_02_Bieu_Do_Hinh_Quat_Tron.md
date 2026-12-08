@@ -43,7 +43,7 @@ $$\alpha = \dfrac{p}{100} \cdot 360^\circ = \dfrac{n}{N} \cdot 360^\circ.$$
 
 Hãy thay đổi các số liệu trong bảng để xem tỉ lệ phần trăm, góc ở tâm và các miếng quạt tròn tự động tính toán lại ngay lập tức:
 
-{% include interactive-frame.html path="interactives/chapter15/pie-chart-builder.html" title="Minh hoạ: Vẽ biểu đồ hình quạt tròn" description="Nhập số lượng từng nhóm để xem tỉ lệ phần trăm, góc ở tâm và hình quạt tròn tương ứng." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter15/pie-chart-builder.html" title="Minh hoạ: Vẽ biểu đồ hình quạt tròn" description="Nhập số lượng từng nhóm để xem tỉ lệ phần trăm, góc ở tâm và hình quạt tròn tương ứng." height="450px" %}
 
 ## Bài tập
 

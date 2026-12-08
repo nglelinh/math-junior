@@ -49,7 +49,7 @@ $$y - f(x_0) = f'(x_0)(x - x_0) \iff y = f'(x_0)(x - x_0) + f(x_0).$$
 
 Hãy bấm **Tạm dừng / Chạy tự động** hoặc kéo thanh trượt $h$ về $0$ để thấy đường cát tuyến đỏ $PQ$ quay dần và trùng khít với đường tiếp tuyến xanh tại $P$:
 
-{% include interactive-frame.html path="interactives/chapter47/secant-tangent.html" title="Minh hoạ: Cát tuyến đến tiếp tuyến" description="Quan sát cát tuyến PQ tiến dần thành tiếp tuyến khi khoảng h tiến về 0." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter47/secant-tangent.html" title="Minh hoạ: Cát tuyến đến tiếp tuyến" description="Quan sát cát tuyến PQ tiến dần thành tiếp tuyến khi khoảng h tiến về 0." height="450px" %}
 
 ## Bài tập
 

@@ -41,7 +41,7 @@ Nếu một đồng xu cân đối có xác suất lí thuyết ra mặt Ngửa 
 
 ## Minh hoạ tương tác
 
-{% include interactive-frame.html path="interactives/chapter24/experimental-prob.html" title="Minh hoạ: Xác suất thực nghiệm hội tụ về lí thuyết" description="Bấm Tung 100 lần để xem tần suất mặt Ngửa tiến sát vạch lí thuyết 50%." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter24/experimental-prob.html" title="Minh hoạ: Xác suất thực nghiệm hội tụ về lí thuyết" description="Bấm Tung 100 lần để xem tần suất mặt Ngửa tiến sát vạch lí thuyết 50%." height="450px" %}
 
 ## Bài tập
 

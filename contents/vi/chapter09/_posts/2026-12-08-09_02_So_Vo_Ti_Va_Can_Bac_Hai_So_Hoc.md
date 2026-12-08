@@ -53,7 +53,7 @@ $$\sqrt{a} = x \iff \begin{cases} x \ge 0, \\ x^2 = a. \end{cases}$$
 
 Hãy bấm "Phóng to $\times 10$" nhiều lần để thấy $\sqrt{2}$ luôn bị kẹp giữa hai số thập phân ngày càng sát nhau nhưng dãy chữ số không bao giờ dừng hay lặp lại:
 
-{% include interactive-frame.html path="interactives/chapter09/sqrt-zoom.html" title="Minh hoạ: Phóng to trục số quanh căn bậc hai" description="Phóng to liên tiếp 10 lần để quan sát bản chất vô hạn không tuần hoàn của số vô tỉ." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter09/sqrt-zoom.html" title="Minh hoạ: Phóng to trục số quanh căn bậc hai" description="Phóng to liên tiếp 10 lần để quan sát bản chất vô hạn không tuần hoàn của số vô tỉ." height="450px" %}
 
 ## Bài tập
 

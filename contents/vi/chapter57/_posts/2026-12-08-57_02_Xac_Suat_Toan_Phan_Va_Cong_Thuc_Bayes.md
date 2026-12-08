@@ -55,7 +55,7 @@ Gọi $B$: "sản phẩm từ dây chuyền I" ($P(B) = 0{,}6; P(\overline{B}) =
 
 Hãy kéo các thanh trượt độ nhạy (True Positive), dương tính giả (False Positive) và tỉ lệ mắc bệnh nền để thấy trực quan vì sao khi bệnh rất hiếm, phần lớn ca dương tính vẫn có thể là **âm tính thật**:
 
-{% include interactive-frame.html path="interactives/chapter57/bayes-tree.html" title="Minh hoạ: Công thức Bayes với 300 người" description="Thay đổi độ nhạy, dương tính giả và tỉ lệ bệnh nền để tính xác suất mắc bệnh thực sự khi dương tính." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter57/bayes-tree.html" title="Minh hoạ: Công thức Bayes với 300 người" description="Thay đổi độ nhạy, dương tính giả và tỉ lệ bệnh nền để tính xác suất mắc bệnh thực sự khi dương tính." height="450px" %}
 
 ## Bài tập
 

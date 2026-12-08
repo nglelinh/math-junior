@@ -60,7 +60,7 @@ Tất cả chúng đều thuộc $\mathbb{Q}$.
 
 ## Minh hoạ tương tác
 
-{% include interactive-frame.html path="interactives/chapter08/rational-number-line.html" title="Minh hoạ: Trục số hữu tỉ Q" description="Thay đổi tử số a và mẫu số b để quan sát vị trí số hữu tỉ a/b trên trục số." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter08/rational-number-line.html" title="Minh hoạ: Trục số hữu tỉ Q" description="Thay đổi tử số a và mẫu số b để quan sát vị trí số hữu tỉ a/b trên trục số." height="450px" %}
 
 ## Bài tập
 

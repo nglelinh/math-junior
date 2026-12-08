@@ -49,7 +49,7 @@ b) Khi $x = -5$, ta có $y = (-3) \cdot (-5) = 15$.
 
 Hãy kéo thanh trượt hệ số $k$ và chuyển đổi giữa hai chế độ để so sánh trực quan đường biểu diễn của tỉ lệ thuận ($y = kx$) và tỉ lệ nghịch ($y = \dfrac{k}{x}$):
 
-{% include interactive-frame.html path="interactives/chapter10/proportion-graph.html" title="Minh hoạ: Tỉ lệ thuận và tỉ lệ nghịch" description="Thay đổi hệ số k để xem đồ thị và bảng giá trị của tỉ lệ thuận và tỉ lệ nghịch." height="360px" %}
+{% include interactive-frame.html path="interactives/chapter10/proportion-graph.html" title="Minh hoạ: Tỉ lệ thuận và tỉ lệ nghịch" description="Thay đổi hệ số k để xem đồ thị và bảng giá trị của tỉ lệ thuận và tỉ lệ nghịch." height="450px" %}
 
 ## Bài tập
 

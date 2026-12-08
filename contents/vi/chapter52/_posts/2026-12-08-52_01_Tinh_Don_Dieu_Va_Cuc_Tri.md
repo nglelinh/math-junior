@@ -49,7 +49,7 @@ Một chiếc tàu lượn siêu tốc đang lao lên dốc khi vận tốc theo
 
 Hãy quan sát điểm chạy dọc trên đồ thị $f(x) = x^3 - 3x$ (xanh) đồng bộ với đồ thị đạo hàm $f'(x) = 3x^2 - 3$ (vàng): mỗi khi $f'(x)$ cắt trục hoành, $f(x)$ đạt cực đại hoặc cực tiểu!
 
-{% include interactive-frame.html path="interactives/chapter52/function-analyzer.html" title="Minh hoạ: Dấu đạo hàm và cực trị" description="Theo dõi đồng thời f(x) và f'(x) để thấy mối liên hệ giữa dấu đạo hàm và chiều biến thiên." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter52/function-analyzer.html" title="Minh hoạ: Dấu đạo hàm và cực trị" description="Theo dõi đồng thời f(x) và f'(x) để thấy mối liên hệ giữa dấu đạo hàm và chiều biến thiên." height="450px" %}
 
 ## Bài tập
 

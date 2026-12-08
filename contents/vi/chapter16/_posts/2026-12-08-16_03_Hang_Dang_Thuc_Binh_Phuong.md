@@ -47,7 +47,7 @@ Tính nhẩm $103^2$ hay $99 \cdot 101$ mà không cần máy tính? Nhờ ba h�
 
 Hãy kéo thanh trượt $a$ và $b$, và chuyển giữa hai chế độ để thấy tại sao $(a + b)^2$ phải cộng thêm hai hình chữ nhật $ab$ ở hai bên:
 
-{% include interactive-frame.html path="interactives/chapter16/area-identity.html" title="Minh hoạ: Hằng đẳng thức qua diện tích" description="Kéo a, b để quan sát 4 mảnh diện tích của (a+b)² và cách ghép hình của a² − b²." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter16/area-identity.html" title="Minh hoạ: Hằng đẳng thức qua diện tích" description="Kéo a, b để quan sát 4 mảnh diện tích của (a+b)² và cách ghép hình của a² − b²." height="450px" %}
 
 ## Bài tập
 

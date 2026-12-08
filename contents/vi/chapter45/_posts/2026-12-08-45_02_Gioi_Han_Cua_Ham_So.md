@@ -43,7 +43,7 @@ Hàm số $f(x) = \dfrac{x^2 - 1}{x - 1}$ không xác định tại $x = 1$ (vì
 
 Hãy quan sát điểm màu đỏ trượt lại gần $x = 1$ từ hai phía để thấy $f(x) = \dfrac{x^2 - 1}{x - 1}$ tiến sát về $2$ dù tại $x = 1$ có một lỗ thủng:
 
-{% include interactive-frame.html path="interactives/chapter45/limit-zoom.html" title="Minh hoạ: Giới hạn hàm số tại một điểm" description="Quan sát giá trị f(x) tiến về 2 khi x tiến sát về 1 từ cả hai phía." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter45/limit-zoom.html" title="Minh hoạ: Giới hạn hàm số tại một điểm" description="Quan sát giá trị f(x) tiến về 2 khi x tiến sát về 1 từ cả hai phía." height="450px" %}
 
 ## Bài tập
 

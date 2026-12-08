@@ -52,7 +52,7 @@ Kim tự tháp Giza ở Ai Cập hay mái kính bảo tàng Louvre ở Paris là
 
 Hãy thay đổi cạnh đáy $a$, trung đoạn $d$ và chiều cao $h$ để quan sát $4$ mặt bên tam giác cân ghép quanh đáy hình vuông:
 
-{% include interactive-frame.html path="interactives/chapter23/pyramid-net.html" title="Minh hoạ: Trải phẳng hình chóp tứ giác đều" description="Thay đổi a, d, h để xem hình trải phẳng, Sxq, Stp và thể tích V." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter23/pyramid-net.html" title="Minh hoạ: Trải phẳng hình chóp tứ giác đều" description="Thay đổi a, d, h để xem hình trải phẳng, Sxq, Stp và thể tích V." height="450px" %}
 
 ## Bài tập
 

@@ -48,7 +48,7 @@ Bước ra khỏi trang giấy phẳng hai chiều, hai đường thẳng không
 
 Hãy quan sát hình chóp tứ giác xoay mượt trong không gian 3D và bật/tắt mặt phẳng cắt màu vàng để hình dung giao tuyến với bốn mặt bên:
 
-{% include interactive-frame.html path="interactives/chapter48/space-geometry-3d.html" title="Minh hoạ: Hình chóp 3D xoay và thiết diện" description="Xoay hình chóp tứ giác S.ABCD trong không gian 3D và xem thiết diện cắt bởi mặt phẳng." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter48/space-geometry-3d.html" title="Minh hoạ: Hình chóp 3D xoay và thiết diện" description="Xoay hình chóp tứ giác S.ABCD trong không gian 3D và xem thiết diện cắt bởi mặt phẳng." height="450px" %}
 
 ## Bài tập
 

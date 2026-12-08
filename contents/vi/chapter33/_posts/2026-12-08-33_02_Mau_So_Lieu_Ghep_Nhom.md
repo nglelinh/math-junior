@@ -40,7 +40,7 @@ Nhóm có nhiều học sinh nhất (nhóm chứa mốt) là $[14; 16)$ chiếm 
 
 Hãy chỉnh sửa dãy điểm số bên trên hoặc giữ nguyên mẫu rồi bấm **Ghép nhóm** để xem bảng tần số ghép nhóm và biểu đồ cột tự động dựng lại:
 
-{% include interactive-frame.html path="interactives/chapter33/frequency-table.html" title="Minh hoạ: Bảng và biểu đồ tần số ghép nhóm" description="Nhập dãy số liệu thô để ghép nhóm vào các khoảng và xem biểu đồ tần số." height="300px" %}
+{% include interactive-frame.html path="interactives/chapter33/frequency-table.html" title="Minh hoạ: Bảng và biểu đồ tần số ghép nhóm" description="Nhập dãy số liệu thô để ghép nhóm vào các khoảng và xem biểu đồ tần số." height="450px" %}
 
 ## Bài tập
 

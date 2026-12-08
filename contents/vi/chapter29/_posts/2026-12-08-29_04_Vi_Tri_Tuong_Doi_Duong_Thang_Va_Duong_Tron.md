@@ -48,7 +48,7 @@ Ngược lại, nếu đường thẳng đi qua một điểm $C$ của $(O)$ v�
 
 Hãy bấm **Tạm dừng / Chạy tự động** hoặc kéo thanh trượt khoảng cách $d$ để thấy đường thẳng chuyển mượt từ **cát tuyến** ($2$ giao điểm) qua trạng thái **tiếp tuyến** ($d = R$, màu đỏ) rồi rời ra ngoài:
 
-{% include interactive-frame.html path="interactives/chapter29/circle-chords-tangents.html" title="Minh hoạ: Vị trí tương đối đường thẳng và đường tròn" description="Quan sát chuyển động của đường thẳng khi khoảng cách d thay đổi so với bán kính R." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter29/circle-chords-tangents.html" title="Minh hoạ: Vị trí tương đối đường thẳng và đường tròn" description="Quan sát chuyển động của đường thẳng khi khoảng cách d thay đổi so với bán kính R." height="450px" %}
 
 ## Bài tập
 

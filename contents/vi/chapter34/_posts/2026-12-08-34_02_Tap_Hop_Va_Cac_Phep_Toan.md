@@ -46,7 +46,7 @@ Các tập con thường gặp của $\mathbb{R}$: khoảng $(a; b)$, đoạn $[
 
 Hãy bấm từng phép toán để quan sát vùng phần tử tương ứng sáng lên mượt mà trên biểu đồ Venn:
 
-{% include interactive-frame.html path="interactives/chapter34/venn-sets.html" title="Minh hoạ: Biểu đồ Venn các phép toán tập hợp" description="Xem trực quan vùng giao, hợp và hiệu của hai tập hợp A và B." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter34/venn-sets.html" title="Minh hoạ: Biểu đồ Venn các phép toán tập hợp" description="Xem trực quan vùng giao, hợp và hiệu của hai tập hợp A và B." height="450px" %}
 
 ## Bài tập
 

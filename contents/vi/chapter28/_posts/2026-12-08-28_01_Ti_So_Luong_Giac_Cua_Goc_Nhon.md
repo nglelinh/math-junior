@@ -49,7 +49,7 @@ Nếu hai góc $\alpha$ và $\beta$ **phụ nhau** ($\alpha + \beta = 90^\circ$)
 
 Hãy bấm **Chạy tự động** hoặc kéo thanh trượt góc $\alpha$ để thấy $\sin\alpha$ tăng dần từ $0$ lên $1$, còn $\cos\alpha$ giảm dần từ $1$ về $0$, trong khi $\sin^2\alpha + \cos^2\alpha$ luôn bằng $1$:
 
-{% include interactive-frame.html path="interactives/chapter28/right-triangle-trig.html" title="Minh hoạ: Tỉ số lượng giác của góc nhọn" description="Quan sát tam giác vuông biến đổi theo góc α và các thanh tỉ số sin, cos, tan." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter28/right-triangle-trig.html" title="Minh hoạ: Tỉ số lượng giác của góc nhọn" description="Quan sát tam giác vuông biến đổi theo góc α và các thanh tỉ số sin, cos, tan." height="450px" %}
 
 ## Bài tập
 

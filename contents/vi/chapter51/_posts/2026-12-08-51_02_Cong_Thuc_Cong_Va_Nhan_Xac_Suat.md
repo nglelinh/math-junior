@@ -48,7 +48,7 @@ b) Dùng công thức cộng: $P(A \cup B) = P(A) + P(B) - P(AB) = 0{,}7 + 0{,}8
 
 Hãy kéo hai thanh trượt $P(A)$ và $P(B)$ để quan sát xác suất trên từng nhánh của sơ đồ cây, $P(A \cap B)$ và $P(A \cup B)$ tự động cập nhật:
 
-{% include interactive-frame.html path="interactives/chapter51/probability-tree.html" title="Minh hoạ: Sơ đồ cây xác suất" description="Thay đổi P(A) và P(B) để theo dõi quy tắc nhân và quy tắc cộng xác suất trên sơ đồ cây." height="300px" %}
+{% include interactive-frame.html path="interactives/chapter51/probability-tree.html" title="Minh hoạ: Sơ đồ cây xác suất" description="Thay đổi P(A) và P(B) để theo dõi quy tắc nhân và quy tắc cộng xác suất trên sơ đồ cây." height="450px" %}
 
 ## Bài tập
 

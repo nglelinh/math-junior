@@ -48,7 +48,7 @@ $$(A + B)(C + D) = AC + AD + BC + BD.$$
 
 Hãy thay đổi các hệ số $a, b, c, d$ để quan sát $4$ mảnh hình chữ nhật ghép lại thành tích $(ax + b)(cx + d)$:
 
-{% include interactive-frame.html path="interactives/chapter11/algebra-tiles.html" title="Minh hoạ: Nhân đa thức bằng mô hình diện tích" description="Thay đổi các hệ số để thấy 4 vùng diện tích cộng lại thành đa thức tích." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter11/algebra-tiles.html" title="Minh hoạ: Nhân đa thức bằng mô hình diện tích" description="Thay đổi các hệ số để thấy 4 vùng diện tích cộng lại thành đa thức tích." height="450px" %}
 
 ## Bài tập
 

@@ -48,7 +48,7 @@ $$d(M, \Delta) = \dfrac{\lvert 3 \cdot 1 - 4 \cdot 4 + 4 \rvert}{\sqrt{3^2 + (-4
 
 Hãy bấm lên lưới toạ độ để đặt điểm $M(x_0; y_0)$ và xem đoạn vuông góc màu đỏ từ $M$ hạ xuống đường thẳng $\Delta: 3x - 4y + 4 = 0$ thay đổi như thế nào:
 
-{% include interactive-frame.html path="interactives/chapter39/line-distance.html" title="Minh hoạ: Khoảng cách từ điểm đến đường thẳng" description="Đặt điểm M(x₀; y₀) trên mặt phẳng Oxy để tính trực tiếp khoảng cách d(M, Δ)." height="300px" %}
+{% include interactive-frame.html path="interactives/chapter39/line-distance.html" title="Minh hoạ: Khoảng cách từ điểm đến đường thẳng" description="Đặt điểm M(x₀; y₀) trên mặt phẳng Oxy để tính trực tiếp khoảng cách d(M, Δ)." height="450px" %}
 
 ## Bài tập
 

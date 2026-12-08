@@ -46,7 +46,7 @@ $$\alpha = k \cdot \dfrac{360^\circ}{n} \quad (k \in \{1, 2, \ldots, n\}).$$
 
 Hãy chọn số cạnh $n$ và bấm **Quay thêm 1 bước** để thấy đa giác đều xoay đúng góc $\dfrac{360^\circ}{n}$ và khớp khít lại vị trí cũ:
 
-{% include interactive-frame.html path="interactives/chapter30/regular-polygon-rotate.html" title="Minh hoạ: Phép quay đa giác đều" description="Thay đổi số cạnh n và thực hiện phép quay góc 360°/n giữ nguyên đa giác đều." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter30/regular-polygon-rotate.html" title="Minh hoạ: Phép quay đa giác đều" description="Thay đổi số cạnh n và thực hiện phép quay góc 360°/n giữ nguyên đa giác đều." height="450px" %}
 
 ## Bài tập
 

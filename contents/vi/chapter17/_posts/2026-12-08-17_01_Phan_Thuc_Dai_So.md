@@ -56,7 +56,7 @@ $$\dfrac{x^2 - 4}{x^2 + 4x + 4} = \dfrac{(x - 2)(x + 2)}{(x + 2)^2} = \dfrac{x -
 
 ## Minh hoạ tương tác
 
-{% include interactive-frame.html path="interactives/chapter17/rational-expr.html" title="Minh hoạ: Điều kiện xác định & Tiệm cận của phân thức" description="Trượt tham số a để thấy đường thẳng x = a nơi mẫu số bằng 0 và đồ thị bị tách đôi." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter17/rational-expr.html" title="Minh hoạ: Điều kiện xác định & Tiệm cận của phân thức" description="Trượt tham số a để thấy đường thẳng x = a nơi mẫu số bằng 0 và đồ thị bị tách đôi." height="450px" %}
 
 ## Bài tập
 

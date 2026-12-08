@@ -53,7 +53,7 @@ b) Thể tích bể: $V = 80 \cdot 50 \cdot 40 = 160\,000\text{ cm}^3 = 160\text
 
 Hãy thay đổi dài $a$, rộng $b$, cao $h$ để xem $4$ mặt bên (màu xanh) và $2$ mặt đáy (màu vàng) trải phẳng ra như thế nào:
 
-{% include interactive-frame.html path="interactives/chapter14/prism-net.html" title="Minh hoạ: Trải phẳng hình hộp chữ nhật" description="Thay đổi kích thước a, b, h để quan sát hình trải phẳng, Sxq, Stp và thể tích V." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter14/prism-net.html" title="Minh hoạ: Trải phẳng hình hộp chữ nhật" description="Thay đổi kích thước a, b, h để quan sát hình trải phẳng, Sxq, Stp và thể tích V." height="450px" %}
 
 ## Bài tập
 

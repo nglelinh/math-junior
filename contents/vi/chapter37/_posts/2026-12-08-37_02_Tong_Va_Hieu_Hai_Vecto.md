@@ -49,7 +49,7 @@ $$\overrightarrow{OB} - \overrightarrow{OA} = \overrightarrow{AB} \quad (\text{c
 
 Hãy kéo đầu mũi tên của $\vec{u}$ (xanh dương) và $\vec{v}$ (xanh lục) để quan sát hợp vectơ $\vec{u} + \vec{v}$ (màu đỏ) tạo thành đường chéo của hình bình hành:
 
-{% include interactive-frame.html path="interactives/chapter37/vector-playground.html" title="Minh hoạ: Cộng vectơ theo quy tắc hình bình hành" description="Kéo thả hai vectơ u, v để quan sát tổng u + v và tích vô hướng u · v." height="320px" %}
+{% include interactive-frame.html path="interactives/chapter37/vector-playground.html" title="Minh hoạ: Cộng vectơ theo quy tắc hình bình hành" description="Kéo thả hai vectơ u, v để quan sát tổng u + v và tích vô hướng u · v." height="450px" %}
 
 ## Bài tập
 
