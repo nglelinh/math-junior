@@ -91,7 +91,7 @@ Vì $x \in \mathbb{N}^*$ nên $x \ge 1$. Do đó $B = \{1; 2; 3; 4; 5; 6\}$.
 
 Gọi số cần tìm là $\overline{ab}$ ($1 \le a \le 9$, $0 \le b \le 9$). Theo đề bài:
 
-$$\overline{a0b} = 9 \cdot \overline{ab} \iff 100a + b = 9(10a + b) = 90a + 9b \iff 10a = 8b \iff 5a = 4b.$$
+$\overline{a0b} = 9 \cdot \overline{ab} \iff 100a + b = 9(10a + b) = 90a + 9b \iff 10a = 8b \iff 5a = 4b.$
 
 Vì $a, b$ là chữ số và $a \ne 0$, suy ra $a = 4$, $b = 5$. Số cần tìm là $45$ (kiểm tra: $405 = 9 \cdot 45$).
 

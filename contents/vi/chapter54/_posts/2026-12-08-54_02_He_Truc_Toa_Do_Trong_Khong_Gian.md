@@ -39,6 +39,11 @@ excerpt: "Hệ trục toạ độ vuông góc Oxyz, ba vectơ đơn vị i, j, k
 Hình chiếu của điểm $A(3; -4; 5)$ lên mặt phẳng $(Oxz)$ là $A'(3; 0; 5)$.
 </div>
 
+
+## Minh hoạ tương tác
+
+{% include interactive-frame.html path="interactives/chapter54/vector-3d-sum.html" title="Minh hoạ: Quy tắc hình hộp Vectơ trong Oxyz" description="Thay đổi toạ độ (x; y; z) để quan sát vectơ tổng OM trong không gian 3D xoay mượt." height="320px" %}
+
 ## Bài tập
 
 **Bài tập 1 (Nhận biết).** Tìm toạ độ của các vectơ $\vec{a} = -\vec{i} + 4\vec{k}$ và $\overrightarrow{OM}$ biết $M(0; -2; 7)$.

@@ -73,7 +73,7 @@ Ta kiểm tra: $5^2 + 12^2 = 25 + 144 = 169 = 13^2$. Vậy đây là tam giác v
 <details>
 <summary>Đáp án</summary>
 
-$$c = \sqrt{6^2 + 8^2} = \sqrt{36 + 64} = \sqrt{100} = 10\text{ cm}.$$
+$c = \sqrt{6^2 + 8^2} = \sqrt{36 + 64} = \sqrt{100} = 10\text{ cm}.$
 
 </details>
 

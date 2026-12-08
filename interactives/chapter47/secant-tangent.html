@@ -70,5 +70,13 @@
   document.getElementById("h").oninput = function () { playing = false; document.getElementById("toggle").textContent = "Chạy tự động"; hVal = parseFloat(this.value); render(); };
   tick();
 </script>
+<script>
+if (window.self === window.top) {
+  document.documentElement.style.minHeight = '100%';
+  document.body.style.maxWidth = '960px';
+  document.body.style.margin = '24px auto';
+  document.body.style.padding = '20px';
+}
+</script>
 </body>
 </html>

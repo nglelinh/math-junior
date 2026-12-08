@@ -63,5 +63,13 @@
   document.getElementById("toggle").onclick = function () { playing = !playing; this.textContent = playing ? "Tạm dừng xoay Oxyz" : "Xoay Oxyz"; };
   tick();
 </script>
+<script>
+if (window.self === window.top) {
+  document.documentElement.style.minHeight = '100%';
+  document.body.style.maxWidth = '960px';
+  document.body.style.margin = '24px auto';
+  document.body.style.padding = '20px';
+}
+</script>
 </body>
 </html>

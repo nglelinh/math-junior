@@ -66,7 +66,7 @@ $5^2 - 3 \cdot 4 + 8 : 2 = 25 - 12 + 4 = 13 + 4 = 17$.
 <details>
 <summary>Đáp án</summary>
 
-$$3 \cdot (x + 5) - 8 = 19 \implies 3 \cdot (x + 5) = 27 \implies x + 5 = 9 \implies x = 4.$$
+$3 \cdot (x + 5) - 8 = 19 \implies 3 \cdot (x + 5) = 27 \implies x + 5 = 9 \implies x = 4.$
 
 </details>
 

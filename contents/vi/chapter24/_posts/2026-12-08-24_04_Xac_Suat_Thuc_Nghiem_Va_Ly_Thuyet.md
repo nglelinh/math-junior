@@ -38,6 +38,11 @@ Nếu một đồng xu cân đối có xác suất lí thuyết ra mặt Ngửa 
 - Số viên bi đỏ ước lượng trong hộp: $100 \cdot 0{,}31 = 31$ (khoảng $31$ viên bi đỏ).
 </div>
 
+
+## Minh hoạ tương tác
+
+{% include interactive-frame.html path="interactives/chapter24/experimental-prob.html" title="Minh hoạ: Xác suất thực nghiệm hội tụ về lí thuyết" description="Bấm Tung 100 lần để xem tần suất mặt Ngửa tiến sát vạch lí thuyết 50%." height="320px" %}
+
 ## Bài tập
 
 **Bài tập 1 (Nhận biết).** Gieo một con xúc xắc cân đối $6$ mặt. Xác suất lí thuyết xuất hiện mặt $4$ chấm là bao nhiêu? Nếu gieo $120$ lần, dự kiến mặt $4$ chấm xuất hiện khoảng bao nhiêu lần?

@@ -39,6 +39,11 @@ Kết hợp công thức xác suất cổ điển $P(A) = \dfrac{n(A)}{n(\Omega)
 - Suy ra $P(A) = 1 - P(\overline{A}) = 1 - \dfrac{7}{44} = \dfrac{37}{44}$.
 </div>
 
+
+## Minh hoạ tương tác
+
+{% include interactive-frame.html path="interactives/chapter42/classical-prob.html" title="Minh hoạ: Không gian mẫu 2 xúc xắc (36 ô)" description="Kéo tổng k để đếm ngay số kết quả thuận lợi n(A) và xác suất P(A) = n(A)/36." height="320px" %}
+
 ## Bài tập
 
 **Bài tập 1 (Nhận biết).** Từ một hộp gồm $4$ bi trắng và $6$ bi đen, lấy ngẫu nhiên đồng thời $2$ bi. Tính xác suất để cả $2$ bi đều màu trắng.

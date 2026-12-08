@@ -112,7 +112,7 @@ $$B = \dfrac{-5}{9} \cdot \dfrac{4}{13} + \dfrac{-5}{9} \cdot \dfrac{9}{13} + \d
 <details>
 <summary>Đáp án</summary>
 
-$$B = \dfrac{-5}{9} \cdot \left(\dfrac{4}{13} + \dfrac{9}{13}\right) + \dfrac{5}{9} = \dfrac{-5}{9} \cdot 1 + \dfrac{5}{9} = 0.$$
+$B = \dfrac{-5}{9} \cdot \left(\dfrac{4}{13} + \dfrac{9}{13}\right) + \dfrac{5}{9} = \dfrac{-5}{9} \cdot 1 + \dfrac{5}{9} = 0.$
 
 </details>
 

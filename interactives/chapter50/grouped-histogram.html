@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biểu đồ tần số ghép nhóm & Trung bình</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 12px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 4px; }
+  input[type=range] { width: 68px; accent-color: #2563eb; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #1d4ed8; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>[0;2): <input id="n1" type="range" min="1" max="15" value="4"></label>
+  <label>[2;4): <input id="n2" type="range" min="1" max="15" value="8"></label>
+  <label>[4;6): <input id="n3" type="range" min="1" max="15" value="12"></label>
+  <label>[6;8): <input id="n4" type="range" min="1" max="15" value="6"></label>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const els = ['n1', 'n2', 'n3', 'n4'].map(id => document.getElementById(id));
+const statusEl = document.getElementById('status');
+
+let animH = [0, 0, 0, 0];
+
+function draw() {
+  const vals = els.map(e => parseInt(e.value, 10));
+  const mids = [1, 3, 5, 7];
+  const labels = ['[0; 2)', '[2; 4)', '[4; 6)', '[6; 8)'];
+  const total = vals.reduce((a, b) => a + b, 0);
+  const mean = vals.reduce((acc, v, i) => acc + v * mids[i], 0) / total;
+
+  for (let i = 0; i < 4; i++) animH[i] += (vals[i] - animH[i]) * 0.14;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const gx = 100, gy = 195, bw = 110, maxH = 145;
+  ctx.strokeStyle = '#64748b'; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(gx - 20, gy); ctx.lineTo(gx + 4 * bw + 20, gy); ctx.stroke();
+
+  const cols = ['#38bdf8', '#34d399', '#fbbf24', '#fb7185'];
+  vals.forEach((v, i) => {
+    const h = (animH[i] / 15) * maxH;
+    const x = gx + i * bw;
+    ctx.fillStyle = cols[i];
+    ctx.beginPath(); ctx.roundRect(x + 4, gy - h, bw - 8, h, [6, 6, 0, 0]); ctx.fill();
+
+    ctx.fillStyle = '#0f172a'; ctx.font = 'bold 13px system-ui'; ctx.textAlign = 'center';
+    ctx.fillText(v, x + bw / 2, gy - h - 8);
+    ctx.fillStyle = '#475569'; ctx.font = '12px system-ui';
+    ctx.fillText(labels[i], x + bw / 2, gy + 20);
+  });
+
+  // Mean marker
+  const mx = gx + (mean / 8) * (4 * bw);
+  ctx.strokeStyle = '#dc2626'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(mx, 26); ctx.lineTo(mx, gy + 6); ctx.stroke();
+  ctx.fillStyle = '#dc2626'; ctx.font = 'bold 13px system-ui';
+  ctx.fillText(`x̄ = ${mean.toFixed(2)}`, mx, 20);
+
+  // Mode class
+  const maxVal = Math.max(...vals);
+  const modeIdx = vals.indexOf(maxVal);
+  statusEl.textContent = `Cỡ mẫu n = ${total}  |  x̄ = ${mean.toFixed(2)}  |  Nhóm mốt: ${labels[modeIdx]}`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+<script>
+if (window.self === window.top) {
+  document.documentElement.style.minHeight = '100%';
+  document.body.style.maxWidth = '960px';
+  document.body.style.margin = '24px auto';
+  document.body.style.padding = '20px';
+  const c = document.querySelector('canvas');
+  if (c) { c.style.height = 'auto'; c.style.maxHeight = '72vh'; }
+}
+</script>
+</body>
+</html>

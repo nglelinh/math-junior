@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khối chóp đều S.ABCD & Đường cao SO</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #0f172a; color: #f8fafc; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #1e293b; padding: 10px 12px; border-radius: 10px; border: 1px solid #334155; }
+  label { font-size: 13px; font-weight: 600; color: #cbd5e1; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { width: 100px; accent-color: #38bdf8; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #020617; border-radius: 12px; border: 1px solid #1e293b; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #7dd3fc; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Cạnh đáy a: <input id="aVal" type="range" min="2" max="8" value="4"> <span id="aL">4</span></label>
+  <label>Chiều cao h: <input id="hVal" type="range" min="2" max="9" value="6"> <span id="hL">6</span></label>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const aEl = document.getElementById('aVal'), hEl = document.getElementById('hVal');
+const statusEl = document.getElementById('status');
+
+let ang = 0;
+aEl.oninput = () => document.getElementById('aL').textContent = aEl.value;
+hEl.oninput = () => document.getElementById('hL').textContent = hEl.value;
+
+function proj(x, y, z) {
+  const ca = Math.cos(ang), sa = Math.sin(ang);
+  const rx = x * ca - z * sa;
+  const rz = x * sa + z * ca;
+  const tilt = 0.42;
+  const ry = y * Math.cos(tilt) - rz * Math.sin(tilt);
+  const sc = 360 / (360 + rz * 0.4);
+  return [240 + rx * sc, 155 - ry * sc];
+}
+
+function draw() {
+  ang += 0.014;
+  const a = parseInt(aEl.value, 10), h = parseInt(hEl.value, 10);
+  const s = 18 + a * 8;
+  const hh = 22 + h * 11;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const A = proj(-s, 0, -s), B = proj(s, 0, -s), C = proj(s, 0, s), D = proj(-s, 0, s);
+  const O = proj(0, 0, 0), S = proj(0, hh, 0);
+
+  // Base
+  ctx.fillStyle = 'rgba(56, 189, 248, 0.14)';
+  ctx.beginPath(); ctx.moveTo(...A); ctx.lineTo(...B); ctx.lineTo(...C); ctx.lineTo(...D); ctx.closePath(); ctx.fill();
+  ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2; ctx.stroke();
+
+  // Diagonals
+  ctx.strokeStyle = 'rgba(148,163,184,0.45)'; ctx.setLineDash([4, 4]);
+  ctx.beginPath(); ctx.moveTo(...A); ctx.lineTo(...C); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(...B); ctx.lineTo(...D); ctx.stroke();
+  ctx.setLineDash([]);
+
+  // Altitude SO
+  ctx.strokeStyle = '#fbbf24'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(...O); ctx.lineTo(...S); ctx.stroke();
+
+  // Slant edges
+  ctx.strokeStyle = '#7dd3fc'; ctx.lineWidth = 2;
+  [A, B, C, D].forEach(P => {
+    ctx.beginPath(); ctx.moveTo(...S); ctx.lineTo(...P); ctx.stroke();
+  });
+
+  ctx.fillStyle = '#fbbf24';
+  ctx.beginPath(); ctx.arc(S[0], S[1], 5, 0, Math.PI * 2); ctx.fill();
+  ctx.fillText('S', S[0] + 8, S[1]);
+  ctx.fillText('O', O[0] + 8, O[1] + 4);
+
+  const vol = (a * a * h / 3).toFixed(2);
+  ctx.fillStyle = '#1e293b'; ctx.strokeStyle = '#334155'; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.roundRect(450, 45, 275, 155, 12); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#f8fafc'; ctx.font = 'bold 17px system-ui'; ctx.textAlign = 'left';
+  ctx.fillText('Khối chóp tứ giác đều', 470, 82);
+  ctx.fillStyle = '#94a3b8'; ctx.font = '14px system-ui';
+  ctx.fillText(`S_đáy = a² = ${a * a}`, 470, 114);
+  ctx.fillText(`SO ⊥ (ABCD), h = ${h}`, 470, 140);
+  ctx.fillStyle = '#fbbf24'; ctx.font = 'bold 17px system-ui';
+  ctx.fillText(`V = ⅓ S_đáy · h = ${vol}`, 470, 174);
+
+  statusEl.textContent = `V = ⅓ × ${a}² × ${h} = ${vol}`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+<script>
+if (window.self === window.top) {
+  document.documentElement.style.minHeight = '100%';
+  document.body.style.maxWidth = '960px';
+  document.body.style.margin = '24px auto';
+  document.body.style.padding = '20px';
+  const c = document.querySelector('canvas');
+  if (c) { c.style.height = 'auto'; c.style.maxHeight = '72vh'; }
+}
+</script>
+</body>
+</html>

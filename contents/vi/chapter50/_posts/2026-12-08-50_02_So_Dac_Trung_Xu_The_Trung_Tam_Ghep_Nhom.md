@@ -44,6 +44,11 @@ $[10; 20)$ ($8$ em); $[20; 30)$ ($18$ em); $[30; 40)$ ($14$ em). Tính $\overlin
   $$M_e = 20 + \dfrac{20 - 8}{18} \cdot (30 - 20) = 20 + \dfrac{120}{18} \approx 26{,}67\text{ phút}.$$
 </div>
 
+
+## Minh hoạ tương tác
+
+{% include interactive-frame.html path="interactives/chapter50/grouped-histogram.html" title="Minh hoạ: Biểu đồ tần số ghép nhóm & Số trung bình" description="Điều chỉnh tần số các nhóm để thấy vạch số trung bình x̄ và nhóm mốt thay đổi trực tiếp." height="320px" %}
+
 ## Bài tập
 
 **Bài tập 1 (Nhận biết).** Tính số trung bình của mẫu ghép nhóm: $[0; 10)$ ($4$), $[10; 20)$ ($6$).

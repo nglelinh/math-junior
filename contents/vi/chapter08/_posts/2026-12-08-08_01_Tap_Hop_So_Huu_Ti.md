@@ -57,6 +57,11 @@ Tất cả chúng đều thuộc $\mathbb{Q}$.
 Đổi $-0{,}6 = \dfrac{-3}{5} = \dfrac{-9}{15}$ và $-\dfrac{2}{3} = \dfrac{-10}{15}$. Vì $-10 < -9$ nên $-\dfrac{2}{3} < -0{,}6$.
 </div>
 
+
+## Minh hoạ tương tác
+
+{% include interactive-frame.html path="interactives/chapter08/rational-number-line.html" title="Minh hoạ: Trục số hữu tỉ Q" description="Thay đổi tử số a và mẫu số b để quan sát vị trí số hữu tỉ a/b trên trục số." height="320px" %}
+
 ## Bài tập
 
 **Bài tập 1 (Nhận biết).** Điền kí hiệu $\in$ hoặc $\notin$ thích hợp: $-3 \ldots \mathbb{N}$; $\;-3 \ldots \mathbb{Z}$; $\;-0{,}25 \ldots \mathbb{Q}$; $\;\dfrac{4}{7} \ldots \mathbb{Z}$.

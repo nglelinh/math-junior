@@ -121,7 +121,7 @@ Từ năm 2025, đề thi tốt nghiệp THPT môn Toán (CT GDPT 2018) chuyển
 <summary>Đáp án</summary>
 
 **$78$**.
-$$s = \int_1^4 (3t^2 + 2t)\,dt = \left[t^3 + t^2\right]_1^4 = (64 + 16) - (1 + 1) = 78\text{ (m)}.$$
+$s = \int_1^4 (3t^2 + 2t)\,dt = \left[t^3 + t^2\right]_1^4 = (64 + 16) - (1 + 1) = 78\text{ (m)}.$
 
 </details>
 

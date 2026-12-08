@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xác suất thực nghiệm vs Lí thuyết</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  button { background: #059669; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  button.secondary { background: #e2e8f0; color: #1e293b; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #065f46; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <button id="runBtn">▶ Tung 100 lần</button>
+  <button id="resetBtn" class="secondary">↺ Reset</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const statusEl = document.getElementById('status');
+
+let history = [];
+let heads = 0;
+let queue = 0;
+
+document.getElementById('runBtn').onclick = () => { queue += 100; };
+document.getElementById('resetBtn').onclick = () => { history = []; heads = 0; queue = 0; };
+
+function draw() {
+  if (queue > 0) {
+    const step = Math.min(3, queue);
+    for (let i = 0; i < step; i++) {
+      if (Math.random() < 0.5) heads++;
+      history.push(heads / (history.length + 1));
+    }
+    queue -= step;
+  }
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const gx = 60, gy = 200, gw = 650, gh = 165;
+  ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(gx, gy - gh); ctx.lineTo(gx, gy); ctx.lineTo(gx + gw, gy); ctx.stroke();
+
+  // Theoretical line p = 0.5
+  const y50 = gy - 0.5 * gh;
+  ctx.strokeStyle = '#ef4444'; ctx.setLineDash([6, 4]); ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(gx, y50); ctx.lineTo(gx + gw, y50); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = '#dc2626'; ctx.font = 'bold 12px system-ui'; ctx.textAlign = 'right';
+  ctx.fillText('0.50 (50%)', gx - 6, y50 + 4);
+
+  if (history.length > 0) {
+    ctx.strokeStyle = '#059669'; ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    history.forEach((p, idx) => {
+      const px = gx + (idx / Math.max(1, history.length - 1)) * gw;
+      const py = gy - p * gh;
+      if (idx === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    });
+    ctx.stroke();
+  }
+
+  const n = history.length;
+  const pct = n ? (heads / n * 100).toFixed(1) : '0.0';
+  statusEl.textContent = `Số lần tung: ${n}  |  Mặt Ngửa: ${heads} (${pct}%)  →  Lí thuyết: 50.0%`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+<script>
+if (window.self === window.top) {
+  document.documentElement.style.minHeight = '100%';
+  document.body.style.maxWidth = '960px';
+  document.body.style.margin = '24px auto';
+  document.body.style.padding = '20px';
+  const c = document.querySelector('canvas');
+  if (c) { c.style.height = 'auto'; c.style.maxHeight = '72vh'; }
+}
+</script>
+</body>
+</html>

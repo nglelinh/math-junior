@@ -52,5 +52,13 @@
   });
   render("trap");
 </script>
+<script>
+if (window.self === window.top) {
+  document.documentElement.style.minHeight = '100%';
+  document.body.style.maxWidth = '960px';
+  document.body.style.margin = '24px auto';
+  document.body.style.padding = '20px';
+}
+</script>
 </body>
 </html>

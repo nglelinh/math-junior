@@ -91,7 +91,7 @@ Số chia hết cho cả $2$ và $5$ phải tận cùng là $0$, chỉ có $450$
 
 Gọi ba số tự nhiên liên tiếp là $n$, $n + 1$, $n + 2$ ($n \in \mathbb{N}$). Tổng của chúng là:
 
-$$n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1) \;\vdots\; 3.$$
+$n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1) \;\vdots\; 3.$
 
 </details>
 

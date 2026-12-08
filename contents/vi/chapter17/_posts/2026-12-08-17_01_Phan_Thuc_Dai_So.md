@@ -53,6 +53,11 @@ Mở rộng từ phân số $\dfrac{a}{b}$ (tử và mẫu là số nguyên) san
 $$\dfrac{x^2 - 4}{x^2 + 4x + 4} = \dfrac{(x - 2)(x + 2)}{(x + 2)^2} = \dfrac{x - 2}{x + 2}.$$
 </div>
 
+
+## Minh hoạ tương tác
+
+{% include interactive-frame.html path="interactives/chapter17/rational-expr.html" title="Minh hoạ: Điều kiện xác định & Tiệm cận của phân thức" description="Trượt tham số a để thấy đường thẳng x = a nơi mẫu số bằng 0 và đồ thị bị tách đôi." height="320px" %}
+
 ## Bài tập
 
 **Bài tập 1 (Nhận biết).** Tìm ĐKXĐ của phân thức $\dfrac{3x - 1}{2x - 6}$.
