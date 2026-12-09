@@ -21,7 +21,7 @@ Khoá **Toán phổ thông 6–12** gồm **58 chương (Chương 00 hướng d�
 
 </div>
 
-## Triết lý học tập và cách sử dụng
+## Phương pháp học và cách sử dụng
 
 - **Hiểu *vì sao* trước khi học *làm thế nào*:** Mỗi khái niệm mở đầu từ một tình huống gần gũi trong đời sống Việt Nam (tính tiền điện bậc thang, đo chiều cao cột cờ bằng bóng nắng, bản đồ, xác suất tung đồng xu) trước khi đóng khung định nghĩa và định lý.
 - **Khám phá qua 69 Minh hoạ tương tác:** Tự kéo thanh trượt, di chuyển điểm trên trục số hoặc mặt phẳng tọa độ để tự phát hiện quy luật trước khi đọc công thức.
