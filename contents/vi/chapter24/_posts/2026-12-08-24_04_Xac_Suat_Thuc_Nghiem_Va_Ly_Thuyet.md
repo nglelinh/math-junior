@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Mối liên hệ giữa xác suất thực nghiệm (khi số lần thử lớn) và xác suất lí thuyết, ứng dụng ước lượng số lượng tổng thể."
 ---
 
-Nếu một đồng xu cân đối có xác suất lí thuyết ra mặt Ngửa là $0{,}5$, tại sao tung $10$ lần có thể chỉ ra $3$ lần Ngửa ($0{,}3$)? Nhưng nếu tung $10\,000$ lần, tỉ lệ đó gần như chắc chắn nằm rất sát $0{,}5$. Cầu nối giữa lí thuyết và thực nghiệm này chính là quy luật nền tảng của xác suất thống kê: **Luật số lớn**.
+Nếu một đồng xu cân đối có xác suất lí thuyết ra mặt Ngửa là $0{,}5$, tại sao tung $10$ lần có thể chỉ ra $3$ lần Ngửa ($0{,}3$)? Nhưng nếu tung $10\,000$ lần, tỷ lệ đó gần như chắc chắn nằm rất sát $0{,}5$. Cầu nối giữa lí thuyết và thực nghiệm này chính là quy luật nền tảng của xác suất thống kê: **Luật số lớn**.
 
 <div class="textbook-objectives" markdown="1">
 
@@ -28,7 +28,7 @@ Nếu một đồng xu cân đối có xác suất lí thuyết ra mặt Ngửa 
 **Tính chất 1 (Ổn định khi số lần thử lớn).** Khi thực hiện một phép thử ngẫu nhiên lặp đi lặp lại $n$ lần, nếu $n$ **càng lớn** thì **xác suất thực nghiệm** của biến cố $E$ ($\dfrac{k}{n}$) càng gần với **xác suất lí thuyết** $P(E)$.
 </div>
 
-Ứng dụng cực hay trong thực tế: khi **không biết trước** mô hình đồng khả năng (ví dụ: không biết một hạt giống có tỉ lệ nảy mầm là bao nhiêu, hay một hộp kín có bao nhiêu bi đỏ trong $100$ viên bi), người ta làm thí nghiệm đủ nhiều lần rồi lấy xác suất thực nghiệm làm giá trị ước lượng cho xác suất lí thuyết!
+Ứng dụng cực hay trong thực tế: khi **không biết trước** mô hình đồng khả năng (ví dụ: không biết một hạt giống có tỷ lệ nảy mầm là bao nhiêu, hay một hộp kín có bao nhiêu bi đỏ trong $100$ viên bi), người ta làm thí nghiệm đủ nhiều lần rồi lấy xác suất thực nghiệm làm giá trị ước lượng cho xác suất lí thuyết!
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** Một hộp kín đựng $100$ viên bi gồm bi xanh và bi đỏ có kích thước giống nhau. Thực hiện lặp lại $200$ lần việc lấy ngẫu nhiên $1$ viên bi, ghi lại màu rồi trả lại hộp, thấy có $62$ lần lấy được bi đỏ. Hãy ước lượng số viên bi đỏ có trong hộp.

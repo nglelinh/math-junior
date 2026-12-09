@@ -7,10 +7,10 @@ lang: vi
 categories:
 - chapter10
 lesson_type: required
-excerpt: "Mở rộng tỉ lệ thức sang dãy tỉ số bằng nhau và cách giải bài toán chia một đại lượng theo tỉ lệ cho trước."
+excerpt: "Mở rộng tỷ lệ thức sang dãy tỉ số bằng nhau và cách giải bài toán chia một đại lượng theo tỷ lệ cho trước."
 ---
 
-Một xưởng in chia $360$ quyển sách cho ba lớp theo tỉ lệ $3 : 4 : 5$. Làm sao tính nhanh số sách mỗi lớp? Bí quyết nằm ở một tính chất cực kì gọn của **dãy tỉ số bằng nhau**: cộng tử với tử, cộng mẫu với mẫu vẫn giữ nguyên giá trị tỉ số!
+Một xưởng in chia $360$ quyển sách cho ba lớp theo tỷ lệ $3 : 4 : 5$. Làm sao tính nhanh số sách mỗi lớp? Bí quyết nằm ở một tính chất cực kì gọn của **dãy tỉ số bằng nhau**: cộng tử với tử, cộng mẫu với mẫu vẫn giữ nguyên giá trị tỉ số!
 
 <div class="textbook-objectives" markdown="1">
 
@@ -18,14 +18,14 @@ Một xưởng in chia $360$ quyển sách cho ba lớp theo tỉ lệ $3 : 4 : 
 
 - phát biểu và áp dụng tính chất dãy tỉ số bằng nhau cho hai hoặc ba tỉ số;
 - đặt ẩn phụ $k$ hoặc áp dụng trực tiếp dãy tỉ số bằng nhau để giải bài toán tìm $x, y, z$;
-- giải các bài toán thực tế về chia một số thành các phần tỉ lệ với các số cho trước.
+- giải các bài toán thực tế về chia một số thành các phần tỷ lệ với các số cho trước.
 
 </div>
 
 ## Tính chất dãy tỉ số bằng nhau
 
 <div class="textbook-theorem" markdown="1">
-**Tính chất 1 (Dãy tỉ số bằng nhau).** Từ tỉ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$, ta suy ra:
+**Tính chất 1 (Dãy tỉ số bằng nhau).** Từ tỷ lệ thức $\dfrac{a}{b} = \dfrac{c}{d}$, ta suy ra:
 
 $$\dfrac{a}{b} = \dfrac{c}{d} = \dfrac{a + c}{b + d} = \dfrac{a - c}{b - d} \quad (\text{giả sử các mẫu đều khác } 0).$$
 
@@ -65,7 +65,7 @@ $\dfrac{x}{2} = \dfrac{y}{5} = \dfrac{x + y}{2 + 5} = \dfrac{28}{7} = 4 \implies
 
 </details>
 
-**Bài tập 2 (Thông hiểu).** Chu vi của một tam giác là $45\text{ cm}$ và độ dài ba cạnh tỉ lệ với $2; 3; 4$. Tính độ dài mỗi cạnh.
+**Bài tập 2 (Thông hiểu).** Chu vi của một tam giác là $45\text{ cm}$ và độ dài ba cạnh tỷ lệ với $2; 3; 4$. Tính độ dài mỗi cạnh.
 
 <details>
 <summary>Đáp án</summary>

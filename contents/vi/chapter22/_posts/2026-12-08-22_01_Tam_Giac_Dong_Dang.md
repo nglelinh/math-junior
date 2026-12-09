@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Định nghĩa hai tam giác đồng dạng, tỉ số đồng dạng k và định lí tạo tam giác đồng dạng từ đường thẳng song song."
 ---
 
-Khi phóng to hay thu nhỏ một bức ảnh tam giác trên điện thoại, kích thước các cạnh thay đổi theo cùng một tỉ lệ, nhưng hình dáng và số đo các góc vẫn giữ nguyên vẹn. Hai tam giác có hình dáng giống hệt nhau nhưng khác kích thước như vậy gọi là **hai tam giác đồng dạng**.
+Khi phóng to hay thu nhỏ một bức ảnh tam giác trên điện thoại, kích thước các cạnh thay đổi theo cùng một tỷ lệ, nhưng hình dáng và số đo các góc vẫn giữ nguyên vẹn. Hai tam giác có hình dáng giống hệt nhau nhưng khác kích thước như vậy gọi là **hai tam giác đồng dạng**.
 
 <div class="textbook-objectives" markdown="1">
 
@@ -84,6 +84,6 @@ Trong $\triangle OCD$, đường thẳng $AB \parallel CD$ cắt hai đường t
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- $\triangle A'B'C' \backsim \triangle ABC$: các góc tương ứng bằng nhau, các cạnh tương ứng tỉ lệ theo tỉ số $k$.
+- $\triangle A'B'C' \backsim \triangle ABC$: các góc tương ứng bằng nhau, các cạnh tương ứng tỷ lệ theo tỉ số $k$.
 - Đường thẳng song song với một cạnh cắt hai cạnh kia (hoặc phần kéo dài) tạo ra tam giác mới đồng dạng với tam giác đã cho.
 </div>

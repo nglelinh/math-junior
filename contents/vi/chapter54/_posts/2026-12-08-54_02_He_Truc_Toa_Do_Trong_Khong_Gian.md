@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter54
 lesson_type: required
-excerpt: "Hệ trục toạ độ vuông góc Oxyz, ba vectơ đơn vị i, j, k, cách xác định toạ độ điểm và vectơ trong không gian."
+excerpt: "Hệ trục toạ độ vuông góc Oxyz, ba vector đơn vị i, j, k, cách xác định toạ độ điểm và vector trong không gian."
 ---
 
 Để xác định vị trí một chiếc flycam đang bay giữa trời, ngoài kinh độ ($x$) và vĩ độ ($y$), ta cần thêm **độ cao** ($z$). Gắn ba trục số đôi một vuông góc $Ox, Oy, Oz$ cắt nhau tại gốc $O(0; 0; 0)$, ta có **hệ trục toạ độ $Oxyz$** biến toàn bộ hình học không gian thành những bộ ba số gọn gàng!
@@ -16,18 +16,18 @@ excerpt: "Hệ trục toạ độ vuông góc Oxyz, ba vectơ đơn vị i, j, k
 
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
-- nhận biết hệ trục toạ độ $Oxyz$ và ba vectơ đơn vị $\vec{i}, \vec{j}, \vec{k}$;
-- xác định toạ độ của một điểm $M(x; y; z)$ và toạ độ của một vectơ $\vec{u} = (a; b; c)$;
+- nhận biết hệ trục toạ độ $Oxyz$ và ba vector đơn vị $\vec{i}, \vec{j}, \vec{k}$;
+- xác định toạ độ của một điểm $M(x; y; z)$ và toạ độ của một vector $\vec{u} = (a; b; c)$;
 - tìm hình chiếu vuông góc của điểm $M(x_0; y_0; z_0)$ lên các trục và các mặt phẳng toạ độ.
 
 </div>
 
-## Toạ độ điểm và toạ độ vectơ trong $Oxyz$
+## Toạ độ điểm và toạ độ vector trong $Oxyz$
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 1 (Toạ độ trong $Oxyz$).** Trên ba trục đôi một vuông góc $Ox, Oy, Oz$, lấy ba vectơ đơn vị $\vec{i}, \vec{j}, \vec{k}$ ($\lvert \vec{i} \rvert = \lvert \vec{j} \rvert = \lvert \vec{k} \rvert = 1$):
+**Định nghĩa 1 (Toạ độ trong $Oxyz$).** Trên ba trục đôi một vuông góc $Ox, Oy, Oz$, lấy ba vector đơn vị $\vec{i}, \vec{j}, \vec{k}$ ($\lvert \vec{i} \rvert = \lvert \vec{j} \rvert = \lvert \vec{k} \rvert = 1$):
 - Điểm $M$ có toạ độ $(x; y; z)$ $\iff \overrightarrow{OM} = x\vec{i} + y\vec{j} + z\vec{k}$.
-- Vectơ $\vec{u}$ có toạ độ $(a; b; c)$ $\iff \vec{u} = a\vec{i} + b\vec{j} + c\vec{k}$.
+- Vector $\vec{u}$ có toạ độ $(a; b; c)$ $\iff \vec{u} = a\vec{i} + b\vec{j} + c\vec{k}$.
 </div>
 
 **Quy tắc tìm hình chiếu cực nhanh:** Chiếu điểm $M(x_0; y_0; z_0)$ lên đâu thì **giữ nguyên thành phần đó**, các thành phần khuyết cho bằng $0$!
@@ -46,7 +46,7 @@ Hình chiếu của điểm $A(3; -4; 5)$ lên mặt phẳng $(Oxz)$ là $A'(3; 
 
 ## Bài tập
 
-**Bài tập 1 (Nhận biết).** Tìm toạ độ của các vectơ $\vec{a} = -\vec{i} + 4\vec{k}$ và $\overrightarrow{OM}$ biết $M(0; -2; 7)$.
+**Bài tập 1 (Nhận biết).** Tìm toạ độ của các vector $\vec{a} = -\vec{i} + 4\vec{k}$ và $\overrightarrow{OM}$ biết $M(0; -2; 7)$.
 
 <details>
 <summary>Đáp án</summary>

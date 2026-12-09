@@ -46,7 +46,7 @@
 <div class="wrap">
   <div class="bar">
     <button type="button" id="toggle">Tạm dừng</button>
-    <label>Trượt đường mức F = x + 2y = <b id="fv">4</b>
+    <label>Trượt đường đồng mức F = x + 2y = <b id="fv">4</b>
       <input type="range" id="f" min="0" max="14" step="0.2" value="4">
     </label>
   </div>
@@ -82,7 +82,7 @@
     document.getElementById("out").textContent =
       Math.abs(F - 12) < 0.25
         ? "Đạt giá trị lớn nhất F_max = 12 tại đỉnh (0; 6)!"
-        : (F > 12.1 ? "F = " + F.toFixed(1) + " > 12: Đường mức đã rời khỏi miền nghiệm đa giác!" : "Đường mức x + 2y = " + F.toFixed(1) + " cắt miền nghiệm; trượt lên đỉnh (0; 6) đạt F_max = 12.");
+        : (F > 12.1 ? "F = " + F.toFixed(1) + " > 12: Đường đồng mức đã rời khỏi miền nghiệm đa giác!" : "Đường đồng mức x + 2y = " + F.toFixed(1) + " cắt miền nghiệm; trượt lên đỉnh (0; 6) đạt F_max = 12.");
   }
   function tick() {
     if (playing) {

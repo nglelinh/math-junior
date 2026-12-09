@@ -16,7 +16,7 @@ Tam giác vuông đã có sẵn một góc $90^\circ$, nên chỉ cần thêm **
 
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
-- nhận biết và chứng minh hai tam giác vuông đồng dạng theo $3$ trường hợp (góc nhọn, hai cạnh góc vuông tỉ lệ, cạnh huyền – cạnh góc vuông tỉ lệ);
+- nhận biết và chứng minh hai tam giác vuông đồng dạng theo $3$ trường hợp (góc nhọn, hai cạnh góc vuông tỷ lệ, cạnh huyền – cạnh góc vuông tỷ lệ);
 - chứng minh hệ thức đường cao và hình chiếu trong tam giác vuông ($AH^2 = HB \cdot HC$, $AB^2 = BH \cdot BC$);
 - vận dụng đồng dạng tam giác vuông để tính độ dài đoạn thẳng.
 
@@ -26,8 +26,8 @@ Tam giác vuông đã có sẵn một góc $90^\circ$, nên chỉ cần thêm **
 
 Xét hai tam giác vuông $\triangle A'B'C'$ ($\widehat{A'} = 90^\circ$) và $\triangle ABC$ ($\widehat{A} = 90^\circ$). Chúng đồng dạng khi có **một trong ba** điều kiện:
 1. Một góc nhọn của tam giác vuông này bằng một góc nhọn của tam giác vuông kia ($\widehat{B'} = \widehat{B}$).
-2. Hai cạnh góc vuông tỉ lệ ($\dfrac{A'B'}{AB} = \dfrac{A'C'}{AC}$).
-3. **Cạnh huyền và một cạnh góc vuông** tỉ lệ ($\dfrac{B'C'}{BC} = \dfrac{A'B'}{AB}$).
+2. Hai cạnh góc vuông tỷ lệ ($\dfrac{A'B'}{AB} = \dfrac{A'C'}{AC}$).
+3. **Cạnh huyền và một cạnh góc vuông** tỷ lệ ($\dfrac{B'C'}{BC} = \dfrac{A'B'}{AB}$).
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Hệ thức đường cao trong tam giác vuông).** Cho $\triangle ABC$ vuông tại $A$, đường cao $AH$ ($H \in BC$). Chứng minh:
@@ -48,7 +48,7 @@ b) Ta có $\widehat{BAH} = \widehat{C}$ (cùng phụ với $\widehat{B}$). Hai t
 <details>
 <summary>Đáp án</summary>
 
-Có, vì $\dfrac{9}{3} = \dfrac{12}{4} = 3$ (hai cạnh góc vuông tỉ lệ).
+Có, vì $\dfrac{9}{3} = \dfrac{12}{4} = 3$ (hai cạnh góc vuông tỷ lệ).
 
 </details>
 
@@ -75,6 +75,6 @@ Có, vì $\dfrac{9}{3} = \dfrac{12}{4} = 3$ (hai cạnh góc vuông tỉ lệ).
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Hai tam giác vuông chỉ cần **1 góc nhọn bằng nhau**, hoặc **cạnh huyền – cạnh góc vuông tỉ lệ** là đồng dạng.
+- Hai tam giác vuông chỉ cần **1 góc nhọn bằng nhau**, hoặc **cạnh huyền – cạnh góc vuông tỷ lệ** là đồng dạng.
 - Trong tam giác vuông đường cao $AH$: $AH^2 = HB \cdot HC$ và $AB^2 = BH \cdot BC$.
 </div>

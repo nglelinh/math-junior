@@ -10,14 +10,14 @@ lesson_type: required
 excerpt: "Công thức toạ độ tính góc giữa hai đường thẳng, góc giữa đường thẳng và mặt phẳng, và góc giữa hai mặt phẳng trong Oxyz."
 ---
 
-Cả ba bài toán tính góc trong không gian $Oxyz$ — giữa hai đường thẳng, giữa đường thẳng với mặt phẳng, và giữa hai mặt phẳng — đều quy về một công thức tích vô hướng duy nhất của cặp vectơ đặc trưng ($\vec{u}$ hoặc $\vec{n}$). Chỉ có **một điểm khác biệt duy nhất**: khi ghép VTCP ($\vec{u}$) của đường thẳng với VTPT ($\vec{n}$) của mặt phẳng thì dùng **$\sin$** thay vì **$\cos$**!
+Cả ba bài toán tính góc trong không gian $Oxyz$ — giữa hai đường thẳng, giữa đường thẳng với mặt phẳng, và giữa hai mặt phẳng — đều quy về một công thức tích vô hướng duy nhất của cặp vector đặc trưng ($\vec{u}$ hoặc $\vec{n}$). Chỉ có **một điểm khác biệt duy nhất**: khi ghép VTCP ($\vec{u}$) của đường thẳng với VTPT ($\vec{n}$) của mặt phẳng thì dùng **$\sin$** thay vì **$\cos$**!
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
 - áp dụng công thức tính góc giữa **hai đường thẳng** ($\cos$), **hai mặt phẳng** ($\cos$) và **đường thẳng với mặt phẳng** ($\sin$);
-- nhận biết các điều kiện vuông góc, song song thông qua $2$ vectơ đặc trưng.
+- nhận biết các điều kiện vuông góc, song song thông qua $2$ vector đặc trưng.
 
 </div>
 
@@ -62,7 +62,7 @@ $\vec{u}_1 \cdot \vec{u}_2 = 1(2) + (-2)(1) + 2(0) = 0 \implies d_1 \perp d_2$, 
 
 </details>
 
-**Bài tập 3 (Vận dụng).** Đường băng cất cánh của một sân bay nằm dọc theo vectơ $\vec{u} = (3; 4; 0)$, mặt phẳng sườn núi gần đó có phương trình $x + 2y + 2z - 10 = 0$. Tính $\sin$ của góc tạo bởi đường băng và mặt phẳng sườn núi.
+**Bài tập 3 (Vận dụng).** Đường băng cất cánh của một sân bay nằm dọc theo vector $\vec{u} = (3; 4; 0)$, mặt phẳng sườn núi gần đó có phương trình $x + 2y + 2z - 10 = 0$. Tính $\sin$ của góc tạo bởi đường băng và mặt phẳng sườn núi.
 
 <details>
 <summary>Đáp án</summary>

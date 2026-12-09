@@ -38,9 +38,9 @@ $$\begin{cases} x \ge 0 \\ y \ge 0 \\ x + y \le 6 \\ x \le 4. \end{cases}$$
 - Vậy giá trị lớn nhất là $F_{\max} = 12$ tại đỉnh $C(0; 6)$.
 </div>
 
-## Minh hoạ: Đường mức $F = x + 2y$ trượt qua các đỉnh
+## Minh hoạ: Đường đồng mức $F = x + 2y$ trượt qua các đỉnh
 
-Hãy quan sát đường thẳng đứt nét $x + 2y = F$ trượt tịnh tiến qua miền đa giác $OABC$: khi $F$ tăng dần, đường mức rời khỏi đa giác tại điểm cuối cùng chính là đỉnh tối ưu $(0; 6)$:
+Hãy quan sát đường thẳng đứt nét $x + 2y = F$ trượt tịnh tiến qua miền đa giác $OABC$: khi $F$ tăng dần, đường đồng mức rời khỏi đa giác tại điểm cuối cùng chính là đỉnh tối ưu $(0; 6)$:
 
 {% include interactive-frame.html path="interactives/chapter35/linear-programming.html" title="Minh hoạ: Tối ưu tuyến tính trên miền đa giác" description="Animation đường mức F = x + 2y trượt tìm giá trị lớn nhất trên miền nghiệm đa giác." height="330px" %}
 

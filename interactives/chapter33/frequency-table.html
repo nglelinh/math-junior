@@ -75,7 +75,7 @@
     bins.forEach(function (b, i) {
       rows += '<tr><td>'+b.label+'</td><td>'+counts[i]+'</td><td>'+((counts[i]/total)*100).toFixed(1)+'%</td></tr>';
     });
-    document.getElementById("tbl").innerHTML = '<table><tr><th>Nhóm</th><th>Tần số</th><th>Tỉ lệ</th></tr>' + rows + '<tr><th>Tổng</th><th>'+total+'</th><th>100%</th></tr></table>';
+    document.getElementById("tbl").innerHTML = '<table><tr><th>Nhóm</th><th>Tần số</th><th>Tỷ lệ</th></tr>' + rows + '<tr><th>Tổng</th><th>'+total+'</th><th>100%</th></tr></table>';
 
     var maxC = Math.max.apply(null, counts) || 1;
     var h = '<line x1="35" y1="165" x2="320" y2="165" stroke="#334155" stroke-width="1.5"/>';

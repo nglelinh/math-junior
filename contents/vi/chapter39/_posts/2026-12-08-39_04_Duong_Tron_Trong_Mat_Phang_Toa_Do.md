@@ -33,7 +33,7 @@ excerpt: "Phương trình chính tắc và phương trình khai triển của đ
 
 <div class="textbook-theorem" markdown="1">
 **Quy tắc 1 (Phương trình tiếp tuyến tại điểm $M_0(x_0; y_0)$ thuộc $(C)$).**
-Tiếp tuyến tại $M_0$ đi qua $M_0(x_0; y_0)$ và nhận $\overrightarrow{IM_0} = (x_0 - a; y_0 - b)$ làm **vectơ pháp tuyến**:
+Tiếp tuyến tại $M_0$ đi qua $M_0(x_0; y_0)$ và nhận $\overrightarrow{IM_0} = (x_0 - a; y_0 - b)$ làm **vector pháp tuyến**:
 
 $$(x_0 - a)(x - x_0) + (y_0 - b)(y - y_0) = 0.$$
 </div>

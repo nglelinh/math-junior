@@ -18,7 +18,7 @@ Cùng một bảng số liệu, nếu vẽ biểu đồ cột bắt đầu từ 
 
 - lựa chọn loại biểu đồ phù hợp nhất (biểu đồ tranh, cột, cột kép, quạt tròn, đoạn thẳng) cho từng loại dữ liệu;
 - chuyển đổi dữ liệu giữa bảng thống kê và các dạng biểu đồ;
-- phát hiện các yếu tố gây hiểu lầm trên biểu đồ (cắt gốc $0$, chia tỉ lệ trục không đều, diện tích hình vẽ sai tỉ lệ).
+- phát hiện các yếu tố gây hiểu lầm trên biểu đồ (cắt gốc $0$, chia tỷ lệ trục không đều, diện tích hình vẽ sai tỷ lệ).
 
 </div>
 
@@ -48,7 +48,7 @@ Cùng một bảng số liệu, nếu vẽ biểu đồ cột bắt đầu từ 
 
 ## Bài tập
 
-**Bài tập 1 (Nhận biết).** Nên chọn biểu đồ nào để biểu diễn: a) Tỉ lệ phần trăm các loại khí trong không khí; b) Sự thay đổi số người dùng internet ở Việt Nam từ 2015 đến 2025?
+**Bài tập 1 (Nhận biết).** Nên chọn biểu đồ nào để biểu diễn: a) Tỷ lệ phần trăm các loại khí trong không khí; b) Sự thay đổi số người dùng internet ở Việt Nam từ 2015 đến 2025?
 
 <details>
 <summary>Đáp án</summary>
@@ -58,7 +58,7 @@ b) Biểu đồ đoạn thẳng (theo dõi xu hướng qua các năm).
 
 </details>
 
-**Bài tập 2 (Thông hiểu).** Một biểu đồ cột vẽ doanh số tháng 1 ($50$ triệu) và tháng 2 ($60$ triệu), nhưng người vẽ cho trục đứng bắt đầu từ $40$ triệu. Tỉ lệ chiều cao trên hình vẽ giữa tháng 2 và tháng 1 là bao nhiêu, trong khi tỉ lệ thực tế là bao nhiêu?
+**Bài tập 2 (Thông hiểu).** Một biểu đồ cột vẽ doanh số tháng 1 ($50$ triệu) và tháng 2 ($60$ triệu), nhưng người vẽ cho trục đứng bắt đầu từ $40$ triệu. Tỷ lệ chiều cao trên hình vẽ giữa tháng 2 và tháng 1 là bao nhiêu, trong khi tỷ lệ thực tế là bao nhiêu?
 
 <details>
 <summary>Đáp án</summary>

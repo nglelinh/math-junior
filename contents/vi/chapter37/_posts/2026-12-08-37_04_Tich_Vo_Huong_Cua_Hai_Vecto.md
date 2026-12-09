@@ -1,31 +1,31 @@
 ---
 layout: post
-title: "Tích vô hướng của hai vectơ"
+title: "Tích vô hướng của hai vector"
 chapter: '37'
 order: 4
 lang: vi
 categories:
 - chapter37
 lesson_type: required
-excerpt: "Góc giữa hai vectơ, định nghĩa tích vô hướng u.v, điều kiện vuông góc và ứng dụng tính công cơ học trong Vật lí."
+excerpt: "Góc giữa hai vector, định nghĩa tích vô hướng u.v, điều kiện vuông góc và ứng dụng tính công cơ học trong Vật lí."
 ---
 
-Khi kéo một chiếc va-li bằng lực $\vec{F}$ hợp với mặt sàn một góc $\alpha$ đi quãng đường $\vec{d}$, công cơ học sinh ra là $A = \lvert \vec{F} \rvert \cdot \lvert \vec{d} \rvert \cdot \cos\alpha$. Toán học gọi phép nhân tạo ra một **con số** (thay vì vectơ) như vậy là **tích vô hướng** — thước đo chuẩn xác nhất cho góc và sự vuông góc!
+Khi kéo một chiếc va-li bằng lực $\vec{F}$ hợp với mặt sàn một góc $\alpha$ đi quãng đường $\vec{d}$, công cơ học sinh ra là $A = \lvert \vec{F} \rvert \cdot \lvert \vec{d} \rvert \cdot \cos\alpha$. Toán học gọi phép nhân tạo ra một **con số** (thay vì vector) như vậy là **tích vô hướng** — thước đo chuẩn xác nhất cho góc và sự vuông góc!
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
-- xác định **góc giữa hai vectơ** $(\vec{a}, \vec{b})$ (nhớ đưa về **chung điểm đầu**!);
+- xác định **góc giữa hai vector** $(\vec{a}, \vec{b})$ (nhớ đưa về **chung điểm đầu**!);
 - tính **tích vô hướng** $\vec{a} \cdot \vec{b} = \lvert \vec{a} \rvert \cdot \lvert \vec{b} \rvert \cdot \cos(\vec{a}, \vec{b})$;
-- chứng minh hai vectơ (hay hai đường thẳng) **vuông góc** nhờ điều kiện $\vec{a} \cdot \vec{b} = 0$.
+- chứng minh hai vector (hay hai đường thẳng) **vuông góc** nhờ điều kiện $\vec{a} \cdot \vec{b} = 0$.
 
 </div>
 
-## Góc và tích vô hướng của hai vectơ
+## Góc và tích vô hướng của hai vector
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 1 (Tích vô hướng).** Cho hai vectơ $\vec{a}, \vec{b}$ khác $\vec{0}$. Góc giữa chúng, kí hiệu $(\vec{a}, \vec{b})$, nằm trong $[0^\circ; 180^\circ]$ (xác định bằng cách tịnh tiến cho hai vectơ chung gốc).
+**Định nghĩa 1 (Tích vô hướng).** Cho hai vector $\vec{a}, \vec{b}$ khác $\vec{0}$. Góc giữa chúng, kí hiệu $(\vec{a}, \vec{b})$, nằm trong $[0^\circ; 180^\circ]$ (xác định bằng cách tịnh tiến cho hai vector chung gốc).
 **Tích vô hướng** của $\vec{a}$ và $\vec{b}$ là một số thực:
 
 $$\vec{a} \cdot \vec{b} = \lvert \vec{a} \rvert \cdot \lvert \vec{b} \rvert \cdot \cos(\vec{a}, \vec{b}).$$
@@ -41,7 +41,7 @@ $$\vec{a} \cdot \vec{b} = \lvert \vec{a} \rvert \cdot \lvert \vec{b} \rvert \cdo
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** Cho $\triangle ABC$ đều cạnh $a$. Tính $\overrightarrow{AB} \cdot \overrightarrow{AC}$ và $\overrightarrow{AB} \cdot \overrightarrow{BC}$.
 
-- Hai vectơ $\overrightarrow{AB}$ và $\overrightarrow{AC}$ chung gốc $A$, góc $(\overrightarrow{AB}, \overrightarrow{AC}) = 60^\circ$:
+- Hai vector $\overrightarrow{AB}$ và $\overrightarrow{AC}$ chung gốc $A$, góc $(\overrightarrow{AB}, \overrightarrow{AC}) = 60^\circ$:
   $$\overrightarrow{AB} \cdot \overrightarrow{AC} = a \cdot a \cdot \cos 60^\circ = \dfrac{a^2}{2}.$$
 - Với $\overrightarrow{AB}$ và $\overrightarrow{BC}$: tịnh tiến $\overrightarrow{AB}$ tới đỉnh $B$ (hoặc dùng $\overrightarrow{AB} = -\overrightarrow{BA}$), góc giữa $\overrightarrow{AB}$ và $\overrightarrow{BC}$ là góc ngoài $180^\circ - 60^\circ = 120^\circ$:
   $$\overrightarrow{AB} \cdot \overrightarrow{BC} = a \cdot a \cdot \cos 120^\circ = -\dfrac{a^2}{2}.$$

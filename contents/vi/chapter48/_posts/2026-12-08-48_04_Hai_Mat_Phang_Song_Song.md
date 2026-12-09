@@ -31,7 +31,7 @@ Sàn nhà và trần nhà là hai mặt phẳng song song nhau: chúng không c�
 <div class="textbook-theorem" markdown="1">
 **Định lí 2 (Giao tuyến song song & Thalès trong không gian).**
 1. Cho hai mặt phẳng song song $(P) \parallel (Q)$. Nếu mặt phẳng $(R)$ cắt $(P)$ và $(Q)$ lần lượt theo hai giao tuyến $a$ và $b$ thì **$a \parallel b$**.
-2. **Định lí Thalès trong không gian:** Ba mặt phẳng đôi một song song chắn trên hai cát tuyến bất kì những đoạn thẳng tương ứng tỉ lệ:
+2. **Định lí Thalès trong không gian:** Ba mặt phẳng đôi một song song chắn trên hai cát tuyến bất kì những đoạn thẳng tương ứng tỷ lệ:
    $$\dfrac{AB}{A'B'} = \dfrac{BC}{B'C'} = \dfrac{AC}{A'C'}.$$
 </div>
 

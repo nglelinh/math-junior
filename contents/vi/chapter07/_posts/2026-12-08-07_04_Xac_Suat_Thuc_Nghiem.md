@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Phép thử ngẫu nhiên, kết quả có thể, sự kiện và cách tính xác suất thực nghiệm qua thí nghiệm lặp đi lặp lại."
 ---
 
-Khi tung một đồng xu cân đối, ta không thể đoán chắc lần tiếp theo sẽ ra mặt Sấp hay mặt Ngửa. Nhưng nếu kiên nhẫn tung $1\,000$ lần, một quy luật bất ngờ hiện ra: tỉ lệ lần xuất hiện mặt Ngửa luôn tiến sát về mức $0{,}5$ ($50\%$).
+Khi tung một đồng xu cân đối, ta không thể đoán chắc lần tiếp theo sẽ ra mặt Sấp hay mặt Ngửa. Nhưng nếu kiên nhẫn tung $1\,000$ lần, một quy luật bất ngờ hiện ra: tỷ lệ lần xuất hiện mặt Ngửa luôn tiến sát về mức $0{,}5$ ($50\%$).
 
 <div class="textbook-objectives" markdown="1">
 

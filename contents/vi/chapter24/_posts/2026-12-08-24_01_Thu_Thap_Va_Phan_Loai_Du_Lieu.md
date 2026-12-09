@@ -48,7 +48,7 @@ b) Dữ liệu định lượng, **số liệu liên tục** (kết quả đo đ
 
 </details>
 
-**Bài tập 2 (Thông hiểu).** Nguồn dữ liệu từ Tổng cục Thống kê Việt Nam về dân số các năm được gọi là thu thập trực tiếp hay gián tiếp? Nếu bảng ghi tỉ lệ phần trăm nam và nữ là $49{,}8\%$ và $51{,}2\%$, điểm nào chưa hợp lí?
+**Bài tập 2 (Thông hiểu).** Nguồn dữ liệu từ Tổng cục Thống kê Việt Nam về dân số các năm được gọi là thu thập trực tiếp hay gián tiếp? Nếu bảng ghi tỷ lệ phần trăm nam và nữ là $49{,}8\%$ và $51{,}2\%$, điểm nào chưa hợp lí?
 
 <details>
 <summary>Đáp án</summary>

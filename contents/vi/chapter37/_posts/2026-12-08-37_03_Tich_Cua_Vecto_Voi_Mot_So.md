@@ -1,37 +1,37 @@
 ---
 layout: post
-title: "Tích của một vectơ với một số"
+title: "Tích của một vector với một số"
 chapter: '37'
 order: 3
 lang: vi
 categories:
 - chapter37
 lesson_type: required
-excerpt: "Định nghĩa tích k·a, điều kiện ba điểm thẳng hàng qua vectơ và công thức trung điểm, trọng tâm tam giác."
+excerpt: "Định nghĩa tích k·a, điều kiện ba điểm thẳng hàng qua vector và công thức trung điểm, trọng tâm tam giác."
 ---
 
-Nhân một vectơ $\vec{a}$ với số $k = 2$ là kéo dài mũi tên ra gấp đôi theo cùng hướng; nhân với $k = -0{,}5$ là thu ngắn lại một nửa và quay ngược đầu lại. Nhờ phép toán đơn giản này, ta có thể biểu diễn bất kì điểm nào trên đường thẳng hay mặt phẳng bằng đại số!
+Nhân một vector $\vec{a}$ với số $k = 2$ là kéo dài mũi tên ra gấp đôi theo cùng hướng; nhân với $k = -0{,}5$ là thu ngắn lại một nửa và quay ngược đầu lại. Nhờ phép toán đơn giản này, ta có thể biểu diễn bất kì điểm nào trên đường thẳng hay mặt phẳng bằng đại số!
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
-- xác định hướng và độ dài của vectơ $k\vec{a}$;
+- xác định hướng và độ dài của vector $k\vec{a}$;
 - chứng minh **ba điểm thẳng hàng** (hoặc hai đường thẳng song song) bằng điều kiện cùng phương $\vec{b} = k\vec{a}$;
-- vận dụng công thức **trung điểm** và **trọng tâm tam giác** để phân tích một vectơ theo hai vectơ không cùng phương.
+- vận dụng công thức **trung điểm** và **trọng tâm tam giác** để phân tích một vector theo hai vector không cùng phương.
 
 </div>
 
 ## Tích $k\vec{a}$ và điều kiện cùng phương
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 1 (Tích của số thực $k$ với vectơ $\vec{a}$).** Với $k \in \mathbb{R}$ và $\vec{a} \neq \vec{0}$, vectơ $k\vec{a}$ có:
+**Định nghĩa 1 (Tích của số thực $k$ với vector $\vec{a}$).** Với $k \in \mathbb{R}$ và $\vec{a} \neq \vec{0}$, vector $k\vec{a}$ có:
 - **Độ dài:** $\lvert k\vec{a} \rvert = \lvert k \rvert \cdot \lvert \vec{a} \rvert$.
 - **Hướng:** cùng hướng với $\vec{a}$ nếu $k > 0$, ngược hướng với $\vec{a}$ nếu $k < 0$. (Nếu $k = 0$ hoặc $\vec{a} = \vec{0}$ thì $k\vec{a} = \vec{0}$.)
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Tính chất 1 (Điều kiện thẳng hàng).** Hai vectơ $\vec{a}$ và $\vec{b}$ ($\vec{a} \neq \vec{0}$) **cùng phương** khi và chỉ khi tồn tại số thực $k$ sao cho $\vec{b} = k\vec{a}$.
+**Tính chất 1 (Điều kiện thẳng hàng).** Hai vector $\vec{a}$ và $\vec{b}$ ($\vec{a} \neq \vec{0}$) **cùng phương** khi và chỉ khi tồn tại số thực $k$ sao cho $\vec{b} = k\vec{a}$.
 Đặc biệt: ba điểm $A, B, C$ **thẳng hàng** $\iff \overrightarrow{AB} = k\overrightarrow{AC}$ ($k \neq 0$).
 </div>
 

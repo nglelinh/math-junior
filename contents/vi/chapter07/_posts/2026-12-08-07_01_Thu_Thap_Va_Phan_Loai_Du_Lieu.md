@@ -41,7 +41,7 @@ Trước khi vẽ biểu đồ hay đưa ra kết luận, người làm thống 
 Khi kiểm tra bảng dữ liệu thô, ta cần đối chiếu với **tiêu chí hợp lí**:
 1. **Đúng định dạng câu hỏi:** hỏi tên phường/xã thì không thể điền số điện thoại.
 2. **Nằm trong phạm vi thực tế:** tuổi học sinh lớp 6 không thể là $150$, số học sinh vắng mặt không thể âm hoặc vượt quá sĩ số lớp.
-3. **Tổng phần trăm nhất quán:** nếu chia hết các nhóm không trùng nhau, tổng tỉ lệ phần trăm phải bằng $100\%$.
+3. **Tổng phần trăm nhất quán:** nếu chia hết các nhóm không trùng nhau, tổng tỷ lệ phần trăm phải bằng $100\%$.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2.** Bảng ghi lại chiều cao (đơn vị $\text{cm}$) của $5$ bạn lớp 6: `145; 152; 1480; 149; -150`.

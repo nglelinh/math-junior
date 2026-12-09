@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Vectơ trong không gian"
+title: "Vector trong không gian"
 chapter: '54'
 order: 1
 lang: vi
 categories:
 - chapter54
 lesson_type: required
-excerpt: "Phép cộng, trừ, nhân số với vectơ trong không gian, quy tắc hình hộp và tích vô hướng của hai vectơ trong không gian."
+excerpt: "Phép cộng, trừ, nhân số với vector trong không gian, quy tắc hình hộp và tích vô hướng của hai vector trong không gian."
 ---
 
-Mọi quy tắc cộng, trừ, nhân số và tích vô hướng của vectơ trong mặt phẳng $2$D đều mở rộng nguyên vẹn sang không gian $3$ chiều! Ngoài quy tắc ba điểm và hình bình hành, không gian $3$D có thêm một quy tắc cực kì mạnh mẽ là **quy tắc hình hộp** để cộng ba vectơ xuất phát từ cùng một đỉnh.
+Mọi quy tắc cộng, trừ, nhân số và tích vô hướng của vector trong mặt phẳng $2$D đều mở rộng nguyên vẹn sang không gian $3$ chiều! Ngoài quy tắc ba điểm và hình bình hành, không gian $3$D có thêm một quy tắc cực kì mạnh mẽ là **quy tắc hình hộp** để cộng ba vector xuất phát từ cùng một đỉnh.
 
 <div class="textbook-objectives" markdown="1">
 
@@ -18,14 +18,14 @@ Mọi quy tắc cộng, trừ, nhân số và tích vô hướng của vectơ tr
 
 - áp dụng **quy tắc hình hộp** ($\overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AA'} = \overrightarrow{AC'}$) trong không gian;
 - sử dụng công thức trung điểm, trọng tâm tam giác và **trọng tâm tứ diện**;
-- tính **tích vô hướng** của hai vectơ trong không gian và chứng minh vuông góc.
+- tính **tích vô hướng** của hai vector trong không gian và chứng minh vuông góc.
 
 </div>
 
 ## Quy tắc hình hộp và tích vô hướng
 
 <div class="textbook-theorem" markdown="1">
-**Quy tắc 1 (Quy tắc hình hộp).** Cho hình hộp $ABCD.A'B'C'D'$. Tổng ba vectơ cạnh cùng xuất phát từ đỉnh $A$ bằng vectơ đường chéo xuất phát từ $A$:
+**Quy tắc 1 (Quy tắc hình hộp).** Cho hình hộp $ABCD.A'B'C'D'$. Tổng ba vector cạnh cùng xuất phát từ đỉnh $A$ bằng vector đường chéo xuất phát từ $A$:
 
 $$\overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AA'} = \overrightarrow{AC'}.$$
 </div>

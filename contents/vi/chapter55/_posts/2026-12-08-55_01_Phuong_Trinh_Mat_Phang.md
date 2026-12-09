@@ -7,16 +7,16 @@ lang: vi
 categories:
 - chapter55
 lesson_type: required
-excerpt: "Vectơ pháp tuyến, phương trình tổng quát Ax + By + Cz + D = 0, phương trình theo đoạn chắn và khoảng cách từ điểm đến mặt phẳng."
+excerpt: "Vector pháp tuyến, phương trình tổng quát Ax + By + Cz + D = 0, phương trình theo đoạn chắn và khoảng cách từ điểm đến mặt phẳng."
 ---
 
-Nếu một đường thẳng trong mặt phẳng $Oxy$ được xác định bởi phương trình $Ax + By + C = 0$, thì trong không gian $Oxyz$ ta chỉ việc thêm đúng một biến $z$: **$Ax + By + Cz + D = 0$** mô tả một **mặt phẳng**! Bộ ba hệ số $(A; B; C)$ chính là vectơ pháp tuyến đâm vuông góc vào mặt phẳng đó.
+Nếu một đường thẳng trong mặt phẳng $Oxy$ được xác định bởi phương trình $Ax + By + C = 0$, thì trong không gian $Oxyz$ ta chỉ việc thêm đúng một biến $z$: **$Ax + By + Cz + D = 0$** mô tả một **mặt phẳng**! Bộ ba hệ số $(A; B; C)$ chính là vector pháp tuyến đâm vuông góc vào mặt phẳng đó.
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
-- viết **phương trình tổng quát của mặt phẳng** khi biết $1$ điểm đi qua và $1$ vectơ pháp tuyến (hoặc $2$ vectơ chỉ phương);
+- viết **phương trình tổng quát của mặt phẳng** khi biết $1$ điểm đi qua và $1$ vector pháp tuyến (hoặc $2$ vector chỉ phương);
 - viết nhanh **phương trình mặt phẳng theo đoạn chắn** $\dfrac{x}{a} + \dfrac{y}{b} + \dfrac{z}{c} = 1$;
 - tính **khoảng cách từ điểm $M_0$ đến mặt phẳng $(P)$** và xét hai mặt phẳng song song, vuông góc.
 
@@ -25,7 +25,7 @@ Nếu một đường thẳng trong mặt phẳng $Oxy$ được xác định b�
 ## Phương trình tổng quát và khoảng cách
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 1 (Phương trình mặt phẳng).** Mặt phẳng $(P)$ đi qua $M_0(x_0; y_0; z_0)$ và nhận $\vec{n} = (A; B; C) \neq \vec{0}$ làm **vectơ pháp tuyến** có phương trình:
+**Định nghĩa 1 (Phương trình mặt phẳng).** Mặt phẳng $(P)$ đi qua $M_0(x_0; y_0; z_0)$ và nhận $\vec{n} = (A; B; C) \neq \vec{0}$ làm **vector pháp tuyến** có phương trình:
 
 $$A(x - x_0) + B(y - y_0) + C(z - z_0) = 0 \iff Ax + By + Cz + D = 0.$$
 </div>
@@ -48,7 +48,7 @@ $$d(M_0, (P)) = \dfrac{\lvert A x_0 + B y_0 + C z_0 + D \rvert}{\sqrt{A^2 + B^2 
 
 ## Bài tập
 
-**Bài tập 1 (Nhận biết).** Chỉ ra một vectơ pháp tuyến của mặt phẳng $(P): 3x - 4z + 5 = 0$.
+**Bài tập 1 (Nhận biết).** Chỉ ra một vector pháp tuyến của mặt phẳng $(P): 3x - 4z + 5 = 0$.
 
 <details>
 <summary>Đáp án</summary>

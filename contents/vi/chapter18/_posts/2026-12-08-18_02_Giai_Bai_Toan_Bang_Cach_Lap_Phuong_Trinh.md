@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter18
 lesson_type: required
-excerpt: "Quy trình ba bước lập phương trình bậc nhất một ẩn để giải các bài toán chuyển động, năng suất và tỉ lệ phần trăm."
+excerpt: "Quy trình ba bước lập phương trình bậc nhất một ẩn để giải các bài toán chuyển động, năng suất và tỷ lệ phần trăm."
 ---
 
 Toán học trở nên hữu ích nhất khi giải quyết những câu hỏi thực tế không viết sẵn công thức $x$: *"Mấy giờ hai xe gặp nhau?"*, *"Mỗi giờ tổ công nhân làm được bao nhiêu sản phẩm?"*. Chìa khoá là đặt một đại lượng chưa biết làm ẩn $x$ rồi dịch các câu chữ thành một phương trình.

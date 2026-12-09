@@ -39,7 +39,7 @@ $$P(B \mid A) = \frac{P(B)\cdot P(A \mid B)}{P(A)} = \frac{P(B)\cdot P(A \mid B)
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1.** Một nhà máy có hai dây chuyền I và II. Dây chuyền I sản xuất $60\%$ sản lượng với tỉ lệ phế phẩm $2\%$; dây chuyền II sản xuất $40\%$ sản lượng với tỉ lệ phế phẩm $5\%$. Lấy ngẫu nhiên $1$ sản phẩm.
+**Ví dụ 1.** Một nhà máy có hai dây chuyền I và II. Dây chuyền I sản xuất $60\%$ sản lượng với tỷ lệ phế phẩm $2\%$; dây chuyền II sản xuất $40\%$ sản lượng với tỷ lệ phế phẩm $5\%$. Lấy ngẫu nhiên $1$ sản phẩm.
 1. Tính xác suất sản phẩm đó là phế phẩm.
 2. Biết sản phẩm lấy ra là phế phẩm, tính xác suất nó do dây chuyền I sản xuất.
 
@@ -53,7 +53,7 @@ Gọi $B$: "sản phẩm từ dây chuyền I" ($P(B) = 0{,}6; P(\overline{B}) =
 
 ## Minh hoạ: Bảng tần số Bayes $300$ người trong xét nghiệm y khoa
 
-Hãy kéo các thanh trượt độ nhạy (True Positive), dương tính giả (False Positive) và tỉ lệ mắc bệnh nền để thấy trực quan vì sao khi bệnh rất hiếm, phần lớn ca dương tính vẫn có thể là **âm tính thật**:
+Hãy kéo các thanh trượt độ nhạy (True Positive), dương tính giả (False Positive) và tỷ lệ mắc bệnh nền để thấy trực quan vì sao khi bệnh rất hiếm, phần lớn ca dương tính vẫn có thể là **âm tính thật**:
 
 {% include interactive-frame.html path="interactives/chapter57/bayes-tree.html" title="Minh hoạ: Công thức Bayes với 300 người" description="Thay đổi độ nhạy, dương tính giả và tỉ lệ bệnh nền để tính xác suất mắc bệnh thực sự khi dương tính." height="450px" %}
 
@@ -77,7 +77,7 @@ $P(B \mid A) = \frac{0{,}3\cdot 0{,}8}{0{,}38} = \frac{0{,}24}{0{,}38} = \frac{1
 
 </details>
 
-**Bài tập 3 (Vận dụng).** Một căn bệnh hiếm gặp có tỉ lệ mắc trong cộng đồng là $1\%$. Bộ xét nghiệm có độ nhạy $95\%$ (nếu mắc bệnh thì $95\%$ ra dương tính) và tỉ lệ dương tính giả là $4\%$ (nếu không mắc bệnh vẫn có $4\%$ ra dương tính). Một người có kết quả dương tính; tính xác suất người đó thực sự mắc bệnh.
+**Bài tập 3 (Vận dụng).** Một căn bệnh hiếm gặp có tỷ lệ mắc trong cộng đồng là $1\%$. Bộ xét nghiệm có độ nhạy $95\%$ (nếu mắc bệnh thì $95\%$ ra dương tính) và tỷ lệ dương tính giả là $4\%$ (nếu không mắc bệnh vẫn có $4\%$ ra dương tính). Một người có kết quả dương tính; tính xác suất người đó thực sự mắc bệnh.
 
 <details>
 <summary>Đáp án</summary>

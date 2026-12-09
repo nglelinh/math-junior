@@ -17,7 +17,7 @@ excerpt: "Ba trường hợp đồng dạng của hai tam giác (c.c.c, c.g.c, g
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
 - nhận biết và vận dụng thành thạo $3$ trường hợp đồng dạng: **c.c.c**, **c.g.c** và **g.g**;
-- chứng minh các đẳng thức tích độ dài (như $AB \cdot CD = EF \cdot GH$) bằng cách lập tỉ lệ từ hai tam giác đồng dạng;
+- chứng minh các đẳng thức tích độ dài (như $AB \cdot CD = EF \cdot GH$) bằng cách lập tỷ lệ từ hai tam giác đồng dạng;
 - tính tỉ số đường cao và **tỉ số diện tích** ($k^2$) của hai tam giác đồng dạng.
 
 </div>

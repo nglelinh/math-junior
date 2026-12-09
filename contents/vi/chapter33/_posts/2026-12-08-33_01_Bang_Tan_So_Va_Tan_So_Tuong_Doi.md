@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter33
 lesson_type: required
-excerpt: "Khái niệm tần số, tần số tương đối (tỉ lệ phần trăm), cách lập bảng và vẽ biểu đồ tần số, tần số tương đối."
+excerpt: "Khái niệm tần số, tần số tương đối (tỷ lệ phần trăm), cách lập bảng và vẽ biểu đồ tần số, tần số tương đối."
 ---
 
 Một cửa hàng bán $40$ đôi giày trong tuần, trong đó có $16$ đôi cỡ $39$. Con số $16$ cho biết **tần số** (số lần xuất hiện), còn $\dfrac{16}{40} = 40\%$ cho biết **tần số tương đối** — tỉ trọng của cỡ giày đó so với toàn bộ doanh số bán ra.

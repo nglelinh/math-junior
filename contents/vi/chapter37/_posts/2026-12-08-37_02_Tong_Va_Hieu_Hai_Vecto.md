@@ -1,28 +1,28 @@
 ---
 layout: post
-title: "Tổng và hiệu của hai vectơ"
+title: "Tổng và hiệu của hai vector"
 chapter: '37'
 order: 2
 lang: vi
 categories:
 - chapter37
 lesson_type: required
-excerpt: "Quy tắc ba điểm (nối đuôi), quy tắc hình bình hành, tính chất phép cộng, vectơ đối và quy tắc hiệu hai vectơ."
+excerpt: "Quy tắc ba điểm (nối đuôi), quy tắc hình bình hành, tính chất phép cộng, vector đối và quy tắc hiệu hai vector."
 ---
 
-Đi bộ $3\text{ km}$ về hướng Đông rồi rẽ $4\text{ km}$ về hướng Bắc, bạn không cách điểm xuất phát $7\text{ km}$ mà chỉ cách $5\text{ km}$ theo đường chim bay! Cộng hai vectơ dịch chuyển không phải là cộng độ dài thông thường mà là **nối đuôi hai mũi tên** — hoặc dùng **quy tắc hình bình hành** khi hai lực kéo cùng tác dụng vào một vật.
+Đi bộ $3\text{ km}$ về hướng Đông rồi rẽ $4\text{ km}$ về hướng Bắc, bạn không cách điểm xuất phát $7\text{ km}$ mà chỉ cách $5\text{ km}$ theo đường chim bay! Cộng hai vector dịch chuyển không phải là cộng độ dài thông thường mà là **nối đuôi hai mũi tên** — hoặc dùng **quy tắc hình bình hành** khi hai lực kéo cùng tác dụng vào một vật.
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
-- cộng hai vectơ bằng **quy tắc ba điểm** ($\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$) và **quy tắc hình bình hành**;
-- nhận biết **vectơ đối** ($-\vec{a}$) và vận dụng **quy tắc hiệu** ($\overrightarrow{OB} - \overrightarrow{OA} = \overrightarrow{AB}$);
-- rút gọn biểu thức vectơ và tính độ dài hợp lực trong các bài toán vật lí.
+- cộng hai vector bằng **quy tắc ba điểm** ($\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$) và **quy tắc hình bình hành**;
+- nhận biết **vector đối** ($-\vec{a}$) và vận dụng **quy tắc hiệu** ($\overrightarrow{OB} - \overrightarrow{OA} = \overrightarrow{AB}$);
+- rút gọn biểu thức vector và tính độ dài hợp lực trong các bài toán vật lí.
 
 </div>
 
-## Tổng hai vectơ
+## Tổng hai vector
 
 <div class="textbook-theorem" markdown="1">
 **Quy tắc 1 (Quy tắc ba điểm và hình bình hành).**
@@ -32,9 +32,9 @@ excerpt: "Quy tắc ba điểm (nối đuôi), quy tắc hình bình hành, tín
    $$\overrightarrow{AB} + \overrightarrow{AD} = \overrightarrow{AC}.$$
 </div>
 
-## Vectơ đối và hiệu hai vectơ
+## Vector đối và hiệu hai vector
 
-Vectơ có cùng độ dài và **ngược hướng** với $\vec{a}$ gọi là **vectơ đối** của $\vec{a}$, kí hiệu $-\vec{a}$ (với $\overrightarrow{AB}$, vectơ đối là $\overrightarrow{BA}$).
+Vector có cùng độ dài và **ngược hướng** với $\vec{a}$ gọi là **vector đối** của $\vec{a}$, kí hiệu $-\vec{a}$ (với $\overrightarrow{AB}$, vector đối là $\overrightarrow{BA}$).
 
 <div class="textbook-theorem" markdown="1">
 **Quy tắc 2 (Quy tắc hiệu chung gốc).** Với ba điểm $O, A, B$ bất kì:
@@ -45,9 +45,9 @@ $$\overrightarrow{OB} - \overrightarrow{OA} = \overrightarrow{AB} \quad (\text{c
 - Nếu $I$ là **trung điểm** của đoạn $AB$ thì $\overrightarrow{IA} + \overrightarrow{IB} = \vec{0}$.
 - Nếu $G$ là **trọng tâm** của $\triangle ABC$ thì $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0}$.
 
-## Minh hoạ: Kéo thả cộng hai vectơ
+## Minh hoạ: Kéo thả cộng hai vector
 
-Hãy kéo đầu mũi tên của $\vec{u}$ (xanh dương) và $\vec{v}$ (xanh lục) để quan sát hợp vectơ $\vec{u} + \vec{v}$ (màu đỏ) tạo thành đường chéo của hình bình hành:
+Hãy kéo đầu mũi tên của $\vec{u}$ (xanh dương) và $\vec{v}$ (xanh lục) để quan sát hợp vector $\vec{u} + \vec{v}$ (màu đỏ) tạo thành đường chéo của hình bình hành:
 
 {% include interactive-frame.html path="interactives/chapter37/vector-playground.html" title="Minh hoạ: Cộng vectơ theo quy tắc hình bình hành" description="Kéo thả hai vectơ u, v để quan sát tổng u + v và tích vô hướng u · v." height="450px" %}
 

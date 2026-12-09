@@ -53,7 +53,7 @@ Từ năm 2025, đề thi tốt nghiệp THPT môn Toán (CT GDPT 2018) chuyển
 
 </details>
 
-**Câu 3.** Trong không gian $Oxyz$, mặt phẳng $(P): 2x - y + 3z - 5 = 0$ có một vectơ pháp tuyến là:
+**Câu 3.** Trong không gian $Oxyz$, mặt phẳng $(P): 2x - y + 3z - 5 = 0$ có một vector pháp tuyến là:
 - A. $\vec{n} = (2; 1; 3)$
 - B. $\vec{n} = (2; -1; 3)$
 - C. $\vec{n} = (-1; 3; -5)$
@@ -98,7 +98,7 @@ Từ năm 2025, đề thi tốt nghiệp THPT môn Toán (CT GDPT 2018) chuyển
 </details>
 
 **Câu 6.** Trong không gian $Oxyz$, cho điểm $A(1; 2; -1)$, mặt phẳng $(P): x + 2y - 2z + 3 = 0$ và đường thẳng $d: \frac{x - 1}{2} = \frac{y}{1} = \frac{z + 1}{2}$. Xét các khẳng định sau:
-- **a)** Mặt phẳng $(P)$ có vectơ pháp tuyến $\vec{n} = (1; 2; -2)$.
+- **a)** Mặt phẳng $(P)$ có vector pháp tuyến $\vec{n} = (1; 2; -2)$.
 - **b)** Khoảng cách từ điểm $A$ đến $(P)$ bằng $3$.
 - **c)** Đường thẳng $d$ đi qua điểm $A(1; 2; -1)$.
 - **d)** Sin của góc giữa đường thẳng $d$ và mặt phẳng $(P)$ bằng $\frac{4}{9}$.
@@ -109,7 +109,7 @@ Từ năm 2025, đề thi tốt nghiệp THPT môn Toán (CT GDPT 2018) chuyển
 - **a) Đúng.**
 - **b) Sai.** $d(A, (P)) = \frac{\lvert 1 + 4 + 2 + 3\rvert}{\sqrt{1^2 + 2^2 + (-2)^2}} = \frac{10}{3}$.
 - **c) Sai.** Thay $A(1; 2; -1)$ vào $d$ được $\frac{0}{2} = \frac{2}{1} = \frac{0}{2}$ (vô lí).
-- **d) Sai.** Vectơ chỉ phương $\vec{u} = (2; 1; 2)$. $\sin(d, (P)) = \frac{\lvert 2\cdot 1 + 1\cdot 2 + 2\cdot(-2)\rvert}{3\cdot 3} = \frac{\lvert 2 + 2 - 4\rvert}{9} = 0$ (tức $d \parallel (P)$).
+- **d) Sai.** Vector chỉ phương $\vec{u} = (2; 1; 2)$. $\sin(d, (P)) = \frac{\lvert 2\cdot 1 + 1\cdot 2 + 2\cdot(-2)\rvert}{3\cdot 3} = \frac{\lvert 2 + 2 - 4\rvert}{9} = 0$ (tức $d \parallel (P)$).
 
 </details>
 

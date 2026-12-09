@@ -18,7 +18,7 @@ Nhiều bài toán thực tế có **hai đại lượng chưa biết** (như v�
 
 - chọn hai ẩn $x, y$ và đặt điều kiện thích hợp cho từng ẩn;
 - dịch hai dữ kiện độc lập trong bài toán thành hai phương trình của hệ;
-- giải thành thạo các dạng kinh điển: **chuyển động dòng nước**, **làm chung công việc**, **tỉ lệ phần trăm**.
+- giải thành thạo các dạng kinh điển: **chuyển động dòng nước**, **làm chung công việc**, **tỷ lệ phần trăm**.
 
 </div>
 

@@ -44,7 +44,7 @@ Nhìn trên biểu đồ cột kép, ta thấy ngay lớp 6A nhiều huy chươn
 
 ## Minh hoạ: Tạo biểu đồ cột từ bảng số liệu
 
-Hãy thử thay đổi tên nhóm và giá trị trong bảng bên trái để xem chiều cao các cột và tỉ lệ trục đứng tự động cập nhật như thế nào:
+Hãy thử thay đổi tên nhóm và giá trị trong bảng bên trái để xem chiều cao các cột và tỷ lệ trục đứng tự động cập nhật như thế nào:
 
 {% include interactive-frame.html path="interactives/chapter07/bar-chart-builder.html" title="Minh hoạ: Vẽ biểu đồ cột từ bảng số liệu" description="Nhập số liệu và quan sát biểu đồ cột tự động dựng theo trục chia đều." height="420px" %}
 
@@ -71,13 +71,13 @@ Chênh lệch lớn nhất là ở **Tháng 2** ($40$ quyển).
 
 </details>
 
-**Bài tập 3 (Vận dụng).** Tổng số học sinh tham gia câu lạc bộ của một khối là $120$ bạn, gồm $4$ câu lạc bộ: Tin học ($35$ bạn), Robotics ($25$ bạn), Mỹ thuật ($20$ bạn) và Thể thao. Tính số học sinh tham gia câu lạc bộ Thể thao và tỉ lệ phần trăm của nhóm này.
+**Bài tập 3 (Vận dụng).** Tổng số học sinh tham gia câu lạc bộ của một khối là $120$ bạn, gồm $4$ câu lạc bộ: Tin học ($35$ bạn), Robotics ($25$ bạn), Mỹ thuật ($20$ bạn) và Thể thao. Tính số học sinh tham gia câu lạc bộ Thể thao và tỷ lệ phần trăm của nhóm này.
 
 <details>
 <summary>Đáp án</summary>
 
 Số học sinh câu lạc bộ Thể thao: $120 - (35 + 25 + 20) = 40$ bạn.
-Tỉ lệ phần trăm: $\dfrac{40}{120} \cdot 100\% \approx 33{,}3\%$.
+Tỷ lệ phần trăm: $\dfrac{40}{120} \cdot 100\% \approx 33{,}3\%$.
 
 </details>
 

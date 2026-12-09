@@ -17,7 +17,7 @@ Vẽ một tam giác bất kì, dù nhọn, vuông hay tù, rồi kẻ ba đư�
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
 - phân biệt bốn loại đường đặc biệt trong tam giác: **trung tuyến**, **phân giác**, **trung trực**, **đường cao**;
-- nắm vững vị trí và tính chất của **trọng tâm** (tỉ lệ $\dfrac{2}{3}$), **tâm đường tròn nội tiếp**, **tâm đường tròn ngoại tiếp** và **trực tâm**;
+- nắm vững vị trí và tính chất của **trọng tâm** (tỷ lệ $\dfrac{2}{3}$), **tâm đường tròn nội tiếp**, **tâm đường tròn ngoại tiếp** và **trực tâm**;
 - vận dụng tính chất trọng tâm và đường đồng quy để tính độ dài đoạn thẳng.
 
 </div>
@@ -87,7 +87,7 @@ Có! Trong tam giác cân tại $A$, đường xuất phát từ đỉnh $A$ (tr
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Trung tuyến $\to$ Trọng tâm ($G$):** tỉ lệ $\dfrac{2}{3}$ từ đỉnh.
+- **Trung tuyến $\to$ Trọng tâm ($G$):** tỷ lệ $\dfrac{2}{3}$ từ đỉnh.
 - **Phân giác $\to$ Tâm nội tiếp ($I$):** cách đều $3$ cạnh.
 - **Trung trực $\to$ Tâm ngoại tiếp ($O$):** cách đều $3$ đỉnh.
 - **Đường cao $\to$ Trực tâm ($H$).**

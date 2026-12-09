@@ -59,13 +59,13 @@ Khi muốn theo dõi **sự thay đổi (xu hướng tăng, giảm) của một 
 
 </details>
 
-**Bài tập 3 (Vận dụng).** Doanh thu (triệu đồng) của một cửa hàng sách trong $4$ quý của năm 2025 là: Quý I ($120$), Quý II ($100$), Quý III ($180$), Quý IV ($200$). Tính tỉ lệ phần trăm tăng trưởng của Quý III so với Quý II.
+**Bài tập 3 (Vận dụng).** Doanh thu (triệu đồng) của một cửa hàng sách trong $4$ quý của năm 2025 là: Quý I ($120$), Quý II ($100$), Quý III ($180$), Quý IV ($200$). Tính tỷ lệ phần trăm tăng trưởng của Quý III so với Quý II.
 
 <details>
 <summary>Đáp án</summary>
 
 Mức tăng từ Quý II lên Quý III: $180 - 100 = 80$ triệu đồng.
-Tỉ lệ phần trăm tăng trưởng so với Quý II: $\dfrac{80}{100} \cdot 100\% = 80\%$.
+Tỷ lệ phần trăm tăng trưởng so với Quý II: $\dfrac{80}{100} \cdot 100\% = 80\%$.
 
 </details>
 

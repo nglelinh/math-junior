@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Phương trình tham số và phương trình chính tắc của đường thẳng trong Oxyz, cùng cách xét vị trí tương đối hai đường thẳng."
 ---
 
-Trong không gian $Oxyz$, một đường thẳng được xác định duy nhất bởi $1$ điểm đi qua và $1$ **vectơ chỉ phương** $\vec{u} = (a; b; c)$. Nếu thay tham số $t$ (giống thời gian chuyển động) vào công thức, ta thu được **phương trình tham số**; còn khi khử $t$ đi (nếu $a, b, c \neq 0$), ta có **phương trình chính tắc** gọn gàng!
+Trong không gian $Oxyz$, một đường thẳng được xác định duy nhất bởi $1$ điểm đi qua và $1$ **vector chỉ phương** $\vec{u} = (a; b; c)$. Nếu thay tham số $t$ (giống thời gian chuyển động) vào công thức, ta thu được **phương trình tham số**; còn khi khử $t$ đi (nếu $a, b, c \neq 0$), ta có **phương trình chính tắc** gọn gàng!
 
 <div class="textbook-objectives" markdown="1">
 
@@ -41,7 +41,7 @@ Trong không gian $Oxyz$, một đường thẳng được xác định duy nh�
 
 ## Bài tập
 
-**Bài tập 1 (Nhận biết).** Cho đường thẳng $d: \dfrac{x - 2}{3} = \dfrac{y + 1}{-2} = \dfrac{z}{5}$. Chỉ ra một điểm đi qua và một vectơ chỉ phương của $d$.
+**Bài tập 1 (Nhận biết).** Cho đường thẳng $d: \dfrac{x - 2}{3} = \dfrac{y + 1}{-2} = \dfrac{z}{5}$. Chỉ ra một điểm đi qua và một vector chỉ phương của $d$.
 
 <details>
 <summary>Đáp án</summary>

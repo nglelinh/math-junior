@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Toạ độ của vectơ"
+title: "Toạ độ của vector"
 chapter: '39'
 order: 1
 lang: vi
 categories:
 - chapter39
 lesson_type: required
-excerpt: "Biểu diễn toạ độ điểm và vectơ trong Oxy, biểu thức toạ độ của phép cộng, trừ, nhân số, độ dài và tích vô hướng."
+excerpt: "Biểu diễn toạ độ điểm và vector trong Oxy, biểu thức toạ độ của phép cộng, trừ, nhân số, độ dài và tích vô hướng."
 ---
 
-Hình học thuần tuý cần kẻ thêm nhiều đường phụ, nhưng khi đặt cả hình vẽ lên hệ trục toạ độ $Oxy$, mọi điểm biến thành cặp số $(x; y)$ và mọi phép toán vectơ — cộng, trừ, kiểm tra thẳng hàng hay vuông góc — đều quy về các phép tính cộng trừ nhân chia con số thuần tuý!
+Hình học thuần tuý cần kẻ thêm nhiều đường phụ, nhưng khi đặt cả hình vẽ lên hệ trục toạ độ $Oxy$, mọi điểm biến thành cặp số $(x; y)$ và mọi phép toán vector — cộng, trừ, kiểm tra thẳng hàng hay vuông góc — đều quy về các phép tính cộng trừ nhân chia con số thuần tuý!
 
 <div class="textbook-objectives" markdown="1">
 
@@ -18,17 +18,17 @@ Hình học thuần tuý cần kẻ thêm nhiều đường phụ, nhưng khi đ
 
 - xác định toạ độ của $\overrightarrow{AB} = (x_B - x_A; y_B - y_A)$ khi biết toạ độ $A, B$;
 - tính toạ độ trung điểm đoạn thẳng, trọng tâm tam giác;
-- áp dụng biểu thức toạ độ của **độ dài vectơ** và **tích vô hướng** $\vec{u} \cdot \vec{v} = x_1 x_2 + y_1 y_2$.
+- áp dụng biểu thức toạ độ của **độ dài vector** và **tích vô hướng** $\vec{u} \cdot \vec{v} = x_1 x_2 + y_1 y_2$.
 
 </div>
 
-## Biểu thức toạ độ của các phép toán vectơ
+## Biểu thức toạ độ của các phép toán vector
 
 Cho $\vec{u} = (x_1; y_1)$, $\vec{v} = (x_2; y_2)$ và $A(x_A; y_A), B(x_B; y_B), C(x_C; y_C)$:
 
 <div class="textbook-theorem" markdown="1">
 **Quy tắc 1 (Bảng công thức toạ độ trong $Oxy$).**
-- **Vectơ nối hai điểm:** $\overrightarrow{AB} = (x_B - x_A;\; y_B - y_A)$ (lấy **ngọn trừ gốc**!).
+- **Vector nối hai điểm:** $\overrightarrow{AB} = (x_B - x_A;\; y_B - y_A)$ (lấy **ngọn trừ gốc**!).
 - **Cộng, trừ, nhân số:** $\vec{u} \pm \vec{v} = (x_1 \pm x_2;\; y_1 \pm y_2)$, $\;k\vec{u} = (kx_1;\; ky_1)$.
 - **Độ dài và khoảng cách:** $\lvert \vec{u} \rvert = \sqrt{x_1^2 + y_1^2}$, $\;AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$.
 - **Tích vô hướng:** $\vec{u} \cdot \vec{v} = x_1 x_2 + y_1 y_2 \implies \vec{u} \perp \vec{v} \iff x_1 x_2 + y_1 y_2 = 0$.

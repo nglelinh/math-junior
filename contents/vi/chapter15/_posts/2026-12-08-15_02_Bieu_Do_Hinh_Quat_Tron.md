@@ -7,17 +7,17 @@ lang: vi
 categories:
 - chapter15
 lesson_type: required
-excerpt: "Cách đọc tỉ lệ phần trăm, tính góc ở tâm và vẽ biểu đồ hình quạt tròn để biểu diễn cơ cấu thành phần trong một tổng thể."
+excerpt: "Cách đọc tỷ lệ phần trăm, tính góc ở tâm và vẽ biểu đồ hình quạt tròn để biểu diễn cơ cấu thành phần trong một tổng thể."
 ---
 
-Khi muốn biết mỗi thành phần chiếm **bao nhiêu phần trăm trong cả chiếc bánh $100\%$** — như cơ cấu chi tiêu gia đình hay tỉ lệ các nguồn năng lượng — **biểu đồ hình quạt tròn** là lựa chọn trực quan nhất.
+Khi muốn biết mỗi thành phần chiếm **bao nhiêu phần trăm trong cả chiếc bánh $100\%$** — như cơ cấu chi tiêu gia đình hay tỷ lệ các nguồn năng lượng — **biểu đồ hình quạt tròn** là lựa chọn trực quan nhất.
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
-- đọc tỉ lệ phần trăm và tính số lượng thực tế từ biểu đồ hình quạt tròn khi biết tổng;
-- quy đổi từ số lượng hoặc tỉ lệ phần trăm sang **góc ở tâm** (trên $360^\circ$) để vẽ biểu đồ hình quạt tròn;
+- đọc tỷ lệ phần trăm và tính số lượng thực tế từ biểu đồ hình quạt tròn khi biết tổng;
+- quy đổi từ số lượng hoặc tỷ lệ phần trăm sang **góc ở tâm** (trên $360^\circ$) để vẽ biểu đồ hình quạt tròn;
 - nhận biết khi nào nên dùng biểu đồ hình quạt tròn thay cho biểu đồ cột.
 
 </div>
@@ -29,9 +29,9 @@ Toàn bộ hình tròn biểu diễn **$100\%$** tổng thể và tương ứng 
 $$\alpha = \dfrac{p}{100} \cdot 360^\circ = \dfrac{n}{N} \cdot 360^\circ.$$
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1.** Khảo sát $40$ học sinh lớp 7A về phương tiện đi học: Đi bộ ($12$ bạn), Xe đạp ($18$ bạn), Xe buýt ($6$ bạn), Phụ huynh chở ($4$ bạn). Tính tỉ lệ phần trăm và góc ở tâm cho nhóm "Xe đạp".
+**Ví dụ 1.** Khảo sát $40$ học sinh lớp 7A về phương tiện đi học: Đi bộ ($12$ bạn), Xe đạp ($18$ bạn), Xe buýt ($6$ bạn), Phụ huynh chở ($4$ bạn). Tính tỷ lệ phần trăm và góc ở tâm cho nhóm "Xe đạp".
 
-- Tỉ lệ phần trăm: $\dfrac{18}{40} \cdot 100\% = 45\%$.
+- Tỷ lệ phần trăm: $\dfrac{18}{40} \cdot 100\% = 45\%$.
 - Góc ở tâm hình quạt: $45\% \cdot 360^\circ = 162^\circ$.
 </div>
 
@@ -41,7 +41,7 @@ $$\alpha = \dfrac{p}{100} \cdot 360^\circ = \dfrac{n}{N} \cdot 360^\circ.$$
 
 ## Minh hoạ: Tự dựng biểu đồ hình quạt tròn
 
-Hãy thay đổi các số liệu trong bảng để xem tỉ lệ phần trăm, góc ở tâm và các miếng quạt tròn tự động tính toán lại ngay lập tức:
+Hãy thay đổi các số liệu trong bảng để xem tỷ lệ phần trăm, góc ở tâm và các miếng quạt tròn tự động tính toán lại ngay lập tức:
 
 {% include interactive-frame.html path="interactives/chapter15/pie-chart-builder.html" title="Minh hoạ: Vẽ biểu đồ hình quạt tròn" description="Nhập số lượng từng nhóm để xem tỉ lệ phần trăm, góc ở tâm và hình quạt tròn tương ứng." height="450px" %}
 
@@ -52,7 +52,7 @@ Hãy thay đổi các số liệu trong bảng để xem tỉ lệ phần trăm,
 <details>
 <summary>Đáp án</summary>
 
-Tỉ lệ nhóm "Đạt": $100\% - (35\% + 45\%) = 20\%$.
+Tỷ lệ nhóm "Đạt": $100\% - (35\% + 45\%) = 20\%$.
 Số học sinh nhóm "Đạt": $200 \cdot 20\% = 40$ học sinh.
 
 </details>
@@ -71,7 +71,7 @@ $\dfrac{72^\circ}{360^\circ} \cdot 100\% = 20\%$.
 <details>
 <summary>Đáp án</summary>
 
-- Tỉ lệ Tiết kiệm: $100\% - (40\% + 25\% + 20\%) = 15\%$.
+- Tỷ lệ Tiết kiệm: $100\% - (40\% + 25\% + 20\%) = 15\%$.
 - Số tiền Tiết kiệm: $24\,000\,000 \cdot 15\% = 3\,600\,000$ đồng.
 - Góc ở tâm: $15\% \cdot 360^\circ = 54^\circ$.
 

@@ -74,5 +74,5 @@ Vì phép chiếu song song bảo toàn tỉ số độ dài các đoạn trên 
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - Phép chiếu song song **bảo toàn**: thẳng hàng, song song, trung điểm, trọng tâm, tỉ số đoạn thẳng cùng phương.
-- Phép chiếu song song **không bảo toàn**: số đo góc vuông và tỉ lệ hai cạnh không song song.
+- Phép chiếu song song **không bảo toàn**: số đo góc vuông và tỷ lệ hai cạnh không song song.
 </div>

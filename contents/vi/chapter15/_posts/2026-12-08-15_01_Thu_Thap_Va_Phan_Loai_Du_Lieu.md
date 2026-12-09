@@ -51,7 +51,7 @@ a) Định lượng (số liệu); $\quad$ b) Định tính (chữ); $\quad$ c) 
 
 </details>
 
-**Bài tập 2 (Thông hiểu).** Để tìm hiểu tỉ lệ học sinh thích ăn sáng tại căn-tin trường, bạn Bình đứng trước cửa căn-tin vào giờ ra chơi và hỏi $40$ bạn bước vào đó. Kết quả cho thấy $95\%$ thích ăn sáng tại căn-tin. Nhận xét về tính đại diện của mẫu này.
+**Bài tập 2 (Thông hiểu).** Để tìm hiểu tỷ lệ học sinh thích ăn sáng tại căn-tin trường, bạn Bình đứng trước cửa căn-tin vào giờ ra chơi và hỏi $40$ bạn bước vào đó. Kết quả cho thấy $95\%$ thích ăn sáng tại căn-tin. Nhận xét về tính đại diện của mẫu này.
 
 <details>
 <summary>Đáp án</summary>

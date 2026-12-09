@@ -7,16 +7,16 @@ lang: vi
 categories:
 - chapter39
 lesson_type: required
-excerpt: "Vectơ chỉ phương, vectơ pháp tuyến, phương trình tham số và phương trình tổng quát của đường thẳng."
+excerpt: "Vector chỉ phương, vector pháp tuyến, phương trình tham số và phương trình tổng quát của đường thẳng."
 ---
 
-Ở lớp 8–9 ta viết đường thẳng dạng $y = ax + b$, nhưng dạng đó không viết được cho đường thẳng đứng $x = 2$. Dùng **vectơ chỉ phương** hoặc **vectơ pháp tuyến**, ta biểu diễn được trọn vẹn mọi đường thẳng trong mặt phẳng qua **phương trình tham số** và **phương trình tổng quát**.
+Ở lớp 8–9 ta viết đường thẳng dạng $y = ax + b$, nhưng dạng đó không viết được cho đường thẳng đứng $x = 2$. Dùng **vector chỉ phương** hoặc **vector pháp tuyến**, ta biểu diễn được trọn vẹn mọi đường thẳng trong mặt phẳng qua **phương trình tham số** và **phương trình tổng quát**.
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
-- phân biệt **vectơ chỉ phương (VTCP)** $\vec{u}$ và **vectơ pháp tuyến (VTPT)** $\vec{n}$ của đường thẳng, cùng cách chuyển đổi qua lại $\vec{u} = (a; b) \leftrightarrow \vec{n} = (-b; a)$;
+- phân biệt **vector chỉ phương (VTCP)** $\vec{u}$ và **vector pháp tuyến (VTPT)** $\vec{n}$ của đường thẳng, cùng cách chuyển đổi qua lại $\vec{u} = (a; b) \leftrightarrow \vec{n} = (-b; a)$;
 - viết **phương trình tham số** và **phương trình tổng quát** của đường thẳng khi biết một điểm đi qua và VTCP/VTPT (hoặc qua $2$ điểm).
 
 </div>
@@ -24,14 +24,14 @@ excerpt: "Vectơ chỉ phương, vectơ pháp tuyến, phương trình tham số
 ## Phương trình tham số và phương trình tổng quát
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 1 (VTCP và Phương trình tham số).** Vectơ $\vec{u} = (u_1; u_2) \neq \vec{0}$ có giá song song hoặc trùng với đường thẳng $\Delta$ gọi là **vectơ chỉ phương (VTCP)** của $\Delta$.
+**Định nghĩa 1 (VTCP và Phương trình tham số).** Vector $\vec{u} = (u_1; u_2) \neq \vec{0}$ có giá song song hoặc trùng với đường thẳng $\Delta$ gọi là **vector chỉ phương (VTCP)** của $\Delta$.
 Đường thẳng $\Delta$ đi qua $M_0(x_0; y_0)$ nhận $\vec{u} = (u_1; u_2)$ làm VTCP có **phương trình tham số**:
 
 $$\begin{cases} x = x_0 + u_1 t \\ y = y_0 + u_2 t \end{cases} \quad (t \in \mathbb{R}).$$
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 2 (VTPT và Phương trình tổng quát).** Vectơ $\vec{n} = (a; b) \neq \vec{0}$ có giá **vuông góc** với $\Delta$ gọi là **vectơ pháp tuyến (VTPT)** của $\Delta$.
+**Định nghĩa 2 (VTPT và Phương trình tổng quát).** Vector $\vec{n} = (a; b) \neq \vec{0}$ có giá **vuông góc** với $\Delta$ gọi là **vector pháp tuyến (VTPT)** của $\Delta$.
 Đường thẳng $\Delta$ đi qua $M_0(x_0; y_0)$ nhận $\vec{n} = (a; b)$ làm VTPT có **phương trình tổng quát**:
 
 $$a(x - x_0) + b(y - y_0) = 0 \iff ax + by + c = 0.$$
@@ -47,7 +47,7 @@ $$a(x - x_0) + b(y - y_0) = 0 \iff ax + by + c = 0.$$
 
 ## Bài tập
 
-**Bài tập 1 (Nhận biết).** Cho đường thẳng $\Delta: 2x - 5y + 7 = 0$. Hãy chỉ ra một vectơ pháp tuyến và một vectơ chỉ phương của $\Delta$.
+**Bài tập 1 (Nhận biết).** Cho đường thẳng $\Delta: 2x - 5y + 7 = 0$. Hãy chỉ ra một vector pháp tuyến và một vector chỉ phương của $\Delta$.
 
 <details>
 <summary>Đáp án</summary>
@@ -56,7 +56,7 @@ VTPT: $\vec{n} = (2; -5)$. VTCP: $\vec{u} = (5; 2)$.
 
 </details>
 
-**Bài tập 2 (Thông hiểu).** Viết phương trình tham số của đường thẳng đi qua $M(2; -1)$ và nhận $\vec{u} = (3; 4)$ làm vectơ chỉ phương.
+**Bài tập 2 (Thông hiểu).** Viết phương trình tham số của đường thẳng đi qua $M(2; -1)$ và nhận $\vec{u} = (3; 4)$ làm vector chỉ phương.
 
 <details>
 <summary>Đáp án</summary>

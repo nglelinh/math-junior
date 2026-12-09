@@ -17,7 +17,7 @@ excerpt: "Khoảng cách từ một điểm đến mặt phẳng, khoảng cách
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
 - dựng và tính **khoảng cách từ điểm đến mặt phẳng** $d(M, (P))$ (đặc biệt từ chân đường cao $A$);
-- sử dụng kĩ thuật **dời điểm** dựa vào tỉ lệ song song hoặc cắt nhau;
+- sử dụng kĩ thuật **dời điểm** dựa vào tỷ lệ song song hoặc cắt nhau;
 - tính **khoảng cách giữa hai đường thẳng chéo nhau** bằng đường vuông góc chung hoặc mặt phẳng song song.
 
 </div>

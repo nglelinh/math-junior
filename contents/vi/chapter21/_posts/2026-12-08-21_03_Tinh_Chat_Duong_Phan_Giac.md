@@ -7,17 +7,17 @@ lang: vi
 categories:
 - chapter21
 lesson_type: required
-excerpt: "Định lí đường phân giác trong tam giác: đường phân giác chia cạnh đối diện thành hai đoạn thẳng tỉ lệ với hai cạnh kề."
+excerpt: "Định lí đường phân giác trong tam giác: đường phân giác chia cạnh đối diện thành hai đoạn thẳng tỷ lệ với hai cạnh kề."
 ---
 
-Đường phân giác góc $\widehat{A}$ chia góc $A$ làm hai góc bằng nhau, nhưng nó **không** chia cạnh đối diện $BC$ làm hai đoạn bằng nhau (trừ khi tam giác cân tại $A$). Thay vào đó, nó chia $BC$ theo **đúng tỉ lệ độ dài của hai cạnh bên $AB$ và $AC$**!
+Đường phân giác góc $\widehat{A}$ chia góc $A$ làm hai góc bằng nhau, nhưng nó **không** chia cạnh đối diện $BC$ làm hai đoạn bằng nhau (trừ khi tam giác cân tại $A$). Thay vào đó, nó chia $BC$ theo **đúng tỷ lệ độ dài của hai cạnh bên $AB$ và $AC$**!
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu học tập.** Sau bài học này, học sinh có thể:
 
 - phát biểu và chứng minh **tính chất đường phân giác** của tam giác;
-- lập đúng tỉ lệ thức $\dfrac{DB}{DC} = \dfrac{AB}{AC}$ (lưu ý đúng thứ tự cạnh kề tương ứng!);
+- lập đúng tỷ lệ thức $\dfrac{DB}{DC} = \dfrac{AB}{AC}$ (lưu ý đúng thứ tự cạnh kề tương ứng!);
 - tính độ dài các đoạn thẳng bị chia trên cạnh đối diện hoặc tỉ số diện tích hai tam giác.
 
 </div>
@@ -25,7 +25,7 @@ excerpt: "Định lí đường phân giác trong tam giác: đường phân gi�
 ## Định lí đường phân giác của tam giác
 
 <div class="textbook-theorem" markdown="1">
-**Định lí 1 (Tính chất đường phân giác).** Trong một tam giác, đường phân giác của một góc chia cạnh đối diện thành hai đoạn thẳng **tỉ lệ với hai cạnh kề** hai đoạn ấy:
+**Định lí 1 (Tính chất đường phân giác).** Trong một tam giác, đường phân giác của một góc chia cạnh đối diện thành hai đoạn thẳng **tỷ lệ với hai cạnh kề** hai đoạn ấy:
 
 Trong $\triangle ABC$, nếu $AD$ ($D \in BC$) là đường phân giác của góc $\widehat{A}$ thì:
 

@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Công thức tính chu vi, diện tích hình tròn, độ dài cung tròn n độ, diện tích hình quạt tròn và hình vành khuyên."
 ---
 
-Cả một vòng tròn $360^\circ$ có chu vi $C = 2\pi R$ và diện tích $S = \pi R^2$. Nếu ta chỉ cắt một miếng bánh pizza mở góc $n^\circ$, thì chiều dài phần vỏ cong và diện tích miếng bánh đó cũng chỉ bằng đúng tỉ lệ $\dfrac{n}{360}$ của cả chiếc bánh!
+Cả một vòng tròn $360^\circ$ có chu vi $C = 2\pi R$ và diện tích $S = \pi R^2$. Nếu ta chỉ cắt một miếng bánh pizza mở góc $n^\circ$, thì chiều dài phần vỏ cong và diện tích miếng bánh đó cũng chỉ bằng đúng tỷ lệ $\dfrac{n}{360}$ của cả chiếc bánh!
 
 <div class="textbook-objectives" markdown="1">
 
