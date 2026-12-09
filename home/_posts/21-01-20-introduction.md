@@ -1,27 +1,28 @@
 ---
 layout: post
 title: "Giới thiệu khoá Toán phổ thông 6–12"
-order: 3
+order: 1
 chapter: home
 ---
 
-Khoá **Toán phổ thông 6–12** được biên soạn theo Chương trình Giáo dục Phổ thông 2018 từ lớp 6 đến lớp 12, giúp học sinh tự học, phụ huynh hướng dẫn con và người học ôn tập nền tảng trước khi bước vào các môn toán đại học.
+# Toán Phổ thông 6–12: Hiểu Bản chất trước khi Ghi nhớ Công thức
 
-## Mục tiêu của khoá học
+Từ chiếc cân thăng bằng của phương trình bậc nhất lớp 7, định lý Pythagore và đường tròn lớp 9, đến tọa độ vector lớp 10, đạo hàm lớp 11 và tích phân – xác suất Bayes lớp 12, toàn bộ Toán học phổ thông thực chất là một mạch phát triển liên tục của **tư duy định lượng, suy luận hình học và mô hình hóa dữ liệu**.
 
-- **Hiểu *vì sao* trước khi học *làm thế nào*:** mỗi khái niệm đều mở đầu bằng hình ảnh trực quan (phân số là phần của một thanh, phương trình là cái cân, đạo hàm là độ dốc tiếp tuyến, tích phân là diện tích tích luỹ).
-- **Trải nghiệm trực tiếp qua Minh hoạ tương tác:** tự kéo thanh trượt, di chuyển điểm trên trục số hoặc mặt phẳng toạ độ để thấy quy luật tự hiện ra trước khi ghi công thức.
-- **Ví dụ gắn với đời sống Việt Nam:** tiền điện, giá vé, bản đồ, đo chiều cao bằng bóng nắng, dữ liệu lớp học và xác suất thực nghiệm.
-- **Hệ thống bài tập 3 mức độ:** Nhận biết – Thông hiểu – Vận dụng, kèm lời giải hoặc gợi ý đóng mở ngay bên dưới.
+Khoá **Toán phổ thông 6–12** gồm **58 chương (Chương 00 hướng dẫn và Chương 01–57 xuyên suốt 7 khối lớp)** với **215 bài giảng tiếng Việt**, **69 Minh hoạ tương tác** chạy trực tiếp trên trình duyệt và hệ thống bài tập phân tầng kèm lời giải đóng/mở. Khóa học được biên soạn theo Chương trình Giáo dục Phổ thông 2018, phục vụ học sinh tự học, phụ huynh hướng dẫn con và người học ôn tập nền tảng trước khi bước vào các khóa Toán đại học (*Giải tích*, *Đại số tuyến tính*, *Xác suất thống kê*).
 
-## Ba mạch kiến thức xuyên suốt
+<div class="content-box insight-box textbook-block" markdown="1">
 
-1. **Số và Đại số:** từ số tự nhiên, số nguyên, phân số, tỉ lệ thức đến đa thức, phương trình, hàm số, luỹ thừa – logarit, đạo hàm và tích phân.
-2. **Hình học và Đo lường:** từ các hình phẳng cơ bản, đối xứng, tam giác, định lí Thalès, định lí Pythagore, đường tròn đến hình học không gian và toạ độ $Oxyz$.
-3. **Thống kê và Xác suất:** từ thu thập dữ liệu, biểu đồ cột/quạt, các số đặc trưng mẫu ghép nhóm đến xác suất thực nghiệm, xác suất cổ điển và công thức Bayes.
+**Ba mạch kiến thức xuyên suốt từ Lớp 6 đến Lớp 12:**
 
-## Cách học hiệu quả
+1. **Số học, Đại số & Giải tích:** Từ số tự nhiên, số nguyên, phân số, tỷ lệ thức đến đa thức, phương trình, hàm số bậc hai, lũy thừa – logarit, dãy số, giới hạn, đạo hàm và tích phân.
+2. **Hình học & Đo lường:** Từ hình phẳng trực quan, tính đối xứng, tam giác bằng nhau, định lý Thalès, định lý Pythagore, đường tròn đến hình học không gian và phương pháp tọa độ $Oxyz$.
+3. **Thống kê & Xác suất:** Từ thu thập dữ liệu và biểu đồ lớp 6, mẫu số liệu ghép nhóm lớp 11–12 đến xác suất thực nghiệm, xác suất cổ điển và công thức Bayes.
 
-1. Bắt đầu từ **Chương 00: Hướng dẫn học khoá này** hoặc chọn đúng lớp bạn đang theo học ở thanh bên trái.
-2. Đọc tình huống mở đầu và thử nghịch **Minh hoạ tương tác** trước khi xem phần định nghĩa đóng khung.
-3. Tự giải từng bài tập rồi mới mở phần **Đáp án** để đối chiếu cách trình bày.
+</div>
+
+## Triết lý học tập và cách sử dụng
+
+- **Hiểu *vì sao* trước khi học *làm thế nào*:** Mỗi khái niệm mở đầu từ một tình huống gần gũi trong đời sống Việt Nam (tính tiền điện bậc thang, đo chiều cao cột cờ bằng bóng nắng, bản đồ, xác suất tung đồng xu) trước khi đóng khung định nghĩa và định lý.
+- **Khám phá qua 69 Minh hoạ tương tác:** Tự kéo thanh trượt, di chuyển điểm trên trục số hoặc mặt phẳng tọa độ để tự phát hiện quy luật trước khi đọc công thức.
+- **Lộ trình học nhanh:** Bắt đầu từ [Chương 00: Hướng dẫn học khoá Toán phổ thông 6–12]({{ site.baseurl }}/contents/vi/chapter00/) hoặc chọn thẳng khối lớp của bạn ở thanh bên trái. Tự giải từng bài tập theo 3 mức (*Nhận biết – Thông hiểu – Vận dụng*) trước khi mở phần **Đáp án**.
