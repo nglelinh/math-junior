@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 305" width="330" height="305" role="img" aria-label="Hình vẽ Bài 5b: Đồ thị hàm số P = u^2 - 3u trên đoạn [0, 5]">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0f766e" stroke-width="1.2" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="330" height="305" rx="8"/>
+  <line class="axis" x1="55" y1="225.0" x2="310" y2="225.0" marker-end="url(#arr)"/>
+  <line class="axis" x1="88.0" y1="288" x2="88.0" y2="20" marker-end="url(#arr)"/>
+  <line class="dashed" x1="278.0" y1="225.0" x2="278.0" y2="50.0"/>
+  <line class="dashed" x1="88.0" y1="50.0" x2="278.0" y2="50.0"/>
+  <line class="dashed" x1="88.0" y1="264.4" x2="145.0" y2="264.4"/>
+  <path class="main" d="M 88.0 225.0 L 91.8 230.1 L 95.6 234.8 L 99.4 239.2 L 103.2 243.2 L 107.0 246.9 L 110.8 250.2 L 114.6 253.2 L 118.4 255.8 L 122.2 258.1 L 126.0 260.0 L 129.8 261.6 L 133.6 262.8 L 137.4 263.7 L 141.2 264.2 L 145.0 264.4 L 148.8 264.2 L 152.6 263.7 L 156.4 262.8 L 160.2 261.6 L 164.0 260.0 L 167.8 258.1 L 171.6 255.8 L 175.4 253.2 L 179.2 250.2 L 183.0 246.9 L 186.8 243.2 L 190.6 239.2 L 194.4 234.8 L 198.2 230.1 L 202.0 225.0 L 205.8 219.6 L 209.6 213.8 L 213.4 207.7 L 217.2 201.2 L 221.0 194.4 L 224.8 187.2 L 228.6 179.7 L 232.4 171.8 L 236.2 163.6 L 240.0 155.0 L 243.8 146.1 L 247.6 136.8 L 251.4 127.2 L 255.2 117.2 L 259.0 106.9 L 262.8 96.2 L 266.6 85.2 L 270.4 73.8 L 274.2 62.1 L 278.0 50.0"/>
+  <circle class="pt" cx="88.0" cy="225.0" r="2.8"/>
+  <circle class="pt-red" cx="145.0" cy="264.4" r="3.2"/>
+  <circle class="pt-red" cx="278.0" cy="50.0" r="3.2"/>
+  <text class="lbl" x="298" y="243.0">u</text>
+  <text class="lbl" x="70.0" y="30">P</text>
+  <text class="lbl-sm" x="74.0" y="241.0">0</text>
+  <text class="lbl-sm" x="199.0" y="241.0">3</text>
+  <text class="lbl-sm" x="274.0" y="241.0">5</text>
+  <text class="lbl-sm" x="64.0" y="54.0">10</text>
+  <text class="lbl-sm" x="48.0" y="269.4">−2,25</text>
+</svg>
