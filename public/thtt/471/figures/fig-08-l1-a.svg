@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 10 240 105" width="100%" style="max-width:520px;display:block;margin:auto;font-family:'Times New Roman',serif;">
+<line x1="40.00" y1="35.00" x2="220.00" y2="35.00" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="40.00" y1="85.00" x2="220.00" y2="85.00" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="20.00" y1="35.00" x2="40.00" y2="35.00" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="3,3"/>
+<line x1="20.00" y1="85.00" x2="40.00" y2="85.00" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="3,3"/>
+<line x1="220.00" y1="35.00" x2="240.00" y2="35.00" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="3,3"/>
+<line x1="220.00" y1="85.00" x2="240.00" y2="85.00" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="3,3"/>
+<line x1="60.00" y1="35.00" x2="60.00" y2="85.00" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="105.00" y1="35.00" x2="105.00" y2="85.00" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="150.00" y1="35.00" x2="150.00" y2="85.00" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="195.00" y1="35.00" x2="195.00" y2="85.00" stroke="#0284c7" stroke-width="1.2"/>
+<circle cx="105.00" cy="35.00" r="2.5" fill="#0f172a"/>
+<circle cx="105.00" cy="85.00" r="2.5" fill="#0f172a"/>
+<text x="101.0" y="25.0" font-size="14" font-style="italic" fill="#0f172a">A</text>
+<text x="101.0" y="102.0" font-size="14" font-style="italic" fill="#0f172a">B</text>
+</svg>
