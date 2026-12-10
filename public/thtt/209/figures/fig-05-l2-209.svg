@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 255" width="350" height="255" role="img" aria-label="Sơ đồ mạch điện bài L2/209 gồm nguồn U, điện trở trong r, đèn Đ, ampe kế A, R1, R2 và thanh biến trở MN có con chạy C">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.7; fill: rgba(190, 18, 60, 0.06); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .wire { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .comp { stroke: #0f766e; stroke-width: 1.8; fill: #ffffff; stroke-linejoin: round; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
+    .lbl-sm-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: normal; }
+  </style>
+  <rect class="bg" width="350" height="255" rx="8"/>
+  <line class="wire" x1="65.0" y1="45.0" x2="65.0" y2="220.0"/>
+  <line class="wire" x1="65.0" y1="45.0" x2="115.0" y2="45.0"/>
+  <line class="wire" x1="127.0" y1="45.0" x2="180.0" y2="45.0"/>
+  <line class="wire" x1="220.0" y1="45.0" x2="295.0" y2="45.0"/>
+  <line class="wire" x1="295.0" y1="45.0" x2="295.0" y2="85.0"/>
+  <line class="accent" x1="115.0" y1="33.0" x2="115.0" y2="57.0"/>
+  <line stroke="#be123c" stroke-width="3.2" x1="127" y1="38" x2="127" y2="52"/>
+  <text class="lbl-sm-up" x="121.0" y="27.0" text-anchor="middle">+ U −</text>
+  <rect class="comp" x="180" y="38" width="40" height="14"/>
+  <text class="lbl" x="200.0" y="31.0" text-anchor="middle">r</text>
+  <line class="wire" x1="65.0" y1="95.0" x2="126.0" y2="95.0"/>
+  <line class="wire" x1="154.0" y1="95.0" x2="195.0" y2="95.0"/>
+  <line class="wire" x1="195.0" y1="95.0" x2="195.0" y2="116.0"/>
+  <line class="wire" x1="195.0" y1="144.0" x2="195.0" y2="165.0"/>
+  <circle class="comp" cx="140" cy="95" r="14"/>
+  <line class="main" x1="130.5" y1="85.5" x2="149.5" y2="104.5"/>
+  <line class="main" x1="130.5" y1="104.5" x2="149.5" y2="85.5"/>
+  <text class="lbl-up" x="140.0" y="75.0" text-anchor="middle">Đ</text>
+  <circle class="comp" cx="195" cy="130" r="14"/>
+  <text class="lbl-teal" x="195.0" y="135.0" text-anchor="middle">A</text>
+  <line class="wire" x1="65.0" y1="165.0" x2="115.0" y2="165.0"/>
+  <line class="wire" x1="155.0" y1="165.0" x2="290.0" y2="165.0"/>
+  <rect class="comp" x="115" y="158" width="40" height="14"/>
+  <text class="lbl" x="135.0" y="152.0" text-anchor="middle">R<tspan dy="3" font-size="10">1</tspan></text>
+  <line class="accent" x1="255" y1="165" x2="288" y2="165" marker-end="url(#arr-red)"/>
+  <line class="wire" x1="65.0" y1="220.0" x2="115.0" y2="220.0"/>
+  <line class="wire" x1="155.0" y1="220.0" x2="295.0" y2="220.0"/>
+  <rect class="comp" x="115" y="213" width="40" height="14"/>
+  <text class="lbl" x="135.0" y="207.0" text-anchor="middle">R<tspan dy="3" font-size="10">2</tspan></text>
+  <rect class="comp" x="289" y="85" width="12" height="135"/>
+  <circle class="pt" cx="195.0" cy="95.0" r="3.2"/>
+  <text class="lbl" x="205.0" y="91.0">Q</text>
+  <circle class="pt" cx="195.0" cy="165.0" r="3.2"/>
+  <text class="lbl" x="195.0" y="183.0" text-anchor="middle">I</text>
+  <circle class="pt" cx="295.0" cy="85.0" r="3.2"/>
+  <text class="lbl" x="309.0" y="89.0">M</text>
+  <circle class="pt" cx="295.0" cy="220.0" r="3.2"/>
+  <text class="lbl" x="309.0" y="225.0">N</text>
+  <text class="lbl-red" x="275.0" y="156.0" text-anchor="middle">C</text>
+</svg>
