@@ -148,7 +148,7 @@ Vậy không tồn tại hàm số $f$ thỏa mãn đề bài.
 
 *Lời giải.* Giả sử tồn tại hai hàm $f, g$ thỏa mãn yêu cầu bài toán. Ta sẽ chứng minh tồn tại $2$ số thực $x, y$ sao cho
 
-$$|f(x) - f(y)| \le \frac{1}{2}; \quad |g(x) - g(y)| \le \frac{1}{2}.$$
+$$\lvert f(x) - f(y) \rvert \le \frac{1}{2}; \quad \lvert g(x) - g(y) \rvert \le \frac{1}{2}.$$
 
 Khi đó mâu thuẫn với điều kiện bài toán.
 
@@ -162,28 +162,28 @@ Suy ra $|f(x) - f(y)| + |g(x) - g(y)| \le \dfrac{1}{2} + \dfrac{1}{2} \le 1$ (m�
 
 **Bài toán 8. (USA MO-2000)** *Chứng minh rằng không tồn tại hàm số $f : \mathbb{R} \to \mathbb{R}$ thỏa mãn điều kiện*
 
-$$\frac{f(x) + f(y)}{2} \ge f\left(\frac{x + y}{2}\right) + |x - y|, \; \forall x, y \in \mathbb{R} \quad (1).$$
+$$\frac{f(x) + f(y)}{2} \ge f\left(\frac{x + y}{2}\right) + \lvert x - y \rvert, \; \forall x, y \in \mathbb{R} \quad (1).$$
 
 *Lời giải.* Giả sử tồn tại hàm số $f$ thỏa mãn đề bài. Từ (1) thay $x$ bởi $\dfrac{3x + y}{4}$ và thay $y$ bởi $\dfrac{x + 3y}{4}$, ta có:
 
-$$\frac{f\left(\dfrac{3x + y}{4}\right) + f\left(\dfrac{x + 3y}{4}\right)}{2} \ge f\left(\frac{x + y}{2}\right) + \frac{1}{2}|x - y|, \; \forall x, y \in \mathbb{R}$$
-$$\Rightarrow f\left(\frac{3x + y}{4}\right) + f\left(\frac{x + 3y}{4}\right) \ge 2f\left(\frac{x + y}{2}\right) + |x - y|, \; \forall x, y \in \mathbb{R} \quad (2).$$
+$$\frac{f\left(\dfrac{3x + y}{4}\right) + f\left(\dfrac{x + 3y}{4}\right)}{2} \ge f\left(\frac{x + y}{2}\right) + \frac{1}{2}\lvert x - y \rvert, \; \forall x, y \in \mathbb{R}$$
+$$\Rightarrow f\left(\frac{3x + y}{4}\right) + f\left(\frac{x + 3y}{4}\right) \ge 2f\left(\frac{x + y}{2}\right) + \lvert x - y \rvert, \; \forall x, y \in \mathbb{R} \quad (2).$$
 
 Bây giờ, thay $y$ bởi $\dfrac{x + y}{2}$ vào (1) ta được:
 
-$$\frac{f(x) + f\left(\dfrac{x + y}{2}\right)}{2} \ge f\left(\frac{3x + y}{4}\right) + \frac{1}{2}|x - y|, \; \forall x, y \in \mathbb{R} \quad (3).$$
+$$\frac{f(x) + f\left(\dfrac{x + y}{2}\right)}{2} \ge f\left(\frac{3x + y}{4}\right) + \frac{1}{2}\lvert x - y \rvert, \; \forall x, y \in \mathbb{R} \quad (3).$$
 
 Tương tự, ta cũng có:
 
-$$\frac{f\left(\dfrac{x + y}{2}\right) + f(y)}{2} \ge f\left(\frac{x + 3y}{4}\right) + \frac{1}{2}|x - y|, \; \forall x, y \in \mathbb{R} \quad (4).$$
+$$\frac{f\left(\dfrac{x + y}{2}\right) + f(y)}{2} \ge f\left(\frac{x + 3y}{4}\right) + \frac{1}{2}\lvert x - y \rvert, \; \forall x, y \in \mathbb{R} \quad (4).$$
 
 Từ (2), (3) và (4), ta có:
 
-$$\frac{f(x) + f(y)}{2} \ge f\left(\frac{x + y}{2}\right) + 2|x - y|, \; \forall x, y \in \mathbb{R} \quad (5).$$
+$$\frac{f(x) + f(y)}{2} \ge f\left(\frac{x + y}{2}\right) + 2\lvert x - y \rvert, \; \forall x, y \in \mathbb{R} \quad (5).$$
 
 Từ (5), đánh giá tương tự và sử dụng quy nạp ta có:
 
-$$\frac{f(x) + f(y)}{2} \ge f\left(\frac{x + y}{2}\right) + 2^n |x - y|, \; \forall x, y \in \mathbb{R}, n \in \mathbb{N} \quad (6).$$
+$$\frac{f(x) + f(y)}{2} \ge f\left(\frac{x + y}{2}\right) + 2^n \lvert x - y \rvert, \; \forall x, y \in \mathbb{R}, n \in \mathbb{N} \quad (6).$$
 
 Trong (6) ta thay $x = 1, y = 0$ ta có:
 
