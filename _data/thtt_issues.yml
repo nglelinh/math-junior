@@ -739,6 +739,56 @@ issues:
         pages: "Tr. 16"
         url: "/thtt/150/10-giai-tri-toan-hoc/"
 
+  - issue: 152
+    volume: 23
+    month: "11–12"
+    year: 1986
+    pages: 16
+    title: "Toán học và Tuổi trẻ — Số 152 (11–12/1986)"
+    url: "/thtt/152/"
+    cover: "/public/thtt/152/photos/cover.webp"
+    articles:
+      - slug: "01-ung-dung-cua-tich-ngoai-hai-vecto"
+        section: "Tìm hiểu sâu thêm toán học phổ thông"
+        title: "Ứng dụng của tích ngoài hai véctơ trong hình học phẳng"
+        pages: "Tr. 1–4"
+        url: "/thtt/152/01-ung-dung-cua-tich-ngoai-hai-vecto/"
+      - slug: "02-than-the-va-su-nghiep-lagrange"
+        section: "Kỷ niệm 250 năm ngày sinh"
+        title: "Thân thế và sự nghiệp J. L. Lagrange (1736–1813)"
+        pages: "Tr. 4–5"
+        url: "/thtt/152/02-than-the-va-su-nghiep-lagrange/"
+      - slug: "03-giai-bai-ky-truoc-149"
+        section: "Giải bài kỳ trước"
+        title: "Giải các bài toán số 149 (Bài 1/149 – Bài 12/149)"
+        pages: "Tr. 5–10"
+        url: "/thtt/152/03-giai-bai-ky-truoc-149/"
+      - slug: "04-de-ra-ky-nay-152"
+        section: "Đề ra kỳ này"
+        title: "Đề ra kỳ này (Bài 1/152 – Bài 12/152)"
+        pages: "Tr. 10–11"
+        url: "/thtt/152/04-de-ra-ky-nay-152/"
+      - slug: "05-cac-de-toan-on-tap"
+        section: "Ôn tập"
+        title: "Các đề toán ôn tập"
+        pages: "Tr. 11–12"
+        url: "/thtt/152/05-cac-de-toan-on-tap/"
+      - slug: "06-duong-di-nao-dai-nhat"
+        section: "Toán học và đời sống"
+        title: "Đường đi nào dài nhất?"
+        pages: "Tr. 12–13"
+        url: "/thtt/152/06-duong-di-nao-dai-nhat/"
+      - slug: "07-loi-giai-thi-toan-quoc-te-27"
+        section: "Các kỳ thi toán"
+        title: "Lời giải các bài thi Toán quốc tế lần thứ 27"
+        pages: "Tr. 13–16"
+        url: "/thtt/152/07-loi-giai-thi-toan-quoc-te-27/"
+      - slug: "08-giai-tri-toan-hoc-va-thong-bao"
+        section: "Giải trí toán học & Thông báo"
+        title: "Giải trí toán học & Thông báo cuộc thi giải toán hằng năm"
+        pages: "Tr. 16"
+        url: "/thtt/152/08-giai-tri-toan-hoc-va-thong-bao/"
+
   - issue: 259
     volume: 36
     month: 1
