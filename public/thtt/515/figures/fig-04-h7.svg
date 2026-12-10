@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" width="320" height="270" role="img" aria-label="Hình 7: Chứng minh định lý Napoléon bằng tọa độ">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.05); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.0; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13.5px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="320" height="270" rx="8"/>
+<line class="axis" x1="35" y1="225" x2="295" y2="225" marker-end="url(#arr)"/><line class="axis" x1="65" y1="250" x2="65" y2="25" marker-end="url(#arr)"/><polygon class="main-fill" points="265.0,225.0 65.0,225.0 145.0,55.0"/><line class="accent" x1="105.0" y1="140.0" x2="55.9" y2="116.9"/><line class="accent" x1="205.0" y1="140.0" x2="254.1" y2="105.4"/><line class="dashed" x1="55.9" y1="140.0" x2="105.0" y2="140.0"/><line class="dashed" x1="55.9" y1="140.0" x2="55.9" y2="116.9"/><line class="dashed" x1="254.1" y1="140.0" x2="205.0" y2="140.0"/><line class="dashed" x1="254.1" y1="140.0" x2="254.1" y2="105.4"/><line class="dashed" x1="145.0" y1="55.0" x2="145.0" y2="225.0"/><line class="dashed" x1="145.0" y1="55.0" x2="65.0" y2="55.0"/><polyline class="ra" points="108.0,133.7 101.6,130.7 98.7,137.0"/><polyline class="ra" points="209.0,145.7 214.8,141.7 210.7,136.0"/><circle class="pt" cx="265.0" cy="225.0" r="2.7"/><circle class="pt" cx="65.0" cy="225.0" r="2.7"/><circle class="pt" cx="145.0" cy="55.0" r="2.7"/><circle class="pt" cx="105.0" cy="140.0" r="2.7"/><circle class="pt" cx="205.0" cy="140.0" r="2.7"/><circle class="pt" cx="55.9" cy="116.9" r="2.7"/><circle class="pt" cx="254.1" cy="105.4" r="2.7"/><text class="lbl" x="290.0" y="240.0">x</text><text class="lbl" x="50.0" y="30.0">y</text><text class="lbl" x="27.0" y="241.0">B ≡ O</text><text class="lbl" x="269.0" y="241.0">A</text><text class="lbl" x="149.0" y="49.0">C</text><text class="lbl" x="111.0" y="146.0">T</text><text class="lbl" x="191.0" y="146.0">J</text><text class="lbl-red" x="41.9" y="108.9">O₁</text><text class="lbl-red" x="258.1" y="99.4">O₂</text><text class="lbl-sm" x="105.0" y="50.0">x₀</text><text class="lbl-sm" x="150.0" y="160.0">y₀</text><text class="lbl-sm" x="165.0" y="240.0">c</text></svg>

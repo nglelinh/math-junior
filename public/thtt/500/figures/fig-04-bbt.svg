@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 125" width="300" height="125">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.7; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="300" height="125" fill="#ffffff"/>
+<rect x="10" y="10" width="280" height="105" class="line"/>
+<line x1="10.0" y1="40.0" x2="290.0" y2="40.0" class="thin" />
+<line x1="10.0" y1="68.0" x2="290.0" y2="68.0" class="thin" />
+<line x1="55.0" y1="10.0" x2="55.0" y2="115.0" class="thin" />
+<text x="32.0" y="30.0" class="lbl" text-anchor="middle">t</text>
+<text x="32.0" y="58.0" class="lbl" text-anchor="middle">f'(t)</text>
+<text x="32.0" y="95.0" class="lbl" text-anchor="middle">f(t)</text>
+<text x="72.0" y="30.0" class="num" text-anchor="middle">0</text>
+<text x="172.0" y="22.0" class="num" text-anchor="middle">1</text>
+<line x1="165.0" y1="25.0" x2="179.0" y2="25.0" class="thin" />
+<text x="172.0" y="36.0" class="num" text-anchor="middle">4</text>
+<text x="272.0" y="30.0" class="num" text-anchor="middle">1</text>
+<text x="118.0" y="58.0" class="num" text-anchor="middle">−</text>
+<text x="172.0" y="58.0" class="num" text-anchor="middle">0</text>
+<text x="225.0" y="58.0" class="num" text-anchor="middle">+</text>
+<text x="172.0" y="103.0" class="lbl" text-anchor="middle">f(1/4)</text>
+<line x1="82.0" y1="78.0" x2="146.0" y2="98.0" class="thin" marker-end="url(#arr)"/>
+<line x1="198.0" y1="98.0" x2="262.0" y2="78.0" class="thin" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 190" width="290" height="190">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="290" height="190" fill="#ffffff"/>
+<line x1="145.0" y1="25.0" x2="45.0" y2="130.0" class="line"/>
+<line x1="145.0" y1="25.0" x2="135.0" y2="165.0" class="line"/>
+<line x1="145.0" y1="25.0" x2="245.0" y2="130.0" class="line"/>
+<line x1="45.0" y1="130.0" x2="135.0" y2="165.0" class="line"/>
+<line x1="135.0" y1="165.0" x2="245.0" y2="130.0" class="line"/>
+<line x1="45.0" y1="130.0" x2="245.0" y2="130.0" class="dash"/>
+<line x1="145.0" y1="25.0" x2="190.0" y2="147.5" class="dash"/>
+<line x1="145.0" y1="25.0" x2="145.0" y2="130.0" class="dash"/>
+<line x1="145.0" y1="25.0" x2="90.0" y2="147.5" class="dash"/>
+<line x1="190.0" y1="147.5" x2="145.0" y2="130.0" class="dash"/>
+<line x1="145.0" y1="130.0" x2="90.0" y2="147.5" class="dash"/>
+<line x1="90.0" y1="147.5" x2="190.0" y2="147.5" class="dash"/>
+<text x="145.0" y="17.0" class="lbl" text-anchor="middle">S</text>
+<text x="35.0" y="134.0" class="lbl" text-anchor="middle">A</text>
+<text x="131.0" y="180.0" class="lbl" text-anchor="middle">B</text>
+<text x="255.0" y="134.0" class="lbl" text-anchor="middle">C</text>
+<text x="198.0" y="159.5" class="lbl" text-anchor="middle">M</text>
+<text x="147.0" y="124.0" class="lbl" text-anchor="middle">N</text>
+<text x="82.0" y="159.5" class="lbl" text-anchor="middle">P</text>
+<circle cx="145.0" cy="25.0" r="2.3" class="pt"/>
+<circle cx="45.0" cy="130.0" r="2.3" class="pt"/>
+<circle cx="135.0" cy="165.0" r="2.3" class="pt"/>
+<circle cx="245.0" cy="130.0" r="2.3" class="pt"/>
+<circle cx="190.0" cy="147.5" r="2.3" class="pt"/>
+<circle cx="145.0" cy="130.0" r="2.3" class="pt"/>
+<circle cx="90.0" cy="147.5" r="2.3" class="pt"/>
+</svg>
