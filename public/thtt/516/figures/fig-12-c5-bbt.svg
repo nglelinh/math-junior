@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 135" width="260" height="135">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .pt { fill: #1e293b; }
+  .shade { fill: #94a3b8; fill-opacity: 0.45; stroke: none; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="260" height="135" fill="#ffffff"/>
+<rect x="10" y="10" width="240" height="115" class="line"/>
+<rect x="65" y="38" width="85" height="87" class="shade"/>
+<line x1="10.00" y1="38.00" x2="250.00" y2="38.00" class="line" />
+<line x1="10.00" y1="66.00" x2="250.00" y2="66.00" class="line" />
+<line x1="65.00" y1="10.00" x2="65.00" y2="125.00" class="line" />
+<line x1="150.00" y1="10.00" x2="150.00" y2="125.00" class="thin" />
+<text x="37.50" y="28.00" class="lbl" text-anchor="middle">x</text>
+<text x="82.00" y="28.00" class="num" text-anchor="middle">-∞</text>
+<text x="150.00" y="28.00" class="num" text-anchor="middle">0</text>
+<text x="230.00" y="28.00" class="num" text-anchor="middle">+∞</text>
+<text x="37.50" y="56.00" class="lbl" text-anchor="middle">f'(x)</text>
+<text x="195.00" y="56.00" class="num" text-anchor="middle">+</text>
+<text x="37.50" y="98.00" class="lbl" text-anchor="middle">f(x)</text>
+<text x="158.00" y="114.00" class="num" text-anchor="middle">2</text>
+<text x="230.00" y="82.00" class="num" text-anchor="middle">+∞</text>
+<line x1="166.00" y1="110.00" x2="216.00" y2="82.00" class="red" marker-end="url(#arr)"/>
+</svg>

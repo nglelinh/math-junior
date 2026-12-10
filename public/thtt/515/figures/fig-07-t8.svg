@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240" role="img" aria-label="Hình Bài T8/511">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.05); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.0; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13.5px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="360" height="240" rx="8"/>
+<polygon class="main-fill" points="120.0,210.0 45.0,210.0 120.0,55.0"/><line class="aux" x1="120.0" y1="210.0" x2="59.2" y2="180.6"/><line class="aux" x1="120.0" y1="55.0" x2="90.1" y2="210.0"/><line class="blue" x1="90.1" y1="210.0" x2="120.0" y2="148.2"/><line class="aux" x1="45.0" y1="210.0" x2="440.3" y2="210.0"/><line class="accent" x1="207.1" y1="165.0" x2="440.3" y2="210.0"/><line class="aux" x1="120.0" y1="55.0" x2="440.3" y2="210.0"/><line class="dashed" x1="45.0" y1="210.0" x2="120.0" y2="189.2"/><line class="dashed" x1="120.0" y1="55.0" x2="242.7" y2="210.0"/><line class="blue" x1="120.0" y1="210.0" x2="102.7" y2="144.9"/><circle class="pt" cx="120.0" cy="210.0" r="2.7"/><circle class="pt" cx="45.0" cy="210.0" r="2.7"/><circle class="pt" cx="120.0" cy="55.0" r="2.7"/><circle class="pt" cx="59.2" cy="180.6" r="2.7"/><circle class="pt" cx="92.7" cy="196.8" r="2.7"/><circle class="pt" cx="90.1" cy="210.0" r="2.7"/><circle class="pt" cx="120.0" cy="148.2" r="2.7"/><circle class="pt" cx="102.7" cy="144.9" r="2.7"/><circle class="pt" cx="207.1" cy="165.0" r="2.7"/><circle class="pt" cx="93.4" cy="110.0" r="2.7"/><circle class="pt" cx="440.3" cy="210.0" r="2.7"/><circle class="pt" cx="120.0" cy="189.2" r="2.7"/><circle class="pt" cx="242.7" cy="210.0" r="2.7"/><text class="lbl-teal" x="116.0" y="225.0">A</text><text class="lbl-teal" x="31.0" y="225.0">B</text><text class="lbl-teal" x="116.0" y="47.0">C</text><text class="lbl" x="45.2" y="176.6">H</text><text class="lbl" x="80.7" y="204.8">I</text><text class="lbl" x="86.1" y="225.0">E</text><text class="lbl-blue" x="126.0" y="152.2">F</text><text class="lbl-red" x="88.7" y="142.9">N</text><text class="lbl-red" x="213.1" y="161.0">M</text><text class="lbl" x="79.4" y="108.0">D</text><text class="lbl" x="444.3" y="225.0">T</text><text class="lbl" x="125.0" y="195.2">L</text><text class="lbl" x="238.7" y="225.0">K</text></svg>

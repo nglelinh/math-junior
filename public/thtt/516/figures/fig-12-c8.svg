@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 135" width="265" height="135">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .pt { fill: #1e293b; }
+  .shade { fill: #94a3b8; fill-opacity: 0.45; stroke: none; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="265" height="135" fill="#ffffff"/>
+<line x1="25.00" y1="105.00" x2="240.00" y2="105.00" class="axis" marker-end="url(#arr)"/>
+<line x1="130.00" y1="105.00" x2="176.00" y2="25.33" class="axis" marker-end="url(#arr)"/>
+<line x1="161.00" y1="51.31" x2="55.00" y2="105.00" class="accent" />
+<line x1="161.00" y1="51.31" x2="205.00" y2="105.00" class="accent" />
+<path d="M 139.00 89.41 A 18 18 0 0 1 148.00 105.00" class="thin"/>
+<circle cx="130.00" cy="105.00" r="2.3" class="pt"/>
+<circle cx="205.00" cy="105.00" r="2.3" class="pt"/>
+<circle cx="55.00" cy="105.00" r="2.3" class="pt"/>
+<circle cx="161.00" cy="51.31" r="2.3" class="pt"/>
+<text x="130.00" y="120.00" class="lbl" text-anchor="middle">O</text>
+<text x="205.00" y="120.00" class="lbl" text-anchor="middle">A</text>
+<text x="55.00" y="120.00" class="lbl" text-anchor="middle">B</text>
+<text x="242.00" y="109.00" class="lbl" text-anchor="middle">x</text>
+<text x="184.00" y="23.33" class="lbl" text-anchor="middle">t</text>
+<text x="152.00" y="46.31" class="lbl" text-anchor="middle">M</text>
+<text x="92.50" y="119.00" class="num" text-anchor="middle">1</text>
+<text x="167.50" y="119.00" class="num" text-anchor="middle">1</text>
+<text x="138.05" y="73.47" class="lbl" text-anchor="middle">x</text>
+<text x="156.00" y="98.00" class="num" text-anchor="middle">60°</text>
+</svg>

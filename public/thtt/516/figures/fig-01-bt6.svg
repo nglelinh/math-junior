@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 180" width="275" height="180">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .pt { fill: #1e293b; }
+  .shade { fill: #94a3b8; fill-opacity: 0.45; stroke: none; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="275" height="180" fill="#ffffff"/>
+<line x1="235.00" y1="155.00" x2="45.00" y2="155.00" class="line" />
+<line x1="140.00" y1="35.87" x2="235.00" y2="155.00" class="line" />
+<line x1="140.00" y1="35.87" x2="45.00" y2="155.00" class="line" />
+<line x1="182.28" y1="88.89" x2="97.72" y2="88.89" class="accent" />
+<line x1="235.00" y1="155.00" x2="97.72" y2="88.89" class="accent" />
+<circle cx="182.28" cy="88.89" r="2.3" class="pt"/>
+<circle cx="235.00" cy="155.00" r="2.3" class="pt"/>
+<circle cx="45.00" cy="155.00" r="2.3" class="pt"/>
+<circle cx="97.72" cy="88.89" r="2.3" class="pt"/>
+<circle cx="140.00" cy="35.87" r="2.3" class="pt"/>
+<text x="192.28" y="86.89" class="lbl" text-anchor="middle">A</text>
+<text x="245.00" y="159.00" class="lbl" text-anchor="middle">B</text>
+<text x="35.00" y="159.00" class="lbl" text-anchor="middle">C</text>
+<text x="86.72" y="86.89" class="lbl" text-anchor="middle">M</text>
+<text x="140.00" y="27.87" class="lbl" text-anchor="middle">N</text>
+</svg>
