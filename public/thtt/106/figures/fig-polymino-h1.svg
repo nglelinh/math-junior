@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 484" width="320" height="484" role="img" aria-label="Hình 1: Một số dạng pôlyminô và tên gọi">
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#be123c" stroke-width="1.4" opacity="0.55"/>
+    </pattern>
+    <pattern id="hatch-teal" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0f766e" stroke-width="1.3" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .cell { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 0.8; }
+    .cell-tint { fill: rgba(15, 118, 110, 0.06); stroke: #cbd5e1; stroke-width: 0.8; }
+    .grid-thin { stroke: #94a3b8; stroke-width: 0.9; fill: none; }
+    .grid-med { stroke: #475569; stroke-width: 1.4; fill: none; }
+    .piece-edge { stroke: #0f766e; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .piece-edge-red { stroke: #be123c; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .outer { stroke: #0f172a; stroke-width: 2.2; fill: none; }
+    .hatch-box { fill: url(#hatch); stroke: #be123c; stroke-width: 1.8; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #334155; font-style: italic; }
+  </style>
+  <rect width="320" height="484" class="bg"/>
+  <rect x="12" y="10" width="296" height="464" rx="4" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <rect x="30" y="22" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="148" y="38.0" class="lbl">Đơn minô</text>
+  <rect x="30" y="60" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="52" y="60" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="148" y="76.0" class="lbl">Đôminô</text>
+  <rect x="30" y="98" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="52" y="98" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="74" y="98" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="148" y="114.0" class="lbl">3-minô thẳng</text>
+  <rect x="30" y="136" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="30" y="158" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="52" y="158" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="148" y="163.0" class="lbl">3-minô vuông góc</text>
+  <rect x="30" y="196" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="52" y="196" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="74" y="196" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="96" y="196" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="148" y="212.0" class="lbl">4-minô thẳng</text>
+  <rect x="30" y="234" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="52" y="234" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="30" y="256" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="52" y="256" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="148" y="261.0" class="lbl">4-minô vuông</text>
+  <rect x="30" y="294" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="52" y="294" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="74" y="294" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="52" y="316" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="148" y="321.0" class="lbl">4-minô T</text>
+  <rect x="52" y="354" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="74" y="354" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="30" y="376" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="52" y="376" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="148" y="381.0" class="lbl">4-minô xiên</text>
+  <rect x="30" y="414" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="30" y="436" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="52" y="436" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="74" y="436" width="22" height="22" fill="rgba(15,118,110,0.12)" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="148" y="441.0" class="lbl">4-minô L</text>
+</svg>

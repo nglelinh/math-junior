@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 290" width="340" height="290" role="img" aria-label="Hình 5: Tam giác cân ABC, đường cao CD, DE ⊥ BC, M là trung điểm DE và AE ⊥ CM">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.9; fill: rgba(15, 118, 110, 0.05); }
+    .accent { stroke: #be123c; stroke-width: 1.9; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: normal; }
+  </style>
+  <rect class="bg" width="340" height="290" rx="6"/>
+  <!-- Triangle ABC -->
+  <polygon class="main-fill" points="60.0,245.0 280.0,245.0 170.0,38.0"/>
+
+  <!-- Altitude CD and DE perp BC -->
+  <line class="aux" x1="170.0" y1="38.0" x2="170.0" y2="245.0"/>
+  <line class="aux" x1="170.0" y1="245.0" x2="255.8" y2="199.4"/>
+
+  <!-- Perpendicular segments AE and CM -->
+  <line class="accent" x1="60.0" y1="245.0" x2="255.8" y2="199.4"/>
+  <line class="blue" x1="170.0" y1="38.0" x2="212.9" y2="222.2"/>
+
+  <!-- Right angle marks at D and E -->
+  <polyline class="aux" points="170.0,235.0 180.0,235.0 180.0,245.0"/>
+  <polyline class="aux" points="251.6,191.5 243.6,195.7 247.8,203.6"/>
+
+  <!-- Points -->
+  <circle class="pt" cx="60.0" cy="245.0" r="3"/>
+  <circle class="pt" cx="280.0" cy="245.0" r="3"/>
+  <circle class="pt" cx="170.0" cy="38.0" r="3"/>
+  <circle class="pt" cx="170.0" cy="245.0" r="3"/>
+  <circle class="pt" cx="255.8" cy="199.4" r="3"/>
+  <circle class="pt-red" cx="212.9" cy="222.2" r="3.2"/>
+
+  <!-- Labels -->
+  <text class="lbl" x="42.0" y="251.0">A</text>
+  <text class="lbl" x="288.0" y="251.0">B</text>
+  <text class="lbl" x="165.0" y="28.0">C</text>
+  <text class="lbl" x="164.0" y="264.0">D</text>
+  <text class="lbl" x="264.8" y="202.4">E</text>
+  <text class="lbl-red" x="216.9" y="240.2">M</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 235" width="360" height="235" role="img" aria-label="Hình minh họa Bài 1/101: Tam giác vuông ABC tại A, đường cao AH = z, HB = x, HC = y">
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.9; fill: rgba(15, 118, 110, 0.05); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; }
+    .r-ang { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.2; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="360" height="235" rx="8"/>
+  <polygon class="main-fill" points="115.0,76.0 40.0,200.0 320.0,200.0"/>
+  <line class="accent" x1="115.0" y1="76.0" x2="115.0" y2="200.0"/>
+  <path class="r-ang" d="M 109.8 84.6 L 118.4 89.7 L 123.6 81.2"/>
+  <path class="r-ang" d="M 115.0 191.0 L 124.0 191.0 L 124.0 200.0"/>
+  <circle class="pt" cx="115.0" cy="76.0" r="3"/>
+  <circle class="pt" cx="40.0" cy="200.0" r="3"/>
+  <circle class="pt" cx="320.0" cy="200.0" r="3"/>
+  <circle class="pt-red" cx="115.0" cy="200.0" r="3"/>
+  <text class="lbl" x="110.0" y="65.0">A</text>
+  <text class="lbl" x="22.0" y="206.0">B</text>
+  <text class="lbl" x="328.0" y="206.0">C</text>
+  <text class="lbl" x="109.0" y="220.0">H</text>
+  <text class="lbl-red" x="123.0" y="142.0">z</text>
+  <text class="lbl-teal" x="73.5" y="218.0">x</text>
+  <text class="lbl-teal" x="213.5" y="218.0">y</text>
+</svg>
