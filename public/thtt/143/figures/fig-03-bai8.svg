@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 368" width="385" height="368" role="img" aria-label="Bài 8/140: Hình chóp đều SA1...A84 trên mặt phẳng P và mặt cầu tâm Oi tiếp xúc mặt bên SAiAi+1">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94a3b8" stroke-width="1.3"/>
+    </pattern>
+    <pattern id="hatch-teal" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#0f766e" stroke-opacity="0.35" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.7; fill: rgba(15, 118, 110, 0.08); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.6; fill: rgba(190, 18, 60, 0.07); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; }
+    .dashed-red { stroke: #be123c; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-blue { fill: #1d4ed8; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="385" height="368" rx="8"/>
+  <!-- Plane (P) -->
+  <polygon class="main-fill" points="95,215 350,215 290,340 35,340"/>
+  <text class="lbl-teal" x="55" y="328">P</text>
+  <!-- Base segments on (P) -->
+  <line class="dashed" x1="150" y1="248" x2="225" y2="270"/>
+  <line class="aux" x1="150" y1="248" x2="235" y2="332"/>
+  <line class="main" x1="235" y1="332" x2="310" y2="262"/>
+  <!-- K on A_i A_{i+1} -->
+  <!-- A_i = (235, 332), A_{i+1} = (310, 262), K at t=0.45 => (268.75, 300.5) -->
+  <line class="blue" x1="150" y1="248" x2="268.8" y2="300.5"/>
+  <!-- Apex S=(225, 42), O=(225, 270) -->
+  <line class="dashed" x1="225" y1="42" x2="225" y2="270"/>
+  <line class="accent" x1="225" y1="42" x2="235" y2="332"/>
+  <line class="accent" x1="225" y1="42" x2="310" y2="262"/>
+  <line class="dashed-red" x1="225" y1="42" x2="150" y2="248"/>
+  <!-- Slant height SK -->
+  <line class="accent" x1="225" y1="42" x2="268.8" y2="300.5"/>
+  <!-- Ray A1x perpendicular to (P): A1=(150, 248) going up to (150, 62), Oi=(150, 108) -->
+  <line class="blue" x1="150" y1="248" x2="150" y2="55" marker-end="url(#arr-blue)"/>
+  <!-- OiK and OiHi -->
+  <!-- S=(225,42), K=(268.8,300.5), vector SK=(43.8,258.5). Pick Hi at t=0.32 => (239, 124.7) -->
+  <line class="dashed" x1="150" y1="108" x2="268.8" y2="300.5"/>
+  <line class="blue" x1="150" y1="108" x2="239" y2="124.7"/>
+  <!-- Right angle marks -->
+  <polyline class="ra" points="150,236 161,241 161,253"/>
+  <polyline class="ra" points="227,122.5 229,111.5 239,113.5"/>
+  <!-- Points -->
+  <circle class="pt-red" cx="225" cy="42" r="3.2"/>
+  <circle class="pt" cx="225" cy="270" r="3.0"/>
+  <circle class="pt-teal" cx="150" cy="248" r="3.2"/>
+  <circle class="pt-teal" cx="235" cy="332" r="3.2"/>
+  <circle class="pt-teal" cx="310" cy="262" r="3.2"/>
+  <circle class="pt-blue" cx="268.8" cy="300.5" r="3.2"/>
+  <circle class="pt-blue" cx="150" cy="108" r="3.2"/>
+  <circle class="pt-blue" cx="239" cy="124.7" r="3.2"/>
+  <!-- Labels -->
+  <text class="lbl-red" x="225" y="32" text-anchor="middle">S</text>
+  <text class="lbl-blue" x="150" y="46" text-anchor="middle">x</text>
+  <text class="lbl-blue" x="135" y="112" text-anchor="end">O<tspan dy="4" font-size="11">i</tspan></text>
+  <text class="lbl-blue" x="249" y="122">H<tspan dy="4" font-size="11">i</tspan></text>
+  <text class="lbl" x="214" y="274" text-anchor="end">O</text>
+  <text class="lbl-teal" x="135" y="253" text-anchor="end">A<tspan dy="4" font-size="11">1</tspan></text>
+  <text class="lbl-teal" x="235" y="352" text-anchor="middle">A<tspan dy="4" font-size="11">i</tspan></text>
+  <text class="lbl-teal" x="319" y="266">A<tspan dy="4" font-size="11">i+1</tspan></text>
+  <text class="lbl-blue" x="280" y="309">K</text>
+
+</svg>

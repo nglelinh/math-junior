@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 320" width="350" height="320" role="img" aria-label="Hình hộp ABCD.A'B'C'D' và lục giác phẳng MNPQRS có tâm đối xứng O">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.7; fill: rgba(190, 18, 60, 0.07); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue-fill { stroke: #1d4ed8; stroke-width: 1.7; fill: rgba(29, 78, 216, 0.06); stroke-linejoin: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; }
+    .dashed-red { stroke: #be123c; stroke-width: 1.4; stroke-dasharray: 5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13.5px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="350" height="320" rx="8"/>
+
+  <!-- Hidden edges of parallelepiped -->
+  <line class="dashed" x1="115.0" y1="50.0" x2="147.0" y2="200.0"/>
+  <line class="dashed" x1="92.0" y1="270.0" x2="147.0" y2="200.0"/>
+  <line class="dashed" x1="147.0" y1="200.0" x2="287.0" y2="200.0"/>
+  <!-- Diagonal AC' and hexagon diagonals through O -->
+  <line class="dashed" x1="60.0" y1="120.0" x2="287.0" y2="200.0"/>
+  <line class="dashed" x1="185.0" y1="50.0" x2="162.0" y2="270.0"/>
+  <line class="dashed" x1="227.5" y1="85.0" x2="119.5" y2="235.0"/>
+  <line class="dashed" x1="216.0" y1="195.0" x2="131.0" y2="125.0"/>
+  <!-- Visible edges of parallelepiped -->
+  <polygon class="aux" points="60.0,120.0 115.0,50.0 255.0,50.0 200.0,120.0"/>
+  <line class="aux" x1="60.0" y1="120.0" x2="92.0" y2="270.0"/>
+  <line class="aux" x1="200.0" y1="120.0" x2="232.0" y2="270.0"/>
+  <line class="aux" x1="255.0" y1="50.0" x2="287.0" y2="200.0"/>
+  <line class="aux" x1="92.0" y1="270.0" x2="232.0" y2="270.0"/>
+  <line class="aux" x1="232.0" y1="270.0" x2="287.0" y2="200.0"/>
+  <!-- Plane hexagon MNPQRS -->
+  <polygon class="accent-fill" points="185.0,50.0 227.5,85.0 216.0,195.0 162.0,270.0 119.5,235.0 131.0,125.0"/>
+  <!-- Points -->
+  <circle class="pt" cx="60.0" cy="120.0" r="2.6"/>
+  <circle class="pt" cx="115.0" cy="50.0" r="2.6"/>
+  <circle class="pt" cx="255.0" cy="50.0" r="2.6"/>
+  <circle class="pt" cx="200.0" cy="120.0" r="2.6"/>
+  <circle class="pt" cx="92.0" cy="270.0" r="2.6"/>
+  <circle class="pt" cx="147.0" cy="200.0" r="2.6"/>
+  <circle class="pt" cx="287.0" cy="200.0" r="2.6"/>
+  <circle class="pt" cx="232.0" cy="270.0" r="2.6"/>
+  <circle class="pt-red" cx="185.0" cy="50.0" r="3"/>
+  <circle class="pt-red" cx="227.5" cy="85.0" r="3"/>
+  <circle class="pt-red" cx="216.0" cy="195.0" r="3"/>
+  <circle class="pt-red" cx="162.0" cy="270.0" r="3"/>
+  <circle class="pt-red" cx="119.5" cy="235.0" r="3"/>
+  <circle class="pt-red" cx="131.0" cy="125.0" r="3"/>
+  <circle class="pt-teal" cx="173.5" cy="160.0" r="3.2"/>
+  <!-- Labels -->
+  <text class="lbl" x="42.0" y="124.0">A</text>
+  <text class="lbl" x="101.0" y="42.0">B</text>
+  <text class="lbl" x="263.0" y="46.0">C</text>
+  <text class="lbl" x="182.0" y="136.0">D</text>
+  <text class="lbl" x="72.0" y="284.0">A′</text>
+  <text class="lbl" x="155.0" y="194.0">B′</text>
+  <text class="lbl" x="295.0" y="206.0">C′</text>
+  <text class="lbl" x="238.0" y="286.0">D′</text>
+  <text class="lbl-red" x="179.0" y="41.0">M</text>
+  <text class="lbl-red" x="237.5" y="89.0">N</text>
+  <text class="lbl-red" x="225.0" y="199.0">P</text>
+  <text class="lbl-red" x="156.0" y="288.0">Q</text>
+  <text class="lbl-red" x="101.5" y="241.0">R</text>
+  <text class="lbl-red" x="113.0" y="127.0">S</text>
+  <text class="lbl-teal" x="180.5" y="154.0">O</text>
+
+</svg>
