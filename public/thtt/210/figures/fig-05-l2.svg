@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 445 375" width="445" height="375" role="img" aria-label="Hình bài L2/210: Bốn mạch điện trở h.1 (hình vuông), h.2 (tứ diện), h.3 (chóp tứ giác), h.4 (hình lập phương)">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.7; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; stroke-linecap: round; }
+    .dashed-teal { stroke: #0f766e; stroke-width: 1.3; stroke-dasharray: 4.5,3.5; fill: none; stroke-linecap: round; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-open { fill: #ffffff; stroke: #be123c; stroke-width: 1.6; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="445" height="375" rx="8"/>
+  <!-- h.1: Square ABCD -->
+  <rect class="main" x="55" y="40" width="110" height="100"/>
+  <circle class="pt-teal" cx="55" cy="140" r="3"/><circle class="pt-teal" cx="165" cy="140" r="3"/>
+  <circle class="pt-teal" cx="165" cy="40" r="3"/><circle class="pt-teal" cx="55" cy="40" r="3"/>
+  <text class="lbl" x="40" y="152">A</text><text class="lbl" x="169" y="152">B</text>
+  <text class="lbl" x="169" y="34">C</text><text class="lbl" x="40" y="34">D</text>
+  <text class="lbl-up" x="100" y="170">h.1</text>
+
+  <!-- h.2: Tetrahedron SABC -->
+  <line class="dashed-teal" x1="275" y1="140" x2="325" y2="112"/>
+  <line class="dashed-teal" x1="385" y1="140" x2="325" y2="112"/>
+  <line class="dashed-teal" x1="305" y1="40" x2="325" y2="112"/>
+  <polygon class="main" points="305,40 275,140 385,140"/>
+  <circle class="pt-teal" cx="305" cy="40" r="3"/><circle class="pt-teal" cx="275" cy="140" r="3"/>
+  <circle class="pt-teal" cx="385" cy="140" r="3"/><circle class="pt-teal" cx="325" cy="112" r="2.6"/>
+  <text class="lbl" x="300" y="31">S</text><text class="lbl" x="260" y="152">A</text>
+  <text class="lbl" x="390" y="152">B</text><text class="lbl" x="328" y="128">C</text>
+  <text class="lbl-up" x="320" y="170">h.2</text>
+
+  <!-- h.3: Square pyramid SABCD -->
+  <line class="dashed-teal" x1="88" y1="275" x2="185" y2="275"/>
+  <line class="dashed-teal" x1="50" y1="322" x2="88" y2="275"/>
+  <line class="dashed-teal" x1="125" y1="215" x2="88" y2="275"/>
+  <polyline class="main" points="50,322 147,322 185,275"/>
+  <line class="main" x1="125" y1="215" x2="50" y2="322"/>
+  <line class="main" x1="125" y1="215" x2="147" y2="322"/>
+  <line class="main" x1="125" y1="215" x2="185" y2="275"/>
+  <circle class="pt-teal" cx="125" cy="215" r="3"/><circle class="pt-teal" cx="50" cy="322" r="3"/>
+  <circle class="pt-teal" cx="147" cy="322" r="3"/><circle class="pt-teal" cx="185" cy="275" r="3"/>
+  <circle class="pt-teal" cx="88" cy="275" r="2.6"/>
+  <text class="lbl" x="120" y="206">S</text><text class="lbl" x="36" y="334">A</text>
+  <text class="lbl" x="150" y="336">B</text><text class="lbl" x="190" y="279">C</text>
+  <text class="lbl" x="72" y="277">D</text>
+  <text class="lbl-up" x="108" y="355">h.3</text>
+
+  <!-- h.4: Cube ABCD.EFGH -->
+  <line class="dashed-teal" x1="308" y1="292" x2="393" y2="292"/>
+  <line class="dashed-teal" x1="275" y1="325" x2="308" y2="292"/>
+  <line class="dashed-teal" x1="308" y1="292" x2="308" y2="207"/>
+  <rect class="main" x="275" y="240" width="85" height="85"/>
+  <polyline class="main" points="275,240 308,207 393,207 360,240"/>
+  <polyline class="main" points="393,207 393,292 360,325"/>
+  <circle class="pt-teal" cx="275" cy="325" r="2.8"/><circle class="pt-teal" cx="360" cy="325" r="2.8"/>
+  <circle class="pt-teal" cx="393" cy="292" r="2.8"/><circle class="pt-teal" cx="308" cy="292" r="2.5"/>
+  <circle class="pt-teal" cx="275" cy="240" r="2.8"/><circle class="pt-teal" cx="360" cy="240" r="2.8"/>
+  <circle class="pt-teal" cx="393" cy="207" r="2.8"/><circle class="pt-teal" cx="308" cy="207" r="2.8"/>
+  <text class="lbl" x="261" y="337">A</text><text class="lbl" x="362" y="337">B</text>
+  <text class="lbl" x="398" y="297">C</text><text class="lbl" x="294" y="288">D</text>
+  <text class="lbl" x="260" y="242">E</text><text class="lbl" x="364" y="245">F</text>
+  <text class="lbl" x="397" y="207">G</text><text class="lbl" x="302" y="199">H</text>
+  <text class="lbl-up" x="325" y="355">h.4</text>
+</svg>

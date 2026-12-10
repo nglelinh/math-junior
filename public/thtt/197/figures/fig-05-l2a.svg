@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 255" width="310" height="255" role="img" aria-label="Hình Bài L2/192 câu a: Ống thủy tinh úp xuống chậu thủy ngân, mực ngoài cao hơn B một đoạn Δl1">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .tick { stroke: #be123c; stroke-width: 1.3; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13.5px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="310" height="255" rx="8"/>
+  <rect x="45" y="95" width="75" height="140" fill="rgba(15,118,110,0.12)" stroke="none"/>
+  <rect x="165" y="95" width="75" height="140" fill="rgba(15,118,110,0.12)" stroke="none"/>
+  <rect x="120" y="190" width="45" height="45" fill="rgba(190,18,60,0.12)" stroke="none"/>
+  <polyline class="main" points="120,235 120,25 165,25 165,235"/>
+  <line class="blue" x1="45" y1="95" x2="120" y2="95"/>
+  <line class="blue" x1="165" y1="95" x2="240" y2="95"/>
+  <line class="accent" x1="120" y1="190" x2="165" y2="190"/>
+  <line class="dashed" x1="100" y1="218" x2="165" y2="218"/>
+  <line class="dashed" x1="165" y1="190" x2="258" y2="190"/>
+  <line class="axis" x1="250" y1="97" x2="250" y2="188" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text class="lbl" x="98" y="194">B</text>
+  <text class="lbl" x="98" y="222">A</text>
+  <text class="lbl" x="260" y="148">&#x0394;l&#x2081;</text>
+</svg>

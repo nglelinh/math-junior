@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 250" width="390" height="250" role="img" aria-label="Hình 4: Các hình thang nội tiếp dưới đồ thị y = ln x chứng minh bất đẳng thức cho n!">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <pattern id="hatch-teal" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#0f766e" stroke-width="1.1" stroke-opacity="0.35"/>
+    </pattern>
+    <pattern id="hatch-red" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#be123c" stroke-width="1.1" stroke-opacity="0.35"/>
+    </pattern>
+    <pattern id="dots-blue" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.0" fill="#1d4ed8" fill-opacity="0.35"/>
+    </pattern>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.7; fill: rgba(190, 18, 60, 0.06); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.35; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-blue { fill: #1d4ed8; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="390" height="250" rx="8"/>
+  <line class="axis" x1="25" y1="210" x2="365" y2="210" marker-end="url(#arr)"/>
+  <line class="axis" x1="48" y1="235" x2="48" y2="25" marker-end="url(#arr)"/>
+  <polyline class="main" points="90.0,210.0 94.2,202.6 98.4,195.8 102.6,189.5 106.8,183.8 111.0,178.4 115.2,173.3 119.4,168.6 123.6,164.2 127.8,159.9 132.0,155.9 136.2,152.1 140.4,148.5 144.6,145.0 148.8,141.7 153.0,138.5 157.2,135.5 161.4,132.5 165.6,129.7 169.8,127.0 174.0,124.3 178.2,121.8 182.4,119.3 186.6,116.9 190.8,114.5 195.0,112.3 199.2,110.1 203.4,108.0 207.6,105.9 211.8,103.8 216.0,101.9 220.2,99.9 224.4,98.1 228.6,96.2 232.8,94.4 237.0,92.7 241.2,91.0 245.4,89.3 249.6,87.6 253.8,86.0 258.0,84.5 262.2,82.9 266.4,81.4 270.6,79.9 274.8,78.5 279.0,77.0 283.2,75.6 287.4,74.2 291.6,72.9 295.8,71.6 300.0,70.2 304.2,69.0 308.4,67.7 312.6,66.4 316.8,65.2 321.0,64.0 325.2,62.8 329.4,61.6 333.6,60.5 337.8,59.3 342.0,58.2"/>
+  <line class="dashed" x1="90.0" y1="210" x2="90.0" y2="210.0"/>
+  <circle class="pt-red" cx="90.0" cy="210.0" r="2.8"/>
+  <text class="lbl" x="80.0" y="228">A₁</text>
+  <text class="lbl-red" x="82.0" y="198.0">B₁</text>
+  <line class="dashed" x1="132.0" y1="210" x2="132.0" y2="155.9"/>
+  <circle class="pt-red" cx="132.0" cy="155.9" r="2.8"/>
+  <text class="lbl" x="122.0" y="228">A₂</text>
+  <text class="lbl-red" x="124.0" y="145.9">B₂</text>
+  <line class="dashed" x1="174.0" y1="210" x2="174.0" y2="124.3"/>
+  <circle class="pt-red" cx="174.0" cy="124.3" r="2.8"/>
+  <text class="lbl" x="164.0" y="228">A₃</text>
+  <text class="lbl-red" x="166.0" y="114.3">B₃</text>
+  <line class="dashed" x1="279.0" y1="210" x2="279.0" y2="77.0"/>
+  <circle class="pt-red" cx="279.0" cy="77.0" r="2.8"/>
+  <text class="lbl" x="269.0" y="228">Aₙ₋₁</text>
+  <text class="lbl-red" x="265.0" y="67.0">Bₙ₋₁</text>
+  <line class="dashed" x1="321.0" y1="210" x2="321.0" y2="64.0"/>
+  <circle class="pt-red" cx="321.0" cy="64.0" r="2.8"/>
+  <text class="lbl" x="311.0" y="228">Aₙ</text>
+  <text class="lbl-red" x="307.0" y="54.0">Bₙ</text>
+  <line class="accent" x1="90.0" y1="210.0" x2="132.0" y2="155.9"/>
+  <line class="accent" x1="132.0" y1="155.9" x2="174.0" y2="124.3"/>
+  <line class="accent" x1="279.0" y1="77.0" x2="321.0" y2="64.0"/>
+  <text class="lbl-up" x="220" y="225">…</text>
+  <text class="lbl" x="362" y="228">x</text>
+  <text class="lbl" x="32" y="32">y</text>
+  <text class="lbl" x="32" y="226">O</text>
+  <text class="lbl-teal" x="305" y="42">y = ln x</text>
+</svg>

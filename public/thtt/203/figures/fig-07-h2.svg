@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355 315" width="355" height="315" role="img" aria-label="Hình 2: Song ánh fn từ đường tròn J_{n-1} lên đường tròn đồng tâm Jn bỏ qua điểm 3">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <pattern id="hatch-teal" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#0f766e" stroke-width="1.1" stroke-opacity="0.35"/>
+    </pattern>
+    <pattern id="hatch-red" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#be123c" stroke-width="1.1" stroke-opacity="0.35"/>
+    </pattern>
+    <pattern id="dots-blue" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.0" fill="#1d4ed8" fill-opacity="0.35"/>
+    </pattern>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.7; fill: rgba(190, 18, 60, 0.06); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.35; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-blue { fill: #1d4ed8; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="355" height="315" rx="8"/>
+  <circle class="main-fill" cx="175" cy="165" r="118"/>
+  <circle class="accent-fill" cx="175" cy="165" r="62"/>
+  <circle class="pt" cx="175.0" cy="165.0" r="2.8"/>
+  <path class="accent" d="M 276.1 74.0 A 136 136 0 0 1 310.3 150.8" marker-end="url(#arr-red)"/>
+  <line class="aux" x1="175" y1="165" x2="57.4" y2="154.7" marker-end="url(#arr)"/>
+  <circle class="pt-red" cx="113.2" cy="159.6" r="2.8"/>
+  <circle class="pt-teal" cx="57.4" cy="154.7" r="3.0"/>
+  <text class="lbl" x="29.5" y="158.1">n−3</text>
+  <line class="aux" x1="175" y1="165" x2="78.3" y2="97.3" marker-end="url(#arr)"/>
+  <circle class="pt-red" cx="124.2" cy="129.4" r="2.8"/>
+  <circle class="pt-teal" cx="78.3" cy="97.3" r="3.0"/>
+  <text class="lbl" x="53.6" y="92.0">n−2</text>
+  <line class="aux" x1="175" y1="165" x2="119.6" y2="60.8" marker-end="url(#arr)"/>
+  <circle class="pt-red" cx="145.9" cy="110.3" r="2.8"/>
+  <circle class="pt-teal" cx="119.6" cy="60.8" r="3.0"/>
+  <text class="lbl" x="101.2" y="49.9">n−1</text>
+  <line class="aux" x1="175" y1="165" x2="175.0" y2="47.0" marker-end="url(#arr)"/>
+  <circle class="pt-red" cx="175.0" cy="103.0" r="2.8"/>
+  <circle class="pt-teal" cx="175.0" cy="47.0" r="3.0"/>
+  <text class="lbl-red" x="175.6" y="93.7" style="font-size:12.5px;">n−3</text>
+  <text class="lbl" x="165.0" y="34.0">n</text>
+  <line class="aux" x1="175" y1="165" x2="241.0" y2="67.2" marker-end="url(#arr)"/>
+  <circle class="pt-red" cx="209.7" cy="113.6" r="2.8"/>
+  <circle class="pt-teal" cx="241.0" cy="67.2" r="3.0"/>
+  <text class="lbl-red" x="215.9" y="112.5" style="font-size:12.5px;">n−2</text>
+  <text class="lbl" x="241.1" y="57.3">1</text>
+  <line class="aux" x1="175" y1="165" x2="282.8" y2="117.0" marker-end="url(#arr)"/>
+  <circle class="pt-red" cx="231.6" cy="139.8" r="2.8"/>
+  <circle class="pt-teal" cx="282.8" cy="117.0" r="3.0"/>
+  <text class="lbl-red" x="238.1" y="148.1" style="font-size:12.5px;">n−1</text>
+  <text class="lbl" x="289.2" y="114.7">2</text>
+  <circle cx="291.9" cy="181.4" r="3.6" fill="#ffffff" stroke="#be123c" stroke-width="1.8"/>
+  <text class="lbl-red" x="299.7" y="188.9">3</text>
+  <line class="aux" x1="175" y1="165" x2="265.4" y2="240.8" marker-end="url(#arr)"/>
+  <circle class="pt-red" cx="222.5" cy="204.9" r="2.8"/>
+  <circle class="pt-teal" cx="265.4" cy="240.8" r="3.0"/>
+  <text class="lbl-red" x="215.8" y="225.5" style="font-size:12.5px;">1</text>
+  <text class="lbl" x="269.2" y="257.4">4</text>
+  <line class="aux" x1="175" y1="165" x2="207.5" y2="278.4" marker-end="url(#arr)"/>
+  <circle class="pt-red" cx="192.1" cy="224.6" r="2.8"/>
+  <circle class="pt-teal" cx="207.5" cy="278.4" r="3.0"/>
+  <text class="lbl-red" x="175.5" y="244.3" style="font-size:12.5px;">2</text>
+  <line class="aux" x1="175" y1="165" x2="125.1" y2="271.9" marker-end="url(#arr)"/>
+  <circle class="pt-red" cx="148.8" cy="221.2" r="2.8"/>
+  <circle class="pt-teal" cx="125.1" cy="271.9" r="3.0"/>
+  <line class="aux" x1="175" y1="165" x2="68.1" y2="214.9" marker-end="url(#arr)"/>
+  <circle class="pt-red" cx="118.8" cy="191.2" r="2.8"/>
+  <circle class="pt-teal" cx="68.1" cy="214.9" r="3.0"/>
+  <text class="lbl-red" x="159" y="217">Jₙ₋₁</text>
+  <text class="lbl-teal" x="165" y="301">Jₙ</text>
+  <text class="lbl-blue" x="261" y="263">fₙ(x)</text>
+</svg>
