@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 310" width="375" height="310" role="img" aria-label="Hình 1 (Bài 6/121): Góc xAy, tam giác cân ABC cố định và đường tròn ngoại tiếp tứ giác AMHK đi qua P">
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.05); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 5,3.5; fill: none; stroke-linecap: round; }
+    .dashed-teal { stroke: #0f766e; stroke-width: 1.5; stroke-dasharray: 5,3.5; fill: none; stroke-linecap: round; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .arc { stroke: #be123c; stroke-width: 1.2; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <rect class="bg" width="375" height="310" rx="8"/>
+  <line class="main" x1="42.0" y1="155.0" x2="333.3" y2="49.0"/>
+  <line class="main" x1="42.0" y1="155.0" x2="333.3" y2="261.0"/>
+  <line class="aux" x1="42.0" y1="155.0" x2="275.0" y2="155.0"/>
+  <line class="main" x1="275.0" y1="70.2" x2="275.0" y2="239.8"/>
+  <line class="accent" x1="275.0" y1="180.4" x2="239.6" y2="83.1"/>
+  <line class="accent" x1="275.0" y1="180.4" x2="256.0" y2="232.9"/>
+  <line class="blue" x1="275.0" y1="70.2" x2="220.5" y2="220.0"/>
+  <polyline class="ra" points="266.5,155.0 266.5,146.5 275.0,146.5"/>
+  <polyline class="ra" points="242.5,91.1 234.5,94.0 231.6,86.0"/>
+  <polyline class="ra" points="258.9,224.9 250.9,222.0 248.0,230.0"/>
+  <polyline class="ra" points="223.4,212.0 231.4,214.9 228.5,222.9"/>
+  <circle class="pt" cx="42.0" cy="155.0" r="3"/>
+  <circle class="pt" cx="275.0" cy="70.2" r="3"/>
+  <circle class="pt" cx="275.0" cy="239.8" r="3"/>
+  <circle class="pt-teal" cx="275.0" cy="155.0" r="3.2"/>
+  <circle class="pt-red" cx="275.0" cy="180.4" r="3.2"/>
+  <circle class="pt" cx="239.6" cy="83.1" r="2.6"/>
+  <circle class="pt" cx="256.0" cy="232.9" r="2.6"/>
+  <circle class="pt" cx="220.5" cy="220.0" r="2.6"/>
+  <text class="lbl-teal" x="26.0" y="160.0">A</text>
+  <text class="lbl-teal" x="271.0" y="60.2">B</text>
+  <text class="lbl-teal" x="271.0" y="257.8">C</text>
+  <text class="lbl-teal" x="283.0" y="159.0">P</text>
+  <text class="lbl-red" x="283.0" y="185.4">M</text>
+  <text class="lbl" x="230.6" y="74.1">H</text>
+  <text class="lbl" x="250.0" y="250.9">K</text>
+  <text class="lbl" x="208.5" y="238.0">L</text>
+  <text class="lbl" x="327.3" y="65.0">x</text>
+  <text class="lbl" x="327.3" y="253.0">y</text>
+</svg>
