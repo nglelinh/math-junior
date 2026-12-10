@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" width="340" height="260" role="img" aria-label="Hình 3b: Góc α lớn nhất khi véctơ b(√2, 0) nằm trên trục hoành">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.9; fill: rgba(15, 118, 110, 0.05); }
+    .accent { stroke: #be123c; stroke-width: 1.9; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: normal; }
+  </style>
+  <rect class="bg" width="340" height="260" rx="6"/>
+  <!-- Axes -->
+  <line class="axis" x1="35" y1="215.0" x2="310" y2="215.0" marker-end="url(#arr)"/>
+  <line class="axis" x1="85.0" y1="245" x2="85.0" y2="20" marker-end="url(#arr)"/>
+
+  <!-- Projections and 45 deg ray -->
+  <line class="dashed" x1="160.0" y1="56.6" x2="160.0" y2="215.0"/>
+  <line class="dashed" x1="160.0" y1="56.6" x2="85.0" y2="56.6"/>
+  <line class="dashed" x1="85.0" y1="215.0" x2="187.5" y2="112.5"/>
+
+  <!-- Vectors -->
+  <line class="main" x1="85.0" y1="215.0" x2="160.0" y2="56.6" marker-end="url(#arr-teal)"/>
+  <line class="blue" x1="85.0" y1="215.0" x2="191.1" y2="215.0" marker-end="url(#arr-blue)"/>
+
+  <!-- Angle arcs -->
+  <path class="accent" d="M 115.0 215.0 A 30.0 30.0 0 0 0 97.8 187.9"/>
+  <text class="lbl-red" x="101.0" y="187.0">&#x03B1;</text>
+  <path class="aux" d="M 137.0 215.0 A 52.0 52.0 0 0 0 121.8 178.2"/>
+  <text class="lbl-sm" x="139.0" y="193.0">45&#x00B0;</text>
+
+  <!-- Labels -->
+  <text class="lbl" x="67.0" y="233.0">O</text>
+  <text class="lbl-up" x="156.0" y="233.0">1</text>
+  <text class="lbl-up" x="183.1" y="233.0">&#x221A;2</text>
+  <text class="lbl-up" x="47.0" y="61.6">2&#x221A;2</text>
+
+  <!-- Vector names -->
+  <text class="lbl-teal" x="168.0" y="60.6">a</text>
+  <line stroke="#0f766e" stroke-width="1.2" x1="167.0" y1="48.6" x2="178.0" y2="48.6" marker-end="url(#arr-teal)"/>
+  <text class="lbl-blue" x="195.1" y="205.0">b</text>
+  <line stroke="#1d4ed8" stroke-width="1.2" x1="194.1" y1="191.0" x2="205.1" y2="191.0" marker-end="url(#arr-blue)"/>
+</svg>
