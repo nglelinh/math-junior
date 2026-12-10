@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280" role="img" aria-label="Hình vẽ: Tam giác ABC, điểm M và ảnh A'B'C' qua phép nghịch đảo cực M">
+  <style>
+    .bg { fill: #ffffff; }
+    .tri-abc { stroke: #0f766e; stroke-width: 2.1; fill: rgba(15, 118, 110, 0.05); stroke-linejoin: round; stroke-linecap: round; }
+    .tri-inv { stroke: #be123c; stroke-width: 1.9; fill: rgba(190, 18, 60, 0.05); stroke-linejoin: round; stroke-linecap: round; }
+    .ray { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linecap: round; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 16px; fill: #0f172a; font-style: italic; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 16px; fill: #be123c; font-style: italic; }
+  </style>
+  <rect class="bg" width="380" height="280"/>
+  <!-- Coordinates:
+       A  = (185, 36)
+       B  = (96, 212)
+       C  = (334, 212)
+       M  = (166, 166)
+       A' on MA: M + 0.56*(A-M) = (176.6, 93.2)
+       B' on ray MB beyond B: M + 1.48*(B-M) = (62.4, 234.1)
+       C' on MC: M + 0.28*(C-M) = (213.0, 178.9)
+  -->
+  <!-- Triangle ABC -->
+  <polygon class="tri-abc" points="185,36 96,212 334,212"/>
+  <!-- Triangle A'B'C' -->
+  <polygon class="tri-inv" points="176.6,93.2 62.4,234.1 213.0,178.9"/>
+  <!-- Rays from M -->
+  <line class="ray" x1="166" y1="166" x2="185" y2="36"/>
+  <line class="ray" x1="166" y1="166" x2="62.4" y2="234.1"/>
+  <line class="ray" x1="166" y1="166" x2="334" y2="212"/>
+  <!-- Points -->
+  <circle class="pt" cx="185" cy="36" r="3.2"/>
+  <circle class="pt" cx="96" cy="212" r="3.2"/>
+  <circle class="pt" cx="334" cy="212" r="3.2"/>
+  <circle class="pt" cx="166" cy="166" r="3.4"/>
+  <circle class="pt-red" cx="176.6" cy="93.2" r="3.0"/>
+  <circle class="pt-red" cx="62.4" cy="234.1" r="3.0"/>
+  <circle class="pt-red" cx="213.0" cy="178.9" r="3.0"/>
+  <!-- Labels -->
+  <text class="lbl" x="181" y="25">A</text>
+  <text class="lbl" x="78" y="206">B</text>
+  <text class="lbl" x="341" y="220">C</text>
+  <text class="lbl" x="145" y="167">M</text>
+  <text class="lbl-red" x="185" y="96">A&#8242;</text>
+  <text class="lbl-red" x="50" y="253">B&#8242;</text>
+  <text class="lbl-red" x="216" y="172">C&#8242;</text>
+</svg>

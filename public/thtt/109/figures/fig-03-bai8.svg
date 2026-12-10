@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250" role="img" aria-label="Hình vẽ Bài 8/106: Hình hộp chữ nhật có ba cạnh a, b, c, đường chéo AC và góc alpha">
+  <style>
+    .bg { fill: #ffffff; }
+    .edge { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .hidden { stroke: #64748b; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .diag { stroke: #be123c; stroke-width: 2.0; fill: none; stroke-linecap: round; }
+    .aux { stroke: #1d4ed8; stroke-width: 1.5; stroke-dasharray: 5,3.5; fill: none; }
+    .arc { stroke: #be123c; stroke-width: 1.4; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 16px; fill: #0f172a; font-style: italic; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 16px; fill: #be123c; font-style: italic; }
+  </style>
+  <rect class="bg" width="360" height="250"/>
+  <!-- Cuboid vertices:
+       Front-top-left     A  = (68, 92)
+       Front-bottom-left  B  = (68, 210)
+       Front-top-right    A1 = (232, 92)
+       Front-bottom-right B1 = (232, 210)
+       Back-top-left      D  = (128, 38)
+       Back-bottom-left   D1 = (128, 156)
+       Back-top-right     C1 = (292, 38)
+       Back-bottom-right  C  = (292, 156)
+  -->
+  <!-- Hidden edges -->
+  <line class="hidden" x1="128" y1="38" x2="128" y2="156"/>
+  <line class="hidden" x1="68" y1="210" x2="128" y2="156"/>
+  <line class="hidden" x1="128" y1="156" x2="292" y2="156"/>
+  <!-- Visible edges -->
+  <polygon class="edge" points="68,92 232,92 232,210 68,210"/>
+  <polyline class="edge" points="68,92 128,38 292,38 232,92"/>
+  <polyline class="edge" points="292,38 292,156 232,210"/>
+  <!-- Diagonal AC and base diagonal BC -->
+  <line class="aux" x1="68" y1="210" x2="292" y2="156"/>
+  <line class="diag" x1="68" y1="92" x2="292" y2="156"/>
+  <!-- Angle alpha arc at A between AB (down) and AC (dir (224,64), angle ~15.9 deg from +x, so 74.1 deg from +y) -->
+  <!-- Radius 26 around A(68,92):
+       on AB: (68, 118)
+       on AC: (68 + 26*0.9615, 92 + 26*0.2747) = (93.0, 99.1) -->
+  <path class="arc" d="M 68 118 A 26 26 0 0 0 93.0 99.1"/>
+  <!-- Points -->
+  <circle class="pt" cx="68" cy="92" r="3.2"/>
+  <circle class="pt" cx="68" cy="210" r="3.2"/>
+  <circle class="pt" cx="292" cy="156" r="3.2"/>
+  <!-- Labels -->
+  <text class="lbl" x="48" y="96">A</text>
+  <text class="lbl" x="50" y="222">B</text>
+  <text class="lbl" x="300" y="162">C</text>
+  <text class="lbl" x="49" y="156">a</text>
+  <text class="lbl" x="150" y="84">b</text>
+  <text class="lbl" x="85" y="58">c</text>
+  <text class="lbl-red" x="83" y="122">&#945;</text>
+</svg>

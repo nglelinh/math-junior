@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="320" height="250" role="img" aria-label="Hình 1: Góc tam diện Oa1a2a3">
+  <style>
+    .bg { fill: #ffffff; }
+    .ray { stroke: #0f766e; stroke-width: 2.1; fill: none; stroke-linecap: round; }
+    .face { fill: rgba(15, 118, 110, 0.05); stroke: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 16px; fill: #0f172a; font-style: italic; }
+    .sub { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 11.5px; fill: #0f172a; font-style: normal; }
+  </style>
+  <rect class="bg" width="320" height="250"/>
+  <!-- Subtle shading for faces -->
+  <polygon class="face" points="160,36 72,216 154,228"/>
+  <polygon class="face" points="160,36 154,228 248,210"/>
+  <!-- Rays Oa1, Oa2, Oa3 -->
+  <line class="ray" x1="160" y1="36" x2="72" y2="216"/>
+  <line class="ray" x1="160" y1="36" x2="154" y2="228"/>
+  <line class="ray" x1="160" y1="36" x2="248" y2="210"/>
+  <!-- Vertex O -->
+  <circle class="pt" cx="160" cy="36" r="3.4"/>
+  <!-- Labels -->
+  <text class="lbl" x="155" y="24">O</text>
+  <text class="lbl" x="50" y="218">a<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="160" y="234">a<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="255" y="212">a<tspan class="sub" dy="3">3</tspan></text>
+</svg>
