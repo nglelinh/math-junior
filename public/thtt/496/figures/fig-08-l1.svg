@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 188" width="330" height="188" role="img" aria-label="Bài L1/492: Con lắc lò xo nằm ngang dao động tắt dần có ma sát">
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent { stroke: #be123c; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.15; stroke-dasharray: 4,3; fill: none; }
+    .fill-gray { fill: #e2e8f0; stroke: #334155; stroke-width: 1.5; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+  </style>
+  <rect class="bg" width="330" height="188" rx="8"/>
+  <line class="main" x1="30" y1="30" x2="30" y2="88"/>
+  <line class="main" x1="30" y1="88" x2="295" y2="88"/>
+  <polyline class="blue" points="30,68 46,68 49.25,52 55.75,82 62.25,52 68.75,82 75.25,52 81.75,82 88.25,52 94.75,82 101.25,52 107.75,82 114.25,52 120.75,82 127.25,52 133.75,82 140.25,52 146.75,82 153.25,52 159.75,82 166.25,52 172.75,82 176,68 192,68"/>
+  <rect class="fill-gray" x="192" y="48" width="46" height="40" rx="2"/>
+  <line class="aux" x1="30" y1="122" x2="295" y2="122"/>
+  <polygon fill="#475569" points="295,118 303,122 295,126"/>
+  <line class="dashed" x1="135" y1="88" x2="135" y2="126"/>
+  <line class="dashed" x1="168" y1="88" x2="168" y2="126"/>
+  <line class="dashed" x1="215" y1="88" x2="215" y2="126"/>
+  <line class="accent" x1="135" y1="106" x2="168" y2="106"/>
+  <line class="accent" x1="135" y1="138" x2="215" y2="138"/>
+  <text class="lbl" x="130" y="138">N</text>
+  <text class="lbl" x="163" y="138">O</text>
+  <text class="lbl" x="294" y="138">x</text>
+  <text class="lbl-red" x="142" y="102">Δl</text>
+  <text class="lbl-red" x="175" y="153">Δl₀</text>
+  <text class="lbl-sm" x="28" y="174">O là vị trí cân bằng; N là vị trí lò xo không biến dạng</text>
+</svg>

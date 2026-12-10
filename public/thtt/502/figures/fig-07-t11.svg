@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 125" width="340" height="125">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.7; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.7; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="340" height="125" fill="#ffffff"/>
+<text x="85.0" y="22.0" class="num" text-anchor="middle">|A| = 3</text>
+<rect x="20" y="32" width="26" height="26" class="line"/>
+<text x="33.0" y="49.0" class="num" text-anchor="middle">×</text>
+<rect x="46" y="32" width="26" height="26" class="line"/>
+<rect x="72" y="32" width="26" height="26" class="line"/>
+<text x="85.0" y="49.0" class="num" text-anchor="middle">×</text>
+<rect x="98" y="32" width="26" height="26" class="line"/>
+<rect x="124" y="32" width="26" height="26" class="line"/>
+<text x="137.0" y="49.0" class="num" text-anchor="middle">×</text>
+<text x="250.0" y="22.0" class="num" text-anchor="middle">|A| = 2</text>
+<rect x="185" y="32" width="26" height="26" class="line"/>
+<text x="198.0" y="49.0" class="num" text-anchor="middle">×</text>
+<rect x="211" y="32" width="26" height="26" class="line"/>
+<rect x="237" y="32" width="26" height="26" class="line"/>
+<rect x="263" y="32" width="26" height="26" class="line"/>
+<text x="276.0" y="49.0" class="num" text-anchor="middle">×</text>
+<rect x="289" y="32" width="26" height="26" class="line"/>
+<rect x="185" y="58" width="26" height="26" class="line"/>
+<rect x="211" y="58" width="26" height="26" class="line"/>
+<text x="224.0" y="75.0" class="num" text-anchor="middle">×</text>
+<rect x="237" y="58" width="26" height="26" class="line"/>
+<rect x="263" y="58" width="26" height="26" class="line"/>
+<text x="276.0" y="75.0" class="num" text-anchor="middle">×</text>
+<rect x="289" y="58" width="26" height="26" class="line"/>
+<rect x="185" y="84" width="26" height="26" class="line"/>
+<rect x="211" y="84" width="26" height="26" class="line"/>
+<text x="224.0" y="101.0" class="num" text-anchor="middle">×</text>
+<rect x="237" y="84" width="26" height="26" class="line"/>
+<rect x="263" y="84" width="26" height="26" class="line"/>
+<rect x="289" y="84" width="26" height="26" class="line"/>
+<text x="302.0" y="101.0" class="num" text-anchor="middle">×</text>
+</svg>

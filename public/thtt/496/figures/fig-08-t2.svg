@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 245" width="310" height="245" role="img" aria-label="Bài T2/492: Ba hình chiếu H, I, K của M lên các cạnh tam giác ABC thẳng hàng">
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent { stroke: #be123c; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.15; stroke-dasharray: 4,3; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f172a; font-style: italic; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+  </style>
+  <rect class="bg" width="310" height="245" rx="8"/>
+  <line class="main" x1="122.7" y1="50.5" x2="79.4" y2="157.8"/>
+  <line class="main" x1="79.4" y1="157.8" x2="250.6" y2="157.8"/>
+  <line class="main" x1="250.6" y1="157.8" x2="122.7" y2="50.5"/>
+  <line class="main" x1="79.4" y1="157.8" x2="69.8" y2="181.5"/>
+  <line class="aux" x1="122.7" y1="50.5" x2="165.0" y2="220.0"/>
+  <line class="blue" x1="79.4" y1="157.8" x2="165.0" y2="220.0"/>
+  <line class="blue" x1="250.6" y1="157.8" x2="165.0" y2="220.0"/>
+  <line class="aux" x1="165.0" y1="220.0" x2="69.8" y2="181.5"/>
+  <line class="aux" x1="165.0" y1="220.0" x2="231.0" y2="141.4"/>
+  <line class="aux" x1="165.0" y1="220.0" x2="165.0" y2="157.8"/>
+  <line class="accent" x1="69.8" y1="181.5" x2="231.0" y2="141.4"/>
+  <line class="dashed" x1="122.2" y1="188.9" x2="69.8" y2="181.5"/>
+  <line class="dashed" x1="122.2" y1="188.9" x2="165.0" y2="157.8"/>
+  <circle class="pt" cx="122.7" cy="50.5" r="2.6"/>
+  <circle class="pt" cx="79.4" cy="157.8" r="2.6"/>
+  <circle class="pt" cx="250.6" cy="157.8" r="2.6"/>
+  <circle class="pt" cx="165.0" cy="220.0" r="2.6"/>
+  <circle class="pt" cx="69.8" cy="181.5" r="2.6"/>
+  <circle class="pt" cx="231.0" cy="141.4" r="2.6"/>
+  <circle class="pt" cx="165.0" cy="157.8" r="2.6"/>
+  <circle class="pt" cx="122.2" cy="188.9" r="2.6"/>
+  <text class="lbl" x="117.7" y="41.5">A</text>
+  <text class="lbl" x="64.4" y="155.8">B</text>
+  <text class="lbl" x="256.6" y="161.8">C</text>
+  <text class="lbl" x="160.0" y="236.0">M</text>
+  <text class="lbl-red" x="53.8" y="191.5">H</text>
+  <text class="lbl-red" x="237.0" y="137.4">K</text>
+  <text class="lbl-red" x="170.0" y="151.8">I</text>
+  <text class="lbl" x="108.2" y="200.9">O</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 265" width="290" height="265" role="img" aria-label="Hình vẽ Bài T5/207: Tam giác ABC vuông cân tại A và các đường thẳng vuông góc với BM">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.9; fill: rgba(15, 118, 110, 0.05); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.35; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .wire { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .comp { stroke: #0f766e; stroke-width: 1.8; fill: #ffffff; stroke-linejoin: round; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="290" height="265" rx="8"/>
+  <polygon class="main-fill" points="110,170 110,45 235,170"/>
+  <line class="aux" x1="110" y1="170" x2="110.0" y2="225.0"/>
+  <line class="blue" x1="110" y1="45" x2="165" y2="170"/>
+  <line class="accent" x1="110" y1="170" x2="218.5" y2="122.3"/>
+  <line class="accent" x1="158.6" y1="93.6" x2="88.1" y2="124.6"/>
+  <line class="dashed" x1="110.0" y1="225.0" x2="235" y2="170"/>
+  <line class="main" x1="110.0" y1="115.0" x2="165" y2="170"/>
+  <polyline class="ra" points="110.0,162.0 118.0,162.0 118.0,170.0"/>
+  <polyline class="ra" points="158.9,156.1 165.3,153.3 162.5,146.9"/>
+  <polyline class="ra" points="138.6,110.1 145.0,107.2 142.2,100.8"/>
+  <line class="aux" x1="105.0" y1="140.5" x2="115.0" y2="144.5"/>
+  <line class="aux" x1="105.0" y1="195.5" x2="115.0" y2="199.5"/>
+  <circle class="pt" cx="110" cy="170" r="2.8"/>
+  <circle class="pt" cx="110" cy="45" r="2.8"/>
+  <circle class="pt" cx="235" cy="170" r="2.8"/>
+  <circle class="pt-teal" cx="165" cy="170" r="2.8"/>
+  <circle class="pt-red" cx="196.8" cy="131.8" r="2.8"/>
+  <circle class="pt-red" cx="158.6" cy="93.6" r="2.8"/>
+  <circle class="pt-red" cx="110.0" cy="115.0" r="2.8"/>
+  <circle class="pt" cx="110.0" cy="225.0" r="2.8"/>
+  <text class="lbl" x="92" y="176">A</text>
+  <text class="lbl" x="96" y="39">B</text>
+  <text class="lbl" x="243" y="176">C</text>
+  <text class="lbl-teal" x="160" y="188">M</text>
+  <text class="lbl-red" x="202.8" y="125.8">H</text>
+  <text class="lbl-red" x="164.6" y="87.6">K</text>
+  <text class="lbl-red" x="94.0" y="111.0">I</text>
+  <text class="lbl" x="94.0" y="235.0">F</text>
+  <text class="lbl-sm" x="222.5" y="126.3">x</text>
+  <text class="lbl-sm" x="76.1" y="130.6">y</text>
+</svg>
