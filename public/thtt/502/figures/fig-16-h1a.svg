@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 138" width="295" height="138">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.7; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.7; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="295" height="138" fill="#ffffff"/>
+<rect x="25" y="30" width="121.2" height="70" class="line" fill="#f8fafc"/>
+<line x1="25.0" y1="100.0" x2="146.2" y2="30.0" class="dash"/>
+<text x="85.0" y="122.0" class="num" text-anchor="middle">Hình 1a</text>
+<polygon points="225.0,23.0 237.1,44.0 261.4,44.0 249.2,65.0 261.4,86.0 237.1,86.0 225.0,107.0 212.9,86.0 188.6,86.0 200.8,65.0 188.6,44.0 212.9,44.0" class="accent" fill="#eff6ff"/>
+<text x="225.0" y="122.0" class="num" text-anchor="middle">Hình 1b</text>
+</svg>

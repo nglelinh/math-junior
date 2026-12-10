@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 185" width="310" height="185" role="img" aria-label="Bài toán 1 - Cách 2: Đường trung bình MI trong tam giác vuông ABC">
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.05); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+  </style>
+  <rect class="bg" width="310" height="185" rx="8"/>
+  <polygon class="main-fill" points="89.0,50.8 40.0,145.0 270.0,145.0"/>
+  <line class="accent" x1="89.0" y1="50.8" x2="155.0" y2="145.0"/>
+  <line class="blue" x1="155.0" y1="145.0" x2="179.5" y2="97.9"/>
+  <polyline class="ra" points="84.4,59.7 93.3,64.3 97.9,55.4"/>
+  <polyline class="ra" points="175.4,105.9 167.4,101.7 171.5,93.7"/>
+  <circle class="pt" cx="89.0" cy="50.8" r="2.8"/>
+  <circle class="pt" cx="40.0" cy="145.0" r="2.8"/>
+  <circle class="pt" cx="270.0" cy="145.0" r="2.8"/>
+  <circle class="pt" cx="155.0" cy="145.0" r="2.8"/>
+  <circle class="pt" cx="179.5" cy="97.9" r="2.8"/>
+  <text class="lbl" x="84.0" y="40.8">A</text>
+  <text class="lbl" x="24.0" y="150.0">B</text>
+  <text class="lbl" x="278.0" y="150.0">C</text>
+  <text class="lbl" x="149.0" y="163.0">M</text>
+  <text class="lbl" x="187.5" y="93.9">I</text>
+</svg>

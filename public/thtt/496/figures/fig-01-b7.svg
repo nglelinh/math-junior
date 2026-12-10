@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335 225" width="335" height="225" role="img" aria-label="Bài toán 7: Tam giác vuông ABC với B=50 độ và điểm D ngoài tam giác">
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.05); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+  </style>
+  <rect class="bg" width="335" height="225" rx="8"/>
+  <polygon class="main-fill" points="102.5,78.1 35.0,195.0 305.0,195.0"/>
+  <line class="main" x1="81.9" y1="113.8" x2="145.1" y2="102.7"/>
+  <line class="blue" x1="81.9" y1="113.8" x2="305.0" y2="195.0"/>
+  <line class="blue" x1="145.1" y1="102.7" x2="35.0" y2="195.0"/>
+  <line class="accent" x1="35.0" y1="195.0" x2="123.1" y2="162.9"/>
+  <line class="accent" x1="305.0" y1="195.0" x2="123.1" y2="162.9"/>
+  <line class="dashed" x1="116.7" y1="126.5" x2="123.1" y2="162.9"/>
+  <polyline class="ra" points="98.0,85.9 105.8,90.4 110.3,82.6"/>
+  <circle class="pt" cx="102.5" cy="78.1" r="2.8"/>
+  <circle class="pt" cx="81.9" cy="113.8" r="2.8"/>
+  <circle class="pt" cx="145.1" cy="102.7" r="2.8"/>
+  <circle class="pt" cx="116.7" cy="126.5" r="2.8"/>
+  <circle class="pt" cx="35.0" cy="195.0" r="2.8"/>
+  <circle class="pt" cx="305.0" cy="195.0" r="2.8"/>
+  <circle class="pt" cx="123.1" cy="162.9" r="2.8"/>
+  <text class="lbl" x="97.5" y="68.1">A</text>
+  <text class="lbl" x="64.9" y="111.8">B</text>
+  <text class="lbl" x="150.1" y="94.7">C</text>
+  <text class="lbl" x="112.7" y="117.5">D</text>
+  <text class="lbl" x="21.0" y="209.0">E</text>
+  <text class="lbl" x="311.0" y="209.0">F</text>
+  <text class="lbl-red" x="119.1" y="179.9">H</text>
+</svg>

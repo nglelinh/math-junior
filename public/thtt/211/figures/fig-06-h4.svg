@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 260" width="330" height="260" role="img" aria-label="Hình vẽ Bài toán 3a (Bất đẳng thức Erdős): Điểm O trong tam giác ABC với các khoảng cách Ra, Rb, Rc, da, db, dc và hình chiếu K, L lên AO">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.9; fill: rgba(15, 118, 110, 0.05); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.35; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .wire { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .comp { stroke: #0f766e; stroke-width: 1.8; fill: #ffffff; stroke-linejoin: round; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="330" height="260" rx="8"/>
+  <polygon class="main-fill" points="120,35 45,195 285,195"/>
+  <line class="blue" x1="120" y1="35" x2="170.1" y2="225.2"/>
+  <line class="blue" x1="145" y1="130" x2="45" y2="195"/>
+  <line class="blue" x1="145" y1="130" x2="285" y2="195"/>
+  <line class="accent" x1="145" y1="130" x2="145.0" y2="195.0"/>
+  <line class="accent" x1="145" y1="130" x2="180.4" y2="93.5"/>
+  <line class="accent" x1="145" y1="130" x2="88.0" y2="103.3"/>
+  <line class="dashed" x1="45" y1="195" x2="154.5" y2="166.2"/>
+  <line class="dashed" x1="285" y1="195" x2="170.1" y2="225.2"/>
+  <polyline class="ra" points="145.0,188.0 152.0,188.0 152.0,195.0"/><polyline class="ra" points="175.5,98.6 180.5,103.4 185.4,98.4"/><polyline class="ra" points="94.3,106.2 91.4,112.6 85.0,109.6"/><polyline class="ra" points="147.8,168.0 146.0,161.2 152.7,159.4"/><polyline class="ra" points="176.8,223.5 175.1,216.7 168.3,218.5"/>
+  <circle class="pt" cx="120" cy="35" r="3.0"/>
+  <circle class="pt" cx="45" cy="195" r="3.0"/>
+  <circle class="pt" cx="285" cy="195" r="3.0"/>
+  <circle class="pt-red" cx="145" cy="130" r="3.0"/>
+  <circle class="pt" cx="154.5" cy="166.2" r="2.6"/>
+  <circle class="pt" cx="170.1" cy="225.2" r="2.6"/>
+  <text class="lbl" x="114" y="25">A</text>
+  <text class="lbl" x="29" y="209">B</text>
+  <text class="lbl" x="293" y="205">C</text>
+  <text class="lbl-red" x="151" y="125">O</text>
+  <text class="lbl" x="160.5" y="170.2">K</text>
+  <text class="lbl" x="158.1" y="241.2">L</text>
+  <text class="lbl-sm" x="115" y="88">R<tspan dy="3" font-size="10">a</tspan></text>
+  <text class="lbl-sm" x="85" y="156">R<tspan dy="3" font-size="10">b</tspan></text>
+  <text class="lbl-sm" x="218" y="160">R<tspan dy="3" font-size="10">c</tspan></text>
+  <text class="lbl-red" x="128" y="176">d<tspan dy="3" font-size="10">a</tspan></text>
+  <text class="lbl-red" x="166" y="106">d<tspan dy="3" font-size="10">b</tspan></text>
+  <text class="lbl-red" x="98" y="116">d<tspan dy="3" font-size="10">c</tspan></text>
+  <text class="lbl" x="215" y="112">b</text>
+  <text class="lbl" x="62" y="114">c</text>
+</svg>

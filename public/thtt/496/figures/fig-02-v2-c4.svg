@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 345" width="345" height="345" role="img" aria-label="Câu 4 Vòng 2 PTNK 2018-2019: Hình bình hành BDCK, đường thẳng MN vuông góc AK và đường thẳng IJ đi qua trung điểm P của BC">
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent { stroke: #be123c; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.15; stroke-dasharray: 4,3; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f172a; font-style: italic; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+  </style>
+  <rect class="bg" width="345" height="345" rx="8"/>
+  <circle class="aux" cx="170.0" cy="209.4" r="126.0"/>
+  <circle class="dashed" cx="134.2" cy="138.5" r="56.6"/>
+  <line class="main" x1="110.0" y1="35.0" x2="45.0" y2="225.0"/>
+  <line class="main" x1="45.0" y1="225.0" x2="295.0" y2="225.0"/>
+  <line class="main" x1="295.0" y1="225.0" x2="110.0" y2="35.0"/>
+  <line class="aux" x1="45.0" y1="225.0" x2="224.8" y2="312.7"/>
+  <line class="aux" x1="295.0" y1="225.0" x2="224.8" y2="312.7"/>
+  <line class="blue" x1="110.0" y1="35.0" x2="224.8" y2="312.7"/>
+  <line class="aux" x1="45.0" y1="225.0" x2="157.7" y2="84.0"/>
+  <line class="aux" x1="295.0" y1="225.0" x2="80.8" y2="120.5"/>
+  <line class="aux" x1="80.8" y1="120.5" x2="157.7" y2="84.0"/>
+  <line class="accent" x1="79.2" y1="125.0" x2="163.6" y2="90.1"/>
+  <line class="accent" x1="112.6" y1="86.1" x2="170.0" y2="225.0"/>
+  <line class="blue" x1="110.0" y1="35.0" x2="115.2" y2="137.3"/>
+  <line class="dashed" x1="79.2" y1="125.0" x2="80.1" y2="181.1"/>
+  <line class="dashed" x1="80.1" y1="181.1" x2="170.0" y2="225.0"/>
+  <line class="dashed" x1="170.0" y1="225.0" x2="205.1" y2="181.1"/>
+  <line class="dashed" x1="205.1" y1="181.1" x2="163.6" y2="90.1"/>
+  <circle class="pt" cx="110.0" cy="35.0" r="2.6"/>
+  <circle class="pt" cx="45.0" cy="225.0" r="2.6"/>
+  <circle class="pt" cx="295.0" cy="225.0" r="2.6"/>
+  <circle class="pt" cx="115.2" cy="137.3" r="2.6"/>
+  <circle class="pt" cx="80.8" cy="120.5" r="2.6"/>
+  <circle class="pt" cx="157.7" cy="84.0" r="2.6"/>
+  <circle class="pt" cx="224.8" cy="312.7" r="2.6"/>
+  <circle class="pt" cx="79.2" cy="125.0" r="2.6"/>
+  <circle class="pt" cx="163.6" cy="90.1" r="2.6"/>
+  <circle class="pt" cx="112.6" cy="86.1" r="2.6"/>
+  <circle class="pt" cx="121.4" cy="107.5" r="2.6"/>
+  <circle class="pt" cx="170.0" cy="225.0" r="2.6"/>
+  <circle class="pt" cx="137.3" cy="101.0" r="2.6"/>
+  <circle class="pt" cx="155.9" cy="190.8" r="2.6"/>
+  <circle class="pt" cx="80.1" cy="181.1" r="2.6"/>
+  <circle class="pt" cx="205.1" cy="181.1" r="2.6"/>
+  <text class="lbl" x="105.0" y="26.0">A</text>
+  <text class="lbl" x="30.0" y="235.0">B</text>
+  <text class="lbl" x="301.0" y="235.0">C</text>
+  <text class="lbl" x="102.2" y="151.3">D</text>
+  <text class="lbl" x="64.8" y="118.5">E</text>
+  <text class="lbl" x="164.7" y="79.0">F</text>
+  <text class="lbl" x="220.8" y="328.7">K</text>
+  <text class="lbl-red" x="62.2" y="135.0">M</text>
+  <text class="lbl-red" x="171.6" y="94.1">N</text>
+  <text class="lbl-red" x="99.6" y="82.1">I</text>
+  <text class="lbl" x="166.0" y="241.0">P</text>
+  <text class="lbl" x="142.9" y="202.8">T</text>
+  <text class="lbl" x="65.1" y="187.1">V</text>
+  <text class="lbl" x="211.1" y="187.1">U</text>
+</svg>

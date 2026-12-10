@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355 315" width="355" height="315" role="img" aria-label="Hình 1: Tam giác A'B'C' tạo bởi các đường thẳng qua A, B, C vuông góc với AM, BM, CM">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.6; fill: rgba(190, 18, 60, 0.06); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-open { fill: #ffffff; stroke: #0f172a; stroke-width: 1.5; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="355" height="315" rx="8"/>
+  <polygon class="accent-fill" points="162.0,282.6 277.4,117.7 11.8,60.8"/>
+  <polygon class="main-fill" points="176.0,96.0 102.0,194.0 224.0,194.0"/>
+  <line class="blue" x1="164.0" y1="152.0" x2="176.0" y2="96.0"/>
+  <line class="blue" x1="164.0" y1="152.0" x2="102.0" y2="194.0"/>
+  <line class="blue" x1="164.0" y1="152.0" x2="224.0" y2="194.0"/>
+  <polyline class="ra" points="174.5,102.8 181.4,104.3 182.8,97.5"/>
+  <polyline class="ra" points="107.8,190.1 103.9,184.3 98.1,188.2"/>
+  <polyline class="ra" points="218.3,190.0 214.3,195.7 220.0,199.7"/>
+  <circle class="pt" cx="176.0" cy="96.0" r="2.8"/>
+  <circle class="pt" cx="102.0" cy="194.0" r="2.8"/>
+  <circle class="pt" cx="224.0" cy="194.0" r="2.8"/>
+  <circle class="pt-red" cx="164.0" cy="152.0" r="2.8"/>
+  <circle class="pt-red" cx="162.0" cy="282.6" r="2.8"/>
+  <circle class="pt-red" cx="277.4" cy="117.7" r="2.8"/>
+  <circle class="pt-red" cx="11.8" cy="60.8" r="2.8"/>
+  <text class="lbl" x="181.0" y="89.0">A</text>
+  <text class="lbl" x="87.0" y="199.0">B</text>
+  <text class="lbl" x="232.0" y="201.0">C</text>
+  <text class="lbl-red" x="152.0" y="168.0">M</text>
+  <text class="lbl-red" x="150.0" y="298.6">A′</text>
+  <text class="lbl-red" x="285.4" y="121.7">B′</text>
+  <text class="lbl-red" x="-2.2" y="52.8">C′</text>
+</svg>

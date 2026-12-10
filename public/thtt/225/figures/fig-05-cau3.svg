@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 132" width="380" height="132" role="img" aria-label="Hình vẽ Câu 3: Biểu diễn tập nghiệm hai bất phương trình trên trục số">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.6; fill: rgba(190, 18, 60, 0.06); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-open { fill: #ffffff; stroke: #0f172a; stroke-width: 1.5; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="380" height="132" rx="8"/>
+  <path class="axis" d="M 28 38 Q 18 38 18 52 L 18 65 Q 18 76 10 76 Q 18 76 18 87 L 18 100 Q 18 114 28 114"/>
+  <line class="axis" x1="36.0" y1="50.0" x2="355.0" y2="50.0" marker-end="url(#arr)"/>
+  <line class="accent" x1="95.0" y1="44.0" x2="88.0" y2="56.0"/>
+  <line class="accent" x1="104.0" y1="44.0" x2="97.0" y2="56.0"/>
+  <line class="accent" x1="113.0" y1="44.0" x2="106.0" y2="56.0"/>
+  <line class="accent" x1="122.0" y1="44.0" x2="115.0" y2="56.0"/>
+  <line class="accent" x1="131.0" y1="44.0" x2="124.0" y2="56.0"/>
+  <line class="accent" x1="140.0" y1="44.0" x2="133.0" y2="56.0"/>
+  <line class="accent" x1="149.0" y1="44.0" x2="142.0" y2="56.0"/>
+  <line class="accent" x1="158.0" y1="44.0" x2="151.0" y2="56.0"/>
+  <line class="accent" x1="167.0" y1="44.0" x2="160.0" y2="56.0"/>
+  <line class="accent" x1="176.0" y1="44.0" x2="169.0" y2="56.0"/>
+  <line class="accent" x1="185.0" y1="44.0" x2="178.0" y2="56.0"/>
+  <line class="accent" x1="194.0" y1="44.0" x2="187.0" y2="56.0"/>
+  <line class="accent" x1="203.0" y1="44.0" x2="196.0" y2="56.0"/>
+  <line class="accent" x1="212.0" y1="44.0" x2="205.0" y2="56.0"/>
+  <line class="accent" x1="221.0" y1="44.0" x2="214.0" y2="56.0"/>
+  <line class="accent" x1="230.0" y1="44.0" x2="223.0" y2="56.0"/>
+  <line class="accent" x1="239.0" y1="44.0" x2="232.0" y2="56.0"/>
+  <line class="accent" x1="248.0" y1="44.0" x2="241.0" y2="56.0"/>
+  <line class="accent" x1="257.0" y1="44.0" x2="250.0" y2="56.0"/>
+  <line class="accent" x1="266.0" y1="44.0" x2="259.0" y2="56.0"/>
+  <line class="accent" x1="275.0" y1="44.0" x2="268.0" y2="56.0"/>
+  <circle class="pt-open" cx="92.0" cy="50.0" r="3.5"/>
+  <circle class="pt-open" cx="284.0" cy="50.0" r="3.5"/>
+  <text class="lbl-up" x="82.0" y="34.0">−2</text>
+  <text class="lbl-red" x="272.0" y="34.0">3m²</text>
+  <line class="axis" x1="36.0" y1="104.0" x2="355.0" y2="104.0" marker-end="url(#arr)"/>
+  <line class="blue" x1="44.0" y1="98.0" x2="37.0" y2="110.0"/>
+  <line class="blue" x1="53.0" y1="98.0" x2="46.0" y2="110.0"/>
+  <line class="blue" x1="62.0" y1="98.0" x2="55.0" y2="110.0"/>
+  <line class="blue" x1="71.0" y1="98.0" x2="64.0" y2="110.0"/>
+  <line class="blue" x1="80.0" y1="98.0" x2="73.0" y2="110.0"/>
+  <line class="blue" x1="89.0" y1="98.0" x2="82.0" y2="110.0"/>
+  <line class="blue" x1="98.0" y1="98.0" x2="91.0" y2="110.0"/>
+  <line class="blue" x1="107.0" y1="98.0" x2="100.0" y2="110.0"/>
+  <line class="blue" x1="116.0" y1="98.0" x2="109.0" y2="110.0"/>
+  <line class="blue" x1="125.0" y1="98.0" x2="118.0" y2="110.0"/>
+  <line class="blue" x1="134.0" y1="98.0" x2="127.0" y2="110.0"/>
+  <line class="blue" x1="143.0" y1="98.0" x2="136.0" y2="110.0"/>
+  <line class="blue" x1="152.0" y1="98.0" x2="145.0" y2="110.0"/>
+  <line class="blue" x1="212.0" y1="98.0" x2="205.0" y2="110.0"/>
+  <line class="blue" x1="221.0" y1="98.0" x2="214.0" y2="110.0"/>
+  <line class="blue" x1="230.0" y1="98.0" x2="223.0" y2="110.0"/>
+  <line class="blue" x1="239.0" y1="98.0" x2="232.0" y2="110.0"/>
+  <line class="blue" x1="248.0" y1="98.0" x2="241.0" y2="110.0"/>
+  <line class="blue" x1="257.0" y1="98.0" x2="250.0" y2="110.0"/>
+  <line class="blue" x1="266.0" y1="98.0" x2="259.0" y2="110.0"/>
+  <line class="blue" x1="275.0" y1="98.0" x2="268.0" y2="110.0"/>
+  <line class="blue" x1="284.0" y1="98.0" x2="277.0" y2="110.0"/>
+  <line class="blue" x1="293.0" y1="98.0" x2="286.0" y2="110.0"/>
+  <line class="blue" x1="302.0" y1="98.0" x2="295.0" y2="110.0"/>
+  <line class="blue" x1="311.0" y1="98.0" x2="304.0" y2="110.0"/>
+  <line class="blue" x1="320.0" y1="98.0" x2="313.0" y2="110.0"/>
+  <line class="blue" x1="329.0" y1="98.0" x2="322.0" y2="110.0"/>
+  <circle class="pt-open" cx="158.0" cy="104.0" r="3.5"/>
+  <circle class="pt" cx="210.0" cy="104.0" r="3.5"/>
+  <text class="lbl-blue" x="140.0" y="88.0">m + 2</text>
+  <text class="lbl-blue" x="198.0" y="88.0">m + 3</text>
+</svg>
