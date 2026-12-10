@@ -25,6 +25,9 @@
     <a class="sidebar-nav-item{% if page.title == 'Home' %} active{% endif %}" href="{{ '/' | absolute_url }}">
       <span class="sidebar-nav-label">{% t home %}</span>
     </a>
+    <a class="sidebar-nav-item{% if page.url contains '/thtt' %} active{% endif %}" href="{{ '/thtt/' | relative_url }}">
+      <span class="sidebar-nav-label">{% if current_lang == 'en' %}Math &amp; Youth Magazine (THTT){% else %}Tạp chí Toán học &amp; Tuổi trẻ{% endif %}</span>
+    </a>
 
     <div class="sidebar-section">
       <h4 class="sidebar-section-heading">{% t chapters %}</h4>
