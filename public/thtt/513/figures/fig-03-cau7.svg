@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 195" width="330" height="195">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .circ2 { stroke: #2563eb; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12.5px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="100.00" y1="55.00" x2="45.00" y2="155.00" class="line"/>
+  <line x1="100.00" y1="55.00" x2="290.00" y2="155.00" class="line"/>
+  <line x1="45.00" y1="155.00" x2="290.00" y2="155.00" class="line"/>
+  <line x1="100.00" y1="55.00" x2="100.00" y2="155.00" class="thin"/>
+  <line x1="100.00" y1="55.00" x2="155.00" y2="155.00" class="accent"/>
+  <polyline points="100.00,146.00 109.00,146.00 109.00,155.00" class="thin"/>
+  <circle cx="100.00" cy="55.00" r="2.3" class="pt"/>
+  <circle cx="45.00" cy="155.00" r="2.3" class="pt"/>
+  <circle cx="290.00" cy="155.00" r="2.3" class="pt"/>
+  <circle cx="100.00" cy="155.00" r="2.3" class="pt"/>
+  <circle cx="155.00" cy="155.00" r="2.3" class="pt"/>
+  <text x="100.00" y="45.00" text-anchor="middle" class="lbl">A</text>
+  <text x="35.00" y="169.00" text-anchor="middle" class="lbl">B</text>
+  <text x="302.00" y="167.00" text-anchor="middle" class="lbl">C</text>
+  <text x="100.00" y="173.00" text-anchor="middle" class="lbl">H</text>
+  <text x="155.00" y="173.00" text-anchor="middle" class="lbl">D</text>
+</svg>

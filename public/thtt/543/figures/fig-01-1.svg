@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 230" width="390" height="230">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .axis { stroke: #222; stroke-width: 1.4; fill: none; }
+    .grid { stroke: #dcdcdc; stroke-width: 0.7; fill: none; }
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-sec { stroke: #b71c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-aux { stroke: #444; stroke-width: 1.25; fill: none; }
+    .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .circle { stroke: #1a237e; stroke-width: 1.7; fill: none; }
+    .circle-aux { stroke: #555; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .shade { fill: #90caf9; fill-opacity: 0.35; stroke: none; }
+    .shade2 { fill: #ffcc80; fill-opacity: 0.35; stroke: none; }
+    .pt { fill: #111; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11.5px; fill: #222; }
+    .ang { stroke: #333; stroke-width: 1.1; fill: none; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#222"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b71c1c"/>
+    </marker>
+  </defs>
+
+  <line x1="55.00" y1="190.00" x2="219.54" y2="95.00" class="line"/>
+  <line x1="219.54" y1="95.00" x2="335.00" y2="190.00" class="line"/>
+  <line x1="55.00" y1="190.00" x2="335.00" y2="190.00" class="line"/>
+  <line x1="219.54" y1="95.00" x2="219.54" y2="190.00" class="line-aux"/>
+  <polyline points="210.54,190.00 210.54,181.00 219.54,181.00" class="ang"/>
+  <circle cx="55.00" cy="190.00" r="2.6" class="pt"/>
+  <circle cx="219.54" cy="95.00" r="2.6" class="pt"/>
+  <circle cx="335.00" cy="190.00" r="2.6" class="pt"/>
+  <circle cx="219.54" cy="190.00" r="2.6" class="pt"/>
+  <text x="43.00" y="196.00" class="lbl" text-anchor="middle">A</text>
+  <text x="219.54" y="85.00" class="lbl" text-anchor="middle">B</text>
+  <text x="347.00" y="196.00" class="lbl" text-anchor="middle">C</text>
+  <text x="219.54" y="208.00" class="lbl" text-anchor="middle">H</text>
+  <text x="100.00" y="182.00" class="lbl-rm" text-anchor="middle">30°</text>
+  <text x="125.27" y="136.50" class="lbl" text-anchor="middle">c</text>
+  <text x="289.27" y="136.50" class="lbl" text-anchor="middle">a</text>
+  <text x="205.54" y="146.50" class="lbl-sm" text-anchor="middle">c/2</text>
+  <text x="137.27" y="210.00" class="lbl-sm" text-anchor="middle">c√3 / 2</text>
+  <text x="281.27" y="210.00" class="lbl-sm" text-anchor="middle">b − c√3 / 2</text>
+
+</svg>

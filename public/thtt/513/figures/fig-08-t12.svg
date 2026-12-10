@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 340" width="410" height="340">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .circ2 { stroke: #2563eb; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12.5px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="85.00" cy="262.29" r="149.67" class="circ2"/>
+  <circle cx="285.00" cy="186.69" r="64.14" class="circ2"/>
+  <line x1="165.00" y1="50.63" x2="120.00" y2="407.80" class="line"/>
+  <line x1="165.00" y1="50.63" x2="345.00" y2="209.37" class="line"/>
+  <line x1="15.00" y1="130.00" x2="315.00" y2="130.00" class="line"/>
+  <line x1="120.00" y1="407.80" x2="345.00" y2="209.37" class="accent"/>
+  <line x1="165.00" y1="50.63" x2="225.00" y2="209.37" class="thin"/>
+  <line x1="165.00" y1="50.63" x2="15.00" y2="130.00" class="thin"/>
+  <line x1="165.00" y1="50.63" x2="315.00" y2="130.00" class="thin"/>
+  <line x1="155.00" y1="130.00" x2="225.00" y2="209.37" class="thin"/>
+  <line x1="255.00" y1="130.00" x2="225.00" y2="209.37" class="thin"/>
+  <line x1="120.00" y1="407.80" x2="225.00" y2="209.37" class="thin"/>
+  <line x1="345.00" y1="209.37" x2="225.00" y2="209.37" class="thin"/>
+  <line x1="15.00" y1="130.00" x2="225.00" y2="209.37" class="thin"/>
+  <line x1="315.00" y1="130.00" x2="225.00" y2="209.37" class="thin"/>
+  <circle cx="165.00" cy="50.63" r="2.3" class="pt"/>
+  <circle cx="155.00" cy="130.00" r="2.3" class="pt"/>
+  <circle cx="255.00" cy="130.00" r="2.3" class="pt"/>
+  <circle cx="195.00" cy="130.00" r="2.3" class="pt"/>
+  <circle cx="185.00" cy="103.54" r="2.3" class="pt"/>
+  <circle cx="225.00" cy="209.37" r="2.3" class="pt"/>
+  <circle cx="15.00" cy="130.00" r="2.3" class="pt"/>
+  <circle cx="315.00" cy="130.00" r="2.3" class="pt"/>
+  <circle cx="120.00" cy="407.80" r="2.3" class="pt"/>
+  <circle cx="345.00" cy="209.37" r="2.3" class="pt"/>
+  <text x="165.00" y="40.63" text-anchor="middle" class="lbl">A</text>
+  <text x="147.00" y="122.00" text-anchor="middle" class="lbl">B</text>
+  <text x="265.00" y="122.00" text-anchor="middle" class="lbl">C</text>
+  <text x="205.00" y="144.00" text-anchor="middle" class="lbl-sm">D</text>
+  <text x="195.00" y="101.54" text-anchor="middle" class="lbl-sm">I</text>
+  <text x="211.00" y="219.37" text-anchor="middle" class="lbl">Iₐ</text>
+  <text x="3.00" y="124.00" text-anchor="middle" class="lbl">E</text>
+  <text x="327.00" y="124.00" text-anchor="middle" class="lbl">F</text>
+  <text x="110.00" y="423.80" text-anchor="middle" class="lbl">M</text>
+  <text x="357.00" y="223.37" text-anchor="middle" class="lbl">N</text>
+</svg>

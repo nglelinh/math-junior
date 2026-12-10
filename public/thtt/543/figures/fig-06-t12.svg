@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 310" width="380" height="310">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .axis { stroke: #222; stroke-width: 1.4; fill: none; }
+    .grid { stroke: #dcdcdc; stroke-width: 0.7; fill: none; }
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-sec { stroke: #b71c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-aux { stroke: #444; stroke-width: 1.25; fill: none; }
+    .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .circle { stroke: #1a237e; stroke-width: 1.7; fill: none; }
+    .circle-aux { stroke: #555; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .shade { fill: #90caf9; fill-opacity: 0.35; stroke: none; }
+    .shade2 { fill: #ffcc80; fill-opacity: 0.35; stroke: none; }
+    .pt { fill: #111; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11.5px; fill: #222; }
+    .ang { stroke: #333; stroke-width: 1.1; fill: none; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#222"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b71c1c"/>
+    </marker>
+  </defs>
+
+  <circle cx="210.00" cy="155.00" r="105.00" class="circle"/>
+  <circle cx="179.67" cy="103.58" r="48.48" class="circle-aux"/>
+  <circle cx="211.61" cy="191.83" r="93.86" class="circle-aux"/>
+  <line x1="177.55" y1="55.14" x2="119.07" y2="207.50" class="line"/>
+  <line x1="119.07" y1="207.50" x2="305.16" y2="199.37" class="line"/>
+  <line x1="305.16" y1="199.37" x2="177.55" y2="55.14" class="line"/>
+  <line x1="177.55" y1="55.14" x2="186.38" y2="257.31" class="line-aux"/>
+  <line x1="119.07" y1="207.50" x2="227.49" y2="111.58" class="line-aux"/>
+  <line x1="305.16" y1="199.37" x2="145.69" y2="138.16" class="line-aux"/>
+  <line x1="-96.73" y1="216.92" x2="227.49" y2="111.58" class="line-aux"/>
+  <line x1="-96.73" y1="216.92" x2="119.07" y2="207.50" class="line-aux"/>
+  <line x1="-96.73" y1="216.92" x2="179.67" y2="103.58" class="line-aux"/>
+  <line x1="-96.73" y1="216.92" x2="204.07" y2="259.83" class="line-aux"/>
+  <line x1="177.55" y1="55.14" x2="212.11" y2="203.44" class="line-aux"/>
+  <line x1="172.39" y1="106.56" x2="204.07" y2="259.83" class="line-sec"/>
+  <line x1="172.39" y1="106.56" x2="212.11" y2="203.44" class="line-sec"/>
+  <circle cx="177.55" cy="55.14" r="2.2" class="pt"/>
+  <circle cx="119.07" cy="207.50" r="2.2" class="pt"/>
+  <circle cx="305.16" cy="199.37" r="2.2" class="pt"/>
+  <circle cx="184.08" cy="204.66" r="2.2" class="pt"/>
+  <circle cx="227.49" cy="111.58" r="2.2" class="pt"/>
+  <circle cx="145.69" cy="138.16" r="2.2" class="pt"/>
+  <circle cx="181.78" cy="152.01" r="2.2" class="pt"/>
+  <circle cx="179.67" cy="103.58" r="2.2" class="pt"/>
+  <circle cx="212.11" cy="203.44" r="2.2" class="pt"/>
+  <circle cx="199.19" cy="147.96" r="2.2" class="pt"/>
+  <circle cx="180.68" cy="126.79" r="2.2" class="pt"/>
+  <circle cx="204.07" cy="259.83" r="2.2" class="pt"/>
+  <circle cx="186.38" cy="257.31" r="2.2" class="pt"/>
+  <circle cx="-96.73" cy="216.92" r="2.2" class="pt"/>
+  <circle cx="172.39" cy="106.56" r="2.2" class="pt"/>
+  <circle cx="186.59" cy="124.87" r="2.2" class="pt"/>
+  <text x="173.55" y="45.14" class="lbl" text-anchor="middle">A</text>
+  <text x="109.07" y="221.50" class="lbl" text-anchor="middle">B</text>
+  <text x="317.16" y="207.37" class="lbl" text-anchor="middle">C</text>
+  <text x="192.08" y="218.66" class="lbl" text-anchor="middle">D</text>
+  <text x="237.49" y="107.58" class="lbl" text-anchor="middle">E</text>
+  <text x="135.69" y="132.16" class="lbl" text-anchor="middle">F</text>
+  <text x="171.78" y="162.01" class="lbl" text-anchor="middle">H</text>
+  <text x="189.67" y="99.58" class="lbl" text-anchor="middle">M</text>
+  <text x="214.11" y="218.44" class="lbl" text-anchor="middle">N</text>
+  <text x="209.19" y="151.96" class="lbl" text-anchor="middle">U</text>
+  <text x="188.68" y="122.79" class="lbl" text-anchor="middle">T</text>
+  <text x="210.07" y="273.83" class="lbl" text-anchor="middle">K</text>
+  <text x="176.38" y="269.31" class="lbl" text-anchor="middle">Q</text>
+  <text x="-106.73" y="222.92" class="lbl" text-anchor="middle">P</text>
+  <text x="162.39" y="100.56" class="lbl" text-anchor="middle">I</text>
+
+</svg>
