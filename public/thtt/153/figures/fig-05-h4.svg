@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 290" width="330" height="290" role="img" aria-label="Hình Bài toán 3: Tứ diện vuông ABCD và hình chiếu A' của A lên mặt phẳng (BCD)">
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.35; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; stroke-linecap: round; }
+    .dashed-teal { stroke: #0f766e; stroke-width: 1.3; stroke-dasharray: 4.5,3.5; fill: none; }
+    .dashed-red { stroke: #be123c; stroke-width: 1.3; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.15; fill: none; }
+    .arc { stroke: #be123c; stroke-width: 1.3; fill: none; }
+    .arc-blue { stroke: #1d4ed8; stroke-width: 1.3; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="330" height="290" rx="8"/>
+  <polygon class="main-fill" points="74.0,44.0 278.0,260.0 264.0,82.0"/>
+  <line class="main" x1="74.0" y1="226.0" x2="74.0" y2="44.0"/>
+  <line class="main" x1="74.0" y1="226.0" x2="278.0" y2="260.0"/>
+  <line class="dashed" x1="74.0" y1="226.0" x2="264.0" y2="82.0"/>
+  <line class="dashed-red" x1="74.0" y1="226.0" x2="182.0" y2="132.0"/>
+  <line class="aux" x1="74.0" y1="44.0" x2="182.0" y2="132.0"/>
+  <line class="aux" x1="278.0" y1="260.0" x2="182.0" y2="132.0"/>
+  <line class="aux" x1="264.0" y1="82.0" x2="182.0" y2="132.0"/>
+  <polyline class="ra" points="74.0,215.0 84.9,216.8 84.9,227.8"/>
+  <polyline class="ra" points="74.0,215.0 82.8,208.4 82.8,219.4"/>
+  <circle class="pt" cx="74.0" cy="226.0" r="2.8"/>
+  <circle class="pt" cx="74.0" cy="44.0" r="2.8"/>
+  <circle class="pt" cx="278.0" cy="260.0" r="2.8"/>
+  <circle class="pt" cx="264.0" cy="82.0" r="2.8"/>
+  <circle class="pt" cx="182.0" cy="132.0" r="2.8"/>
+  <text class="lbl" x="58.0" y="236.0">A</text>
+  <text class="lbl" x="58.0" y="48.0">B</text>
+  <text class="lbl" x="285.0" y="270.0">C</text>
+  <text class="lbl" x="271.0" y="86.0">D</text>
+  <text class="lbl-red" x="189.0" y="124.0">A′</text>
+</svg>
