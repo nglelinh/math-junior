@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 295" width="410" height="295" role="img" aria-label="Hình Bài 12/150: Dựng hai đường tròn (O1), (O2) biết phương tiếp tuyến chung trong và ngoài">
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.35; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4.5,3.5; fill: none; stroke-linecap: round; }
+    .dashed-teal { stroke: #0f766e; stroke-width: 1.3; stroke-dasharray: 4.5,3.5; fill: none; }
+    .dashed-red { stroke: #be123c; stroke-width: 1.3; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.15; fill: none; }
+    .arc { stroke: #be123c; stroke-width: 1.3; fill: none; }
+    .arc-blue { stroke: #1d4ed8; stroke-width: 1.3; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="410" height="295" rx="8"/>
+  <circle class="main-fill" cx="115.0" cy="150.0" r="76.0"/>
+  <circle class="main-fill" cx="305.0" cy="178.0" r="42.0"/>
+  <line class="accent" x1="85.5" y1="59.9" x2="375.7" y2="157.5"/>
+  <line class="blue" x1="106.3" y1="242.3" x2="350.2" y2="104.1"/>
+  <line class="aux" x1="115.0" y1="150.0" x2="139.2" y2="78.0"/>
+  <line class="aux" x1="115.0" y1="150.0" x2="152.5" y2="216.1"/>
+  <line class="aux" x1="305.0" y1="178.0" x2="318.4" y2="138.2"/>
+  <line class="aux" x1="305.0" y1="178.0" x2="284.3" y2="141.5"/>
+  <line class="dashed" x1="115.0" y1="150.0" x2="300.6" y2="132.2"/>
+  <line class="dashed" x1="305.0" y1="178.0" x2="300.6" y2="132.2"/>
+  <polyline class="ra" points="136.7,85.5 144.3,88.1 146.8,80.5"/>
+  <polyline class="ra" points="316.0,145.3 308.9,142.9 311.3,135.8"/>
+  <polyline class="ra" points="148.5,209.2 155.5,205.2 159.4,212.2"/>
+  <polyline class="ra" points="288.0,148.0 281.5,151.7 277.8,145.2"/>
+  <circle class="pt" cx="115.0" cy="150.0" r="2.8"/>
+  <circle class="pt" cx="305.0" cy="178.0" r="2.8"/>
+  <circle class="pt" cx="139.2" cy="78.0" r="2.8"/>
+  <circle class="pt" cx="318.4" cy="138.2" r="2.8"/>
+  <circle class="pt" cx="152.5" cy="216.1" r="2.8"/>
+  <circle class="pt" cx="284.3" cy="141.5" r="2.8"/>
+  <circle class="pt" cx="300.6" cy="132.2" r="2.8"/>
+  <text class="lbl" x="93.0" y="160.0">O<tspan dy='3' font-size='11'>1</tspan></text>
+  <text class="lbl" x="313.0" y="194.0">O<tspan dy='3' font-size='11'>2</tspan></text>
+  <text class="lbl" x="141.2" y="68.0">E</text>
+  <text class="lbl" x="322.4" y="128.2">F</text>
+  <text class="lbl" x="156.5" y="234.1">Q</text>
+  <text class="lbl" x="269.3" y="137.5">R</text>
+  <text class="lbl-red" x="304.6" y="120.2">P</text>
+  <text class="lbl-red" x="367.7" y="149.5">b′</text>
+  <text class="lbl" x="334.2" y="118.1">a′</text>
+</svg>
