@@ -25,9 +25,6 @@
     <a class="sidebar-nav-item{% if page.title == 'Home' %} active{% endif %}" href="{{ '/' | absolute_url }}">
       <span class="sidebar-nav-label">{% t home %}</span>
     </a>
-    <a class="sidebar-nav-item{% if page.url contains '/thtt' %} active{% endif %}" href="{{ '/thtt/' | relative_url }}">
-      <span class="sidebar-nav-label">{% if current_lang == 'en' %}Math &amp; Youth Magazine (THTT){% else %}Tạp chí Toán học &amp; Tuổi trẻ{% endif %}</span>
-    </a>
 
     <div class="sidebar-section">
       <h4 class="sidebar-section-heading">{% t chapters %}</h4>
@@ -55,6 +52,44 @@
         <div class="sidebar-nav-item" style="color: #999; font-style: italic;">{% t content_updating %}</div>
       {% endif %}
     </div>
+
+    {% if site.data.thtt_issues.issues.size > 0 %}
+    <div class="sidebar-section sidebar-section-thtt">
+      <h4 class="sidebar-section-heading">{% if current_lang == 'en' %}Math &amp; Youth Magazine{% else %}Toán học &amp; Tuổi trẻ{% endif %}</h4>
+      <a class="sidebar-nav-item{% if page.url == '/thtt/' %} active{% endif %}" href="{{ '/thtt/' | relative_url }}">
+        <span class="sidebar-nav-label">{% if current_lang == 'en' %}All issues{% else %}Tất cả các số{% endif %}</span>
+      </a>
+      {% for issue in site.data.thtt_issues.issues %}
+        {% assign issue_key = issue.issue | append: "" %}
+        {% assign thtt_id = "nav-thtt-" | append: issue_key %}
+        {% assign in_issue = false %}
+        {% assign page_issue_key = page.issue | append: "" %}
+        {% if page.url contains '/thtt/' and page_issue_key == issue_key %}{% assign in_issue = true %}{% endif %}
+        <div class="sidebar-chapter{% if in_issue %} is-current{% endif %}">
+          {% if issue.articles.size > 0 %}
+          <input type="checkbox" class="sidebar-chapter-checkbox" id="{{ thtt_id }}"{% if in_issue %} checked{% endif %} aria-controls="lessons-{{ thtt_id }}" aria-label="Số {{ issue_key }}">
+          {% endif %}
+          <div class="sidebar-chapter-head">
+            <a class="sidebar-nav-item sidebar-chapter-link{% if page.url == issue.url %} active{% endif %}" href="{{ issue.url | relative_url }}">
+              <span class="sidebar-chapter-titles"><span class="sidebar-nav-label">Số {{ issue_key }} ({{ issue.month }}/{{ issue.year }})</span></span>
+            </a>
+            {% if issue.articles.size > 0 %}
+            <label class="sidebar-chapter-toggle" for="{{ thtt_id }}"><span class="sidebar-chapter-caret" aria-hidden="true"></span></label>
+            {% endif %}
+          </div>
+          {% if issue.articles.size > 0 %}
+          <div class="sidebar-lessons" id="lessons-{{ thtt_id }}">
+            {% for art in issue.articles %}
+            <a class="sidebar-nav-item sidebar-lesson{% if page.url == art.url %} active{% endif %}" href="{{ art.url | relative_url }}">
+              <span class="sidebar-lesson-title">{{ art.title | escape }}</span>
+            </a>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+    {% endif %}
   </nav>
 
   <div class="sidebar-item">
