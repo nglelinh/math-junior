@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(29, 78, 137, 0.14); stroke: #1d4e89; stroke-width: 1.4; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1a2a3a"/>
+    </marker>
+    <marker id="arr-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1d4e89"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#b83227"/>
+    </marker>
+  </defs>
+  <!-- Pentagon EFGHK -->
+  <polygon class="shade" points="88.2,153.0 183.2,213.0 211.8,208.6 195.0,169.4 153.2,143.0"/>
+  <!-- Visible edges of rhombohedron -->
+  <line class="line" x1="45.0" y1="225.0" x2="105.0" y2="125.0"/>  <line class="line" x1="105.0" y1="125.0" x2="230.0" y2="135.0"/>  <line class="line" x1="230.0" y1="135.0" x2="170.0" y2="235.0"/>  <line class="line" x1="170.0" y1="235.0" x2="45.0" y2="225.0"/>
+  <line class="line" x1="105.0" y1="125.0" x2="200.0" y2="65.0"/>  <line class="line" x1="200.0" y1="65.0" x2="325.0" y2="75.0"/>  <line class="line" x1="325.0" y1="75.0" x2="230.0" y2="135.0"/>
+  <line class="line" x1="325.0" y1="75.0" x2="265.0" y2="175.0"/>  <line class="line" x1="265.0" y1="175.0" x2="170.0" y2="235.0"/>
+  <!-- Hidden edges -->
+  <line class="dash" x1="45.0" y1="225.0" x2="140.0" y2="165.0"/>  <line class="dash" x1="140.0" y1="165.0" x2="200.0" y2="65.0"/>  <line class="dash" x1="140.0" y1="165.0" x2="265.0" y2="175.0"/>
+  <!-- Reference triangle A'MD -->
+  <line class="thin" x1="75.0" y1="175.0" x2="170.0" y2="235.0"/>  <line class="dash" x1="75.0" y1="175.0" x2="140.0" y2="165.0"/>  <line class="dash" x1="140.0" y1="165.0" x2="170.0" y2="235.0"/>
+  <!-- Points -->
+  <circle class="dot" cx="45.0" cy="225.0" r="2.3"/>
+  <circle class="dot" cx="105.0" cy="125.0" r="2.3"/>
+  <circle class="dot" cx="230.0" cy="135.0" r="2.3"/>
+  <circle class="dot" cx="170.0" cy="235.0" r="2.3"/>
+  <circle class="dot" cx="140.0" cy="165.0" r="2.3"/>
+  <circle class="dot" cx="200.0" cy="65.0" r="2.3"/>
+  <circle class="dot" cx="325.0" cy="75.0" r="2.3"/>
+  <circle class="dot" cx="265.0" cy="175.0" r="2.3"/>
+  <circle class="dot" cx="75.0" cy="175.0" r="2.3"/>
+  <circle class="dot" cx="200.0" cy="185.0" r="2.3"/>
+  <circle class="dot" cx="88.2" cy="153.0" r="2.3"/>
+  <circle class="dot" cx="153.2" cy="143.0" r="2.3"/>
+  <circle class="dot" cx="183.2" cy="213.0" r="2.3"/>
+  <circle class="dot" cx="211.8" cy="208.6" r="2.3"/>
+  <circle class="dot" cx="195.0" cy="169.4" r="2.3"/>
+  <!-- Labels -->
+  <text class="lbl" x="31.0" y="235.0">A</text>
+  <text class="lbl" x="91.0" y="121.0">B</text>
+  <text class="lbl" x="236.0" y="131.0">C</text>
+  <text class="lbl" x="174.0" y="249.0">D</text>
+  <text class="lbl" x="126.0" y="169.0">A'</text>
+  <text class="lbl" x="196.0" y="57.0">B'</text>
+  <text class="lbl" x="331.0" y="71.0">C'</text>
+  <text class="lbl" x="273.0" y="181.0">D'</text>
+  <text class="lbl" x="59.0" y="179.0">M</text>
+  <text class="lbl" x="208.0" y="189.0">N</text>
+  <text class="lbl" x="74.2" y="151.0">E</text>
+  <text class="lbl" x="151.2" y="135.0">F</text>
+  <text class="lbl" x="189.2" y="227.0">G</text>
+  <text class="lbl" x="217.8" y="220.6">H</text>
+  <text class="lbl" x="201.0" y="163.4">K</text>
+  <text class="lbl" x="107.5" y="246.0">a</text>
+</svg>

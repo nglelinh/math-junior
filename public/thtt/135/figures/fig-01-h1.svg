@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 200" width="365" height="200">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(29, 78, 137, 0.14); stroke: #1d4e89; stroke-width: 1.4; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1a2a3a"/>
+    </marker>
+    <marker id="arr-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1d4e89"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#b83227"/>
+    </marker>
+  </defs>
+  <line class="line" x1="25" y1="120" x2="335" y2="120" marker-end="url(#arr)"/>
+  <circle class="accent" cx="105.0" cy="120.0" r="34.0"/>
+  <circle class="accent" cx="245.0" cy="120.0" r="56.0"/>
+  <path class="accent" d="M 73.5 132.7 A 34.0 34.0 0 0 0 78.2 140.9" marker-end="url(#arr-acc)"/>
+  <path class="accent" d="M 278.7 164.7 A 56.0 56.0 0 0 0 289.7 153.7" marker-end="url(#arr-acc)"/>
+  <line class="red" x1="72.0" y1="90.8" x2="263.9" y2="60.3"/>
+  <line class="thin" x1="105.0" y1="120.0" x2="99.7" y2="86.4"/>
+  <line class="thin" x1="245.0" y1="120.0" x2="236.2" y2="64.7"/>
+  <circle class="dot" cx="105.0" cy="120.0" r="2.5"/>
+  <circle class="dot" cx="245.0" cy="120.0" r="2.5"/>
+  <circle class="dot" cx="99.7" cy="86.4" r="2.3"/>
+  <circle class="dot" cx="236.2" cy="64.7" r="2.3"/>
+  <text class="lbl" x="342" y="124">D</text>
+  <text class="lbl" x="99.0" y="138.0">a<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="239.0" y="138.0">a<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="108.3" y="107.2">b<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="248.6" y="96.3">b<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="161.9" y="65.6">d</text>
+</svg>

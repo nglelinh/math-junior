@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" width="340" height="220">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; stroke-linejoin: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red-dash { stroke: #b83227; stroke-width: 1.4; fill: none; stroke-dasharray: 5,3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .dot-accent { fill: #1d4e89; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 13px; font-style: normal; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Times, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .sub { font-size: 10px; font-style: normal; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a2a3a"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b83227"/>
+    </marker>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#1d4e89" opacity="0.45"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#b83227" stroke-width="0.9" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <!-- Fixed direction arrow -->
+  <line class="line" x1="255" y1="22" x2="315" y2="22" marker-end="url(#arr)"/>
+  <!-- Polygon S -->
+  <polygon class="accent" points="42,58 102,42 128,106 158,42 212,86 196,120 232,96 298,138 272,198 196,176 138,202 152,166 112,146 68,148"/>
+  <!-- Ray 1 (y=86): 1, 2, and vertex type 2 (3) -->
+  <line class="red" x1="85" y1="86" x2="295" y2="86" marker-end="url(#arr-red)"/>
+  <circle class="dot" cx="85" cy="86" r="2.6"/>
+  <circle class="dot-accent" cx="119.9" cy="86" r="2.5"/>
+  <circle class="dot-accent" cx="137.4" cy="86" r="2.5"/>
+  <circle class="dot-accent" cx="212" cy="86" r="2.8"/>
+  <text class="lbl" x="74" y="90">P</text>
+  <text class="lbl-rm" x="115" y="100">1</text>
+  <text class="lbl-rm" x="142" y="100">2</text>
+  <text class="lbl-rm" x="219" y="81">3</text>
+  <!-- Ray 2 (y=120): vertex type 1 (not counted), edge (1) -->
+  <line class="red" x1="158" y1="120" x2="315" y2="120" marker-end="url(#arr-red)"/>
+  <circle class="dot" cx="158" cy="120" r="2.6"/>
+  <circle fill="#fff" stroke="#b83227" stroke-width="1.5" cx="196" cy="120" r="3.2"/>
+  <circle class="dot-accent" cx="269.7" cy="120" r="2.5"/>
+  <text class="lbl" x="146" y="124">P</text>
+  <text class="lbl-rm" x="275" y="114">1</text>
+  <!-- Ray 3 (y=166): vertex type 2 (1), edge (2) -->
+  <line class="red" x1="108" y1="166" x2="315" y2="166" marker-end="url(#arr-red)"/>
+  <circle class="dot" cx="108" cy="166" r="2.6"/>
+  <circle class="dot-accent" cx="152" cy="166" r="2.8"/>
+  <circle class="dot-accent" cx="285.9" cy="166" r="2.5"/>
+  <text class="lbl" x="96" y="170">P</text>
+  <text class="lbl-rm" x="157" y="160">1</text>
+  <text class="lbl-rm" x="292" y="160">2</text>
+</svg>

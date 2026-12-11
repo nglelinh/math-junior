@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 185" width="360" height="185">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; stroke-linejoin: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red-dash { stroke: #b83227; stroke-width: 1.4; fill: none; stroke-dasharray: 5,3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .dot-accent { fill: #1d4e89; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 13px; font-style: normal; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Times, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .sub { font-size: 10px; font-style: normal; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a2a3a"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b83227"/>
+    </marker>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#1d4e89" opacity="0.45"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#b83227" stroke-width="0.9" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <!-- Axes -->
+  <line class="line" x1="25" y1="105" x2="345" y2="105" marker-end="url(#arr)"/>
+  <line class="line" x1="45" y1="170" x2="45" y2="18" marker-end="url(#arr)"/>
+  <!-- Dashed verticals at i and i+100 -->
+  <line class="dash" x1="117" y1="105" x2="117" y2="151"/>
+  <line class="dash" x1="247" y1="105" x2="247" y2="151"/>
+  <line class="thin" x1="45" y1="151" x2="330" y2="151" stroke-dasharray="3,3"/>
+  <!-- Graph -->
+  <polyline class="accent" points="45,105 63,77 89,69 107,121 117,151 137,127 153,73 175,105 193,77 219,69 237,121 247,151 267,127 283,73 305,105 321,80"/>
+  <!-- Key dots -->
+  <circle class="dot" cx="45" cy="105" r="2.4"/>
+  <circle class="dot" cx="175" cy="105" r="2.4"/>
+  <circle class="dot" cx="305" cy="105" r="2.4"/>
+  <circle class="dot-accent" cx="117" cy="151" r="2.8"/>
+  <circle class="dot-accent" cx="247" cy="151" r="2.8"/>
+  <!-- Labels -->
+  <text class="lbl" x="340" y="121">x</text>
+  <text class="lbl" x="53" y="26">y</text>
+  <text class="lbl-rm" x="36" y="120">0</text>
+  <text class="lbl-rm" x="63" y="120">1</text>
+  <text class="lbl" x="117" y="98" text-anchor="middle">i</text>
+  <text class="lbl-rm" x="175" y="121" text-anchor="middle">100</text>
+  <text class="lbl" x="247" y="98" text-anchor="middle">i+100</text>
+  <text class="lbl-rm" x="305" y="121" text-anchor="middle">200</text>
+</svg>

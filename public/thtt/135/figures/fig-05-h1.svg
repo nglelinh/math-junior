@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 212" width="325" height="212">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(29, 78, 137, 0.14); stroke: #1d4e89; stroke-width: 1.4; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1a2a3a"/>
+    </marker>
+    <marker id="arr-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1d4e89"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#b83227"/>
+    </marker>
+  </defs>
+  <!-- Loop I -->
+  <ellipse class="line" cx="85" cy="70" rx="45" ry="38"/>
+  <path class="red" stroke-width="5" d="M 65 36 A 45 38 0 0 1 105 36"/>
+  <circle class="dot" cx="85" cy="32" r="3"/>
+  <text class="lbl" x="80" y="22">m</text>
+  <text class="lbl" x="79" y="52">B</text>
+  <text class="lbl-rm" x="81" y="80">I</text>
+
+  <!-- Loop II (broken at m') -->
+  <path class="line" d="M 218 42 C 200 58, 198 102, 240 108 C 282 112, 290 70, 274 44"/>
+  <path class="red" stroke-width="5" d="M 278 52 C 276 48, 274 44, 271 41"/>
+  <circle class="dot" cx="218" cy="42" r="3"/>
+  <text class="lbl" x="205" y="34">m'</text>
+  <text class="lbl" x="282" y="48">B'</text>
+  <text class="lbl-rm" x="236" y="80">II</text>
+
+  <!-- Loop III (continuous deformation) -->
+  <path class="line" d="M 118 165 C 110 140, 150 132, 170 144 C 190 156, 222 140, 228 164 C 234 190, 195 198, 168 194 C 140 190, 124 185, 118 165 Z"/>
+  <path class="red" stroke-width="5" d="M 134 143 C 145 138, 158 139, 168 143"/>
+  <circle class="dot" cx="151" cy="139" r="3"/>
+  <text class="lbl" x="146" y="129">m'</text>
+  <text class="lbl" x="134" y="160">B'</text>
+  <text class="lbl-rm" x="166" y="177">III</text>
+</svg>
