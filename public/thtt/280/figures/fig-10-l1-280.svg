@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 155">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0f766e; stroke-width: 1.8; fill: none; }
+    .red { stroke: #be185d; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <!-- I(75,28), A(40,95), B(285,130) -->
+  <line x1="75" y1="28" x2="40" y2="95" class="red"/>
+  <line x1="75" y1="28" x2="285" y2="130" class="red"/>
+  <line x1="40" y1="95" x2="285" y2="130" stroke="#be185d" stroke-width="2.6"/>
+  <line x1="185" y1="130" x2="285" y2="130" class="thin"/>
+  <text x="72" y="22" class="lbl">I</text>
+  <text x="26" y="102" class="lbl">A</text>
+  <text x="292" y="135" class="lbl">B</text>
+  <text x="52" y="92" class="lbl" style="font-size:14px;">α₁</text>
+  <text x="230" y="114" class="lbl" style="font-size:14px;">α₂</text>
+  <text x="220" y="128" class="lbl" style="font-size:14px;">α</text>
+</svg>

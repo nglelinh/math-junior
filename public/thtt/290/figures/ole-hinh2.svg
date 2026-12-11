@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <style>
+    .line { stroke: #be123c; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #be123c; stroke-width: 1.0; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 13px; fill: #be123c; }
+  </style>
+  <circle cx="175" cy="130" r="95" class="line"/>
+  <polygon points="104.4,66.4 94.4,180.3 255.6,180.3 233.5,55.1" class="line"/>
+  <polygon points="233.5,155.8 243.5,41.9 82.3,41.9 104.4,167.1" class="thin"/>
+  <line x1="175.0" y1="180.3" x2="168.9" y2="60.8" class="thin"/>
+  <line x1="244.5" y1="117.7" x2="99.4" y2="123.4" class="thin"/>
+  <line x1="104.4" y1="66.4" x2="233.5" y2="155.8" class="thin"/>
+  <line x1="104.4" y1="66.4" x2="104.4" y2="167.1" class="thin"/>
+  <line x1="233.5" y1="55.1" x2="233.5" y2="155.8" class="thin"/>
+  <line x1="175" y1="130" x2="162.9" y2="92.3" class="line"/>
+  <line x1="175" y1="130" x2="233.5" y2="155.8" class="thin"/>
+  <line x1="162.9" y1="92.3" x2="233.5" y2="155.8" class="thin"/>
+  <circle cx="175" cy="130" r="2.2" fill="#be123c"/>
+  <circle cx="172.0" cy="120.6" r="2" fill="#be123c"/>
+  <circle cx="168.9" cy="111.1" r="2" fill="#be123c"/>
+  <circle cx="162.9" cy="92.3" r="2.2" fill="#be123c"/>
+  <text x="90.4" y="62.4" class="lbl">A</text>
+  <text x="79.4" y="188.3" class="lbl">B</text>
+  <text x="260.6" y="188.3" class="lbl">C</text>
+  <text x="237.5" y="51.1" class="lbl">D</text>
+  <text x="237.5" y="165.8" class="lbl">A<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="247.5" y="38.9" class="lbl">B<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="68.3" y="38.9" class="lbl">C<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="90.4" y="179.1" class="lbl">D<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="170.0" y="195.3" class="lbl">M</text>
+  <text x="164.9" y="54.8" class="lbl">N</text>
+  <text x="249.5" y="119.7" class="lbl">P</text>
+  <text x="85.4" y="125.4" class="lbl">Q</text>
+  <text x="178" y="142" class="lbl">O</text>
+  <text x="148.9" y="88.3" class="lbl">O<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="156.9" y="114.1" class="lbl">F</text>
+  <text x="177.0" y="124.6" class="lbl">E</text>
+  <text x="206.2" y="154.9" class="lbl">A<tspan dy="3" font-size="9">2</tspan></text>
+</svg>

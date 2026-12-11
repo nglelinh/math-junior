@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 130" width="240" height="130">
+  <defs>
+    <marker id="v2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b71c1c"/>
+    </marker>
+  </defs>
+  <style>
+    .vec { fill: none; stroke: #b71c1c; stroke-width: 1.5; marker-end: url(#v2); }
+    .lbl { font-family: serif; font-size: 13px; fill: #b71c1c; }
+  </style>
+  <!-- Origin (55, 65) -->
+  <line x1="55" y1="65" x2="55" y2="18" class="vec"/>
+  <line x1="55" y1="65" x2="55" y2="112" class="vec"/>
+  <line x1="55" y1="65" x2="210" y2="65" class="vec"/>
+  <line x1="55" y1="65" x2="115" y2="65" class="vec"/>
+  <text x="28" y="24" class="lbl">U_L</text>
+  <text x="28" y="114" class="lbl">U_C</text>
+  <text x="78" y="54" class="lbl">I_C</text>
+  <text x="78" y="83" class="lbl">I_A, I</text>
+  <text x="165" y="83" class="lbl">U_R = U</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0f766e; stroke-width: 1.8; fill: none; }
+    .red { stroke: #be185d; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <!-- Circumcircle of ABC: O(165,120) r=68 -->
+  <circle cx="165" cy="120" r="68" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+  <!-- A(135,58), B(118,168), C(195,181) -->
+  <polygon points="135,58 118,168 195,181" fill="none" stroke="#0f766e" stroke-width="1.8"/>
+  <!-- Excenters Ic(35,88), Ib(295,30), Ia(168,238) -->
+  <polygon points="35,88 295,30 168,238" fill="none" stroke="#0f766e" stroke-width="1.3"/>
+  <!-- Altitudes IaA, IbB, IcC meeting at I(148,148) -->
+  <line x1="168" y1="238" x2="135" y2="58" class="thin"/>
+  <line x1="295" y1="30" x2="118" y2="168" class="thin"/>
+  <line x1="35" y1="88" x2="195" y2="181" class="thin"/>
+  <!-- Points O(165,120), J(182,92) -->
+  <line x1="148" y1="148" x2="182" y2="92" class="dash"/>
+  <circle cx="148" cy="148" r="2.6" class="pt"/>
+  <circle cx="165" cy="120" r="2.6" class="pt"/>
+  <circle cx="182" cy="92" r="2.6" class="pt"/>
+  <text x="130" y="50" class="lbl">A</text>
+  <text x="102" y="176" class="lbl">B</text>
+  <text x="200" y="190" class="lbl">C</text>
+  <text x="152" y="156" class="lbl">I</text>
+  <text x="171" y="122" class="lbl">O</text>
+  <text x="188" y="92" class="lbl">J</text>
+  <text x="172" y="250" class="lbl">Iₐ</text>
+  <text x="298" y="34" class="lbl">I_b</text>
+  <text x="20" y="92" class="lbl">I_c</text>
+</svg>

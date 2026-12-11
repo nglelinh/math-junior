@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <!-- Center O=(210,165), R=45 -->
+  <circle cx="210" cy="165" r="45" class="line"/>
+  <line x1="20" y1="165" x2="345" y2="165" class="line"/>
+  <line x1="210" y1="30" x2="210" y2="225" class="line"/>
+  <!-- P=(210,120), N=(210,75), A=(255,165), C=(165,165), D=(210,210) -->
+  <!-- M=(210+45+63.6, 165)=(318.6, 165) -->
+  <circle cx="255" cy="165" r="63.6" class="thin" clip-path="none" opacity="0.6"/>
+  <line x1="210" y1="120" x2="255" y2="165" class="line"/>
+  <line x1="210" y1="75" x2="318.6" y2="165" class="accent"/>
+  <!-- B on circle at 60 deg: (210+22.5, 165-39)=(232.5,126), H=(232.5,165) -->
+  <line x1="232.5" y1="45" x2="232.5" y2="210" class="thin"/>
+  <line x1="210" y1="210" x2="232.5" y2="126" class="line"/>
+  <line x1="210" y1="165" x2="232.5" y2="126" class="line"/>
+  <line x1="210" y1="120" x2="255" y2="165" class="line"/>
+  <line x1="210" y1="120" x2="232.5" y2="126" class="thin"/>
+  <!-- E, F on left -->
+  <circle cx="75" cy="165" r="2.2" class="pt"/>
+  <circle cx="114" cy="165" r="2.2" class="pt"/>
+  <circle cx="165" cy="165" r="2.2" class="pt"/>
+  <circle cx="210" cy="165" r="2.2" class="pt"/>
+  <circle cx="232.5" cy="165" r="2.2" class="pt"/>
+  <circle cx="255" cy="165" r="2.2" class="pt"/>
+  <circle cx="318.6" cy="165" r="2.2" class="pt"/>
+  <circle cx="210" cy="120" r="2.2" class="pt"/>
+  <circle cx="210" cy="75" r="2.2" class="pt"/>
+  <circle cx="232.5" cy="126" r="2.2" class="pt"/>
+  <circle cx="210" cy="210" r="2.2" class="pt"/>
+  <text x="72" y="182" class="it">E</text>
+  <text x="110" y="182" class="it">F</text>
+  <text x="150" y="182" class="it">C</text>
+  <text x="196" y="182" class="it">O</text>
+  <text x="224" y="182" class="it">H</text>
+  <text x="258" y="182" class="it">A</text>
+  <text x="315" y="182" class="it">M</text>
+  <text x="195" y="118" class="it">P</text>
+  <text x="195" y="75" class="it">N</text>
+  <text x="236" y="122" class="it">B</text>
+  <text x="236" y="50" class="it">K</text>
+  <text x="215" y="224" class="it">D</text>
+  <text x="180" y="248" text-anchor="middle" class="it">Hình 2</text>
+
+</svg>

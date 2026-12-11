@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 260" width="270" height="260">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #2f855a; stroke-width: 1.6; fill: none; }
+    .fill-soft { fill: #ebf8ff; stroke: #2b6cb0; stroke-width: 1.4; }
+    .fill-accent { fill: #fff5f5; stroke: #c53030; stroke-width: 1.4; }
+    .fill-green { fill: #f0fff4; stroke: #2f855a; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a202c; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+    .sub { font-size: 10px; }
+    .pt { fill: #1a365d; }
+  </style>
+
+
+  <circle cx="135" cy="130" r="93.9" class="line"/>
+  <circle cx="135" cy="130" r="59.4" class="line"/>
+  <circle cx="135" cy="130" r="42.0" class="line"/>
+  <!-- Axes -->
+  <line x1="20" y1="130" x2="252" y2="130" class="thin"/>
+  <polygon points="252,130 245,127 245,133" fill="#4a5568"/>
+  <line x1="135" y1="248" x2="135" y2="14" class="thin"/>
+  <polygon points="135,14 132,21 138,21" fill="#4a5568"/>
+  <!-- Triangle A0 B0 C0 -->
+  <polygon points="177.0,130.0 93.0,88.0 93.0,214.0" class="fill-accent" fill-opacity="0.22"/>
+  <polygon points="177.0,130.0 93.0,88.0 93.0,214.0" class="accent"/>
+  <!-- Labels -->
+  <text x="245" y="144" class="lbl">x</text>
+  <text x="20" y="144" class="lbl">x'</text>
+  <text x="121" y="22" class="lbl">y</text>
+  <text x="121" y="246" class="lbl">y'</text>
+  <text x="121" y="144" class="lbl">O</text>
+  <text x="182.0" y="124.0" class="lbl">A<tspan dy="3" class="sub">0</tspan></text>
+  <text x="75.0" y="82.0" class="lbl">B<tspan dy="3" class="sub">0</tspan></text>
+  <text x="75.0" y="228.0" class="lbl">C<tspan dy="3" class="sub">0</tspan></text>
+  <text x="149" y="85.0" class="txt">(v<tspan dy="2" class="sub">1</tspan>)</text>
+  <text x="173" y="78.6" class="txt">(v<tspan dy="2" class="sub">2</tspan>)</text>
+  <text x="209" y="64.1" class="txt">(v<tspan dy="2" class="sub">3</tspan>)</text>
+
+</svg>

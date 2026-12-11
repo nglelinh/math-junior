@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+  <defs>
+    <marker id="v1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b71c1c"/>
+    </marker>
+  </defs>
+  <style>
+    .vec { fill: none; stroke: #b71c1c; stroke-width: 1.5; marker-end: url(#v1); }
+    .dash { fill: none; stroke: #b71c1c; stroke-width: 1.0; stroke-dasharray: 4 3; }
+    .lbl { font-family: serif; font-size: 13px; fill: #b71c1c; }
+  </style>
+  <!-- Origin A=(90, 150) -->
+  <!-- Horizontal UR -> B=(225, 150) -->
+  <line x1="90" y1="150" x2="165" y2="150" class="vec"/>
+  <line x1="90" y1="150" x2="225" y2="150" class="vec"/>
+  <!-- Vertical UL up -->
+  <line x1="90" y1="150" x2="90" y2="42" class="dash"/>
+  <!-- I_R at 60 deg up-right, I_A at 120 deg up-left, I = I_A + I_R vertical? -->
+  <line x1="90" y1="150" x2="145" y2="42" class="vec"/>
+  <line x1="90" y1="150" x2="35" y2="42" class="vec"/>
+  <line x1="35" y1="42" x2="145" y2="42" class="dash"/>
+  <!-- U_AD = U_C' at 30 deg up-right to D=(158, 111) -->
+  <line x1="90" y1="150" x2="158" y2="111" class="vec"/>
+  <!-- U_C from D to B -->
+  <line x1="158" y1="111" x2="225" y2="150" class="vec"/>
+  <line x1="158" y1="111" x2="158" y2="150" class="dash"/>
+  <!-- Labels -->
+  <text x="84" y="166" class="lbl">A</text>
+  <text x="228" y="155" class="lbl">B</text>
+  <text x="158" y="106" class="lbl">D</text>
+  <text x="148" y="166" class="lbl">U_R</text>
+  <text x="212" y="166" class="lbl">U</text>
+  <text x="148" y="42" class="lbl">I_R</text>
+  <text x="18" y="55" class="lbl">I_A</text>
+  <text x="72" y="95" class="lbl">U_L</text>
+  <text x="160" y="92" class="lbl">U_AD = U_C'</text>
+  <text x="198" y="125" class="lbl">U_C</text>
+  <text x="115" y="144" class="lbl">30°</text>
+</svg>

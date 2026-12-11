@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0f766e; stroke-width: 2; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <!-- A(30,80), B(270,80) -->
+  <circle cx="30" cy="80" r="3" class="pt"/>
+  <circle cx="270" cy="80" r="3" class="pt"/>
+  <text x="16" y="84" class="lbl">A</text>
+  <text x="278" y="84" class="lbl">B</text>
+  <!-- Top branch: lamps box / arc -->
+  <path d="M 30,80 Q 150,5 270,80" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+  <text x="150" y="34" text-anchor="middle" class="txt">Cụm đèn &amp; điện trở phụ</text>
+  <!-- Middle branch: source (E, r) + R1 -->
+  <line x1="30" y1="80" x2="95" y2="80" class="accent"/>
+  <line x1="95" y1="68" x2="95" y2="92" class="line"/>
+  <line x1="103" y1="73" x2="103" y2="87" stroke="#1e293b" stroke-width="3"/>
+  <line x1="103" y1="80" x2="160" y2="80" class="accent"/>
+  <rect x="160" y="72" width="44" height="16" fill="#ffffff" stroke="#0f766e" stroke-width="1.6"/>
+  <line x1="204" y1="80" x2="270" y2="80" class="accent"/>
+  <text x="98" y="62" text-anchor="middle" class="lbl">ε, r</text>
+  <text x="182" y="66" text-anchor="middle" class="lbl">R₁</text>
+  <!-- Bottom branch: R2 -->
+  <polyline points="55,80 55,130 130,130" class="accent"/>
+  <rect x="130" y="122" width="46" height="16" fill="#ffffff" stroke="#0f766e" stroke-width="1.6"/>
+  <polyline points="176,130 245,130 245,80" class="accent"/>
+  <text x="153" y="152" text-anchor="middle" class="lbl">R₂</text>
+</svg>

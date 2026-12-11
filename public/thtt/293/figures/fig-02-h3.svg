@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <!-- x'Ox: (25,115) to (295,180), O=(150,145) -->
+  <line x1="25" y1="115" x2="295" y2="180" class="line"/>
+  <!-- y'Oy: (55,205) to (265,65) -->
+  <line x1="55" y1="205" x2="265" y2="65" class="line"/>
+  <!-- Parallelogram ODIE: O=(150,145), D=(90,131), E=(215,101), I=(155,87) -->
+  <line x1="90" y1="131" x2="155" y2="87" class="line"/>
+  <line x1="155" y1="87" x2="215" y2="101" class="line"/>
+  <!-- Line d through I=(155,87): cuts Oy at N=(189,116), cuts Ox at M=(250,169) -->
+  <line x1="120" y1="57" x2="292" y2="205" class="accent"/>
+  <text x="30" y="110" class="it">x'</text>
+  <text x="285" y="172" class="it">x</text>
+  <text x="268" y="72" class="it">y</text>
+  <text x="64" y="208" class="it">y'</text>
+  <text x="152" y="162" class="it">O</text>
+  <text x="78" y="148" class="it">D</text>
+  <text x="215" y="96" class="it">E</text>
+  <text x="157" y="81" class="it">I</text>
+  <text x="187" y="135" class="it">N</text>
+  <text x="242" y="185" class="it">M</text>
+  <text x="125" y="55" class="it">d</text>
+  <text x="160" y="216" text-anchor="middle" class="it">Hình 3</text>
+
+</svg>

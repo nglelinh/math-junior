@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240" font-family="DejaVu Serif, Georgia, serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="115.0,24.0 42.0,198.0 268.0,198.0" fill="none" stroke="#c2185b" stroke-width="1.6"/>
+  <polygon points="79.6,108.4 203.8,125.0 133.5,198.0" fill="none" stroke="#c2185b" stroke-width="1.3"/>
+  <circle cx="133.5" cy="137.2" r="60.8" fill="none" stroke="#c2185b" stroke-width="1.4"/>
+  <circle cx="124.6" cy="82.6" r="31.5" fill="none" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="84.1" cy="170.0" r="28.0" fill="none" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="202.8" cy="168.5" r="29.5" fill="none" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="139.2" cy="147.5" r="30.9" fill="none" stroke="#c2185b" stroke-width="1.2"/>
+  <line x1="115.0" y1="24.0" x2="133.5" y2="137.2" stroke="#c2185b" stroke-width="1"/>
+  <line x1="42.0" y1="198.0" x2="133.5" y2="137.2" stroke="#c2185b" stroke-width="1"/>
+  <line x1="268.0" y1="198.0" x2="133.5" y2="137.2" stroke="#c2185b" stroke-width="1"/>
+  <line x1="133.5" y1="198.0" x2="124.6" y2="82.6" stroke="#c2185b" stroke-width="1"/>
+  <line x1="203.8" y1="125.0" x2="84.1" y2="170.0" stroke="#c2185b" stroke-width="1"/>
+  <text x="111.0" y="18.0" font-size="13" font-style="italic" fill="#c2185b">A</text>
+  <text x="28.0" y="212.0" font-size="13" font-style="italic" fill="#c2185b">B</text>
+  <text x="273.0" y="212.0" font-size="13" font-style="italic" fill="#c2185b">C</text>
+  <text x="64.6" y="110.4" font-size="12" font-style="italic" fill="#c2185b">D</text>
+  <text x="208.8" y="123.0" font-size="12" font-style="italic" fill="#c2185b">E</text>
+  <text x="129.5" y="213.0" font-size="12" font-style="italic" fill="#c2185b">F</text>
+  <text x="137.5" y="149.2" font-size="12" font-style="italic" fill="#c2185b">I</text>
+  <text x="125.2" y="150.5" font-size="12" font-style="italic" fill="#c2185b">K</text>
+  <text x="120.6" y="78.6" font-size="11" font-style="italic" fill="#c2185b">M</text>
+  <text x="72.1" y="180.0" font-size="11" font-style="italic" fill="#c2185b">N</text>
+  <text x="206.8" y="174.5" font-size="11" font-style="italic" fill="#c2185b">P</text>
+  <text x="133.9" y="113.1" font-size="11" font-style="italic" fill="#c2185b">H</text>
+  <text x="128" y="232" font-size="14" font-weight="bold" fill="#222">Hình 1</text>
+
+</svg>

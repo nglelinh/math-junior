@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 205" width="230" height="205">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 16px; fill: #1e293b; }
+  </style>
+  <!-- Green vegetable region (left of AB) -->
+  <path d="M 125,28 A 72,72 0 0 0 89.0,37.6 A 72,72 0 0 1 89.0,162.4 A 72,72 0 0 0 125,172 Z" fill="#16a34a" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Pink flower region (right semicircle) -->
+  <path d="M 125,28 A 72,72 0 0 1 125,172 Z" fill="#ec1c77" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Diameter AB and center O -->
+  <line x1="125" y1="28" x2="125" y2="172" class="line"/>
+  <circle cx="125" cy="100" r="2.5" fill="#1e293b"/>
+  <text x="119" y="20" class="lbl">A</text>
+  <text x="120" y="190" class="lbl">B</text>
+  <text x="131" y="105" class="lbl">O</text>
+</svg>

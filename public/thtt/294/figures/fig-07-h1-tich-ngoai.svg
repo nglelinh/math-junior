@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300" height="210">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <!-- Axes Ox, Oy with O=(160,165) -->
+  <line x1="25" y1="165" x2="280" y2="165" class="accent"/>
+  <polygon points="280,165 272,161 272,169" fill="#b91c1c"/>
+  <line x1="160" y1="185" x2="160" y2="20" class="accent"/>
+  <polygon points="160,20 156,28 164,28" fill="#b91c1c"/>
+  <!-- A=(245,135), A'=(130,80), B=(65,105) -->
+  <line x1="160" y1="165" x2="245" y2="135" class="accent"/>
+  <line x1="160" y1="165" x2="130" y2="80" class="accent"/>
+  <line x1="160" y1="165" x2="65" y2="105" class="accent"/>
+  <!-- Dashed coordinate projections -->
+  <line x1="245" y1="135" x2="245" y2="165" class="dash"/>
+  <line x1="245" y1="135" x2="160" y2="135" class="dash"/>
+  <line x1="130" y1="80" x2="130" y2="165" class="dash"/>
+  <line x1="130" y1="80" x2="160" y2="80" class="dash"/>
+  <line x1="65" y1="105" x2="65" y2="165" class="dash"/>
+  <line x1="65" y1="105" x2="160" y2="105" class="dash"/>
+  <text x="275" y="180" class="it">x</text>
+  <text x="168" y="30" class="it">y</text>
+  <text x="165" y="180" class="it">O</text>
+  <text x="250" y="135" class="it">A</text>
+  <text x="115" y="74" class="it">A'</text>
+  <text x="54" y="100" class="it">B</text>
+  <text x="240" y="180" class="it sm">x₁</text>
+  <text x="118" y="180" class="it sm">-y₁</text>
+  <text x="58" y="180" class="it sm">x₂</text>
+  <text x="166" y="138" class="it sm">y₁</text>
+  <text x="166" y="108" class="it sm">y₂</text>
+  <text x="166" y="83" class="it sm">x₁</text>
+  <text x="150" y="202" text-anchor="middle" class="it">Hình 1</text>
+
+</svg>

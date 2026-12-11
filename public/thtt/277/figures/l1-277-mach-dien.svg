@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 140">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+  <!-- Left terminal A -->
+  <circle cx="30" cy="40" r="3" fill="#0284c7"/>
+  <text x="25" y="28" class="lbl">A</text>
+  <line x1="33" y1="40" x2="65" y2="40" class="accent"/>
+  <!-- Resistor R -->
+  <rect x="65" y="30" width="46" height="20" class="accent" fill="#ffffff"/>
+  <text x="82" y="68" class="lbl">R</text>
+  <line x1="111" y1="40" x2="145" y2="40" class="accent"/>
+  <!-- Inductor L (5 loops) -->
+  <path d="M 145 40 Q 150 24 155 40 Q 160 24 165 40 Q 170 24 175 40 Q 180 24 185 40 Q 190 24 195 40" class="accent"/>
+  <text x="165" y="62" class="lbl">L</text>
+  <line x1="195" y1="40" x2="295" y2="40" class="accent"/>
+  <!-- Capacitor C -->
+  <line x1="295" y1="26" x2="295" y2="54" class="accent" stroke-width="2"/>
+  <line x1="305" y1="26" x2="305" y2="54" class="accent" stroke-width="2"/>
+  <text x="294" y="20" class="lbl">C</text>
+  <line x1="305" y1="40" x2="350" y2="40" class="accent"/>
+  <circle cx="350" cy="40" r="3" fill="#0284c7"/>
+  <text x="345" y="28" class="lbl">B</text>
+
+  <!-- Vertical branch with C', A, K -->
+  <circle cx="242" cy="40" r="2.8" fill="#0284c7"/>
+  <line x1="242" y1="40" x2="242" y2="62" class="accent"/>
+  <line x1="230" y1="62" x2="254" y2="62" class="accent" stroke-width="2"/>
+  <line x1="230" y1="70" x2="254" y2="70" class="accent" stroke-width="2"/>
+  <text x="212" y="71" class="lbl">C'</text>
+  <line x1="242" y1="70" x2="242" y2="85" class="accent"/>
+  <circle cx="242" cy="98" r="13" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="237" y="103" font-weight="bold" fill="#0284c7">A</text>
+  <line x1="242" y1="111" x2="242" y2="128" class="accent"/>
+  <circle cx="242" cy="128" r="3" fill="#0284c7"/>
+  <text x="250" y="133" class="lbl">K</text>
+</svg>

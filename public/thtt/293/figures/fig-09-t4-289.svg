@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 235" width="340" height="235">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <!-- Square BCJD: B=(160,165), C=(290,165), J=(290,35), D=(160,35) -->
+  <!-- I=(30,35), A=(225,100), M=(225,165), G=(203.3,121.7), Q=(246.7,208.3) -->
+  <!-- K=(246.7,121.7), F=(160,100), E=(244.5,142.2) approx, P=(225,121.7) -->
+  <polygon points="160,165 290,165 290,35 160,35" class="line"/>
+  <line x1="30" y1="35" x2="160" y2="35" class="line"/>
+  <line x1="160" y1="35" x2="290" y2="165" class="line"/>
+  <line x1="160" y1="165" x2="290" y2="35" class="line"/>
+  <!-- Line I-F-G-E-C -->
+  <line x1="30" y1="35" x2="290" y2="165" class="accent"/>
+  <!-- Line J-K-E-M -->
+  <line x1="290" y1="35" x2="225" y2="165" class="line"/>
+  <!-- Line D-G-M-Q -->
+  <line x1="160" y1="35" x2="246.7" y2="208.3" class="line"/>
+  <!-- B-Q and C-Q -->
+  <line x1="160" y1="165" x2="246.7" y2="208.3" class="line"/>
+  <line x1="290" y1="165" x2="246.7" y2="208.3" class="line"/>
+  <!-- G-P-K -->
+  <line x1="203.3" y1="121.7" x2="246.7" y2="121.7" class="accent"/>
+  <!-- D-P-E -->
+  <line x1="160" y1="35" x2="244.5" y2="142.2" class="line"/>
+  <text x="26" y="28" class="it">I</text>
+  <text x="156" y="28" class="it">D</text>
+  <text x="288" y="28" class="it">J</text>
+  <text x="222" y="92" class="it">A</text>
+  <text x="145" y="106" class="it">F</text>
+  <text x="190" y="128" class="it">G</text>
+  <text x="225" y="116" class="it">P</text>
+  <text x="252" y="126" class="it">K</text>
+  <text x="248" y="150" class="it">E</text>
+  <text x="154" y="182" class="it">B</text>
+  <text x="218" y="182" class="it">M</text>
+  <text x="294" y="176" class="it">C</text>
+  <text x="245" y="224" class="it">Q</text>
+
+</svg>

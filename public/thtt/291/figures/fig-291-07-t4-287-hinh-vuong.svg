@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205" width="360" height="205">
+  <style>
+    .sq { fill: none; stroke: #1d4e89; stroke-width: 1.8; }
+    .aux { fill: none; stroke: #2b7a78; stroke-width: 1.4; }
+    .hi { fill: none; stroke: #b83227; stroke-width: 1.6; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 16px; fill: #1a2433; }
+  </style>
+  <polygon class="sq" points="45,45 165,45 165,165 45,165"/>
+  <line class="aux" x1="45" y1="45" x2="165" y2="165"/>
+  <line class="aux" x1="165" y1="45" x2="45" y2="165"/>
+  <line class="sq" x1="165" y1="165" x2="333.0" y2="165.0"/>
+  <line class="sq" x1="45" y1="45" x2="333.0" y2="165.0"/>
+  <line class="sq" x1="165" y1="45" x2="333.0" y2="165.0"/>
+  <line class="hi" x1="105" y1="105" x2="221.8" y2="85.5"/>
+  <line class="hi" x1="165" y1="165" x2="221.8" y2="85.5"/>
+  <line class="aux" x1="95" y1="45" x2="105" y2="105"/>
+  <line class="aux" x1="95" y1="45" x2="165" y2="95"/>
+  <!-- Labels -->
+  <text class="lbl" x="34" y="38">A</text>
+  <text class="lbl" x="91" y="38">I</text>
+  <text class="lbl" x="166" y="38">B</text>
+  <text class="lbl" x="160" y="184">C</text>
+  <text class="lbl" x="34" y="184">D</text>
+  <text class="lbl" x="86" y="112">E</text>
+  <text class="lbl" x="148" y="114">M</text>
+  <text class="lbl" x="227.8" y="81.5">K</text>
+  <text class="lbl" x="337.0" y="182">N</text>
+</svg>

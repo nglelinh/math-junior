@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 215" width="300" height="215">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <line x1="20" y1="175" x2="280" y2="175" class="accent"/>
+  <rect x="55" y="55" width="65" height="120" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
+  <polygon points="185,175 240,138 175,42 120,80" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Forces on A -->
+  <line x1="120" y1="80" x2="90" y2="80" class="line"/>
+  <polygon points="90,80 97,76 97,84" class="pt"/>
+  <text x="95" y="72" class="it sm">N</text>
+  <line x1="87" y1="115" x2="87" y2="155" class="line"/>
+  <polygon points="87,155 83,148 91,148" class="pt"/>
+  <text x="92" y="148" class="it sm">mg</text>
+  <line x1="55" y1="175" x2="55" y2="140" class="line"/>
+  <polygon points="55,140 51,147 59,147" class="pt"/>
+  <text x="34" y="150" class="it sm">N₁</text>
+  <line x1="55" y1="175" x2="88" y2="175" class="line"/>
+  <polygon points="88,175 81,171 81,179" class="pt"/>
+  <text x="72" y="192" class="it sm">Fₘₛ</text>
+  <!-- Forces on B -->
+  <line x1="120" y1="80" x2="152" y2="80" class="line"/>
+  <polygon points="152,80 145,76 145,84" class="pt"/>
+  <text x="145" y="72" class="it sm">N'=N</text>
+  <line x1="180" y1="108" x2="180" y2="148" class="line"/>
+  <polygon points="180,148 176,141 184,141" class="pt"/>
+  <text x="184" y="138" class="it sm">mg</text>
+  <line x1="185" y1="175" x2="185" y2="140" class="line"/>
+  <polygon points="185,140 181,147 189,147" class="pt"/>
+  <text x="192" y="155" class="it sm">N₁</text>
+  <line x1="185" y1="175" x2="152" y2="175" class="line"/>
+  <polygon points="152,175 159,171 159,179" class="pt"/>
+  <text x="155" y="192" class="it sm">Fₘₛ</text>
+  <text x="50" y="192" class="it sm">D</text>
+  <text x="183" y="192" class="it sm">E</text>
+  <text x="87" y="48" text-anchor="middle" class="it sm">a</text>
+  <text x="124" y="106" class="it sm">α</text>
+
+</svg>

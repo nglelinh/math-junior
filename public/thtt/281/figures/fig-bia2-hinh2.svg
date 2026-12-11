@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 555 180" width="555" height="180">
+  <style>
+    .cap { font-family: serif; font-style: italic; font-size: 13px; fill: #111; }
+  </style>
+  
+  <polygon points="60.3,68.7 42.0,95.0 15.7,76.7 34.0,50.5" fill="#e53935" stroke="#222" stroke-width="1.2"/>
+  <polygon points="60.3,68.7 98.0,95.0 124.3,57.2 86.5,31.0" fill="#4fc3f7" stroke="#222" stroke-width="1.2"/>
+  <polygon points="42.0,95.0 98.0,95.0 98.0,151.0 42.0,151.0" fill="#81c784" stroke="#222" stroke-width="1.2"/>
+  <!-- Cuts in ACKH through center -->
+  <line x1="73.4" y1="49.9" x2="111.2" y2="76.1" stroke="#222" stroke-width="1.2"/>
+  <line x1="79.2" y1="81.9" x2="105.4" y2="44.1" stroke="#222" stroke-width="1.2"/>
+  <!-- Inner square & 4 pieces in BCDE -->
+  <polygon points="54.0,107.0 86.0,107.0 86.0,139.0 54.0,139.0" fill="#e53935" stroke="#222" stroke-width="1.2"/>
+  <line x1="54.0" y1="107.0" x2="42.0" y2="95.0" stroke="#222" stroke-width="1.1"/>
+  <line x1="86.0" y1="107.0" x2="98.0" y2="95.0" stroke="#222" stroke-width="1.1"/>
+  <line x1="86.0" y1="139.0" x2="98.0" y2="151.0" stroke="#222" stroke-width="1.1"/>
+  <line x1="54.0" y1="139.0" x2="42.0" y2="151.0" stroke="#222" stroke-width="1.1"/>
+  <polygon points="60.3,68.7 42.0,95.0 98.0,95.0" fill="#fff" stroke="#222" stroke-width="1.2"/>
+  <text x="70.0" y="169.0" text-anchor="middle" class="cap">Hình 2a</text>
+
+  
+  <polygon points="193.3,68.7 175.0,95.0 148.7,76.7 167.0,50.5" fill="#80deea" stroke="#222" stroke-width="1.2"/>
+  <polygon points="193.3,68.7 231.0,95.0 257.3,57.2 219.5,31.0" fill="#ff7043" stroke="#222" stroke-width="1.2"/>
+  <polygon points="175.0,95.0 231.0,95.0 231.0,151.0 175.0,151.0" fill="#b2ebf2" stroke="#222" stroke-width="1.2"/>
+  <polygon points="175.0,95.0 231.0,95.0 231.0,127.0" fill="#ff7043" stroke="#222" stroke-width="1.2"/>
+  <polygon points="175.0,151.0 231.0,151.0 175.0,127.0" fill="#80deea" stroke="#222" stroke-width="1.2"/>
+  <line x1="175.0" y1="123.0" x2="231.0" y2="123.0" stroke="#222" stroke-width="1.1"/>
+  <line x1="193.3" y1="95.0" x2="193.3" y2="151.0" stroke="#222" stroke-width="1.1"/>
+  <line x1="193.3" y1="68.7" x2="257.3" y2="57.2" stroke="#222" stroke-width="1.1"/>
+  <polygon points="193.3,68.7 175.0,95.0 231.0,95.0" fill="#fff" stroke="#222" stroke-width="1.2"/>
+  <text x="203.0" y="169.0" text-anchor="middle" class="cap">Hình 2b</text>
+
+  
+  <polygon points="326.3,68.7 308.0,95.0 281.7,76.7 300.0,50.5" fill="#ff8a65" stroke="#222" stroke-width="1.2"/>
+  <polygon points="326.3,68.7 364.0,95.0 390.3,57.2 352.5,31.0" fill="#4db6ac" stroke="#222" stroke-width="1.2"/>
+  <polygon points="308.0,95.0 364.0,95.0 364.0,151.0 308.0,151.0" fill="#aed581" stroke="#222" stroke-width="1.2"/>
+  <polygon points="308.0,95.0 332.0,95.0 332.0,151.0 308.0,151.0" fill="#ff8a65" stroke="#222" stroke-width="1.2"/>
+  <polygon points="332.0,95.0 364.0,95.0 364.0,131.0" fill="#4db6ac" stroke="#222" stroke-width="1.2"/>
+  <line x1="308.0" y1="95.0" x2="364.0" y2="151.0" stroke="#222" stroke-width="1.1"/>
+  <line x1="339.4" y1="49.9" x2="364.0" y2="95.0" stroke="#222" stroke-width="1.1"/>
+  <polygon points="326.3,68.7 308.0,95.0 364.0,95.0" fill="#fff" stroke="#222" stroke-width="1.2"/>
+  <text x="336.0" y="169.0" text-anchor="middle" class="cap">Hình 2c</text>
+
+  
+  <polygon points="459.3,68.7 441.0,95.0 414.7,76.7 433.0,50.5" fill="#ef5350" stroke="#222" stroke-width="1.2"/>
+  <polygon points="459.3,68.7 497.0,95.0 523.3,57.2 485.5,31.0" fill="#9575cd" stroke="#222" stroke-width="1.2"/>
+  <polygon points="441.0,95.0 497.0,95.0 497.0,151.0 441.0,151.0" fill="#90a4ae" stroke="#222" stroke-width="1.2"/>
+  <polygon points="441.0,95.0 497.0,95.0 463.0,151.0" fill="#9575cd" stroke="#222" stroke-width="1.2"/>
+  <polygon points="441.0,95.0 463.0,151.0 441.0,151.0" fill="#ef5350" stroke="#222" stroke-width="1.2"/>
+  <polygon points="497.0,95.0 497.0,151.0 463.0,151.0" fill="#4fc3f7" stroke="#222" stroke-width="1.2"/>
+  <line x1="433.0" y1="50.5" x2="441.0" y2="95.0" stroke="#222" stroke-width="1.1"/>
+  <line x1="485.5" y1="31.0" x2="497.0" y2="95.0" stroke="#222" stroke-width="1.1"/>
+  <polygon points="459.3,68.7 441.0,95.0 497.0,95.0" fill="#fff" stroke="#222" stroke-width="1.2"/>
+  <text x="469.0" y="169.0" text-anchor="middle" class="cap">Hình 2d</text>
+
+</svg>

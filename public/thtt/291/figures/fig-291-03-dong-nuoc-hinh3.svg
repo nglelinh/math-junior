@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 305" width="260" height="305">
+  <style>
+    .grid { stroke: #7fa6c9; stroke-width: 0.8; }
+    .diag { stroke: #9fbdd8; stroke-width: 0.7; }
+    .poly { fill: none; stroke: #1d4e89; stroke-width: 1.8; }
+    .path { fill: none; stroke: #b83227; stroke-width: 2.0; stroke-linejoin: round; }
+    .axis { stroke: #1d4e89; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; fill: #1a2433; }
+    .cap { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #1a2433; text-anchor: middle; }
+  </style>
+  <line class="grid" x1="45" y1="255" x2="45" y2="47"/><line class="grid" x1="79" y1="255" x2="79" y2="47"/><line class="grid" x1="113" y1="255" x2="113" y2="47"/><line class="grid" x1="147" y1="255" x2="147" y2="73"/><line class="grid" x1="181" y1="255" x2="181" y2="99"/><line class="grid" x1="45" y1="255" x2="181" y2="255"/><line class="grid" x1="45" y1="229" x2="181" y2="229"/><line class="grid" x1="45" y1="203" x2="181" y2="203"/><line class="grid" x1="45" y1="177" x2="181" y2="177"/><line class="grid" x1="45" y1="151" x2="181" y2="151"/><line class="grid" x1="45" y1="125" x2="181" y2="125"/><line class="grid" x1="45" y1="99" x2="181" y2="99"/><line class="grid" x1="45" y1="73" x2="147" y2="73"/><line class="grid" x1="45" y1="47" x2="113" y2="47"/><line class="diag" x1="45" y1="203" x2="113" y2="255"/><line class="diag" x1="45" y1="177" x2="147" y2="255"/><line class="diag" x1="45" y1="151" x2="181" y2="255"/><line class="diag" x1="45" y1="125" x2="181" y2="229"/><line class="diag" x1="45" y1="99" x2="181" y2="203"/><line class="diag" x1="45" y1="73" x2="181" y2="177"/><line class="diag" x1="45" y1="47" x2="181" y2="151"/><line class="diag" x1="79" y1="47" x2="181" y2="125"/><line class="diag" x1="113" y1="47" x2="181" y2="99"/>
+  <line class="axis" x1="45" y1="255" x2="240" y2="255"/>
+  <line class="axis" x1="45" y1="255" x2="45" y2="25"/>
+  <text class="lbl" font-style="italic" x="243" y="259">x</text>
+  <text class="lbl" font-style="italic" x="41" y="21">y</text>
+  <!-- Boundary: (0,6)-(0,8)-(2,8)-(4,6)-(4,2)-(4,0)? Actually polygon (0,6)-(0,8)-(2,8)-(4,6)-(4,2) with extension to (4,0) -->
+  <polygon class="poly" points="45,99 45,47 113,47 181,99 181,203"/>
+  <!-- Path from (0,6) -> (4,6) -> (2,8) -> (2,3) -> (4,3) and (0,6)->(4,2)->(3,2)->(3,7)->(0,7) -->
+  <polyline class="path" points="45,99 181,99 113,47 113,177 181,177"/>
+  <polyline class="path" stroke-dasharray="5,3" points="45,99 181,203 147,203 147,73 45,73"/>
+  <circle cx="45" cy="99" r="4" fill="#b83227"/>
+  <circle cx="45" cy="73" r="4" fill="#b83227"/>
+  <circle cx="181" cy="177" r="4" fill="#b83227"/>
+  <text class="lbl" x="75" y="271">1</text><text class="lbl" x="109" y="271">2</text><text class="lbl" x="143" y="271">3</text><text class="lbl" x="177" y="271">4</text><text class="lbl" x="211" y="271">5</text><text class="lbl" x="27" y="260">0</text><text class="lbl" x="27" y="234">1</text><text class="lbl" x="27" y="208">2</text><text class="lbl" x="27" y="182">3</text><text class="lbl" x="27" y="156">4</text><text class="lbl" x="27" y="130">5</text><text class="lbl" x="27" y="104">6</text><text class="lbl" x="27" y="78">7</text><text class="lbl" x="27" y="52">8</text>
+  <text class="cap" x="130" y="294">Hình 3</text>
+</svg>

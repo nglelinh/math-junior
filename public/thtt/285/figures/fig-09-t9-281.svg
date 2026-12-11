@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 255" width="270" height="255">
+<rect width="270" height="255" fill="#ffffff"/>
+<style>text{font-family:serif;font-style:italic;font-size:14px;fill:#0f766e;} .sub{font-size:10px;}</style>
+<circle cx="135.0" cy="125.0" r="92.0" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+<polygon points="154.1,35.0 55.3,171.0 219.0,162.4" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+<polygon points="139.8,216.9 217.0,83.2 60.6,70.9" fill="none" stroke="#0f766e" stroke-width="1.4"/>
+<line x1="154.1" y1="35.0" x2="139.8" y2="216.9" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="55.3" y1="171.0" x2="217.0" y2="83.2" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="219.0" y1="162.4" x2="60.6" y2="70.9" stroke="#0284c7" stroke-width="1.2"/>
+<circle cx="135.0" cy="125.0" r="2.2" fill="#0f766e"/><text x="120.0" y="139.0">O</text>
+<circle cx="147.4" cy="121.0" r="2.2" fill="#be123c"/><text x="152.4" y="116.0">I</text>
+<text x="150.1" y="27.0">A</text>
+<text x="39.3" y="179.0">B</text>
+<text x="226.0" y="170.4">C</text>
+<text x="135.8" y="232.9">A<tspan dy="3" class="sub">1</tspan></text>
+<text x="224.0" y="85.2">B<tspan dy="3" class="sub">1</tspan></text>
+<text x="40.6" y="66.9">C<tspan dy="3" class="sub">1</tspan></text>
+</svg>

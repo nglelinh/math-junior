@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 215">
+<rect width="100%" height="100%" fill="#fff"/>
+<!-- Circle O=(105, 130), r=48 -->
+<circle cx="105" cy="130" r="48" fill="none" stroke="#b53b3b" stroke-width="1.4"/>
+<!-- Bottom tangent CD: y=178. D=(25,178), C=(152,178), T=(245,178) -->
+<line x1="25" y1="178" x2="245" y2="178" stroke="#b53b3b" stroke-width="1.5"/>
+<!-- Left tangent DA from D(25,178) to S(115,24): line from (25,178) to (115,24) -->
+<line x1="25" y1="178" x2="115" y2="24" stroke="#b53b3b" stroke-width="1.5"/>
+<!-- Right tangent CB from C(152,178) to S(115,24) -->
+<line x1="152" y1="178" x2="115" y2="24" stroke="#b53b3b" stroke-width="1.5"/>
+<!-- Top tangent AB from T(245,178) through A(86,74) and B(134,102) -->
+<line x1="72" y1="65" x2="245" y2="178" stroke="#b53b3b" stroke-width="1.5"/>
+<!-- SO and TO -->
+<line x1="115" y1="24" x2="105" y2="130" stroke="#b53b3b" stroke-width="1.2"/>
+<line x1="245" y1="178" x2="105" y2="130" stroke="#b53b3b" stroke-width="1.2"/>
+<!-- V=(278, 40), SV, TV, VO -->
+<line x1="115" y1="24" x2="278" y2="40" stroke="#b53b3b" stroke-width="1.2"/>
+<line x1="245" y1="178" x2="278" y2="40" stroke="#b53b3b" stroke-width="1.2"/>
+<line x1="38" y1="165" x2="278" y2="40" stroke="#b53b3b" stroke-width="1.5"/>
+<circle cx="105" cy="130" r="2.2" fill="#b53b3b"/>
+<circle cx="145" cy="109" r="2.2" fill="#b53b3b"/>
+<text x="112" y="18" font-family="serif" font-size="12" fill="#222">S</text>
+<text x="72" y="60" font-family="serif" font-size="12" fill="#222">A</text>
+<text x="138" y="96" font-family="serif" font-size="12" fill="#222">B</text>
+<text x="154" y="192" font-family="serif" font-size="12" fill="#222">C</text>
+<text x="12" y="184" font-family="serif" font-size="12" fill="#222">D</text>
+<text x="248" y="188" font-family="serif" font-size="12" fill="#222">T</text>
+<text x="280" y="38" font-family="serif" font-size="12" fill="#222">V</text>
+<text x="95" y="144" font-family="serif" font-size="12" fill="#222">O</text>
+<text x="28" y="160" font-family="serif" font-size="12" fill="#222">P</text>
+<text x="148" y="122" font-family="serif" font-size="11" fill="#222">Q</text>
+</svg>

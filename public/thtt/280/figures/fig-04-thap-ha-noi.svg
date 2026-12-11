@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 165">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0f766e; stroke-width: 1.8; fill: none; }
+    .red { stroke: #be185d; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+<line x1="15" y1="135" x2="235" y2="135" class="red"/>
+<line x1="70" y1="30" x2="70" y2="135" class="red"/>
+<text x="70" y="152" text-anchor="middle" class="txt">A</text>
+<line x1="145" y1="30" x2="145" y2="135" class="red"/>
+<text x="145" y="152" text-anchor="middle" class="txt">B</text>
+<line x1="210" y1="30" x2="210" y2="135" class="red"/>
+<text x="210" y="152" text-anchor="middle" class="txt">C</text>
+<rect x="25.0" y="120" width="90" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<rect x="31.0" y="106" width="78" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<rect x="37.0" y="92" width="66" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<rect x="43.0" y="78" width="54" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<rect x="49.0" y="64" width="42" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<rect x="55.0" y="50" width="30" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<line x1="270" y1="135" x2="505" y2="135" class="red"/>
+<line x1="325" y1="30" x2="325" y2="135" class="red"/>
+<text x="325" y="152" text-anchor="middle" class="txt">A</text>
+<line x1="415" y1="30" x2="415" y2="135" class="red"/>
+<text x="415" y="152" text-anchor="middle" class="txt">B</text>
+<line x1="485" y1="30" x2="485" y2="135" class="red"/>
+<text x="485" y="152" text-anchor="middle" class="txt">C</text>
+<rect x="280" y="120" width="90" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<text x="272" y="131" class="lbl" style="font-size:13px;">n</text>
+<rect x="376.0" y="120" width="78" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<rect x="382.0" y="106" width="66" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<rect x="388.0" y="92" width="54" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<rect x="394.0" y="78" width="42" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<rect x="400.0" y="64" width="30" height="14" fill="#ffe4e6" stroke="#be185d" stroke-width="1.3"/>
+<text x="355" y="131" class="lbl" style="font-size:12px;">n−1</text>
+<text x="378" y="75" class="lbl" style="font-size:12px;">1</text></svg>
