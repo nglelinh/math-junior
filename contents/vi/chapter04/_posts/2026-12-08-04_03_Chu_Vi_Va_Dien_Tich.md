@@ -42,6 +42,17 @@ Còn **chu vi** và **diện tích** trên lưới ô vuông khác nhau ra sao? 
 
 {% include interactive-frame.html path="interactives/chapter04/area-grid.html" title="Minh hoạ: Đếm ô vuông chu vi và diện tích" description="Bấm lên lưới ô vuông để vẽ hình và theo dõi chu vi cùng diện tích thay đổi." height="420px" %}
 
+### Video ngắn: Cắt ghép trực quan để thấy công thức diện tích
+
+Video minh họa trực quan (50 giây) bài toán $24\text{ m}$ lưới rào có cùng chu vi nhưng khác diện tích, cùng phép cắt-trượt hình bình hành thành hình chữ nhật, ghép $4$ tam giác của hình thoi và xoay đôi hình thang thành hình bình hành.
+
+<div style="max-width: 360px; margin: 1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.25);">
+    <source src="{{ '/public/videos/reels/mj-0403-perimeter-area-cutpaste.mp4' | relative_url }}" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ '/public/videos/reels/mj-0403-perimeter-area-cutpaste.vtt' | relative_url }}" default>
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">

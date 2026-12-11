@@ -45,6 +45,17 @@ Không chỉ trong tự nhiên, con người cũng dùng tam giác đều làm b
 
 Cũng nhờ cấu trúc $6$ tam giác đều quanh tâm $O$, em có thể chia một đường tròn thành $6$ phần bằng nhau chỉ bằng một độ mở compa duy nhất bằng đúng bán kính $R$: khi khoảng cách từ điểm $A$ đến $B$ trên đường tròn cũng bằng $R$, tam giác $OAB$ có $OA = OB = AB = R$ nên tự động là tam giác đều có góc ở tâm $\widehat{AOB} = 60^\circ$.
 
+### Video ngắn: Ba hình đều và vòng tròn 360°
+
+Video minh họa trực quan (54 giây) cách dựng tam giác đều bằng thước và compa, ghép $6$ tam giác đều quanh tâm $O$ tạo lục giác đều có $3$ đường chéo chính bằng $2a$, dựng hai đường chéo vuông góc của hình vuông và lát kín mặt phẳng $360^\circ$.
+
+<div style="max-width: 360px; margin: 1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.25);">
+    <source src="{{ '/public/videos/reels/mj-0401-regular-polygons.mp4' | relative_url }}" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ '/public/videos/reels/mj-0401-regular-polygons.vtt' | relative_url }}" default>
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">
