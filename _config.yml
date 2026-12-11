@@ -76,6 +76,8 @@ markdown: kramdown
 
 # Analytics (empty = off)
 google_analytics_id: ""
+# Cloudflare Web Analytics (site token, public)
+cloudflare_analytics_token: "8ffb36dc60214e59b6b55640685ba5d7"
 
 exclude:
   - manim
