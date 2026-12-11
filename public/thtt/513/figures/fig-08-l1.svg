@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265" width="320" height="265">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .circ2 { stroke: #2563eb; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12.5px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="55.00" y1="130.00" x2="275.00" y2="130.00" class="line"/>
+  <line x1="55.00" y1="130.00" x2="228.36" y2="-5.45" class="line"/>
+  <line x1="55.00" y1="130.00" x2="266.91" y2="242.67" class="line"/>
+  <line x1="275.00" y1="130.00" x2="191.61" y2="23.27" class="dash"/>
+  <line x1="275.00" y1="130.00" x2="226.51" y2="221.19" class="dash"/>
+  <polyline points="184.52,28.81 190.06,35.90 197.15,30.36" class="thin"/>
+  <polyline points="218.56,216.97 222.79,209.02 230.74,213.25" class="thin"/>
+  <circle cx="55.00" cy="130.00" r="2.3" class="pt"/>
+  <circle cx="275.00" cy="130.00" r="2.3" class="pt"/>
+  <circle cx="191.61" cy="23.27" r="2.3" class="pt"/>
+  <circle cx="226.51" cy="221.19" r="2.3" class="pt"/>
+  <text x="41.00" y="134.00" text-anchor="middle" class="lbl">A</text>
+  <text x="289.00" y="134.00" text-anchor="middle" class="lbl">O</text>
+  <text x="179.61" y="17.27" text-anchor="middle" class="lbl">H</text>
+  <text x="216.51" y="239.19" text-anchor="middle" class="lbl">K</text>
+  <text x="236.36" y="-9.45" text-anchor="middle" class="lbl">x</text>
+  <text x="274.91" y="250.67" text-anchor="middle" class="lbl">y</text>
+  <text x="89.00" y="123.00" text-anchor="middle" class="lbl-sm">1</text>
+  <text x="89.00" y="144.00" text-anchor="middle" class="lbl-sm">2</text>
+</svg>

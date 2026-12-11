@@ -1909,6 +1909,80 @@ issues:
     title: Hành trình làm nên lịch sử của người phụ nữ giành giải "Nobel Toán học" & Giải đáp Đố vui T2.2019
     pages: Bìa 2
     url: /thtt/502/16-giai-tri-toan-hoc/
+- issue: 513
+  volume: 57
+  month: 3
+  year: 2020
+  pages: 52
+  title: Toán học và Tuổi trẻ — Số 513 (3/2020)
+  url: /thtt/513/
+  cover: /public/thtt/513/photos/cover.webp
+  articles:
+  - slug: 01-su-dung-ti-so-luong-giac-de-chung-minh-bat-dang-thuc-va-tim-cuc-tri
+    section: Dành cho Trung học cơ sở
+    title: Sử dụng tỉ số lượng giác để chứng minh bất đẳng thức và tìm cực trị
+    pages: Tr. 1–3
+    url: /thtt/513/01-su-dung-ti-so-luong-giac-de-chung-minh-bat-dang-thuc-va-tim-cuc-tri/
+  - slug: 02-giai-toan-hinh-hoc-bang-phep-doi-xung-truc
+    section: Dành cho Trung học cơ sở
+    title: Giải toán hình học bằng phép đối xứng trục
+    pages: Tr. 4–6
+    url: /thtt/513/02-giai-toan-hinh-hoc-bang-phep-doi-xung-truc/
+  - slug: 03-huong-dan-giai-de-thi-hsg-lop-9-vinh-phuc-2018-2019
+    section: Đề thi và Hướng dẫn giải
+    title: Hướng dẫn giải Đề thi chọn học sinh giỏi môn Toán lớp 9 tỉnh Vĩnh Phúc năm học 2018–2019
+    pages: Tr. 7–9
+    url: /thtt/513/03-huong-dan-giai-de-thi-hsg-lop-9-vinh-phuc-2018-2019/
+  - slug: 04-de-thi-tuyen-sinh-lop-10-chuyen-bac-ninh-2019-2020
+    section: Đề thi và Hướng dẫn giải
+    title: Đề thi tuyển sinh vào lớp 10 THPT chuyên Bắc Ninh năm học 2019–2020
+    pages: Tr. 9
+    url: /thtt/513/04-de-thi-tuyen-sinh-lop-10-chuyen-bac-ninh-2019-2020/
+  - slug: 05-di-tim-loi-giai-cho-bai-toan-cuc-tri-trong-de-thi-tuyen-sinh-dai-hoc
+    section: Chuẩn bị cho kỳ thi THPT Quốc gia
+    title: Đi tìm lời giải cho bài toán cực trị trong đề thi tuyển sinh vào Đại học
+    pages: Tr. 10–16
+    url: /thtt/513/05-di-tim-loi-giai-cho-bai-toan-cuc-tri-trong-de-thi-tuyen-sinh-dai-hoc/
+  - slug: 06-dinh-ly-fermat-lon-va-ung-dung
+    section: Lịch sử Toán học
+    title: Định lý Fermat lớn và ứng dụng
+    pages: Tr. 17–21
+    url: /thtt/513/06-dinh-ly-fermat-lon-va-ung-dung/
+  - slug: 07-de-ra-ky-nay-513
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài T1/513 – T12/513, L1/513 – L2/513) & Problems in this issue
+    pages: Tr. 22–23, 32
+    url: /thtt/513/07-de-ra-ky-nay-513/
+  - slug: 08-giai-bai-ky-truoc-509
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài T1/509 – T12/509, L1/509 – L2/509)
+    pages: Tr. 24–32
+    url: /thtt/513/08-giai-bai-ky-truoc-509/
+  - slug: 09-he-so-to-hop-trong-cac-dinh-ly-va-bai-toan-so-hoc-olympic
+    section: Phương pháp giải toán
+    title: Hệ số tổ hợp trong các định lý và bài toán số học Olympic
+    pages: Tr. 33–42
+    url: /thtt/513/09-he-so-to-hop-trong-cac-dinh-ly-va-bai-toan-so-hoc-olympic/
+  - slug: 10-tieng-anh-qua-cac-bai-toan-54
+    section: Tiếng Anh qua các bài toán
+    title: Tiếng Anh qua các bài toán — Bài số 54 & Bài dịch số 51
+    pages: Tr. 43
+    url: /thtt/513/10-tieng-anh-qua-cac-bai-toan-54/
+  - slug: 11-nhieu-cach-giai-cho-mot-bai-toan-34
+    section: Nhiều cách giải cho một bài toán
+    title: Nhiều cách giải cho một bài toán — Bài toán 34 & Bài toán 36
+    pages: Tr. 44–45
+    url: /thtt/513/11-nhieu-cach-giai-cho-mot-bai-toan-34/
+  - slug: 12-du-lich-the-gioi-qua-cac-bai-toan-hay-42
+    section: Du lịch thế giới qua các bài toán hay
+    title: Du lịch thế giới qua các bài toán hay — Bài 42 & Bài tập đề nghị (Bài 44)
+    pages: Tr. 46
+    url: /thtt/513/12-du-lich-the-gioi-qua-cac-bai-toan-hay-42/
+  - slug: 13-sai-lam-o-dau-loi-giai-ro-rang
+    section: Sai lầm ở đâu?
+    title: 'Sai lầm ở đâu? — Giải đáp: Đường tiệm cận! & Lời giải rõ ràng!'
+    pages: Tr. 47
+    url: /thtt/513/13-sai-lam-o-dau-loi-giai-ro-rang/
 - issue: 515
   volume: 57
   month: 5
@@ -2161,3 +2235,230 @@ issues:
     title: 'Sai lầm ở đâu? — Giải đáp: Lời giải rõ ràng! & Tiếp tuyến phân biệt!'
     pages: Tr. 47
     url: /thtt/517/16-sai-lam-o-dau/
+- issue: 543
+  volume: 59
+  month: 9
+  year: 2022
+  pages: 53
+  title: Toán học và Tuổi trẻ — Số 543 (9/2022)
+  url: /thtt/543/
+  cover: /public/thtt/543/photos/cover.webp
+  articles:
+  - slug: 01-nhung-he-thuc-ve-canh-cua-tam-giac-co-cac-goc-dac-biet
+    section: Dành cho Trung học cơ sở
+    title: Những hệ thức về cạnh của tam giác có các góc đặc biệt
+    pages: Tr. 1–4
+    url: /thtt/543/01-nhung-he-thuc-ve-canh-cua-tam-giac-co-cac-goc-dac-biet/
+  - slug: 02-huong-dan-giai-de-thi-vao-lop-10-chuyen-le-hong-phong-nam-dinh-2021-2022
+    section: Đề thi và Hướng dẫn giải
+    title: Hướng dẫn giải đề thi vào lớp 10 THPT chuyên Lê Hồng Phong, Nam Định, năm học 2021–2022
+    pages: Tr. 5–10
+    url: /thtt/543/02-huong-dan-giai-de-thi-vao-lop-10-chuyen-le-hong-phong-nam-dinh-2021-2022/
+  - slug: 03-de-thi-tuyen-sinh-vao-lop-10-chuyen-bac-ninh-2022-2023
+    section: Đề thi và Hướng dẫn giải
+    title: Đề thi tuyển sinh vào lớp 10 THPT chuyên Bắc Ninh, năm học 2022–2023
+    pages: Tr. 11
+    url: /thtt/543/03-de-thi-tuyen-sinh-vao-lop-10-chuyen-bac-ninh-2022-2023/
+  - slug: 04-ung-dung-phan-mem-geogebra-sang-tac-mot-so-bai-toan-giai-tich
+    section: Diễn đàn dạy học toán
+    title: Ứng dụng phần mềm GeoGebra sáng tác một số bài toán giải tích
+    pages: Tr. 12–20
+    url: /thtt/543/04-ung-dung-phan-mem-geogebra-sang-tac-mot-so-bai-toan-giai-tich/
+  - slug: 05-de-ra-ky-nay-543
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài T1/543 – T12/543, L1/543 – L2/543) & Problems in this issue
+    pages: Tr. 21–22, 31
+    url: /thtt/543/05-de-ra-ky-nay-543/
+  - slug: 06-giai-bai-ky-truoc-539
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài T1/539 – T12/539, L1/539 – L2/539)
+    pages: Tr. 23–31
+    url: /thtt/543/06-giai-bai-ky-truoc-539/
+  - slug: 07-mot-so-bo-de-va-ung-dung-trong-chung-minh-bat-dang-thuc
+    section: Phương pháp giải toán
+    title: Một số bổ đề và ứng dụng trong chứng minh bất đẳng thức
+    pages: Tr. 32–38
+    url: /thtt/543/07-mot-so-bo-de-va-ung-dung-trong-chung-minh-bat-dang-thuc/
+  - slug: 08-apollonius-mot-thien-tai-vi-dai
+    section: Lịch sử toán học
+    title: Apollonius, một thiên tài vĩ đại
+    pages: Tr. 39–42
+    url: /thtt/543/08-apollonius-mot-thien-tai-vi-dai/
+  - slug: 09-tieng-anh-qua-cac-bai-toan-84
+    section: Tiếng Anh qua các bài toán
+    title: Tiếng Anh qua các bài toán — Bài số 84 & Bài dịch số 82
+    pages: Tr. 43
+    url: /thtt/543/09-tieng-anh-qua-cac-bai-toan-84/
+  - slug: 10-nhieu-cach-giai-cho-mot-bai-toan-63
+    section: Nhiều cách giải cho một bài toán
+    title: Nhiều cách giải cho một bài toán — Giải bài toán 63 & Đề bài toán 65
+    pages: Tr. 44–45
+    url: /thtt/543/10-nhieu-cach-giai-cho-mot-bai-toan-63/
+  - slug: 11-do-vui-cac-tam-giac-vuong-canh-huu-ti
+    section: Đố vui
+    title: Đố vui — Các tam giác vuông cạnh hữu tỉ
+    pages: Tr. 45
+    url: /thtt/543/11-do-vui-cac-tam-giac-vuong-canh-huu-ti/
+  - slug: 12-du-lich-the-gioi-qua-cac-bai-toan-hay-72
+    section: Du lịch thế giới qua các bài toán hay
+    title: Du lịch thế giới qua các bài toán hay — Giải bài toán 72 & Đề bài toán 74
+    pages: Tr. 46
+    url: /thtt/543/12-du-lich-the-gioi-qua-cac-bai-toan-hay-72/
+  - slug: 13-sai-lam-o-dau-gia-tri-nao
+    section: Sai lầm ở đâu?
+    title: Sai lầm ở đâu? — Giải đáp số 539 (Giá trị nào?) & Lời giải có đúng không?
+    pages: Tr. 47
+    url: /thtt/543/13-sai-lam-o-dau-gia-tri-nao/
+- issue: 545
+  volume: 59
+  month: 11
+  year: 2022
+  pages: 52
+  title: Toán học và Tuổi trẻ — Số 545 (11/2022)
+  url: /thtt/545/
+  cover: /public/thtt/545/photos/cover.webp
+  articles:
+  - slug: 01-mot-tinh-chat-dep-trong-tam-giac-vuong-va-ap-dung
+    section: Dành cho Trung học cơ sở
+    title: Một tính chất đẹp trong tam giác vuông và áp dụng
+    pages: Tr. 1–3
+    url: /thtt/545/01-mot-tinh-chat-dep-trong-tam-giac-vuong-va-ap-dung/
+  - slug: 02-huong-dan-giai-de-thi-vao-lop-10-chuyen-ha-tinh-2022-2023
+    section: Dành cho Trung học cơ sở
+    title: Hướng dẫn giải Đề thi vào lớp 10 trường THPT chuyên Hà Tĩnh năm học 2022–2023
+    pages: Tr. 4–7
+    url: /thtt/545/02-huong-dan-giai-de-thi-vao-lop-10-chuyen-ha-tinh-2022-2023/
+  - slug: 03-de-thi-tuyen-sinh-lop-10-chuyen-tran-phu-hai-phong-2022-2023
+    section: Dành cho Trung học cơ sở
+    title: Đề thi tuyển sinh vào lớp 10 THPT chuyên Trần Phú, Hải Phòng năm học 2022–2023
+    pages: Tr. 8
+    url: /thtt/545/03-de-thi-tuyen-sinh-lop-10-chuyen-tran-phu-hai-phong-2022-2023/
+  - slug: 04-xay-dung-he-thong-bai-tap-bat-dang-thuc-tu-mot-bai-bat-dang-thuc-don-gian
+    section: Diễn đàn dạy học toán theo chương trình và SGK mới
+    title: Xây dựng hệ thống bài tập bất đẳng thức từ một bài bất đẳng thức đơn giản
+    pages: Tr. 9–15
+    url: /thtt/545/04-xay-dung-he-thong-bai-tap-bat-dang-thuc-tu-mot-bai-bat-dang-thuc-don-gian/
+  - slug: 05-de-ra-ky-nay-545
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài T1/545 – T12/545, L1/545 – L2/545) & Problems in this issue
+    pages: Tr. 16–17, 34
+    url: /thtt/545/05-de-ra-ky-nay-545/
+  - slug: 06-giai-bai-ky-truoc-541
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài T1/541 – T12/541, L1/541 – L2/541)
+    pages: Tr. 18–26
+    url: /thtt/545/06-giai-bai-ky-truoc-541/
+  - slug: 07-ung-dung-cua-nhi-thuc-newton-trong-tinh-toan-to-hop-va-so-hoc
+    section: Phương pháp giải toán
+    title: Ứng dụng của nhị thức Newton trong tính toán tổ hợp và số học
+    pages: Tr. 27–34
+    url: /thtt/545/07-ung-dung-cua-nhi-thuc-newton-trong-tinh-toan-to-hop-va-so-hoc/
+  - slug: 08-mot-so-bat-dang-thuc-lien-quan-den-tam-duong-tron-noi-tiep-tam-giac
+    section: Bạn đọc tìm tòi
+    title: Một số bất đẳng thức liên quan đến tâm đường tròn nội tiếp tam giác
+    pages: Tr. 35–39
+    url: /thtt/545/08-mot-so-bat-dang-thuc-lien-quan-den-tam-duong-tron-noi-tiep-tam-giac/
+  - slug: 09-ket-qua-cuoc-thi-giai-toan-va-vat-li-2021-2022
+    section: Kết quả cuộc thi
+    title: Kết quả cuộc thi Giải Toán và Vật lí trên Tạp chí Toán học và Tuổi trẻ năm học 2021–2022
+    pages: Tr. 40–41
+    url: /thtt/545/09-ket-qua-cuoc-thi-giai-toan-va-vat-li-2021-2022/
+  - slug: 10-tieng-anh-qua-cac-bai-toan-86
+    section: Tiếng Anh qua các bài toán
+    title: Tiếng Anh qua các bài toán — Bài số 86, Bài toán 84 & Math Jokes
+    pages: Tr. 42
+    url: /thtt/545/10-tieng-anh-qua-cac-bai-toan-86/
+  - slug: 11-nhieu-cach-giai-cho-mot-bai-toan-65
+    section: Nhiều cách giải cho một bài toán
+    title: Nhiều cách giải cho một bài toán — Giải Bài toán 65 & Đề Bài toán 67
+    pages: Tr. 43–45
+    url: /thtt/545/11-nhieu-cach-giai-cho-mot-bai-toan-65/
+  - slug: 12-du-lich-the-gioi-qua-cac-bai-toan-hay-74
+    section: Du lịch thế giới qua các bài toán hay
+    title: Du lịch thế giới qua các bài toán hay — Giải Bài toán 74 & Đề Bài toán 76
+    pages: Tr. 46
+    url: /thtt/545/12-du-lich-the-gioi-qua-cac-bai-toan-hay-74/
+  - slug: 13-sai-lam-o-dau-loi-giai-co-dung-khong
+    section: Sai lầm ở đâu?
+    title: Sai lầm ở đâu? — Giải đáp số 541 & Lời giải có đúng không?
+    pages: Tr. 47
+    url: /thtt/545/13-sai-lam-o-dau-loi-giai-co-dung-khong/
+- issue: 547
+  volume: 60
+  month: 1
+  year: 2023
+  pages: 50
+  title: Toán học và Tuổi trẻ — Số 547 (1/2023)
+  url: /thtt/547/
+  cover: /public/thtt/547/photos/cover.webp
+  articles:
+  - slug: 01-khai-thac-mot-tinh-chat-cua-tam-giac-vuong
+    section: Dành cho Trung học cơ sở
+    title: Khai thác một tính chất của tam giác vuông
+    pages: Tr. 1–5
+    url: /thtt/547/01-khai-thac-mot-tinh-chat-cua-tam-giac-vuong/
+  - slug: 02-huong-dan-giai-de-thi-vao-lop-10-chuyen-bac-giang-2022-2023
+    section: Dành cho Trung học cơ sở
+    title: Hướng dẫn giải Đề thi vào lớp 10, Trường THPT chuyên Bắc Giang, năm học 2022–2023
+    pages: Tr. 6–8, 10
+    url: /thtt/547/02-huong-dan-giai-de-thi-vao-lop-10-chuyen-bac-giang-2022-2023/
+  - slug: 03-de-thi-tuyen-sinh-vao-lop-10-chuyen-khtn-dhqg-ha-noi-2022-2023
+    section: Dành cho Trung học cơ sở
+    title: Đề thi tuyển sinh vào lớp 10 Trường THPT chuyên KHTN, ĐHQG Hà Nội, năm học 2022–2023
+    pages: Tr. 9–10
+    url: /thtt/547/03-de-thi-tuyen-sinh-vao-lop-10-chuyen-khtn-dhqg-ha-noi-2022-2023/
+  - slug: 04-khai-thac-mot-so-bai-toan-ve-so-huu-ty
+    section: Diễn đàn dạy học toán
+    title: Khai thác một số bài toán về số hữu tỷ
+    pages: Tr. 11–15
+    url: /thtt/547/04-khai-thac-mot-so-bai-toan-ve-so-huu-ty/
+  - slug: 05-gioi-thieu-van-tat-ly-thuyet-tap-hop-ngay-tho-cua-cantor
+    section: Lịch sử Toán học
+    title: Giới thiệu vắn tắt Lý thuyết tập hợp ngây thơ của Cantor
+    pages: Tr. 16–21
+    url: /thtt/547/05-gioi-thieu-van-tat-ly-thuyet-tap-hop-ngay-tho-cua-cantor/
+  - slug: 06-de-ra-ky-nay-547
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài T1/547 – T12/547, L1/547 – L2/547) & Problems in this issue
+    pages: Tr. 22–24
+    url: /thtt/547/06-de-ra-ky-nay-547/
+  - slug: 07-giai-bai-ky-truoc-543
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài T1/543 – T12/543, L1/543 – L2/543)
+    pages: Tr. 25–33
+    url: /thtt/547/07-giai-bai-ky-truoc-543/
+  - slug: 08-bat-dang-thuc-voi-phuong-trinh-bac-cao
+    section: Phương pháp giải toán
+    title: Bất đẳng thức với phương trình bậc cao
+    pages: Tr. 34–37
+    url: /thtt/547/08-bat-dang-thuc-voi-phuong-trinh-bac-cao/
+  - slug: 09-suy-nghi-sau-hon-tu-mot-bai-toan
+    section: Bạn đọc tìm tòi
+    title: Suy nghĩ sâu hơn từ một bài toán
+    pages: Tr. 38–40, 42
+    url: /thtt/547/09-suy-nghi-sau-hon-tu-mot-bai-toan/
+  - slug: 10-giai-tri-toan-hoc-cac-tam-giac-vuong-canh-huu-ti
+    section: Giải trí toán học
+    title: 'Giải trí toán học — Mừng Xuân Quý Mão 2023 & Giải đáp đố vui: Các tam giác vuông cạnh hữu tỉ'
+    pages: Tr. 24, 41–42
+    url: /thtt/547/10-giai-tri-toan-hoc-cac-tam-giac-vuong-canh-huu-ti/
+  - slug: 11-tieng-anh-qua-cac-bai-toan-88
+    section: Tiếng Anh qua các bài toán
+    title: Tiếng Anh qua các bài toán — Bài số 88 & Bài dịch số 86
+    pages: Tr. 43
+    url: /thtt/547/11-tieng-anh-qua-cac-bai-toan-88/
+  - slug: 12-nhieu-cach-giai-cho-mot-bai-toan-67
+    section: Nhiều cách giải cho một bài toán
+    title: Nhiều cách giải cho một bài toán — Bài toán 67 & Bài toán 69
+    pages: Tr. 44–45
+    url: /thtt/547/12-nhieu-cach-giai-cho-mot-bai-toan-67/
+  - slug: 13-du-lich-the-gioi-qua-cac-bai-toan-hay-76
+    section: Du lịch thế giới qua các bài toán hay
+    title: Du lịch thế giới qua các bài toán hay — Bài toán 76 (APMO 2021) & Bài tập đề nghị (Bài toán 78)
+    pages: Tr. 46
+    url: /thtt/547/13-du-lich-the-gioi-qua-cac-bai-toan-hay-76/
+  - slug: 14-sai-lam-o-dau-dap-an-nao
+    section: Sai lầm ở đâu?
+    title: Sai lầm ở đâu? — Giải đáp số 543 & Đáp án nào?
+    pages: Tr. 47
+    url: /thtt/547/14-sai-lam-o-dau-dap-an-nao/
