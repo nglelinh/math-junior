@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 130" width="340" height="130" font-family="serif" font-size="15">
+  <rect width="340" height="130" fill="#fffdf8" rx="6"/>
+  <!-- Wire from A to Coil 1 -->
+  <line x1="28" y1="65" x2="62" y2="65" stroke="#1f2937" stroke-width="1.8"/>
+  <path d="M 62,65 Q 68.0,51.0 74.0,65 Q 80.0,51.0 86.0,65 Q 92.0,51.0 98.0,65 Q 104.0,51.0 110.0,65 Q 116.0,51.0 122.0,65 Q 128.0,51.0 134.0,65 " fill="none" stroke="#1d4ed8" stroke-width="1.9"/>
+  <!-- Wire to parallel node -->
+  <line x1="134" y1="65" x2="165" y2="65" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Upper branch: Coil 2 -->
+  <polyline points="165,65 165,45 188,45" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <path d="M 188,45 Q 194.0,31.0 200.0,45 Q 206.0,31.0 212.0,45 Q 218.0,31.0 224.0,45 Q 230.0,31.0 236.0,45 Q 242.0,31.0 248.0,45 Q 254.0,31.0 260.0,45 " fill="none" stroke="#1d4ed8" stroke-width="1.9"/>
+  <polyline points="260,45 282,45 282,65" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Lower branch: Capacitor -->
+  <polyline points="165,65 165,92 218,92" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="218" y1="78" x2="218" y2="106" stroke="#b91c1c" stroke-width="2.2"/>
+  <line x1="230" y1="78" x2="230" y2="106" stroke="#b91c1c" stroke-width="2.2"/>
+  <polyline points="230,92 282,92 282,65" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Wire to B -->
+  <line x1="282" y1="65" x2="312" y2="65" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Terminals and nodes -->
+  <circle cx="28" cy="65" r="3.5" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <circle cx="312" cy="65" r="3.5" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <circle cx="165" cy="65" r="3" fill="#1f2937"/>
+  <circle cx="282" cy="65" r="3" fill="#1f2937"/>
+  <text x="14" y="88" font-style="italic" font-weight="bold">A</text>
+  <text x="310" y="88" font-style="italic" font-weight="bold">B</text>
+  <text x="219" y="122" font-style="italic" font-weight="bold" fill="#b91c1c">C</text>
+</svg>

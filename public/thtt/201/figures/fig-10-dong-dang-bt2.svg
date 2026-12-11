@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 235" width="330" height="235" font-family="serif" font-size="13">
+  <rect width="330" height="235" fill="#fffdf8" rx="6"/>
+  <!-- Triangle ABC -->
+  <polygon points="45.0,165.0 285.0,165.0 195.0,75.0" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Right triangles BCM and ACN -->
+  <polyline points="285.0,165.0 231.0,57.0 195.0,75.0" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
+  <polyline points="45.0,165.0 129.0,33.0 195.0,75.0" fill="none" stroke="#1d4ed8" stroke-width="1.6"/>
+  <!-- KH and HA, HB, HC -->
+  <line x1="141.0" y1="165.0" x2="141.0" y2="213.0" stroke="#047857" stroke-width="1.5"/>
+  <polyline points="45.0,165.0 141.0,213.0 285.0,165.0" fill="none" stroke="#047857" stroke-width="1.4"/>
+  <line x1="141.0" y1="213.0" x2="195.0" y2="75.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- KM and KN -->
+  <line x1="141.0" y1="165.0" x2="231.0" y2="57.0" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="141.0" y1="165.0" x2="129.0" y2="33.0" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <!-- Right angle mark at K -->
+  <polyline points="141.0,174.0 150.0,174.0 150.0,165.0" fill="none" stroke="#047857" stroke-width="1.1"/>
+  <g fill="#1f2937">
+    <circle cx="45.0" cy="165.0" r="2.6"/>
+    <circle cx="285.0" cy="165.0" r="2.6"/>
+    <circle cx="195.0" cy="75.0" r="2.6"/>
+    <circle cx="141.0" cy="165.0" r="2.6" fill="#047857"/>
+    <circle cx="141.0" cy="213.0" r="2.6" fill="#047857"/>
+    <circle cx="231.0" cy="57.0" r="2.6" fill="#b91c1c"/>
+    <circle cx="129.0" cy="33.0" r="2.6" fill="#1d4ed8"/>
+  </g>
+  <text x="30.0" y="170.0" font-style="italic" font-weight="bold">A</text>
+  <text x="291.0" y="170.0" font-style="italic" font-weight="bold">B</text>
+  <text x="199.0" y="69.0" font-style="italic" font-weight="bold">C</text>
+  <text x="129.0" y="159.0" font-style="italic" font-weight="bold" fill="#047857">K</text>
+  <text x="136.0" y="229.0" font-style="italic" font-weight="bold" fill="#047857">H</text>
+  <text x="236.0" y="53.0" font-style="italic" font-weight="bold" fill="#b91c1c">M</text>
+  <text x="115.0" y="28.0" font-style="italic" font-weight="bold" fill="#1d4ed8">N</text>
+  <text x="240.0" y="179.0" font-style="italic" font-size="11" fill="#047857">&#x03B1;<tspan dy="2" font-size="8">1</tspan></text>
+  <text x="77.0" y="179.0" font-style="italic" font-size="11" fill="#047857">&#x03B1;<tspan dy="2" font-size="8">2</tspan></text>
+</svg>

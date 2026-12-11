@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="320" height="280" font-family="serif" font-size="15">
+  <rect width="320" height="280" fill="#fffdf8" rx="6"/>
+  <rect x="60" y="40" width="200" height="200" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="260.0" y1="240.0" x2="200.0" y2="40.0" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="260.0" y1="40.0" x2="205.0" y2="56.5" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="60.0" y1="240.0" x2="205.0" y2="56.5" stroke="#b91c1c" stroke-width="1.6"/>
+  <line x1="205.0" y1="56.5" x2="260.0" y2="100.0" stroke="#b91c1c" stroke-width="1.6"/>
+  <polyline points="213.6,53.9 216.2,62.5 207.5,65.1" fill="none" stroke="#0f766e" stroke-width="1.1"/>
+  <polyline points="198.8,64.4 206.6,70.6 212.8,62.7" fill="none" stroke="#b91c1c" stroke-width="1.1"/>
+  <circle cx="60.0" cy="40.0" r="2.8" fill="#1f2937"/>
+  <circle cx="260.0" cy="40.0" r="2.8" fill="#1f2937"/>
+  <circle cx="260.0" cy="240.0" r="2.8" fill="#1f2937"/>
+  <circle cx="60.0" cy="240.0" r="2.8" fill="#1f2937"/>
+  <circle cx="200.0" cy="40.0" r="2.8" fill="#1d4ed8"/>
+  <circle cx="260.0" cy="100.0" r="2.8" fill="#b91c1c"/>
+  <circle cx="205.0" cy="56.5" r="2.8" fill="#b91c1c"/>
+  <text x="44.0" y="44.0" fill="#1f2937" font-size="15" text-anchor="start" font-style="italic" font-weight="bold">A</text>
+  <text x="268.0" y="44.0" fill="#1f2937" font-size="15" text-anchor="start" font-style="italic" font-weight="bold">B</text>
+  <text x="268.0" y="252.0" fill="#1f2937" font-size="15" text-anchor="start" font-style="italic" font-weight="bold">C</text>
+  <text x="44.0" y="252.0" fill="#1f2937" font-size="15" text-anchor="start" font-style="italic" font-weight="bold">D</text>
+  <text x="200.0" y="30.0" fill="#1d4ed8" font-size="15" text-anchor="middle" font-style="italic" font-weight="bold">P</text>
+  <text x="268.0" y="105.0" fill="#b91c1c" font-size="15" text-anchor="start" font-style="italic" font-weight="bold">Q</text>
+  <text x="187.0" y="60.5" fill="#b91c1c" font-size="15" text-anchor="start" font-style="italic" font-weight="bold">H</text>
+</svg>

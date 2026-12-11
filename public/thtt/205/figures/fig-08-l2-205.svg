@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250" font-family="serif" font-size="14">
+  <rect width="360" height="250" fill="#fffdf8" rx="6"/>
+  <!-- Main outer wires -->
+  <!-- Left vertical source bus: A at (55, 115) -->
+  <!-- Top wire from (55, 50) -> switch K -> R2 -> C(245, 50) -> (305, 50) -->
+  <line x1="55" y1="98" x2="55" y2="50" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="55" y1="50" x2="82" y2="50" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Switch K -->
+  <circle cx="82" cy="50" r="2.6" fill="#1f2937"/>
+  <line x1="82" y1="50" x2="112" y2="34" stroke="#1f2937" stroke-width="1.8"/>
+  <circle cx="114" cy="50" r="2.6" fill="#1f2937"/>
+  <text x="88" y="34" font-style="italic">K</text>
+  <line x1="114" y1="50" x2="145" y2="50" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Resistor R2 -->
+  <rect x="145" y="41" width="52" height="18" fill="#fffdf8" stroke="#1f2937" stroke-width="1.7"/>
+  <text x="163" y="34" font-style="italic">R<tspan dy="3" font-size="9">2</tspan></text>
+  <line x1="197" y1="50" x2="305" y2="50" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Source terminals at left -->
+  <line x1="42" y1="98" x2="68" y2="98" stroke="#1f2937" stroke-width="2.2"/>
+  <line x1="47" y1="108" x2="63" y2="108" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="64" y="92" font-weight="bold">+</text>
+  <text x="65" y="122" font-weight="bold">&#x2212;</text>
+  <!-- Bottom wire from (55, 108) -> (55, 210) -> R4 -> D(245, 210) -> (305, 210) -->
+  <line x1="55" y1="108" x2="55" y2="210" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="55" y1="210" x2="145" y2="210" stroke="#1f2937" stroke-width="1.8"/>
+  <rect x="145" y="201" width="52" height="18" fill="#fffdf8" stroke="#1f2937" stroke-width="1.7"/>
+  <text x="163" y="236" font-style="italic">R<tspan dy="3" font-size="9">4</tspan></text>
+  <line x1="197" y1="210" x2="305" y2="210" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Middle branch from A(55, 130) -> a1 -> R1 -> B(245, 130) -->
+  <circle cx="55" cy="130" r="3" fill="#1f2937"/>
+  <text x="36" y="135" font-style="italic" font-weight="bold">A</text>
+  <line x1="55" y1="130" x2="115" y2="130" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Ammeter a1 -->
+  <circle cx="130" cy="130" r="15" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.7"/>
+  <text x="122" y="135" font-style="italic" fill="#1d4ed8">a<tspan dy="3" font-size="9">1</tspan></text>
+  <line x1="145" y1="130" x2="165" y2="130" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Resistor R1 -->
+  <rect x="165" y="121" width="48" height="18" fill="#fffdf8" stroke="#1f2937" stroke-width="1.7"/>
+  <text x="181" y="156" font-style="italic">R<tspan dy="3" font-size="9">1</tspan></text>
+  <line x1="213" y1="130" x2="245" y2="130" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Vertical branch C(245,50) -> D1 -> B(245,130) -> R3 -> D(245,210) -->
+  <circle cx="245" cy="50" r="3" fill="#1f2937"/>
+  <text x="240" y="38" font-style="italic" font-weight="bold">C</text>
+  <circle cx="245" cy="130" r="3" fill="#1f2937"/>
+  <text x="254" y="135" font-style="italic" font-weight="bold">B</text>
+  <circle cx="245" cy="210" r="3" fill="#1f2937"/>
+  <text x="240" y="232" font-style="italic" font-weight="bold">D</text>
+  <line x1="245" y1="50" x2="245" y2="75" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Lamp D1 -->
+  <circle cx="245" cy="90" r="15" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.7"/>
+  <line x1="234.5" y1="79.5" x2="255.5" y2="100.5" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="255.5" y1="79.5" x2="234.5" y2="100.5" stroke="#b91c1c" stroke-width="1.4"/>
+  <text x="264" y="88" font-style="italic" fill="#b91c1c">&#x0110;<tspan dy="3" font-size="9">1</tspan></text>
+  <line x1="245" y1="105" x2="245" y2="148" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Resistor R3 -->
+  <rect x="236" y="148" width="18" height="44" fill="#fffdf8" stroke="#1f2937" stroke-width="1.7"/>
+  <text x="213" y="175" font-style="italic">R<tspan dy="3" font-size="9">3</tspan></text>
+  <line x1="245" y1="192" x2="245" y2="210" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Rightmost vertical branch (305, 50) -> D2 -> a2 -> (305, 210) -->
+  <line x1="305" y1="50" x2="305" y2="95" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Lamp D2 -->
+  <circle cx="305" cy="110" r="15" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.7"/>
+  <line x1="294.5" y1="99.5" x2="315.5" y2="120.5" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="315.5" y1="99.5" x2="294.5" y2="120.5" stroke="#b91c1c" stroke-width="1.4"/>
+  <text x="324" y="114" font-style="italic" fill="#b91c1c">&#x0110;<tspan dy="3" font-size="9">2</tspan></text>
+  <line x1="305" y1="125" x2="305" y2="155" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Ammeter a2 -->
+  <circle cx="305" cy="170" r="15" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.7"/>
+  <text x="297" y="175" font-style="italic" fill="#1d4ed8">a<tspan dy="3" font-size="9">2</tspan></text>
+  <line x1="305" y1="185" x2="305" y2="210" stroke="#1f2937" stroke-width="1.8"/>
+</svg>

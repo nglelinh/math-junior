@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" width="300" height="250">
+
+  <style>
+    .line { stroke: #1a2433; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a2433; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .axis { stroke: #1a2433; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .num { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+    .small { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a2433"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <rect width="300" height="250" fill="#ffffff"/>
+
+  <!-- Hidden edges of cube -->
+  <line x1="105" y1="165" x2="55" y2="210" class="dash"/>
+  <line x1="105" y1="165" x2="235" y2="165" class="dash"/>
+  <line x1="105" y1="165" x2="105" y2="45" class="dash"/>
+  <!-- Visible edges -->
+  <polygon points="105,45 55,90 185,90 235,45" class="line"/>
+  <polyline points="55,90 55,210 185,210 235,165 235,45" class="line"/>
+  <line x1="185" y1="90" x2="185" y2="210" class="line"/>
+  <!-- Diagonal AC' and triangle MNP -->
+  <line x1="105" y1="165" x2="185" y2="90" class="blue" stroke-dasharray="5,3"/>
+  <polygon points="55.0,132.0 202.5,194.2 189.5,45.0" class="accent"/>
+  <circle cx="55.0" cy="132.0" r="2.5" class="dot"/>
+  <circle cx="202.5" cy="194.2" r="2.5" class="dot"/>
+  <circle cx="189.5" cy="45.0" r="2.5" class="dot"/>
+  <text x="90" y="161" class="lbl">A</text>
+  <text x="39" y="224" class="lbl">B</text>
+  <text x="181" y="228" class="lbl">C</text>
+  <text x="243" y="171" class="lbl">D</text>
+  <text x="93" y="37" class="lbl">A'</text>
+  <text x="37" y="92" class="lbl">B'</text>
+  <text x="191" y="102" class="lbl">C'</text>
+  <text x="241" y="41" class="lbl">D'</text>
+  <text x="37.0" y="136.0" class="lbl">M</text>
+  <text x="210.5" y="206.2" class="lbl">N</text>
+  <text x="185.5" y="35.0" class="lbl">P</text>
+
+</svg>

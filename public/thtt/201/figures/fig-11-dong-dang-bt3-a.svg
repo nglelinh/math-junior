@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 225" width="320" height="225" font-family="serif" font-size="13">
+  <rect width="320" height="225" fill="#fffdf8" rx="6"/>
+  <!-- Main triangle ABC -->
+  <polygon points="75.0,170.0 235.0,170.0 165.0,50.0" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Outward triangles -->
+  <polyline points="75.0,170.0 155.0,191.4 235.0,170.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <polyline points="235.0,170.0 253.3,100.5 165.0,50.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <polyline points="165.0,50.0 64.0,93.1 75.0,170.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <!-- Right isosceles triangle PMN -->
+  <polygon points="64.0,93.1 155.0,191.4 253.3,100.5" fill="#fef2f2" fill-opacity="0.55" stroke="#b91c1c" stroke-width="1.8"/>
+  <g fill="#1f2937">
+    <circle cx="75.0" cy="170.0" r="2.6"/>
+    <circle cx="235.0" cy="170.0" r="2.6"/>
+    <circle cx="165.0" cy="50.0" r="2.6"/>
+    <circle cx="155.0" cy="191.4" r="2.8" fill="#b91c1c"/>
+    <circle cx="253.3" cy="100.5" r="2.8" fill="#b91c1c"/>
+    <circle cx="64.0" cy="93.1" r="2.8" fill="#b91c1c"/>
+  </g>
+  <text x="60.0" y="182.0" font-style="italic" font-weight="bold">A</text>
+  <text x="241.0" y="182.0" font-style="italic" font-weight="bold">B</text>
+  <text x="161.0" y="42.0" font-style="italic" font-weight="bold">C</text>
+  <text x="149.0" y="207.4" font-style="italic" font-weight="bold" fill="#b91c1c">M</text>
+  <text x="259.3" y="104.5" font-style="italic" font-weight="bold" fill="#b91c1c">N</text>
+  <text x="48.0" y="97.1" font-style="italic" font-weight="bold" fill="#b91c1c">P</text>
+  <!-- Angle annotations -->
+  <text x="97.0" y="184.0" font-size="11" fill="#1d4ed8">15&#xB0;</text>
+  <text x="195.0" y="184.0" font-size="11" fill="#1d4ed8">15&#xB0;</text>
+  <text x="121.0" y="78.0" font-size="11" fill="#1d4ed8">30&#xB0;</text>
+  <text x="185.0" y="78.0" font-size="11" fill="#1d4ed8">30&#xB0;</text>
+  <text x="53.0" y="148.0" font-size="11" fill="#1d4ed8">45&#xB0;</text>
+  <text x="243.0" y="148.0" font-size="11" fill="#1d4ed8">45&#xB0;</text>
+</svg>

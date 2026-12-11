@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 245" width="270" height="245" font-family="serif" font-size="14">
+  <rect width="270" height="245" fill="#fffdf8" rx="6"/>
+  <circle cx="135.0" cy="125.0" r="82.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <g fill="#1f2937">
+    <circle cx="135.0" cy="125.0" r="2.8"/>
+    <circle cx="135.0" cy="43.0" r="3"/>
+    <circle cx="189.9" cy="64.1" r="3.2" fill="#b91c1c"/>
+    <circle cx="209.3" cy="90.3" r="3"/>
+    <circle cx="211.0" cy="155.7" r="3"/>
+    <circle cx="67.8" cy="78.0" r="3"/>
+  </g>
+  <text x="130.0" y="143.0" font-style="italic" font-weight="bold">O</text>
+  <text x="129.0" y="33.0" font-style="italic" font-weight="bold">A<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="196.9" y="58.1" font-style="italic" font-weight="bold" fill="#b91c1c">M</text>
+  <text x="217.3" y="93.3" font-style="italic" font-weight="bold">A<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="219.0" y="163.7" font-style="italic" font-weight="bold">A<tspan dy="3" font-size="9">3</tspan></text>
+  <text x="45.8" y="74.0" font-style="italic" font-weight="bold">A<tspan dy="3" font-size="9">n</tspan></text>
+</svg>

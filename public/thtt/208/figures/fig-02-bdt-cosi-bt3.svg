@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 245" width="360" height="245" font-family="serif" font-size="16">
+  <rect width="360" height="245" fill="#fffdf8" rx="6"/>
+  <!-- A=(48,200), D=(235,200), B=(95,55), C=(190,55) -->
+  <!-- BC = 95, AD = 187. K = D + (C - B) = (235+95, 200) = (330,200) -->
+  <!-- Intersection E of AC and BD: -->
+  <!-- AC: (48,200) to (190,55), BD: (95,55) to (235,200) -->
+  <!-- t = 95/(95+187) = 0.3369 from top: y = 55 + 0.3369*145 = 103.85, x = 95 + 0.3369*140 = 142.16 -->
+  <polygon points="48,200 95,55 190,55 235,200" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="48" y1="200" x2="190" y2="55" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="95" y1="55" x2="235" y2="200" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="235" y1="200" x2="330" y2="200" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <line x1="190" y1="55" x2="330" y2="200" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <g fill="#1f2937">
+    <circle cx="48" cy="200" r="2.8"/><circle cx="95" cy="55" r="2.8"/><circle cx="190" cy="55" r="2.8"/>
+    <circle cx="235" cy="200" r="2.8"/><circle cx="330" cy="200" r="2.8" fill="#b91c1c"/>
+    <circle cx="142.2" cy="103.9" r="2.8" fill="#1d4ed8"/>
+  </g>
+  <text x="34" y="218" font-style="italic" font-weight="bold">A</text>
+  <text x="84" y="45" font-style="italic" font-weight="bold">B</text>
+  <text x="192" y="45" font-style="italic" font-weight="bold">C</text>
+  <text x="230" y="220" font-style="italic" font-weight="bold">D</text>
+  <text x="328" y="220" font-style="italic" font-weight="bold" fill="#b91c1c">K</text>
+  <text x="137" y="124" font-style="italic" font-weight="bold" fill="#1d4ed8">E</text>
+  <text x="138" y="46" font-style="italic">x</text>
+  <text x="137" y="219" font-style="italic">y</text>
+  <text x="278" y="219" font-style="italic" fill="#b91c1c">x</text>
+  <text x="135" y="77" font-style="italic">S<tspan dy="4" font-size="11">1</tspan></text>
+  <text x="136" y="168" font-style="italic">S<tspan dy="4" font-size="11">2</tspan></text>
+  <text x="97" y="128" font-style="italic" fill="#1d4ed8">S&#x2032;</text>
+  <text x="172" y="128" font-style="italic" fill="#1d4ed8">S&#x2032;</text>
+</svg>

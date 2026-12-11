@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230" width="340" height="230">
+
+  <style>
+    .line { stroke: #1a2433; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a2433; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .axis { stroke: #1a2433; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .num { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+    .small { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a2433"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <rect width="340" height="230" fill="#ffffff"/>
+
+  <!-- Outer frame A(55,115), B(285,115), top y=45, mid y=115, bot y=190 -->
+  <polyline points="55,115 55,45 95,45" class="line"/>
+  <rect x="95" y="37" width="44" height="16" class="line"/>
+  <line x1="139" y1="45" x2="201" y2="45" class="line"/>
+  <rect x="201" y="37" width="44" height="16" class="line"/>
+  <polyline points="245,45 285,45 285,115" class="line"/>
+
+  <!-- Middle branch A-N-B -->
+  <line x1="55" y1="115" x2="95" y2="115" class="line"/>
+  <rect x="95" y="107" width="44" height="16" class="line"/>
+  <line x1="139" y1="115" x2="201" y2="115" class="line"/>
+  <rect x="201" y="107" width="44" height="16" class="line"/>
+  <line x1="245" y1="115" x2="285" y2="115" class="line"/>
+
+  <!-- Vertical bridge M(170,45) - N(170,115) with cell E2, r2 (+ on top) -->
+  <line x1="170" y1="45" x2="170" y2="74" class="line"/>
+  <line x1="158" y1="74" x2="182" y2="74" class="line"/>
+  <line x1="163" y1="84" x2="177" y2="84" stroke="#1a2433" stroke-width="3"/>
+  <line x1="170" y1="84" x2="170" y2="115" class="line"/>
+
+  <!-- Bottom branch A-B with cell E1, r1 (+ on left) -->
+  <polyline points="55,115 55,185 162,185" class="line"/>
+  <line x1="162" y1="172" x2="162" y2="198" class="line"/>
+  <line x1="172" y1="177" x2="172" y2="193" stroke="#1a2433" stroke-width="3"/>
+  <polyline points="172,185 285,185 285,115" class="line"/>
+
+  <!-- Junction dots -->
+  <circle cx="55" cy="115" r="2.8" class="dot"/>
+  <circle cx="285" cy="115" r="2.8" class="dot"/>
+  <circle cx="170" cy="45" r="2.8" class="dot"/>
+  <circle cx="170" cy="115" r="2.8" class="dot"/>
+
+  <!-- Current arrows -->
+  <line x1="102" y1="62" x2="132" y2="62" class="blue" marker-end="url(#arr-b)"/>
+  <line x1="208" y1="62" x2="238" y2="62" class="blue" marker-end="url(#arr-b)"/>
+  <line x1="102" y1="132" x2="132" y2="132" class="blue" marker-end="url(#arr-b)"/>
+  <line x1="208" y1="132" x2="238" y2="132" class="blue" marker-end="url(#arr-b)"/>
+  <line x1="184" y1="106" x2="184" y2="86" class="blue" marker-end="url(#arr-b)"/>
+  <line x1="145" y1="198" x2="115" y2="198" class="blue" marker-end="url(#arr-b)"/>
+
+  <!-- Labels -->
+  <text x="36" y="120" class="lbl">A</text>
+  <text x="293" y="120" class="lbl">B</text>
+  <text x="163" y="34" class="lbl">M</text>
+  <text x="163" y="132" class="lbl">N</text>
+  <text x="108" y="31" class="lbl">R₁</text>
+  <text x="214" y="31" class="lbl">R₂</text>
+  <text x="108" y="101" class="lbl">R₃</text>
+  <text x="214" y="101" class="lbl">R₄</text>
+  <text x="112" y="78" class="small">I₁</text>
+  <text x="218" y="78" class="small">I₂</text>
+  <text x="112" y="148" class="small">I₃</text>
+  <text x="218" y="148" class="small">I₄</text>
+  <text x="190" y="102" class="small">I'</text>
+  <text x="125" y="215" class="small">I</text>
+  <text x="184" y="76" class="small">E₂, r₂</text>
+  <text x="150" y="72" class="small">+</text>
+  <text x="150" y="90" class="small">−</text>
+  <text x="178" y="214" class="small">E₁, r₁</text>
+  <text x="148" y="170" class="small">+</text>
+  <text x="174" y="170" class="small">−</text>
+
+</svg>

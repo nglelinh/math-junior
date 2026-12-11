@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260" font-family="serif" font-size="15">
+  <rect width="300" height="260" fill="#fffdf8" rx="6"/>
+  <rect x="54" y="24" width="192" height="192" fill="#fffbeb" stroke="#1f2937" stroke-width="2.0"/>
+  <rect x="126" y="120" width="24" height="24" fill="#fef3c7" stroke="#1f2937" stroke-width="1.4"/>
+  <circle cx="138.0" cy="132.0" r="5.5" fill="#b45309"/>
+  <rect x="126" y="144" width="24" height="24" fill="#fef3c7" stroke="#1f2937" stroke-width="1.4"/>
+  <circle cx="138.0" cy="156.0" r="5.5" fill="#b45309"/>
+  <rect x="126" y="168" width="24" height="24" fill="#fef3c7" stroke="#1f2937" stroke-width="1.4"/>
+  <circle cx="138.0" cy="180.0" r="5.5" fill="#b45309"/>
+  <rect x="126" y="192" width="24" height="24" fill="#fef3c7" stroke="#1f2937" stroke-width="1.4"/>
+  <circle cx="138.0" cy="204.0" r="5.5" fill="#b45309"/>
+  <text x="128" y="114" font-size="12">1 dm</text>
+  <text x="156" y="136" font-size="12">1 dm</text>
+  <!-- Bottom dimension labels: 3 dm and 4 dm -->
+  <line x1="54" y1="232" x2="126" y2="232" stroke="#6b7280" stroke-width="1.2"/>
+  <text x="76.0" y="248" font-size="12">3 dm</text>
+  <line x1="150" y1="232" x2="246" y2="232" stroke="#6b7280" stroke-width="1.2"/>
+  <text x="184" y="248" font-size="12">4 dm</text>
+</svg>

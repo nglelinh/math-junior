@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 225" width="430" height="225" font-family="serif" font-size="14">
+  <rect width="430" height="225" fill="#fffdf8" rx="6"/>
+  <!-- Top wire A -> A1 -> node1 -> R1 -> C -> R2 -> D -> R3 -> E -->
+  <line x1="35" y1="75" x2="68" y2="75" stroke="#1f2937" stroke-width="1.8"/>
+  <circle cx="35" cy="75" r="3.5" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="28" y="62" font-weight="bold" fill="#b91c1c">+</text>
+  <text x="20" y="92" font-style="italic" font-weight="bold">A</text>
+  <!-- Ammeter A1 -->
+  <circle cx="84" cy="75" r="16" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="77" y="80" font-style="italic" font-weight="bold" fill="#1d4ed8">A<tspan dy="3" font-size="10">1</tspan></text>
+  <line x1="100" y1="75" x2="145" y2="75" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- R1 -->
+  <rect x="145" y="65" width="44" height="20" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="159" y="102" font-style="italic">R<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="158" y="57" font-style="italic" fill="#b91c1c">I<tspan dy="3" font-size="10">1</tspan></text>
+  <line x1="189" y1="75" x2="232" y2="75" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Node C -->
+  <circle cx="212" cy="75" r="3" fill="#1f2937"/>
+  <text x="206" y="96" font-style="italic" font-weight="bold">C</text>
+  <!-- R2 -->
+  <rect x="232" y="65" width="42" height="20" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="245" y="58" font-style="italic">R<tspan dy="3" font-size="10">2</tspan></text>
+  <line x1="274" y1="75" x2="312" y2="75" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Node D -->
+  <circle cx="293" cy="75" r="3" fill="#1f2937"/>
+  <text x="278" y="96" font-style="italic" font-weight="bold">D</text>
+  <!-- R3 -->
+  <rect x="312" y="65" width="42" height="20" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="325" y="58" font-style="italic">R<tspan dy="3" font-size="10">3</tspan></text>
+  <line x1="354" y1="75" x2="386" y2="75" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Node E -->
+  <circle cx="386" cy="75" r="3" fill="#1f2937"/>
+  <text x="394" y="79" font-style="italic" font-weight="bold">E</text>
+
+  <!-- Top bypass C -> A2 -> E -->
+  <polyline points="212,75 212,26 284,26" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+  <circle cx="300" cy="26" r="16" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="293" y="31" font-style="italic" font-weight="bold" fill="#1d4ed8">A<tspan dy="3" font-size="10">2</tspan></text>
+  <polyline points="316,26 386,26 386,75" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+
+  <!-- Vertical R7 from (120,75) to (120,180) -->
+  <circle cx="120" cy="75" r="3" fill="#1f2937"/>
+  <line x1="120" y1="75" x2="120" y2="105" stroke="#1f2937" stroke-width="1.8"/>
+  <rect x="110" y="105" width="20" height="44" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="90" y="132" font-style="italic">R<tspan dy="3" font-size="10">7</tspan></text>
+  <text x="135" y="132" font-style="italic" fill="#b91c1c">I<tspan dy="3" font-size="10">7</tspan></text>
+  <line x1="120" y1="149" x2="120" y2="180" stroke="#1f2937" stroke-width="1.8"/>
+
+  <!-- Vertical R4 from D(293,75) to F(293,180) -->
+  <line x1="293" y1="75" x2="293" y2="105" stroke="#1f2937" stroke-width="1.8"/>
+  <rect x="283" y="105" width="20" height="44" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="308" y="132" font-style="italic">R<tspan dy="3" font-size="10">4</tspan></text>
+  <line x1="293" y1="149" x2="293" y2="180" stroke="#1f2937" stroke-width="1.8"/>
+  <circle cx="293" cy="180" r="3" fill="#1f2937"/>
+  <text x="288" y="200" font-style="italic" font-weight="bold">F</text>
+
+  <!-- Vertical R5 from E(386,75) to (386,180) -->
+  <line x1="386" y1="75" x2="386" y2="105" stroke="#1f2937" stroke-width="1.8"/>
+  <rect x="376" y="105" width="20" height="44" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="401" y="132" font-style="italic">R<tspan dy="3" font-size="10">5</tspan></text>
+  <line x1="386" y1="149" x2="386" y2="180" stroke="#1f2937" stroke-width="1.8"/>
+
+  <!-- Bottom wire B(-) -> node(120,180) -> R6 -> F(293,180) -> Switch K -> (386,180) -->
+  <line x1="35" y1="180" x2="182" y2="180" stroke="#1f2937" stroke-width="1.8"/>
+  <circle cx="35" cy="180" r="3.5" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="29" y="198" font-weight="bold" fill="#1d4ed8">&#x2212;</text>
+  <text x="42" y="172" font-style="italic" font-weight="bold">B</text>
+  <circle cx="120" cy="180" r="3" fill="#1f2937"/>
+  <!-- R6 -->
+  <rect x="182" y="170" width="46" height="20" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="197" y="208" font-style="italic">R<tspan dy="3" font-size="10">6</tspan></text>
+  <line x1="228" y1="180" x2="324" y2="180" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Switch K -->
+  <circle cx="324" cy="180" r="2.8" fill="#1f2937"/>
+  <line x1="324" y1="180" x2="354" y2="165" stroke="#b91c1c" stroke-width="1.8"/>
+  <circle cx="356" cy="180" r="2.8" fill="#1f2937"/>
+  <line x1="356" y1="180" x2="386" y2="180" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="336" y="202" font-style="italic" font-weight="bold" fill="#b91c1c">K</text>
+</svg>

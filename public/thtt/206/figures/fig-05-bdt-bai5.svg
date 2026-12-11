@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 265" width="340" height="265" font-family="serif" font-size="13">
+  <rect width="340" height="265" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="arr5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <!-- Shaded region ABC -->
+  <polygon points="165,131 197,195 250.3,88.3" fill="#93c5fd" fill-opacity="0.35" stroke="none"/>
+  <!-- Axes -->
+  <line x1="18" y1="195" x2="320" y2="195" stroke="#1f2937" stroke-width="1.4" marker-end="url(#arr5)"/>
+  <line x1="165" y1="252" x2="165" y2="18" stroke="#1f2937" stroke-width="1.4" marker-end="url(#arr5)"/>
+  <!-- Line 2y - x - 4 = 0: (-4.5,-0.25)->(21,203) to (4,4)->(293,67) -->
+  <line x1="21" y1="203" x2="293" y2="67" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- Line 2x - y - 2 = 0: (0,-2)->(165,259) to (3.5,5)->(277,35) -->
+  <line x1="165" y1="255" x2="277" y2="35" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- Line 2x + y - 2 = 0: (-0.5,3)->(149,99) to (1.8,-1.6)->(222.6,246.2) -->
+  <line x1="149" y1="99" x2="222.6" y2="246.2" stroke="#1d4ed8" stroke-width="1.6"/>
+  <!-- OH perpendicular to AB -->
+  <line x1="165" y1="195" x2="190.6" y2="182.2" stroke="#b91c1c" stroke-width="1.6"/>
+  <g fill="#1f2937">
+    <circle cx="165" cy="195" r="2.8"/>
+    <circle cx="165" cy="131" r="3"/>
+    <circle cx="197" cy="195" r="3"/>
+    <circle cx="250.3" cy="88.3" r="3"/>
+    <circle cx="190.6" cy="182.2" r="3" fill="#b91c1c"/>
+  </g>
+  <text x="150" y="210" font-style="italic" font-weight="bold">O</text>
+  <text x="312" y="186" font-style="italic" font-weight="bold">x</text>
+  <text x="172" y="28" font-style="italic" font-weight="bold">y</text>
+  <text x="148" y="135" font-style="italic" font-weight="bold">A</text>
+  <text x="171" y="124">2</text>
+  <text x="194" y="212" font-style="italic" font-weight="bold">B</text>
+  <text x="205" y="191">1</text>
+  <text x="255" y="84" font-style="italic" font-weight="bold">C</text>
+  <text x="193" y="176" font-style="italic" font-weight="bold" fill="#b91c1c">H</text>
+  <text x="32" y="212">-4</text>
+  <text x="215" y="48" font-size="11.5" transform="rotate(-63 230,80)">2x - y - 2 = 0</text>
+  <text x="220" y="114" font-size="11.5" transform="rotate(-26.5 235,106)">2y - x - 4 = 0</text>
+  <text x="206" y="232" font-size="11.5" fill="#1d4ed8" transform="rotate(63 206,232)">2x + y - 2 = 0</text>
+</svg>

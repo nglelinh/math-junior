@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 235" width="310" height="235">
+
+  <style>
+    .line { stroke: #1a2433; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a2433; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .axis { stroke: #1a2433; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .num { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+    .small { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a2433"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <rect width="310" height="235" fill="#ffffff"/>
+
+  <line x1="20" y1="195" x2="290" y2="195" class="axis" marker-end="url(#arr)"/>
+  <line x1="65" y1="220" x2="65" y2="20" class="axis" marker-end="url(#arr)"/>
+  <polyline points="20.2,30.6 21.8,44.5 23.4,57.6 25.0,70.0 26.6,81.6 28.2,92.6 29.8,102.8 31.4,112.4 33.0,121.3 34.6,129.6 36.2,137.3 37.8,144.4 39.4,150.9 41.0,156.9 42.6,162.4 44.2,167.4 45.8,171.9 47.4,175.9 49.0,179.5 50.6,182.7 52.2,185.4 53.8,187.8 55.4,189.8 57.0,191.5 58.6,192.8 60.2,193.8 61.8,194.5 63.4,194.9 65.0,195.0 66.6,194.9 68.2,194.5 69.8,193.9 71.4,193.1 73.0,192.1 74.6,190.9 76.2,189.6 77.8,188.1 79.4,186.4 81.0,184.6 82.6,182.7 84.2,180.7 85.8,178.6 87.4,176.4 89.0,174.2 90.6,171.9 92.2,169.5 93.8,167.1 95.4,164.7 97.0,162.2 98.6,159.8 100.2,157.3 101.8,154.9 103.4,152.4 105.0,150.0 106.6,147.6 108.2,145.3 109.8,143.0 111.4,140.7 113.0,138.6 114.6,136.4 116.2,134.4 117.8,132.4 119.4,130.5 121.0,128.8 122.6,127.1 124.2,125.5 125.8,124.0 127.4,122.6 129.0,121.3 130.6,120.1 132.2,119.0 133.8,118.1 135.4,117.3 137.0,116.6 138.6,116.0 140.2,115.6 141.8,115.3 143.4,115.1 145.0,115.0 146.6,115.1 148.2,115.3 149.8,115.6 151.4,116.0 153.0,116.6 154.6,117.3 156.2,118.1 157.8,119.0 159.4,120.1 161.0,121.3 162.6,122.6 164.2,124.0 165.8,125.5 167.4,127.1 169.0,128.8 170.6,130.5 172.2,132.4 173.8,134.4 175.4,136.4 177.0,138.6 178.6,140.7 180.2,143.0 181.8,145.3 183.4,147.6 185.0,150.0 186.6,152.4 188.2,154.9 189.8,157.3 191.4,159.8 193.0,162.2 194.6,164.7 196.2,167.1 197.8,169.5 199.4,171.9 201.0,174.2 202.6,176.4 204.2,178.6 205.8,180.7 207.4,182.7 209.0,184.6 210.6,186.4 212.2,188.1 213.8,189.6 215.4,190.9 217.0,192.1 218.6,193.1 220.2,193.9 221.8,194.5 223.4,194.9 225.0,195.0 226.6,194.9 228.2,194.5 229.8,193.8 231.4,192.8 233.0,191.5 234.6,189.8 236.2,187.8 237.8,185.4 239.4,182.7 241.0,179.5 242.6,175.9 244.2,171.9 245.8,167.4 247.4,162.4 249.0,156.9 250.6,150.9 252.2,144.4 253.8,137.3 255.4,129.6 257.0,121.3 258.6,112.4 260.2,102.8 261.8,92.6 263.4,81.6 265.0,70.0 266.6,57.6 268.2,44.5 269.8,30.6" class="blue"/>
+  <line x1="65" y1="115.0" x2="145.0" y2="115.0" class="dash"/>
+  <line x1="145.0" y1="195" x2="145.0" y2="115.0" class="dash"/>
+  <line x1="65" y1="159.4" x2="191.2" y2="159.4" class="dash"/>
+  <line x1="98.8" y1="195" x2="98.8" y2="159.4" class="dash"/>
+  <line x1="191.2" y1="195" x2="191.2" y2="159.4" class="dash"/>
+  <circle cx="145.0" cy="115.0" r="2.5" class="dot"/>
+  <circle cx="98.8" cy="159.4" r="2.3" class="dot"/>
+  <circle cx="191.2" cy="159.4" r="2.3" class="dot"/>
+  <text x="293" y="200" class="lbl">x</text>
+  <text x="49" y="26" class="lbl">y</text>
+  <text x="51" y="211" class="lbl">O</text>
+  <text x="92.8" y="211" class="small">x₄</text>
+  <text x="137.0" y="213" class="small">1/2</text>
+  <text x="185.2" y="211" class="small">x₅</text>
+  <text x="221.0" y="211" class="num">1</text>
+  <text x="31" y="119.0" class="small">1/16</text>
+  <text x="31" y="163.4" class="small">1/36</text>
+
+</svg>

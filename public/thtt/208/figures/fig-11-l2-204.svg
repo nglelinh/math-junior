@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265" width="320" height="265" font-family="serif" font-size="15">
+  <rect width="320" height="265" fill="#fffdf8" rx="6"/>
+  <!-- Outer loop: left x=75, right x=255, top y=40, bottom y=235 -->
+  <!-- Source (E,r) at top center x=165, y=40 -->
+  <line x1="75" y1="40" x2="155" y2="40" stroke="#1f2937" stroke-width="1.7"/>
+  <line x1="155" y1="24" x2="155" y2="56" stroke="#1f2937" stroke-width="2.2"/>
+  <line x1="167" y1="31" x2="167" y2="49" stroke="#1f2937" stroke-width="3.2"/>
+  <line x1="167" y1="40" x2="255" y2="40" stroke="#1f2937" stroke-width="1.7"/>
+  <text x="174" y="27" font-style="italic">E, r</text>
+  <!-- Right wire with resistor R -->
+  <line x1="255" y1="40" x2="255" y2="75" stroke="#1f2937" stroke-width="1.7"/>
+  <rect x="246" y="75" width="18" height="48" fill="#fffdf8" stroke="#1f2937" stroke-width="1.7"/>
+  <text x="270" y="104" font-style="italic">R</text>
+  <line x1="255" y1="123" x2="255" y2="235" stroke="#1f2937" stroke-width="1.7"/>
+  <!-- Left wire: V1 (y=95), node at y=135, A1 (y=175), bottom y=235 -->
+  <line x1="75" y1="40" x2="75" y2="235" stroke="#1f2937" stroke-width="1.7"/>
+  <!-- Middle branch y=135: from x=75 to x=255 with A2 at x=165 and switch K at x=215 -->
+  <line x1="75" y1="135" x2="195" y2="135" stroke="#1f2937" stroke-width="1.7"/>
+  <line x1="195" y1="135" x2="222" y2="122" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="224" y1="135" x2="255" y2="135" stroke="#1f2937" stroke-width="1.7"/>
+  <circle cx="195" cy="135" r="2.5" fill="#b91c1c"/><circle cx="224" cy="135" r="2.5" fill="#b91c1c"/>
+  <text x="204" y="118" font-style="italic" font-weight="bold" fill="#b91c1c">K</text>
+  <!-- Lower parallel branch: A3 at y=195, V2 at y=235 between x=75 and x=255 -->
+  <line x1="75" y1="195" x2="255" y2="195" stroke="#1f2937" stroke-width="1.7"/>
+  <line x1="75" y1="235" x2="255" y2="235" stroke="#1f2937" stroke-width="1.7"/>
+  <!-- Junction dots -->
+  <g fill="#1f2937">
+    <circle cx="75" cy="135" r="3"/><circle cx="255" cy="135" r="3"/>
+    <circle cx="75" cy="195" r="3"/><circle cx="255" cy="195" r="3"/>
+  </g>
+  <!-- Meters -->
+  <g stroke="#1d4ed8" stroke-width="1.6" fill="#fffdf8">
+    <circle cx="75" cy="88" r="18"/>
+    <circle cx="75" cy="166" r="18"/>
+    <circle cx="155" cy="135" r="18"/>
+    <circle cx="155" cy="195" r="18"/>
+    <circle cx="155" cy="235" r="18"/>
+  </g>
+  <g text-anchor="middle" font-style="italic" font-weight="bold" fill="#1d4ed8">
+    <text x="75" y="93">V<tspan dy="3" font-size="11">1</tspan></text>
+    <text x="75" y="171">A<tspan dy="3" font-size="11">1</tspan></text>
+    <text x="155" y="140">A<tspan dy="3" font-size="11">2</tspan></text>
+    <text x="155" y="200">A<tspan dy="3" font-size="11">3</tspan></text>
+    <text x="155" y="240">V<tspan dy="3" font-size="11">2</tspan></text>
+  </g>
+</svg>

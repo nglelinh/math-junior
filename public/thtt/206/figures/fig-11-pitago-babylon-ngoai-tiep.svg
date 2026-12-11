@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 235" width="280" height="235" font-family="serif" font-size="15">
+  <rect width="280" height="235" fill="#fffdf8" rx="6"/>
+  <circle cx="140" cy="118" r="87.5" fill="none" stroke="#1f2937" stroke-width="1.7"/>
+  <polygon points="140,30.5 56,142.5 224,142.5" fill="#eff6ff" fill-opacity="0.4" stroke="#1f2937" stroke-width="1.7"/>
+  <line x1="140" y1="30.5" x2="140" y2="142.5" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="140" y1="118" x2="224" y2="142.5" stroke="#b91c1c" stroke-width="1.5"/>
+  <polyline points="140,132.5 150,132.5 150,142.5" fill="none" stroke="#1d4ed8" stroke-width="1.1"/>
+  <g fill="#1f2937">
+    <circle cx="140" cy="30.5" r="3"/>
+    <circle cx="56" cy="142.5" r="3"/>
+    <circle cx="224" cy="142.5" r="3"/>
+    <circle cx="140" cy="142.5" r="3" fill="#1d4ed8"/>
+    <circle cx="140" cy="118" r="3" fill="#b91c1c"/>
+  </g>
+  <text x="135" y="23" font-style="italic" font-weight="bold">A</text>
+  <text x="38" y="152" font-style="italic" font-weight="bold">B</text>
+  <text x="230" y="152" font-style="italic" font-weight="bold">C</text>
+  <text x="135" y="160" font-style="italic" font-weight="bold" fill="#1d4ed8">D</text>
+  <text x="123" y="123" font-style="italic" font-weight="bold" fill="#b91c1c">O</text>
+</svg>

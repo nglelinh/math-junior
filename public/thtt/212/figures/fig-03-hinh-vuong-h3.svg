@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 255" width="300" height="255" font-family="serif" font-size="15">
+  <rect width="300" height="255" fill="#fffdf8" rx="6"/>
+  <rect x="70" y="50" width="160" height="160" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="70.0" y1="50.0" x2="230.0" y2="210.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="230.0" y1="50.0" x2="70.0" y2="210.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="115.3" y1="27.3" x2="184.7" y2="232.7" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="47.3" y1="164.7" x2="252.7" y2="95.3" stroke="#b91c1c" stroke-width="1.6"/>
+  <polyline points="147.4,122.4 155.0,119.9 157.6,127.4" fill="none" stroke="#1f2937" stroke-width="1.2"/>
+  <circle cx="150.0" cy="130.0" r="3.0" fill="#1f2937"/>
+  <circle cx="123.0" cy="50.0" r="2.6" fill="#1d4ed8"/>
+  <circle cx="177.0" cy="210.0" r="2.6" fill="#1d4ed8"/>
+  <circle cx="230.0" cy="103.0" r="2.6" fill="#b91c1c"/>
+  <circle cx="70.0" cy="157.0" r="2.6" fill="#b91c1c"/>
+  <text x="56.0" y="46.0" fill="#1f2937" font-style="italic" font-weight="bold">A</text>
+  <text x="235.0" y="46.0" fill="#1f2937" font-style="italic" font-weight="bold">B</text>
+  <text x="235.0" y="224.0" fill="#1f2937" font-style="italic" font-weight="bold">C</text>
+  <text x="54.0" y="224.0" fill="#1f2937" font-style="italic" font-weight="bold">D</text>
+  <text x="129.0" y="44.0" fill="#1d4ed8" font-style="italic">E</text>
+  <text x="161.0" y="226.0" fill="#1d4ed8" font-style="italic">G</text>
+  <text x="236.0" y="117.0" fill="#b91c1c" font-style="italic">F</text>
+  <text x="54.0" y="151.0" fill="#b91c1c" font-style="italic">H</text>
+  <text x="108.0" y="134.0" fill="#1f2937" font-style="italic" font-weight="bold" font-size="14">O &#x2261; M</text>
+  <text x="113.0" y="32.0" fill="#1d4ed8" font-style="italic">d&#x2081;</text>
+  <text x="248.0" y="95.0" fill="#b91c1c" font-style="italic">d&#x2082;</text>
+</svg>

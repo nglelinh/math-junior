@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" font-family="serif" font-size="16">
+  <rect width="360" height="220" fill="#fffdf8" rx="6"/>
+  <!-- Right isosceles ABC: A=(180,35), B=(45,170), C=(315,170), hypotenuse a=270 -->
+  <!-- D on AB: x=100 => y=170-(100-45)=115; H=(100,170) -->
+  <!-- E on AC: x=240 => y=170-(315-240)=95; K=(240,170) -->
+  <polygon points="100,115 240,95 240,170 100,170" fill="#dbeafe" fill-opacity="0.45" stroke="none"/>
+  <polygon points="180,35 45,170 315,170" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="100" y1="115" x2="240" y2="95" stroke="#1d4ed8" stroke-width="1.7"/>
+  <line x1="100" y1="115" x2="100" y2="170" stroke="#1d4ed8" stroke-width="1.7"/>
+  <line x1="240" y1="95" x2="240" y2="170" stroke="#1d4ed8" stroke-width="1.7"/>
+  <!-- Right angle at A -->
+  <polyline points="172,43 180,51 188,43" fill="none" stroke="#1f2937" stroke-width="1.2"/>
+  <!-- Right angles at H and K -->
+  <polyline points="100,160 110,160 110,170" fill="none" stroke="#1d4ed8" stroke-width="1.1"/>
+  <polyline points="240,160 250,160 250,170" fill="none" stroke="#1d4ed8" stroke-width="1.1"/>
+  <!-- Brace / dimension for a -->
+  <line x1="45" y1="194" x2="315" y2="194" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="45" y1="189" x2="45" y2="199" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="315" y1="189" x2="315" y2="199" stroke="#6b7280" stroke-width="1.1"/>
+  <g fill="#1f2937">
+    <circle cx="180" cy="35" r="2.8"/><circle cx="45" cy="170" r="2.8"/><circle cx="315" cy="170" r="2.8"/>
+    <circle cx="100" cy="115" r="2.8" fill="#1d4ed8"/><circle cx="240" cy="95" r="2.8" fill="#1d4ed8"/>
+    <circle cx="100" cy="170" r="2.8" fill="#1d4ed8"/><circle cx="240" cy="170" r="2.8" fill="#1d4ed8"/>
+  </g>
+  <text x="174" y="25" font-style="italic" font-weight="bold">A</text>
+  <text x="30" y="180" font-style="italic" font-weight="bold">B</text>
+  <text x="320" y="180" font-style="italic" font-weight="bold">C</text>
+  <text x="80" y="114" font-style="italic" font-weight="bold" fill="#1d4ed8">D</text>
+  <text x="247" y="94" font-style="italic" font-weight="bold" fill="#1d4ed8">E</text>
+  <text x="94" y="188" font-style="italic" font-weight="bold" fill="#1d4ed8">H</text>
+  <text x="234" y="188" font-style="italic" font-weight="bold" fill="#1d4ed8">K</text>
+  <text x="175" y="212" font-style="italic">a</text>
+</svg>
