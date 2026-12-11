@@ -81,10 +81,14 @@ $$\begin{cases} u + v = 2 \\ uv = -3 \end{cases} \iff \left[\begin{aligned}
 &\begin{cases} u = -1 \\ v = 3. \end{cases}
 \end{aligned}\right.$$
 
-Với $\begin{cases} u = 3 \\ v = -1 \end{cases}$ ta được $\begin{cases} \dfrac{x^2 + 2x}{y} = 3 \\ x + y - 3 = -1 \end{cases} \iff \left[\begin{aligned}
+Với $\begin{cases} u = 3 \\ v = -1 \end{cases}$ ta được
+
+$$
+\begin{cases} \dfrac{x^2 + 2x}{y} = 3 \\ x + y - 3 = -1 \end{cases} \iff \left[\begin{aligned}
 &\begin{cases} x = 1 \\ y = 1 \end{cases} \\
 &\begin{cases} x = -6 \\ y = 8. \end{cases}
-\end{aligned}\right.$
+\end{aligned}\right.
+$$
 
 Với $\begin{cases} u = -1 \\ v = 3 \end{cases}$ ta được $\begin{cases} \dfrac{x^2 + 2x}{y} = -1 \\ x + y - 3 = 3 \end{cases}$ (hệ này vô nghiệm).
 
