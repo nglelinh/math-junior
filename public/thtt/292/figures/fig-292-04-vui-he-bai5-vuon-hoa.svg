@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210" width="210" height="210">
+  <style>
+    .c { fill: none; stroke: #2b7a78; stroke-width: 1.8; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #1a2433; }
+  </style>
+  <!-- Center O=(105,105), R=72. A=(105,33), B=(105,177) -->
+  <circle class="c" cx="105" cy="105" r="72"/>
+  <line class="c" x1="105" y1="33" x2="105" y2="177"/>
+  <!-- C at 140 deg, D at 220 deg: C=(105-72*cos40, 105-72*sin40)=(49.8, 58.7), D=(49.8, 151.3) -->
+  <!-- Inner arc CpD of equal radius R=72 curving right -->
+  <path class="c" d="M 49.8 58.7 A 72 72 0 0 1 49.8 151.3"/>
+  <text class="lbl" x="100" y="24">A</text>
+  <text class="lbl" x="100" y="196">B</text>
+  <text class="lbl" x="112" y="110">O</text>
+  <text class="lbl" x="34" y="58">C</text>
+  <text class="lbl" x="34" y="160">D</text>
+  <text class="lbl" x="18" y="109">n</text>
+  <text class="lbl" x="52" y="109">p</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 145" width="460" height="145">
+  <rect width="460" height="145" fill="#ffffff"/>
+  <!-- Left: 3x1 rectangle from (20,25) width=240 height=80 -->
+  <rect x="20" y="25" width="240" height="80" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Fold lines (dashed) -->
+  <polyline points="20,25 100,105 180,25 260,105" fill="none" stroke="#475569" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <polyline points="20,105 100,25 180,105 260,25" fill="none" stroke="#475569" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <!-- Cut path (blue) -->
+  <polyline points="20,105 60,65 220,65 260,25" fill="none" stroke="#0284c7" stroke-width="2.2"/>
+  <text x="14" y="20" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">B'</text>
+  <text x="96" y="20" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">A</text>
+  <text x="176" y="20" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">D'</text>
+  <text x="218" y="20" font-family="serif" font-style="italic" font-size="12" fill="#0284c7">F</text>
+  <text x="256" y="20" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">A'</text>
+  <text x="16" y="122" font-family="serif" font-style="italic" font-size="12" fill="#0284c7">B</text>
+  <text x="58" y="122" font-family="serif" font-style="italic" font-size="12" fill="#0284c7">E</text>
+  <text x="96" y="122" font-family="serif" font-style="italic" font-size="12" fill="#0284c7">C</text>
+  <text x="176" y="122" font-family="serif" font-style="italic" font-size="12" fill="#0284c7">B'</text>
+  <text x="256" y="122" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">A</text>
+  <!-- Arrow -->
+  <line x1="278" y1="68" x2="314" y2="68" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="318,68 310,64 310,72" fill="#1e293b"/>
+  <!-- Right: Cube ABCD.A'B'C'D' -->
+  <!-- Top face A(340,42), B(385,62), C(435,42), D(390,22) -->
+  <!-- Bottom face A'(340,102), B'(385,122), C'(435,102), D'(390,82) -->
+  <polygon points="340,42 390,22 435,42 385,62" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="340" y1="42" x2="340" y2="102" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="385" y1="62" x2="385" y2="122" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="435" y1="42" x2="435" y2="102" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="340" y1="102" x2="385" y2="122" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="385" y1="122" x2="435" y2="102" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="390" y1="22" x2="390" y2="82" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="340" y1="102" x2="390" y2="82" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="435" y1="102" x2="390" y2="82" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <!-- Seam diagonals (blue) -->
+  <line x1="340" y1="42" x2="385" y2="122" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="385" y1="122" x2="435" y2="42" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="328" y="42" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">A</text>
+  <text x="387" y="18" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">D</text>
+  <text x="439" y="44" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">C</text>
+  <text x="373" y="64" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">B</text>
+  <text x="326" y="108" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">A'</text>
+  <text x="383" y="136" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">B'</text>
+  <text x="438" y="108" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">C'</text>
+  <text x="394" y="80" font-family="serif" font-style="italic" font-size="12" fill="#64748b">D'</text>
+</svg>

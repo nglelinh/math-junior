@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 215" width="330" height="215">
+  <style>
+    .circ { fill: none; stroke: #2b7a78; stroke-width: 1.6; }
+    .line { fill: none; stroke: #1d4e89; stroke-width: 1.4; }
+    .aux { fill: none; stroke: #2b7a78; stroke-width: 1.2; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #1a2433; }
+  </style>
+  <circle class="circ" cx="205.0" cy="125.0" r="68.0"/>
+  <polygon class="line" points="149.3,164.0 143.4,96.3 268.9,101.7 262.7,161.0"/>
+  <line class="line" x1="70.7" y1="96.2" x2="299.7" y2="101.6"/>
+  <line class="aux" x1="166.0" y1="69.3" x2="149.3" y2="164.0"/>
+  <line class="aux" x1="166.0" y1="69.3" x2="262.7" y2="161.0"/>
+  <line class="aux" x1="66.2" y1="55.8" x2="149.3" y2="164.0"/>
+  <line class="aux" x1="287.7" y1="102.6" x2="262.7" y2="161.0"/>
+  <line class="aux" x1="95.7" y1="94.2" x2="171.0" y2="36.3"/>
+  <circle cx="139.3" cy="60.7" r="2.2" fill="#1d4e89"/>
+  <!-- Labels -->
+  <text class="lbl" x="135.3" y="178.0">A</text>
+  <text class="lbl" x="131.4" y="110.3">B</text>
+  <text class="lbl" x="270.9" y="95.7">C</text>
+  <text class="lbl" x="268.7" y="173.0">D</text>
+  <text class="lbl" x="162.0" y="62.3">P</text>
+  <text class="lbl" x="163.1" y="112.0">M</text>
+  <text class="lbl" x="200.9" y="93.6">N</text>
+  <text class="lbl" x="83.7" y="110.2">E</text>
+  <text class="lbl" x="291.7" y="96.6">F</text>
+  <text class="lbl" x="54.2" y="51.8">Q</text>
+  <text class="lbl" x="125.3" y="56.7">M'</text>
+  <text class="lbl" x="175.0" y="38.3">x</text>
+</svg>

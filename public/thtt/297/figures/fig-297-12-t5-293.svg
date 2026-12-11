@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 255" font-family="serif" font-size="13">
+  <polygon points="95,25 40,210 270,210" fill="none" stroke="#b03a2e" stroke-width="1.7"/>
+  <!-- Median AM -->
+  <line x1="95" y1="25" x2="155" y2="210" stroke="#b03a2e" stroke-width="1.2"/>
+  <!-- Bisector AD extended to N -->
+  <line x1="95" y1="25" x2="140.1" y2="213.6" stroke="#b03a2e" stroke-width="1.3"/>
+  <!-- MN perp AD -->
+  <line x1="155" y1="210" x2="140.1" y2="213.6" stroke="#b03a2e" stroke-width="1.2"/>
+  <!-- Line PQ through I and G -->
+  <line x1="52.5" y1="168.1" x2="197.5" y2="133.4" stroke="#1a5276" stroke-width="1.4"/>
+  <!-- Altitudes from G to AB and AC -->
+  <line x1="135.0" y1="148.3" x2="64.6" y2="127.4" stroke="#7f8c8d" stroke-width="1.1"/>
+  <line x1="135.0" y1="148.3" x2="175.5" y2="110.1" stroke="#7f8c8d" stroke-width="1.1"/>
+  <circle cx="125.0" cy="150.7" r="2.3" fill="#1a5276"/>
+  <circle cx="135.0" cy="148.3" r="2.3" fill="#1a5276"/>
+  <text x="90" y="18" font-style="italic">A</text>
+  <text x="27" y="218" font-style="italic">B</text>
+  <text x="274" y="218" font-style="italic">C</text>
+  <text x="38.5" y="173.1" font-style="italic">P</text>
+  <text x="202.5" y="135.4" font-style="italic">Q</text>
+  <text x="112.0" y="164.7" font-style="italic">I</text>
+  <text x="141.0" y="160.3" font-style="italic">G</text>
+  <text x="128" y="205" font-style="italic">D</text>
+  <text x="155" y="226" font-style="italic">M</text>
+  <text x="136.1" y="228.6" font-style="italic">N</text>
+  <text x="95.8" y="132.9" font-style="italic" font-size="12">x</text>
+  <text x="149.2" y="124.2" font-style="italic" font-size="12">y</text>
+</svg>

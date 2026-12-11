@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" font-family="serif" font-size="15">
+  <!-- Wall -->
+  <line x1="60" y1="30" x2="60" y2="90" stroke="#1e3a5f" stroke-width="2.5"/>
+  <g stroke="#1e3a5f" stroke-width="1.2">
+    <line x1="60" y1="38" x2="48" y2="48"/><line x1="60" y1="52" x2="48" y2="62"/>
+    <line x1="60" y1="66" x2="48" y2="76"/><line x1="60" y1="80" x2="48" y2="90"/>
+  </g>
+  <!-- Spring -->
+  <polyline points="60,65 75,65 80,55 90,75 100,55 110,75 120,55 130,75 140,55 150,75 160,55 170,75 180,55 190,65 205,65" fill="none" stroke="#2b6cb0" stroke-width="1.8"/>
+  <!-- Mass -->
+  <rect x="205" y="50" width="32" height="30" fill="#edf2f7" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="215" y="70" font-style="italic">m</text>
+  <!-- Force F -->
+  <line x1="237" y1="55" x2="290" y2="55" stroke="#c53030" stroke-width="2"/>
+  <polygon points="290,55 280,50 280,60" fill="#c53030"/>
+  <text x="260" y="46" font-style="italic" fill="#c53030">F</text>
+  <!-- Axis Ox -->
+  <line x1="40" y1="82" x2="330" y2="82" stroke="#4a5568" stroke-width="1.4"/>
+  <polygon points="330,82 320,78 320,86" fill="#4a5568"/>
+  <line x1="221" y1="77" x2="221" y2="87" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="216" y="104" font-style="italic">O</text>
+  <text x="322" y="100" font-style="italic">x</text>
+</svg>

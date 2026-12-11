@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265" width="320" height="265">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+  .green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+  .fill-pink { fill: #fbcfe8; fill-opacity: 0.55; stroke: #be185d; stroke-width: 1.3; }
+  .fill-blue { fill: #bfdbfe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.3; }
+  .fill-green { fill: #bbf7d0; fill-opacity: 0.45; stroke: #15803d; stroke-width: 1.3; }
+  .pt { fill: #1e293b; }
+</style>
+  <!-- A=(115,28), B=(55,190), C=(265,190), G=(150,130) -->
+  <!-- A1=(150,235), A2 symmetric to A1 across G => A2=(150,25) -->
+  <!-- B1=(245,55), C1=(55,100) so B1A2C1G is parallelogram: B1+C1-G = (245+55-150, 55+100-130) = (150,25) = A2! Exact! -->
+  <polygon points="115,28 55,190 265,190" class="line"/>
+  <polygon points="245,55 150,25 55,100 150,130" class="fill-blue"/>
+  <line x1="150" y1="25" x2="150" y2="235" class="accent"/>
+  <line x1="55" y1="100" x2="245" y2="55" class="thin"/>
+  <line x1="150" y1="235" x2="245" y2="55" class="thin"/>
+  <line x1="150" y1="235" x2="55" y2="100" class="thin"/>
+  <text x="108" y="21" class="lbl">A</text>
+  <text x="152" y="20" class="lbl">A<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="250" y="56" class="lbl">B<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="36" y="102" class="lbl">C<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="42" y="202" class="lbl">B</text>
+  <text x="270" y="202" class="lbl">C</text>
+  <text x="156" y="142" class="lbl">G</text>
+  <text x="136" y="185" class="lbl">D</text>
+  <text x="154" y="248" class="lbl">A<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="184" y="96" class="lbl">E</text>
+  <text x="90" y="128" class="lbl">F</text>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 215" width="260" height="215">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <!-- Circle O=(130,105), R=80 -->
+  <circle cx="130" cy="105" r="80" class="accent"/>
+  <!-- B=(51,115), C=(209,115), A=(85,39), M=(130,115), P=(130,185) -->
+  <!-- D=(109,115), I=(151,115), Q=(161,179) -->
+  <polygon points="85,39 51,115 209,115" class="accent"/>
+  <!-- Bisector AD-P -->
+  <line x1="85" y1="39" x2="130" y2="185" class="accent"/>
+  <!-- Median AM-Q -->
+  <line x1="85" y1="39" x2="161" y2="179" class="accent"/>
+  <!-- PM perpendicular BC -->
+  <line x1="130" y1="115" x2="130" y2="185" class="line"/>
+  <!-- PI, PQ, IQ -->
+  <line x1="130" y1="185" x2="151" y2="115" class="line"/>
+  <line x1="130" y1="185" x2="161" y2="179" class="line"/>
+  <line x1="151" y1="115" x2="161" y2="179" class="line"/>
+  <circle cx="130" cy="105" r="2" class="pt"/>
+  <text x="76" y="34" class="it">A</text>
+  <text x="36" y="120" class="it">B</text>
+  <text x="215" y="120" class="it">C</text>
+  <text x="132" y="100" class="it">O</text>
+  <text x="102" y="130" class="it">D</text>
+  <text x="133" y="112" class="it sm">M</text>
+  <text x="152" y="112" class="it sm">I</text>
+  <text x="125" y="201" class="it">P</text>
+  <text x="164" y="192" class="it">Q</text>
+  <text x="142" y="160" class="it sm">K</text>
+
+</svg>

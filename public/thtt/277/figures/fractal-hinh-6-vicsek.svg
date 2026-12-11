@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 148">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+    <rect x="20.0" y="20.0" width="108.0" height="108.0" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="155.0" y="20.0" width="36.0" height="36.0" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="227.0" y="20.0" width="36.0" height="36.0" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="191.0" y="56.0" width="36.0" height="36.0" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="155.0" y="92.0" width="36.0" height="36.0" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="227.0" y="92.0" width="36.0" height="36.0" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="290.0" y="20.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="314.0" y="20.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="302.0" y="32.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="290.0" y="44.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="314.0" y="44.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="362.0" y="20.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="386.0" y="20.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="374.0" y="32.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="362.0" y="44.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="386.0" y="44.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="326.0" y="56.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="350.0" y="56.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="338.0" y="68.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="326.0" y="80.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="350.0" y="80.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="290.0" y="92.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="314.0" y="92.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="302.0" y="104.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="290.0" y="116.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="314.0" y="116.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="362.0" y="92.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="386.0" y="92.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="374.0" y="104.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="362.0" y="116.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+  <rect x="386.0" y="116.0" width="12.0" height="12.0" fill="none" stroke="#dc2626" stroke-width="1.0"/>
+</svg>

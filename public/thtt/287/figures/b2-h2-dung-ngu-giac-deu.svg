@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 265" width="300" height="265" font-family="DejaVu Serif, Georgia, serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <circle cx="150.0" cy="130.0" r="90.0" fill="none" stroke="#8bc34a" stroke-width="2"/>
+  <line x1="60.0" y1="130.0" x2="240.0" y2="130.0" stroke="#333" stroke-width="1.3"/>
+  <line x1="150.0" y1="40.0" x2="150.0" y2="220.0" stroke="#333" stroke-width="1.3"/>
+  <line x1="105.0" y1="52.1" x2="105.0" y2="207.9" stroke="#0d7a9c" stroke-width="1.4"/>
+  <line x1="105.0" y1="130.0" x2="150.0" y2="40.0" stroke="#0d7a9c" stroke-width="1.4"/>
+  <line x1="105.0" y1="52.1" x2="150.0" y2="130.0" stroke="#0d7a9c" stroke-width="1.2"/>
+  <line x1="150.0" y1="40.0" x2="205.6" y2="130.0" stroke="#c2185b" stroke-width="2.4"/>
+  <line x1="150.0" y1="130.0" x2="205.6" y2="130.0" stroke="#c2185b" stroke-width="2.2"/>
+  <rect x="150.0" y="120.0" width="10" height="10" fill="none" stroke="#333" stroke-width="1"/>
+  <text x="45.0" y="135.0" font-size="13">A</text>
+  <text x="146.0" y="32.0" font-size="13">B</text>
+  <text x="109.0" y="146.0" font-size="13">C</text>
+  <text x="91.0" y="48.1" font-size="13">D</text>
+  <text x="208.6" y="146.0" font-size="13">E</text>
+  <text x="93.0" y="221.9" font-size="13">F</text>
+  <text x="154.0" y="146.0" font-size="13">O</text>
+  <text x="154.0" y="64.8" font-size="12">G</text>
+  <text x="156.0" y="182.0" font-size="13" font-style="italic">R</text>
+  <text x="125" y="254" font-size="14" font-weight="bold" fill="#222">Hình 2</text>
+
+</svg>

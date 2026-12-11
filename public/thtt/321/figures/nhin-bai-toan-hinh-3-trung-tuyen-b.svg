@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 175" width="270" height="175">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="70,25 40,145 210,145" class="ln-blue"/>
+  <!-- d1 (BG extended to B1), d2 (CG) -->
+  <line x1="40" y1="145" x2="215" y2="40" class="ln-thin"/>
+  <line x1="210" y1="145" x2="45" y2="81" class="ln-thin"/>
+  <!-- Delta1 through A and B1 parallel to d2 -->
+  <line x1="55" y1="19" x2="235" y2="89" class="ln-blue"/>
+  <circle cx="106.7" cy="105" r="2.2" class="dot"/>
+  <circle cx="140" cy="85" r="2.2" class="dot"/>
+  <circle cx="173.3" cy="65" r="2.2" class="dot"/>
+  <text x="65" y="18" class="txt-it">A</text>
+  <text x="26" y="152" class="txt-it">B</text>
+  <text x="212" y="158" class="txt-it">C</text>
+  <text x="100" y="122" class="txt-it">G</text>
+  <text x="142" y="102" class="txt-it">I</text>
+  <text x="172" y="82" class="txt-it">B<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="210" y="34" class="txt-it">d<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="36" y="75" class="txt-it">d<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="236" y="96" class="txt-it">Δ<tspan dy="3" font-size="10">1</tspan></text>
+
+</svg>

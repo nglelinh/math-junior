@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.3; fill: none; }
+    .d { stroke: #922b21; stroke-width: 1.0; stroke-dasharray: 4 2.5; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #922b21; }
+  </style>
+  <!-- S=(135,20), A=(35,172), B=(165,172), C=(235,122), D=(105,122), H=(135,147) -->
+  <!-- Base ABCD -->
+  <line x1="35" y1="172" x2="165" y2="172" class="s"/>
+  <line x1="165" y1="172" x2="235" y2="122" class="s"/>
+  <line x1="35" y1="172" x2="105" y2="122" class="d"/>
+  <line x1="105" y1="122" x2="235" y2="122" class="d"/>
+  <line x1="35" y1="172" x2="235" y2="122" class="d"/>
+  <line x1="165" y1="172" x2="105" y2="122" class="d"/>
+  <!-- Lateral edges & height SH -->
+  <line x1="135" y1="20" x2="35" y2="172" class="s"/>
+  <line x1="135" y1="20" x2="165" y2="172" class="s"/>
+  <line x1="135" y1="20" x2="235" y2="122" class="s"/>
+  <line x1="135" y1="20" x2="105" y2="122" class="d"/>
+  <line x1="135" y1="20" x2="135" y2="147" class="d"/>
+  <!-- E on SC (t=0.58) -> E=(193, 79.2), BE solid, DE dashed -->
+  <line x1="165" y1="172" x2="193" y2="79.2" class="s"/>
+  <line x1="105" y1="122" x2="193" y2="79.2" class="d"/>
+  <!-- Labels -->
+  <text x="131" y="14" class="txt">S</text>
+  <text x="22" y="180" class="txt">A</text>
+  <text x="166" y="184" class="txt">B</text>
+  <text x="240" y="125" class="txt">C</text>
+  <text x="92" y="121" class="txt">D</text>
+  <text x="128" y="162" class="txt">H</text>
+  <text x="196" y="74" class="txt">E</text>
+  <text x="96" y="186" class="txt">a</text>
+  <text x="206" y="156" class="txt">a</text>
+  <text x="155" y="102" class="txt">b</text>
+  <text x="145" y="48" class="txt">&#945;</text>
+  <text x="124" y="54" class="txt">x</text>
+  <text x="174" y="96" class="txt">&#966;</text>
+</svg>

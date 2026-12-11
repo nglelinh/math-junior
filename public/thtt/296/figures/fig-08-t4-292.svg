@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 195">
+  <rect width="280" height="195" fill="#ffffff"/>
+  <g stroke="#b8255f" stroke-width="1.5" fill="none">
+    <!-- A(90,25), B(45,140), C(250,140), M(147.5,140), D(112,140) -->
+    <polygon points="90,25 45,140 250,140"/>
+    <line x1="90" y1="25" x2="112" y2="140"/>
+    <line x1="90" y1="25" x2="147.5" y2="140"/>
+    <!-- Line G-D-E perp to AD: AD dir = (22, 115) -> perp dir = (115, -22) -->
+    <!-- From G(34,155) through D(112,140) to E(205,122) -->
+    <line x1="45" y1="140" x2="34" y2="168"/>
+    <line x1="34" y1="155" x2="210" y2="115"/>
+    <!-- EF // AB: AB dir (-45, 115) -> from E(210,115) to F(200,140) -->
+    <line x1="210" y1="115" x2="200" y2="140"/>
+    <line x1="147.5" y1="140" x2="210" y2="115"/>
+  </g>
+  <g font-family="serif" font-size="14" font-style="italic" fill="#b8255f">
+    <text x="84" y="18">A</text>
+    <text x="28" y="140">B</text>
+    <text x="255" y="148">C</text>
+    <text x="108" y="158">D</text>
+    <text x="142" y="158">M</text>
+    <text x="195" y="158">F</text>
+    <text x="216" y="114">E</text>
+    <text x="20" y="176">G</text>
+  </g>
+</svg>

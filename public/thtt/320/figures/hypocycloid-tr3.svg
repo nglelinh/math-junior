@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210">
+  <style>
+    .s { stroke: #1a7a8a; stroke-width: 1.4; fill: none; }
+    .a { stroke: #2980b9; stroke-width: 1.0; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1a5276; }
+  </style>
+  <!-- C center O=(135,105) r=48 (a=48) -->
+  <!-- C' center O'=(108,105) r=75 (b=75, touches C at right point (183,105)) -->
+  <!-- C1 center O1=(210,105) r=27 (d=b-a=27, touches C externally at (183,105)) -->
+  <circle cx="108" cy="105" r="75" class="s"/>
+  <circle cx="135" cy="105" r="48" class="s"/>
+  <circle cx="210" cy="105" r="27" class="s"/>
+  <line x1="33" y1="105" x2="237" y2="105" class="a"/>
+  <circle cx="108" cy="105" r="2" fill="#1a5276"/>
+  <circle cx="135" cy="105" r="2" fill="#1a5276"/>
+  <circle cx="210" cy="105" r="2" fill="#1a5276"/>
+  <text x="68" y="32" class="txt">C'</text>
+  <text x="152" y="54" class="txt">C</text>
+  <text x="234" y="88" class="txt">C₁</text>
+  <text x="102" y="99" class="txt">O'</text>
+  <text x="131" y="99" class="txt">O</text>
+  <text x="206" y="99" class="txt">O₁</text>
+  <text x="115" y="118" class="txt">b</text>
+  <text x="157" y="118" class="txt">a</text>
+  <text x="193" y="118" class="txt">d</text>
+</svg>

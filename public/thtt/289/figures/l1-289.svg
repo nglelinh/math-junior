@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190">
+  <style>
+    .line { stroke: #991b3b; stroke-width: 1.8; fill: none; }
+    .dim { stroke: #991b3b; stroke-width: 1; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 16px; fill: #991b3b; }
+  </style>
+  <line x1="25" y1="165" x2="305" y2="165" class="line"/>
+  <line x1="30" y1="165" x2="24" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="38" y1="165" x2="32" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="46" y1="165" x2="40" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="54" y1="165" x2="48" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="62" y1="165" x2="56" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="70" y1="165" x2="64" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="78" y1="165" x2="72" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="86" y1="165" x2="80" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="94" y1="165" x2="88" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="102" y1="165" x2="96" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="110" y1="165" x2="104" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="118" y1="165" x2="112" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="126" y1="165" x2="120" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="134" y1="165" x2="128" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="142" y1="165" x2="136" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="150" y1="165" x2="144" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="158" y1="165" x2="152" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="166" y1="165" x2="160" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="174" y1="165" x2="168" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="182" y1="165" x2="176" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="190" y1="165" x2="184" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="198" y1="165" x2="192" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="206" y1="165" x2="200" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="214" y1="165" x2="208" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="222" y1="165" x2="216" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="230" y1="165" x2="224" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="238" y1="165" x2="232" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="246" y1="165" x2="240" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="254" y1="165" x2="248" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="262" y1="165" x2="256" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="270" y1="165" x2="264" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="278" y1="165" x2="272" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="286" y1="165" x2="280" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="294" y1="165" x2="288" y2="173" stroke="#991b3b" stroke-width="1"/><line x1="302" y1="165" x2="296" y2="173" stroke="#991b3b" stroke-width="1"/>
+  <!-- Block A -->
+  <rect x="95" y="55" width="46" height="110" class="line"/>
+  <text x="112" y="79" class="lbl">A</text>
+  <!-- Block B -->
+  <polygon points="141.0,69.7 180.8,46.7 235.8,142.0 196.0,165.0" class="line"/>
+  <text x="163.0" y="87.7" class="lbl">B</text>
+  <!-- Angle alpha arc -->
+  <path d="M 141.0,101.7 A 32 32 0 0 0 157.0,97.5" class="dim"/>
+  <text x="146.0" y="117.7" class="lbl">α</text>
+  <!-- Dimension a -->
+  <line x1="95" y1="39" x2="95" y2="51" class="dim"/>
+  <line x1="141" y1="39" x2="141" y2="51" class="dim"/>
+  <line x1="95" y1="45" x2="141" y2="45" class="dim"/>
+  <text x="114.0" y="40" class="lbl">a</text>
+  <!-- Dimension b -->
+  <line x1="77" y1="55" x2="90" y2="55" class="dim"/>
+  <line x1="77" y1="165" x2="90" y2="165" class="dim"/>
+  <line x1="83" y1="55" x2="83" y2="165" class="dim"/>
+  <text x="67" y="115.0" class="lbl">b</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 215" width="295" height="215">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+  .green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+  .fill-pink { fill: #fbcfe8; fill-opacity: 0.55; stroke: #be185d; stroke-width: 1.3; }
+  .fill-blue { fill: #bfdbfe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.3; }
+  .pt { fill: #1e293b; }
+</style>
+  <polygon points="140,28 40,62 85,165 210,192 255,102" class="line"/>
+  <line x1="140" y1="28" x2="85" y2="165" class="blue"/>
+  <line x1="140" y1="28" x2="210" y2="192" class="blue"/>
+  <line x1="40" y1="62" x2="210" y2="192" class="blue"/>
+  <line x1="40" y1="62" x2="255" y2="102" class="blue"/>
+  <line x1="85" y1="165" x2="255" y2="102" class="blue"/>
+  <text x="136" y="20" class="lbl">A</text>
+  <text x="24" y="66" class="lbl">B</text>
+  <text x="72" y="178" class="lbl">C</text>
+  <text x="212" y="206" class="lbl">D</text>
+  <text x="262" y="106" class="lbl">E</text>
+  <text x="106.3" y="72.9" class="lbl small">Q</text>
+  <text x="169.4" y="81.1" class="lbl small">P</text>
+  <text x="90.1" y="120.5" class="lbl small">R</text>
+  <text x="143.4" y="158.6" class="lbl small">M</text>
+  <text x="189.0" y="140.7" class="lbl small">N</text>
+</svg>

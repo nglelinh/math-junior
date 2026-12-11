@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190" width="280" height="190">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #2f855a; stroke-width: 1.6; fill: none; }
+    .fill-soft { fill: #ebf8ff; stroke: #2b6cb0; stroke-width: 1.4; }
+    .fill-accent { fill: #fff5f5; stroke: #c53030; stroke-width: 1.4; }
+    .fill-green { fill: #f0fff4; stroke: #2f855a; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a202c; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+    .sub { font-size: 10px; }
+    .pt { fill: #1a365d; }
+  </style>
+
+
+  <circle cx="195" cy="95" r="58" class="line"/>
+  <line x1="38" y1="108" x2="169.3" y2="43.0" class="accent"/>
+  <line x1="38" y1="108" x2="178.2" y2="150.5" class="accent"/>
+  <line x1="38" y1="108" x2="247.3" y2="69.9" class="line"/>
+  <polygon points="137.2,89.9 169.3,43.0 247.3,69.9 178.2,150.5" class="fill-soft" fill-opacity="0.35"/>
+  <line x1="137.2" y1="89.9" x2="169.3" y2="43.0" class="line"/>
+  <line x1="169.3" y1="43.0" x2="247.3" y2="69.9" class="line"/>
+  <line x1="247.3" y1="69.9" x2="178.2" y2="150.5" class="line"/>
+  <line x1="178.2" y1="150.5" x2="137.2" y2="89.9" class="line"/>
+  <circle cx="38" cy="108" r="2.2" class="pt"/>
+  <text x="24" y="113" class="lbl">M</text>
+  <text x="163.26916884583918" y="35.01996221513429" class="lbl">B</text>
+  <text x="174.16914205753744" y="166.50425407949058" class="lbl">D</text>
+  <text x="124.22071749804198" y="85.94485276585073" class="lbl">A</text>
+  <text x="253.29464885196998" y="71.9147513177733" class="lbl">C</text>
+
+</svg>

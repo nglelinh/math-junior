@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 200">
+  <rect width="245" height="200" fill="#fff"/>
+  <!-- Axes -->
+  <line x1="25" y1="115.0" x2="225" y2="115.0" stroke="#9b2c2c" stroke-width="1.3"/>
+  <polygon points="225,115.0 217,111.0 217,119.0" fill="#9b2c2c"/>
+  <line x1="185.0" y1="185" x2="185.0" y2="18" stroke="#9b2c2c" stroke-width="1.3"/>
+  <polygon points="185.0,18 181.0,26 189.0,26" fill="#9b2c2c"/>
+  <!-- Full circle (C) -->
+  <circle cx="130.0" cy="115.0" r="55.0" fill="none" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Highlighted minor arc AB -->
+  <path d="M 75.0 115.0 A 55.0 55.0 0 0 1 102.5 67.4" fill="none" stroke="#9b1c1c" stroke-width="3"/>
+  <!-- Dashed projections of B -->
+  <line x1="102.5" y1="67.4" x2="102.5" y2="115.0" stroke="#777" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="102.5" y1="67.4" x2="185.0" y2="67.4" stroke="#777" stroke-width="1" stroke-dasharray="3,2"/>
+  <circle cx="75.0" cy="115.0" r="2.8" fill="#9b1c1c"/>
+  <circle cx="102.5" cy="67.4" r="2.8" fill="#9b1c1c"/>
+  <circle cx="130.0" cy="115.0" r="2" fill="#333"/>
+  <text x="220" y="107.0" font-family="serif" font-style="italic" font-size="13">x</text>
+  <text x="192.0" y="25" font-family="serif" font-style="italic" font-size="13">y</text>
+  <text x="190.0" y="130.0" font-family="serif" font-style="italic" font-size="13">O</text>
+  <text x="60.0" y="109.0" font-family="serif" font-style="italic" font-size="13">A</text>
+  <text x="61.0" y="131.0" font-family="serif" font-size="12">-2</text>
+  <text x="90.5" y="60.4" font-family="serif" font-style="italic" font-size="13">B</text>
+  <text x="90.5" y="130.0" font-family="serif" font-size="11">-3/2</text>
+  <text x="124.0" y="130.0" font-family="serif" font-size="12">-1</text>
+  <text x="190.0" y="71.4" font-family="serif" font-size="11">√3/2</text>
+  <text x="135.0" y="54.0" font-family="serif" font-style="italic" font-size="12">(C)</text>
+</svg>

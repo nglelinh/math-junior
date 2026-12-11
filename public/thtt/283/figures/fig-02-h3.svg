@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 225" width="340" height="225">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #2f855a; stroke-width: 1.6; fill: none; }
+    .fill-soft { fill: #ebf8ff; stroke: #2b6cb0; stroke-width: 1.4; }
+    .fill-accent { fill: #fff5f5; stroke: #c53030; stroke-width: 1.4; }
+    .fill-green { fill: #f0fff4; stroke: #2f855a; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a202c; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+    .sub { font-size: 10px; }
+    .pt { fill: #1a365d; }
+  </style>
+
+
+  <circle cx="165" cy="92" r="46" class="line"/>
+  <line x1="52" y1="118" x2="137.7" y2="54.9" class="accent"/>
+  <line x1="52" y1="118" x2="156.7" y2="137.2" class="accent"/>
+  <line x1="52" y1="118" x2="204.0" y2="67.6" class="line"/>
+  <line x1="71.8" y1="199.7" x2="241.6" y2="74.8" class="accent"/>
+  <line x1="137.7" y1="54.9" x2="71.8" y2="199.7" class="line"/>
+  <line x1="137.7" y1="54.9" x2="241.6" y2="74.8" class="line"/>
+  <line x1="137.7" y1="54.9" x2="156.7" y2="137.2" class="line"/>
+  <line x1="119.2" y1="95.7" x2="156.7" y2="137.2" class="thin"/>
+  <line x1="204.0" y1="67.6" x2="156.7" y2="137.2" class="thin"/>
+  <text x="38" y="123" class="lbl">A</text>
+  <text x="133.74766982535905" y="46.94179577944508" class="lbl">M</text>
+  <text x="154.6840148157715" y="153.24206439162222" class="lbl">N</text>
+  <text x="106.15280332715757" y="101.74627244627325" class="lbl">K</text>
+  <text x="208.01109878918967" y="61.625132384768065" class="lbl">L</text>
+  <text x="65.79442801362205" y="215.66924068306895" class="lbl">P</text>
+  <text x="245.57360161792081" y="78.81488810017548" class="lbl">Q</text>
+  <text x="207.1" y="122.0" class="lbl">d</text>
+
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 115" width="285" height="115">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2b3c; }
+  .it { font-style: italic; }
+  .sm { font-size: 11px; }
+  .line { stroke: #1a4d7c; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #3a6d9c; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #5a7d9a; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83250; stroke-width: 1.5; fill: none; }
+  .red-thin { stroke: #b83250; stroke-width: 1.05; fill: none; }
+  .teal { stroke: #167a7a; stroke-width: 1.4; fill: none; }
+  .dot { fill: #1a4d7c; }
+  .dot-r { fill: #b83250; }
+</style>
+<rect width="285" height="115" fill="#ffffff"/>
+
+  <!-- Main top line A - (A) - [X] - M - [Y] - B -->
+  <line x1="20" y1="38" x2="48" y2="38" class="red-thin"/>
+  <circle cx="60" cy="38" r="12" fill="#ffffff" stroke="#b83250" stroke-width="1.4"/>
+  <text x="55" y="42" class="it">A</text>
+  <line x1="72" y1="38" x2="100" y2="38" class="red-thin"/>
+  <rect x="100" y="27" width="32" height="22" fill="#ffffff" stroke="#b83250" stroke-width="1.4"/>
+  <text x="111" y="42" class="it">X</text>
+  <line x1="132" y1="38" x2="178" y2="38" class="red-thin"/>
+  <rect x="178" y="27" width="32" height="22" fill="#ffffff" stroke="#b83250" stroke-width="1.4"/>
+  <text x="189" y="42" class="it">Y</text>
+  <line x1="210" y1="38" x2="265" y2="38" class="red-thin"/>
+  <!-- Voltmeter V1 across X -->
+  <line x1="86" y1="38" x2="86" y2="90" class="red-thin"/>
+  <line x1="86" y1="90" x2="108" y2="90" class="red-thin"/>
+  <circle cx="120" cy="90" r="12" fill="#ffffff" stroke="#b83250" stroke-width="1.4"/>
+  <text x="113" y="94" class="it sm">V<tspan dy="3" font-size="8">1</tspan></text>
+  <line x1="132" y1="90" x2="155" y2="90" class="red-thin"/>
+  <line x1="155" y1="38" x2="155" y2="90" class="red-thin"/>
+  <!-- Voltmeter V2 across Y -->
+  <line x1="155" y1="90" x2="180" y2="90" class="red-thin"/>
+  <circle cx="192" cy="90" r="12" fill="#ffffff" stroke="#b83250" stroke-width="1.4"/>
+  <text x="185" y="94" class="it sm">V<tspan dy="3" font-size="8">2</tspan></text>
+  <line x1="204" y1="90" x2="232" y2="90" class="red-thin"/>
+  <line x1="232" y1="38" x2="232" y2="90" class="red-thin"/>
+  <!-- Nodes & Labels -->
+  <circle cx="20" cy="38" r="2.2" class="dot-r"/>
+  <circle cx="155" cy="38" r="2.2" class="dot-r"/>
+  <circle cx="265" cy="38" r="2.2" class="dot-r"/>
+  <text x="15" y="56" class="it">A</text>
+  <text x="149" y="25" class="it">M</text>
+  <text x="260" y="56" class="it">B</text>
+
+</svg>

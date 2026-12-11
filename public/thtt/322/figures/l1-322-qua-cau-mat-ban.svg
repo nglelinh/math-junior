@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2b3c; }
+  .it { font-style: italic; }
+  .sm { font-size: 11px; }
+  .line { stroke: #1a4d7c; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #3a6d9c; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #5a7d9a; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83250; stroke-width: 1.5; fill: none; }
+  .red-thin { stroke: #b83250; stroke-width: 1.05; fill: none; }
+  .teal { stroke: #167a7a; stroke-width: 1.4; fill: none; }
+  .dot { fill: #1a4d7c; }
+  .dot-r { fill: #b83250; }
+</style>
+<rect width="240" height="200" fill="#ffffff"/>
+
+  <!-- Table plane P (parallelogram) -->
+  <polygon points="45,45 225,45 190,115 10,115" class="red-thin"/>
+  <!-- Outer and inner elliptical orbits -->
+  <ellipse cx="118" cy="78" rx="68" ry="24" class="red-thin"/>
+  <ellipse cx="118" cy="78" rx="44" ry="15" class="dash"/>
+  <!-- Hole O -->
+  <circle cx="118" cy="78" r="3" fill="#ffffff" stroke="#b83250" stroke-width="1.3"/>
+  <!-- String OM on table -->
+  <line x1="121" y1="78" x2="186" y2="78" class="red"/>
+  <!-- Ball m at M -->
+  <circle cx="186" cy="78" r="4.5" fill="#b83250"/>
+  <!-- String OA going down -->
+  <line x1="118" y1="81" x2="118" y2="148" class="red"/>
+  <circle cx="118" cy="148" r="2.5" class="dot-r"/>
+  <!-- Force vector F downward -->
+  <line x1="118" y1="148" x2="118" y2="182" stroke="#b83250" stroke-width="1.8"/>
+  <polygon points="118,186 114,176 122,176" fill="#b83250"/>
+  <!-- Plane label P -->
+  <polygon points="175,92 195,92 188,108 168,108" class="red-thin"/>
+  <text x="177" y="104" class="it sm">P</text>
+  <text x="108" y="95" class="it sm">O</text>
+  <text x="188" y="68" class="it sm">M</text>
+  <text x="166" y="91" class="it sm">m</text>
+  <text x="125" y="152" class="it sm">A</text>
+  <text x="126" y="178" class="it">F</text>
+  <line x1="126" y1="166" x2="134" y2="166" stroke="#1a2b3c" stroke-width="0.9"/>
+
+</svg>

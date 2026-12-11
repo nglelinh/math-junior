@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 90" width="380" height="90">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="20" y1="55" x2="360" y2="55" class="ln-blue"/>
+  <circle cx="38" cy="55" r="4" fill="#0284c7"/>
+  <circle cx="66" cy="55" r="4" fill="#0284c7"/>
+  <circle cx="114" cy="55" r="4" fill="#0284c7"/>
+  <circle cx="142" cy="55" r="4" fill="#0284c7"/>
+  <circle cx="170" cy="55" r="4" fill="#0284c7"/>
+  <circle cx="218" cy="55" r="4" fill="#0284c7"/>
+  <circle cx="246" cy="55" r="4" fill="#0284c7"/>
+  <circle cx="274" cy="55" r="4" fill="#0284c7"/>
+  <circle cx="322" cy="55" r="4" fill="#0284c7"/>
+  <circle cx="350" cy="55" r="4" fill="#0284c7"/>
+  <line x1="90" y1="15" x2="90" y2="55" class="ln-blue"/>
+  <line x1="194" y1="15" x2="194" y2="55" class="ln-blue"/>
+  <line x1="298" y1="15" x2="298" y2="55" class="ln-blue"/>
+  <text x="46" y="76" class="txt-sm">x<tspan dy="3" font-size="9">1</tspan><tspan dy="-3">=2</tspan></text>
+  <text x="130" y="76" class="txt-sm">x<tspan dy="3" font-size="9">2</tspan><tspan dy="-3">=3</tspan></text>
+  <text x="234" y="76" class="txt-sm">x<tspan dy="3" font-size="9">3</tspan><tspan dy="-3">=3</tspan></text>
+  <text x="324" y="76" class="txt-sm">x<tspan dy="3" font-size="9">4</tspan><tspan dy="-3">=2</tspan></text>
+</svg>

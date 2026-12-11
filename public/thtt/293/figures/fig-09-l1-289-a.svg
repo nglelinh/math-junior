@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 195" width="300" height="195">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <!-- Ground -->
+  <line x1="20" y1="165" x2="280" y2="165" class="accent"/>
+  <path d="M30,165 l-8,10 M50,165 l-8,10 M70,165 l-8,10 M90,165 l-8,10 M110,165 l-8,10 M130,165 l-8,10 M150,165 l-8,10 M170,165 l-8,10 M190,165 l-8,10 M210,165 l-8,10 M230,165 l-8,10 M250,165 l-8,10 M270,165 l-8,10" class="thin"/>
+  <!-- Block A: (55,45) w=65, h=120 -->
+  <rect x="55" y="45" width="65" height="120" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Block B leaning: bottom touch (185,165), top-left touch (120,70), rotated -->
+  <polygon points="185,165 240,128 175,32 120,70" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Dimensions a, b, alpha -->
+  <line x1="55" y1="30" x2="120" y2="30" class="thin"/>
+  <text x="87" y="25" text-anchor="middle" class="it">a</text>
+  <text x="38" y="110" class="it">b</text>
+  <text x="87" y="105" text-anchor="middle" class="it">A</text>
+  <text x="180" y="105" text-anchor="middle" class="it">B</text>
+  <path d="M 120,100 A 30,30 0 0,0 137,94" class="thin"/>
+  <text x="123" y="113" class="it sm">α</text>
+
+</svg>

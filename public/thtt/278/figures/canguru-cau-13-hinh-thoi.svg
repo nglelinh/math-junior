@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .green { stroke: #16a34a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+  <circle cx="100" cy="100" r="82" class="red"/>
+  <!-- Rectangle ABCD with half-width 42, half-height 70 (42^2+70^2=6664 ~ 81.6^2) -->
+  <rect x="58" y="30" width="84" height="140" class="red"/>
+  <!-- Rhombus IJKH -->
+  <polygon points="100,30 142,100 100,170 58,100" class="red"/>
+  <text x="46" y="28" class="lbl">A</text>
+  <text x="144" y="28" class="lbl">B</text>
+  <text x="144" y="182" class="lbl">C</text>
+  <text x="46" y="182" class="lbl">D</text>
+  <text x="97" y="45" class="lbl">I</text>
+  <text x="128" y="104" class="lbl">J</text>
+  <text x="95" y="160" class="lbl">K</text>
+  <text x="64" y="104" class="lbl">H</text>
+</svg>

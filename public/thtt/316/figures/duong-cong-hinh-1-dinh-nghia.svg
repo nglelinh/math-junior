@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265" width="320" height="265">
+  <rect width="320" height="265" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Axes Oxy -->
+  <line x1="20" y1="160" x2="265" y2="160" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="115" y1="250" x2="115" y2="35" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr)"/>
+  <!-- Fixed circle C -->
+  <circle cx="115" cy="160" r="78" fill="none" stroke="#1d4ed8" stroke-width="1.6"/>
+  <!-- Rolling circle C' -->
+  <circle cx="209.56" cy="86.12" r="42" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <!-- Axes O'x'y' -->
+  <line x1="155.56" y1="86.12" x2="285.56" y2="86.12" stroke="#475569" stroke-width="1.1" marker-end="url(#arr)"/>
+  <line x1="209.56" y1="144.12" x2="209.56" y2="22.12" stroke="#475569" stroke-width="1.1" marker-end="url(#arr)"/>
+  <!-- OO' and O'M -->
+  <line x1="115" y1="160" x2="209.56" y2="86.12" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="209.56" y1="86.12" x2="222.94" y2="125.93" stroke="#1e293b" stroke-width="1.3"/>
+  <!-- Epicycloid arc -->
+  <path d="M 193.00,160.00 L 193.01,160.00 L 193.04,160.00 L 193.09,160.00 L 193.16,159.99 L 193.25,159.98 L 193.36,159.97 L 193.49,159.96 L 193.64,159.94 L 193.81,159.91 L 194.00,159.88 L 194.21,159.84 L 194.44,159.79 L 194.69,159.73 L 194.95,159.66 L 195.23,159.58 L 195.53,159.50 L 195.85,159.40 L 196.19,159.29 L 196.54,159.16 L 196.90,159.02 L 197.29,158.87 L 197.69,158.70 L 198.10,158.52 L 198.53,158.32 L 198.98,158.11 L 199.43,157.88 L 199.90,157.63 L 200.38,157.36 L 200.88,157.08 L 201.38,156.77 L 201.90,156.45 L 202.43,156.10 L 202.97,155.74 L 203.51,155.35 L 204.07,154.94 L 204.63,154.51 L 205.20,154.06 L 205.77,153.59 L 206.35,153.09 L 206.94,152.57 L 207.53,152.03 L 208.12,151.46 L 208.72,150.87 L 209.32,150.25 L 209.92,149.61 L 210.52,148.94 L 211.12,148.25 L 211.72,147.54 L 212.32,146.80 L 212.91,146.03 L 213.51,145.24 L 214.09,144.42 L 214.68,143.58 L 215.26,142.71 L 215.83,141.81 L 216.39,140.89 L 216.95,139.95 L 217.50,138.98 L 218.04,137.98 L 218.56,136.96 L 219.08,135.91 L 219.58,134.84 L 220.08,133.74 L 220.56,132.62 L 221.02,131.47 L 221.47,130.30 L 221.90,129.11 L 222.32,127.89 L 222.72,126.65 L 223.10,125.39 L 223.46,124.10 L 223.81,122.79 L 224.13,121.46 L 224.43,120.11 L 224.71,118.73 L 224.97,117.34 L 225.20,115.92 L 225.41,114.49 L 225.60,113.04 L 225.76,111.57 L 225.90,110.08 L 226.00,108.57 L 226.09,107.04 L 226.14,105.50 L 226.17,103.95 L 226.17,102.38 L 226.14,100.79 L 226.07,99.19 L 225.98,97.58 L 225.86,95.96 L 225.71,94.32 L 225.53,92.67 L 225.31,91.02 L 225.06,89.35 L 224.78,87.67 L 224.46,85.99 L 224.11,84.30 L 223.73,82.61 L 223.32,80.91 L 222.86,79.20 L 222.38,77.49 L 221.86,75.78 L 221.30,74.06 L 220.71,72.35 L 220.08,70.63 L 219.42,68.91 L 218.72,67.20 L 217.98,65.49 L 217.21,63.78 L 216.40,62.07 L 215.56,60.37 L 214.68,58.68 L 213.76,56.99 L 212.81,55.31 L 211.82,53.64 L 210.80,51.98 L 209.74,50.33 L 208.64,48.69 L 207.51,47.06" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <!-- Angle arcs -->
+  <path d="M 139,160 A 24,24 0 0,0 133.91,145.22" fill="none" stroke="#dc2626" stroke-width="1.2"/>
+  <!-- Points -->
+  <circle cx="115" cy="160" r="2.5" fill="#1e293b"/>
+  <circle cx="193" cy="160" r="2.5" fill="#1e293b"/>
+  <circle cx="209.56" cy="86.12" r="2.5" fill="#1e293b"/>
+  <circle cx="176.46" cy="111.98" r="2.5" fill="#dc2626"/>
+  <circle cx="222.94" cy="125.93" r="3" fill="#dc2626"/>
+  <circle cx="251.56" cy="86.12" r="2.2" fill="#1e293b"/>
+  <circle cx="167.56" cy="86.12" r="2.2" fill="#1e293b"/>
+  <!-- Labels -->
+  <text x="100" y="175" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">O</text>
+  <text x="197" y="175" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">A</text>
+  <text x="260" y="175" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">x</text>
+  <text x="121" y="42" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">y</text>
+  <text x="143" y="154" font-family="serif" font-style="italic" font-size="12" fill="#dc2626">t</text>
+  <text x="162.5" y="108.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">N</text>
+  <text x="213.6" y="80.1" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">O'</text>
+  <text x="254.6" y="100.1" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">A'</text>
+  <text x="153.6" y="80.1" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">B'</text>
+  <text x="227.9" y="139.9" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">M</text>
+  <text x="281.6" y="100.1" font-family="serif" font-style="italic" font-size="13" fill="#475569">x'</text>
+  <text x="215.6" y="30.1" font-family="serif" font-style="italic" font-size="13" fill="#475569">y'</text>
+  <text x="191.6" y="104.1" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">kt</text>
+  <text x="221.6" y="102.1" font-family="serif" font-style="italic" font-size="12" fill="#1e293b">v</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 140" width="280" height="140">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.5; fill: none; }
+    .a { stroke: #c0392b; stroke-width: 1.2; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #922b21; }
+  </style>
+  <!-- Cubic-like curve (C) -->
+  <path d="M 35,28 C 60,138 110,138 145,75 C 175,20 205,22 238,65" class="s"/>
+  <!-- Secant line (D) cutting at A and B -->
+  <line x1="18" y1="95" x2="262" y2="62" class="a"/>
+  <circle cx="52.5" cy="90.3" r="2.5" fill="#922b21"/>
+  <circle cx="141" cy="78.4" r="2.5" fill="#922b21"/>
+  <text x="45" y="24" class="txt">(C): y = f(x)</text>
+  <text x="242" y="54" class="txt">(D)</text>
+  <text x="53" y="83" class="txt">A</text>
+  <text x="128" y="74" class="txt">B</text>
+</svg>

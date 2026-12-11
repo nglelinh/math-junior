@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" font-family="DejaVu Serif, Georgia, serif">
+  <rect x="40" y="30" width="240" height="110" fill="none" stroke="#1a7ea0" stroke-width="2"/>
+  <line x1="40" y1="30" x2="280" y2="140" stroke="#1a7ea0" stroke-width="1.5"/>
+  <line x1="40" y1="140" x2="280" y2="30" stroke="#1a7ea0" stroke-width="1.5"/>
+  <line x1="160" y1="85" x2="160" y2="140" stroke="#1a7ea0" stroke-width="1.5"/>
+  <polyline points="160,130 170,130 170,140" fill="none" stroke="#1a7ea0" stroke-width="1.2"/>
+  <circle cx="160" cy="85" r="2.8" fill="#1a7ea0"/>
+  <text x="24" y="32" font-size="15" font-style="italic" fill="#1a5c73">D</text>
+  <text x="286" y="32" font-size="15" font-style="italic" fill="#1a5c73">C</text>
+  <text x="25" y="152" font-size="15" font-style="italic" fill="#1a5c73">A</text>
+  <text x="286" y="152" font-size="15" font-style="italic" fill="#1a5c73">B</text>
+  <text x="155" y="75" font-size="15" font-style="italic" fill="#1a5c73">I</text>
+  <text x="154" y="158" font-size="15" font-style="italic" fill="#1a5c73">H</text>
+</svg>

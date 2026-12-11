@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" font-family="DejaVu Serif, Georgia, serif">
+  <!-- Rays Px, Py, opp Py -->
+  <line x1="110" y1="130" x2="230" y2="130" stroke="#1a7ea0" stroke-width="1.6"/>
+  <line x1="60" y1="43.4" x2="157.5" y2="212.3" stroke="#1a7ea0" stroke-width="1.6"/>
+  <!-- Triangle ABC -->
+  <polygon points="185,130 82.5,82.4 175.0,17.4" fill="none" stroke="#1a7ea0" stroke-width="1.7"/>
+  <!-- PC and AD -->
+  <line x1="110" y1="130" x2="175.0" y2="17.4" stroke="#c04832" stroke-width="1.5"/>
+  <line x1="185" y1="130" x2="147.5" y2="195.0" stroke="#2d7a4d" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="232" y="134" font-size="13" font-style="italic" fill="#1a5c73">x</text>
+  <text x="52" y="42" font-size="13" font-style="italic" fill="#1a5c73">y</text>
+  <text x="95" y="143" font-size="14" font-style="italic" fill="#1a5c73">P</text>
+  <text x="188" y="146" font-size="14" font-style="italic" fill="#1a5c73">A</text>
+  <text x="68" y="86" font-size="14" font-style="italic" fill="#1a5c73">B</text>
+  <text x="181.0" y="21.4" font-size="14" font-style="italic" fill="#1a5c73">C</text>
+  <text x="153.5" y="205.0" font-size="14" font-style="italic" fill="#2d7a4d">D</text>
+  <text x="130.9" y="98.5" font-size="13" font-style="italic" fill="#c04832">Q</text>
+</svg>

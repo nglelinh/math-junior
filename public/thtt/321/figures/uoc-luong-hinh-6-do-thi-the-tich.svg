@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 395 265" width="395" height="265">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <line x1="40" y1="230" x2="375" y2="230" class="ln" marker-end="url(#arr6)"/>
+  <line x1="50" y1="240" x2="50" y2="15" class="ln" marker-end="url(#arr6)"/>
+  <line x1="87.5" y1="230" x2="87.5" y2="129.2" class="grid"/>
+  <line x1="50" y1="129.2" x2="87.5" y2="129.2" class="grid"/>
+  <text x="81.5" y="246" class="txt-sm">0,5</text>
+  <line x1="117.5" y1="230" x2="117.5" y2="77.3" class="grid"/>
+  <line x1="50" y1="77.3" x2="117.5" y2="77.3" class="grid"/>
+  <text x="111.5" y="246" class="txt-sm">0,9</text>
+  <line x1="125.0" y1="230" x2="125.0" y2="68.0" class="grid"/>
+  <line x1="50" y1="68.0" x2="125.0" y2="68.0" class="grid"/>
+  <text x="119.0" y="246" class="txt-sm">1</text>
+  <line x1="162.5" y1="230" x2="162.5" y2="41.0" class="grid"/>
+  <line x1="50" y1="41.0" x2="162.5" y2="41.0" class="grid"/>
+  <text x="156.5" y="246" class="txt-sm">1,5</text>
+  <line x1="200.0" y1="230" x2="200.0" y2="42.8" class="grid"/>
+  <line x1="50" y1="42.8" x2="200.0" y2="42.8" class="grid"/>
+  <text x="194.0" y="246" class="txt-sm">2</text>
+  <line x1="222.5" y1="230" x2="222.5" y2="55.5" class="grid"/>
+  <line x1="50" y1="55.5" x2="222.5" y2="55.5" class="grid"/>
+  <text x="216.5" y="246" class="txt-sm">2,3</text>
+  <line x1="237.5" y1="230" x2="237.5" y2="68.0" class="grid"/>
+  <line x1="50" y1="68.0" x2="237.5" y2="68.0" class="grid"/>
+  <text x="231.5" y="246" class="txt-sm">2,5</text>
+  <line x1="275.0" y1="230" x2="275.0" y2="111.2" class="grid"/>
+  <line x1="50" y1="111.2" x2="275.0" y2="111.2" class="grid"/>
+  <text x="269.0" y="246" class="txt-sm">3</text>
+  <line x1="312.5" y1="230" x2="312.5" y2="167.0" class="grid"/>
+  <line x1="50" y1="167.0" x2="312.5" y2="167.0" class="grid"/>
+  <text x="306.5" y="246" class="txt-sm">3,5</text>
+  <text x="344.0" y="246" class="txt-sm">4</text>
+  <line x1="50" y1="35.6" x2="179.0" y2="35.6" class="ln-dash"/>
+  <text x="18" y="171.0" class="txt-sm">35</text>
+  <text x="18" y="133.2" class="txt-sm">56</text>
+  <text x="18" y="115.2" class="txt-sm">66</text>
+  <text x="18" y="79.2" class="txt-sm">86</text>
+  <text x="18" y="72.0" class="txt-sm">90</text>
+  <text x="18" y="61.2" class="txt-sm">96</text>
+  <text x="18" y="46.8" class="txt-sm">104</text>
+  <text x="18" y="39.6" class="txt-sm">108</text>
+  <polyline points="50.0,230.0 53.8,218.0 57.5,206.4 61.2,195.3 65.0,184.6 68.8,174.3 72.5,164.5 76.2,155.0 80.0,146.0 83.8,137.4 87.5,129.2 91.2,121.4 95.0,114.0 98.8,106.9 102.5,100.3 106.2,94.0 110.0,88.1 113.8,82.5 117.5,77.3 121.2,72.5 125.0,68.0 128.8,63.9 132.5,60.0 136.2,56.6 140.0,53.4 143.8,50.6 147.5,48.0 151.2,45.8 155.0,43.9 158.8,42.3 162.5,41.0 166.2,40.0 170.0,39.2 173.8,38.8 177.5,38.6 181.2,38.6 185.0,39.0 188.8,39.6 192.5,40.4 196.2,41.5 200.0,42.8 203.8,44.4 207.5,46.1 211.2,48.1 215.0,50.4 218.8,52.8 222.5,55.5 226.2,58.3 230.0,61.3 233.8,64.6 237.5,68.0 241.2,71.6 245.0,75.4 248.8,79.3 252.5,83.4 256.2,87.7 260.0,92.1 263.8,96.7 267.5,101.4 271.2,106.2 275.0,111.2 278.8,116.3 282.5,121.5 286.2,126.9 290.0,132.3 293.8,137.9 297.5,143.5 301.2,149.3 305.0,155.1 308.8,161.0 312.5,167.0 316.2,173.1 320.0,179.2 323.8,185.4 327.5,191.6 331.2,197.9 335.0,204.3 338.8,210.7 342.5,217.1 346.2,223.5 350.0,230.0" class="ln-blue"/>
+  <text x="35" y="246" class="txt-it">O</text><text x="368" y="246" class="txt-it">x</text><text x="36" y="22" class="txt-it">y</text>
+
+</svg>

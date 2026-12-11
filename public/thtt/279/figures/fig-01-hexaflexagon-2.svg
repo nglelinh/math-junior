@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0f766e; stroke-width: 2; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+      <!-- Hình 2 -->
+      <polygon points="118.0,145.0 99.0,177.9 61.0,177.9 80,145" fill="#facc15" stroke="#1e293b" stroke-width="1.4"/>
+      <polygon points="118.0,145.0 99.0,112.1 61.0,112.1 80,145" fill="#facc15" stroke="#1e293b" stroke-width="1.4"/>
+      <polygon points="61.0,177.9 42.0,145.0 61.0,112.1 80,145" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+      <polygon points="61.0,112.1 99.0,112.1 42.0,79.1" fill="#16a34a" stroke="#1e293b" stroke-width="1.4"/>
+      <polygon points="99.0,112.1 42.0,79.1 80.0,79.1" fill="#16a34a" stroke="#1e293b" stroke-width="1.4"/>
+      <polygon points="42.0,79.1 80.0,79.1 23.0,46.1" fill="#0ea5e9" stroke="#1e293b" stroke-width="1.4"/>
+      <polygon points="80.0,79.1 23.0,46.1 61.0,46.1" fill="#0ea5e9" stroke="#1e293b" stroke-width="1.4"/>
+      <line x1="118.0" y1="145.0" x2="42.0" y2="145.0" class="dash"/>
+      <line x1="99.0" y1="177.9" x2="61.0" y2="112.1" class="dash"/>
+      <line x1="61.0" y1="177.9" x2="99.0" y2="112.1" class="dash"/>
+      <text x="126.0" y="149.0" class="txt">C</text>
+      <text x="103.0" y="192.9" class="txt">B</text>
+      <text x="51.0" y="192.9" class="txt">A</text>
+      <text x="28.0" y="149.0" class="txt">F</text>
+      <text x="47.0" y="114.1" class="txt">E</text>
+      <text x="105.0" y="114.1" class="txt">D</text>
+      <text x="13.0" y="46.1" class="txt">O</text>
+      <text x="63.0" y="42.1" class="txt">A</text>
+      <text x="80" y="210" text-anchor="middle" class="txt">Hình 2</text>
+
+      <!-- Hình 3 -->
+      <polygon points="266.0,115.0 243.0,154.8 197.0,154.8 174.0,115.0 197.0,75.2 243.0,75.2" fill="#facc15" stroke="#1e293b" stroke-width="1.8"/>
+      <line x1="266.0" y1="115.0" x2="174.0" y2="115.0" class="line"/>
+      <line x1="243.0" y1="154.8" x2="197.0" y2="75.2" class="dash"/>
+      <line x1="197.0" y1="154.8" x2="243.0" y2="75.2" class="line"/>
+      <text x="210" y="110" class="txt">O</text>
+      <text x="278.0" y="120.0" text-anchor="middle" class="txt">C</text><text x="249.0" y="170.8" text-anchor="middle" class="txt">B</text><text x="191.0" y="170.8" text-anchor="middle" class="txt">A</text><text x="160.0" y="120.0" text-anchor="middle" class="txt">F</text><text x="191.0" y="67.2" text-anchor="middle" class="txt">E</text><text x="249.0" y="67.2" text-anchor="middle" class="txt">D</text>
+      <text x="220" y="210" text-anchor="middle" class="txt">Hình 3</text>
+
+      <!-- Hình 4 -->
+      <polygon points="339.0,70.0 374.0,99.4 417.0,115.0 374.0,130.6 339.0,160.0 347.0,115.0" fill="#fde047" stroke="#1e293b" stroke-width="1.8"/>
+      <line x1="365" y1="115" x2="339.0" y2="70.0" class="line"/>
+      <line x1="365" y1="115" x2="417.0" y2="115.0" class="line"/>
+      <line x1="365" y1="115" x2="339.0" y2="160.0" class="line"/>
+      <text x="333.0" y="64.0" class="txt">E</text>
+      <text x="423.0" y="119.0" class="txt">C</text>
+      <text x="329.0" y="174.0" class="txt">A</text>
+      <text x="378.0" y="93.4" class="txt">D</text>
+      <text x="378.0" y="144.6" class="txt">B</text>
+      <text x="333.0" y="119.0" class="txt">F</text>
+      <text x="365" y="210" text-anchor="middle" class="txt">Hình 4</text>
+    </svg>

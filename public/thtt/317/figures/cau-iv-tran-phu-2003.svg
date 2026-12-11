@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 215" width="285" height="215">
+  <style>
+    .s { stroke: #1b6ca8; stroke-width: 1.4; fill: none; }
+    .a { stroke: #2e86c1; stroke-width: 1.05; fill: none; }
+    .d { stroke: #2e86c1; stroke-width: 1.0; stroke-dasharray: 4 3; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #1b6ca8; }
+  </style>
+  <line x1="26.0" y1="192.0" x2="161.4" y2="18.6" class="s"/>
+  <line x1="26.0" y1="192.0" x2="268.0" y2="192.0" class="s"/>
+  <circle cx="162.6" cy="125.4" r="66.6" class="s"/>
+  <line x1="110.1" y1="84.3" x2="162.6" y2="192.0" class="a"/>
+  <line x1="26.0" y1="192.0" x2="224.4" y2="100.4" class="a"/>
+  <line x1="110.1" y1="84.3" x2="100.3" y2="192.0" class="a"/>
+  <line x1="110.1" y1="84.3" x2="224.4" y2="100.4" class="a"/>
+  <line x1="162.6" y1="192.0" x2="224.4" y2="100.4" class="a"/>
+  <line x1="162.6" y1="192.0" x2="103.5" y2="156.2" class="a"/>
+  <line x1="224.4" y1="100.4" x2="138.4" y2="142.3" class="a"/>
+  <line x1="224.4" y1="100.4" x2="145.6" y2="38.9" class="a"/>
+  <line x1="224.4" y1="100.4" x2="224.4" y2="192.0" class="a"/>
+  <polyline points="217.4,192.0 217.4,185.0 224.4,185.0" class="a"/>
+  <text x="14.0" y="206.0" class="txt">O</text>
+  <text x="163.4" y="28.6" class="txt">x</text>
+  <text x="264.0" y="206.0" class="txt">y</text>
+  <text x="97.1" y="80.3" class="txt">A</text>
+  <text x="158.6" y="206.0" class="txt">B</text>
+  <text x="229.4" y="102.4" class="txt">C</text>
+  <text x="108.5" y="165.2" class="txt">E</text>
+  <text x="96.3" y="206.0" class="txt">K</text>
+  <text x="127.4" y="153.3" class="txt">I</text>
+  <text x="133.6" y="33.9" class="txt">P</text>
+  <text x="220.4" y="206.0" class="txt">Q</text>
+  <text x="178.4" y="116.4" class="txt">a</text>
+  <text x="229.4" y="150.2" class="txt">b</text>
+  <text x="188.0" y="64.6" class="txt">c</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" font-family="DejaVu Serif, Georgia, serif">
+  <circle cx="140" cy="120" r="88" fill="none" stroke="#b83b5e" stroke-width="1.8"/>
+  <line x1="52" y1="120" x2="228" y2="120" stroke="#b83b5e" stroke-width="1.6"/>
+  <line x1="140.0" y1="32.0" x2="52" y2="120" stroke="#b83b5e" stroke-width="1.3"/>
+  <line x1="140.0" y1="32.0" x2="228" y2="120" stroke="#b83b5e" stroke-width="1.5"/>
+  <line x1="140.0" y1="32.0" x2="140" y2="120" stroke="#b83b5e" stroke-width="1.3"/>
+  <line x1="216.2" y1="76.0" x2="63.8" y2="76.0" stroke="#1a7ea0" stroke-width="1.5"/>
+  <polygon points="228,120 216.2,76.0 63.8,76.0" fill="none" stroke="#b83b5e" stroke-width="1.5"/>
+  <line x1="77.8" y1="57.8" x2="140.0" y2="32.0" stroke="#2d7a4d" stroke-width="1.3"/>
+  <line x1="77.8" y1="57.8" x2="140" y2="120" stroke="#2d7a4d" stroke-width="1.2"/>
+  <line x1="140" y1="120" x2="202.2" y2="94.2" stroke="#2d7a4d" stroke-width="1.5"/>
+  <line x1="63.8" y1="76.0" x2="202.2" y2="94.2" stroke="#1a7ea0" stroke-width="1.3"/>
+  <circle cx="140" cy="120" r="2.5" fill="#b83b5e"/>
+  <circle cx="202.2" cy="94.2" r="2.8" fill="#1a5c73"/>
+  <text x="136.0" y="24.0" font-size="14" font-style="italic" fill="#b83b5e">A</text>
+  <text x="37" y="125" font-size="14" font-style="italic" fill="#b83b5e">B</text>
+  <text x="234" y="125" font-size="14" font-style="italic" fill="#b83b5e">C</text>
+  <text x="62.8" y="53.8" font-size="14" font-style="italic" fill="#2d7a4d">D</text>
+  <text x="222.2" y="74.0" font-size="14" font-style="italic" fill="#1a5c73">E</text>
+  <text x="48.8" y="78.0" font-size="14" font-style="italic" fill="#1a5c73">F</text>
+  <text x="134" y="136" font-size="14" font-style="italic" fill="#b83b5e">O</text>
+  <text x="207.2" y="107.2" font-size="14" font-style="italic" fill="#1a5c73">I</text>
+</svg>

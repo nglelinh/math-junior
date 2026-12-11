@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="320" height="250" font-family="DejaVu Serif, Georgia, serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="160.0,28.0 99.7,213.5 220.3,213.5" fill="none" stroke="#0d7a9c" stroke-width="2"/>
+  <line x1="99.7" y1="213.5" x2="197.2" y2="142.6" stroke="#c2185b" stroke-width="1.8"/>
+  <line x1="99.7" y1="213.5" x2="208.8" y2="178.0" stroke="#0d7a9c" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="155.0" y="20.0" font-size="14" font-style="italic" fill="#0d7a9c">Q</text>
+  <text x="83.7" y="227.5" font-size="14" font-style="italic" fill="#0d7a9c">K</text>
+  <text x="226.3" y="227.5" font-size="14" font-style="italic" fill="#0d7a9c">P</text>
+  <text x="205.2" y="144.6" font-size="14" font-style="italic" fill="#0d7a9c">M</text>
+  <text x="216.8" y="182.0" font-size="14" font-style="italic" fill="#0d7a9c">H</text>
+  <text x="108" y="128" font-size="13" font-style="italic" fill="#0d7a9c">R</text>
+  <text x="148" y="176" font-size="13" font-style="italic" fill="#c2185b">x</text>
+  <text x="155" y="208" font-size="13" font-style="italic" fill="#0d7a9c">x</text>
+  <text x="135" y="242" font-size="14" font-weight="bold" fill="#222">Hình 1</text>
+
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 205" width="225" height="205">
+  <rect width="225" height="205" fill="#ffffff"/>
+  <!-- Outer semicircle AD (radius r_out_v) -->
+  <path d="M 49.0,59.0 A 79.2,79.2 0 0,1 161.0,171.0" fill="#e0f2fe" fill-opacity="0.45" stroke="#0284c7" stroke-width="1.8"/>
+  <!-- Inner semicircle BC (radius r_in_v) -->
+  <path d="M 105.0,59.0 A 56.0,56.0 0 0,1 105.0,171.0" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <!-- Straight boundaries AB and CD -->
+  <line x1="49.0" y1="59.0" x2="105.0" y2="59.0" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="105.0" y1="171.0" x2="161.0" y2="171.0" stroke="#0284c7" stroke-width="1.8"/>
+  <!-- Division segments EH, FK, GM -->
+  <line x1="105.0" y1="35.8" x2="144.6" y2="75.4" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="161.0" y1="59.0" x2="161.0" y2="115.0" stroke="#dc2626" stroke-width="1.6"/>
+  <line x1="184.2" y1="115.0" x2="144.6" y2="154.6" stroke="#dc2626" stroke-width="1.6"/>
+  <!-- Construction rays from O -->
+  <line x1="105" y1="115" x2="49.0" y2="59.0" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="105" y1="115" x2="105.0" y2="35.8" stroke="#64748b" stroke-width="1"/>
+  <line x1="105" y1="115" x2="161.0" y2="59.0" stroke="#64748b" stroke-width="1"/>
+  <line x1="105" y1="115" x2="184.2" y2="115.0" stroke="#64748b" stroke-width="1"/>
+  <line x1="105" y1="115" x2="161.0" y2="171.0" stroke="#64748b" stroke-width="1"/>
+  <line x1="105" y1="115" x2="105.0" y2="171.0" stroke="#64748b" stroke-width="1"/>
+  <circle cx="105" cy="115" r="2.5" fill="#1e293b"/>
+  <!-- Labels -->
+  <text x="90" y="120" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">O</text>
+  <text x="35.0" y="62.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">A</text>
+  <text x="92.0" y="72.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">B</text>
+  <text x="92.0" y="184.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">C</text>
+  <text x="165.0" y="183.0" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">D</text>
+  <text x="101.0" y="28.8" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">E</text>
+  <text x="165.0" y="55.0" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">F</text>
+  <text x="190.2" y="119.0" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">G</text>
+  <text x="148.6" y="88.4" font-family="serif" font-style="italic" font-size="12" fill="#dc2626">H</text>
+  <text x="165.0" y="110.0" font-family="serif" font-style="italic" font-size="12" fill="#dc2626">K</text>
+  <text x="148.6" y="151.6" font-family="serif" font-style="italic" font-size="12" fill="#dc2626">M</text>
+</svg>

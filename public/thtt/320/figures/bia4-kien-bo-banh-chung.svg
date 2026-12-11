@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.4; fill: none; }
+    .d { stroke: #c0392b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .g { stroke: #d98880; stroke-width: 1.0; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #922b21; }
+    .num { font-family: Georgia, serif; font-size: 12px; fill: #7b241c; }
+  </style>
+  <!-- 3D cube: back-top-left=(42,35), back-top-right=(172,35), back-bot-left=(42,155), back-bot-right=(172,155) -->
+  <!-- Front shifted by (+45, +35): front-top-left=(87,70), front-top-right=(217,70), front-bot-left=(87,190), front-bot-right=(217,190) -->
+  <!-- Outer visible edges -->
+  <polygon points="42,35 172,35 217,70 217,190 87,190 42,155" class="s"/>
+  <line x1="42" y1="35" x2="87" y2="70" class="s"/>
+  <line x1="87" y1="70" x2="217" y2="70" class="s"/>
+  <line x1="87" y1="70" x2="87" y2="190" class="s"/>
+  <!-- Hidden back edges -->
+  <line x1="172" y1="35" x2="172" y2="155" class="d"/>
+  <line x1="42" y1="155" x2="172" y2="155" class="d"/>
+  <line x1="172" y1="155" x2="217" y2="190" class="d"/>
+  <!-- Midline cuts on faces (2x2 grid per face like banh chung string) -->
+  <!-- Top face midlines -->
+  <line x1="107" y1="35" x2="152" y2="70" class="g"/>
+  <line x1="64.5" y1="52.5" x2="194.5" y2="52.5" class="g"/>
+  <!-- Front face midlines -->
+  <line x1="152" y1="70" x2="152" y2="190" class="g"/>
+  <line x1="87" y1="130" x2="217" y2="130" class="g"/>
+  <!-- Left face midlines -->
+  <line x1="64.5" y1="52.5" x2="64.5" y2="172.5" class="g"/>
+  <line x1="42" y1="95" x2="87" y2="130" class="g"/>
+  <!-- Labels & numbers matching Bia 4 -->
+  <text x="155" y="27" class="num">18</text>
+  <text x="176" y="27" class="txt">T</text>
+  <text x="103" y="27" class="num">6</text>
+  <text x="115" y="27" class="txt">Q</text>
+  <text x="32" y="34" class="num">3</text>
+  <text x="220" y="63" class="txt">P</text>
+  <text x="223" y="77" class="num">6</text>
+  <text x="177" y="99" class="txt">N</text>
+  <text x="184" y="88" class="num">6</text>
+  <text x="223" y="134" class="num">3</text>
+  <text x="218" y="205" class="num">1</text>
+  <text x="150" y="205" class="num">1</text>
+  <text x="72" y="206" class="num">1</text>
+  <text x="82" y="206" class="txt">M</text>
+  <text x="30" y="160" class="num">1</text>
+  <text x="30" y="99" class="num">2</text>
+  <text x="72" y="80" class="num">1</text>
+  <text x="142" y="84" class="num">3</text>
+  <text x="142" y="125" class="num">2</text>
+  <text x="92" y="125" class="num">1</text>
+  <text x="176" y="152" class="num">3</text>
+  <text x="108" y="172" class="num">2</text>
+</svg>

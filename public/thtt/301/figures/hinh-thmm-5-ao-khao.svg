@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+</style>
+
+
+  <!-- Pond blob inside square -->
+  <path d="M 98 70 C 120 48, 178 52, 196 84 C 210 110, 195 152, 162 162 C 125 170, 88 145, 92 105 Z" fill="#d4efdf" stroke="#52be80" stroke-width="1" opacity="0.8"/>
+  <!-- Square AMNP -->
+  <rect x="80" y="35" width="140" height="140" fill="none" stroke="#c0392b" stroke-width="1.6"/>
+  <!-- Construction lines -->
+  <line x1="80" y1="35" x2="220" y2="88" stroke="#1f618d" stroke-width="1.2"/>
+  <line x1="112" y1="175" x2="165" y2="35" stroke="#1f618d" stroke-width="1.2"/>
+  <line x1="80" y1="35" x2="27" y2="175" stroke="#1f618d" stroke-width="1.2"/>
+  <line x1="27" y1="175" x2="80" y2="175" stroke="#1f618d" stroke-width="1.2"/>
+  <!-- Points A, B, C, D -->
+  <circle cx="80" cy="35" r="3" fill="#1f618d"/>
+  <circle cx="112" cy="175" r="3" fill="#1f618d"/>
+  <circle cx="220" cy="88" r="3" fill="#1f618d"/>
+  <circle cx="105" cy="18" r="2.5" fill="#1f618d"/>
+  <text x="73" y="29" class="it sm">A</text><text x="103" y="13" class="it sm">D</text>
+  <text x="161" y="29" class="it sm">E</text><text x="218" y="29" class="it sm">P</text>
+  <text x="225" y="92" class="it sm">C</text><text x="218" y="191" class="it sm">N</text>
+  <text x="108" y="191" class="it sm">B</text><text x="74" y="191" class="it sm">M</text>
+  <text x="20" y="191" class="it sm">F</text>
+  <text x="112" y="216" class="it">Hình 5</text>
+
+</svg>

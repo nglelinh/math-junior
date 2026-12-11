@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="170" y="30" width="60" height="60" fill="none" stroke="#b53b3b" stroke-width="1.5"/>
+<line x1="170" y1="30" x2="230" y2="90" stroke="#b53b3b" stroke-width="1.4"/>
+<line x1="230" y1="30" x2="170" y2="90" stroke="#b53b3b" stroke-width="1.2"/>
+<line x1="230" y1="90" x2="74.4" y2="245.6" stroke="#b53b3b" stroke-width="1.6"/>
+<line x1="170" y1="30" x2="74.4" y2="245.6" stroke="#b53b3b" stroke-width="1.8"/>
+<circle cx="122.2" cy="137.8" r="2.8" fill="#b53b3b"/>
+<circle cx="105.0" cy="176.6" r="2.8" fill="#b53b3b"/>
+<text x="155" y="28" font-family="serif" font-style="italic" font-size="14" fill="#222">M</text>
+<text x="235" y="28" font-family="serif" font-style="italic" font-size="14" fill="#222">N</text>
+<text x="236" y="96" font-family="serif" font-style="italic" font-size="14" fill="#222">P</text>
+<text x="155" y="100" font-family="serif" font-style="italic" font-size="14" fill="#222">Q</text>
+<text x="64" y="262" font-family="serif" font-style="italic" font-size="14" fill="#222">R</text>
+<text x="106" y="138" font-family="serif" font-style="italic" font-size="14" fill="#222">K</text>
+<text x="89" y="180" font-family="serif" font-style="italic" font-size="14" fill="#222">T</text>
+<text x="198" y="24" font-family="serif" font-style="italic" font-size="13" fill="#222">l</text>
+<text x="236" y="64" font-family="serif" font-style="italic" font-size="13" fill="#222">l</text>
+<text x="168" y="182" font-family="serif" font-style="italic" font-size="13" fill="#222">2a</text>
+<text x="72" y="160" font-family="serif" font-size="11" fill="#222">l√2/2</text>
+<text x="190" y="54" font-family="serif" font-size="10" fill="#222">l√2/2</text>
+</svg>

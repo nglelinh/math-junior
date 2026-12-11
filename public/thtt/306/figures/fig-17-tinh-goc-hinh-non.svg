@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 190" font-family="DejaVu Serif, Georgia, serif">
+  <circle cx="105" cy="95" r="72" fill="none" stroke="#1a7ea0" stroke-width="1.8"/>
+  <path d="M 105,95 L 177,95 A 72,72 0 0,0 160.2,48.7 Z" fill="#9ed8ea" stroke="#1a7ea0" stroke-width="1.5"/>
+  <circle cx="105" cy="95" r="2.5" fill="#1a7ea0"/>
+  <text x="89" y="107" font-size="14" font-style="italic" fill="#1a5c73">O</text>
+  <text x="164.2" y="44.7" font-size="14" font-style="italic" fill="#1a5c73">A</text>
+  <text x="183" y="100" font-size="14" font-style="italic" fill="#1a5c73">B</text>
+  <text x="131" y="87" font-size="13" font-style="italic" fill="#1a5c73">C</text>
+  <text x="160" y="79" font-size="13" font-style="italic" fill="#1a5c73">D</text>
+</svg>

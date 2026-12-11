@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" width="220" height="210" font-family="DejaVu Serif, Georgia, serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <rect x="40" y="32" width="140" height="140" fill="none" stroke="#c2185b" stroke-width="1.8"/>
+  <polygon points="40,86 126,32 180,32 126,172" fill="#00bcd4" fill-opacity="0.75" stroke="#c2185b" stroke-width="1.5"/>
+  <line x1="126" y1="32" x2="126" y2="172" stroke="#c2185b" stroke-width="1.4"/>
+  <line x1="40" y1="86" x2="92" y2="172" stroke="#c2185b" stroke-width="1.2"/>
+  <text x="24" y="28" font-size="13" font-style="italic" fill="#c2185b">A</text>
+  <text x="184" y="28" font-size="13" font-style="italic" fill="#c2185b">B</text>
+  <text x="184" y="186" font-size="13" font-style="italic" fill="#c2185b">C</text>
+  <text x="24" y="186" font-size="13" font-style="italic" fill="#c2185b">D</text>
+  <text x="22" y="90" font-size="13" font-style="italic" fill="#c2185b">N</text>
+  <text x="122" y="24" font-size="13" font-style="italic" fill="#c2185b">P</text>
+  <text x="86" y="188" font-size="13" font-style="italic" fill="#c2185b">M</text>
+  <text x="122" y="188" font-size="13" font-style="italic" fill="#c2185b">P'</text>
+
+</svg>

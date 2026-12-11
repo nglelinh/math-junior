@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 280" width="340" height="280">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b4b63; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.65; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .sub { font-size: 10px; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- O=(140,155), R=75 -> B=(65,155), A=(215,155), M=(290,155), I=(177.5,155) -->
+  <circle cx="140" cy="155" r="75" class="red"/>
+  <line x1="55" y1="155" x2="305" y2="155" class="red"/>
+  <!-- Perpendicular bisector xy of OA at x=177.5 -->
+  <line x1="177.5" y1="18" x2="177.5" y2="265" class="accent"/>
+  <!-- Secant from M=(290,155) through C=(205,118) and D=(118,83) -->
+  <line x1="290" y1="155" x2="95" y2="74" class="line"/>
+  <!-- AC and BD meeting at P'=(177.5, 42) -->
+  <line x1="65" y1="155" x2="177.5" y2="28" class="thin"/>
+  <line x1="215" y1="155" x2="177.5" y2="28" class="thin"/>
+  <!-- AD and BC meeting at P=(177.5, 132) -->
+  <line x1="215" y1="155" x2="118" y2="83" class="thin"/>
+  <line x1="65" y1="155" x2="205" y2="118" class="thin"/>
+  <line x1="140" y1="155" x2="118" y2="83" class="dash"/>
+  <line x1="140" y1="155" x2="205" y2="118" class="dash"/>
+  <circle cx="140" cy="155" r="2.2" class="pt"/>
+  <circle cx="177.5" cy="155" r="2.2" class="pt"/>
+  <circle cx="290" cy="155" r="2.5" class="pt"/>
+  <text x="52" y="164" class="lbl">B</text>
+  <text x="136" y="172" class="lbl">O</text>
+  <text x="182" y="172" class="lbl">I</text>
+  <text x="216" y="172" class="lbl">A</text>
+  <text x="292" y="172" class="lbl">M</text>
+  <text x="112" y="76" class="lbl">D</text>
+  <text x="210" y="115" class="lbl">C</text>
+  <text x="182" y="130" class="lbl">P</text>
+  <text x="182" y="34" class="lbl">P'</text>
+  <text x="182" y="92" class="lbl">I<tspan dy="3" class="sub">1</tspan></text>
+  <text x="182" y="232" class="lbl">I<tspan dy="3" class="sub">2</tspan></text>
+  <text x="182" y="18" class="lbl">x</text>
+  <text x="166" y="264" class="lbl">y</text>
+</svg>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 195" width="275" height="195">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2b3c; }
+  .it { font-style: italic; }
+  .sm { font-size: 11px; }
+  .line { stroke: #1a4d7c; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #3a6d9c; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #5a7d9a; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83250; stroke-width: 1.5; fill: none; }
+  .red-thin { stroke: #b83250; stroke-width: 1.05; fill: none; }
+  .teal { stroke: #167a7a; stroke-width: 1.4; fill: none; }
+  .dot { fill: #1a4d7c; }
+  .dot-r { fill: #b83250; }
+</style>
+<rect width="275" height="195" fill="#ffffff"/>
+
+  <polygon points="45.0,138.0 155.0,148.0 225.0,112.0 115.0,102.0" class="teal"/>
+  <line x1="45.0" y1="138.0" x2="225.0" y2="112.0" class="dash"/>
+  <line x1="155.0" y1="148.0" x2="115.0" y2="102.0" class="dash"/>
+  <line x1="135.0" y1="28.0" x2="135.0" y2="125.0" class="dash"/>
+  <!-- Rays extended slightly past A, B, C, D -->
+  <line x1="135.0" y1="28.0" x2="22" y2="166" class="teal"/>
+  <line x1="135.0" y1="28.0" x2="160" y2="178" class="teal"/>
+  <line x1="135.0" y1="28.0" x2="255" y2="140" class="teal"/>
+  <line x1="135.0" y1="28.0" x2="98" y2="165" class="thin"/>
+  <text x="131.0" y="21.0" class="it">P</text>
+  <text x="30.0" y="141.0" class="it">A</text>
+  <text x="162.0" y="154.0" class="it">B</text>
+  <text x="230.0" y="110.0" class="it">C</text>
+  <text x="101.0" y="104.0" class="it">D</text>
+  <text x="123.0" y="139.0" class="it sm">H</text>
+  <text x="16" y="176" class="it sm">a</text>
+  <text x="164" y="182" class="it sm">b</text>
+  <text x="255" y="148" class="it sm">c</text>
+  <text x="86" y="174" class="it sm">d</text>
+  <text x="72" y="80" class="it sm">a&#8407;</text>
+  <text x="148" y="92" class="it sm">b&#8407;</text>
+  <text x="188" y="68" class="it sm">c&#8407;</text>
+  <text x="108" y="78" class="it sm">d&#8407;</text>
+
+</svg>

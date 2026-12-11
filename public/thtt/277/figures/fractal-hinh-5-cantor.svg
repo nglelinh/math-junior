@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 130">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+    <text x="15" y="30" class="lbl">C<tspan dy="3" font-size="10">0</tspan></text>
+  <line x1="55.0" y1="25" x2="355.0" y2="25" class="red" stroke-width="2.2"/>
+  <text x="15" y="58" class="lbl">C<tspan dy="3" font-size="10">1</tspan></text>
+  <line x1="55.0" y1="53" x2="155.0" y2="53" class="red" stroke-width="2.2"/>
+  <line x1="255.0" y1="53" x2="355.0" y2="53" class="red" stroke-width="2.2"/>
+  <text x="15" y="86" class="lbl">C<tspan dy="3" font-size="10">2</tspan></text>
+  <line x1="55.0" y1="81" x2="88.3" y2="81" class="red" stroke-width="2.2"/>
+  <line x1="121.7" y1="81" x2="155.0" y2="81" class="red" stroke-width="2.2"/>
+  <line x1="255.0" y1="81" x2="288.3" y2="81" class="red" stroke-width="2.2"/>
+  <line x1="321.7" y1="81" x2="355.0" y2="81" class="red" stroke-width="2.2"/>
+  <line x1="55.0" y1="109" x2="66.1" y2="109" class="red" stroke-width="2.2"/>
+  <line x1="77.2" y1="109" x2="88.3" y2="109" class="red" stroke-width="2.2"/>
+  <line x1="121.7" y1="109" x2="132.8" y2="109" class="red" stroke-width="2.2"/>
+  <line x1="143.9" y1="109" x2="155.0" y2="109" class="red" stroke-width="2.2"/>
+  <line x1="255.0" y1="109" x2="266.1" y2="109" class="red" stroke-width="2.2"/>
+  <line x1="277.2" y1="109" x2="288.3" y2="109" class="red" stroke-width="2.2"/>
+  <line x1="321.7" y1="109" x2="332.8" y2="109" class="red" stroke-width="2.2"/>
+  <line x1="343.9" y1="109" x2="355.0" y2="109" class="red" stroke-width="2.2"/>
+</svg>

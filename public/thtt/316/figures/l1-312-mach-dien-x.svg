@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 75" width="320" height="75">
+  <rect width="320" height="75" fill="#ffffff"/>
+  <!-- Left wire to Ammeter -->
+  <line x1="20" y1="38" x2="55" y2="38" stroke="#1e293b" stroke-width="1.6"/>
+  <circle cx="70" cy="38" r="15" fill="#ffffff" stroke="#be185d" stroke-width="1.6"/>
+  <text x="65" y="43" font-family="serif" font-size="15" fill="#be185d">A</text>
+  <!-- Wire to Capacitor -->
+  <line x1="85" y1="38" x2="145" y2="38" stroke="#1e293b" stroke-width="1.6"/>
+  <circle cx="112" cy="38" r="2.5" fill="#1e293b"/>
+  <text x="106" y="57" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">M</text>
+  <!-- Capacitor C -->
+  <line x1="145" y1="24" x2="145" y2="52" stroke="#1e293b" stroke-width="2"/>
+  <line x1="154" y1="24" x2="154" y2="52" stroke="#1e293b" stroke-width="2"/>
+  <text x="145" y="18" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">C</text>
+  <!-- Wire to X -->
+  <line x1="154" y1="38" x2="212" y2="38" stroke="#1e293b" stroke-width="1.6"/>
+  <circle cx="183" cy="38" r="2.5" fill="#1e293b"/>
+  <text x="178" y="57" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">P</text>
+  <!-- Box X -->
+  <rect x="212" y="25" width="52" height="26" fill="#fff1f2" stroke="#be185d" stroke-width="1.6"/>
+  <text x="232" y="43" font-family="serif" font-style="italic" font-size="15" fill="#be185d">X</text>
+  <!-- Right wire to N -->
+  <line x1="264" y1="38" x2="300" y2="38" stroke="#1e293b" stroke-width="1.6"/>
+  <circle cx="295" cy="38" r="2.5" fill="#1e293b"/>
+  <text x="290" y="57" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">N</text>
+</svg>

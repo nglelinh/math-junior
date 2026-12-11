@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 172" width="275" height="172">
+  <style>
+    .s { stroke: #1a5276; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .a { stroke: #2980b9; stroke-width: 1.1; fill: none; }
+    .d { stroke: #2980b9; stroke-width: 1.1; fill: none; stroke-dasharray: 4,3; }
+    .r { stroke: #c0392b; stroke-width: 1.4; fill: none; }
+    .p { stroke: #8e44ad; stroke-width: 1.4; fill: none; }
+    .fill-soft { fill: #d6eaf8; fill-opacity: 0.45; stroke: #2980b9; stroke-width: 1.1; }
+    .fill-pink { fill: #f5b7b1; fill-opacity: 0.45; stroke: #c0392b; stroke-width: 1.2; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1a5276; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; fill: #1a5276; }
+    .sm { font-family: Georgia, serif; font-size: 10.5px; font-style: italic; fill: #1a5276; }
+    .dot { fill: #1a5276; }
+  </style>
+
+  <line x1="20" y1="40" x2="46" y2="40" class="s"/>
+  <circle cx="58" cy="40" r="12" fill="#fff" stroke="#c0392b" stroke-width="1.4"/>
+  <text x="58" y="44" text-anchor="middle" class="lbl">A</text>
+  <line x1="70" y1="40" x2="95" y2="40" class="s"/>
+  <path d="M 95,40 q 6,-13 12,0 q 6,-13 12,0 q 6,-13 12,0 q 6,-13 12,0 q 6,-13 12,0 q 6,-13 12,0 q 6,-13 12,0" class="r"/>
+  <line x1="179" y1="40" x2="215" y2="40" class="s"/>
+  <line x1="215" y1="26" x2="215" y2="54" class="s"/>
+  <line x1="224" y1="26" x2="224" y2="54" class="s"/>
+  <line x1="224" y1="40" x2="255" y2="40" class="s"/>
+  <circle cx="80" cy="40" r="2.2" class="dot"/>
+  <circle cx="195" cy="40" r="2.2" class="dot"/>
+  <circle cx="255" cy="40" r="2.2" class="dot"/>
+  <text x="76" y="58" class="txt">A</text>
+  <text x="128" y="20" class="txt">L, r</text>
+  <text x="191" y="58" class="txt">B</text>
+  <text x="215" y="20" class="txt">C</text>
+  <text x="251" y="58" class="txt">D</text>
+  <!-- Black box -->
+  <ellipse cx="140" cy="128" rx="54" ry="26" class="fill-pink"/>
+  <line x1="140" y1="86" x2="140" y2="102" class="r"/>
+  <line x1="76" y1="156" x2="96" y2="144" class="r"/>
+  <line x1="204" y1="156" x2="184" y2="144" class="r"/>
+  <text x="128" y="96" class="lbl">2</text>
+  <text x="66" y="156" class="lbl">1</text>
+  <text x="206" y="156" class="lbl">3</text>
+
+</svg>

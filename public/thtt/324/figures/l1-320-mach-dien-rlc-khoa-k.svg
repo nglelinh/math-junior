@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 112" width="275" height="112">
+  <style>
+    .s { stroke: #9b2c2c; stroke-width: 1.4; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #9b2c2c; }
+  </style>
+  <!-- Main wire -->
+  <line x1="20" y1="45" x2="50" y2="45" class="s"/>
+  <!-- Resistor R -->
+  <rect x="50" y="37" width="42" height="16" class="s"/>
+  <line x1="92" y1="45" x2="122" y2="45" class="s"/>
+  <!-- Inductor L, r (5 loops) -->
+  <path d="M 122 45 C 122 33, 134 33, 134 45 C 134 33, 146 33, 146 45 C 146 33, 158 33, 158 45 C 158 33, 170 33, 170 45 C 170 33, 182 33, 182 45" class="s"/>
+  <line x1="182" y1="45" x2="215" y2="45" class="s"/>
+  <!-- Capacitor C -->
+  <line x1="215" y1="32" x2="215" y2="58" class="s"/>
+  <line x1="223" y1="32" x2="223" y2="58" class="s"/>
+  <line x1="223" y1="45" x2="255" y2="45" class="s"/>
+  <!-- Parallel switch K between M(108) and N(196) -->
+  <line x1="108" y1="45" x2="108" y2="85" class="s"/>
+  <line x1="108" y1="85" x2="142" y2="85" class="s"/>
+  <line x1="142" y1="85" x2="165" y2="73" class="s"/>
+  <line x1="168" y1="85" x2="196" y2="85" class="s"/>
+  <line x1="196" y1="85" x2="196" y2="45" class="s"/>
+  <!-- Nodes -->
+  <circle cx="20" cy="45" r="2.5" fill="#9b2c2c"/>
+  <circle cx="108" cy="45" r="2.5" fill="#9b2c2c"/>
+  <circle cx="196" cy="45" r="2.5" fill="#9b2c2c"/>
+  <circle cx="255" cy="45" r="2.5" fill="#9b2c2c"/>
+  <circle cx="142" cy="85" r="2" fill="#9b2c2c"/>
+  <circle cx="168" cy="85" r="2" fill="#9b2c2c"/>
+  <text x="15" y="34" class="txt">A</text>
+  <text x="66" y="31" class="txt">R</text>
+  <text x="102" y="34" class="txt">M</text>
+  <text x="142" y="28" class="txt">L, r</text>
+  <text x="191" y="34" class="txt">N</text>
+  <text x="214" y="27" class="txt">C</text>
+  <text x="250" y="34" class="txt">B</text>
+  <text x="150" y="102" class="txt">K</text>
+</svg>

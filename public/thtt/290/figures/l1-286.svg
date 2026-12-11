@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 155" width="320" height="155">
+  <style>
+    .line { stroke: #0e7490; stroke-width: 1.5; fill: none; }
+    .chain { stroke: #0284c7; stroke-width: 3.2; stroke-dasharray: 5 3; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 13px; fill: #0e7490; }
+    .txt { font-family: "Times New Roman", serif; font-size: 13px; fill: #1e293b; }
+  </style>
+  <!-- Case a -->
+  <text x="10" y="34" class="txt">a) Lúc t = 0</text>
+  <polyline points="115,32 230,32 230,68" class="line"/>
+  <line x1="130" y1="28" x2="230" y2="28" class="chain"/>
+  <line x1="234" y1="20" x2="262" y2="20" class="line"/>
+  <polyline points="256,16 262,20 256,24" class="line"/>
+  <text x="130" y="20" class="lbl">B</text>
+  <text x="178" y="20" class="lbl">L</text>
+  <text x="224" y="20" class="lbl">A</text>
+  <text x="242" y="14" class="lbl">v<tspan dy="3" font-size="9">0</tspan></text>
+  <!-- Case b -->
+  <text x="10" y="102" class="txt">b) Thời điểm t</text>
+  <polyline points="115,96 230,96 230,145" class="line"/>
+  <polyline points="172,92 234,92 234,136" class="chain"/>
+  <text x="172" y="84" class="lbl">B</text>
+  <text x="240" y="96" class="lbl">M</text>
+  <text x="242" y="118" class="lbl">y</text>
+  <text x="240" y="140" class="lbl">A</text>
+</svg>

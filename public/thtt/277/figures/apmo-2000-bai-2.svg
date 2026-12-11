@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 245">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+  <polygon points="150,26 40,216 260,216" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="150.0" cy="26.0" r="14" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="113.3" cy="89.3" r="14" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="76.7" cy="152.7" r="14" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="40.0" cy="216.0" r="14" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="113.3" cy="216.0" r="14" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="186.7" cy="216.0" r="14" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="260.0" cy="216.0" r="14" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="223.3" cy="152.7" r="14" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="186.7" cy="89.3" r="14" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+</svg>

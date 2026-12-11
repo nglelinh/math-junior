@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 185">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0f766e; stroke-width: 2; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <!-- Plane P -->
+  <polygon points="20,165 250,165 280,105 55,105" fill="#f8fafc" stroke="#0f766e" stroke-width="1.3"/>
+  <!-- Ellipse (circle AB in plane P) -->
+  <ellipse cx="195" cy="130" rx="58" ry="22" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+  <!-- B(137,130), A(253,130), C(48,145), D(137,25), M(162,150), N(236,144) -->
+  <line x1="137" y1="25" x2="137" y2="130" class="accent"/>
+  <line x1="137" y1="25" x2="48" y2="145" class="accent"/>
+  <line x1="137" y1="25" x2="253" y2="130" class="accent"/>
+  <line x1="137" y1="25" x2="162" y2="150" class="thin"/>
+  <line x1="137" y1="25" x2="236" y2="144" class="thin"/>
+  <line x1="48" y1="145" x2="253" y2="130" class="thin"/>
+  <line x1="48" y1="145" x2="236" y2="144" class="thin"/>
+  <line x1="137" y1="130" x2="162" y2="150" class="thin"/>
+  <line x1="137" y1="130" x2="236" y2="144" class="thin"/>
+  <polyline points="137,120 147,120 147,130" class="thin"/>
+  <text x="134" y="18" class="lbl">D</text>
+  <text x="122" y="128" class="lbl">B</text>
+  <text x="256" y="128" class="lbl">A</text>
+  <text x="38" y="142" class="lbl">C</text>
+  <text x="158" y="163" class="lbl">M</text>
+  <text x="234" y="158" class="lbl">N</text>
+  <text x="28" y="160" class="lbl">P</text>
+</svg>

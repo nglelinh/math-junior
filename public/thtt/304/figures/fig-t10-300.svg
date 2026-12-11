@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b4b63; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.65; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .sub { font-size: 10px; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- S=(115,24), A=(45,142), B=(88,200), C=(228,142) -->
+  <line x1="115" y1="24" x2="45" y2="142" class="accent"/>
+  <line x1="115" y1="24" x2="88" y2="200" class="accent"/>
+  <line x1="115" y1="24" x2="228" y2="142" class="accent"/>
+  <line x1="45" y1="142" x2="88" y2="200" class="accent"/>
+  <line x1="88" y1="200" x2="228" y2="142" class="accent"/>
+  <line x1="45" y1="142" x2="228" y2="142" class="dash"/>
+  <!-- E on AB=(63,166), SE, CE -->
+  <line x1="115" y1="24" x2="63" y2="166" class="thin"/>
+  <line x1="63" y1="166" x2="228" y2="142" class="dash"/>
+  <!-- C1 on SC=(164,75), EC1, C1C2 perp ABC -> C2=(164,151) -->
+  <line x1="63" y1="166" x2="164" y2="75" class="red"/>
+  <line x1="164" y1="75" x2="164" y2="151" class="thin"/>
+  <!-- SC2 cutting EC1 at R=(138, 98) -->
+  <line x1="115" y1="24" x2="164" y2="151" class="thin"/>
+  <circle cx="138" cy="98" r="2.5" class="pt"/>
+  <circle cx="164" cy="75" r="2.2" class="pt"/>
+  <circle cx="164" cy="151" r="2.2" class="pt"/>
+  <text x="111" y="18" class="lbl">S</text>
+  <text x="30" y="146" class="lbl">A</text>
+  <text x="82" y="216" class="lbl">B</text>
+  <text x="233" y="146" class="lbl">C</text>
+  <text x="48" y="176" class="lbl">E</text>
+  <text x="169" y="72" class="lbl">C<tspan dy="3" class="sub">1</tspan></text>
+  <text x="166" y="166" class="lbl">C<tspan dy="3" class="sub">2</tspan></text>
+  <text x="125" y="102" class="lbl">R</text>
+</svg>

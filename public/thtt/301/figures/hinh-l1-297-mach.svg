@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 125" width="310" height="125">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .bold { font-weight: bold; }
+</style>
+
+
+  <line x1="25" y1="40" x2="60" y2="40" stroke="#c0392b" stroke-width="1.5"/>
+  <path d="M 60 40 C 62 28, 68 28, 70 40 C 72 28, 78 28, 80 40 C 82 28, 88 28, 90 40 C 92 28, 98 28, 100 40 C 102 28, 108 28, 110 40 C 112 28, 118 28, 120 40" fill="none" stroke="#c0392b" stroke-width="1.6"/>
+  <line x1="120" y1="40" x2="165" y2="40" stroke="#c0392b" stroke-width="1.5"/>
+  <!-- Capacitor C -->
+  <line x1="165" y1="28" x2="165" y2="52" stroke="#c0392b" stroke-width="1.8"/>
+  <line x1="173" y1="28" x2="173" y2="52" stroke="#c0392b" stroke-width="1.8"/>
+  <line x1="173" y1="40" x2="210" y2="40" stroke="#c0392b" stroke-width="1.5"/>
+  <!-- Resistor R -->
+  <rect x="210" y="33" width="42" height="14" fill="none" stroke="#c0392b" stroke-width="1.6"/>
+  <line x1="252" y1="40" x2="285" y2="40" stroke="#c0392b" stroke-width="1.5"/>
+  <!-- Voltmeter V1 between M(40,40) and D(145,40) -->
+  <polyline points="40,40 40,95 82,95" fill="none" stroke="#c0392b" stroke-width="1.3"/>
+  <circle cx="93" cy="95" r="11" fill="none" stroke="#c0392b" stroke-width="1.4"/>
+  <text x="86" y="99" class="sm">V₁</text>
+  <polyline points="104,95 145,95 145,40" fill="none" stroke="#c0392b" stroke-width="1.3"/>
+  <!-- Voltmeter V2 between D(145,40) and N(270,40) -->
+  <polyline points="145,95 197,95" fill="none" stroke="#c0392b" stroke-width="1.3"/>
+  <circle cx="208" cy="95" r="11" fill="none" stroke="#c0392b" stroke-width="1.4"/>
+  <text x="201" y="99" class="sm">V₂</text>
+  <polyline points="219,95 270,95 270,40" fill="none" stroke="#c0392b" stroke-width="1.3"/>
+  <!-- Nodes -->
+  <circle cx="40" cy="40" r="2.5" fill="#c0392b"/><circle cx="145" cy="40" r="2.5" fill="#c0392b"/>
+  <circle cx="192" cy="40" r="2.5" fill="#c0392b"/><circle cx="270" cy="40" r="2.5" fill="#c0392b"/>
+  <text x="34" y="28" class="it sm">M</text><text x="140" y="28" class="it sm">D</text>
+  <text x="187" y="28" class="it sm">E</text><text x="265" y="28" class="it sm">N</text>
+  <text x="164" y="67" class="it sm">C</text><text x="226" y="62" class="it sm">R</text>
+
+</svg>

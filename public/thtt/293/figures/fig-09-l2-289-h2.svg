@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 175" width="230" height="175">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <!-- B=(30,140), H=(140,140), F=(140,30), D'=(56,55) -->
+  <line x1="30" y1="140" x2="190" y2="140" class="line"/>
+  <polygon points="190,140 182,136 182,144" class="pt"/>
+  <line x1="30" y1="140" x2="140" y2="30" class="line"/>
+  <line x1="30" y1="140" x2="58" y2="52" class="line"/>
+  <line x1="58" y1="52" x2="140" y2="30" class="line"/>
+  <line x1="140" y1="30" x2="140" y2="140" class="thin"/>
+  <text x="20" y="152" class="it">B</text>
+  <text x="136" y="155" class="it">H</text>
+  <text x="144" y="34" class="it">F</text>
+  <text x="40" y="52" class="it">D'</text>
+  <text x="180" y="132" class="it">I</text>
+  <text x="38" y="92" class="sm">30°</text>
+  <text x="58" y="132" class="sm">45°</text>
+  <text x="115" y="168" text-anchor="middle" class="it">Hình 2</text>
+
+</svg>

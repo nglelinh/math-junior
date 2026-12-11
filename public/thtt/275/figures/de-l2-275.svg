@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 140">
+<rect width="100%" height="100%" fill="#fff"/>
+<!-- Optical axis -->
+<line x1="20" y1="75" x2="360" y2="75" stroke="#1d6fa5" stroke-width="1.5"/>
+<!-- Object AB -->
+<line x1="40" y1="75" x2="40" y2="45" stroke="#1d6fa5" stroke-width="1.8"/>
+<polygon points="40,40 36,48 44,48" fill="#1d6fa5"/>
+<text x="35" y="92" font-family="serif" font-size="13" fill="#222">A</text>
+<text x="35" y="34" font-family="serif" font-size="13" fill="#222">B</text>
+<!-- Lens L1 at x=120 -->
+<line x1="120" y1="22" x2="120" y2="128" stroke="#1d6fa5" stroke-width="1.8"/>
+<polyline points="115,28 120,20 125,28" fill="none" stroke="#1d6fa5" stroke-width="1.5"/>
+<polyline points="115,122 120,130 125,122" fill="none" stroke="#1d6fa5" stroke-width="1.5"/>
+<text x="102" y="90" font-family="serif" font-size="12" fill="#222">O<tspan dy="3" font-size="9">1</tspan></text>
+<text x="128" y="128" font-family="serif" font-size="12" fill="#222">L<tspan dy="3" font-size="9">1</tspan></text>
+<!-- Point O2 at x=170 -->
+<circle cx="170" cy="75" r="2.8" fill="#1d6fa5"/>
+<text x="164" y="92" font-family="serif" font-size="12" fill="#222">O<tspan dy="3" font-size="9">2</tspan></text>
+<!-- Lens L3 at x=235 -->
+<line x1="235" y1="22" x2="235" y2="128" stroke="#1d6fa5" stroke-width="1.8"/>
+<polyline points="230,28 235,20 240,28" fill="none" stroke="#1d6fa5" stroke-width="1.5"/>
+<polyline points="230,122 235,130 240,122" fill="none" stroke="#1d6fa5" stroke-width="1.5"/>
+<text x="242" y="90" font-family="serif" font-size="12" fill="#222">O<tspan dy="3" font-size="9">3</tspan></text>
+<text x="243" y="128" font-family="serif" font-size="12" fill="#222">L<tspan dy="3" font-size="9">3</tspan></text>
+<!-- Image A'B' at x=335 -->
+<line x1="335" y1="75" x2="335" y2="25" stroke="#1d6fa5" stroke-width="1.8"/>
+<polygon points="335,20 331,28 339,28" fill="#1d6fa5"/>
+<text x="330" y="92" font-family="serif" font-size="13" fill="#222">A'</text>
+<text x="342" y="28" font-family="serif" font-size="13" fill="#222">B'</text>
+</svg>

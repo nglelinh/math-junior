@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 165" width="260" height="165">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="180,28 40,130 225,130" class="ln-red"/>
+  <line x1="180" y1="28" x2="145" y2="130" class="ln-thin"/>
+  <line x1="180" y1="28" x2="180" y2="130" class="ln-thin"/>
+  <polyline points="180,120 190,120 190,130" class="ln-thin"/>
+  <path d="M 65,130 A 25,25 0 0 0 60,115" class="ln-thin"/>
+  <text x="176" y="20" class="txt-it">M</text>
+  <text x="24" y="148" class="txt-it">A<tspan dy="3" font-size="10">i₀</tspan></text>
+  <text x="136" y="148" class="txt-it">D<tspan dy="3" font-size="10">i₀</tspan></text>
+  <text x="174" y="148" class="txt-it">H<tspan dy="3" font-size="10">i₀</tspan></text>
+  <text x="218" y="148" class="txt-it">A<tspan dy="3" font-size="10">i₀+1</tspan></text>
+  <text x="70" y="122" class="txt-it">α<tspan dy="3" font-size="10">i₀</tspan></text>
+
+</svg>

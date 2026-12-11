@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" width="260" height="150">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <rect x="30" y="25" width="200" height="96" class="ln-blue" fill="#f0f9ff"/>
+  <!-- 4 corner squares -->
+  <rect x="30" y="25" width="24" height="24" class="ln-thin" fill="#ffffff"/>
+  <rect x="206" y="25" width="24" height="24" class="ln-thin" fill="#ffffff"/>
+  <rect x="30" y="97" width="24" height="24" class="ln-thin" fill="#ffffff"/>
+  <rect x="206" y="97" width="24" height="24" class="ln-thin" fill="#ffffff"/>
+  <!-- inner fold lines -->
+  <rect x="54" y="49" width="152" height="48" class="ln-dash"/>
+  <text x="39" y="20" class="txt-it">x</text>
+  <text x="17" y="41" class="txt-it">x</text>
+  <text x="115" y="138" class="txt-sm">17 cm</text>
+  <text x="235" y="78" class="txt-sm">8 cm</text>
+
+</svg>

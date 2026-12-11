@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 235" width="245" height="235">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.4; fill: none; }
+    .d { stroke: #922b21; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .hl { stroke: #c0392b; stroke-width: 1.4; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #922b21; }
+  </style>
+  <!-- Visible edges -->
+  <polygon points="35,90 170,90 170,210 35,210" class="s"/>
+  <polyline points="35,90 75,45 210,45 170,90" class="s"/>
+  <polyline points="210,45 210,165 170,210" class="s"/>
+  <!-- Hidden edges -->
+  <line x1="75" y1="45" x2="75" y2="165" class="d"/>
+  <line x1="75" y1="165" x2="35" y2="210" class="d"/>
+  <line x1="75" y1="165" x2="210" y2="165" class="d"/>
+  <!-- Diagonals and auxiliary lines -->
+  <line x1="75" y1="165" x2="170" y2="210" class="d"/>
+  <line x1="35" y1="210" x2="210" y2="165" class="d"/>
+  <line x1="75" y1="45" x2="170" y2="210" class="hl"/>
+  <line x1="35" y1="210" x2="170" y2="90" class="s"/>
+  <line x1="210" y1="165" x2="170" y2="90" class="s"/>
+  <line x1="35" y1="210" x2="133.9" y2="147.3" class="d"/>
+  <line x1="210" y1="165" x2="133.9" y2="147.3" class="d"/>
+  <line x1="122.5" y1="187.5" x2="133.9" y2="147.3" class="d"/>
+  <text x="65" y="39" class="txt">A'</text>
+  <text x="19" y="94" class="txt">B'</text>
+  <text x="175" y="86" class="txt">C'</text>
+  <text x="215" y="43" class="txt">D'</text>
+  <text x="61" y="169" class="txt">A</text>
+  <text x="21" y="224" class="txt">B</text>
+  <text x="174" y="224" class="txt">C</text>
+  <text x="216" y="171" class="txt">D</text>
+  <text x="137.9" y="143.3" class="txt">H</text>
+  <text x="120.5" y="202.5" class="txt">K</text>
+</svg>

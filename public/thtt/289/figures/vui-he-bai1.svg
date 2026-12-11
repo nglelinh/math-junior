@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 180" width="350" height="180">
+  <line x1="15" y1="10" x2="155" y2="10" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="15" y1="10" x2="15" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="15" y1="38" x2="155" y2="38" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="43" y1="10" x2="43" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="15" y1="66" x2="155" y2="66" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="71" y1="10" x2="71" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="15" y1="94" x2="155" y2="94" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="99" y1="10" x2="99" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="15" y1="122" x2="155" y2="122" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="127" y1="10" x2="127" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="15" y1="150" x2="155" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="155" y1="10" x2="155" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <circle cx="57.0" cy="24.0" r="8" fill="#e11d74"/>
+  <circle cx="141.0" cy="52.0" r="8" fill="#facc15"/>
+  <circle cx="29.0" cy="108.0" r="8" fill="#312e81"/>
+  <circle cx="113.0" cy="136.0" r="8" fill="#0284c7"/>
+  <text x="85.0" y="172" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="15" fill="#0e7490">Hình 1</text>
+  <line x1="195" y1="10" x2="335" y2="10" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="195" y1="10" x2="195" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="195" y1="38" x2="335" y2="38" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="223" y1="10" x2="223" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="195" y1="66" x2="335" y2="66" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="251" y1="10" x2="251" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="195" y1="94" x2="335" y2="94" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="279" y1="10" x2="279" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="195" y1="122" x2="335" y2="122" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="307" y1="10" x2="307" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="195" y1="150" x2="335" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="335" y1="10" x2="335" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <circle cx="237.0" cy="24.0" r="8" fill="#0284c7"/>
+  <circle cx="321.0" cy="52.0" r="8" fill="#312e81"/>
+  <circle cx="209.0" cy="108.0" r="8" fill="#facc15"/>
+  <circle cx="293.0" cy="136.0" r="8" fill="#e11d74"/>
+  <text x="265.0" y="172" text-anchor="middle" font-family="Times New Roman, serif" font-style="italic" font-size="15" fill="#0e7490">Hình 2</text>
+</svg>

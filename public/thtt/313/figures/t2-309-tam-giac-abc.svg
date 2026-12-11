@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 285" width="380" height="285">
+  <style>
+    .main { stroke: #922b21; stroke-width: 1.6; fill: none; }
+    .aux { stroke: #922b21; stroke-width: 1.2; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #922b21; }
+    .deg { font-family: Georgia, serif; font-size: 11px; fill: #922b21; }
+  </style>
+  <polygon points="35.0,140.0 345.0,140.0 154.9,70.8" class="main"/>
+  <line x1="154.9" y1="70.8" x2="291.2" y2="-7.9" class="main"/>
+  <line x1="291.2" y1="-7.9" x2="190.0" y2="270.1" class="main"/>
+  <line x1="154.9" y1="70.8" x2="237.3" y2="140.0" class="aux"/>
+  <line x1="237.3" y1="140.0" x2="186.8" y2="52.4" class="aux"/>
+  <line x1="154.9" y1="70.8" x2="190.0" y2="270.1" class="aux"/>
+  <line x1="345.0" y1="140.0" x2="190.0" y2="270.1" class="aux"/>
+  <text x="23.0" y="154.0" class="txt">B</text>
+  <text x="351.0" y="152.0" class="txt">C</text>
+  <text x="142.9" y="66.8" class="txt">A</text>
+  <text x="297.2" y="-3.9" class="txt">F</text>
+  <text x="256.9" y="103.4" class="txt">K</text>
+  <text x="242.3" y="155.0" class="txt">E</text>
+  <text x="180.8" y="45.4" class="txt">H</text>
+  <text x="186.0" y="286.1" class="txt">P</text>
+  <text x="59.0" y="135.0" class="deg">30°</text>
+  <text x="297.0" y="135.0" class="deg">20°</text>
+  <text x="158.9" y="96.8" class="deg">60°</text>
+</svg>

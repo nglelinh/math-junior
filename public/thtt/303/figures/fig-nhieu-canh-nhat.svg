@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b4b63; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .sub { font-size: 10px; }
+    .pt { fill: #0f172a; }
+  </style>
+  <line x1="80" y1="20" x2="25" y2="118" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="25" y1="118" x2="135" y2="118" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="135" y1="118" x2="80" y2="20" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="65" y1="73" x2="95" y2="73" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="95" y1="73" x2="80" y2="100" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="80" y1="100" x2="65" y2="73" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="80" y1="20" x2="65" y2="73" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="80" y1="20" x2="95" y2="73" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="25" y1="118" x2="65" y2="73" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="25" y1="118" x2="80" y2="100" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="135" y1="118" x2="95" y2="73" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="135" y1="118" x2="80" y2="100" stroke="#be185d" stroke-width="1.35"/>
+  <text x="76" y="14" class="lbl" font-size="12">A</text>
+  <text x="15" y="131" class="lbl" font-size="12">B</text>
+  <text x="141" y="131" class="lbl" font-size="12">C</text>
+  <text x="55" y="77" class="lbl" font-size="12">G</text>
+  <text x="101" y="77" class="lbl" font-size="12">H</text>
+  <text x="76" y="104" class="lbl" font-size="12">E</text>
+  <text x="80" y="143" text-anchor="middle" class="txt">Hình 2</text>
+  <line x1="230" y1="20" x2="175" y2="118" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="175" y1="118" x2="285" y2="118" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="285" y1="118" x2="230" y2="20" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="230" y1="20" x2="215" y2="76" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="230" y1="20" x2="233" y2="93" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="230" y1="20" x2="255" y2="106" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="175" y1="118" x2="215" y2="76" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="175" y1="118" x2="233" y2="93" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="175" y1="118" x2="255" y2="106" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="215" y1="76" x2="233" y2="93" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="233" y1="93" x2="255" y2="106" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="255" y1="106" x2="285" y2="118" stroke="#be185d" stroke-width="1.35"/>
+  <text x="226" y="14" class="lbl" font-size="12">A</text>
+  <text x="165" y="131" class="lbl" font-size="12">B</text>
+  <text x="291" y="131" class="lbl" font-size="12">G</text>
+  <text x="205" y="80" class="lbl" font-size="12">H</text>
+  <text x="229" y="97" class="lbl" font-size="12">E</text>
+  <text x="261" y="110" class="lbl" font-size="12">C</text>
+  <text x="230" y="143" text-anchor="middle" class="txt">Hình 3</text>
+  <line x1="380" y1="20" x2="325" y2="118" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="325" y1="118" x2="435" y2="118" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="435" y1="118" x2="380" y2="20" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="380" y1="20" x2="363" y2="74" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="380" y1="20" x2="397" y2="74" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="380" y1="20" x2="380" y2="94" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="325" y1="118" x2="363" y2="74" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="325" y1="118" x2="380" y2="94" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="435" y1="118" x2="397" y2="74" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="435" y1="118" x2="380" y2="94" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="363" y1="74" x2="380" y2="94" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="397" y1="74" x2="380" y2="94" stroke="#be185d" stroke-width="1.35"/>
+  <text x="376" y="14" class="lbl" font-size="12">A</text>
+  <text x="315" y="131" class="lbl" font-size="12">C</text>
+  <text x="441" y="131" class="lbl" font-size="12">E</text>
+  <text x="353" y="78" class="lbl" font-size="12">G</text>
+  <text x="403" y="78" class="lbl" font-size="12">H</text>
+  <text x="376" y="98" class="lbl" font-size="12">B</text>
+  <text x="380" y="143" text-anchor="middle" class="txt">Hình 4</text>
+  <line x1="150" y1="167" x2="95" y2="265" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="95" y1="265" x2="205" y2="265" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="205" y1="265" x2="150" y2="167" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="150" y1="167" x2="150" y2="213" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="150" y1="167" x2="127" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="150" y1="167" x2="173" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="95" y1="265" x2="127" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="205" y1="265" x2="173" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="127" y1="243" x2="173" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="150" y1="213" x2="127" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="150" y1="213" x2="173" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="205" y1="265" x2="127" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <text x="146" y="161" class="lbl" font-size="12">A</text>
+  <text x="85" y="278" class="lbl" font-size="12">G</text>
+  <text x="211" y="278" class="lbl" font-size="12">C</text>
+  <text x="146" y="217" class="lbl" font-size="12">H</text>
+  <text x="117" y="247" class="lbl" font-size="12">B</text>
+  <text x="179" y="247" class="lbl" font-size="12">E</text>
+  <text x="150" y="290" text-anchor="middle" class="txt">Hình 5</text>
+  <line x1="310" y1="167" x2="255" y2="265" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="255" y1="265" x2="365" y2="265" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="365" y1="265" x2="310" y2="167" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="310" y1="167" x2="310" y2="213" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="310" y1="167" x2="287" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="310" y1="167" x2="333" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="255" y1="265" x2="287" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="365" y1="265" x2="333" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="287" y1="243" x2="333" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="310" y1="213" x2="287" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="310" y1="213" x2="333" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <line x1="255" y1="265" x2="333" y2="243" stroke="#be185d" stroke-width="1.35"/>
+  <text x="306" y="161" class="lbl" font-size="12">A</text>
+  <text x="245" y="278" class="lbl" font-size="12">C</text>
+  <text x="371" y="278" class="lbl" font-size="12">G</text>
+  <text x="306" y="217" class="lbl" font-size="12">H</text>
+  <text x="277" y="247" class="lbl" font-size="12">E</text>
+  <text x="339" y="247" class="lbl" font-size="12">B</text>
+  <text x="310" y="290" text-anchor="middle" class="txt">Hình 6</text>
+</svg>

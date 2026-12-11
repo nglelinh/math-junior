@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 140" width="280" height="140">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr18" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <!-- Ox and Oy axes at 30 deg -->
+  <line x1="25" y1="88" x2="255" y2="26" class="ln-red" marker-end="url(#arr18)"/>
+  <line x1="25" y1="52" x2="255" y2="114" class="ln-red" marker-end="url(#arr18)"/>
+  <!-- Angle arc -->
+  <path d="M 115,64 A 24,24 0 0 1 115,76" class="ln-thin"/>
+  <!-- Point A and v1 -->
+  <circle cx="205" cy="40" r="3" fill="#dc2626"/>
+  <line x1="205" y1="40" x2="165" y2="51" class="ln-blue" marker-end="url(#arr18)"/>
+  <!-- Point B and v2 -->
+  <circle cx="215" cy="103" r="3" fill="#dc2626"/>
+  <line x1="215" y1="103" x2="180" y2="94" class="ln-blue" marker-end="url(#arr18)"/>
+  <text x="86" y="88" class="txt-it">O</text>
+  <text x="122" y="75" class="txt-it">α</text>
+  <text x="200" y="30" class="txt-it">A</text>
+  <text x="245" y="20" class="txt-it">x</text>
+  <text x="172" y="64" class="txt-it">v<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="215" y="96" class="txt-it">B</text>
+  <text x="242" y="128" class="txt-it">y</text>
+  <text x="172" y="114" class="txt-it">v<tspan dy="3" font-size="10">2</tspan></text>
+
+</svg>

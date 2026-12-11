@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 245" width="380" height="245">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2b3c; }
+  .it { font-style: italic; }
+  .sm { font-size: 11px; }
+  .line { stroke: #1a4d7c; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #3a6d9c; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #5a7d9a; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83250; stroke-width: 1.5; fill: none; }
+  .red-thin { stroke: #b83250; stroke-width: 1.05; fill: none; }
+  .teal { stroke: #167a7a; stroke-width: 1.4; fill: none; }
+  .dot { fill: #1a4d7c; }
+  .dot-r { fill: #b83250; }
+</style>
+<rect width="380" height="245" fill="#ffffff"/>
+
+  <polygon points="135.0,64.8 30.0,215.0 350.0,215.0" class="red-thin"/>
+  <line x1="135.0" y1="64.8" x2="135.0" y2="215.0" class="red-thin"/>
+  <line x1="135.0" y1="64.8" x2="87.7" y2="215.0" class="red-thin"/>
+  <line x1="135.0" y1="64.8" x2="213.3" y2="215.0" class="red-thin"/>
+  <line x1="135.0" y1="64.8" x2="153.5" y2="169.4" class="red"/>
+  <line x1="99.0" y1="179.0" x2="186.5" y2="163.5" class="red"/>
+  <line x1="111.4" y1="139.9" x2="174.2" y2="139.9" class="red-thin"/>
+  <line x1="30.0" y1="215.0" x2="174.2" y2="139.9" class="red-thin"/>
+  <line x1="350.0" y1="215.0" x2="111.4" y2="139.9" class="red-thin"/>
+  <circle cx="117.0" cy="121.9" r="59.9" class="thin"/>
+  <circle cx="160.7" cy="114.1" r="55.7" class="thin"/>
+  <circle cx="142.8" cy="171.3" r="44.4" class="thin"/>
+  <text x="131.0" y="57.8" class="it">A</text>
+  <text x="18.0" y="229.0" class="it">B</text>
+  <text x="354.0" y="229.0" class="it">C</text>
+  <text x="129.0" y="230.0" class="it">H</text>
+  <text x="77.7" y="230.0" class="it">M</text>
+  <text x="210.3" y="230.0" class="it">N</text>
+  <text x="86.0" y="182.0" class="it">I</text>
+  <text x="191.5" y="167.5" class="it">J</text>
+  <text x="158.5" y="181.4" class="it sm">K</text>
+  <text x="124.0" y="190.0" class="it sm">V</text>
+  <text x="98.4" y="136.9" class="it sm">F</text>
+  <text x="179.2" y="137.9" class="it sm">E</text>
+
+</svg>

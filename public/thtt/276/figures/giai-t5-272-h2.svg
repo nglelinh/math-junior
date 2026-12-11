@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 205">
+<rect width="100%" height="100%" fill="#fff"/>
+<!-- S=(105,18), D=(35,178), C=(185,178). Incircle of trapezoid: center O=(105,132), r=46 -> top tangent y=86 -->
+<polygon points="105,18 35,178 185,178" fill="none" stroke="#b53b3b" stroke-width="1.5"/>
+<line x1="75.2" y1="86" x2="139" y2="86" stroke="#b53b3b" stroke-width="1.5"/>
+<circle cx="105" cy="132" r="46" fill="none" stroke="#b53b3b" stroke-width="1.4"/>
+<line x1="105" y1="18" x2="105" y2="178" stroke="#b53b3b" stroke-width="1.2"/>
+<line x1="55" y1="132" x2="162" y2="132" stroke="#b53b3b" stroke-width="1.5"/>
+<circle cx="105" cy="132" r="2.2" fill="#b53b3b"/>
+<text x="101" y="14" font-family="serif" font-size="12" fill="#222">S</text>
+<text x="61" y="88" font-family="serif" font-size="12" fill="#222">A</text>
+<text x="144" y="88" font-family="serif" font-size="12" fill="#222">B</text>
+<text x="188" y="184" font-family="serif" font-size="12" fill="#222">C</text>
+<text x="22" y="184" font-family="serif" font-size="12" fill="#222">D</text>
+<text x="42" y="136" font-family="serif" font-size="12" fill="#222">P</text>
+<text x="166" y="136" font-family="serif" font-size="12" fill="#222">Q</text>
+<text x="109" y="145" font-family="serif" font-size="12" fill="#222">O</text>
+<text x="108" y="82" font-family="serif" font-size="11" fill="#222">H</text>
+<text x="108" y="192" font-family="serif" font-size="11" fill="#222">K</text>
+</svg>

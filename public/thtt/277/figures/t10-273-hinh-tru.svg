@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+  <ellipse cx="135" cy="40" rx="75" ry="20" class="accent"/>
+  <path d="M 60 180 A 75 20 0 0 0 210 180" class="accent"/>
+  <path d="M 60 180 A 75 20 0 0 1 210 180" class="accent dash"/>
+  <line x1="60" y1="40" x2="60" y2="180" class="accent"/>
+  <line x1="210" y1="40" x2="210" y2="180" class="accent"/>
+  <ellipse cx="88" cy="110" rx="14" ry="70" class="accent dash"/>
+  <ellipse cx="182" cy="110" rx="14" ry="70" class="accent dash"/>
+  <line x1="88" y1="40" x2="182" y2="40" class="accent dash"/>
+  <line x1="88" y1="180" x2="182" y2="180" class="accent dash"/>
+  <line x1="88" y1="130" x2="182" y2="130" class="accent dash"/>
+  <line x1="88" y1="130" x2="182" y2="88" class="accent dash"/>
+  <line x1="182" y1="88" x2="210" y2="115" class="accent dash"/>
+  <circle cx="88" cy="130" r="3" fill="#0284c7"/>
+  <circle cx="182" cy="88" r="3" fill="#0284c7"/>
+  <text x="10" y="115" class="lbl" fill="#0284c7">d<tspan dy="3" font-size="10">n+1</tspan><tspan dy="-3"> = h</tspan><tspan dy="3" font-size="10">n</tspan></text>
+  <text x="128" y="106" class="lbl" fill="#0284c7">d<tspan dy="3" font-size="10">n</tspan></text>
+  <text x="128" y="148" class="lbl" fill="#0284c7">h<tspan dy="3" font-size="10">n+1</tspan></text>
+  <text x="184" y="96" class="lbl" fill="#0284c7">d<tspan dy="3" font-size="10">n+1</tspan></text>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300" height="210">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <line x1="35" y1="170" x2="275" y2="170" class="line"/>
+  <line x1="35" y1="170" x2="215" y2="25" class="line"/>
+  <!-- Parallelogram ODIE: O=(35,170), D=(145,170), E=(92,124), I=(202,124) -->
+  <line x1="145" y1="170" x2="202" y2="124" class="line"/>
+  <line x1="92" y1="124" x2="202" y2="124" class="line"/>
+  <!-- Line d through I=(202,124): N=(136,89), M=(245,170) -->
+  <line x1="100" y1="45" x2="262" y2="185" class="accent"/>
+  <text x="26" y="186" class="it">O</text>
+  <text x="141" y="186" class="it">D</text>
+  <text x="235" y="186" class="it">M</text>
+  <text x="268" y="164" class="it">x</text>
+  <text x="218" y="34" class="it">y</text>
+  <text x="76" y="124" class="it">E</text>
+  <text x="208" y="124" class="it">I</text>
+  <text x="142" y="80" class="it">N</text>
+  <text x="108" y="50" class="it">d</text>
+  <text x="150" y="204" text-anchor="middle" class="it">Hình 2</text>
+
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 140">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+  <line x1="20" y1="70" x2="355" y2="70" class="accent dash"/>
+  <text x="145" y="64" class="small" fill="#0284c7">Trục chính của kính</text>
+  <line x1="42" y1="44" x2="42" y2="96" class="accent" stroke-width="2.2"/>
+  <text x="37" y="38" class="lbl">A</text>
+  <text x="37" y="112" class="lbl">B</text>
+  <text x="33" y="128" class="small">Vật</text>
+  <line x1="88" y1="38" x2="88" y2="102" class="accent" stroke-width="2"/>
+  <polyline points="83,44 88,36 93,44" class="accent"/>
+  <polyline points="83,96 88,104 93,96" class="accent"/>
+  <text x="82" y="30" class="lbl">N</text>
+  <text x="82" y="118" class="lbl">M</text>
+  <line x1="280" y1="38" x2="280" y2="102" class="accent" stroke-width="2"/>
+  <polyline points="275,44 280,36 285,44" class="accent"/>
+  <polyline points="275,96 280,104 285,96" class="accent"/>
+  <text x="275" y="30" class="lbl">Q</text>
+  <text x="276" y="118" class="lbl">P</text>
+  <line x1="88" y1="38" x2="280" y2="38" class="accent" stroke-width="1.2"/>
+  <line x1="88" y1="102" x2="280" y2="102" class="accent" stroke-width="1.2"/>
+  <text x="182" y="118" class="lbl">l</text>
+  <line x1="316" y1="26" x2="316" y2="62" class="accent" stroke-width="2"/>
+  <line x1="316" y1="78" x2="316" y2="114" class="accent" stroke-width="2"/>
+  <text x="311" y="20" class="lbl">D</text>
+  <text x="301" y="63" class="lbl">m</text>
+  <text x="302" y="85" class="lbl">n</text>
+  <text x="326" y="74" class="small" fill="#0284c7">Mắt</text>
+</svg>

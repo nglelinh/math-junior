@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 560" width="330" height="560">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #2f855a; stroke-width: 1.6; fill: none; }
+    .fill-soft { fill: #ebf8ff; stroke: #2b6cb0; stroke-width: 1.4; }
+    .fill-accent { fill: #fff5f5; stroke: #c53030; stroke-width: 1.4; }
+    .fill-green { fill: #f0fff4; stroke: #2f855a; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a202c; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+    .sub { font-size: 10px; }
+    .pt { fill: #1a365d; }
+  </style>
+
+<line x1="82.0" y1="16.0" x2="114.9" y2="117.3" class="accent"/>
+  <line x1="114.9" y1="117.3" x2="28.7" y2="54.7" class="accent"/>
+  <line x1="28.7" y1="54.7" x2="135.3" y2="54.7" class="accent"/>
+  <line x1="135.3" y1="54.7" x2="49.1" y2="117.3" class="accent"/>
+  <line x1="49.1" y1="117.3" x2="82.0" y2="16.0" class="accent"/>
+  <circle cx="82.0" cy="16.0" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="82.0" y="20.0" text-anchor="middle" class="txt">7</text>
+  <circle cx="135.3" cy="54.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="135.3" y="58.7" text-anchor="middle" class="txt">8</text>
+  <circle cx="114.9" cy="117.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="114.9" y="121.3" text-anchor="middle" class="txt">3</text>
+  <circle cx="49.1" cy="117.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="49.1" y="121.3" text-anchor="middle" class="txt">2</text>
+  <circle cx="28.7" cy="54.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="28.7" y="58.7" text-anchor="middle" class="txt">5</text>
+  <circle cx="94.6" cy="54.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="94.6" y="58.7" text-anchor="middle" class="txt">4</text>
+  <circle cx="102.3" cy="78.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="102.3" y="82.6" text-anchor="middle" class="txt">6</text>
+  <circle cx="82.0" cy="93.4" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="82.0" y="97.4" text-anchor="middle" class="txt">0</text>
+  <circle cx="61.7" cy="78.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="61.7" y="82.6" text-anchor="middle" class="txt">9</text>
+  <circle cx="69.4" cy="54.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="69.4" y="58.7" text-anchor="middle" class="txt">1</text>
+  <line x1="247.0" y1="16.0" x2="279.9" y2="117.3" class="accent"/>
+  <line x1="279.9" y1="117.3" x2="193.7" y2="54.7" class="accent"/>
+  <line x1="193.7" y1="54.7" x2="300.3" y2="54.7" class="accent"/>
+  <line x1="300.3" y1="54.7" x2="214.1" y2="117.3" class="accent"/>
+  <line x1="214.1" y1="117.3" x2="247.0" y2="16.0" class="accent"/>
+  <circle cx="247.0" cy="16.0" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="247.0" y="20.0" text-anchor="middle" class="txt">0</text>
+  <circle cx="300.3" cy="54.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="300.3" y="58.7" text-anchor="middle" class="txt">1</text>
+  <circle cx="279.9" cy="117.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="279.9" y="121.3" text-anchor="middle" class="txt">3</text>
+  <circle cx="214.1" cy="117.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="214.1" y="121.3" text-anchor="middle" class="txt">2</text>
+  <circle cx="193.7" cy="54.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="193.7" y="58.7" text-anchor="middle" class="txt">4</text>
+  <circle cx="259.6" cy="54.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="259.6" y="58.7" text-anchor="middle" class="txt">5</text>
+  <circle cx="267.3" cy="78.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="267.3" y="82.6" text-anchor="middle" class="txt">9</text>
+  <circle cx="247.0" cy="93.4" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="247.0" y="97.4" text-anchor="middle" class="txt">7</text>
+  <circle cx="226.7" cy="78.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="226.7" y="82.6" text-anchor="middle" class="txt">6</text>
+  <circle cx="234.4" cy="54.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="234.4" y="58.7" text-anchor="middle" class="txt">8</text>
+  <line x1="82.0" y1="154.0" x2="114.9" y2="255.3" class="accent"/>
+  <line x1="114.9" y1="255.3" x2="28.7" y2="192.7" class="accent"/>
+  <line x1="28.7" y1="192.7" x2="135.3" y2="192.7" class="accent"/>
+  <line x1="135.3" y1="192.7" x2="49.1" y2="255.3" class="accent"/>
+  <line x1="49.1" y1="255.3" x2="82.0" y2="154.0" class="accent"/>
+  <circle cx="82.0" cy="154.0" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="82.0" y="158.0" text-anchor="middle" class="txt">9</text>
+  <circle cx="135.3" cy="192.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="135.3" y="196.7" text-anchor="middle" class="txt">8</text>
+  <circle cx="114.9" cy="255.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="114.9" y="259.3" text-anchor="middle" class="txt">3</text>
+  <circle cx="49.1" cy="255.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="49.1" y="259.3" text-anchor="middle" class="txt">1</text>
+  <circle cx="28.7" cy="192.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="28.7" y="196.7" text-anchor="middle" class="txt">6</text>
+  <circle cx="94.6" cy="192.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="94.6" y="196.7" text-anchor="middle" class="txt">0</text>
+  <circle cx="102.3" cy="216.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="102.3" y="220.6" text-anchor="middle" class="txt">5</text>
+  <circle cx="82.0" cy="231.4" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="82.0" y="235.4" text-anchor="middle" class="txt">4</text>
+  <circle cx="61.7" cy="216.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="61.7" y="220.6" text-anchor="middle" class="txt">7</text>
+  <circle cx="69.4" cy="192.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="69.4" y="196.7" text-anchor="middle" class="txt">2</text>
+  <line x1="247.0" y1="154.0" x2="279.9" y2="255.3" class="accent"/>
+  <line x1="279.9" y1="255.3" x2="193.7" y2="192.7" class="accent"/>
+  <line x1="193.7" y1="192.7" x2="300.3" y2="192.7" class="accent"/>
+  <line x1="300.3" y1="192.7" x2="214.1" y2="255.3" class="accent"/>
+  <line x1="214.1" y1="255.3" x2="247.0" y2="154.0" class="accent"/>
+  <circle cx="247.0" cy="154.0" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="247.0" y="158.0" text-anchor="middle" class="txt">9</text>
+  <circle cx="300.3" cy="192.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="300.3" y="196.7" text-anchor="middle" class="txt">4</text>
+  <circle cx="279.9" cy="255.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="279.9" y="259.3" text-anchor="middle" class="txt">0</text>
+  <circle cx="214.1" cy="255.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="214.1" y="259.3" text-anchor="middle" class="txt">7</text>
+  <circle cx="193.7" cy="192.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="193.7" y="196.7" text-anchor="middle" class="txt">8</text>
+  <circle cx="259.6" cy="192.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="259.6" y="196.7" text-anchor="middle" class="txt">5</text>
+  <circle cx="267.3" cy="216.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="267.3" y="220.6" text-anchor="middle" class="txt">3</text>
+  <circle cx="247.0" cy="231.4" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="247.0" y="235.4" text-anchor="middle" class="txt">6</text>
+  <circle cx="226.7" cy="216.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="226.7" y="220.6" text-anchor="middle" class="txt">2</text>
+  <circle cx="234.4" cy="192.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="234.4" y="196.7" text-anchor="middle" class="txt">1</text>
+  <line x1="82.0" y1="292.0" x2="114.9" y2="393.3" class="accent"/>
+  <line x1="114.9" y1="393.3" x2="28.7" y2="330.7" class="accent"/>
+  <line x1="28.7" y1="330.7" x2="135.3" y2="330.7" class="accent"/>
+  <line x1="135.3" y1="330.7" x2="49.1" y2="393.3" class="accent"/>
+  <line x1="49.1" y1="393.3" x2="82.0" y2="292.0" class="accent"/>
+  <circle cx="82.0" cy="292.0" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="82.0" y="296.0" text-anchor="middle" class="txt">0</text>
+  <circle cx="135.3" cy="330.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="135.3" y="334.7" text-anchor="middle" class="txt">1</text>
+  <circle cx="114.9" cy="393.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="114.9" y="397.3" text-anchor="middle" class="txt">3</text>
+  <circle cx="49.1" cy="393.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="49.1" y="397.3" text-anchor="middle" class="txt">8</text>
+  <circle cx="28.7" cy="330.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="28.7" y="334.7" text-anchor="middle" class="txt">7</text>
+  <circle cx="94.6" cy="330.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="94.6" y="334.7" text-anchor="middle" class="txt">9</text>
+  <circle cx="102.3" cy="354.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="102.3" y="358.6" text-anchor="middle" class="txt">5</text>
+  <circle cx="82.0" cy="369.4" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="82.0" y="373.4" text-anchor="middle" class="txt">4</text>
+  <circle cx="61.7" cy="354.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="61.7" y="358.6" text-anchor="middle" class="txt">6</text>
+  <circle cx="69.4" cy="330.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="69.4" y="334.7" text-anchor="middle" class="txt">2</text>
+  <line x1="247.0" y1="292.0" x2="279.9" y2="393.3" class="accent"/>
+  <line x1="279.9" y1="393.3" x2="193.7" y2="330.7" class="accent"/>
+  <line x1="193.7" y1="330.7" x2="300.3" y2="330.7" class="accent"/>
+  <line x1="300.3" y1="330.7" x2="214.1" y2="393.3" class="accent"/>
+  <line x1="214.1" y1="393.3" x2="247.0" y2="292.0" class="accent"/>
+  <circle cx="247.0" cy="292.0" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="247.0" y="296.0" text-anchor="middle" class="txt">9</text>
+  <circle cx="300.3" cy="330.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="300.3" y="334.7" text-anchor="middle" class="txt">6</text>
+  <circle cx="279.9" cy="393.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="279.9" y="397.3" text-anchor="middle" class="txt">5</text>
+  <circle cx="214.1" cy="393.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="214.1" y="397.3" text-anchor="middle" class="txt">2</text>
+  <circle cx="193.7" cy="330.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="193.7" y="334.7" text-anchor="middle" class="txt">4</text>
+  <circle cx="259.6" cy="330.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="259.6" y="334.7" text-anchor="middle" class="txt">3</text>
+  <circle cx="267.3" cy="354.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="267.3" y="358.6" text-anchor="middle" class="txt">0</text>
+  <circle cx="247.0" cy="369.4" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="247.0" y="373.4" text-anchor="middle" class="txt">8</text>
+  <circle cx="226.7" cy="354.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="226.7" y="358.6" text-anchor="middle" class="txt">1</text>
+  <circle cx="234.4" cy="330.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="234.4" y="334.7" text-anchor="middle" class="txt">7</text>
+  <line x1="82.0" y1="430.0" x2="114.9" y2="531.3" class="accent"/>
+  <line x1="114.9" y1="531.3" x2="28.7" y2="468.7" class="accent"/>
+  <line x1="28.7" y1="468.7" x2="135.3" y2="468.7" class="accent"/>
+  <line x1="135.3" y1="468.7" x2="49.1" y2="531.3" class="accent"/>
+  <line x1="49.1" y1="531.3" x2="82.0" y2="430.0" class="accent"/>
+  <circle cx="82.0" cy="430.0" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="82.0" y="434.0" text-anchor="middle" class="txt">8</text>
+  <circle cx="135.3" cy="468.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="135.3" y="472.7" text-anchor="middle" class="txt">6</text>
+  <circle cx="114.9" cy="531.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="114.9" y="535.3" text-anchor="middle" class="txt">9</text>
+  <circle cx="49.1" cy="531.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="49.1" y="535.3" text-anchor="middle" class="txt">7</text>
+  <circle cx="28.7" cy="468.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="28.7" y="472.7" text-anchor="middle" class="txt">5</text>
+  <circle cx="94.6" cy="468.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="94.6" y="472.7" text-anchor="middle" class="txt">3</text>
+  <circle cx="102.3" cy="492.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="102.3" y="496.6" text-anchor="middle" class="txt">0</text>
+  <circle cx="82.0" cy="507.4" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="82.0" y="511.4" text-anchor="middle" class="txt">4</text>
+  <circle cx="61.7" cy="492.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="61.7" y="496.6" text-anchor="middle" class="txt">1</text>
+  <circle cx="69.4" cy="468.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="69.4" y="472.7" text-anchor="middle" class="txt">2</text>
+  <line x1="247.0" y1="430.0" x2="279.9" y2="531.3" class="accent"/>
+  <line x1="279.9" y1="531.3" x2="193.7" y2="468.7" class="accent"/>
+  <line x1="193.7" y1="468.7" x2="300.3" y2="468.7" class="accent"/>
+  <line x1="300.3" y1="468.7" x2="214.1" y2="531.3" class="accent"/>
+  <line x1="214.1" y1="531.3" x2="247.0" y2="430.0" class="accent"/>
+  <circle cx="247.0" cy="430.0" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="247.0" y="434.0" text-anchor="middle" class="txt">5</text>
+  <circle cx="300.3" cy="468.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="300.3" y="472.7" text-anchor="middle" class="txt">7</text>
+  <circle cx="279.9" cy="531.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="279.9" y="535.3" text-anchor="middle" class="txt">3</text>
+  <circle cx="214.1" cy="531.3" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="214.1" y="535.3" text-anchor="middle" class="txt">1</text>
+  <circle cx="193.7" cy="468.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="193.7" y="472.7" text-anchor="middle" class="txt">0</text>
+  <circle cx="259.6" cy="468.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="259.6" y="472.7" text-anchor="middle" class="txt">6</text>
+  <circle cx="267.3" cy="492.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="267.3" y="496.6" text-anchor="middle" class="txt">2</text>
+  <circle cx="247.0" cy="507.4" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="247.0" y="511.4" text-anchor="middle" class="txt">8</text>
+  <circle cx="226.7" cy="492.6" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="226.7" y="496.6" text-anchor="middle" class="txt">9</text>
+  <circle cx="234.4" cy="468.7" r="9" fill="#ffffff" stroke="#c53030" stroke-width="1.2"/>
+  <text x="234.4" y="472.7" text-anchor="middle" class="txt">4</text>
+</svg>

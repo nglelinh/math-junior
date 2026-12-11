@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 195" width="300" height="195">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <!-- A=(165,30), B=(125,155), C=(270,155), P=(50,155) -->
+  <polygon points="165,30 125,155 270,155" class="line"/>
+  <line x1="50" y1="155" x2="125" y2="155" class="line"/>
+  <!-- Incenter I approx (176, 114) -->
+  <line x1="165" y1="30" x2="176" y2="114" class="thin"/>
+  <line x1="125" y1="155" x2="176" y2="114" class="thin"/>
+  <line x1="270" y1="155" x2="176" y2="114" class="thin"/>
+  <!-- Line d through P=(50,155) and I=(176,114) -> cuts AB at M=(135,127), AC at N=(230,96) -->
+  <line x1="50" y1="155" x2="245" y2="91" class="accent"/>
+  <!-- Rhombuses AGIK, BEIF, CRIS -->
+  <line x1="153" y1="68" x2="176" y2="114" class="thin"/>
+  <line x1="196" y1="67" x2="176" y2="114" class="thin"/>
+  <line x1="138" y1="114" x2="176" y2="114" class="thin"/>
+  <line x1="166" y1="155" x2="176" y2="114" class="thin"/>
+  <line x1="176" y1="114" x2="232" y2="114" class="thin"/>
+  <line x1="176" y1="114" x2="215" y2="155" class="thin"/>
+  <text x="163" y="24" class="it">A</text>
+  <text x="120" y="172" class="it">B</text>
+  <text x="272" y="172" class="it">C</text>
+  <text x="44" y="172" class="it">P</text>
+  <text x="164" y="172" class="it">E</text>
+  <text x="214" y="172" class="it">S</text>
+  <text x="179" y="108" class="it">I</text>
+  <text x="140" y="70" class="it">G</text>
+  <text x="199" y="65" class="it">K</text>
+  <text x="125" y="114" class="it">F</text>
+  <text x="118" y="132" class="it">M</text>
+  <text x="224" y="88" class="it">N</text>
+  <text x="236" y="118" class="it">R</text>
+  <text x="150" y="190" text-anchor="middle" class="it">Hình 4</text>
+
+</svg>

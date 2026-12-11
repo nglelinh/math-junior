@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 155" width="280" height="155">
+  <defs>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#922b21"/>
+    </marker>
+  </defs>
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.5; fill: none; }
+    .res { stroke: #922b21; stroke-width: 1.5; fill: #fff; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #922b21; }
+  </style>
+  <!-- Main leads -->
+  <line x1="16" y1="78" x2="48" y2="78" class="s" marker-end="url(#arrR)"/>
+  <line x1="232" y1="78" x2="264" y2="78" class="s"/>
+  <circle cx="48" cy="78" r="2.5" fill="#922b21"/>
+  <circle cx="232" cy="78" r="2.5" fill="#922b21"/>
+  <circle cx="140" cy="30" r="2.5" fill="#922b21"/>
+  <circle cx="140" cy="126" r="2.5" fill="#922b21"/>
+  <!-- Outer rectangle -->
+  <polyline points="48,78 48,30 232,30 232,126 48,126 48,78" class="s"/>
+  <!-- Middle branch CD -->
+  <line x1="140" y1="30" x2="140" y2="126" class="s"/>
+  <!-- Resistors -->
+  <rect x="74" y="23" width="38" height="14" class="res"/>
+  <rect x="168" y="23" width="38" height="14" class="res"/>
+  <rect x="74" y="119" width="38" height="14" class="res"/>
+  <rect x="168" y="119" width="38" height="14" class="res"/>
+  <rect x="133" y="59" width="14" height="38" class="res"/>
+  <!-- Current arrows -->
+  <line x1="116" y1="30" x2="128" y2="30" class="s" marker-end="url(#arrR)"/>
+  <line x1="150" y1="30" x2="162" y2="30" class="s" marker-end="url(#arrR)"/>
+  <line x1="116" y1="126" x2="128" y2="126" class="s" marker-end="url(#arrR)"/>
+  <line x1="150" y1="126" x2="162" y2="126" class="s" marker-end="url(#arrR)"/>
+  <line x1="140" y1="40" x2="140" y2="53" class="s" marker-end="url(#arrR)"/>
+  <!-- Labels -->
+  <text x="24" y="95" class="txt">I</text>
+  <text x="53" y="83" class="txt">A</text>
+  <text x="216" y="83" class="txt">B</text>
+  <text x="135" y="20" class="txt">C</text>
+  <text x="135" y="144" class="txt">D</text>
+  <text x="86" y="17" class="txt">R<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="180" y="17" class="txt">R<tspan dy="3" font-size="9">3</tspan></text>
+  <text x="86" y="149" class="txt">R<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="180" y="149" class="txt">R<tspan dy="3" font-size="9">4</tspan></text>
+  <text x="114" y="82" class="txt">R<tspan dy="3" font-size="9">5</tspan></text>
+  <text x="116" y="22" class="txt">I<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="150" y="22" class="txt">I<tspan dy="3" font-size="9">3</tspan></text>
+  <text x="116" y="142" class="txt">I<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="150" y="142" class="txt">I<tspan dy="3" font-size="9">4</tspan></text>
+  <text x="148" y="53" class="txt">I<tspan dy="3" font-size="9">5</tspan></text>
+</svg>

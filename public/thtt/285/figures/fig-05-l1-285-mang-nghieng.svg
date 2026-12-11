@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210" width="380" height="210">
+<rect width="380" height="210" fill="#ffffff"/>
+<style>text{font-family:serif;font-style:italic;font-size:15px;fill:#9f1239;} .sub{font-size:11px;}</style>
+<line x1="25" y1="185" x2="345" y2="185" stroke="#be123c" stroke-width="1.8"/>
+<line x1="30" y1="185" x2="24" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="42" y1="185" x2="36" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="54" y1="185" x2="48" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="66" y1="185" x2="60" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="78" y1="185" x2="72" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="90" y1="185" x2="84" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="102" y1="185" x2="96" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="114" y1="185" x2="108" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="126" y1="185" x2="120" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="138" y1="185" x2="132" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="150" y1="185" x2="144" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="162" y1="185" x2="156" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="174" y1="185" x2="168" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="186" y1="185" x2="180" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="198" y1="185" x2="192" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="210" y1="185" x2="204" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="222" y1="185" x2="216" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="234" y1="185" x2="228" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="246" y1="185" x2="240" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="258" y1="185" x2="252" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="270" y1="185" x2="264" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="282" y1="185" x2="276" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="294" y1="185" x2="288" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="306" y1="185" x2="300" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="318" y1="185" x2="312" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="330" y1="185" x2="324" y2="193" stroke="#be123c" stroke-width="1"/>
+<line x1="342" y1="185" x2="336" y2="193" stroke="#be123c" stroke-width="1"/>
+<circle cx="95" cy="143" r="42" fill="none" stroke="#be123c" stroke-width="1.8"/>
+<circle cx="95" cy="143" r="2.2" fill="#be123c"/>
+<line x1="95" y1="143" x2="117" y2="179" stroke="#be123c" stroke-width="1.2"/>
+<text x="82" y="138">O</text>
+<text x="108" y="166">R</text>
+<line x1="117" y1="179" x2="295" y2="32" stroke="#be123c" stroke-width="1.8"/>
+<line x1="295" y1="32" x2="295" y2="185" stroke="#be123c" stroke-width="1.6"/>
+<circle cx="300" cy="30" r="8" fill="#ffffff" stroke="#be123c" stroke-width="1.6"/>
+<circle cx="300" cy="30" r="2" fill="#be123c"/>
+<path d="M 275,49 A 26,26 0 0,0 295,58" fill="none" stroke="#be123c" stroke-width="1.2"/>
+<text x="276" y="70">α</text>
+<circle cx="206" cy="98" r="7" fill="#fecdd3" stroke="#be123c" stroke-width="1.6"/>
+<text x="180" y="92">m<tspan dy="4" class="sub">1</tspan></text>
+<line x1="211" y1="93" x2="296" y2="23" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="308" y1="30" x2="308" y2="88" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="308" cy="95" r="7" fill="#fecdd3" stroke="#be123c" stroke-width="1.6"/>
+<text x="320" y="98">m<tspan dy="4" class="sub">2</tspan></text>
+</svg>

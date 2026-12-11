@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 235 215">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="35" y="25" width="164.2" height="164.2" fill="none" stroke="#1d6fa5" stroke-width="1.6"/>
+<rect x="69" y="59" width="96.2" height="96.2" fill="none" stroke="#1d6fa5" stroke-width="1.2"/>
+<circle cx="69" cy="59" r="34" fill="none" stroke="#1d6fa5" stroke-width="1.4"/>
+<circle cx="165.2" cy="59" r="34" fill="none" stroke="#1d6fa5" stroke-width="1.4"/>
+<circle cx="69" cy="155.2" r="34" fill="none" stroke="#1d6fa5" stroke-width="1.4"/>
+<circle cx="165.2" cy="155.2" r="34" fill="none" stroke="#1d6fa5" stroke-width="1.4"/>
+<circle cx="117.1" cy="107.1" r="34" fill="none" stroke="#1d6fa5" stroke-width="1.4"/>
+<circle cx="69" cy="59" r="2" fill="#1d6fa5"/>
+<circle cx="165.2" cy="59" r="2" fill="#1d6fa5"/>
+<circle cx="69" cy="155.2" r="2" fill="#1d6fa5"/>
+<circle cx="165.2" cy="155.2" r="2" fill="#1d6fa5"/>
+<circle cx="117.1" cy="107.1" r="2" fill="#1d6fa5"/>
+<text x="20" y="26" font-family="serif" font-style="italic" font-size="13" fill="#222">B</text>
+<text x="204" y="26" font-family="serif" font-style="italic" font-size="13" fill="#222">C</text>
+<text x="204" y="196" font-family="serif" font-style="italic" font-size="13" fill="#222">D</text>
+<text x="20" y="196" font-family="serif" font-style="italic" font-size="13" fill="#222">A</text>
+<text x="50" y="56" font-family="serif" font-size="11" fill="#222">O<tspan dy="3" font-size="8">2</tspan></text>
+<text x="170" y="56" font-family="serif" font-size="11" fill="#222">O<tspan dy="3" font-size="8">3</tspan></text>
+<text x="50" y="162" font-family="serif" font-size="11" fill="#222">O<tspan dy="3" font-size="8">1</tspan></text>
+<text x="170" y="162" font-family="serif" font-size="11" fill="#222">O<tspan dy="3" font-size="8">4</tspan></text>
+<text x="122" y="111" font-family="serif" font-size="11" fill="#222">O<tspan dy="3" font-size="8">5</tspan></text>
+</svg>

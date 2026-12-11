@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 155" font-family="serif">
+  <g transform="translate(30,15)">
+    <rect x="0" y="0" width="40" height="34" fill="#d4e6f1" stroke="#1a5276" stroke-width="1.2"/>
+    <rect x="40" y="0" width="40" height="34" fill="#ffffff" stroke="#1a5276" stroke-width="1.2"/>
+    <rect x="80" y="0" width="40" height="34" fill="#d4e6f1" stroke="#1a5276" stroke-width="1.2"/>
+    <rect x="0" y="34" width="40" height="34" fill="#ffffff" stroke="#1a5276" stroke-width="1.2"/>
+    <rect x="40" y="34" width="40" height="34" fill="#d4e6f1" stroke="#1a5276" stroke-width="1.2"/>
+    <rect x="80" y="34" width="40" height="34" fill="#ffffff" stroke="#1a5276" stroke-width="1.2"/>
+    <rect x="0" y="68" width="40" height="34" fill="#d4e6f1" stroke="#1a5276" stroke-width="1.2"/>
+    <rect x="40" y="68" width="40" height="34" fill="#ffffff" stroke="#1a5276" stroke-width="1.2"/>
+    <rect x="80" y="68" width="40" height="34" fill="#d4e6f1" stroke="#1a5276" stroke-width="1.2"/>
+    <line x1="20" y1="17" x2="100" y2="51" stroke="#c0392b" stroke-width="1.8"/>
+    <circle cx="20" cy="17" r="3" fill="#c0392b"/>
+    <circle cx="100" cy="51" r="3" fill="#c0392b"/>
+  </g>
+  <text x="90" y="140" text-anchor="middle" font-style="italic" font-size="13">Hình 4</text>
+</svg>

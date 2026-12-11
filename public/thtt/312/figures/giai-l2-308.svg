@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 215" width="340" height="215">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #4a6b8a; stroke-width: 1.25; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.0; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111827; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .city { font-family: Arial, sans-serif; font-size: 10px; fill: #111827; text-anchor: middle; }
+  </style>
+
+  <rect width="340" height="215" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <line x1="45" y1="88" x2="92" y2="42" class="line"/>
+  <line x1="45" y1="88" x2="92" y2="134" class="line"/>
+  <line x1="255" y1="42" x2="295" y2="88" class="line"/>
+  <line x1="255" y1="134" x2="295" y2="88" class="line"/>
+  <rect x="92" y="34" width="48" height="16" class="line"/>
+  <line x1="140" y1="42" x2="205" y2="42" class="line"/>
+  <rect x="205" y="34" width="50" height="16" class="line"/>
+  <rect x="92" y="126" width="48" height="16" class="line"/>
+  <line x1="140" y1="134" x2="205" y2="134" class="line"/>
+  <rect x="205" y="126" width="50" height="16" class="line"/>
+  <line x1="172" y1="42" x2="172" y2="66" class="line"/>
+  <rect x="164" y="66" width="16" height="44" class="line"/>
+  <line x1="172" y1="110" x2="172" y2="134" class="line"/>
+  <line x1="186" y1="104" x2="186" y2="72" class="accent" marker-end="url(#arrC)"/>
+  <polyline points="45,88 30,88 30,185 162,185" class="line"/>
+  <polyline points="295,88 310,88 310,185 174,185" class="line"/>
+  <line x1="162" y1="170" x2="162" y2="200" class="line"/>
+  <line x1="174" y1="177" x2="174" y2="193" class="accent"/>
+  <text x="32" y="78" class="lbl">A</text>
+  <text x="298" y="78" class="lbl">B</text>
+  <text x="167" y="32" class="lbl">M</text>
+  <text x="167" y="152" class="lbl">N</text>
+  <text x="108" y="28" class="lbl">4r</text>
+  <text x="225" y="28" class="lbl">r</text>
+  <text x="112" y="120" class="lbl">r</text>
+  <text x="218" y="120" class="lbl">14r</text>
+  <text x="190" y="94" class="lbl">Iₓ</text>
+  <text x="150" y="94" class="lbl">x</text>
+  <text x="72" y="56" class="lbl">I₁</text>
+  <text x="262" y="56" class="lbl">I₂</text>
+  <text x="72" y="148" class="lbl">I₃</text>
+  <text x="262" y="148" class="lbl">I₄</text>
+  <text x="180" y="176" class="lbl">E, r = 0</text>
+
+</svg>

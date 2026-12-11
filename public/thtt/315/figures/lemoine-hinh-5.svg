@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240">
+  <style>
+    .s { stroke: #1a5276; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .a { stroke: #2980b9; stroke-width: 1.1; fill: none; }
+    .d { stroke: #2980b9; stroke-width: 1.1; fill: none; stroke-dasharray: 4,3; }
+    .r { stroke: #c0392b; stroke-width: 1.4; fill: none; }
+    .p { stroke: #8e44ad; stroke-width: 1.4; fill: none; }
+    .fill-soft { fill: #d6eaf8; fill-opacity: 0.45; stroke: #2980b9; stroke-width: 1.1; }
+    .fill-pink { fill: #f5b7b1; fill-opacity: 0.45; stroke: #c0392b; stroke-width: 1.2; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1a5276; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; fill: #1a5276; }
+    .sm { font-family: Georgia, serif; font-size: 10.5px; font-style: italic; fill: #1a5276; }
+    .dot { fill: #1a5276; }
+  </style>
+
+  <line x1="150" y1="145" x2="150" y2="18" class="a"/>
+  <line x1="150" y1="145" x2="36" y2="218" class="a"/>
+  <line x1="150" y1="145" x2="264" y2="218" class="a"/>
+  <polygon points="65,200 235,200 150,45" class="r"/>
+  <polygon points="192.5,122.5 107.5,122.5 150.0,200.0" class="fill-pink"/>
+  <circle cx="162" cy="148" r="2.8" fill="#c0392b"/>
+  <text x="156" y="22" class="sm">z</text>
+  <text x="26" y="222" class="sm">x</text>
+  <text x="268" y="222" class="sm">y</text>
+  <text x="135" y="149" class="txt">O</text>
+  <text x="156" y="47" class="txt">C</text>
+  <text x="136" y="47" class="sm">k</text>
+  <text x="51" y="196" class="txt">A</text>
+  <text x="69" y="216" class="sm">k</text>
+  <text x="241" y="196" class="txt">B</text>
+  <text x="225" y="216" class="sm">k</text>
+  <text x="91.5" y="124.5" class="txt">E</text>
+  <text x="199.5" y="124.5" class="txt">D</text>
+  <text x="146.0" y="216.0" class="txt">F</text>
+  <text x="167" y="152" class="txt">M</text>
+
+</svg>

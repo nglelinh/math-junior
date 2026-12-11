@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 155" font-family="DejaVu Serif, Georgia, serif">
+  <!-- Floor -->
+  <line x1="20" y1="125" x2="265" y2="125" stroke="#b83b5e" stroke-width="1.8"/>
+  <!-- Wedge ABC right at B: A=(40,125), C=(230,125), B=(165,40) -->
+  <polygon points="40,125 165,40 230,125" fill="none" stroke="#b83b5e" stroke-width="1.8"/>
+  <!-- Height h -->
+  <line x1="165" y1="40" x2="165" y2="125" stroke="#b83b5e" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="171" y="92" font-size="13" font-style="italic" fill="#b83b5e">h</text>
+  <!-- Angle theta -->
+  <path d="M 75,125 A 35,35 0 0,0 69,105" fill="none" stroke="#b83b5e" stroke-width="1.2"/>
+  <text x="80" y="118" font-size="13" font-style="italic" fill="#b83b5e">θ</text>
+  <!-- Block m at A with v0 -->
+  <rect x="48" y="106" width="14" height="10" transform="rotate(-34 55 111)" fill="#b83b5e"/>
+  <line x1="56" y1="108" x2="82" y2="90" stroke="#1a7ea0" stroke-width="1.8"/>
+  <polygon points="86,87 77,89 81,95" fill="#1a7ea0"/>
+  <text x="48" y="92" font-size="13" font-style="italic" fill="#1a5c73">v<tspan dy="3" font-size="9">0</tspan></text>
+  <text x="34" y="116" font-size="13" font-style="italic" fill="#b83b5e">m</text>
+  <!-- Block m at B with u -->
+  <rect x="150" y="34" width="14" height="10" transform="rotate(-34 157 39)" fill="#b83b5e"/>
+  <line x1="165" y1="36" x2="195" y2="36" stroke="#1a7ea0" stroke-width="1.6"/>
+  <polygon points="200,36 192,32 192,40" fill="#1a7ea0"/>
+  <text x="190" y="29" font-size="13" font-style="italic" fill="#1a5c73">u</text>
+  <!-- Wedge velocity u -->
+  <line x1="200" y1="78" x2="230" y2="78" stroke="#1a7ea0" stroke-width="1.5"/>
+  <polygon points="235,78 227,74 227,82" fill="#1a7ea0"/>
+  <text x="215" y="72" font-size="13" font-style="italic" fill="#1a5c73">u</text>
+  <!-- Labels -->
+  <text x="34" y="142" font-size="14" font-style="italic" fill="#b83b5e">A</text>
+  <text x="163" y="28" font-size="14" font-style="italic" fill="#b83b5e">B</text>
+  <text x="230" y="142" font-size="14" font-style="italic" fill="#b83b5e">C</text>
+  <text x="136" y="34" font-size="13" font-style="italic" fill="#b83b5e">m</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" font-family="serif" font-size="14">
+  <!-- Main wire -->
+  <line x1="30" y1="45" x2="75" y2="45" stroke="#b03a2e" stroke-width="1.8"/>
+  <!-- Inductor coil (6 loops) from x=75 to x=165 -->
+  <path d="M 75,45 C 75,28 90,28 90,45 C 90,28 105,28 105,45 C 105,28 120,28 120,45 C 120,28 135,28 135,45 C 135,28 150,28 150,45 C 150,28 165,28 165,45" fill="none" stroke="#b03a2e" stroke-width="1.8"/>
+  <line x1="165" y1="45" x2="235" y2="45" stroke="#b03a2e" stroke-width="1.8"/>
+  <!-- Capacitor C at x=235..245 -->
+  <line x1="235" y1="30" x2="235" y2="60" stroke="#b03a2e" stroke-width="2.2"/>
+  <line x1="245" y1="30" x2="245" y2="60" stroke="#b03a2e" stroke-width="2.2"/>
+  <line x1="245" y1="45" x2="290" y2="45" stroke="#b03a2e" stroke-width="1.8"/>
+  <!-- Resistor R at x=290..350 -->
+  <rect x="290" y="36" width="60" height="18" fill="#ffffff" stroke="#b03a2e" stroke-width="1.8"/>
+  <line x1="350" y1="45" x2="390" y2="45" stroke="#b03a2e" stroke-width="1.8"/>
+  <!-- Nodes M, D, E, N -->
+  <circle cx="48" cy="45" r="2.8" fill="#b03a2e"/>
+  <circle cx="195" cy="45" r="2.8" fill="#b03a2e"/>
+  <circle cx="268" cy="45" r="2.8" fill="#b03a2e"/>
+  <circle cx="375" cy="45" r="2.8" fill="#b03a2e"/>
+  <!-- Voltmeter V1 between M(48) and D(195) -->
+  <polyline points="48,45 48,105 107,105" fill="none" stroke="#b03a2e" stroke-width="1.4"/>
+  <polyline points="135,105 195,105 195,45" fill="none" stroke="#b03a2e" stroke-width="1.4"/>
+  <circle cx="121" cy="105" r="14" fill="#ffffff" stroke="#b03a2e" stroke-width="1.5"/>
+  <text x="121" y="110" text-anchor="middle" font-size="13">V<tspan dy="3" font-size="9">1</tspan></text>
+  <!-- Voltmeter V2 between D(195) and N(375) -->
+  <polyline points="195,105 271,105" fill="none" stroke="#b03a2e" stroke-width="1.4"/>
+  <polyline points="299,105 375,105 375,45" fill="none" stroke="#b03a2e" stroke-width="1.4"/>
+  <circle cx="285" cy="105" r="14" fill="#ffffff" stroke="#b03a2e" stroke-width="1.5"/>
+  <text x="285" y="110" text-anchor="middle" font-size="13">V<tspan dy="3" font-size="9">2</tspan></text>
+  <!-- Labels -->
+  <text x="44" y="34" font-style="italic">M</text>
+  <text x="190" y="34" font-style="italic">D</text>
+  <text x="263" y="34" font-style="italic">E</text>
+  <text x="370" y="34" font-style="italic">N</text>
+  <text x="235" y="76" font-style="italic">C</text>
+  <text x="315" y="76" font-style="italic">R</text>
+</svg>

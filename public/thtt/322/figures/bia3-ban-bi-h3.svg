@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 236" width="252" height="236">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2b3c; }
+  .it { font-style: italic; }
+  .sm { font-size: 11px; }
+  .line { stroke: #1a4d7c; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #3a6d9c; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #5a7d9a; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83250; stroke-width: 1.5; fill: none; }
+  .red-thin { stroke: #b83250; stroke-width: 1.05; fill: none; }
+  .teal { stroke: #167a7a; stroke-width: 1.4; fill: none; }
+  .dot { fill: #1a4d7c; }
+  .dot-r { fill: #b83250; }
+</style>
+<rect width="252" height="236" fill="#ffffff"/>
+<line x1="42" y1="32" x2="212" y2="32" class="line"/>
+  <line x1="42" y1="32" x2="42" y2="202" class="line"/>
+  <line x1="42" y1="66" x2="212" y2="66" class="line"/>
+  <line x1="76" y1="32" x2="76" y2="202" class="line"/>
+  <line x1="42" y1="100" x2="212" y2="100" class="line"/>
+  <line x1="110" y1="32" x2="110" y2="202" class="line"/>
+  <line x1="42" y1="134" x2="212" y2="134" class="line"/>
+  <line x1="144" y1="32" x2="144" y2="202" class="line"/>
+  <line x1="42" y1="168" x2="212" y2="168" class="line"/>
+  <line x1="178" y1="32" x2="178" y2="202" class="line"/>
+  <line x1="42" y1="202" x2="212" y2="202" class="line"/>
+  <line x1="212" y1="32" x2="212" y2="202" class="line"/>
+  <line x1="76" y1="32" x2="212" y2="168" class="red-thin"/>
+  <line x1="42" y1="66" x2="178" y2="202" class="red-thin"/>
+  <line x1="76" y1="32" x2="42" y2="66" class="red-thin"/>
+  <line x1="212" y1="66" x2="76" y2="202" class="red-thin"/>
+  <line x1="110" y1="32" x2="212" y2="134" class="red-thin"/>
+  <line x1="42" y1="100" x2="144" y2="202" class="red-thin"/>
+  <line x1="110" y1="32" x2="42" y2="100" class="red-thin"/>
+  <line x1="212" y1="100" x2="110" y2="202" class="red-thin"/>
+  <line x1="144" y1="32" x2="212" y2="100" class="red-thin"/>
+  <line x1="42" y1="134" x2="110" y2="202" class="red-thin"/>
+  <line x1="144" y1="32" x2="42" y2="134" class="red-thin"/>
+  <line x1="212" y1="134" x2="144" y2="202" class="red-thin"/>
+  <line x1="178" y1="32" x2="212" y2="66" class="red-thin"/>
+  <line x1="42" y1="168" x2="76" y2="202" class="red-thin"/>
+  <line x1="178" y1="32" x2="42" y2="168" class="red-thin"/>
+  <line x1="212" y1="168" x2="178" y2="202" class="red-thin"/>
+  <line x1="42" y1="32" x2="212" y2="202" class="red"/>
+  <line x1="212" y1="32" x2="42" y2="202" class="red-thin"/>
+  <circle cx="76" cy="66" r="3.2" class="dot-r"/>
+  <circle cx="110" cy="134" r="3.2" class="dot-r"/>
+  <text x="32" y="24" class="it">A</text>
+  <text x="210" y="24" class="it">B</text>
+  <text x="210" y="219" class="it">C</text>
+  <text x="32" y="219" class="it">D</text>
+  <text x="69" y="24" class="it sm">M<tspan dy="3" font-size="8">1</tspan></text>
+  <text x="218" y="70" class="it sm">N<tspan dy="3" font-size="8">4</tspan></text>
+  <text x="69" y="219" class="it sm">P<tspan dy="3" font-size="8">4</tspan></text>
+  <text x="20" y="70" class="it sm">Q<tspan dy="3" font-size="8">1</tspan></text>
+  <text x="103" y="24" class="it sm">M<tspan dy="3" font-size="8">2</tspan></text>
+  <text x="218" y="104" class="it sm">N<tspan dy="3" font-size="8">3</tspan></text>
+  <text x="103" y="219" class="it sm">P<tspan dy="3" font-size="8">3</tspan></text>
+  <text x="20" y="104" class="it sm">Q<tspan dy="3" font-size="8">2</tspan></text>
+  <text x="137" y="24" class="it sm">M<tspan dy="3" font-size="8">3</tspan></text>
+  <text x="218" y="138" class="it sm">N<tspan dy="3" font-size="8">2</tspan></text>
+  <text x="137" y="219" class="it sm">P<tspan dy="3" font-size="8">2</tspan></text>
+  <text x="20" y="138" class="it sm">Q<tspan dy="3" font-size="8">3</tspan></text>
+  <text x="171" y="24" class="it sm">M<tspan dy="3" font-size="8">4</tspan></text>
+  <text x="218" y="172" class="it sm">N<tspan dy="3" font-size="8">1</tspan></text>
+  <text x="171" y="219" class="it sm">P<tspan dy="3" font-size="8">1</tspan></text>
+  <text x="20" y="172" class="it sm">Q<tspan dy="3" font-size="8">4</tspan></text>
+  <text x="81" y="62" class="it sm">E</text>
+  <text x="115" y="147" class="it sm">F</text>
+</svg>

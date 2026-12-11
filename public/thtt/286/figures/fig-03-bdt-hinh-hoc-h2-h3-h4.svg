@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 190" width="540" height="190">
+<rect width="540" height="190" fill="#ffffff"/>
+<style>text{font-family:serif;font-style:italic;font-size:13px;fill:#1e293b;} .cap{font-size:13px;fill:#0f766e;}</style>
+<g transform="translate(28,32)">
+<rect x="0" y="0" width="120" height="120" fill="#facc15" stroke="#1e293b" stroke-width="1.4"/>
+<rect x="0" y="0" width="44" height="44" fill="#ec4899" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="76" y="76" width="44" height="44" fill="#ec4899" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="44" y="44" width="32" height="32" fill="#fde047" stroke="#1e293b" stroke-width="1.2"/>
+<text x="20" y="-7">b</text><text x="80" y="-7">a</text>
+<text x="-14" y="26">b</text><text x="-14" y="88">a</text>
+<text x="60" y="145" text-anchor="middle" class="cap">Hình 2</text>
+</g>
+<g transform="translate(205,32)">
+<rect x="0" y="0" width="120" height="120" fill="#0ea5e9" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="0,0 120,0 82,56" fill="#facc15" stroke="#1e293b" stroke-width="1.2"/>
+<polygon points="120,0 120,120 64,82" fill="#ec4899" stroke="#1e293b" stroke-width="1.2"/>
+<polygon points="120,120 0,120 38,64" fill="#facc15" stroke="#1e293b" stroke-width="1.2"/>
+<polygon points="0,120 0,0 56,38" fill="#ec4899" stroke="#1e293b" stroke-width="1.2"/>
+<text x="60" y="-7" text-anchor="middle">√(a+b)</text>
+<text x="54" y="28">√a</text><text x="86" y="34">√b</text>
+<text x="60" y="145" text-anchor="middle" class="cap">Hình 3</text>
+</g>
+<g transform="translate(382,32)">
+<rect x="0" y="0" width="120" height="120" fill="#0ea5e9" stroke="#1e293b" stroke-width="1.4"/>
+<rect x="0" y="0" width="46" height="74" fill="#ec4899" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="46" y="0" width="74" height="46" fill="#facc15" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="74" y="46" width="46" height="74" fill="#ec4899" stroke="#1e293b" stroke-width="1.2"/>
+<rect x="0" y="74" width="74" height="46" fill="#facc15" stroke="#1e293b" stroke-width="1.2"/>
+<text x="20" y="-7">1/a</text><text x="80" y="-7">1/b</text>
+<text x="126" y="28">1/a</text><text x="126" y="88">1/b</text>
+<text x="60" y="145" text-anchor="middle" class="cap">Hình 4</text>
+</g>
+</svg>

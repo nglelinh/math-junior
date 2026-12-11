@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" width="280" height="185">
+  <style>
+    .p { stroke: #922b21; stroke-width: 1.25; fill: none; }
+    .s { stroke: #922b21; stroke-width: 1.5; fill: none; }
+    .d { stroke: #c0392b; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #922b21; }
+  </style>
+  <!-- Plane (P) vertical-slanted -->
+  <polygon points="88,16 226,16 252,115 114,115" class="p"/>
+  <!-- Plane (Q) horizontal -->
+  <polygon points="114,115 252,115 180,172 30,172" class="p"/>
+  <!-- Points: A(128,115), B(204,115), C(128,36), D(162,155), H(166,75.5) -->
+  <line x1="128" y1="36" x2="128" y2="115" class="s"/>
+  <line x1="128" y1="36" x2="204" y2="115" class="s"/>
+  <line x1="128" y1="36" x2="162" y2="155" class="s"/>
+  <line x1="204" y1="115" x2="162" y2="155" class="s"/>
+  <line x1="128" y1="115" x2="162" y2="155" class="d"/>
+  <line x1="128" y1="115" x2="166" y2="75.5" class="d"/>
+  <!-- Right angle marks -->
+  <polyline points="128,107 136,107 136,115" class="p"/>
+  <polyline points="196,115 190,122 198,122" class="p"/>
+  <text x="95" y="34" class="txt">(P)</text>
+  <text x="52" y="166" class="txt">(Q)</text>
+  <text x="235" y="130" class="txt">Δ</text>
+  <text x="115" y="130" class="txt">A</text>
+  <text x="208" y="111" class="txt">B</text>
+  <text x="116" y="35" class="txt">C</text>
+  <text x="164" y="168" class="txt">D</text>
+  <text x="172" y="74" class="txt">H</text>
+  <text x="118" y="82" class="txt">a</text>
+  <text x="166" y="111" class="txt">a</text>
+  <text x="184" y="144" class="txt">a</text>
+</svg>

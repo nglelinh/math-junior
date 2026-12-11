@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 228" width="350" height="228">
+  <style>
+    .rect { stroke: #0e7490; stroke-width: 1.5; fill: none; }
+    .diag { stroke: #0e7490; stroke-width: 1.0; stroke-dasharray: 4 3; fill: none; }
+    .spiral { stroke: #0e7490; stroke-width: 2.2; fill: none; }
+  </style>
+  <rect x="15.0" y="15.0" width="320.00" height="197.77" class="rect"/>
+  <!-- Division lines -->
+  <line x1="212.77" y1="15.0" x2="212.77" y2="212.77" class="rect"/>
+  <line x1="212.77" y1="137.23" x2="335.00" y2="137.23" class="rect"/>
+  <line x1="259.46" y1="137.23" x2="259.46" y2="212.77" class="rect"/>
+  <line x1="212.77" y1="166.08" x2="259.46" y2="166.08" class="rect"/>
+  <line x1="241.63" y1="137.23" x2="241.63" y2="166.08" class="rect"/>
+  <!-- Diagonals meeting at pole -->
+  <line x1="15.0" y1="15.0" x2="335.00" y2="212.77" class="diag"/>
+  <line x1="212.77" y1="212.77" x2="335.00" y2="15.0" class="diag"/>
+  <!-- Golden spiral -->
+  <path class="spiral" d="M 15.00,212.77
+    A 197.77,197.77 0 0 1 212.77,15.00
+    A 122.23,122.23 0 0 1 335.00,137.23
+    A 75.54,75.54 0 0 1 259.46,212.77
+    A 46.69,46.69 0 0 1 212.77,166.08
+    A 28.85,28.85 0 0 1 241.63,137.23
+    A 17.83,17.83 0 0 1 259.46,155.06"/>
+</svg>

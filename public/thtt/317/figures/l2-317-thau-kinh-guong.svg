@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 130" width="290" height="130">
+  <style>
+    .s { stroke: #1b6ca8; stroke-width: 1.5; fill: none; }
+    .a { stroke: #2e86c1; stroke-width: 1.1; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #1b6ca8; }
+  </style>
+  <!-- Optical axis -->
+  <line x1="15" y1="88" x2="275" y2="88" class="a"/>
+  <!-- Object AB -->
+  <line x1="48" y1="88" x2="48" y2="42" class="s"/>
+  <polyline points="44,49 48,41 52,49" class="s"/>
+  <!-- Converging lens L at O1 (x=152) -->
+  <line x1="152" y1="22" x2="152" y2="118" class="s"/>
+  <polyline points="147,30 152,21 157,30" class="s"/>
+  <polyline points="147,110 152,119 157,110" class="s"/>
+  <!-- Concave mirror G at O2 (x=255) -->
+  <path d="M 248,24 Q 262,72 248,120" class="s"/>
+  <!-- Mirror hatching -->
+  <line x1="252" y1="30" x2="259" y2="25" class="a"/>
+  <line x1="255" y1="45" x2="262" y2="40" class="a"/>
+  <line x1="257" y1="60" x2="264" y2="55" class="a"/>
+  <line x1="257" y1="75" x2="264" y2="70" class="a"/>
+  <line x1="256" y1="90" x2="263" y2="85" class="a"/>
+  <line x1="254" y1="105" x2="261" y2="100" class="a"/>
+  <line x1="251" y1="118" x2="258" y2="113" class="a"/>
+  <text x="43" y="104" class="txt">A</text>
+  <text x="53" y="45" class="txt">B</text>
+  <text x="159" y="27" class="txt">L</text>
+  <text x="132" y="104" class="txt">O₁</text>
+  <text x="200" y="102" class="txt">a</text>
+  <text x="234" y="29" class="txt">G</text>
+  <text x="236" y="104" class="txt">O₂</text>
+</svg>

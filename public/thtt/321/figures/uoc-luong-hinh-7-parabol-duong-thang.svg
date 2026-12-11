@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 250" width="325" height="250">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <line x1="40" y1="25" x2="40" y2="230" class="grid"/>
+  <text x="35" y="110" class="txt-sm">-2</text>
+  <line x1="75" y1="25" x2="75" y2="230" class="grid"/>
+  <text x="70" y="110" class="txt-sm">-1</text>
+  <line x1="110" y1="25" x2="110" y2="230" class="grid"/>
+  <line x1="145" y1="25" x2="145" y2="230" class="grid"/>
+  <text x="140" y="110" class="txt-sm">1</text>
+  <line x1="180" y1="25" x2="180" y2="230" class="grid"/>
+  <text x="175" y="110" class="txt-sm">2</text>
+  <line x1="215" y1="25" x2="215" y2="230" class="grid"/>
+  <text x="210" y="110" class="txt-sm">3</text>
+  <line x1="250" y1="25" x2="250" y2="230" class="grid"/>
+  <text x="245" y="110" class="txt-sm">4</text>
+  <line x1="285" y1="25" x2="285" y2="230" class="grid"/>
+  <text x="280" y="110" class="txt-sm">5</text>
+  <line x1="35" y1="223.0" x2="295" y2="223.0" class="grid"/>
+  <text x="86" y="227.0" class="txt-sm">-40</text>
+  <line x1="35" y1="191.0" x2="295" y2="191.0" class="grid"/>
+  <text x="86" y="195.0" class="txt-sm">-30</text>
+  <line x1="35" y1="159.0" x2="295" y2="159.0" class="grid"/>
+  <text x="86" y="163.0" class="txt-sm">-20</text>
+  <line x1="35" y1="127.0" x2="295" y2="127.0" class="grid"/>
+  <text x="86" y="131.0" class="txt-sm">-10</text>
+  <line x1="35" y1="95.0" x2="295" y2="95.0" class="grid"/>
+  <line x1="35" y1="63.0" x2="295" y2="63.0" class="grid"/>
+  <text x="86" y="67.0" class="txt-sm">10</text>
+  <line x1="35" y1="31.0" x2="295" y2="31.0" class="grid"/>
+  <text x="86" y="35.0" class="txt-sm">20</text>
+  <line x1="30" y1="95" x2="305" y2="95" class="ln" marker-end="url(#arr7)"/>
+  <line x1="110" y1="235" x2="110" y2="18" class="ln" marker-end="url(#arr7)"/>
+  <polyline points="40.0,219.8 43.5,210.6 47.0,201.8 50.5,193.1 54.0,184.7 57.5,176.6 61.0,168.7 64.5,161.1 68.0,153.8 71.5,146.6 75.0,139.8 78.5,133.2 82.0,126.9 85.5,120.8 89.0,115.0 92.5,109.4 96.0,104.1 99.5,99.0 103.0,94.2 106.5,89.7 110.0,85.4 113.5,81.4 117.0,77.6 120.5,74.1 124.0,70.8 127.5,67.8 131.0,65.0 134.5,62.6 138.0,60.3 141.5,58.3 145.0,56.6 148.5,55.1 152.0,53.9 155.5,53.0 159.0,52.2 162.5,51.8 166.0,51.6 169.5,51.7 173.0,52.0 176.5,52.6 180.0,53.4 183.5,54.5 187.0,55.8 190.5,57.4 194.0,59.3 197.5,61.4 201.0,63.8 204.5,66.4 208.0,69.3 211.5,72.4 215.0,75.8 218.5,79.4 222.0,83.4 225.5,87.5 229.0,91.9 232.5,96.6 236.0,101.5 239.5,106.7 243.0,112.2 246.5,117.8 250.0,123.8 253.5,130.0 257.0,136.5 260.5,143.2 264.0,150.2 267.5,157.4 271.0,164.9 274.5,172.6 278.0,180.6 281.5,188.9 285.0,197.4" class="ln-red"/>
+  <line x1="40" y1="149.4" x2="285" y2="59.8" class="ln-blue"/>
+  <circle cx="221.6" cy="83.0" r="3" class="dot"/>
+  <text x="227.6" y="77.0" class="txt-it">P</text>
+  <circle cx="77.1" cy="135.8" r="3" class="dot"/>
+  <text x="63.1" y="151.8" class="txt-it">Q</text>
+  <text x="96" y="110" class="txt-sm">0</text><text x="298" y="110" class="txt-it">x</text><text x="95" y="24" class="txt-it">y</text>
+
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 195" width="280" height="195">
+  <style>
+    .s { stroke: #9b2c2c; stroke-width: 1.4; fill: none; }
+    .a { stroke: #c53030; stroke-width: 1.05; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #9b2c2c; }
+  </style>
+  <line x1="25" y1="115.0" x2="265" y2="115.0" class="a"/>
+  <line x1="140.0" y1="185" x2="140.0" y2="15" class="a"/>
+  <ellipse cx="140.0" cy="115.0" rx="90.0" ry="45.0" class="s"/>
+  <line x1="50.0" y1="22" x2="50.0" y2="175" class="a"/>
+  <line x1="230.0" y1="22" x2="230.0" y2="175" class="a"/>
+  <line x1="50.0" y1="83.8" x2="230.0" y2="50.1" class="s"/>
+  <line x1="50.0" y1="83.8" x2="62.1" y2="115.0" class="a"/>
+  <line x1="230.0" y1="50.1" x2="62.1" y2="115.0" class="a"/>
+  <line x1="50.0" y1="83.8" x2="217.9" y2="115.0" class="a"/>
+  <line x1="230.0" y1="50.1" x2="217.9" y2="115.0" class="a"/>
+  <line x1="108.5" y1="72.8" x2="108.5" y2="115.0" stroke="#c53030" stroke-dasharray="3,3"/>
+  <text x="258" y="110.0" class="txt">x</text>
+  <text x="146.0" y="22" class="txt">y</text>
+  <text x="144.0" y="129.0" class="txt">O</text>
+  <text x="34.0" y="129.0" class="txt">A₁</text>
+  <text x="234.0" y="129.0" class="txt">A₂</text>
+  <text x="58.1" y="129.0" class="txt">F₁</text>
+  <text x="207.9" y="129.0" class="txt">F₂</text>
+  <text x="104.5" y="64.8" class="txt">T</text>
+  <text x="102.5" y="129.0" class="txt">x₀</text>
+  <text x="34.0" y="87.8" class="txt">M</text>
+  <text x="235.0" y="54.1" class="txt">N</text>
+  <text x="54.0" y="32" class="txt">t₁</text>
+  <text x="234.0" y="32" class="txt">t₂</text>
+  <text x="170.0" y="53.0" class="txt">t</text>
+</svg>

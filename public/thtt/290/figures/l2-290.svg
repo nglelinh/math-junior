@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 145" width="320" height="145">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #0284c7; }
+  </style>
+  <!-- Top supports -->
+  <line x1="65" y1="15" x2="105" y2="15" class="line"/>
+  <line x1="215" y1="15" x2="255" y2="15" class="line"/>
+  <!-- Springs -->
+  <path d="M 85,15 L 79,16.8 L 91,20.4 L 79,24.0 L 91,27.5 L 79,31.1 L 91,34.7 L 79,38.3 L 91,41.9 L 79,45.5 L 91,49.0 L 79,52.6 L 91,56.2 L 85,58" class="line"/>
+  <path d="M 235,15 L 229,16.8 L 241,20.4 L 229,24.0 L 241,27.5 L 229,31.1 L 241,34.7 L 229,38.3 L 241,41.9 L 229,45.5 L 241,49.0 L 229,52.6 L 241,56.2 L 235,58" class="line"/>
+  <text x="64" y="40" class="lbl">K</text>
+  <text x="246" y="40" class="lbl">K</text>
+  <!-- Magnetic field B (dot in circle) -->
+  <circle cx="155" cy="36" r="8" class="line"/>
+  <circle cx="155" cy="36" r="2" fill="#0284c7"/>
+  <text x="169" y="41" class="lbl">B</text>
+  <!-- Conducting rod -->
+  <rect x="70" y="58" width="180" height="10" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="158" y="84" class="lbl">l</text>
+  <!-- Lower circuit with capacitor C and switch T -->
+  <polyline points="70,63 35,63 35,122 108,122" class="line"/>
+  <line x1="108" y1="108" x2="108" y2="136" class="line"/>
+  <line x1="118" y1="108" x2="118" y2="136" class="line"/>
+  <text x="92" y="114" class="lbl">C</text>
+  <line x1="118" y1="122" x2="195" y2="122" class="line"/>
+  <line x1="195" y1="122" x2="218" y2="110" class="line"/>
+  <text x="206" y="108" class="lbl">T</text>
+  <polyline points="222,122 285,122 285,63 250,63" class="line"/>
+</svg>

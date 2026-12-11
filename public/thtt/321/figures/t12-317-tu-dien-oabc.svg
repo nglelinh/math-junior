@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 255" width="315" height="255">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Edges of OABC -->
+  <line x1="155" y1="25" x2="40" y2="145" class="ln-red"/>
+  <line x1="155" y1="25" x2="130" y2="225" class="ln-red"/>
+  <line x1="155" y1="25" x2="275" y2="155" class="ln-red"/>
+  <line x1="40" y1="145" x2="130" y2="225" class="ln-red"/>
+  <line x1="130" y1="225" x2="275" y2="155" class="ln-red"/>
+  <line x1="40" y1="145" x2="275" y2="155" class="ln-dash"/>
+  <!-- Altitude OH and base altitudes -->
+  <line x1="155" y1="25" x2="150" y2="168" class="ln-dash"/>
+  <line x1="40" y1="145" x2="208" y2="187" class="ln-dash"/>
+  <line x1="130" y1="225" x2="165" y2="150" class="ln-dash"/>
+  <line x1="275" y1="155" x2="88" y2="187" class="ln-dash"/>
+  <line x1="155" y1="25" x2="208" y2="187" class="ln-thin"/>
+  <line x1="155" y1="25" x2="165" y2="150" class="ln-thin"/>
+  <line x1="155" y1="25" x2="88" y2="187" class="ln-thin"/>
+  <!-- Inscribed ellipse in ABC -->
+  <ellipse cx="148" cy="176" rx="54" ry="22" transform="rotate(-4 148 176)" class="ln-blue"/>
+  <text x="150" y="17" class="txt-it">O</text>
+  <text x="24" y="149" class="txt-it">A</text>
+  <text x="125" y="243" class="txt-it">B</text>
+  <text x="281" y="159" class="txt-it">C</text>
+  <text x="138" y="164" class="txt-it">H</text>
+  <text x="212" y="201" class="txt-it">A'</text>
+  <text x="169" y="144" class="txt-it">B'</text>
+  <text x="70" y="199" class="txt-it">C'</text>
+  <text x="190" y="180" class="txt-it">α</text>
+  <text x="155" y="148" class="txt-it">β</text>
+  <text x="102" y="182" class="txt-it">γ</text>
+  <text x="148" y="192" class="txt-it">I</text>
+
+</svg>

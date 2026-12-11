@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 145" width="380" height="145">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b4b63; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.65; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .sub { font-size: 10px; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- Main horizontal wire at y=70: A=(25,70) to B=(355,70) -->
+  <line x1="25" y1="70" x2="65" y2="70" class="red"/>
+  <!-- Resistor R -->
+  <rect x="65" y="62" width="44" height="16" class="red"/>
+  <line x1="109" y1="70" x2="170" y2="70" class="red"/>
+  <!-- Variable capacitor C -->
+  <line x1="170" y1="56" x2="170" y2="84" class="red"/>
+  <line x1="178" y1="56" x2="178" y2="84" class="red"/>
+  <line x1="163" y1="82" x2="186" y2="58" class="thin"/>
+  <line x1="178" y1="70" x2="238" y2="70" class="red"/>
+  <!-- Inductor L, r -->
+  <path d="M 238 70 Q 245 52 252 70 Q 259 52 266 70 Q 273 52 280 70 Q 287 52 294 70 Q 301 52 308 70" class="red"/>
+  <line x1="308" y1="70" x2="355" y2="70" class="red"/>
+  <!-- Voltmeter V1 across R and C (x=45 to x=210, bottom y=118) -->
+  <polyline points="45,70 45,118 112,118" class="thin"/>
+  <circle cx="127" cy="118" r="15" class="red"/>
+  <text x="127" y="123" text-anchor="middle" class="lbl">V<tspan dy="3" class="sub">1</tspan></text>
+  <polyline points="142,118 210,118 210,70" class="thin"/>
+  <!-- Voltmeter V2 across C and L,r (x=140 to x=332, top y=24) -->
+  <polyline points="140,70 140,24 221,24" class="thin"/>
+  <circle cx="236" cy="24" r="15" class="red"/>
+  <text x="236" y="29" text-anchor="middle" class="lbl">V<tspan dy="3" class="sub">2</tspan></text>
+  <polyline points="251,24 332,24 332,70" class="thin"/>
+  <!-- Nodes & labels -->
+  <circle cx="25" cy="70" r="2.5" class="pt"/>
+  <circle cx="355" cy="70" r="2.5" class="pt"/>
+  <text x="20" y="60" class="lbl">A</text>
+  <text x="350" y="60" class="lbl">B</text>
+  <text x="82" y="56" class="lbl">R</text>
+  <text x="170" y="48" class="lbl">C</text>
+  <text x="264" y="92" class="lbl">L, r</text>
+</svg>

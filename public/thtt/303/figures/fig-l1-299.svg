@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" width="340" height="220">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b4b63; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .sub { font-size: 10px; }
+    .pt { fill: #0f172a; }
+  </style>
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <!-- Ground y=185 -->
+  <line x1="25" y1="185" x2="315" y2="185" class="line"/>
+  <line x1="32" y1="185" x2="25" y2="194" class="thin"/><line x1="46" y1="185" x2="39" y2="194" class="thin"/><line x1="60" y1="185" x2="53" y2="194" class="thin"/><line x1="74" y1="185" x2="67" y2="194" class="thin"/><line x1="88" y1="185" x2="81" y2="194" class="thin"/><line x1="102" y1="185" x2="95" y2="194" class="thin"/><line x1="116" y1="185" x2="109" y2="194" class="thin"/><line x1="130" y1="185" x2="123" y2="194" class="thin"/><line x1="144" y1="185" x2="137" y2="194" class="thin"/><line x1="158" y1="185" x2="151" y2="194" class="thin"/><line x1="172" y1="185" x2="165" y2="194" class="thin"/><line x1="186" y1="185" x2="179" y2="194" class="thin"/><line x1="200" y1="185" x2="193" y2="194" class="thin"/><line x1="214" y1="185" x2="207" y2="194" class="thin"/><line x1="228" y1="185" x2="221" y2="194" class="thin"/><line x1="242" y1="185" x2="235" y2="194" class="thin"/><line x1="256" y1="185" x2="249" y2="194" class="thin"/><line x1="270" y1="185" x2="263" y2="194" class="thin"/><line x1="284" y1="185" x2="277" y2="194" class="thin"/><line x1="298" y1="185" x2="291" y2="194" class="thin"/><line x1="312" y1="185" x2="305" y2="194" class="thin"/>
+  <!-- Large cylinder O1=(115, 115), R=70; Small cylinder O2=(214, 150), r=35 (dist=sqrt(99^2+35^2)=105=70+35) -->
+  <circle cx="115" cy="115" r="70" class="line"/>
+  <circle cx="214" cy="150" r="35" class="line"/>
+  <!-- Center line O1-O2 passing through contact I=(181, 138.3) -->
+  <line x1="115" y1="115" x2="214" y2="150" class="thin"/>
+  <!-- Tangent at I -->
+  <line x1="196" y1="95" x2="164" y2="185" class="thin"/>
+  <!-- Force F at top of O1 -->
+  <line x1="115" y1="45" x2="195" y2="45" class="accent" marker-end="url(#arr3)"/>
+  <text x="198" y="49" class="lbl">F</text>
+  <!-- Mg at O1 -->
+  <line x1="115" y1="115" x2="115" y2="168" class="accent" marker-end="url(#arr3)"/>
+  <text x="90" y="162" class="lbl">Mg</text>
+  <!-- mg at O2 -->
+  <line x1="214" y1="150" x2="214" y2="182" class="accent" marker-end="url(#arr3)"/>
+  <text x="219" y="176" class="lbl">mg</text>
+  <!-- N2 up at O2 -->
+  <line x1="214" y1="150" x2="214" y2="100" class="accent" marker-end="url(#arr3)"/>
+  <text x="219" y="106" class="lbl">N<tspan dy="3" class="sub">2</tspan></text>
+  <!-- F2 left at bottom of O2 -->
+  <line x1="214" y1="185" x2="178" y2="185" class="red" marker-end="url(#arr3)"/>
+  <text x="188" y="206" class="lbl">F<tspan dy="3" class="sub">2</tspan></text>
+  <!-- F1 at I along tangent -->
+  <line x1="181" y1="138" x2="192" y2="106" class="red" marker-end="url(#arr3)"/>
+  <text x="172" y="104" class="lbl">F<tspan dy="3" class="sub">1</tspan></text>
+  <!-- N1, N1' -->
+  <line x1="181" y1="138" x2="145" y2="125" class="accent" marker-end="url(#arr3)"/>
+  <text x="135" y="114" class="lbl">N<tspan dy="3" class="sub">1</tspan></text>
+  <line x1="181" y1="138" x2="245" y2="161" class="accent" marker-end="url(#arr3)"/>
+  <text x="235" y="144" class="lbl">N'<tspan dy="3" class="sub">1</tspan></text>
+  <circle cx="115" cy="115" r="2.2" class="pt"/>
+  <circle cx="214" cy="150" r="2.2" class="pt"/>
+  <circle cx="181" cy="138" r="2.5" class="pt"/>
+  <text x="90" y="120" class="lbl">O<tspan dy="3" class="sub">1</tspan></text>
+  <text x="195" y="156" class="lbl">O<tspan dy="3" class="sub">2</tspan></text>
+  <text x="170" y="138" class="lbl">I</text>
+  <text x="128" y="134" class="lbl">α</text>
+</svg>

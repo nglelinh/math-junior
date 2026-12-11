@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 205">
+  <rect width="230" height="205" fill="#fff"/>
+  <circle cx="115.0" cy="105.0" r="72.0" fill="none" stroke="#9b2c2c" stroke-width="1.5"/>
+  <polygon points="92.8,36.5 53.9,143.2 176.1,143.2" fill="none" stroke="#9b2c2c" stroke-width="1.5"/>
+  <line x1="92.8" y1="36.5" x2="127.4" y2="143.2" stroke="#1f5c99" stroke-width="1.2"/>
+  <line x1="53.9" y1="143.2" x2="136.0" y2="91.9" stroke="#1f5c99" stroke-width="1.2"/>
+  <line x1="176.1" y1="143.2" x2="76.6" y2="81.0" stroke="#1f5c99" stroke-width="1.2"/>
+  <circle cx="92.8" cy="36.5" r="2.2" fill="#111"/><circle cx="53.9" cy="143.2" r="2.2" fill="#111"/><circle cx="176.1" cy="143.2" r="2.2" fill="#111"/><circle cx="127.4" cy="143.2" r="2.2" fill="#111"/><circle cx="136.0" cy="91.9" r="2.2" fill="#111"/><circle cx="76.6" cy="81.0" r="2.2" fill="#111"/><circle cx="115.0" cy="105.0" r="2.2" fill="#111"/>
+  <text x="82.8" y="29.5" font-family="serif" font-style="italic" font-size="13">A</text>
+  <text x="39.9" y="153.2" font-family="serif" font-style="italic" font-size="13">B</text>
+  <text x="182.1" y="153.2" font-family="serif" font-style="italic" font-size="13">C</text>
+  <text x="123.4" y="158.2" font-family="serif" font-style="italic" font-size="13">D</text>
+  <text x="142.0" y="89.9" font-family="serif" font-style="italic" font-size="13">E</text>
+  <text x="62.6" y="78.0" font-family="serif" font-style="italic" font-size="13">F</text>
+  <text x="112.0" y="121.0" font-family="serif" font-style="italic" font-size="13">O</text>
+</svg>

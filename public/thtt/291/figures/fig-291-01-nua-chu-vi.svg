@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 320" width="260" height="320">
+  <style>
+    .line { fill: none; stroke: #1d4e89; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .arc { fill: none; stroke: #b83227; stroke-width: 1.8; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 17px; fill: #1a2433; }
+    .cap { font-family: "Times New Roman", serif; font-style: italic; font-size: 16px; fill: #1a2433; text-anchor: middle; }
+  </style>
+  <!-- O=(130,260), R=70 => C=(60,260), A=(200,260), B=(130,50) -->
+  <path class="arc" d="M 60 260 A 70 70 0 0 1 200 260"/>
+  <line class="line" x1="60" y1="260" x2="200" y2="260"/>
+  <line class="line" x1="130" y1="260" x2="130" y2="50"/>
+  <line class="line" x1="130" y1="50" x2="200" y2="260"/>
+  <!-- Right angle mark -->
+  <polyline class="line" points="130,248 142,248 142,260"/>
+  <!-- Labels -->
+  <text class="lbl" x="124" y="42">B</text>
+  <text class="lbl" x="48" y="278">C</text>
+  <text class="lbl" x="124" y="278">O</text>
+  <text class="lbl" x="163" y="253">R</text>
+  <text class="lbl" x="200" y="278">A</text>
+  <text class="cap" x="130" y="306">Hình 1</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 202">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .green { stroke: #16a34a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+    <circle cx="26" cy="26" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="56" cy="26" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="86" cy="26" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="116" cy="26" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="146" cy="26" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="176" cy="26" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="26" cy="56" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="56" cy="56" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="86" cy="56" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="116" cy="56" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="146" cy="56" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="176" cy="56" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="26" cy="86" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="56" cy="86" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="86" cy="86" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="116" cy="86" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="146" cy="86" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="176" cy="86" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="26" cy="116" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="56" cy="116" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="86" cy="116" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="116" cy="116" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="146" cy="116" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="176" cy="116" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="26" cy="146" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="56" cy="146" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="86" cy="146" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="116" cy="146" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="146" cy="146" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="176" cy="146" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="26" cy="176" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="56" cy="176" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="86" cy="176" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="116" cy="176" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="146" cy="176" r="7.5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="176" cy="176" r="7.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <polyline points="11,161 41,161 41,191" class="green" stroke-width="1.3"/>
+  <polyline points="11,131 71,131 71,191" class="green" stroke-width="1.3"/>
+  <polyline points="11,101 101,101 101,191" class="green" stroke-width="1.3"/>
+  <polyline points="11,71 131,71 131,191" class="green" stroke-width="1.3"/>
+  <polyline points="11,41 161,41 161,191" class="green" stroke-width="1.3"/>
+</svg>

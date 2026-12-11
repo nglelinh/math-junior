@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 190" width="380" height="190">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="20" y1="20" x2="20" y2="164" class="grid"/>
+  <line x1="44" y1="20" x2="44" y2="164" class="grid"/>
+  <line x1="68" y1="20" x2="68" y2="164" class="grid"/>
+  <line x1="92" y1="20" x2="92" y2="164" class="grid"/>
+  <line x1="116" y1="20" x2="116" y2="164" class="grid"/>
+  <line x1="140" y1="20" x2="140" y2="164" class="grid"/>
+  <line x1="164" y1="20" x2="164" y2="164" class="grid"/>
+  <line x1="188" y1="20" x2="188" y2="164" class="grid"/>
+  <line x1="212" y1="20" x2="212" y2="164" class="grid"/>
+  <line x1="236" y1="20" x2="236" y2="164" class="grid"/>
+  <line x1="260" y1="20" x2="260" y2="164" class="grid"/>
+  <line x1="284" y1="20" x2="284" y2="164" class="grid"/>
+  <line x1="308" y1="20" x2="308" y2="164" class="grid"/>
+  <line x1="332" y1="20" x2="332" y2="164" class="grid"/>
+  <line x1="356" y1="20" x2="356" y2="164" class="grid"/>
+  <line x1="20" y1="20" x2="356" y2="20" class="grid"/>
+  <line x1="20" y1="44" x2="356" y2="44" class="grid"/>
+  <line x1="20" y1="68" x2="356" y2="68" class="grid"/>
+  <line x1="20" y1="92" x2="356" y2="92" class="grid"/>
+  <line x1="20" y1="116" x2="356" y2="116" class="grid"/>
+  <line x1="20" y1="140" x2="356" y2="140" class="grid"/>
+  <line x1="20" y1="164" x2="356" y2="164" class="grid"/>
+  <polyline points="74,57 78,62 85,52" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="98,57 102,62 109,52" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="122,57 126,62 133,52" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="146,57 150,62 157,52" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="50,81 54,86 61,76" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="74,81 78,86 85,76" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="98,81 102,86 109,76" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="122,81 126,86 133,76" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="146,81 150,86 157,76" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="50,105 54,110 61,100" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="74,105 78,110 85,100" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="98,105 102,110 109,100" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="122,105 126,110 133,100" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="146,105 150,110 157,100" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="74,129 78,134 85,124" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="98,129 102,134 109,124" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="122,129 126,134 133,124" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="74,153 78,158 85,148" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <polyline points="98,153 102,158 109,148" stroke="#0284c7" stroke-width="1.3" fill="none"/>
+  <!-- Region H -->
+  <path d="M 68,44 C 100,32 156,42 162,74 C 168,110 132,148 92,158 C 60,152 38,120 44,82 C 48,58 56,48 68,44 Z" fill="#0284c7" fill-opacity="0.12" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="86" y="182" class="txt-it">H</text>
+  <!-- Region K (solid) and K' (dashed outer) -->
+  <path d="M 225,52 C 258,42 308,42 326,64 C 342,92 330,136 296,152 C 254,158 214,140 212,100 C 210,72 214,58 225,52 Z" fill="#0284c7" fill-opacity="0.15" stroke="#0284c7" stroke-width="1.8"/>
+  <rect x="212" y="44" width="120" height="120" class="ln-dash" stroke="#0284c7"/>
+  <text x="220" y="36" class="txt-it">K'</text>
+  <text x="315" y="178" class="txt-it">K</text>
+
+</svg>

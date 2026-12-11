@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <style>
+    .s { stroke: #1a5276; stroke-width: 1.5; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1a5276; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; fill: #1a5276; text-anchor: middle; }
+  </style>
+  <!-- Triangle vertices: A(160,78), B(112,148), C(208,148) -->
+  <!-- Line BC extended -->
+  <line x1="18" y1="148" x2="302" y2="148" class="s"/>
+  <!-- Line AB extended -->
+  <line x1="205" y1="12" x2="72" y2="206" class="s"/>
+  <!-- Line AC extended -->
+  <line x1="115" y1="12" x2="248" y2="206" class="s"/>
+  <!-- Vertex labels -->
+  <text x="167" y="72" class="txt">A</text>
+  <text x="98" y="164" class="txt">B</text>
+  <text x="218" y="164" class="txt">C</text>
+  <!-- 7 Region labels -->
+  <text x="160" y="34" class="lbl">Miền Ǎ</text>
+  <text x="160" y="122" class="lbl">Miền</text>
+  <text x="160" y="138" class="lbl">[ABC]</text>
+  <text x="72" y="94" class="lbl">Miền góc</text>
+  <text x="72" y="110" class="lbl">Ĉ cụt</text>
+  <text x="248" y="94" class="lbl">Miền góc</text>
+  <text x="248" y="110" class="lbl">B̂ cụt</text>
+  <text x="160" y="176" class="lbl">Miền góc</text>
+  <text x="160" y="192" class="lbl">Â cụt</text>
+  <text x="48" y="176" class="lbl">Miền B̌</text>
+  <text x="272" y="176" class="lbl">Miền Č</text>
+</svg>
