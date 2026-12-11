@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 310" width="320" height="310">
+
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2332; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2332; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #1a2332; }
+  </style>
+
+  <circle cx="160" cy="155" r="110" class="line"/>
+  <!-- Triangle ABC -->
+  <polygon points="118.8,53.0 64.7,210.0 250.1,218.1" class="line"/>
+  <!-- Triangle A'B'C' -->
+  <polygon points="155.2,264.9 246.1,86.5 56.0,119.2" class="accent"/>
+  <!-- Angle bisectors AA', BB', CC' -->
+  <line x1="118.8" y1="53.0" x2="155.2" y2="264.9" class="thin"/>
+  <line x1="64.7" y1="210.0" x2="246.1" y2="86.5" class="thin"/>
+  <line x1="250.1" y1="218.1" x2="56.0" y2="119.2" class="thin"/>
+  <!-- Points -->
+  <circle cx="118.8" cy="53.0" r="2.2" class="pt"/><circle cx="64.7" cy="210.0" r="2.2" class="pt"/><circle cx="250.1" cy="218.1" r="2.2" class="pt"/><circle cx="155.2" cy="264.9" r="2.2" class="pt"/><circle cx="246.1" cy="86.5" r="2.2" class="pt"/><circle cx="56.0" cy="119.2" r="2.2" class="pt"/><circle cx="137.3" cy="160.6" r="2.2" class="pt"/><circle cx="119.5" cy="212.4" r="2.2" class="pt"/><circle cx="180.6" cy="215.1" r="2.2" class="pt"/><circle cx="206.8" cy="163.6" r="2.2" class="pt"/><circle cx="157.6" cy="101.7" r="2.2" class="pt"/><circle cx="98.5" cy="111.9" r="2.2" class="pt"/><circle cx="82.6" cy="158.2" r="2.2" class="pt"/>
+  <!-- Labels -->
+  <text x="106.8" y="45.0" class="lbl">A</text>
+  <text x="48.7" y="220.0" class="lbl">B</text>
+  <text x="258.1" y="228.1" class="lbl">C</text>
+  <text x="149.2" y="281.9" class="lbl">A'</text>
+  <text x="254.1" y="82.5" class="lbl">B'</text>
+  <text x="38.0" y="123.2" class="lbl">C'</text>
+  <text x="143.3" y="172.6" class="lbl">I</text>
+  <text x="109.5" y="227.4" class="lbl">M</text>
+  <text x="182.6" y="230.1" class="lbl">N</text>
+  <text x="213.8" y="165.6" class="lbl">P</text>
+  <text x="162.6" y="95.7" class="lbl">Q</text>
+  <text x="84.5" y="109.9" class="lbl">R</text>
+  <text x="68.6" y="163.2" class="lbl">S</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 255" width="315" height="255">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .lbl-rm { font-style: normal; }
+  .sub { font-size: 10px; }
+  .line-main { stroke: #1a2b4c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .line-aux { stroke: #4a6fa5; stroke-width: 1.2; fill: none; }
+  .line-red { stroke: #b83227; stroke-width: 1.5; fill: none; }
+  .line-dash { stroke: #555; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .pt { fill: #1a2b4c; }
+</style>
+<polygon points="95,28 35,225 285,225" class="line-main"/>
+<circle cx="126.1" cy="157.5" r="67.5" class="line-red"/>
+<line x1="95" y1="28" x2="126.1" y2="157.5" class="line-aux"/>
+<line x1="35" y1="225" x2="126.1" y2="157.5" class="line-aux"/>
+<line x1="285" y1="225" x2="126.1" y2="157.5" class="line-aux"/>
+<line x1="126.1" y1="225.0" x2="126.1" y2="90.0" class="line-dash"/>
+<line x1="174.7" y1="110.6" x2="77.5" y2="204.4" class="line-dash"/>
+<line x1="61.5" y1="137.8" x2="190.7" y2="177.2" class="line-dash"/>
+<circle cx="95.0" cy="28.0" r="2.2" class="pt"/><circle cx="35.0" cy="225.0" r="2.2" class="pt"/><circle cx="285.0" cy="225.0" r="2.2" class="pt"/><circle cx="126.1" cy="157.5" r="2.2" class="pt"/><circle cx="126.1" cy="225.0" r="2.2" class="pt"/><circle cx="174.7" cy="110.6" r="2.2" class="pt"/><circle cx="61.5" cy="137.8" r="2.2" class="pt"/><circle cx="126.1" cy="90.0" r="2.2" class="pt"/><circle cx="77.5" cy="204.4" r="2.2" class="pt"/><circle cx="190.7" cy="177.2" r="2.2" class="pt"/><circle cx="110.3" cy="91.9" r="2.2" class="pt"/><circle cx="71.9" cy="197.7" r="2.2" class="pt"/><circle cx="188.2" cy="183.9" r="2.2" class="pt"/><circle cx="118.2" cy="90.5" r="2.2" class="pt"/><circle cx="74.6" cy="201.1" r="2.2" class="pt"/><circle cx="189.6" cy="180.6" r="2.2" class="pt"/>
+<text x="82" y="24" class="lbl">A</text>
+<text x="19" y="239" class="lbl">B</text>
+<text x="291" y="239" class="lbl">C</text>
+<text x="121.1196848878748" y="241.0" class="lbl">X</text>
+<text x="181.70477938517547" y="106.64127125726085" class="lbl">Y</text>
+<text x="45.548161052283675" y="139.83353787833528" class="lbl">Z</text>
+<text x="130.1196848878748" y="85.99998367682758" class="lbl">M</text>
+<text x="96.3479912012431" y="88.86840813004011" class="lbl">U</text>
+<text x="115.17869421160681" y="79.4687172802374" class="lbl">S</text>
+<text x="56.88069105212523" y="200.67937273831967" class="lbl">V</text>
+<text x="61.59928426807082" y="215.11076369341654" class="lbl">T</text>
+<text x="73.53459039057412" y="219.35871241956673" class="lbl">N</text>
+<text x="197.69120872346593" y="178.1664457984923" class="lbl">P</text>
+<text x="197.55756118959832" y="190.56266627442457" class="lbl">R</text>
+<text x="176.24542481700365" y="197.89399759867015" class="lbl">W</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .lbl-rm { font-style: normal; }
+  .sub { font-size: 10px; }
+  .line-main { stroke: #1a2b4c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .line-aux { stroke: #4a6fa5; stroke-width: 1.2; fill: none; }
+  .line-red { stroke: #b83227; stroke-width: 1.5; fill: none; }
+  .line-dash { stroke: #555; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .pt { fill: #1a2b4c; }
+</style>
+<defs>
+  <marker id="arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#b83227"/>
+  </marker>
+</defs>
+<!-- Origin O=(55, 95) -->
+<line x1="55" y1="95" x2="55" y2="25" class="line-red" marker-end="url(#arr-p)"/>
+<line x1="55" y1="95" x2="125" y2="95" class="line-red" marker-end="url(#arr-p)"/>
+<line x1="55" y1="95" x2="215" y2="95" class="line-red" marker-end="url(#arr-p)"/>
+<line x1="55" y1="95" x2="215" y2="165" class="line-red" marker-end="url(#arr-p)"/>
+<!-- Parallelogram dashed lines -->
+<line x1="55" y1="25" x2="215" y2="95" class="line-dash"/>
+<line x1="215" y1="95" x2="215" y2="165" class="line-dash"/>
+<!-- Angle arc phi_1 -->
+<path d="M 92 95 A 37 37 0 0 1 89 110" class="line-aux"/>
+<text x="38" y="102" class="lbl-rm">O</text>
+<text x="26" y="32" class="lbl">U<tspan class="sub" dy="3">1</tspan></text>
+<text x="108" y="87" class="lbl">I</text>
+<text x="218" y="88" class="lbl">U</text>
+<text x="200" y="182" class="lbl">U<tspan class="sub" dy="3">2</tspan></text>
+<text x="98" y="112" class="lbl">&#966;<tspan class="sub" dy="3">1</tspan></text>
+</svg>

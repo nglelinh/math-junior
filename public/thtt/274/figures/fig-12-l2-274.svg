@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 90" width="420" height="90">
+  <style>
+    .lbl { font-family: 'Times New Roman', serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .sub { font-size: 11px; }
+  </style>
+  <!-- Left wire to ammeter -->
+  <line x1="20" y1="42" x2="48" y2="42" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="62" cy="42" r="14" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="57" y="47" class="lbl">a</text>
+  <!-- Wire to A and coil L0 -->
+  <line x1="76" y1="42" x2="122" y2="42" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="100" cy="42" r="2.8" fill="#0f172a"/>
+  <text x="95" y="64" class="lbl">A</text>
+  <!-- Coil L0 (5 loops) -->
+  <path d="M 122 42 C 122 26, 134 26, 134 42 C 134 26, 146 26, 146 42 C 146 26, 158 26, 158 42 C 158 26, 170 26, 170 42 C 170 26, 182 26, 182 42" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="144" y="66" class="lbl">L<tspan dy="4" class="sub">0</tspan></text>
+  <!-- Wire to M and capacitor C0 -->
+  <line x1="182" y1="42" x2="232" y2="42" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="208" cy="42" r="2.8" fill="#0f172a"/>
+  <text x="201" y="64" class="lbl">M</text>
+  <!-- Capacitor plates -->
+  <line x1="232" y1="28" x2="232" y2="56" stroke="#1e293b" stroke-width="2"/>
+  <line x1="240" y1="28" x2="240" y2="56" stroke="#1e293b" stroke-width="2"/>
+  <text x="229" y="75" class="lbl">C<tspan dy="4" class="sub">0</tspan></text>
+  <!-- Wire to N and box X -->
+  <line x1="240" y1="42" x2="292" y2="42" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="268" cy="42" r="2.8" fill="#0f172a"/>
+  <text x="262" y="64" class="lbl">N</text>
+  <!-- Box X -->
+  <rect x="292" y="29" width="54" height="26" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="313" y="47" class="lbl">X</text>
+  <!-- Wire to B -->
+  <line x1="346" y1="42" x2="395" y2="42" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="378" cy="42" r="2.8" fill="#0f172a"/>
+  <text x="373" y="64" class="lbl">B</text>
+</svg>

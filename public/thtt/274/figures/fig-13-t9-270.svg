@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+  <style>
+    .lbl { font-family: 'Times New Roman', serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .sub { font-size: 11px; }
+  </style>
+  <polygon points="145,25 35,195 225,195" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="145" y1="25" x2="145.0" y2="195.0" stroke="#0f766e" stroke-width="1.4"/>
+  <line x1="35" y1="195" x2="190.6" y2="121.8" stroke="#0f766e" stroke-width="1.4"/>
+  <line x1="225" y1="195" x2="91.1" y2="108.3" stroke="#0f766e" stroke-width="1.4"/>
+  <polyline points="145.0,188.0 152.0,188.0 152.0,195.0" fill="none" stroke="#334155" stroke-width="1"/>
+  <polyline points="184.2,124.8 181.2,118.4 187.6,115.5" fill="none" stroke="#334155" stroke-width="1"/>
+  <polyline points="97.0,112.1 100.8,106.3 94.9,102.5" fill="none" stroke="#334155" stroke-width="1"/>
+  <circle cx="145.0" cy="143.2" r="2.8" fill="#b91c1c"/>
+  <text x="140" y="18" class="lbl">A</text>
+  <text x="20" y="207" class="lbl">B</text>
+  <text x="230" y="207" class="lbl">C</text>
+  <text x="139.0" y="213.0" class="lbl">A<tspan dy="3" class="sub">1</tspan></text>
+  <text x="196.6" y="123.8" class="lbl">B<tspan dy="3" class="sub">1</tspan></text>
+  <text x="71.1" y="106.3" class="lbl">C<tspan dy="3" class="sub">1</tspan></text>
+  <text x="127.0" y="147.2" class="lbl" fill="#b91c1c">H</text>
+</svg>

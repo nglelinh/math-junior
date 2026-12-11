@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs></defs>
+  
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  
+  <!-- Parallelepiped vertices:
+       Top face: D=(75,45), Q=(235,45), A=(195,90), N=(35,90)
+       Bottom face: P=(75,180), C=(235,180), M=(195,225), B=(35,225) -->
+  <!-- Visible edges of parallelepiped -->
+  <polygon points="75,45 235,45 195,90 35,90" class="thin"/>
+  <line x1="35" y1="90" x2="35" y2="225" class="thin"/>
+  <line x1="195" y1="90" x2="195" y2="225" class="thin"/>
+  <line x1="235" y1="45" x2="235" y2="180" class="thin"/>
+  <line x1="35" y1="225" x2="195" y2="225" class="thin"/>
+  <line x1="195" y1="225" x2="235" y2="180" class="thin"/>
+  <!-- Hidden edges of parallelepiped -->
+  <line x1="75" y1="45" x2="75" y2="180" class="dash"/>
+  <line x1="75" y1="180" x2="35" y2="225" class="dash"/>
+  <line x1="75" y1="180" x2="235" y2="180" class="dash"/>
+  <!-- Tetrahedron ABCD edges (diagonals of the 6 faces) -->
+  <line x1="195" y1="90" x2="35" y2="225" class="accent"/> <!-- AB -->
+  <line x1="195" y1="90" x2="235" y2="180" class="accent"/> <!-- AC -->
+  <line x1="195" y1="90" x2="75" y2="45" class="accent"/>   <!-- AD -->
+  <line x1="35" y1="225" x2="235" y2="180" class="dash"/>   <!-- BC -->
+  <line x1="35" y1="225" x2="75" y2="45" class="accent"/>   <!-- BD -->
+  <line x1="75" y1="45" x2="235" y2="180" class="accent"/>  <!-- CD -->
+  <!-- Altitudes AK (to bottom face BMCP) and AH (to left face BNDP) -->
+  <line x1="195" y1="90" x2="165" y2="225" class="thin"/> <!-- AK -->
+  <line x1="195" y1="90" x2="45" y2="125" class="thin"/>  <!-- AH -->
+  <!-- Labels -->
+  <text x="66" y="38" class="lbl">D</text>
+  <text x="240" y="44" class="lbl">Q</text>
+  <text x="200" y="88" class="lbl">A</text>
+  <text x="18" y="94" class="lbl">N</text>
+  <text x="80" y="176" class="lbl">P</text>
+  <text x="242" y="185" class="lbl">C</text>
+  <text x="198" y="242" class="lbl">M</text>
+  <text x="24" y="242" class="lbl">B</text>
+  <text x="158" y="242" class="lbl">K</text>
+  <text x="22" y="130" class="lbl">H</text>
+
+</svg>

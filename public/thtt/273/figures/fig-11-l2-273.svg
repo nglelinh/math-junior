@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 155">
+<style>
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2433; }
+  .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2433; }
+  .cap { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; font-weight: bold; fill: #0d5c75; }
+  .main { stroke: #0d5c75; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #0d5c75; stroke-width: 1.2; fill: none; stroke-dasharray: 5 3; }
+  .red { stroke: #b8324a; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .red-dash { stroke: #b8324a; stroke-width: 1.2; fill: none; stroke-dasharray: 5 3; }
+  .axis { stroke: #2c5282; stroke-width: 1.3; fill: none; }
+  .dot { fill: #0d5c75; }
+  .rdot { fill: #b8324a; }
+</style>
+<line x1="20" y1="78" x2="395" y2="78" class="aux"/>
+<text x="155" y="71" class="txt">Trục chính của kính</text>
+<line x1="46" y1="44" x2="46" y2="112" class="main"/>
+<polyline points="42,52 46,44 50,52" class="main"/>
+<text x="41" y="37" class="lbl">A</text>
+<text x="41" y="127" class="lbl">B</text>
+<text x="36" y="144" class="txt">Vật</text>
+<line x1="92" y1="36" x2="310" y2="36" class="main"/>
+<line x1="92" y1="120" x2="310" y2="120" class="main"/>
+<line x1="92" y1="36" x2="92" y2="120" class="main"/>
+<polyline points="88,43 92,36 96,43" class="main"/>
+<polyline points="88,113 92,120 96,113" class="main"/>
+<text x="86" y="28" class="lbl">N</text>
+<text x="85" y="138" class="lbl">M</text>
+<line x1="310" y1="36" x2="310" y2="120" class="main"/>
+<polyline points="306,43 310,36 314,43" class="main"/>
+<polyline points="306,113 310,120 314,113" class="main"/>
+<text x="304" y="28" class="lbl">Q</text>
+<text x="304" y="138" class="lbl">P</text>
+<text x="198" y="138" class="lbl">l</text>
+<line x1="354" y1="24" x2="354" y2="68" stroke="#0d5c75" stroke-width="2.2"/>
+<line x1="354" y1="88" x2="354" y2="132" stroke="#0d5c75" stroke-width="2.2"/>
+<text x="348" y="18" class="lbl">D</text>
+<text x="336" y="68" class="lbl">m</text>
+<text x="340" y="96" class="lbl">n</text>
+<text x="366" y="75" class="txt">Mắt</text>
+</svg>

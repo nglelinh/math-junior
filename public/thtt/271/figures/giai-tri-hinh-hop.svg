@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300" height="210">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs></defs>
+  
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  
+  <!-- Front face: (45,80) to (225,165), width c=180, height a=85 -->
+  <!-- Depth offset for b: (+40, -45) -->
+  <!-- Back-top face -->
+  <polygon points="45,80 85,35 265,35 225,80" fill="#f8fafc" stroke="#0369a1" stroke-width="1.6"/>
+  <!-- Front face -->
+  <rect x="45" y="80" width="180" height="85" fill="#ffffff" stroke="#0369a1" stroke-width="1.8"/>
+  <!-- Right face -->
+  <polygon points="225,80 265,35 265,120 225,165" fill="#f1f5f9" stroke="#0369a1" stroke-width="1.6"/>
+  <!-- Hidden back edges -->
+  <line x1="85" y1="35" x2="85" y2="120" class="dash"/>
+  <line x1="45" y1="165" x2="85" y2="120" class="dash"/>
+  <line x1="85" y1="120" x2="265" y2="120" class="dash"/>
+  <!-- Cutting plane at x=90 from left (x_coord = 135) -->
+  <line x1="135" y1="80" x2="135" y2="165" class="accent"/>
+  <line x1="135" y1="80" x2="175" y2="35" class="accent"/>
+  <line x1="175" y1="35" x2="175" y2="120" class="dash"/>
+  <line x1="135" y1="165" x2="175" y2="120" class="dash"/>
+  <!-- Dimension labels -->
+  <text x="28" y="128" class="lbl">a</text>
+  <text x="52" y="56" class="lbl">b</text>
+  <text x="86" y="158" class="lbl">x</text>
+  <text x="168" y="158" class="lbl">c−x</text>
+  <text x="132" y="190" class="lbl">c</text>
+
+</svg>

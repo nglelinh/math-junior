@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210">
+
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2332; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2332; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #1a2332; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a2332"/>
+    </marker>
+  </defs>
+  <!-- Axes -->
+  <line x1="35" y1="35" x2="290" y2="35" class="line" marker-end="url(#arr)"/>
+  <line x1="65" y1="20" x2="65" y2="190" class="line" marker-end="url(#arr)"/>
+  <!-- Inclined plane -->
+  <line x1="65" y1="35" x2="285" y2="162.0" class="line"/>
+  <line x1="65" y1="162.0" x2="285" y2="162.0" class="thin"/>
+  <!-- Parabolic trajectory -->
+  <path d="M 65 35 Q 140 35 215.0 121.6" class="accent"/>
+  <!-- Dashed projections -->
+  <line x1="215.0" y1="35" x2="215.0" y2="121.6" class="dash"/>
+  <line x1="65" y1="121.6" x2="215.0" y2="121.6" class="dash"/>
+  <!-- Angle alpha arc -->
+  <path d="M 250 162.0 A 35 35 0 0 1 255 145.0" class="thin"/>
+  <circle cx="215.0" cy="121.6" r="2.6" fill="#b91c1c"/>
+  <!-- Labels -->
+  <text x="68" y="28" class="lbl">O &#x2261; A</text>
+  <text x="294" y="39" class="lbl">x</text>
+  <text x="72" y="192" class="lbl">y</text>
+  <text x="197.0" y="27" class="lbl-sm" font-style="italic">x<tspan dy="2" font-size="9" font-style="normal">1</tspan><tspan dy="-2"> = x</tspan><tspan dy="2" font-size="9" font-style="normal">2</tspan></text>
+  <text x="15" y="125.6" class="lbl-sm" font-style="italic">y<tspan dy="2" font-size="9" font-style="normal">1</tspan><tspan dy="-2"> = y</tspan><tspan dy="2" font-size="9" font-style="normal">2</tspan></text>
+  <text x="236" y="158.0" class="lbl">&#x03B1;</text>
+</svg>

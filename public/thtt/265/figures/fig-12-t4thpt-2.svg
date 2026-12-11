@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 275" width="345" height="275">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+      .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+      .dot { fill: #0f172a; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="345" height="275" fill="#ffffff"/>
+
+  <!-- Outer triangle A''B''C'' -->
+  <polygon points="220.0,26.0 35.0,245.0 312.0,245.0" class="line"/>
+  <!-- Medial triangle A'B'C' -->
+  <polygon points="173.5,245.0 266.0,135.5 127.5,135.5" class="blue"/>
+  <!-- Inner triangle ABC -->
+  <polygon points="196.8,135.5 150.5,190.2 219.8,190.2" class="accent"/>
+  <!-- Altitudes AA1, BB1, CC1 -->
+  <line x1="196.8" y1="135.5" x2="196.8" y2="245.0" class="thin"/>
+  <line x1="150.5" y1="190.2" x2="268.2" y2="140.8" class="thin"/>
+  <line x1="219.8" y1="190.2" x2="138.9" y2="122.0" class="thin"/>
+  <!-- Dots -->
+  <circle cx="196.8" cy="170.8" r="2.2" class="dot"/>
+  <circle cx="189.0" cy="172.0" r="2.2" class="dot"/>
+  <!-- Labels -->
+  <text x="216.0" y="20.0" class="lbl">A''</text>
+  <text x="17.0" y="261.0" class="lbl">B''</text>
+  <text x="316.0" y="261.0" class="lbl">C''</text>
+  <text x="167.5" y="261.0" class="lbl">A'</text>
+  <text x="271.0" y="133.5" class="lbl">B'</text>
+  <text x="109.5" y="133.5" class="lbl">C'</text>
+  <text x="193.8" y="129.5" class="lbl">A</text>
+  <text x="136.5" y="200.2" class="lbl">B</text>
+  <text x="224.8" y="200.2" class="lbl">C</text>
+  <text x="192.8" y="261.0" class="lbl">A&#x2081;</text>
+  <text x="274.2" y="146.8" class="lbl">B&#x2081;</text>
+  <text x="120.9" y="118.0" class="lbl">C&#x2081;</text>
+  <text x="201.8" y="168.8" class="lbl">H</text>
+  <text x="175.0" y="184.0" class="lbl">G</text>
+
+</svg>

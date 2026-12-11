@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 145">
+  <g stroke="#0369a1" stroke-width="1.4" fill="none">
+    <polygon points="165,30 30,115 275,115"/>
+    <line x1="165" y1="30" x2="152.5" y2="115"/>
+    <line x1="30" y1="115" x2="220" y2="72.5"/>
+    <line x1="275" y1="115" x2="97.5" y2="72.5"/>
+    <line x1="97.5" y1="72.5" x2="220" y2="72.5"/>
+    <line x1="158" y1="78" x2="141" y2="45"/>
+  </g>
+  <circle cx="158" cy="78" r="2.4" fill="#0369a1"/>
+  <g font-family="Georgia,serif" font-size="14" font-style="italic" fill="#1e293b">
+    <text x="166" y="23">A</text>
+    <text x="16" y="128">B</text>
+    <text x="280" y="128">C</text>
+    <text x="147" y="133">M</text>
+    <text x="226" y="70">N</text>
+    <text x="82" y="70">P</text>
+    <text x="163" y="88">I</text>
+    <text x="128" y="42">T</text>
+  </g>
+</svg>

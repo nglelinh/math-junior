@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 280">
+<style>
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2433; }
+  .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2433; }
+  .cap { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; font-weight: bold; fill: #0d5c75; }
+  .main { stroke: #0d5c75; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #0d5c75; stroke-width: 1.2; fill: none; stroke-dasharray: 5 3; }
+  .red { stroke: #b8324a; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .red-dash { stroke: #b8324a; stroke-width: 1.2; fill: none; stroke-dasharray: 5 3; }
+  .axis { stroke: #2c5282; stroke-width: 1.3; fill: none; }
+  .dot { fill: #0d5c75; }
+  .rdot { fill: #b8324a; }
+</style>
+<polygon points="120.0,28.0 48.0,118.0 165.0,240.0 288.0,62.0" class="red"/>
+<line x1="120.0" y1="28.0" x2="165.0" y2="240.0" class="red"/>
+<line x1="48.0" y1="118.0" x2="288.0" y2="62.0" class="red"/>
+<line x1="84.0" y1="73.0" x2="226.5" y2="151.0" class="red"/>
+<line x1="204.0" y1="45.0" x2="106.5" y2="179.0" class="red"/>
+<line x1="142.5" y1="134.0" x2="168.0" y2="90.0" class="red"/>
+<line x1="204.0" y1="45.0" x2="226.5" y2="151.0" class="red"/>
+<line x1="142.5" y1="134.0" x2="204.0" y2="45.0" class="red"/>
+<line x1="168.0" y1="90.0" x2="226.5" y2="151.0" class="red"/>
+<line x1="84.0" y1="73.0" x2="106.5" y2="179.0" class="red"/>
+<line x1="142.5" y1="134.0" x2="84.0" y2="73.0" class="red"/>
+<line x1="168.0" y1="90.0" x2="106.5" y2="179.0" class="red"/>
+<text x="108.0" y="24.0" class="lbl">A</text>
+<text x="32.0" y="123.0" class="lbl">B</text>
+<text x="171.0" y="250.0" class="lbl">C</text>
+<text x="294.0" y="66.0" class="lbl">D</text>
+<text x="68.0" y="71.0" class="lbl">M</text>
+<text x="233.5" y="161.0" class="lbl">N</text>
+<text x="206.0" y="38.0" class="lbl">P</text>
+<text x="90.5" y="189.0" class="lbl">Q</text>
+<text x="147.5" y="150.0" class="lbl">I</text>
+<text x="164.0" y="82.0" class="lbl">J</text>
+<text x="145" y="270" class="cap">Hình 1</text>
+</svg>

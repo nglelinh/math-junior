@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 250" width="265" height="250">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+      .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+      .dot { fill: #0f172a; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="265" height="250" fill="#ffffff"/>
+
+  <!-- Square ABCD -->
+  <rect x="50.0" y="40.0" width="120" height="120" class="line"/>
+  <!-- Diagonals AC and BD (dashed) -->
+  <line x1="50.0" y1="40.0" x2="170.0" y2="160.0" class="thin"/>
+  <line x1="170.0" y1="40.0" x2="50.0" y2="160.0" class="dash"/>
+  <!-- Construction lines AM, AN, CM, CN, OM, ON -->
+  <line x1="50.0" y1="40.0" x2="60.6" y2="209.4" class="accent"/>
+  <line x1="50.0" y1="40.0" x2="219.4" y2="50.6" class="accent"/>
+  <line x1="170.0" y1="160.0" x2="60.6" y2="209.4" class="thin"/>
+  <line x1="170.0" y1="160.0" x2="219.4" y2="50.6" class="thin"/>
+  <line x1="110.0" y1="100.0" x2="60.6" y2="209.4" class="blue"/>
+  <line x1="110.0" y1="100.0" x2="219.4" y2="50.6" class="blue"/>
+  <!-- Dots -->
+  <circle cx="110.0" cy="100.0" r="2.8" class="dot"/>
+  <circle cx="60.6" cy="209.4" r="2.3" class="dot"/>
+  <circle cx="219.4" cy="50.6" r="2.3" class="dot"/>
+  <!-- Labels -->
+  <text x="36.0" y="36.0" class="lbl">A</text>
+  <text x="174.0" y="36.0" class="lbl">B</text>
+  <text x="175.0" y="174.0" class="lbl">C</text>
+  <text x="35.0" y="170.0" class="lbl">D</text>
+  <text x="108.0" y="92.0" class="lbl">O</text>
+  <text x="48.6" y="225.4" class="lbl">M</text>
+  <text x="225.4" y="55.6" class="lbl">N</text>
+
+</svg>

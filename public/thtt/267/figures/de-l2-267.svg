@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150">
+  <!-- Water body -->
+  <path d="M 60,25 L 295,25 Q 272,75 295,125 L 60,125 Q 84,75 60,25 Z" fill="#e0f2fe" stroke="none"/>
+  <!-- Lens L1 (plano-convex, flat left, convex right) -->
+  <path d="M 52,25 L 60,25 Q 84,75 60,125 L 52,125 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="1.6"/>
+  <!-- Lens L2 (plano-concave, concave left, flat right) -->
+  <path d="M 295,25 L 304,25 L 304,125 L 295,125 Q 272,75 295,25 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="1.6"/>
+  <!-- Tube top and bottom walls -->
+  <line x1="52" y1="25" x2="304" y2="25" stroke="#0369a1" stroke-width="1.8"/>
+  <line x1="52" y1="125" x2="304" y2="125" stroke="#0369a1" stroke-width="1.8"/>
+  <!-- Optical axis -->
+  <line x1="20" y1="75" x2="340" y2="75" stroke="#64748b" stroke-width="1" stroke-dasharray="5,4"/>
+  <!-- Labels -->
+  <text x="90" y="70" font-family="Georgia,serif" font-size="15" font-style="italic" fill="#1e293b">L<tspan dy="3" font-size="11" font-style="normal">1</tspan></text>
+  <text x="316" y="70" font-family="Georgia,serif" font-size="15" font-style="italic" fill="#1e293b">L<tspan dy="3" font-size="11" font-style="normal">2</tspan></text>
+  <text x="178" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#0369a1">n = 4/3</text>
+</svg>

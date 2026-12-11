@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 266" width="300" height="266">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+      .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+      .dot { fill: #0f172a; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="300" height="266" fill="#ffffff"/>
+  <rect x="14" y="14" width="34" height="34" fill="#fde68a" stroke="#64748b" stroke-width="1"/>
+  <text x="31.0" y="37.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">G</text>
+  <rect x="48" y="14" width="34" height="34" fill="#ddd6fe" stroke="#64748b" stroke-width="1"/>
+  <text x="65.0" y="37.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">A</text>
+  <rect x="82" y="14" width="34" height="34" fill="#fde68a" stroke="#64748b" stroke-width="1"/>
+  <text x="99.0" y="37.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">U</text>
+  <rect x="116" y="14" width="34" height="34" fill="#fde68a" stroke="#64748b" stroke-width="1"/>
+  <text x="133.0" y="37.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">X</text>
+  <rect x="150" y="14" width="34" height="34" fill="#fbcfe8" stroke="#64748b" stroke-width="1"/>
+  <text x="167.0" y="37.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">Ơ</text>
+  <rect x="184" y="14" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="201.0" y="37.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">B</text>
+  <rect x="218" y="14" width="34" height="34" fill="#fecaca" stroke="#64748b" stroke-width="1"/>
+  <text x="235.0" y="37.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">C</text>
+  <rect x="252" y="14" width="34" height="34" fill="#e9d5ff" stroke="#64748b" stroke-width="1"/>
+  <text x="269.0" y="37.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">C</text>
+  <rect x="14" y="48" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="31.0" y="71.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">D</text>
+  <rect x="48" y="48" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="65.0" y="71.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">I</text>
+  <rect x="82" y="48" width="34" height="34" fill="#ddd6fe" stroke="#64748b" stroke-width="1"/>
+  <text x="99.0" y="71.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">C</text>
+  <rect x="116" y="48" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="133.0" y="71.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">A</text>
+  <rect x="150" y="48" width="34" height="34" fill="#fbcfe8" stroke="#64748b" stroke-width="1"/>
+  <text x="167.0" y="71.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">L</text>
+  <rect x="184" y="48" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="201.0" y="71.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">C</text>
+  <rect x="218" y="48" width="34" height="34" fill="#fecaca" stroke="#64748b" stroke-width="1"/>
+  <text x="235.0" y="71.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">Ô</text>
+  <rect x="252" y="48" width="34" height="34" fill="#e9d5ff" stroke="#64748b" stroke-width="1"/>
+  <text x="269.0" y="71.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">Ă</text>
+  <rect x="14" y="82" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="31.0" y="105.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">M</text>
+  <rect x="48" y="82" width="34" height="34" fill="#fed7aa" stroke="#64748b" stroke-width="1"/>
+  <text x="65.0" y="105.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">F</text>
+  <rect x="82" y="82" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="99.0" y="105.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">O</text>
+  <rect x="116" y="82" width="34" height="34" fill="#ddd6fe" stroke="#64748b" stroke-width="1"/>
+  <text x="133.0" y="105.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">S</text>
+  <rect x="150" y="82" width="34" height="34" fill="#fbcfe8" stroke="#64748b" stroke-width="1"/>
+  <text x="167.0" y="105.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">E</text>
+  <rect x="184" y="82" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="201.0" y="105.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">E</text>
+  <rect x="218" y="82" width="34" height="34" fill="#fecaca" stroke="#64748b" stroke-width="1"/>
+  <text x="235.0" y="105.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">S</text>
+  <rect x="252" y="82" width="34" height="34" fill="#e9d5ff" stroke="#64748b" stroke-width="1"/>
+  <text x="269.0" y="105.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">N</text>
+  <rect x="14" y="116" width="34" height="34" fill="#bbf7d0" stroke="#64748b" stroke-width="1"/>
+  <text x="31.0" y="139.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">L</text>
+  <rect x="48" y="116" width="34" height="34" fill="#fed7aa" stroke="#64748b" stroke-width="1"/>
+  <text x="65.0" y="139.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">E</text>
+  <rect x="82" y="116" width="34" height="34" fill="#bbf7d0" stroke="#64748b" stroke-width="1"/>
+  <text x="99.0" y="139.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">P</text>
+  <rect x="116" y="116" width="34" height="34" fill="#bbf7d0" stroke="#64748b" stroke-width="1"/>
+  <text x="133.0" y="139.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">N</text>
+  <rect x="150" y="116" width="34" height="34" fill="#ddd6fe" stroke="#64748b" stroke-width="1"/>
+  <text x="167.0" y="139.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">I</text>
+  <rect x="184" y="116" width="34" height="34" fill="#bbf7d0" stroke="#64748b" stroke-width="1"/>
+  <text x="201.0" y="139.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">T</text>
+  <rect x="218" y="116" width="34" height="34" fill="#fecaca" stroke="#64748b" stroke-width="1"/>
+  <text x="235.0" y="139.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">I</text>
+  <rect x="252" y="116" width="34" height="34" fill="#e9d5ff" stroke="#64748b" stroke-width="1"/>
+  <text x="269.0" y="139.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">G</text>
+  <rect x="14" y="150" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="31.0" y="173.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">A</text>
+  <rect x="48" y="150" width="34" height="34" fill="#fed7aa" stroke="#64748b" stroke-width="1"/>
+  <text x="65.0" y="173.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">C</text>
+  <rect x="82" y="150" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="99.0" y="173.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">O</text>
+  <rect x="116" y="150" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="133.0" y="173.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">V</text>
+  <rect x="150" y="150" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="167.0" y="173.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">E</text>
+  <rect x="184" y="150" width="34" height="34" fill="#ddd6fe" stroke="#64748b" stroke-width="1"/>
+  <text x="201.0" y="173.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">M</text>
+  <rect x="218" y="150" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="235.0" y="173.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">Ơ</text>
+  <rect x="252" y="150" width="34" height="34" fill="#e9d5ff" stroke="#64748b" stroke-width="1"/>
+  <text x="269.0" y="173.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">T</text>
+  <rect x="14" y="184" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="31.0" y="207.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">I</text>
+  <rect x="48" y="184" width="34" height="34" fill="#fed7aa" stroke="#64748b" stroke-width="1"/>
+  <text x="65.0" y="207.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">M</text>
+  <rect x="82" y="184" width="34" height="34" fill="#ffffff" stroke="#64748b" stroke-width="1"/>
+  <text x="99.0" y="207.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">A</text>
+  <rect x="116" y="184" width="34" height="34" fill="#bae6fd" stroke="#64748b" stroke-width="1"/>
+  <text x="133.0" y="207.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">B</text>
+  <rect x="150" y="184" width="34" height="34" fill="#bae6fd" stroke="#64748b" stroke-width="1"/>
+  <text x="167.0" y="207.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">U</text>
+  <rect x="184" y="184" width="34" height="34" fill="#bae6fd" stroke="#64748b" stroke-width="1"/>
+  <text x="201.0" y="207.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">N</text>
+  <rect x="218" y="184" width="34" height="34" fill="#ddd6fe" stroke="#64748b" stroke-width="1"/>
+  <text x="235.0" y="207.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">E</text>
+  <rect x="252" y="184" width="34" height="34" fill="#e9d5ff" stroke="#64748b" stroke-width="1"/>
+  <text x="269.0" y="207.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">O</text>
+  <rect x="14" y="218" width="34" height="34" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+  <text x="31.0" y="241.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">Đ</text>
+  <rect x="48" y="218" width="34" height="34" fill="#fed7aa" stroke="#64748b" stroke-width="1"/>
+  <text x="65.0" y="241.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">A</text>
+  <rect x="82" y="218" width="34" height="34" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+  <text x="99.0" y="241.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">L</text>
+  <rect x="116" y="218" width="34" height="34" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+  <text x="133.0" y="241.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">Ă</text>
+  <rect x="150" y="218" width="34" height="34" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+  <text x="167.0" y="241.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">M</text>
+  <rect x="184" y="218" width="34" height="34" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+  <text x="201.0" y="241.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">B</text>
+  <rect x="218" y="218" width="34" height="34" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+  <text x="235.0" y="241.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">E</text>
+  <rect x="252" y="218" width="34" height="34" fill="#ddd6fe" stroke="#64748b" stroke-width="1"/>
+  <text x="269.0" y="241.0" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#0f172a">T</text>
+</svg>

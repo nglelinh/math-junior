@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" width="340" height="220">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs></defs>
+  
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  
+  <!-- Triangle EFG with midpoints B (on EG), C (on EF), D (on FG) -->
+  <polygon points="175,30 55,180 295,180" class="accent"/>
+  <!-- Midpoints: B=(115,105), C=(175,180), D=(235,105) -->
+  <polygon points="115,105 175,180 235,105" class="accent"/>
+  <circle cx="175" cy="30" r="2.8" class="pt"/>
+  <circle cx="55" cy="180" r="2.8" class="pt"/>
+  <circle cx="295" cy="180" r="2.8" class="pt"/>
+  <circle cx="115" cy="105" r="2.8" class="pt"/>
+  <circle cx="175" cy="180" r="2.8" class="pt"/>
+  <circle cx="235" cy="105" r="2.8" class="pt"/>
+  <text x="162" y="22" class="lbl">G=A</text>
+  <text x="20" y="198" class="lbl">E=A</text>
+  <text x="285" y="198" class="lbl">F=A</text>
+  <text x="95" y="102" class="lbl">B</text>
+  <text x="170" y="202" class="lbl">C</text>
+  <text x="245" y="102" class="lbl">D</text>
+
+</svg>

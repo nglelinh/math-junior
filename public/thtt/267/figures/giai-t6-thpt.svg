@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 270">
+  <g stroke="#0369a1" stroke-width="1.4" fill="none">
+    <!-- Base ABC -->
+    <line x1="42" y1="172" x2="122" y2="232"/>
+    <line x1="122" y1="232" x2="245" y2="172"/>
+    <line x1="42" y1="172" x2="245" y2="172" stroke-dasharray="5,4"/>
+    <!-- Apex D=(142, 32) -->
+    <line x1="142" y1="32" x2="42" y2="172"/>
+    <line x1="142" y1="32" x2="122" y2="232"/>
+    <line x1="142" y1="32" x2="245" y2="172"/>
+    <!-- Line Delta through D and H=(142, 188) -->
+    <line x1="142" y1="14" x2="142" y2="255" stroke-dasharray="5,3" stroke-width="1.2"/>
+    <!-- Median AM: M=(183.5, 202) -->
+    <line x1="42" y1="172" x2="183.5" y2="202" stroke-width="1.1"/>
+    <!-- Right angle at H -->
+    <polyline points="142,178 152,180 152,190" stroke-width="1"/>
+  </g>
+  <circle cx="142" cy="188" r="2.4" fill="#0369a1"/>
+  <g font-family="Georgia,serif" font-size="14" font-style="italic" fill="#1e293b">
+    <text x="148" y="34">D</text>
+    <text x="26" y="177">A</text>
+    <text x="116" y="250">B</text>
+    <text x="250" y="177">C</text>
+    <text x="147" y="192">H</text>
+    <text x="188" y="216">M</text>
+    <text x="149" y="254" font-style="normal">(&#916;)</text>
+    <text x="80" y="96">x</text>
+    <text x="122" y="138">y</text>
+    <text x="200" y="96">z</text>
+    <text x="148" y="122">h</text>
+    <text x="72" y="214">c</text>
+    <text x="160" y="228">a</text>
+    <text x="182" y="168">b</text>
+  </g>
+</svg>

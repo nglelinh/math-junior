@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 230" width="250" height="230">
+  <style>
+    .lbl { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .sub { font-size: 10px; }
+  </style>
+  <!-- Rays Ox, Oy -->
+  <line x1="40" y1="120" x2="230" y2="35" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="40" y1="120" x2="230" y2="185" stroke="#1e293b" stroke-width="1.7"/>
+  <!-- MX, MY, HK, XY -->
+  <line x1="155" y1="108" x2="125.6" y2="42.3" stroke="#0f766e" stroke-width="1.2"/>
+  <line x1="155" y1="108" x2="123.6" y2="199.9" stroke="#0f766e" stroke-width="1.2"/>
+  <line x1="140.3" y1="75.1" x2="139.3" y2="154.0" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="125.6" y1="42.3" x2="123.6" y2="199.9" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Triangle MNP and XN, YP -->
+  <polygon points="155,108 97.0,94.5 100.8,140.8" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="125.6" y1="42.3" x2="97.0" y2="94.5" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="123.6" y1="199.9" x2="100.8" y2="140.8" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <polyline points="142.7,80.6 148.2,78.2 145.8,72.7" fill="none" stroke="#334155" stroke-width="1"/>
+  <polyline points="141.2,148.3 146.9,150.2 145.0,155.9" fill="none" stroke="#334155" stroke-width="1"/>
+  <circle cx="155" cy="108" r="2.8" fill="#0f172a"/>
+  <circle cx="125.6" cy="42.3" r="2.6" fill="#b91c1c"/>
+  <circle cx="123.6" cy="199.9" r="2.6" fill="#b91c1c"/>
+  <text x="24" y="125" class="lbl">O</text>
+  <text x="234" y="39" class="lbl">x</text>
+  <text x="234" y="189" class="lbl">y</text>
+  <text x="162" y="112" class="lbl">M</text>
+  <text x="120.6" y="35.3" class="lbl" fill="#b91c1c">X</text>
+  <text x="118.6" y="215.9" class="lbl" fill="#b91c1c">Y</text>
+  <text x="144.3" y="69.1" class="lbl">H</text>
+  <text x="145.3" y="167.0" class="lbl">K</text>
+  <text x="83.0" y="89.5" class="lbl">N</text>
+  <text x="86.8" y="154.8" class="lbl">P</text>
+  <text x="109.1" y="75.9" class="lbl">N<tspan dy="3" class="sub">0</tspan></text>
+  <text x="108.2" y="164.8" class="lbl">P<tspan dy="3" class="sub">0</tspan></text>
+</svg>

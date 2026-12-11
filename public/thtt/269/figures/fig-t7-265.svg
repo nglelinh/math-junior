@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="320" height="260" fill="#fff"/>
+  <!-- Vertices: D(145, 30), A(45, 170), B(145, 230), C(275, 170) -->
+  <line x1="45" y1="170" x2="275" y2="170" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="145" y1="30" x2="45" y2="170" stroke="#1e293b" stroke-width="2"/>
+  <line x1="145" y1="30" x2="145" y2="230" stroke="#1e293b" stroke-width="2"/>
+  <line x1="145" y1="30" x2="275" y2="170" stroke="#1e293b" stroke-width="2"/>
+  <line x1="45" y1="170" x2="145" y2="230" stroke="#1e293b" stroke-width="2"/>
+  <line x1="145" y1="230" x2="275" y2="170" stroke="#1e293b" stroke-width="2"/>
+  <!-- Point P on BC: (210, 200) -->
+  <line x1="145" y1="30" x2="210" y2="200" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="45" y1="170" x2="210" y2="200" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <!-- Point M inside: (155, 152), A1 on DP: (189, 146), D1 on AP: (162, 191) -->
+  <line x1="45" y1="170" x2="189" y2="146" stroke="#1d4ed8" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="145" y1="30" x2="162" y2="191" stroke="#1d4ed8" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <circle cx="155" cy="152" r="3" fill="#b91c1c"/>
+  <circle cx="189" cy="146" r="2.5" fill="#1d4ed8"/>
+  <circle cx="162" cy="191" r="2.5" fill="#1d4ed8"/>
+  <circle cx="210" cy="200" r="2.5" fill="#b91c1c"/>
+  <text x="140" y="22" font-family="serif" font-style="italic" font-size="15">D</text>
+  <text x="30" y="175" font-family="serif" font-style="italic" font-size="15">A</text>
+  <text x="141" y="248" font-family="serif" font-style="italic" font-size="15">B</text>
+  <text x="282" y="175" font-family="serif" font-style="italic" font-size="15">C</text>
+  <text x="159" y="146" font-family="serif" font-style="italic" font-size="14" fill="#b91c1c">M</text>
+  <text x="195" y="144" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">A₁</text>
+  <text x="150" y="206" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">D₁</text>
+  <text x="215" y="213" font-family="serif" font-style="italic" font-size="14" fill="#b91c1c">P</text>
+</svg>
