@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" width="420" height="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">
+  <rect width="420" height="140" fill="#ffffff"/>
+
+  <!-- (a) -->
+  <text x="15" y="25" font-size="12">(a)</text>
+  <polygon points="65,25 20,120 120,120" fill="none" stroke="#8e44ad" stroke-width="1.5"/>
+  <line x1="65" y1="25" x2="65" y2="120" stroke="#8e44ad" stroke-width="1.2"/>
+  <line x1="65" y1="72" x2="42" y2="72" stroke="#8e44ad" stroke-width="1.2"/>
+  <line x1="65" y1="72" x2="92" y2="72" stroke="#8e44ad" stroke-width="1.2"/>
+  <line x1="42" y1="72" x2="65" y2="120" stroke="#8e44ad" stroke-width="1.1"/>
+  <line x1="92" y1="72" x2="65" y2="120" stroke="#8e44ad" stroke-width="1.1"/>
+  <!-- (b) -->
+  <text x="155" y="25" font-size="12">(b)</text>
+  <polygon points="200,25 160,120 255,120" fill="none" stroke="#8e44ad" stroke-width="1.5"/>
+  <line x1="200" y1="25" x2="200" y2="120" stroke="#8e44ad" stroke-width="1.2"/>
+  <line x1="160" y1="120" x2="227" y2="72" stroke="#8e44ad" stroke-width="1.1"/>
+  <line x1="200" y1="72" x2="255" y2="120" stroke="#8e44ad" stroke-width="1.1"/>
+  <!-- (c) -->
+  <text x="295" y="25" font-size="12">(c)</text>
+  <polygon points="315,25 290,120 405,120" fill="none" stroke="#8e44ad" stroke-width="1.5"/>
+  <line x1="315" y1="25" x2="345" y2="120" stroke="#8e44ad" stroke-width="1.2"/>
+  <line x1="345" y1="120" x2="360" y2="72" stroke="#8e44ad" stroke-width="1.2"/>
+  <text x="328" y="65" font-size="10">1</text>
+  <text x="322" y="95" font-size="10">1</text>
+  <text x="345" y="102" font-size="10">1</text>
+  <text x="372" y="114" font-size="10">2</text>
+
+</svg>

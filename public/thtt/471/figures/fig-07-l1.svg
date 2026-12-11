@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 20 200 170" width="100%" style="max-width:520px;display:block;margin:auto;font-family:'Times New Roman',serif;">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/></marker></defs>
+<line x1="40.00" y1="170.00" x2="220.00" y2="170.00" stroke="#64748b" stroke-width="1.5"/>
+<line x1="45.00" y1="170.00" x2="38.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="55.00" y1="170.00" x2="48.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="65.00" y1="170.00" x2="58.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="75.00" y1="170.00" x2="68.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="85.00" y1="170.00" x2="78.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="95.00" y1="170.00" x2="88.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="105.00" y1="170.00" x2="98.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="115.00" y1="170.00" x2="108.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="125.00" y1="170.00" x2="118.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="135.00" y1="170.00" x2="128.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="145.00" y1="170.00" x2="138.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="155.00" y1="170.00" x2="148.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="165.00" y1="170.00" x2="158.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="175.00" y1="170.00" x2="168.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="185.00" y1="170.00" x2="178.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="195.00" y1="170.00" x2="188.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="205.00" y1="170.00" x2="198.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="215.00" y1="170.00" x2="208.00" y2="178.00" stroke="#94a3b8" stroke-width="1.0"/>
+<line x1="135.00" y1="35.00" x2="75.00" y2="170.00" stroke="#0284c7" stroke-width="1.5"/>
+<rect x="132" y="35" width="6" height="135" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+<path d="M 135 65 A 30 30 0 0 1 122 62" fill="none" stroke="#0f172a" stroke-width="1.1"/>
+<text x="113.0" y="76.0" font-size="14" font-style="italic" fill="#0f172a">α</text>
+<line x1="138" y1="90" x2="185" y2="90" stroke="#0284c7" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="145.0" y="38.0" font-size="14" font-style="italic" fill="#0f172a">A</text>
+<text x="145.0" y="165.0" font-size="14" font-style="italic" fill="#0f172a">B</text>
+<text x="145.0" y="85.0" font-size="14" font-style="italic" fill="#0f172a">C</text>
+<text x="162.0" y="108.0" font-size="14" font-style="italic" fill="#0f172a">F⃗</text>
+</svg>
