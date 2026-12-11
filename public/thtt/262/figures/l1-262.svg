@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 130" width="325" height="130">
+
+  <style>
+    .axis { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .green { stroke: #047857; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #b91c1c; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #334155; font-style: italic; }
+  </style>
+
+  <rect width="325" height="130" fill="#ffffff"/>
+
+  <!-- Main left wire A to L to D -->
+  <line x1="30" y1="60" x2="60" y2="60" class="line"/>
+  <path d="M 60,60 A 7,9 0 1,1 74,60 A 7,9 0 1,1 88,60 A 7,9 0 1,1 102,60 A 7,9 0 1,1 116,60 " class="line"/>
+  <line x1="116" y1="60" x2="145" y2="60" class="line"/>
+  <text x="84" y="80" class="lbl">L</text>
+
+  <!-- Parallel branches D to B -->
+  <line x1="145" y1="30" x2="145" y2="90" class="line"/>
+  <line x1="265" y1="30" x2="265" y2="90" class="line"/>
+  <!-- Top branch: R -->
+  <line x1="145" y1="30" x2="185" y2="30" class="line"/>
+    <rect x="185" y="23.0" width="40" height="14" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+
+  <line x1="225" y1="30" x2="265" y2="30" class="line"/>
+  <text x="200" y="18" class="lbl">R</text>
+  <!-- Bottom branch: variable C -->
+  <line x1="145" y1="90" x2="200" y2="90" class="line"/>
+  <line x1="200" y1="76" x2="200" y2="104" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="210" y1="76" x2="210" y2="104" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="210" y1="90" x2="265" y2="90" class="line"/>
+  <!-- Variable arrow across C -->
+  <line x1="191" y1="103" x2="220" y2="75" class="accent"/>
+  <polygon points="222,73 215,75 219,80" fill="#b91c1c"/>
+  <text x="201" y="117" class="lbl">C</text>
+
+  <!-- Right terminal B -->
+  <line x1="265" y1="60" x2="295" y2="60" class="line"/>
+
+  <!-- Nodes -->
+  <circle cx="30" cy="60" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="24" y="78" class="lbl">A</text>
+  <circle cx="145" cy="60" r="2.5" class="pt"/>
+  <text x="131" y="76" class="lbl">D</text>
+  <circle cx="295" cy="60" r="2.8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="290" y="78" class="lbl">B</text>
+
+</svg>

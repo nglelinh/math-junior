@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <style>
+    .solid { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .axis { stroke: #0f766e; stroke-width: 1.3; fill: none; }
+    .locus { stroke: #dc2626; stroke-width: 2; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+  </style>
+  <!-- A'=(120, 175), B'=(60, 215), D'=(245, 175), C'=(185, 215) -->
+  <!-- A=(120, 55), B=(60, 95), D=(245, 55), C=(185, 95) -->
+  <!-- Axes from A' -->
+  <line x1="120" y1="175" x2="35" y2="232" class="axis"/>
+  <line x1="120" y1="175" x2="285" y2="175" class="axis"/>
+  <line x1="120" y1="175" x2="120" y2="20" class="axis"/>
+  <!-- Cube edges -->
+  <polygon points="60,95 185,95 245,55 120,55" class="solid"/>
+  <line x1="60" y1="95" x2="60" y2="215" class="solid"/>
+  <line x1="185" y1="95" x2="185" y2="215" class="solid"/>
+  <line x1="245" y1="55" x2="245" y2="175" class="solid"/>
+  <line x1="60" y1="215" x2="185" y2="215" class="solid"/>
+  <line x1="185" y1="215" x2="245" y2="175" class="solid"/>
+  <line x1="120" y1="55" x2="120" y2="175" class="dashed"/>
+  <line x1="120" y1="175" x2="60" y2="215" class="dashed"/>
+  <line x1="120" y1="175" x2="245" y2="175" class="dashed"/>
+  <!-- M on A'B' (m=0.6): (120-36, 175+24)=(84, 199) -->
+  <!-- N on A'D' (n=0.4): (120+50, 175)=(170, 175) -->
+  <line x1="120" y1="55" x2="84" y2="199" class="dashed"/>
+  <line x1="120" y1="55" x2="170" y2="175" class="dashed"/>
+  <line x1="84" y1="199" x2="170" y2="175" class="dashed"/>
+  <!-- I1=(1/2, 0, 1/2) -> A' + 0.5*(B'-A') + 0.5*(A-A') = (90, 135) -->
+  <!-- I2=(0, 1/2, 1/2) -> A' + 0.5*(D'-A') + 0.5*(A-A') = (182.5, 115) -->
+  <!-- I=(m/2, n/2, 1/2) -> (127, 127) -->
+  <line x1="90" y1="135" x2="182.5" y2="115" class="locus"/>
+  <circle cx="90" cy="135" r="2.8" fill="#fff" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="182.5" cy="115" r="2.8" fill="#fff" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="127" cy="127" r="2.5" fill="#dc2626"/>
+  <circle cx="84" cy="199" r="2.2" class="pt"/>
+  <circle cx="170" cy="175" r="2.2" class="pt"/>
+  <text x="125" y="50" class="lbl">A</text>
+  <text x="45" y="96" class="lbl">B</text>
+  <text x="188" y="91" class="lbl">C</text>
+  <text x="250" y="53" class="lbl">D</text>
+  <text x="124" y="170" class="lbl">A'</text>
+  <text x="45" y="220" class="lbl">B'</text>
+  <text x="188" y="228" class="lbl">C'</text>
+  <text x="249" y="191" class="lbl">D'</text>
+  <text x="86" y="213" class="lbl">M</text>
+  <text x="166" y="191" class="lbl">N</text>
+  <text x="72" y="140" class="lbl">I₁</text>
+  <text x="186" y="122" class="lbl">I₂</text>
+  <text x="125" y="120" class="lbl">I</text>
+  <text x="26" y="242" class="lbl">x</text>
+  <text x="288" y="180" class="lbl">y</text>
+  <text x="110" y="24" class="lbl">z</text>
+</svg>

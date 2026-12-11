@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <style>
+    text { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #1a202c; }
+    .sub { font-size: 10px; font-style: normal; }
+    .wedge { stroke: #c53030; stroke-width: 1.7; fill: #fff5f5; }
+    .floor { stroke: #c53030; stroke-width: 1.6; fill: none; }
+    .block { stroke: #1e3a5f; stroke-width: 1.5; fill: #bee3f8; }
+  </style>
+  <polygon points="60.0,25.0 97.5,90.0 182.5,175.0 60.0,175.0" class="wedge"/>
+  <line x1="25" y1="175" x2="225" y2="175" class="floor"/>
+  <line x1="30" y1="175" x2="22" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="40" y1="175" x2="32" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="50" y1="175" x2="42" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="60" y1="175" x2="52" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="70" y1="175" x2="62" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="80" y1="175" x2="72" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="90" y1="175" x2="82" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="100" y1="175" x2="92" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="110" y1="175" x2="102" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="120" y1="175" x2="112" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="130" y1="175" x2="122" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="140" y1="175" x2="132" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="150" y1="175" x2="142" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="160" y1="175" x2="152" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="170" y1="175" x2="162" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="180" y1="175" x2="172" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="190" y1="175" x2="182" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="200" y1="175" x2="192" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="210" y1="175" x2="202" y2="185" stroke="#c53030" stroke-width="1.1"/><line x1="220" y1="175" x2="212" y2="185" stroke="#c53030" stroke-width="1.1"/>
+  <!-- Small block N on slope AB near A -->
+  <g transform="translate(71, 44) rotate(60)">
+    <rect x="-8" y="-12" width="16" height="10" class="block"/>
+  </g>
+  <!-- Angle arcs -->
+  <path d="M 60.0,55.0 A 30,30 0 0,0 75.0,51.0" stroke="#1e3a5f" stroke-width="1.1" fill="none"/>
+  <path d="M 154.5,175.0 A 28,28 0 0,1 162.5,155.0" stroke="#1e3a5f" stroke-width="1.1" fill="none"/>
+  <text x="45.0" y="29.0">A</text>
+  <text x="104.5" y="88.0">B</text>
+  <text x="188.5" y="171.0">C</text>
+  <text x="44.0" y="171.0">D</text>
+  <text x="86" y="42">N</text>
+  <text x="64.0" y="71.0">θ<tspan class="sub" dy="3">1</tspan></text>
+  <text x="138.5" y="167.0">θ<tspan class="sub" dy="3">2</tspan></text>
+</svg>

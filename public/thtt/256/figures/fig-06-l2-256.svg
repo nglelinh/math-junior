@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" width="340" height="210">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111827; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bold { font-weight: bold; }
+    .line { stroke: #1f2937; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .dash { stroke: #6b7280; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1f2937; }
+    .grid { stroke: #374151; stroke-width: 1.4; fill: none; }
+    .shade { fill: #e5e7eb; }
+  </style>
+
+
+  <!-- Top branch: C and R in series, node D between them -->
+  <line x1="45" y1="45" x2="112" y2="45" class="line"/>
+  <!-- Capacitor C -->
+  <line x1="112" y1="32" x2="112" y2="58" class="line"/>
+  <line x1="120" y1="32" x2="120" y2="58" class="line"/>
+  <text x="110" y="25" class="it">C</text>
+  <!-- Wire to D and R -->
+  <line x1="120" y1="45" x2="200" y2="45" class="line"/>
+  <circle cx="165" cy="45" r="2.5" class="pt"/>
+  <text x="160" y="34" class="it">D</text>
+  <!-- Resistor R -->
+  <rect x="200" y="37" width="48" height="16" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="219" y="28" class="it">R</text>
+  <line x1="248" y1="45" x2="295" y2="45" class="line"/>
+  <!-- Vertical sides -->
+  <line x1="45" y1="45" x2="45" y2="170" class="line"/>
+  <line x1="295" y1="45" x2="295" y2="170" class="line"/>
+  <!-- Rheostat AB in middle -->
+  <line x1="45" y1="125" x2="80" y2="125" class="line"/>
+  <rect x="80" y="117" width="180" height="16" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="260" y1="125" x2="295" y2="125" class="line"/>
+  <text x="72" y="112" class="it">A</text>
+  <text x="260" y="112" class="it">B</text>
+  <!-- Slider Q connected via Voltmeter V to D -->
+  <line x1="165" y1="45" x2="165" y2="68" class="line"/>
+  <circle cx="165" cy="80" r="12" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="160" y="85" class="sm bold">V</text>
+  <line x1="165" y1="92" x2="165" y2="105" class="line"/>
+  <line x1="165" y1="105" x2="140" y2="105" class="line"/>
+  <line x1="140" y1="105" x2="140" y2="117" class="line"/>
+  <polygon points="140,117 136,110 144,110" fill="#1f2937"/>
+  <text x="135" y="148" class="it">Q</text>
+  <!-- Bottom source terminals M, N -->
+  <line x1="45" y1="170" x2="135" y2="170" class="line"/>
+  <line x1="205" y1="170" x2="295" y2="170" class="line"/>
+  <circle cx="135" cy="170" r="3" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="205" cy="170" r="3" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="128" y="192" class="it">M</text>
+  <text x="198" y="192" class="it">N</text>
+
+</svg>

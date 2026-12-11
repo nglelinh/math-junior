@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" width="340" height="240">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111827; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bold { font-weight: bold; }
+    .line { stroke: #1f2937; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .dash { stroke: #6b7280; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1f2937; }
+    .grid { stroke: #374151; stroke-width: 1.4; fill: none; }
+    .shade { fill: #e5e7eb; }
+  </style>
+
+
+  <!-- Tetrahedron ABCD with axes Ax (through B), Ay (through C), Az (through D) -->
+  <!-- A(165,30), B(85,145), C(190,195), D(270,145) -->
+  <line x1="165" y1="30" x2="65" y2="174" class="line"/>
+  <line x1="165" y1="30" x2="196" y2="220" class="line"/>
+  <line x1="165" y1="30" x2="295" y2="173" class="line"/>
+  <line x1="85" y1="145" x2="190" y2="195" class="line"/>
+  <line x1="190" y1="195" x2="270" y2="145" class="line"/>
+  <line x1="85" y1="145" x2="270" y2="145" class="dash"/>
+  <!-- Line Delta intersecting faces at D1, C1, B1, A1 -->
+  <line x1="45" y1="45" x2="305" y2="188" class="accent"/>
+  <circle cx="165" cy="30" r="2.5" class="pt"/>
+  <circle cx="85" cy="145" r="2.5" class="pt"/>
+  <circle cx="190" cy="195" r="2.5" class="pt"/>
+  <circle cx="270" cy="145" r="2.5" class="pt"/>
+  <circle cx="72" cy="60" r="2.5" class="pt"/>
+  <circle cx="152" cy="104" r="2.5" class="pt"/>
+  <circle cx="210" cy="136" r="2.5" class="pt"/>
+  <circle cx="282" cy="175" r="2.5" class="pt"/>
+  <text x="160" y="21" class="it">A</text>
+  <text x="70" y="147" class="it">B</text>
+  <text x="174" y="205" class="it">C</text>
+  <text x="275" y="143" class="it">D</text>
+  <text x="58" y="188" class="it">x</text>
+  <text x="197" y="232" class="it">y</text>
+  <text x="300" y="177" class="it">z</text>
+  <text x="42" y="64" class="it">&#916;</text>
+  <text x="74" y="52" class="sm it">D<tspan dy="3">1</tspan></text>
+  <text x="155" y="98" class="sm it">C<tspan dy="3">1</tspan></text>
+  <text x="215" y="131" class="sm it">B<tspan dy="3">1</tspan></text>
+  <text x="272" y="192" class="sm it">A<tspan dy="3">1</tspan></text>
+
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 215" width="270" height="215">
+  <style>
+    text { font-family: "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #1a202c; }
+    .line { stroke: #c53030; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #c53030; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .vec { stroke: #1e3a5f; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1e3a5f; }
+  </style>
+  <polygon points="120.0,28.0 35.0,130.0 160.0,192.0" class="line"/>
+  <line x1="120.0" y1="28.0" x2="235.0" y2="130.0" class="line"/>
+  <line x1="160.0" y1="192.0" x2="235.0" y2="130.0" class="line"/>
+  <line x1="35.0" y1="130.0" x2="235.0" y2="130.0" class="dash"/>
+  <line x1="113.0" y1="126.0" x2="211.0" y2="102.0" class="vec"/>
+  <circle cx="113.0" cy="126.0" r="2.6" class="pt"/>
+  <circle cx="137.5" cy="120.0" r="2.6" class="pt"/>
+  <circle cx="162.0" cy="114.0" r="2.6" class="pt"/>
+  <circle cx="211.0" cy="102.0" r="2.6" class="pt"/>
+  <text x="106.0" y="32.0">A</text>
+  <text x="19.0" y="140.0">B</text>
+  <text x="164.0" y="204.0">C</text>
+  <text x="241.0" y="136.0">D</text>
+  <text x="99.0" y="141.0">M</text>
+  <text x="129.5" y="136.0">G</text>
+  <text x="158.0" y="131.0">O</text>
+  <text x="217.0" y="104.0">N</text>
+</svg>

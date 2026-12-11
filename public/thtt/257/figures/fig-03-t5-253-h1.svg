@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 235" width="290" height="235">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-rose { fill: #fecdd3; fill-opacity: 0.35; }
+    .pt { fill: #1e3a5f; }
+    .pt-red { fill: #b91c1c; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 13px; }
+    .lbl { font-family: sans-serif; font-size: 13px; fill: #334155; }
+  </style>
+
+
+  <polygon points="145,25 40,207 250,207" class="line"/>
+  <circle cx="145.0" cy="146.3" r="60.7" class="line fill-soft"/>
+  <line x1="92.5" y1="116.0" x2="197.5" y2="116.0" class="thin"/>
+  <line x1="50.6" y1="207.0" x2="150.3" y2="34.2" class="accent"/>
+  <line x1="182.4" y1="207.0" x2="111.2" y2="83.6" class="accent"/>
+  <line x1="105.9" y1="92.8" x2="184.1" y2="92.8" class="dash"/>
+  <circle cx="116.5" cy="92.8" r="2.8" class="pt-red"/>
+  <text x="140" y="18" class="it">A</text>
+  <text x="25" y="215" class="it">B</text>
+  <text x="256" y="215" class="it">C</text>
+  <text x="140" y="224" class="it">H</text>
+  <text x="76.5" y="120.0" class="it">E</text>
+  <text x="204.5" y="120.0" class="it">F</text>
+  <text x="106.51872519098929" y="84.76784603322511" class="it">M</text>
+  <text x="45.615559440926845" y="224.0" class="it">P</text>
+  <text x="177.42189094105174" y="224.0" class="it">Q</text>
+  <text x="156.30777972046343" y="32.200151515469955" class="it">T</text>
+  <text x="96.21094547052586" y="81.56769451775519" class="it">J</text>
+  <text x="91.90316575006243" y="96.76784603322511" class="it">I</text>
+  <text x="190.09683424993756" y="96.76784603322511" class="it">N</text>
+  <text x="92.11555944092684" y="130.0" class="it sm">U</text>
+  <text x="133.9218909410517" y="130.0" class="it sm">V</text>
+
+</svg>

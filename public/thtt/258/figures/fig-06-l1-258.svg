@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 232" width="360" height="232">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #047857; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-r { fill: #b91c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-r { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #334155; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-weight: bold; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+  </style>
+
+  <!-- Outer frame: x=50..310, y=45..195 -->
+  <!-- Top branch: E1, r1 and R -->
+  <line x1="50" y1="45" x2="105" y2="45" class="line"/>
+  <line x1="105" y1="33" x2="105" y2="57" class="line"/>
+  <line x1="112" y1="38" x2="112" y2="52" stroke="#1e293b" stroke-width="3"/>
+  <text x="108" y="26" text-anchor="middle" class="lbl-sm">E₁, r₁</text>
+  <line x1="112" y1="45" x2="180" y2="45" class="line"/>
+  <rect x="180" y="39.0" width="32" height="12" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="196" y="33" text-anchor="middle" class="lbl-sm">R</text>
+  <line x1="212" y1="45" x2="310" y2="45" class="line"/>
+
+  <!-- Left vertical: A to bottom-left via R -->
+  <line x1="50" y1="45" x2="50" y2="115" class="line"/>
+  <circle cx="50" cy="115" r="3" class="pt"/>
+  <text x="35" y="119" class="lbl-sm">A</text>
+  <line x1="50" y1="115" x2="50" y2="135" class="line"/>
+  <rect x="44.0" y="135" width="12" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="64" y="156" class="lbl-sm">R</text>
+  <line x1="50" y1="167" x2="50" y2="195" class="line"/>
+
+  <!-- Right vertical: top-right to B to bottom-right via R -->
+  <line x1="310" y1="45" x2="310" y2="115" class="line"/>
+  <circle cx="310" cy="115" r="3" class="pt"/>
+  <text x="320" y="119" class="lbl-sm">B</text>
+  <line x1="310" y1="115" x2="310" y2="135" class="line"/>
+  <rect x="304.0" y="135" width="12" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="324" y="156" class="lbl-sm">R</text>
+  <line x1="310" y1="167" x2="310" y2="195" class="line"/>
+
+  <!-- Middle horizontal A-C-B: A1, R, C, K -->
+  <line x1="50" y1="115" x2="80" y2="115" class="line"/>
+  <circle cx="92" cy="115" r="12" class="line"/>
+  <text x="92" y="120" text-anchor="middle" class="lbl-sm">A₁</text>
+  <line x1="104" y1="115" x2="135" y2="115" class="line"/>
+  <rect x="135" y="109.0" width="32" height="12" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="151" y="103" text-anchor="middle" class="lbl-sm">R</text>
+  <line x1="167" y1="115" x2="205" y2="115" class="line"/>
+  <circle cx="205" cy="115" r="3" class="pt"/>
+  <text x="205" y="104" text-anchor="middle" class="lbl-sm">C</text>
+  <!-- Switch K between C and B -->
+  <line x1="205" y1="115" x2="245" y2="115" class="line"/>
+  <circle cx="245" cy="115" r="2.5" class="pt"/>
+  <line x1="245" y1="115" x2="274" y2="103" class="accent"/>
+  <circle cx="277" cy="115" r="2.5" class="pt"/>
+  <text x="261" y="132" text-anchor="middle" class="lbl-sm">K</text>
+  <line x1="277" y1="115" x2="310" y2="115" class="line"/>
+
+  <!-- Vertical C-D with R -->
+  <line x1="205" y1="115" x2="205" y2="135" class="line"/>
+  <rect x="199.0" y="135" width="12" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="219" y="156" class="lbl-sm">R</text>
+  <line x1="205" y1="167" x2="205" y2="195" class="line"/>
+  <circle cx="205" cy="195" r="3" class="pt"/>
+  <text x="205" y="213" text-anchor="middle" class="lbl-sm">D</text>
+
+  <!-- Bottom branch: E2, r2 and A2 -->
+  <line x1="50" y1="195" x2="105" y2="195" class="line"/>
+  <line x1="105" y1="183" x2="105" y2="207" class="line"/>
+  <line x1="112" y1="188" x2="112" y2="202" stroke="#1e293b" stroke-width="3"/>
+  <text x="108" y="219" text-anchor="middle" class="lbl-sm">E₂, r₂</text>
+  <line x1="112" y1="195" x2="248" y2="195" class="line"/>
+  <circle cx="260" cy="195" r="12" class="line"/>
+  <text x="260" y="200" text-anchor="middle" class="lbl-sm">A₂</text>
+  <line x1="272" y1="195" x2="310" y2="195" class="line"/>
+
+</svg>

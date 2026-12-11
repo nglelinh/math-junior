@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 155" width="260" height="155">
+
+  <style>
+    .axis { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .green { stroke: #047857; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #b91c1c; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #334155; font-style: italic; }
+  </style>
+
+  <rect width="260" height="155" fill="#ffffff"/>
+  <line x1="60" y1="35" x2="190" y2="35" class="line"/>
+  <line x1="60" y1="57" x2="190" y2="57" class="line"/>
+  <line x1="60" y1="79" x2="190" y2="79" class="line"/>
+  <line x1="60" y1="101" x2="190" y2="101" class="line"/>
+  <line x1="60" y1="123" x2="190" y2="123" class="line"/>
+  <line x1="60" y1="35" x2="60" y2="123" class="line"/>
+  <line x1="86" y1="35" x2="86" y2="123" class="line"/>
+  <line x1="112" y1="35" x2="112" y2="123" class="line"/>
+  <line x1="138" y1="35" x2="138" y2="123" class="line"/>
+  <line x1="164" y1="35" x2="164" y2="123" class="line"/>
+  <line x1="190" y1="35" x2="190" y2="123" class="line"/>
+
+  <line x1="60" y1="137" x2="110" y2="137" class="accent"/>
+  <polygon points="114,137 107,134 107,140" fill="#b91c1c"/>
+  <line x1="46" y1="123" x2="46" y2="78" class="accent"/>
+  <polygon points="46,74 43,81 49,81" fill="#b91c1c"/>
+  <text x="28" y="29" class="lbl-rm">(0; k)</text>
+  <text x="196" y="29" class="lbl-rm">(n; k)</text>
+  <text x="24" y="139" class="lbl-rm">(0; 0)</text>
+  <text x="196" y="139" class="lbl-rm">(n; 0)</text>
+
+</svg>
