@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 235">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.1; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .circ { stroke: #0f766e; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111827; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111827; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #111827; }
+  </style>
+
+  <line x1="35.0" y1="210.0" x2="35.0" y2="27.600000000000023" class="circ"/>
+  <line x1="35.0" y1="210.0" x2="225.0" y2="210.0" class="circ"/>
+  <line x1="35.0" y1="27.600000000000023" x2="171.79999999999998" y2="210.0" class="circ"/>
+  <line x1="35.0" y1="67.5" x2="225.0" y2="210.0" class="circ"/>
+  <polyline points="35.0,200.0 45.0,200.0 45.0,210.0" class="thin"/>
+  <text x="21.0" y="224.0" class="lbl">A</text>
+  <text x="20.0" y="71.5" class="lbl">B</text>
+  <text x="23.0" y="21.600000000000023" class="lbl">E</text>
+  <text x="167.79999999999998" y="226.0" class="lbl">D</text>
+  <text x="229.0" y="224.0" class="lbl">F</text>
+  <text x="110.39999999999999" y="114.80000000000001" class="lbl">C</text>
+  <!-- Lengths -->
+  <text x="40.0" y="142.8" class="lbl-sm">75</text>
+  <text x="40.0" y="51.6" class="lbl-sm">21</text>
+  <text x="97.4" y="205.0" class="lbl-sm">72</text>
+  <text x="192.4" y="205.0" class="lbl-sm">28</text>
+  <text x="55.2" y="107.2" class="lbl-sm">45</text>
+  <text x="170.2" y="158.4" class="lbl-sm">80</text>
+  <text x="75.2" y="69.2" class="lbl-sm">60</text>
+  <text x="121.6" y="176.4" class="lbl-sm">60</text>
+</svg>

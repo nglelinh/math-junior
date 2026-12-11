@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 195" width="265" height="195">
+  <style>
+    text { font-family: 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0369a1; }
+    .l { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .d { stroke: #0284c7; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+    .tet { stroke: #0369a1; stroke-width: 1.7; fill: none; }
+  </style>
+  <!-- Axes -->
+  <line x1="115.0" y1="135.0" x2="42.2" y2="185.4" class="l"/>
+  <line x1="115.0" y1="135.0" x2="239.2" y2="135.0" class="l"/>
+  <line x1="115.0" y1="135.0" x2="115.0" y2="13.6" class="l"/>
+  <!-- Cube visible edges -->
+  <polygon points="63.0,171.0 155.0,171.0 155.0,79.0 63.0,79.0" class="l"/>
+  <polyline points="63.0,79.0 115.0,43.0 207.0,43.0 155.0,79.0" class="l"/>
+  <polyline points="155.0,171.0 207.0,135.0 207.0,43.0" class="l"/>
+  <!-- Tetrahedron A1 A2 A3 A4 -->
+  <line x1="63.0" y1="171.0" x2="155.0" y2="79.0" class="tet"/>
+  <line x1="115.0" y1="43.0" x2="155.0" y2="79.0" class="tet"/>
+  <line x1="207.0" y1="135.0" x2="155.0" y2="79.0" class="tet"/>
+  <line x1="63.0" y1="171.0" x2="115.0" y2="43.0" class="d"/>
+  <line x1="63.0" y1="171.0" x2="207.0" y2="135.0" class="d"/>
+  <line x1="207.0" y1="135.0" x2="115.0" y2="43.0" class="d"/>
+  <circle cx="135.0" cy="107.0" r="2.2" fill="#0369a1"/>
+  <text x="32.2" y="195.4">x</text><text x="243.2" y="139.0">y</text><text x="105.0" y="19.6">z</text>
+  <text x="103.0" y="147.0">O</text><text x="139.0" y="105.0">Q</text>
+  <text x="51.0" y="184.0">A<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="211.0" y="148.0">A<tspan dy="2" font-size="9">2</tspan></text>
+  <text x="119.0" y="39.0">A<tspan dy="2" font-size="9">3</tspan></text>
+  <text x="159.0" y="75.0">A<tspan dy="2" font-size="9">4</tspan></text>
+  <text x="212.0" y="41.0">B<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="47.0" y="81.0">B<tspan dy="2" font-size="9">2</tspan></text>
+  <text x="157.0" y="185.0">B<tspan dy="2" font-size="9">3</tspan></text>
+</svg>

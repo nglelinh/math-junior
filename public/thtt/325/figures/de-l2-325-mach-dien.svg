@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 135">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8eaf6; fill-opacity: 0.45; }
+    .fill-red { fill: #ffebee; fill-opacity: 0.5; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; }
+  </style>
+  <!-- Terminals A, M, B -->
+  <line x1="25" y1="60" x2="65" y2="60" class="line"/>
+  <!-- Inductor L, R -->
+  <path d="M 65,60 Q 72,42 79,60 Q 86,42 93,60 Q 100,42 107,60 Q 114,42 121,60 Q 128,42 135,60" class="line"/>
+  <line x1="135" y1="60" x2="180" y2="60" class="line"/>
+  <!-- Capacitor C1 -->
+  <line x1="180" y1="45" x2="180" y2="75" class="line"/>
+  <line x1="188" y1="45" x2="188" y2="75" class="line"/>
+  <line x1="188" y1="60" x2="245" y2="60" class="line"/>
+  <!-- Capacitor C2 (variable) -->
+  <line x1="245" y1="45" x2="245" y2="75" class="line"/>
+  <line x1="253" y1="45" x2="253" y2="75" class="line"/>
+  <line x1="236" y1="74" x2="262" y2="44" class="accent"/>
+  <polygon points="262,44 256,47 260,51" fill="#c62828"/>
+  <line x1="253" y1="60" x2="335" y2="60" class="line"/>
+  <!-- Switch K in parallel with C2 -->
+  <polyline points="215,60 215,105 245,105" class="line"/>
+  <line x1="245" y1="105" x2="268" y2="93" class="accent"/>
+  <polyline points="270,105 288,105 288,60" class="line"/>
+  <circle cx="25" cy="60" r="3" class="pt"/>
+  <circle cx="158" cy="60" r="3" class="pt"/>
+  <circle cx="335" cy="60" r="3" class="pt"/>
+  <circle cx="245" cy="105" r="2.5" class="pt"/>
+  <circle cx="270" cy="105" r="2.5" class="pt"/>
+  <text x="20" y="50" class="lbl">A</text>
+  <text x="86" y="38" class="lbl">L, R</text>
+  <text x="152" y="50" class="lbl">M</text>
+  <text x="176" y="38" class="lbl">C<tspan dy="3" font-size="11">1</tspan></text>
+  <text x="242" y="38" class="lbl">C<tspan dy="3" font-size="11">2</tspan></text>
+  <text x="250" y="122" class="lbl">K</text>
+  <text x="330" y="50" class="lbl">B</text>
+</svg>

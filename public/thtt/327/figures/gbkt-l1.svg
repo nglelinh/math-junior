@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="280" height="230" font-family="serif" font-size="14">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.2; fill: none; }
+    .curve { stroke: #1d4ed8; stroke-width: 2; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+    .green { stroke: #047857; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { fill: #0f172a; font-style: italic; font-size: 14px; }
+    .txt { fill: #0f172a; font-size: 13px; }
+  </style>
+  <rect width="280" height="230" fill="#ffffff"/>
+
+  <line x1="35" y1="195" x2="260" y2="195" class="axis"/>
+  <line x1="35" y1="195" x2="35" y2="20" class="axis"/>
+  <!-- Lăng trụ L -->
+  <polygon points="58,42 58,182 179,112" fill="rgba(225,29,72,0.22)" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Khối trụ T -->
+  <circle cx="192" cy="153" r="30" fill="rgba(225,29,72,0.22)" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Các mũi tên lực chính -->
+  <line x1="98" y1="112" x2="98" y2="165" class="red"/>
+  <line x1="58" y1="182" x2="58" y2="135" class="red"/>
+  <line x1="58" y1="182" x2="98" y2="182" class="red"/>
+  <line x1="168" y1="138" x2="145" y2="100" class="red"/>
+  <line x1="192" y1="153" x2="192" y2="195" class="red"/>
+  <text x="22" y="28" class="lbl">y</text>
+  <text x="255" y="209" class="lbl">x</text>
+  <text x="22" y="207" class="lbl">O</text>
+  <text x="48" y="38" class="lbl">A</text>
+  <text x="45" y="182" class="lbl">C</text>
+  <text x="125" y="68" class="lbl">L</text>
+  <text x="92" y="106" class="lbl">G</text>
+  <text x="102" y="168" class="lbl">P₁</text>
+  <text x="63" y="150" class="lbl">R₁</text>
+  <text x="72" y="208" class="lbl">f₁</text>
+  <text x="155" y="135" class="lbl">D</text>
+  <text x="224" y="140" class="lbl">T</text>
+  <text x="196" y="152" class="lbl">O'</text>
+  <text x="174" y="176" class="lbl">P₂</text>
+  <text x="176" y="210" class="lbl">f₂</text>
+
+</svg>

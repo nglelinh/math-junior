@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 180" width="310" height="180">
+  <style>
+    .line { stroke: #1a202c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(2, 132, 199, 0.14); stroke: none; }
+    .pt { fill: #1a202c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #1a202c; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #1a202c; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #1a202c; }
+  </style>
+  <rect width="310" height="180" fill="#ffffff"/>
+  <rect x="25" y="105" width="40" height="40" class="red" fill="rgba(220,38,38,0.06)"/>
+  <rect x="85" y="85" width="60" height="60" class="red" fill="rgba(220,38,38,0.06)"/>
+  <rect x="165" y="25" width="120" height="120" class="red" fill="rgba(220,38,38,0.06)"/>
+  <text x="30.0" y="165.0" class="lbl-rm">2 × 2</text>
+  <text x="98.0" y="165.0" class="lbl-rm">3 × 3</text>
+  <text x="208.0" y="165.0" class="lbl-rm">6 × 6</text>
+</svg>

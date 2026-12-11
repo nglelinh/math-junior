@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 95" width="330" height="95">
+
+  <style>
+    .ink { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #0f766e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #1e3a5f; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M 15 20 Q 55 32 95 36" class="teal"/>
+  <path d="M 15 45 L 95 45" class="teal"/>
+  <path d="M 15 70 Q 55 58 95 54" class="teal"/>
+  <circle cx="55" cy="45" r="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.3"/>
+  <text x="55.0" y="49.0" text-anchor="middle" class="txt">+</text>
+  <text x="55.0" y="84.0" text-anchor="middle" class="txt">I</text>
+  <path d="M 125 36 Q 165 32 205 20" class="teal"/>
+  <path d="M 125 45 L 205 45" class="teal"/>
+  <path d="M 125 54 Q 165 58 205 70" class="teal"/>
+  <circle cx="165" cy="45" r="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.3"/>
+  <text x="165.0" y="49.0" text-anchor="middle" class="txt">+</text>
+  <text x="165.0" y="84.0" text-anchor="middle" class="txt">II</text>
+  <line x1="235.0" y1="30.0" x2="315.0" y2="30.0" class="teal"/>
+  <line x1="235.0" y1="45.0" x2="315.0" y2="45.0" class="teal"/>
+  <line x1="235.0" y1="60.0" x2="315.0" y2="60.0" class="teal"/>
+  <circle cx="275" cy="45" r="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.3"/>
+  <text x="275.0" y="49.0" text-anchor="middle" class="txt">+</text>
+  <text x="275.0" y="84.0" text-anchor="middle" class="txt">III</text>
+</svg>

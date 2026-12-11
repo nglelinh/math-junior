@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 180" width="205" height="180">
+  <style>
+    .ln { stroke: #1e3a5f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln2 { stroke: #0d9488; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln3 { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4 3; fill: none; }
+    .ax { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lblr { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .sub { font-size: 10px; }
+  </style>
+  <rect width="205" height="180" fill="#ffffff"/>
+  <line x1="100.0" y1="90.0" x2="35.0" y2="90.0" class="ln2"/>
+  <polygon points="35.0,90.0 42.5,87.3 42.5,92.7" fill="#0d9488"/>
+  <line x1="100.0" y1="90.0" x2="100.0" y2="155.0" class="ln2"/>
+  <polygon points="100.0,155.0 97.3,147.5 102.7,147.5" fill="#0d9488"/>
+  <line x1="100.0" y1="90.0" x2="146.0" y2="44.0" class="ln2"/>
+  <polygon points="146.0,44.0 142.6,51.3 138.7,47.4" fill="#0d9488"/>
+  <line x1="100.0" y1="90.0" x2="155.0" y2="90.0" class="dash"/>
+  <polyline points="91.0,90.0 91.0,99.0 100.0,99.0" stroke="#475569" stroke-width="1.1" fill="none"/>
+  <circle cx="100.0" cy="90.0" r="2.6" class="pt"/>
+  <text x="29.0" y="82.0" class="lbl">F'<tspan dy='3' class='sub'>1</tspan></text>
+  <text x="108.0" y="159.0" class="lbl">F'<tspan dy='3' class='sub'>2</tspan></text>
+  <text x="151.0" y="40.0" class="lbl">F'<tspan dy='3' class='sub'>3</tspan></text>
+  <text x="68.0" y="116.0" class="lblr">90°</text>
+  <text x="124.0" y="82.0" class="lblr">45°</text>
+
+</svg>

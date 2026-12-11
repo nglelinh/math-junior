@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <!-- Center cross axes E-G (vertical) and F-H (horizontal) with inner doors A,B,C,D -->
+  <line x1="130" y1="26" x2="130" y2="105" class="accent"/>
+  <line x1="130" y1="145" x2="130" y2="225" class="accent"/>
+  <line x1="28" y1="125" x2="105" y2="125" class="accent"/>
+  <line x1="155" y1="125" x2="232" y2="125" class="accent"/>
+  <!-- Points E,F,G,H and A,B,C,D -->
+  <circle cx="130" cy="26" r="2.8" fill="#c0392b"/>
+  <circle cx="28" cy="125" r="2.8" fill="#c0392b"/>
+  <circle cx="130" cy="225" r="2.8" fill="#c0392b"/>
+  <circle cx="232" cy="125" r="2.8" fill="#c0392b"/>
+  <circle cx="130" cy="105" r="2.8" fill="#c0392b"/>
+  <circle cx="105" cy="125" r="2.8" fill="#c0392b"/>
+  <circle cx="130" cy="145" r="2.8" fill="#c0392b"/>
+  <circle cx="155" cy="125" r="2.8" fill="#c0392b"/>
+  <!-- Curved arcs a, d, c, b_i, b_20 -->
+  <path d="M 130 62 A 63 63 0 0 0 92 125" class="main"/>
+  <path d="M 130 70 A 55 55 0 0 1 190 125" class="main"/>
+  <path d="M 205 125 A 75 75 0 0 1 130 188" class="main"/>
+  <path d="M 55 125 A 75 75 0 0 0 130 198" class="main"/>
+  <path d="M 42 125 A 88 88 0 0 0 130 208" class="aux"/>
+  <!-- Labels -->
+  <text x="125" y="18" class="it">E</text>
+  <text x="12" y="130" class="it">F</text>
+  <text x="125" y="242" class="it">G</text>
+  <text x="238" y="130" class="it">H</text>
+  <text x="125" y="119" class="it sm">A</text>
+  <text x="109" y="130" class="it sm">B</text>
+  <text x="125" y="141" class="it sm">C</text>
+  <text x="140" y="130" class="it sm">D</text>
+  <text x="82" y="75" class="it sm">a</text>
+  <text x="172" y="75" class="it sm">d</text>
+  <text x="182" y="182" class="it sm">c</text>
+  <text x="86" y="168" class="it sm">bᵢ</text>
+  <text x="64" y="190" class="it sm">bᵢ₊₁</text>
+</svg>

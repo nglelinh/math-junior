@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 250" width="330" height="250">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8f0fe; stroke: #1a237e; stroke-width: 1.5; }
+    .fill-red { fill: #ef9a9a; stroke: #c62828; stroke-width: 1.5; }
+    .fill-water { fill: #b3e5fc; stroke: #0277bd; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111; }
+    .txt-b { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- O1=(110,130), R1=78; O2=(215,135), R2=58 -->
+  <!-- Solve intersection: d=sqrt(105^2+5^2)=105.12; a=(78^2-58^2+105.12^2)/(2*105.12)=65.50; h=sqrt(78^2-65.5^2)=42.35 -->
+  <!-- Mid=(175.4, 133.1), perp=(-0.0476, 0.9989) => A=(177.4, 90.8), B=(173.4, 175.4) -->
+  <circle cx="110" cy="130" r="78" class="line"/>
+  <circle cx="215" cy="135" r="58" class="line"/>
+  <!-- Tangent to O1 at A: O1A=(67.4,-39.2), perp=(39.2,67.4) -> intersects O2 at C=(224.2, 192.3) approx -->
+  <!-- Tangent to O2 at A: O2A=(-37.6,-44.2), perp=(-44.2,37.6) -> intersects O1 at D=(51.5, 181.2) approx -->
+  <line x1="177.4" y1="90.8" x2="225.0" y2="192.0" class="accent"/>
+  <line x1="177.4" y1="90.8" x2="51.5" y2="181.2" class="accent"/>
+  <line x1="51.5" y1="181.2" x2="225.0" y2="192.0" class="line"/>
+  <!-- AB extended to M on CD -->
+  <line x1="177.4" y1="90.8" x2="172.7" y2="188.7" class="thin"/>
+  <!-- B to C and B to D -->
+  <line x1="173.4" y1="175.4" x2="225.0" y2="192.0" class="thin"/>
+  <line x1="173.4" y1="175.4" x2="51.5" y2="181.2" class="thin"/>
+  <!-- N midpoint of CD = (138.2, 186.6), I midpoint of AD = (114.4, 136.0) -->
+  <line x1="177.4" y1="90.8" x2="138.2" y2="186.6" class="thin"/>
+  <line x1="114.4" y1="136.0" x2="138.2" y2="186.6" class="thin"/>
+  <circle cx="110" cy="130" r="2.2" class="pt"/>
+  <circle cx="215" cy="135" r="2.2" class="pt"/>
+  <text x="93" y="124" class="lbl">O<tspan dy="4" font-size="11">1</tspan></text>
+  <text x="219" y="132" class="lbl">O<tspan dy="4" font-size="11">2</tspan></text>
+  <text x="176" y="83" class="lbl">A</text>
+  <text x="157" y="172" class="lbl">B</text>
+  <text x="228" y="205" class="lbl">C</text>
+  <text x="36" y="196" class="lbl">D</text>
+  <text x="172" y="206" class="lbl">M</text>
+  <text x="131" y="205" class="lbl">N</text>
+  <text x="103" y="150" class="lbl">I</text>
+
+</svg>

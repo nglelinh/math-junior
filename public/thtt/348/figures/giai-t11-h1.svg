@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="240" height="120">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #007799; }
+    .solid { stroke: #007799; stroke-width: 1.4; fill: none; }
+  </style>
+  <!-- O(25,95), D(125,95), A(185,95), C(75,60), B(118,30), E(168,65) -->
+  <line x1="25" y1="95" x2="215" y2="95" class="solid"/>
+  <line x1="25" y1="95" x2="145" y2="12" class="solid"/>
+  <line x1="75" y1="60" x2="125" y2="95" class="solid"/>
+  <line x1="118" y1="30" x2="185" y2="95" class="solid"/>
+  <line x1="118" y1="30" x2="168" y2="65" class="solid"/>
+  <line x1="125" y1="95" x2="168" y2="65" class="solid"/>
+  <line x1="168" y1="65" x2="185" y2="95" class="solid"/>
+  <text x="18" y="112" class="lbl">O</text>
+  <text x="120" y="112" class="lbl">D</text>
+  <text x="184" y="112" class="lbl">A</text>
+  <text x="60" y="58" class="lbl">C</text>
+  <text x="108" y="24" class="lbl">B</text>
+  <text x="174" y="64" class="lbl">E</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <style>
+    .s { fill: none; stroke: #be123c; stroke-width: 1.7; stroke-linejoin: round; }
+    .lbl { font-family: Georgia, serif; font-size: 14px; font-style: italic; fill: #1e293b; }
+  </style>
+  <rect width="320" height="200" fill="#ffffff"/>
+  <!-- A=(40,165), C=(290,165) => AC=250. B has x=40+250*(9/25)=130, y=165-250*(12/25)=45 -->
+  <!-- H=(130,165), D=(40+250*(3/7),165)=(147.14,165), P=(165,165) -->
+  <polygon class="s" points="40,165 130,45 290,165"/>
+  <line class="s" x1="130" y1="45" x2="130" y2="165"/>
+  <line class="s" x1="130" y1="45" x2="147.1" y2="165"/>
+  <line class="s" x1="130" y1="45" x2="165" y2="165"/>
+  <!-- Right angle at H -->
+  <polyline fill="none" stroke="#be123c" stroke-width="1.2" points="130,155 140,155 140,165"/>
+  <text x="26" y="178" class="lbl">A</text>
+  <text x="125" y="36" class="lbl">B</text>
+  <text x="294" y="178" class="lbl">C</text>
+  <text x="124" y="184" class="lbl">H</text>
+  <text x="142" y="184" class="lbl">D</text>
+  <text x="162" y="184" class="lbl">P</text>
+</svg>

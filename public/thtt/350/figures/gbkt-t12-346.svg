@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <circle cx="120" cy="110" r="88" class="main"/>
+  <!-- Section ellipse representing circle (omega) in mp(MNP) -->
+  <ellipse cx="90" cy="110" rx="34" ry="82" class="accent"/>
+  <!-- Chord AB horizontal with midpoint I -->
+  <line x1="56" y1="68" x2="184" y2="68" class="dash"/>
+  <circle cx="120" cy="68" r="2.3" class="pt"/>
+  <circle cx="90" cy="68" r="2.3" class="pt"/>
+  <circle cx="120" cy="110" r="2.5" class="pt"/>
+  <circle cx="90" cy="110" r="2.3" class="pt"/>
+  <!-- Perpendiculars OI and OH and EH -->
+  <line x1="120" y1="68" x2="120" y2="110" class="aux"/>
+  <line x1="90" y1="110" x2="120" y2="110" class="aux"/>
+  <line x1="90" y1="68" x2="90" y2="110" class="dash"/>
+  <text x="45" y="84" class="it sm">A</text>
+  <text x="180" y="63" class="it sm">B</text>
+  <text x="124" y="62" class="it sm">I</text>
+  <text x="86" y="62" class="it sm">E</text>
+  <text x="125" y="116" class="it sm">O</text>
+  <text x="84" y="126" class="it sm">H</text>
+  <text x="108" y="38" class="it sm">P</text>
+  <text x="58" y="138" class="it sm">M</text>
+  <text x="95" y="185" class="it sm">N</text>
+</svg>

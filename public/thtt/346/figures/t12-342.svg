@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 220" width="275" height="220">
+
+  <style>
+    .ink { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #0f766e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #1e3a5f; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="180" cy="120" r="62" class="teal"/>
+  <ellipse cx="180" cy="120" rx="62" ry="22" class="dash"/>
+  <line x1="55.0" y1="25.0" x2="30.0" y2="195.0" class="teal"/>
+  <line x1="142.0" y1="42.0" x2="132.0" y2="205.0" class="teal"/>
+  <line x1="43.0" y1="108.0" x2="140.0" y2="68.0" class="teal"/>
+  <line x1="43.0" y1="108.0" x2="135.0" y2="164.0" class="teal"/>
+  <line x1="43.0" y1="108.0" x2="180.0" y2="120.0" class="dash"/>
+  <ellipse cx="138" cy="116" rx="18" ry="48" class="dash"/>
+  <circle cx="180.0" cy="120.0" r="2.2" class="pt"/>
+  <circle cx="43.0" cy="108.0" r="2.2" class="pt"/>
+  <circle cx="140.0" cy="68.0" r="2.2" class="pt"/>
+  <circle cx="135.0" cy="164.0" r="2.2" class="pt"/>
+  <circle cx="145.0" cy="114.0" r="2.2" class="pt"/>
+  <text x="40.0" y="65.0" text-anchor="middle" class="lbl">Δ</text>
+  <text x="30.0" y="112.0" text-anchor="middle" class="lbl">M</text>
+  <text x="124.0" y="200.0" text-anchor="middle" class="lbl">d</text>
+  <text x="148.0" y="62.0" text-anchor="middle" class="lbl-sm">T&#x2081;</text>
+  <text x="146.0" y="174.0" text-anchor="middle" class="lbl-sm">T&#x2082;</text>
+  <text x="190.0" y="132.0" text-anchor="middle" class="lbl">O</text>
+  <text x="218.0" y="122.0" text-anchor="middle" class="txt">(S)</text>
+  <text x="168.0" y="92.0" text-anchor="middle" class="lbl-sm">(v)</text>
+</svg>

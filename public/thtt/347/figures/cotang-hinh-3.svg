@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="320" height="250">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.5; fill: none; }
+  </style>
+  <!-- Circle center (140, 145), R=72 -->
+  <!-- A(108, 81), B(78, 182), C(210, 162) -->
+  <!-- Tangents at A, B meet at D(32, 120); at A, C meet at K(275, 22) -->
+  <circle cx="140" cy="145" r="72" class="solid"/>
+  <polygon points="108,81 78,182 210,162" class="solid"/>
+  <!-- Tangents -->
+  <line x1="32" y1="120" x2="275" y2="22" class="solid"/>
+  <line x1="32" y1="120" x2="78" y2="182" class="solid"/>
+  <line x1="275" y1="22" x2="210" y2="162" class="solid"/>
+  <!-- BK meets AC at M; CD meets AB at N -->
+  <line x1="78" y1="182" x2="275" y2="22" class="solid"/>
+  <line x1="32" y1="120" x2="210" y2="162" class="solid"/>
+  <!-- M=(145,128), N=(96,135), Q mid BM=(111,155), P mid CN=(153,148) -->
+  <line x1="78" y1="182" x2="153" y2="148" class="solid"/>
+  <line x1="210" y1="162" x2="111" y2="155" class="solid"/>
+  <text x="102" y="72" class="lbl">A</text>
+  <text x="64" y="196" class="lbl">B</text>
+  <text x="216" y="172" class="lbl">C</text>
+  <text x="15" y="124" class="lbl">D</text>
+  <text x="280" y="25" class="lbl">K</text>
+  <text x="148" y="114" class="lbl">M</text>
+  <text x="80" y="132" class="lbl">N</text>
+  <text x="105" y="150" class="lbl">Q</text>
+  <text x="154" y="142" class="lbl">P</text>
+  <text x="128" y="176" class="lbl">I</text>
+</svg>

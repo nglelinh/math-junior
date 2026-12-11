@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 175" width="320" height="175">
+  <style>
+    .ink { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .blue { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+    .teal { stroke: #0d9488; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <defs>
+    <marker id="ar17" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="ax17" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Left axes -->
+  <line x1="35" y1="150" x2="148" y2="150" class="ink" marker-end="url(#ax17)"/>
+  <line x1="35" y1="150" x2="35" y2="20" class="ink" marker-end="url(#ax17)"/>
+  <text x="22" y="156" class="lbl">O</text>
+  <text x="142" y="166" class="lbl">x</text>
+  <text x="22" y="26" class="lbl">y</text>
+  <!-- Left trajectory -->
+  <path d="M 35 150 Q 105 148 125 65" class="blue" style="stroke-width:2;"/>
+  <!-- Vectors at point (104, 122) -->
+  <circle cx="104" cy="122" r="2.8" class="pt"/>
+  <line x1="104" y1="122" x2="138" y2="122" class="red" marker-end="url(#ar17)"/>
+  <line x1="104" y1="122" x2="132" y2="96" class="red" marker-end="url(#ar17)"/>
+  <line x1="104" y1="122" x2="80" y2="75" class="red" marker-end="url(#ar17)"/>
+  <text x="140" y="135" class="lbl" style="fill:#dc2626;">f⃗</text>
+  <text x="135" y="96" class="lbl" style="fill:#dc2626;">v⃗</text>
+  <text x="72" y="72" class="lbl" style="fill:#dc2626;">F⃗</text>
+
+  <!-- Right axes -->
+  <line x1="285" y1="150" x2="172" y2="150" class="ink" marker-end="url(#ax17)"/>
+  <line x1="285" y1="150" x2="285" y2="20" class="ink" marker-end="url(#ax17)"/>
+  <text x="291" y="156" class="lbl">O</text>
+  <text x="172" y="166" class="lbl">x</text>
+  <text x="291" y="26" class="lbl">y</text>
+  <!-- Right trajectory -->
+  <path d="M 285 150 Q 215 148 195 65" class="blue" style="stroke-width:2;"/>
+</svg>

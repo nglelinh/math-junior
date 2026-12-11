@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.1; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .circ { stroke: #0f766e; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111827; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111827; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #111827; }
+  </style>
+
+  <circle cx="105" cy="100" r="78" class="circ"/>
+  <ellipse cx="145" cy="78" rx="22" ry="15" transform="rotate(-25 145 78)" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
+  <line x1="105" y1="100" x2="132" y2="66" class="accent"/>
+  <line x1="105" y1="100" x2="159" y2="91" class="accent"/>
+  <line x1="105" y1="100" x2="127" y2="85" class="thin"/>
+  <line x1="105" y1="100" x2="162" y2="69" class="thin"/>
+  <circle cx="105" cy="100" r="2.4" class="pt"/>
+  <text x="90" y="114" class="lbl">O</text>
+  <text x="136" y="82" class="lbl-sm">(&#119967;)</text>
+  <text x="144" y="55" class="lbl">&#947;</text>
+  <text x="175" y="160" class="lbl-sm">(&#8450;)</text>
+</svg>

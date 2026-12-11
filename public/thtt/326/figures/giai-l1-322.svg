@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5 5 265 180">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8eaf6; fill-opacity: 0.45; }
+    .fill-red { fill: #ffebee; fill-opacity: 0.5; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c62828"/>
+    </marker>
+    <marker id="arr3b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a237e"/>
+    </marker>
+  </defs>
+  <!-- Table plane P -->
+  <polygon points="45,45 255,45 225,115 15,115" class="fill-soft" stroke="#1a237e" stroke-width="1.5"/>
+  <!-- Circular orbit -->
+  <ellipse cx="135" cy="80" rx="60" ry="22" class="thin"/>
+  <!-- Axis Oz -->
+  <line x1="135" y1="80" x2="135" y2="18" class="thin" marker-end="url(#arr3b)"/>
+  <!-- String OM and OA -->
+  <line x1="135" y1="80" x2="195" y2="80" class="line"/>
+  <line x1="135" y1="80" x2="135" y2="165" class="line"/>
+  <!-- Force T and F -->
+  <line x1="195" y1="80" x2="162" y2="80" class="accent" marker-end="url(#arr3)"/>
+  <line x1="135" y1="135" x2="135" y2="168" class="accent" marker-end="url(#arr3)"/>
+  <circle cx="135" cy="80" r="3" fill="#fff" stroke="#1a237e" stroke-width="1.5"/>
+  <circle cx="195" cy="80" r="4.5" class="pt"/>
+  <text x="140" y="25" class="lbl">z</text>
+  <text x="120" y="92" class="lbl">O</text>
+  <text x="198" y="75" class="lbl">M</text>
+  <text x="198" y="94" class="lbl">m</text>
+  <text x="168" y="72" class="lbl" fill="#c62828">T</text>
+  <text x="218" y="108" class="lbl">P</text>
+  <text x="142" y="138" class="lbl">A</text>
+  <text x="144" y="168" class="lbl" fill="#c62828">F</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 262 210" width="262" height="210">
+<style>
+  .line { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #3b82f6; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+  .fill-soft { fill: #dbeafe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .pt { fill: #1d4ed8; }
+</style>
+<rect width="262" height="210" fill="#ffffff"/>
+<rect x="14" y="14" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="27.0" y="32.0" class="txt" text-anchor="middle">H</text>
+<rect x="40" y="14" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="53.0" y="32.0" class="txt" text-anchor="middle">A</text>
+<rect x="66" y="14" width="26" height="26" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2"/>
+<text x="79.0" y="32.0" class="txt" text-anchor="middle">I</text>
+<rect x="92" y="14" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="105.0" y="32.0" class="txt" text-anchor="middle">L</text>
+<rect x="118" y="14" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="131.0" y="32.0" class="txt" text-anchor="middle">A</text>
+<rect x="144" y="14" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="157.0" y="32.0" class="txt" text-anchor="middle">N</text>
+<rect x="14" y="40" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="27.0" y="58.0" class="txt" text-anchor="middle">Đ</text>
+<rect x="40" y="40" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="53.0" y="58.0" class="txt" text-anchor="middle">A</text>
+<rect x="66" y="40" width="26" height="26" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2"/>
+<text x="79.0" y="58.0" class="txt" text-anchor="middle">M</text>
+<rect x="92" y="40" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="105.0" y="58.0" class="txt" text-anchor="middle">L</text>
+<rect x="118" y="40" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="131.0" y="58.0" class="txt" text-anchor="middle">O</text>
+<rect x="144" y="40" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="157.0" y="58.0" class="txt" text-anchor="middle">N</text>
+<rect x="170" y="40" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="183.0" y="58.0" class="txt" text-anchor="middle">G</text>
+<rect x="40" y="66" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="53.0" y="84.0" class="txt" text-anchor="middle">T</text>
+<rect x="66" y="66" width="26" height="26" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2"/>
+<text x="79.0" y="84.0" class="txt" text-anchor="middle">O</text>
+<rect x="92" y="66" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="105.0" y="84.0" class="txt" text-anchor="middle">N</text>
+<rect x="118" y="66" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="131.0" y="84.0" class="txt" text-anchor="middle">G</text>
+<rect x="144" y="66" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="157.0" y="84.0" class="txt" text-anchor="middle">S</text>
+<rect x="170" y="66" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="183.0" y="84.0" class="txt" text-anchor="middle">O</text>
+<rect x="196" y="66" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="209.0" y="84.0" class="txt" text-anchor="middle">9</text>
+<rect x="222" y="66" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="235.0" y="84.0" class="txt" text-anchor="middle">5</text>
+<rect x="66" y="92" width="26" height="26" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2"/>
+<text x="79.0" y="110.0" class="txt" text-anchor="middle">2</text>
+<rect x="66" y="118" width="26" height="26" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2"/>
+<text x="79.0" y="136.0" class="txt" text-anchor="middle">0</text>
+<rect x="40" y="144" width="26" height="26" fill="#ffffff" stroke="#be185d" stroke-width="1.2"/>
+<text x="53.0" y="162.0" class="txt" text-anchor="middle">1</text>
+<rect x="66" y="144" width="26" height="26" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2"/>
+<text x="79.0" y="162.0" class="txt" text-anchor="middle">0</text>
+<rect x="66" y="170" width="26" height="26" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2"/>
+<text x="79.0" y="188.0" class="txt" text-anchor="middle">7</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 165" width="300" height="165">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .lbl { font-style: italic; }
+    .sub { font-size: 10px; font-style: normal; }
+    .num { font-family: Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    line, circle, polygon, polyline, path, rect { stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <!-- Bridge between C(40,80) and D(260,80) -->
+  <line x1="20" y1="80" x2="60" y2="80" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="240" y1="80" x2="280" y2="80" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Outer rectangle x=60..240, y=32..128 -->
+  <rect x="60" y="32" width="180" height="96" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Center vertical wire A(150,32) to B(150,128) with V5 -->
+  <line x1="150" y1="32" x2="150" y2="128" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Voltmeters -->
+  <circle cx="105" cy="32" r="14" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="105" y="37" text-anchor="middle">V<tspan class="sub" dy="3">1</tspan></text>
+  <circle cx="195" cy="32" r="14" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="195" y="37" text-anchor="middle">V<tspan class="sub" dy="3">2</tspan></text>
+  <circle cx="105" cy="128" r="14" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="105" y="133" text-anchor="middle">V<tspan class="sub" dy="3">3</tspan></text>
+  <circle cx="195" cy="128" r="14" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="195" y="133" text-anchor="middle">V<tspan class="sub" dy="3">4</tspan></text>
+  <circle cx="150" cy="80" r="14" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="150" y="85" text-anchor="middle">V<tspan class="sub" dy="3">5</tspan></text>
+  <text x="35" y="72" class="lbl">C</text>
+  <text x="255" y="72" class="lbl">D</text>
+  <text x="145" y="22" class="lbl">A</text>
+  <text x="145" y="148" class="lbl">B</text>
+  <text x="72" y="24" class="lbl">I'<tspan class="sub" dy="3">1</tspan></text>
+  <text x="166" y="24" class="lbl">I'<tspan class="sub" dy="3">2</tspan></text>
+  <text x="72" y="148" class="lbl">I'<tspan class="sub" dy="3">3</tspan></text>
+  <text x="166" y="148" class="lbl">I'<tspan class="sub" dy="3">4</tspan></text>
+  <text x="168" y="106" class="lbl">I'<tspan class="sub" dy="3">5</tspan></text>
+
+</svg>

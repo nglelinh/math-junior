@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 165" width="240" height="165">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 13px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.4; fill: none; }
+    .dash { stroke: #b02040; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <line x1="30" y1="22" x2="215" y2="22" class="solid"/>
+  <line x1="30" y1="22" x2="30" y2="145" class="solid"/>
+  <!-- Equilibrium AB (dashed) and CD (dashed) -->
+  <line x1="30" y1="118" x2="180" y2="118" class="dash"/>
+  <line x1="105" y1="22" x2="105" y2="118" class="dash"/>
+  <!-- Displaced AB' and CD' -->
+  <line x1="30" y1="118" x2="162" y2="82" class="solid"/>
+  <line x1="105" y1="22" x2="96" y2="100" class="solid"/>
+  <line x1="96" y1="100" x2="132" y2="145" class="dash"/>
+  <line x1="162" y1="82" x2="180" y2="118" class="dash"/>
+  <circle cx="162" cy="82" r="3" fill="#b02040"/>
+  <text x="102" y="16" class="lbl">C</text>
+  <text x="14" y="122" class="lbl">A</text>
+  <text x="184" y="122" class="lbl">B</text>
+  <text x="166" y="78" class="lbl">B'</text>
+  <text x="152" y="70" class="lbl">m</text>
+  <text x="76" y="96" class="lbl">D'</text>
+  <text x="98" y="132" class="lbl">D</text>
+  <text x="64" y="114" class="lbl">α</text>
+  <text x="110" y="50" class="lbl">β</text>
+  <text x="88" y="66" class="lbl">l</text>
+  <text x="86" y="114" class="lbl">x</text>
+  <text x="176" y="102" class="lbl">2x</text>
+</svg>

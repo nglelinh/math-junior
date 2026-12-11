@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+<style>
+  .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .line-red { stroke: #be123c; stroke-width: 1.8; fill: none; }
+  .line-teal { stroke: #0f766e; stroke-width: 1.8; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #94a3b8; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e293b; }
+  .pt-red { fill: #be123c; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+  .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+  .cap { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #334155; }
+</style>
+<defs>
+  <marker id="arr-c" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+  </marker>
+</defs>
+<!-- Terminals A, B -->
+<line x1="30" y1="110" x2="70" y2="110" class="line-teal" marker-end="url(#arr-c)"/>
+<circle cx="30" cy="110" r="3" fill="#fff" stroke="#0f766e" stroke-width="1.8"/>
+<text x="16" y="114" class="txt">+</text>
+<text x="35" y="102" class="lbl">A</text>
+<text x="48" y="128" class="lbl">I</text>
+
+<line x1="350" y1="110" x2="390" y2="110" class="line-teal"/>
+<circle cx="390" cy="110" r="3" fill="#fff" stroke="#0f766e" stroke-width="1.8"/>
+<text x="396" y="114" class="txt">−</text>
+<text x="372" y="102" class="lbl">B</text>
+
+<!-- Outer rectangle -->
+<line x1="70" y1="45" x2="70" y2="175" class="line-teal"/>
+<line x1="350" y1="45" x2="350" y2="175" class="line-teal"/>
+<!-- Top wire: D1, M, D2 -->
+<line x1="70" y1="45" x2="128" y2="45" class="line-teal"/>
+<line x1="152" y1="45" x2="268" y2="45" class="line-teal"/>
+<line x1="292" y1="45" x2="350" y2="45" class="line-teal"/>
+<!-- Bottom wire: D3, N, D4 -->
+<line x1="70" y1="175" x2="128" y2="175" class="line-teal"/>
+<line x1="152" y1="175" x2="268" y2="175" class="line-teal"/>
+<line x1="292" y1="175" x2="350" y2="175" class="line-teal"/>
+<!-- Bridge M-N: D5 and Rb -->
+<line x1="210" y1="45" x2="210" y2="75" class="line-teal"/>
+<line x1="210" y1="99" x2="210" y2="120" class="line-teal"/>
+<line x1="210" y1="154" x2="210" y2="175" class="line-teal"/>
+<!-- Nodes M, N -->
+<circle cx="210" cy="45" r="2.8" fill="#0f766e"/>
+<circle cx="210" cy="175" r="2.8" fill="#0f766e"/>
+
+<!-- Lamp helper: circle r=12 with X -->
+<!-- D1 at (140,45) -->
+<circle cx="140" cy="45" r="12" fill="#fff" stroke="#0f766e" stroke-width="1.8"/>
+<line x1="131.5" y1="36.5" x2="148.5" y2="53.5" class="line-teal"/>
+<line x1="148.5" y1="36.5" x2="131.5" y2="53.5" class="line-teal"/>
+<!-- D2 at (280,45) -->
+<circle cx="280" cy="45" r="12" fill="#fff" stroke="#0f766e" stroke-width="1.8"/>
+<line x1="271.5" y1="36.5" x2="288.5" y2="53.5" class="line-teal"/>
+<line x1="288.5" y1="36.5" x2="271.5" y2="53.5" class="line-teal"/>
+<!-- D3 at (140,175) -->
+<circle cx="140" cy="175" r="12" fill="#fff" stroke="#0f766e" stroke-width="1.8"/>
+<line x1="131.5" y1="166.5" x2="148.5" y2="183.5" class="line-teal"/>
+<line x1="148.5" y1="166.5" x2="131.5" y2="183.5" class="line-teal"/>
+<!-- D4 at (280,175) -->
+<circle cx="280" cy="175" r="12" fill="#fff" stroke="#0f766e" stroke-width="1.8"/>
+<line x1="271.5" y1="166.5" x2="288.5" y2="183.5" class="line-teal"/>
+<line x1="288.5" y1="166.5" x2="271.5" y2="183.5" class="line-teal"/>
+<!-- D5 at (210,87) -->
+<circle cx="210" cy="87" r="12" fill="#fff" stroke="#0f766e" stroke-width="1.8"/>
+<line x1="201.5" y1="78.5" x2="218.5" y2="95.5" class="line-teal"/>
+<line x1="218.5" y1="78.5" x2="201.5" y2="95.5" class="line-teal"/>
+<!-- Rheostat Rb at (210, 120..154) -->
+<rect x="202" y="120" width="16" height="34" fill="#fff" stroke="#0f766e" stroke-width="1.8"/>
+<line x1="196" y1="150" x2="225" y2="124" class="line-teal" marker-end="url(#arr-c)"/>
+
+<!-- Current arrows -->
+<line x1="85" y1="45" x2="108" y2="45" class="line-teal" marker-end="url(#arr-c)"/>
+<line x1="305" y1="45" x2="328" y2="45" class="line-teal" marker-end="url(#arr-c)"/>
+<line x1="85" y1="175" x2="108" y2="175" class="line-teal" marker-end="url(#arr-c)"/>
+<line x1="305" y1="175" x2="328" y2="175" class="line-teal" marker-end="url(#arr-c)"/>
+<line x1="210" y1="70" x2="210" y2="55" class="line-teal" marker-end="url(#arr-c)"/>
+
+<!-- Labels -->
+<text x="92" y="65" class="lbl" font-size="14">I<tspan dy="4" font-size="10">1</tspan></text>
+<text x="132" y="75" class="lbl" font-size="14">Đ<tspan dy="4" font-size="10">1</tspan></text>
+<text x="203" y="34" class="lbl">M</text>
+<text x="272" y="75" class="lbl" font-size="14">Đ<tspan dy="4" font-size="10">2</tspan></text>
+<text x="312" y="65" class="lbl" font-size="14">I<tspan dy="4" font-size="10">2</tspan></text>
+<text x="92" y="198" class="lbl" font-size="14">I<tspan dy="4" font-size="10">3</tspan></text>
+<text x="132" y="205" class="lbl" font-size="14">Đ<tspan dy="4" font-size="10">3</tspan></text>
+<text x="203" y="198" class="lbl">N</text>
+<text x="272" y="205" class="lbl" font-size="14">Đ<tspan dy="4" font-size="10">4</tspan></text>
+<text x="312" y="198" class="lbl" font-size="14">I<tspan dy="4" font-size="10">4</tspan></text>
+<text x="220" y="66" class="lbl" font-size="14">I<tspan dy="4" font-size="10">5</tspan></text>
+<text x="228" y="92" class="lbl" font-size="14">Đ<tspan dy="4" font-size="10">5</tspan></text>
+<text x="228" y="144" class="lbl" font-size="14">R<tspan dy="4" font-size="10">b</tspan></text>
+</svg>

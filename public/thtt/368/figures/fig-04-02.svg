@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220">
+  <rect width="340" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <!-- Shaded area between f(x) and g(x) -->
+  <path d="M 70,82 C 130,75 180,42 230,46 C 250,48 262,54 270,58 L 270,132 C 230,138 190,118 145,122 C 110,126 90,135 70,130 Z" fill="rgba(225,29,72,0.22)" stroke="none"/>
+  <path d="M 70,82 C 130,75 180,42 230,46 C 250,48 262,54 270,58" fill="none" stroke="#be123c" stroke-width="2.2"/>
+  <path d="M 70,130 C 90,135 110,126 145,122 C 190,118 230,138 270,132" fill="none" stroke="#be123c" stroke-width="2.2"/>
+  <line x1="70" y1="82" x2="70" y2="165" stroke="#be123c" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="270" y1="58" x2="270" y2="165" stroke="#be123c" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="70" y1="82" x2="70" y2="130" stroke="#be123c" stroke-width="1.6"/>
+  <line x1="270" y1="58" x2="270" y2="132" stroke="#be123c" stroke-width="1.6"/>
+  <!-- Axes -->
+  <line x1="25" y1="165" x2="315" y2="165" stroke="#334155" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <line x1="135" y1="198" x2="135" y2="18" stroke="#334155" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <g font-family="Georgia, serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="312" y="158">x</text>
+    <text x="142" y="28">y</text>
+    <text x="140" y="182">O</text>
+    <text x="65" y="182">a</text>
+    <text x="266" y="182">b</text>
+    <text x="195" y="38" fill="#be123c">y = f(x)</text>
+    <text x="205" y="152" fill="#be123c">y = g(x)</text>
+  </g>
+</svg>

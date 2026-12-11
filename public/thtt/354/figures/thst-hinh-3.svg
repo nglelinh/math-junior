@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 215" width="290" height="215">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="290" height="215" fill="#ffffff"/>
+<polygon points="85,155 185,155 215,95 165,45 75,65" class="ln"/>
+  <circle cx="140" cy="105" r="2.5" class="pt"/>
+  <text x="126" y="101" class="lbl">O</text>
+  <line x1="140" y1="105" x2="140.0" y2="183.0" class="accent"/>
+  <circle cx="140.0" cy="183.0" r="2" fill="#0284c7"/>
+  <text x="134.0" y="196.0" class="lbl">e₁</text>
+  <text x="66.6" y="169.4" class="lbl">A₁</text>
+  <line x1="140" y1="105" x2="209.8" y2="139.9" class="accent"/>
+  <circle cx="209.8" cy="139.9" r="2" fill="#0284c7"/>
+  <text x="210.9" y="148.5" class="lbl">e₂</text>
+  <text x="186.4" y="170.4" class="lbl">A₂</text>
+  <line x1="140" y1="105" x2="195.2" y2="49.8" class="accent"/>
+  <circle cx="195.2" cy="49.8" r="2" fill="#0284c7"/>
+  <text x="194.8" y="49.2" class="lbl">e₃</text>
+  <text x="220.9" y="98.1" class="lbl">A₃</text>
+  <line x1="140" y1="105" x2="123.1" y2="28.9" class="accent"/>
+  <circle cx="123.1" cy="28.9" r="2" fill="#0284c7"/>
+  <text x="115.3" y="26.0" class="lbl">eₙ₋₁</text>
+  <text x="162.4" y="37.1" class="lbl">Aₙ₋₁</text>
+  <line x1="140" y1="105" x2="62.5" y2="113.6" class="accent"/>
+  <circle cx="62.5" cy="113.6" r="2" fill="#0284c7"/>
+  <text x="48.5" y="119.5" class="lbl">eₙ</text>
+  <text x="55.1" y="62.7" class="lbl">Aₙ</text>
+</svg>

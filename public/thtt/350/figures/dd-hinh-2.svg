@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <!-- Angle xOy with vertex O(85,100), half-angle 22 deg -->
+  <!-- Circle (C) center K(200,100), radius rC = (200-85)*sin(22 deg) = 115*0.3746 = 43.1 -->
+  <!-- Circle (S) center I(265,100), radius R = 22 -->
+  <!-- Circle (K) through I: radius d = 65 -> parallel rays shifted out by R=22 -> O' at x = 85 - 22/sin(22) = 26.3 -->
+  <line x1="85" y1="100" x2="310" y2="9" class="main"/>
+  <line x1="85" y1="100" x2="310" y2="191" class="main"/>
+  <line x1="26" y1="100" x2="295" y2="-9" class="aux"/>
+  <line x1="26" y1="100" x2="295" y2="209" class="aux"/>
+  <circle cx="200" cy="100" r="43.1" class="main"/>
+  <circle cx="200" cy="100" r="65" class="dash"/>
+  <circle cx="265" cy="100" r="22" class="accent"/>
+  <circle cx="200" cy="100" r="2.3" class="pt"/>
+  <circle cx="265" cy="100" r="2.3" class="pt"/>
+  <text x="68" y="105" class="it">O</text>
+  <text x="8" y="105" class="it">O'</text>
+  <text x="206" y="104" class="it">K</text>
+  <text x="270" y="104" class="it">I</text>
+  <text x="296" y="18" class="it sm">x</text>
+  <text x="296" y="190" class="it sm">y</text>
+  <text x="242" y="16" class="it sm">x'</text>
+  <text x="242" y="194" class="it sm">y'</text>
+  <text x="292" y="88" class="it sm">(S)</text>
+  <text x="225" y="138" class="it sm">(C)</text>
+</svg>

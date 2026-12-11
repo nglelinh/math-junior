@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 125" width="260" height="125">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 13px; fill: #b02040; }
+    .sub { font-family: "Times New Roman", serif; font-size: 9px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.4; fill: none; }
+  </style>
+  <!-- P(22,60) -> (45,60), Q(238,60) <- (215,60) -->
+  <circle cx="22" cy="60" r="3" class="solid"/>
+  <circle cx="238" cy="60" r="3" class="solid"/>
+  <line x1="25" y1="60" x2="45" y2="60" class="solid"/>
+  <line x1="215" y1="60" x2="235" y2="60" class="solid"/>
+  <line x1="45" y1="28" x2="45" y2="95" class="solid"/>
+  <line x1="215" y1="28" x2="215" y2="95" class="solid"/>
+  <!-- Top: R1, M(130,28), R2 -->
+  <line x1="45" y1="28" x2="72" y2="28" class="solid"/>
+  <rect x="72" y="22" width="32" height="12" class="solid"/>
+  <line x1="104" y1="28" x2="156" y2="28" class="solid"/>
+  <rect x="156" y="22" width="32" height="12" class="solid"/>
+  <line x1="188" y1="28" x2="215" y2="28" class="solid"/>
+  <!-- Bottom: R3, N(130,95), R4 -->
+  <line x1="45" y1="95" x2="72" y2="95" class="solid"/>
+  <rect x="72" y="89" width="32" height="12" class="solid"/>
+  <line x1="104" y1="95" x2="156" y2="95" class="solid"/>
+  <rect x="156" y="89" width="32" height="12" class="solid"/>
+  <line x1="188" y1="95" x2="215" y2="95" class="solid"/>
+  <!-- Bridge M-N: A(130,48), R5(125,64..84) -->
+  <line x1="130" y1="28" x2="130" y2="38" class="solid"/>
+  <circle cx="130" cy="48" r="10" class="solid"/>
+  <line x1="130" y1="58" x2="130" y2="64" class="solid"/>
+  <rect x="124" y="64" width="12" height="22" class="solid"/>
+  <line x1="130" y1="86" x2="130" y2="95" class="solid"/>
+  <text x="12" y="52" class="lbl">P</text>
+  <text x="235" y="52" class="lbl">Q</text>
+  <text x="125" y="20" class="lbl">M</text>
+  <text x="125" y="112" class="lbl">N</text>
+  <text x="80" y="17" class="lbl">R<tspan dy="3" class="sub">1</tspan></text>
+  <text x="164" y="17" class="lbl">R<tspan dy="3" class="sub">2</tspan></text>
+  <text x="80" y="114" class="lbl">R<tspan dy="3" class="sub">3</tspan></text>
+  <text x="164" y="114" class="lbl">R<tspan dy="3" class="sub">4</tspan></text>
+  <text x="106" y="80" class="lbl">R<tspan dy="3" class="sub">5</tspan></text>
+  <text x="125" y="52" font-family="Times New Roman, serif" font-size="12" fill="#b02040">A</text>
+</svg>

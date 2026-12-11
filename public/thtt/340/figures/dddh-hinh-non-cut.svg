@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c62828; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .fill-light { fill: #e3f2fd; stroke: #0277bd; stroke-width: 1.5; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a237e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+  </defs>
+
+  <!-- Apex S=(125,25), top ellipse center (125,115) rx=42 ry=12, bottom ellipse center (125,205) rx=80 ry=20 -->
+  <line x1="125" y1="25" x2="83" y2="115" class="dash"/>
+  <line x1="125" y1="25" x2="167" y2="115" class="dash"/>
+  <line x1="83" y1="115" x2="45" y2="205" class="line"/>
+  <line x1="167" y1="115" x2="205" y2="205" class="line"/>
+  <!-- Top ellipse -->
+  <ellipse cx="125" cy="115" rx="42" ry="12" class="line"/>
+  <!-- Bottom ellipse: front solid, back dashed -->
+  <path d="M 45,205 A 80,20 0 0 0 205,205" class="line"/>
+  <path d="M 45,205 A 80,20 0 0 1 205,205" class="dash"/>
+  <!-- Heights & radii -->
+  <line x1="125" y1="25" x2="125" y2="205" class="thin"/>
+  <line x1="125" y1="115" x2="83" y2="115" class="thin"/>
+  <line x1="125" y1="205" x2="45" y2="205" class="thin"/>
+  <!-- Dimension arrows on sides -->
+  <line x1="220" y1="25" x2="220" y2="205" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <line x1="108" y1="25" x2="30" y2="205" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="52" y="110" class="lbl">l₂</text>
+  <text x="98" y="80" class="lbl">l₁</text>
+  <text x="64" y="165" class="lbl">l</text>
+  <text x="130" y="80" class="lbl">h₁</text>
+  <text x="130" y="165" class="lbl">h</text>
+  <text x="226" y="120" class="lbl">h₂</text>
+  <text x="98" y="112" class="lbl">r₁</text>
+  <text x="80" y="220" class="lbl">r₂</text>
+</svg>

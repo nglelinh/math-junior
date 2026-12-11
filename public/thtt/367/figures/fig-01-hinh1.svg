@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 280" width="290" height="280">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .small { font-family: "Times New Roman", Georgia, serif; font-size: 11px; font-style: italic; fill: #0f172a; }
+  </style>
+
+
+  <polygon points="40,35 200,35 200,245 40,245" class="line"/>
+  <line x1="40" y1="85" x2="250" y2="85" class="line"/>
+  <line x1="40" y1="35" x2="200" y2="245" class="accent"/>
+  <line x1="40" y1="245" x2="250" y2="85" class="accent"/>
+  <line x1="40" y1="35" x2="250" y2="85" class="blue"/>
+  <line x1="200" y1="245" x2="250" y2="85" class="blue"/>
+  <line x1="40" y1="245" x2="200" y2="85" class="thin"/>
+  <circle cx="40" cy="35" r="2.2" class="pt"/><text x="26" y="34" class="lbl">A</text>
+  <circle cx="200" cy="35" r="2.2" class="pt"/><text x="204" y="34" class="lbl">B</text>
+  <circle cx="200" cy="85" r="2.2" class="pt"/><text x="205" y="79" class="lbl">C</text>
+  <circle cx="40" cy="85" r="2.2" class="pt"/><text x="24" y="90" class="lbl">D</text>
+  <circle cx="40" cy="245" r="2.2" class="pt"/><text x="25" y="254" class="lbl">F</text>
+  <circle cx="200" cy="245" r="2.2" class="pt"/><text x="205" y="255" class="lbl">E</text>
+  <circle cx="250" cy="85" r="2.2" class="pt"/><text x="255" y="90" class="lbl">H</text>
+  <text x="115" y="27" class="lbl">x</text>
+
+</svg>

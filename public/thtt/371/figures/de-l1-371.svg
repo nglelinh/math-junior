@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="320" height="160">
+  <style>
+    .line { stroke: #1a202c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(2, 132, 199, 0.14); stroke: none; }
+    .pt { fill: #1a202c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #1a202c; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #1a202c; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #1a202c; }
+  </style>
+  <rect width="320" height="160" fill="#ffffff"/>
+  <circle cx="40" cy="45" r="3.5" fill="#fff" stroke="#1a202c" stroke-width="1.6"/>
+  <circle cx="40" cy="125" r="3.5" fill="#fff" stroke="#1a202c" stroke-width="1.6"/>
+  <text x="20.0" y="50.0" class="lbl">A</text>
+  <text x="20.0" y="130.0" class="lbl">B</text>
+  <text x="33.0" y="91.0" class="lbl-rm">~</text>
+  <line x1="43.5" y1="45.0" x2="100.0" y2="45.0" class="line"/>
+  <rect x="100" y="36" width="52" height="18" class="line" fill="#ffffff"/>
+  <text x="118.0" y="28.0" class="lbl">R₁</text>
+  <line x1="152.0" y1="45.0" x2="270.0" y2="45.0" class="line"/>
+  <line x1="43.5" y1="125.0" x2="105.0" y2="125.0" class="line"/>
+  <circle cx="120" cy="125" r="15" class="line" fill="#ffffff"/>
+  <text x="114.0" y="130.0" class="lbl-rm">A</text>
+  <line x1="135.0" y1="125.0" x2="270.0" y2="125.0" class="line"/>
+  <line x1="205.0" y1="45.0" x2="205.0" y2="75.0" class="line"/>
+  <polygon points="196,75 214,75 205,93" class="line" fill="#ffffff"/>
+  <line x1="196.0" y1="93.0" x2="214.0" y2="93.0" class="line"/>
+  <line x1="205.0" y1="93.0" x2="205.0" y2="125.0" class="line"/>
+  <circle cx="205.0" cy="45.0" r="2.5" class="pt"/>
+  <circle cx="205.0" cy="125.0" r="2.5" class="pt"/>
+  <text x="180.0" y="90.0" class="lbl-rm">Đ</text>
+  <line x1="270.0" y1="45.0" x2="270.0" y2="58.0" class="line"/>
+  <rect x="262" y="58" width="16" height="34" class="line" fill="#ffffff"/>
+  <text x="284.0" y="78.0" class="lbl">R₂</text>
+  <line x1="270.0" y1="92.0" x2="270.0" y2="102.0" class="line"/>
+  <circle cx="270.0" cy="102.0" r="2.2" class="pt"/>
+  <circle cx="270.0" cy="118.0" r="2.2" class="pt"/>
+  <line x1="270.0" y1="118.0" x2="270.0" y2="125.0" class="line"/>
+  <line x1="270.0" y1="102.0" x2="281.0" y2="115.0" class="line"/>
+  <text x="284.0" y="117.0" class="lbl">K</text>
+</svg>

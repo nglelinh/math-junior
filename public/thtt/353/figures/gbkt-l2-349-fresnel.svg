@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 185" width="270" height="185">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="270" height="185" fill="#ffffff"/>
+
+  <line x1="45" y1="38" x2="155" y2="38" class="accent"/>
+  <line x1="45" y1="38" x2="45" y2="128" class="accent"/>
+  <line x1="155" y1="38" x2="155" y2="102" class="thin"/>
+  <line x1="45" y1="128" x2="136" y2="128" class="thin"/>
+  <!-- PD at 30 deg below horizontal -->
+  <line x1="45" y1="38" x2="155" y2="102" class="red"/>
+  <!-- PE at 45 deg below horizontal -->
+  <line x1="45" y1="38" x2="136" y2="128" class="red"/>
+  <!-- PQ = PD + PE -->
+  <line x1="45" y1="38" x2="246" y2="162" class="ln"/>
+  <line x1="155" y1="102" x2="246" y2="162" class="dash"/>
+  <line x1="136" y1="128" x2="246" y2="162" class="dash"/>
+  <text x="34" y="34" class="lbl">P</text>
+  <text x="95" y="28" class="lbl">I₁</text>
+  <text x="155" y="32" class="lbl">M</text>
+  <text x="26" y="88" class="lbl">I₂</text>
+  <text x="34" y="142" class="lbl">N</text>
+  <text x="160" y="104" class="lbl">D</text>
+  <text x="132" y="144" class="lbl">E</text>
+  <text x="248" y="172" class="lbl">Q</text>
+  <text x="108" y="88" class="lbl-rm">15°</text>
+
+</svg>

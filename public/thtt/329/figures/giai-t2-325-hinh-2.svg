@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <style>
+    .s { fill: none; stroke: #be123c; stroke-width: 1.6; stroke-linejoin: round; }
+    .lbl { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1e293b; }
+  </style>
+  <rect width="220" height="220" fill="#ffffff"/>
+  <!-- Square Y=(35,35), C=(185,35), D=(185,185), X=(35,185), side=150 -->
+  <!-- H inside with angle HXD = HDX = 15 deg => H=(110, 185 - 75*tan(15)) = (110, 164.9) -->
+  <rect class="s" x="35" y="35" width="150" height="150"/>
+  <line class="s" x1="110" y1="35" x2="110" y2="185"/>
+  <line class="s" x1="35" y1="35" x2="110" y2="164.9"/>
+  <line class="s" x1="185" y1="35" x2="110" y2="164.9"/>
+  <line class="s" x1="35" y1="185" x2="110" y2="164.9"/>
+  <line class="s" x1="185" y1="185" x2="110" y2="164.9"/>
+  <text x="22" y="32" class="lbl">Y</text>
+  <text x="106" y="28" class="lbl">B</text>
+  <text x="188" y="32" class="lbl">C</text>
+  <text x="22" y="198" class="lbl">X</text>
+  <text x="106" y="202" class="lbl">A</text>
+  <text x="188" y="198" class="lbl">D</text>
+  <text x="116" y="160" class="lbl">H</text>
+</svg>

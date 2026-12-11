@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 230" width="230" height="230">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 11px; fill: #b02040; }
+    .sub { font-family: "Times New Roman", serif; font-size: 8px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.2; fill: none; }
+  </style>
+  <circle cx="115" cy="115" r="54" class="solid"/>
+  <circle cx="115.0" cy="71.3" r="31.7" class="solid"/><circle cx="156.5" cy="101.5" r="31.7" class="solid"/><circle cx="140.7" cy="150.3" r="31.7" class="solid"/><circle cx="89.3" cy="150.3" r="31.7" class="solid"/><circle cx="73.5" cy="101.5" r="31.7" class="solid"/>
+  <line x1="115" y1="115" x2="83.3" y2="71.3" class="solid"/>
+  <line x1="115" y1="115" x2="146.7" y2="71.3" class="solid"/>
+  <text x="119" y="127" class="lbl">O</text>
+  <text x="69.3" y="67.3" class="lbl">A<tspan dy="2" class="sub">1</tspan></text>
+  <text x="150.7" y="67.3" class="lbl">A<tspan dy="2" class="sub">2</tspan></text>
+  <text x="111.0" y="75.3" class="lbl">O<tspan dy="2" class="sub">1</tspan></text><text x="152.5" y="105.5" class="lbl">O<tspan dy="2" class="sub">2</tspan></text><text x="136.7" y="154.3" class="lbl">O<tspan dy="2" class="sub">3</tspan></text><text x="85.3" y="154.3" class="lbl">O<tspan dy="2" class="sub">4</tspan></text><text x="69.5" y="105.5" class="lbl">O<tspan dy="2" class="sub">5</tspan></text>
+</svg>

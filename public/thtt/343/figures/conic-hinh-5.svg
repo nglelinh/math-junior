@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 255" width="330" height="255">
+<style>
+  .ln { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln2 { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln-thin { stroke: #334155; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+  .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .ax { stroke: #334155; stroke-width: 1.3; fill: none; }
+  .pt { fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txtr { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="30.0" y1="130.0" x2="300.0" y2="130.0" class="ax"/>
+<line x1="165.0" y1="15.0" x2="165.0" y2="240.0" class="ax"/>
+<polyline points="247.8,211.5 241.0,202.5 235.1,194.1 229.8,186.4 225.2,179.3 221.2,172.6 217.7,166.4 214.8,160.6 212.4,155.0 210.4,149.7 208.9,144.6 207.8,139.7 207.2,134.8 207.0,130.0 207.2,125.2 207.8,120.3 208.9,115.4 210.4,110.3 212.4,105.0 214.8,99.4 217.7,93.6 221.2,87.4 225.2,80.7 229.8,73.6 235.1,65.9 241.0,57.5 247.8,48.5" class="ln"/>
+<polyline points="82.2,211.5 89.0,202.5 94.9,194.1 100.2,186.4 104.8,179.3 108.8,172.6 112.3,166.4 115.2,160.6 117.6,155.0 119.6,149.7 121.1,144.6 122.2,139.7 122.8,134.8 123.0,130.0 122.8,125.2 122.2,120.3 121.1,115.4 119.6,110.3 117.6,105.0 115.2,99.4 112.3,93.6 108.8,87.4 104.8,80.7 100.2,73.6 94.9,65.9 89.0,57.5 82.2,48.5" class="ln"/>
+<line x1="146.4" y1="206.4" x2="243.8" y2="51.1" class="ln2"/>
+<line x1="225.2" y1="80.7" x2="101.2" y2="130.0" class="ln-thin"/>
+<line x1="225.2" y1="80.7" x2="228.8" y2="130.0" class="ln-thin"/>
+<line x1="165.0" y1="176.8" x2="140.2" y2="114.5" class="ln-thin"/>
+<line x1="165.0" y1="176.8" x2="231.8" y2="171.9" class="ln-thin"/>
+<line x1="98.2" y1="88.1" x2="231.8" y2="171.9" class="ln"/>
+<line x1="101.2" y1="130.0" x2="98.2" y2="88.1" class="ln-thin"/>
+<circle cx="101.2" cy="130.0" r="2.6" class="pt"/>
+<circle cx="228.8" cy="130.0" r="2.6" class="pt"/>
+<circle cx="225.2" cy="80.7" r="2.6" class="pt"/>
+<circle cx="165.0" cy="176.8" r="2.6" class="pt"/>
+<circle cx="140.2" cy="114.5" r="2.6" class="pt"/>
+<circle cx="231.8" cy="171.9" r="2.6" class="pt"/>
+<circle cx="98.2" cy="88.1" r="2.6" class="pt"/>
+<circle cx="165.0" cy="130.0" r="2.6" class="pt"/>
+<text x="292.0" y="145.0" class="txt">x</text>
+<text x="32.0" y="145.0" class="txt">x'</text>
+<text x="170.0" y="24.0" class="txt">y</text>
+<text x="170.0" y="236.0" class="txt">y'</text>
+<text x="150.0" y="145.0" class="txt">O</text>
+<text x="91.2" y="146.0" class="txt">F₁</text>
+<text x="233.8" y="124.0" class="txt">F₂</text>
+<text x="231.2" y="82.7" class="txt">M</text>
+<text x="171.0" y="186.8" class="txt">N</text>
+<text x="132.2" y="106.5" class="txt">N₁</text>
+<text x="237.8" y="177.9" class="txt">N₂</text>
+<text x="83.2" y="92.1" class="txt">E</text>
+<text x="220.9" y="62.1" class="txt">(t)</text>
+</svg>

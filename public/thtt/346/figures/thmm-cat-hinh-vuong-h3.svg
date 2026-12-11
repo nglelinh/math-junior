@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 220" width="230" height="220">
+
+  <style>
+    .ink { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #0f766e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #1e3a5f; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="35" y="30" width="160" height="160" class="accent"/>
+  <circle cx="57.2" cy="52.2" r="22.2" class="accent"/>
+  <circle cx="101.7" cy="52.2" r="22.2" class="accent"/>
+  <circle cx="146.2" cy="52.2" r="22.2" class="accent"/>
+  <circle cx="79.5" cy="90.7" r="22.2" class="accent"/>
+  <circle cx="123.9" cy="90.7" r="22.2" class="accent"/>
+  <circle cx="168.4" cy="90.7" r="22.2" class="accent"/>
+  <circle cx="57.2" cy="129.3" r="22.2" class="accent"/>
+  <circle cx="101.7" cy="129.3" r="22.2" class="accent"/>
+  <circle cx="146.2" cy="129.3" r="22.2" class="accent"/>
+  <circle cx="79.5" cy="167.8" r="22.2" class="accent"/>
+  <circle cx="123.9" cy="167.8" r="22.2" class="accent"/>
+  <circle cx="168.4" cy="167.8" r="22.2" class="accent"/>
+  <line x1="57.2" y1="52.2" x2="101.7" y2="52.2" class="ink"/>
+  <line x1="57.2" y1="52.2" x2="79.5" y2="90.7" class="ink"/>
+  <line x1="101.7" y1="52.2" x2="79.5" y2="90.7" class="ink"/>
+  <line x1="79.5" y1="90.7" x2="79.5" y2="52.2" class="thin"/>
+  <text x="29.0" y="24.0" text-anchor="middle" class="lbl">A</text>
+  <text x="201.0" y="24.0" text-anchor="middle" class="lbl">B</text>
+  <text x="201.0" y="204.0" text-anchor="middle" class="lbl">C</text>
+  <text x="29.0" y="204.0" text-anchor="middle" class="lbl">D</text>
+  <text x="53.2" y="56.2" text-anchor="middle" class="lbl-sm">G</text>
+  <text x="107.7" y="56.2" text-anchor="middle" class="lbl-sm">E</text>
+  <text x="79.5" y="48.2" text-anchor="middle" class="lbl-sm">H</text>
+  <text x="79.5" y="100.7" text-anchor="middle" class="lbl-sm">F</text>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 250" width="270" height="250" font-family="serif" font-size="14">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.2; fill: none; }
+    .curve { stroke: #1d4ed8; stroke-width: 2; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+    .green { stroke: #047857; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { fill: #0f172a; font-style: italic; font-size: 14px; }
+    .txt { fill: #0f172a; font-size: 13px; }
+  </style>
+  <rect width="270" height="250" fill="#ffffff"/>
+
+  <circle cx="135" cy="125" r="95" class="red"/>
+  <polygon points="75,51 60,183 222,163" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="75" y1="51" x2="72" y2="181" class="line"/>
+  <line x1="48" y1="87" x2="222" y2="163" class="line"/>
+  <line x1="48" y1="87" x2="75" y2="51" class="line"/>
+  <line x1="48" y1="87" x2="60" y2="183" class="line"/>
+  <line x1="135" y1="125" x2="141" y2="173" class="line"/>
+  <line x1="75" y1="51" x2="141" y2="173" class="dash"/>
+  <circle cx="135" cy="125" r="2.5" class="pt"/>
+  <circle cx="74" cy="98" r="2.5" class="pt"/>
+  <text x="64" y="46" class="lbl">A</text>
+  <text x="45" y="192" class="lbl">B</text>
+  <text x="228" y="168" class="lbl">C</text>
+  <text x="34" y="90" class="lbl">E</text>
+  <text x="79" y="106" class="lbl">H</text>
+  <text x="68" y="198" class="lbl">K</text>
+  <text x="137" y="190" class="lbl">M</text>
+  <text x="139" y="122" class="lbl">O</text>
+
+</svg>

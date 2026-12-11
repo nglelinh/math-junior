@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 185" width="300" height="185">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #b02040; }
+    .num { font-family: "Times New Roman", serif; font-size: 11px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.5; fill: none; }
+  </style>
+  <!-- A(150,25), B(35,155), C(265,155), D(200,82), E(208,155) -->
+  <polygon points="150,25 35,155 265,155" class="solid"/>
+  <line x1="35" y1="155" x2="200" y2="82" class="solid"/>
+  <line x1="200" y1="82" x2="208" y2="155" class="solid"/>
+  <text x="145" y="18" class="lbl">A</text>
+  <text x="20" y="168" class="lbl">B</text>
+  <text x="270" y="168" class="lbl">C</text>
+  <text x="206" y="80" class="lbl">D</text>
+  <text x="204" y="172" class="lbl">E</text>
+  <text x="80" y="86" class="lbl">b</text>
+  <text x="122" y="106" class="lbl">b</text>
+  <text x="228" y="172" class="lbl">a–b</text>
+  <text x="64" y="136" class="num">2</text>
+  <text x="72" y="151" class="num">1</text>
+  <text x="180" y="84" class="num">3</text>
+  <text x="191" y="104" class="num">2</text>
+  <text x="210" y="106" class="num">1</text>
+  <text x="196" y="148" class="num">1</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190">
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; }
+    .blue { stroke: #2b6cb0; stroke-width: 1.5; fill: none; }
+    .green { stroke: #2f855a; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a365d; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 15px; font-style: italic; fill: #1a202c; }
+    .lbl-rm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #1a202c; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #1a202c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Battery E on left -->
+  <line x1="50" y1="35" x2="50" y2="85" class="line"/>
+  <line x1="36" y1="85" x2="64" y2="85" class="line" stroke-width="2"/>
+  <line x1="42" y1="95" x2="58" y2="95" class="line" stroke-width="3"/>
+  <line x1="50" y1="95" x2="50" y2="155" class="line"/>
+  <text x="32" y="80" class="lbl-rm">+</text>
+  <text x="32" y="110" class="lbl">D</text>
+  <text x="66" y="96" class="lbl">E</text>
+  <!-- Top wire with switch K -->
+  <line x1="50" y1="35" x2="105" y2="35" class="line"/>
+  <line x1="105" y1="35" x2="132" y2="22" class="line"/>
+  <line x1="135" y1="35" x2="265" y2="35" class="line"/>
+  <text x="112" y="52" class="lbl">K</text>
+  <!-- Bottom wire with R -->
+  <line x1="50" y1="155" x2="95" y2="155" class="line"/>
+  <rect x="95" y="147" width="44" height="16" class="line"/>
+  <text x="112" y="141" class="lbl">R</text>
+  <line x1="139" y1="155" x2="265" y2="155" class="line"/>
+  <text x="148" y="174" class="lbl">I</text>
+  <!-- Middle vertical branch A-R-B -->
+  <line x1="185" y1="35" x2="185" y2="70" class="line"/>
+  <rect x="177" y="70" width="16" height="44" class="line"/>
+  <line x1="185" y1="114" x2="185" y2="155" class="line"/>
+  <text x="160" y="96" class="lbl">R</text>
+  <text x="198" y="96" class="lbl-sm">i₁</text>
+  <circle cx="185" cy="35" r="2.5" class="pt"/>
+  <circle cx="185" cy="155" r="2.5" class="pt"/>
+  <text x="180" y="25" class="lbl">A</text>
+  <text x="180" y="174" class="lbl">B</text>
+  <!-- Right vertical branch with Capacitor C -->
+  <line x1="265" y1="35" x2="265" y2="88" class="line"/>
+  <line x1="252" y1="88" x2="278" y2="88" class="line" stroke-width="2"/>
+  <line x1="252" y1="96" x2="278" y2="96" class="line" stroke-width="2"/>
+  <line x1="265" y1="96" x2="265" y2="155" class="line"/>
+  <text x="245" y="80" class="lbl-sm">i₂</text>
+  <text x="280" y="80" class="lbl">C</text>
+
+</svg>

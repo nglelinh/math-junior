@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 295" width="310" height="295">
+  <style>
+    .s { fill: none; stroke: #be123c; stroke-width: 1.5; }
+    .l { fill: none; stroke: #be123c; stroke-width: 1.2; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect width="310" height="295" fill="#ffffff"/>
+  <circle class="s" cx="150.0" cy="152.0" r="108.0"/>
+  <circle class="s" cx="100.9" cy="117.6" r="48.0"/>
+  <circle class="s" cx="182.3" cy="89.9" r="38.0"/>
+  <circle class="s" cx="182.7" cy="187.6" r="59.7"/>
+  <!-- Tangents at A1, A2 to S -->
+  <line class="l" x1="61.5" y1="90.1" x2="115.8" y2="12.5"/>
+  <line class="l" x1="199.8" y1="56.2" x2="115.8" y2="12.5"/>
+  <!-- Chord A1A2 and segments -->
+  <line class="l" x1="61.5" y1="90.1" x2="199.8" y2="56.2"/>
+  <line class="l" x1="61.5" y1="90.1" x2="137.3" y2="148.8"/>
+  <line class="l" x1="199.8" y1="56.2" x2="182.4" y2="127.9"/>
+  <line class="l" x1="123.0" y1="75.0" x2="137.3" y2="148.8"/>
+  <line class="l" x1="151.1" y1="68.1" x2="182.4" y2="127.9"/>
+  <line class="l" x1="182.4" y1="127.9" x2="137.3" y2="148.8"/>
+  <!-- Centers -->
+  <circle cx="150.0" cy="152.0" r="2" fill="#0f172a"/>
+  <circle cx="100.9" cy="117.6" r="2" fill="#0f172a"/>
+  <circle cx="182.3" cy="89.9" r="2" fill="#0f172a"/>
+  <circle cx="182.7" cy="187.6" r="2" fill="#0f172a"/>
+  <!-- Labels -->
+  <text x="43.5" y="86.1" class="lbl">A<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="204.8" y="54.2" class="lbl">A<tspan dy="2" font-size="9">2</tspan></text>
+  <text x="229.1" y="245.5" class="lbl">A<tspan dy="2" font-size="9">3</tspan></text>
+  <text x="119.8" y="8.5" class="lbl">S</text>
+  <text x="119.0" y="69.0" class="lbl">M</text>
+  <text x="149.1" y="62.1" class="lbl">N</text>
+  <text x="188.4" y="139.9" class="lbl">B<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="119.3" y="160.8" class="lbl">B<tspan dy="2" font-size="9">2</tspan></text>
+  <text x="150.3" y="106.1" class="lbl">B<tspan dy="2" font-size="9">3</tspan></text>
+  <text x="155.0" y="164.0" class="lbl">O</text>
+  <text x="84.9" y="121.6" class="lbl">O<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="188.3" y="93.9" class="lbl">O<tspan dy="2" font-size="9">2</tspan></text>
+  <text x="188.7" y="191.6" class="lbl">O<tspan dy="2" font-size="9">3</tspan></text>
+</svg>

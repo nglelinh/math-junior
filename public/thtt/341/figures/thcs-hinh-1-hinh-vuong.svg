@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" width="300" height="280">
+<style>
+  .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .line-red { stroke: #be123c; stroke-width: 1.8; fill: none; }
+  .line-teal { stroke: #0f766e; stroke-width: 1.8; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #94a3b8; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e293b; }
+  .pt-red { fill: #be123c; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+  .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+  .cap { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #334155; }
+</style>
+<rect x="60" y="40" width="180" height="180" class="line"/>
+<!-- Axes EF and HK -->
+<line x1="150" y1="40" x2="150" y2="220" class="line-teal"/>
+<line x1="60" y1="130" x2="240" y2="130" class="line-teal"/>
+<!-- Line GJ through M(150, 100) -->
+<line x1="45" y1="125" x2="255" y2="75" class="line-red"/>
+<!-- Points M, N, P, Q -->
+<circle cx="150" cy="100" r="3.2" class="pt-red"/>
+<circle cx="150" cy="160" r="3.2" class="pt"/>
+<circle cx="120" cy="130" r="3.2" class="pt"/>
+<circle cx="180" cy="130" r="3.2" class="pt"/>
+<circle cx="60" cy="121.4" r="2.8" class="pt-red"/>
+<circle cx="240" cy="78.6" r="2.8" class="pt-red"/>
+<!-- Labels -->
+<text x="44" y="36" class="lbl">A</text>
+<text x="145" y="32" class="lbl">E</text>
+<text x="245" y="36" class="lbl">B</text>
+<text x="44" y="236" class="lbl">D</text>
+<text x="145" y="238" class="lbl">F</text>
+<text x="245" y="236" class="lbl">C</text>
+<text x="42" y="144" class="lbl">H</text>
+<text x="246" y="136" class="lbl">K</text>
+<text x="44" y="116" class="lbl">G</text>
+<text x="246" y="76" class="lbl">J</text>
+<text x="133" y="96" class="lbl">M</text>
+<text x="133" y="170" class="lbl">N</text>
+<text x="114" y="148" class="lbl">P</text>
+<text x="176" y="148" class="lbl">Q</text>
+</svg>

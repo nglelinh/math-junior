@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
+  <style>
+    .line { stroke: #0b7285; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-r { stroke: #c2255c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0b7285; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .dash-r { stroke: #c2255c; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .aux { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-r { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #c2255c; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-weight: bold; fill: #0f172a; }
+    .pt { fill: #0b7285; }
+    .pt-r { fill: #c2255c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <line x1="40" y1="125" x2="200" y2="125" class="line-r"/>
+  <line x1="40" y1="125" x2="40" y2="18" class="line-r"/>
+  <polygon points="40,18 36,26 44,26" fill="#c2255c"/>
+  <polygon points="200,125 192,121 192,129" fill="#c2255c"/>
+  <!-- Curve from (40,85) to (90,45) then flat to (185,45) -->
+  <path d="M 40,85 Q 58,45 90,45 L 185,45" class="line-r" stroke-width="2.2"/>
+  <line x1="90" y1="45" x2="90" y2="125" class="dash-r"/>
+  <line x1="40" y1="45" x2="90" y2="45" class="dash-r"/>
+  <text x="48" y="28" class="lbl-r">iₗ</text>
+  <text x="18" y="50" class="lbl-r">2I₀</text>
+  <text x="22" y="90" class="lbl-r">I₀</text>
+  <text x="32" y="142" class="lbl-r">O</text>
+  <text x="84" y="142" class="lbl-r">t₁</text>
+  <text x="190" y="142" class="lbl-r">t</text>
+
+</svg>

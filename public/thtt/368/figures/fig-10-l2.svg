@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185">
+  <rect width="280" height="185" fill="#ffffff"/>
+  <defs>
+    <marker id="arrL2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <!-- Axes -->
+  <line x1="20" y1="120" x2="255" y2="120" stroke="#0284c7" stroke-width="1.5" marker-end="url(#arrL2)"/>
+  <line x1="50" y1="170" x2="50" y2="18" stroke="#0284c7" stroke-width="1.5" marker-end="url(#arrL2)"/>
+  <!-- Parabola -->
+  <polyline points="50.0,120.0 53.4,115.7 56.8,111.6 60.2,107.6 63.6,103.8 67.0,100.2 70.4,96.8 73.8,93.5 77.2,90.4 80.6,87.5 84.0,84.8 87.4,82.2 90.8,79.9 94.2,77.7 97.6,75.6 101.0,73.8 104.4,72.1 107.8,70.6 111.2,69.3 114.6,68.2 118.0,67.2 121.4,66.4 124.8,65.8 128.2,65.4 131.6,65.1 135.0,65.0 138.4,65.1 141.8,65.4 145.2,65.8 148.6,66.4 152.0,67.2 155.4,68.2 158.8,69.3 162.2,70.6 165.6,72.1 169.0,73.8 172.4,75.6 175.8,77.7 179.2,79.9 182.6,82.2 186.0,84.8 189.4,87.5 192.8,90.4 196.2,93.5 199.6,96.8 203.0,100.2" fill="none" stroke="#0369a1" stroke-width="2"/>
+  <!-- Initial velocity v0 -->
+  <line x1="50" y1="120" x2="112" y2="40" stroke="#0284c7" stroke-width="1.6" marker-end="url(#arrL2)"/>
+  <!-- Points A1 (t=1.2 -> x=152, y=67.2), B1 (152,120), A2 (t=1.7 -> x=194.5, y=92.0) -->
+  <!-- Actually in original figure: A1 is at t=1.25 (x=156.2, y=68.4), B1=(156.2,120), A2 is below Ox at t=2.25 (x=241.2, y=151) -->
+  <line x1="50" y1="120" x2="156.2" y2="85.2" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="156.2" y1="85.2" x2="156.2" y2="120" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="50" y1="120" x2="215" y2="148" stroke="#0f172a" stroke-width="1.2"/>
+  <g font-family="Georgia, serif" font-style="italic" font-size="13" fill="#0f172a">
+    <text x="56" y="28" fill="#0369a1">Y</text>
+    <text x="248" y="112" fill="#0369a1">X</text>
+    <text x="34" y="116">O</text>
+    <text x="116" y="42" fill="#0369a1">v<tspan dy="3" font-size="9">0</tspan></text>
+    <text x="160" y="82">A<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="150" y="136">B<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="218" y="156">A<tspan dy="3" font-size="9">2</tspan></text>
+  </g>
+</svg>

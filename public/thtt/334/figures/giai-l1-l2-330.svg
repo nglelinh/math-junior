@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 185" width="470" height="185">
+  <style>
+    text { font-family: 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0369a1; }
+    .l { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .d { stroke: #0284c7; stroke-width: 1.0; stroke-dasharray: 3,3; fill: none; }
+    .r { stroke: #b91c1c; stroke-width: 1.3; fill: none; }
+    .rd { stroke: #b91c1c; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+    .lr { fill: #b91c1c; }
+  </style>
+  <!-- L1/330: Elevator ceiling, simple pendulum, spring pendulum -->
+  <line x1="25" y1="32" x2="175" y2="32" class="l"/>
+  <line x1="88" y1="30" x2="88" y2="10" class="l"/>
+  <polygon points="88,7 84,14 92,14" fill="#0284c7"/>
+  <text x="95" y="18">a</text>
+  <!-- Simple pendulum -->
+  <line x1="55" y1="32" x2="55" y2="128" class="d"/>
+  <line x1="55" y1="32" x2="80" y2="122" class="l"/>
+  <circle cx="80" cy="122" r="5" fill="#0284c7"/>
+  <text x="58" y="88">α</text>
+  <!-- Spring pendulum -->
+  <polyline points="118,32 118,45 112,50 124,56 112,62 124,68 112,74 124,80 112,86 124,92 118,97 118,112" class="l"/>
+  <circle cx="118" cy="117" r="6" fill="#0284c7"/>
+  <!-- Axis x -->
+  <line x1="162" y1="32" x2="162" y2="152" class="l"/>
+  <text x="166" y="152">x</text>
+  <line x1="118" y1="92" x2="162" y2="92" class="d"/><text x="166" y="96">O''</text>
+  <line x1="118" y1="117" x2="162" y2="117" class="d"/><text x="166" y="121">O</text>
+  <line x1="118" y1="134" x2="162" y2="134" class="d"/><text x="166" y="138">O'</text>
+  <text x="95" y="176" text-anchor="middle">Bài L1/330</text>
+
+  <!-- L2/330: Lloyd mirror interference -->
+  <line x1="255" y1="108" x2="435" y2="108" class="r"/>
+  <!-- Mirror G -->
+  <line x1="285" y1="108" x2="335" y2="108" stroke="#b91c1c" stroke-width="3"/>
+  <text x="308" y="124" class="lr">G</text>
+  <!-- Screen E -->
+  <line x1="435" y1="22" x2="435" y2="152" class="r"/>
+  <text x="441" y="152" class="lr">E</text><text x="441" y="112" class="lr">O</text>
+  <text x="441" y="42" class="lr">M</text><text x="441" y="72" class="lr">N</text>
+  <!-- Slit S and image S' -->
+  <circle cx="255" cy="84" r="2.5" fill="#b91c1c"/><text x="241" y="88" class="lr">S</text>
+  <circle cx="255" cy="132" r="2.5" fill="#b91c1c"/><text x="238" y="136" class="lr">S'</text>
+  <line x1="255" y1="84" x2="435" y2="38" class="r"/>
+  <line x1="255" y1="84" x2="310" y2="108" class="r"/>
+  <line x1="310" y1="108" x2="435" y2="38" class="r"/>
+  <line x1="255" y1="132" x2="310" y2="108" class="rd"/>
+  <line x1="255" y1="84" x2="435" y2="68" class="rd"/>
+  <line x1="255" y1="132" x2="435" y2="68" class="rd"/>
+  <text x="345" y="176" text-anchor="middle" class="lr">Bài L2/330</text>
+</svg>

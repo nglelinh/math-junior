@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c62828; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .fill-light { fill: #e3f2fd; stroke: #0277bd; stroke-width: 1.5; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a237e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+  </defs>
+
+  <!-- Trihedral Oxyz -->
+  <line x1="130" y1="30" x2="35" y2="150" class="line" marker-end="url(#arr)"/>
+  <line x1="130" y1="30" x2="145" y2="200" class="line" marker-end="url(#arr)"/>
+  <line x1="130" y1="30" x2="230" y2="145" class="line" marker-end="url(#arr)"/>
+  <!-- Unit vectors ex, ey, ez -->
+  <line x1="130" y1="30" x2="95" y2="74" class="red" marker-end="url(#arr-red)"/>
+  <line x1="130" y1="30" x2="136" y2="95" class="red" marker-end="url(#arr-red)"/>
+  <line x1="130" y1="30" x2="170" y2="76" class="red" marker-end="url(#arr-red)"/>
+  <!-- Point I and projections H, K, L -->
+  <line x1="110" y1="158" x2="72" y2="103" class="dash"/>
+  <line x1="110" y1="158" x2="140" y2="152" class="dash"/>
+  <line x1="110" y1="158" x2="190" y2="99" class="dash"/>
+  <circle cx="110" cy="158" r="2.5" class="pt"/>
+  <text x="125" y="22" class="lbl">O</text>
+  <text x="26" y="164" class="lbl">x</text>
+  <text x="150" y="206" class="lbl">y</text>
+  <text x="234" y="152" class="lbl">z</text>
+  <text x="54" y="102" class="lbl">H</text>
+  <text x="148" y="158" class="lbl">K</text>
+  <text x="196" y="96" class="lbl">L</text>
+  <text x="100" y="176" class="lbl">I</text>
+</svg>

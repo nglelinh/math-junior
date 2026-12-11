@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 175" width="320" height="175">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .lbl { font-style: italic; }
+    .sub { font-size: 10px; font-style: normal; }
+    .num { font-family: Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    line, circle, polygon, polyline, path, rect { stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <!-- Terminals A(50,85), B(270,85) -->
+  <line x1="25" y1="85" x2="295" y2="85" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Left & right vertical rails x=60, x=260 from y=30 to y=140 -->
+  <line x1="60" y1="30" x2="60" y2="140" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="260" y1="30" x2="260" y2="140" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Top branch y=30 -->
+  <line x1="60" y1="30" x2="260" y2="30" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Bottom branch y=140 -->
+  <line x1="60" y1="140" x2="260" y2="140" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Meters: V1(105,30), V3(165,30), A1(220,30) -->
+  <circle cx="105" cy="30" r="15" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="105" y="35" text-anchor="middle">V<tspan class="sub" dy="3">1</tspan></text>
+  <circle cx="165" cy="30" r="15" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="165" y="35" text-anchor="middle">V<tspan class="sub" dy="3">3</tspan></text>
+  <circle cx="220" cy="30" r="15" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="220" y="35" text-anchor="middle">A<tspan class="sub" dy="3">1</tspan></text>
+  <!-- Middle: V2(105,85), V4(165,85), A2(220,85) -->
+  <circle cx="105" cy="85" r="15" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="105" y="90" text-anchor="middle">V<tspan class="sub" dy="3">2</tspan></text>
+  <circle cx="165" cy="85" r="15" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="165" y="90" text-anchor="middle">V<tspan class="sub" dy="3">4</tspan></text>
+  <circle cx="220" cy="85" r="15" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="220" y="90" text-anchor="middle">A<tspan class="sub" dy="3">2</tspan></text>
+  <!-- Bottom: V5(105,140), A3(220,140) -->
+  <circle cx="105" cy="140" r="15" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="105" y="145" text-anchor="middle">V<tspan class="sub" dy="3">5</tspan></text>
+  <circle cx="220" cy="140" r="15" fill="#fff" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="220" y="145" text-anchor="middle">A<tspan class="sub" dy="3">3</tspan></text>
+  <!-- Node dots C(135,30), D(135,85) -->
+  <circle cx="135" cy="30" r="2.6" fill="#b91c1c"/>
+  <circle cx="135" cy="85" r="2.6" fill="#b91c1c"/>
+  <text x="42" y="78" class="lbl">A</text>
+  <text x="268" y="78" class="lbl">B</text>
+  <text x="131" y="20" class="lbl">C</text>
+  <text x="131" y="75" class="lbl">D</text>
+
+</svg>

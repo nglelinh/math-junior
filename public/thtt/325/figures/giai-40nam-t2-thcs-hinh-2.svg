@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 15 330 295">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8eaf6; fill-opacity: 0.45; }
+    .fill-red { fill: #ffebee; fill-opacity: 0.5; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; }
+  </style>
+  <polygon points="180,90 235,145 180,220 105,145" class="line"/>
+  <line x1="180" y1="90" x2="180" y2="220" class="dash"/>
+  <line x1="235" y1="145" x2="105" y2="145" class="dash"/>
+  <polygon points="180,90 235,145 255.1,69.9" class="thin"/>
+  <polygon points="235,145 180,220 272.5,230.1" class="thin"/>
+  <polygon points="180,220 105,145 77.5,247.5" class="thin"/>
+  <polygon points="105,145 180,90 94.9,52.5" class="thin"/>
+  <polygon points="255.1,69.9 272.5,230.1 77.5,247.5 94.9,52.5" class="thin"/>
+  <polygon points="207.5,117.5 207.5,182.5 142.5,182.5 142.5,117.5" class="line"/>
+  <polygon points="263.8,150.0 175.0,238.8 86.2,150.0 175.0,61.2" class="accent"/>
+  <text x="176" y="84" class="lbl">A</text>
+  <text x="241" y="149" class="lbl">B</text>
+  <text x="176" y="236" class="lbl">C</text>
+  <text x="90" y="149" class="lbl">D</text>
+  <text x="259.1" y="65.9" class="lbl">X</text>
+  <text x="277.5" y="240.1" class="lbl">Y</text>
+  <text x="62.5" y="257.5" class="lbl">Z</text>
+  <text x="80.9" y="48.5" class="lbl">T</text>
+  <text x="269.8" y="154.0" class="lbl">H</text>
+  <text x="171.0" y="254.8" class="lbl">F</text>
+  <text x="70.2" y="154.0" class="lbl">K</text>
+  <text x="171.0" y="55.2" class="lbl">E</text>
+</svg>

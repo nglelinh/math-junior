@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 160" width="285" height="160">
+<style>
+  .line { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #3b82f6; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+  .fill-soft { fill: #dbeafe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+  .fill-pink { fill: #f472b6; fill-opacity: 0.7; stroke: #be185d; stroke-width: 1.4; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .pt { fill: #1d4ed8; }
+</style>
+<rect width="285" height="160" fill="#ffffff"/>
+<ellipse cx="60" cy="80" rx="14" ry="42" class="fill-soft"/>
+<ellipse cx="68" cy="80" rx="14" ry="42" class="line"/>
+<line x1="60.0" y1="80.0" x2="68.0" y2="45.0" class="thin"/>
+<text x="74.0" y="62.0" class="lbl" text-anchor="middle">r</text>
+<text x="36.0" y="84.0" class="lbl" text-anchor="middle">Q</text>
+<ellipse cx="220" cy="80" rx="14" ry="42" class="fill-soft"/>
+<ellipse cx="228" cy="80" rx="14" ry="42" class="line"/>
+<text x="252.0" y="84.0" class="lbl" text-anchor="middle">q</text>
+<line x1="64.0" y1="136.0" x2="224.0" y2="136.0" class="thin"/>
+<polygon points="64,136 72,132 72,140" fill="#3b82f6"/>
+<polygon points="224,136 216,132 216,140" fill="#3b82f6"/>
+<text x="144.0" y="130.0" class="lbl" text-anchor="middle">d</text>
+</svg>

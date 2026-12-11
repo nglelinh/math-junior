@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 230" width="240" height="230">
+  <style>
+    .s { fill: none; stroke: #be123c; stroke-width: 1.6; stroke-linejoin: round; }
+    .lbl { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1e293b; }
+  </style>
+  <rect width="240" height="230" fill="#ffffff"/>
+  <!-- Square A=(40,35), D=(200,35), C=(200,195), B=(40,195) -->
+  <!-- M=(120,115), H=(120,195), N=(40,105), O=(75,70) -->
+  <rect class="s" x="40" y="35" width="160" height="160"/>
+  <line class="s" x1="40" y1="35" x2="200" y2="195"/>
+  <line class="s" x1="120" y1="115" x2="120" y2="195"/>
+  <line class="s" x1="40" y1="105" x2="120" y2="115"/>
+  <line class="s" x1="40" y1="105" x2="75" y2="70"/>
+  <line class="s" x1="40" y1="195" x2="75" y2="70"/>
+  <polyline fill="none" stroke="#be123c" stroke-width="1.2" points="120,185 130,185 130,195"/>
+  <text x="28" y="30" class="lbl">A</text>
+  <text x="204" y="30" class="lbl">D</text>
+  <text x="204" y="210" class="lbl">C</text>
+  <text x="28" y="210" class="lbl">B</text>
+  <text x="125" y="112" class="lbl">M</text>
+  <text x="115" y="212" class="lbl">H</text>
+  <text x="23" y="108" class="lbl">N</text>
+  <text x="76" y="64" class="lbl">O</text>
+</svg>

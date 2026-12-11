@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 230" width="240" height="230">
+  <style>
+    .s { fill: none; stroke: #0284c7; stroke-width: 1.4; stroke-linejoin: round; }
+  </style>
+  <rect width="240" height="230" fill="#ffffff"/>
+  <!-- Outer star of David projection of stella octangula -->
+  <!-- Upward triangle -->
+  <polygon points="120,20 205,167 35,167" fill="#e0f2fe" fill-opacity="0.7" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Downward triangle -->
+  <polygon points="120,210 205,63 35,63" fill="#bae6fd" fill-opacity="0.55" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Shaded 3D facets -->
+  <polygon points="120,20 148,69 120,115" fill="#0ea5e9" fill-opacity="0.65" stroke="#0284c7" stroke-width="1.2"/>
+  <polygon points="205,167 148,167 120,115" fill="#0284c7" fill-opacity="0.6" stroke="#0284c7" stroke-width="1.2"/>
+  <polygon points="35,167 92,167 120,115" fill="#38bdf8" fill-opacity="0.65" stroke="#0284c7" stroke-width="1.2"/>
+  <polygon points="120,115 148,69 177,115 148,167 92,167 63,115 92,69" fill="none" stroke="#0284c7" stroke-width="1.2"/>
+  <line class="s" x1="120" y1="20" x2="120" y2="210"/>
+  <line class="s" x1="35" y1="63" x2="205" y2="167"/>
+  <line class="s" x1="205" y1="63" x2="35" y2="167"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <style>
+    .s { fill: none; stroke: #be123c; stroke-width: 1.5; stroke-linejoin: round; }
+    .d { fill: none; stroke: #be123c; stroke-width: 1.1; stroke-dasharray: 4,3; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect width="240" height="190" fill="#ffffff"/>
+  <!-- S=(45,25), A=(45,165), B=(185,165), C=(218,108), D=(78,108) -->
+  <!-- H mid SB=(115,95), K mid SD=(61.5,66.5), I on SC (1/3 from S): I=(102.7, 52.7) -->
+  <line class="s" x1="45" y1="25" x2="45" y2="165"/>
+  <line class="s" x1="45" y1="25" x2="185" y2="165"/>
+  <line class="s" x1="45" y1="25" x2="218" y2="108"/>
+  <line class="d" x1="45" y1="25" x2="78" y2="108"/>
+  <line class="s" x1="45" y1="165" x2="185" y2="165"/>
+  <line class="s" x1="185" y1="165" x2="218" y2="108"/>
+  <line class="d" x1="45" y1="165" x2="78" y2="108"/>
+  <line class="d" x1="78" y1="108" x2="218" y2="108"/>
+  <line class="d" x1="45" y1="165" x2="218" y2="108"/>
+  <!-- Section AHIK -->
+  <line class="s" x1="45" y1="165" x2="115" y2="95"/>
+  <line class="s" x1="115" y1="95" x2="102.7" y2="52.7"/>
+  <line class="d" x1="102.7" y1="52.7" x2="61.5" y2="66.5"/>
+  <line class="d" x1="45" y1="165" x2="61.5" y2="66.5"/>
+  <line class="d" x1="45" y1="165" x2="102.7" y2="52.7"/>
+  <text x="38" y="18" class="lbl">S</text>
+  <text x="32" y="176" class="lbl">A</text>
+  <text x="186" y="178" class="lbl">B</text>
+  <text x="222" y="112" class="lbl">C</text>
+  <text x="64" y="112" class="lbl">D</text>
+  <text x="120" y="96" class="lbl">H</text>
+  <text x="106" y="48" class="lbl">I</text>
+  <text x="48" y="64" class="lbl">K</text>
+</svg>

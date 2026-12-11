@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c62828; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .fill-light { fill: #e3f2fd; stroke: #0277bd; stroke-width: 1.5; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <ellipse cx="65" cy="108" rx="34" ry="96" class="thin"/>
+  <ellipse cx="195" cy="108" rx="34" ry="96" class="thin"/>
+  <line x1="65" y1="30" x2="195" y2="22" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="30" x2="195" y2="76" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="30" x2="195" y2="130" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="52" x2="195" y2="58" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="52" x2="195" y2="112" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="52" x2="195" y2="166" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="74" x2="195" y2="94" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="74" x2="195" y2="148" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="74" x2="195" y2="22" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="96" x2="195" y2="130" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="96" x2="195" y2="184" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="96" x2="195" y2="58" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="118" x2="195" y2="166" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="118" x2="195" y2="40" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="118" x2="195" y2="94" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="140" x2="195" y2="22" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="140" x2="195" y2="76" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="140" x2="195" y2="130" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="162" x2="195" y2="58" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="162" x2="195" y2="112" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="162" x2="195" y2="166" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="184" x2="195" y2="94" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="184" x2="195" y2="148" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <line x1="65" y1="184" x2="195" y2="22" stroke="#c62828" stroke-width="0.9" opacity="0.75"/>
+  <circle cx="65" cy="30" r="2.8" class="pt"/>
+  <circle cx="65" cy="52" r="2.8" class="pt"/>
+  <circle cx="65" cy="74" r="2.8" class="pt"/>
+  <circle cx="65" cy="96" r="2.8" class="pt"/>
+  <circle cx="65" cy="118" r="2.8" class="pt"/>
+  <circle cx="65" cy="140" r="2.8" class="pt"/>
+  <circle cx="65" cy="162" r="2.8" class="pt"/>
+  <circle cx="65" cy="184" r="2.8" class="pt"/>
+  <circle cx="195" cy="22" r="2.8" class="pt"/>
+  <circle cx="195" cy="40" r="2.8" class="pt"/>
+  <circle cx="195" cy="58" r="2.8" class="pt"/>
+  <circle cx="195" cy="76" r="2.8" class="pt"/>
+  <circle cx="195" cy="94" r="2.8" class="pt"/>
+  <circle cx="195" cy="112" r="2.8" class="pt"/>
+  <circle cx="195" cy="130" r="2.8" class="pt"/>
+  <circle cx="195" cy="148" r="2.8" class="pt"/>
+  <circle cx="195" cy="166" r="2.8" class="pt"/>
+  <circle cx="195" cy="184" r="2.8" class="pt"/>
+  <text x="16" y="114" class="lbl">A</text>
+  <text x="236" y="114" class="lbl">B</text>
+</svg>

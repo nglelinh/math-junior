@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 290" width="340" height="290">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8f0fe; stroke: #1a237e; stroke-width: 1.5; }
+    .fill-red { fill: #ef9a9a; stroke: #c62828; stroke-width: 1.5; }
+    .fill-water { fill: #b3e5fc; stroke: #0277bd; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111; }
+    .txt-b { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- Circle O=(165,155), R=85 -->
+  <circle cx="165" cy="155" r="85" class="line"/>
+  <!-- Points on circle:
+       B: 155 deg -> (88.0, 190.9)
+       C: 35 deg -> (234.6, 203.7)
+       J (mid minor arc BC): 95 deg -> (157.6, 239.7)
+       A: -50 deg -> (219.6, 89.9)
+       D (mid arc AB): -127.5 deg -> (113.3, 87.6)
+       K (mid arc AC): -7.5 deg -> (249.3, 143.9) -->
+  <!-- Triangle ABC -->
+  <polygon points="219.6,89.9 88.0,190.9 234.6,203.7" class="line"/>
+  <!-- Ray BA extended to M: |AC| = sqrt((234.6-219.6)^2+(203.7-89.9)^2) = 114.8;
+       dir B->A = (131.6, -101.0), len=165.9 -> unit=(0.793,-0.609); M = A + 114.8*u = (310.6, 20.0) -->
+  <line x1="219.6" y1="89.9" x2="310.6" y2="20.0" class="line"/>
+  <line x1="310.6" y1="20.0" x2="234.6" y2="203.7" class="thin"/>
+  <!-- Tangent Bx at B: radius OB=( -77.0, 35.9), tangent upward-left=(-35.9, -77.0) unit=(-0.423,-0.906) -->
+  <line x1="88.0" y1="190.9" x2="25.0" y2="56.0" class="accent"/>
+  <!-- D, K, J chords -->
+  <line x1="113.3" y1="87.6" x2="88.0" y2="190.9" class="thin"/>
+  <line x1="113.3" y1="87.6" x2="234.6" y2="203.7" class="thin"/>
+  <line x1="219.6" y1="89.9" x2="249.3" y2="143.9" class="thin"/>
+  <line x1="249.3" y1="143.9" x2="234.6" y2="203.7" class="thin"/>
+  <line x1="88.0" y1="190.9" x2="249.3" y2="143.9" class="thin"/>
+  <line x1="219.6" y1="89.9" x2="157.6" y2="239.7" class="thin"/>
+  <!-- O and I dots -->
+  <circle cx="165" cy="155" r="2.5" class="pt"/>
+  <circle cx="195" cy="160" r="2.2" class="pt"/>
+  <text x="150" y="152" class="lbl">O</text>
+  <text x="220" y="81" class="lbl">A</text>
+  <text x="72" y="200" class="lbl">B</text>
+  <text x="239" y="216" class="lbl">C</text>
+  <text x="103" y="80" class="lbl">D</text>
+  <text x="255" y="147" class="lbl">K</text>
+  <text x="152" y="257" class="lbl">J</text>
+  <text x="193" y="177" class="lbl">I</text>
+  <text x="312" y="22" class="lbl">M</text>
+  <text x="22" y="50" class="lbl">x</text>
+  <text x="34" y="92" class="lbl">X</text>
+
+</svg>

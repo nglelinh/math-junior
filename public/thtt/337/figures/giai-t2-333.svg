@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 180" font-family="serif" font-size="15">
+  <polygon points="150,30 45,150 225,150" fill="none" stroke="#1d6fa5" stroke-width="1.8"/>
+  <line x1="150" y1="30" x2="150" y2="150" stroke="#1d6fa5" stroke-width="1.5"/>
+  <line x1="150" y1="150" x2="90.5" y2="98.0" stroke="#1d6fa5" stroke-width="1.5"/>
+  <line x1="150" y1="150" x2="203.9" y2="116.3" stroke="#1d6fa5" stroke-width="1.5"/>
+  <!-- Right angle at H -->
+  <polyline points="140,150 140,140 150,140" fill="none" stroke="#1d6fa5" stroke-width="1.2"/>
+  <text x="145" y="22" font-style="italic">A</text>
+  <text x="29" y="155" font-style="italic">B</text>
+  <text x="231" y="155" font-style="italic">C</text>
+  <text x="145" y="168" font-style="italic">H</text>
+  <text x="72.5" y="96.0" font-style="italic">M</text>
+  <text x="210.9" y="114.3" font-style="italic">N</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 175" width="210" height="175">
+  <style>
+    .s { fill: none; stroke: #0284c7; stroke-width: 1.5; stroke-linejoin: round; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect width="210" height="175" fill="#ffffff"/>
+  <!-- C=(105,42), A=(52,125), B=(185,132), D=(110,128) -->
+  <!-- M above C on BC extended: M=(90,26); N below A on CA extended: N=(25,165) -->
+  <polygon class="s" points="105,42 52,125 185,132"/>
+  <line class="s" x1="105" y1="42" x2="110" y2="128"/>
+  <line class="s" x1="105" y1="42" x2="90" y2="26"/>
+  <line class="s" x1="52" y1="125" x2="25" y2="165"/>
+  <line class="s" x1="110" y1="128" x2="90" y2="26"/>
+  <line class="s" x1="110" y1="128" x2="25" y2="165"/>
+  <text x="110" y="40" class="lbl">C</text>
+  <text x="38" y="128" class="lbl">A</text>
+  <text x="188" y="142" class="lbl">B</text>
+  <text x="108" y="145" class="lbl">D</text>
+  <text x="80" y="20" class="lbl">M</text>
+  <text x="14" y="170" class="lbl">N</text>
+</svg>

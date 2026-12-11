@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 185">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.1; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .circ { stroke: #0f766e; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111827; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111827; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #111827; }
+  </style>
+
+  <!-- Outer wires -->
+  <polyline points="142,155 45,155 45,120" class="accent"/>
+  <polyline points="45,92 45,65 80,65" class="accent"/>
+  <!-- Ammeter -->
+  <circle cx="45" cy="106" r="14" class="accent" fill="#fff"/>
+  <text x="40" y="111" class="lbl-rm" font-weight="bold">A</text>
+  <!-- Top parallel branch: N(80,65) to P(255,65) via y=35 -->
+  <polyline points="80,65 80,35 100,35" class="accent"/>
+  <!-- Inductor L1 -->
+  <path d="M100,35 c3,-11 10,-11 13,0 c3,-11 10,-11 13,0 c3,-11 10,-11 13,0 c3,-11 10,-11 13,0" class="accent"/>
+  <line x1="152" y1="35" x2="180" y2="35" class="accent"/>
+  <!-- Capacitor C1 -->
+  <line x1="180" y1="23" x2="180" y2="47" class="accent"/>
+  <line x1="188" y1="23" x2="188" y2="47" class="accent"/>
+  <line x1="188" y1="35" x2="212" y2="35" class="accent"/>
+  <!-- Switch K -->
+  <circle cx="212" cy="35" r="2" fill="#b91c1c"/>
+  <line x1="212" y1="35" x2="235" y2="23" class="accent"/>
+  <circle cx="238" cy="35" r="2" fill="#b91c1c"/>
+  <polyline points="238,35 255,35 255,65" class="accent"/>
+  <!-- Bottom parallel branch: y=95 -->
+  <polyline points="80,65 80,95 100,95" class="accent"/>
+  <!-- Inductor L2 -->
+  <path d="M100,95 c3,-11 10,-11 13,0 c3,-11 10,-11 13,0 c3,-11 10,-11 13,0 c3,-11 10,-11 13,0" class="accent"/>
+  <line x1="152" y1="95" x2="180" y2="95" class="accent"/>
+  <!-- Capacitor C2 -->
+  <line x1="180" y1="83" x2="180" y2="107" class="accent"/>
+  <line x1="188" y1="83" x2="188" y2="107" class="accent"/>
+  <polyline points="188,95 255,95 255,65" class="accent"/>
+  <!-- Right branch with resistor R -->
+  <polyline points="255,65 282,65 282,88" class="accent"/>
+  <rect x="275" y="88" width="14" height="36" class="accent" fill="#fff"/>
+  <polyline points="282,124 282,155 178,155" class="accent"/>
+  <!-- Source terminals M, Q -->
+  <circle cx="142" cy="155" r="3" fill="#fff" stroke="#b91c1c" stroke-width="1.5"/>
+  <circle cx="178" cy="155" r="3" fill="#fff" stroke="#b91c1c" stroke-width="1.5"/>
+  <circle cx="80" cy="65" r="2.4" fill="#b91c1c"/>
+  <circle cx="255" cy="65" r="2.4" fill="#b91c1c"/>
+  <!-- Labels -->
+  <text x="64" y="62" class="lbl">N</text>
+  <text x="260" y="60" class="lbl">P</text>
+  <text x="120" y="20" class="lbl">L<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="177" y="18" class="lbl">C<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="224" y="20" class="lbl">K</text>
+  <text x="120" y="117" class="lbl">L<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="177" y="121" class="lbl">C<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="294" y="110" class="lbl">R</text>
+  <text x="135" y="147" class="lbl">M</text>
+  <text x="173" y="147" class="lbl">Q</text>
+  <text x="155" y="174" class="lbl">u</text>
+  <text x="155" y="164" class="lbl-rm">~</text>
+</svg>

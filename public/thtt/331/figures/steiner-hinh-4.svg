@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210" width="520" height="210">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8f0fe; stroke: #1a237e; stroke-width: 1.5; }
+    .fill-red { fill: #ef9a9a; stroke: #c62828; stroke-width: 1.5; }
+    .fill-water { fill: #b3e5fc; stroke: #0277bd; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111; }
+    .txt-b { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- Left: River & 7 bridges -->
+  <!-- Upper river branch -->
+  <path d="M 18,108 Q 75,65 140,62 Q 205,60 240,95 L 295,88" stroke="#c62828" stroke-width="2.2" fill="none"/>
+  <path d="M 18,118 Q 75,85 140,83 Q 190,82 215,105 L 295,98" stroke="#c62828" stroke-width="2.2" fill="none"/>
+  <!-- Lower river branch -->
+  <path d="M 18,128 Q 75,160 140,162 Q 190,162 215,132 L 295,142" stroke="#c62828" stroke-width="2.2" fill="none"/>
+  <path d="M 18,138 Q 75,180 140,182 Q 205,182 240,145 L 295,152" stroke="#c62828" stroke-width="2.2" fill="none"/>
+  <!-- 7 bridges (short thick bars) -->
+  <rect x="92" y="64" width="12" height="22" transform="rotate(-18 98 75)" class="fill-red"/>
+  <rect x="172" y="62" width="12" height="22" transform="rotate(18 178 73)" class="fill-red"/>
+  <rect x="242" y="84" width="12" height="18" transform="rotate(5 248 93)" class="fill-red"/>
+  <rect x="214" y="110" width="16" height="12" class="fill-red"/>
+  <rect x="92" y="156" width="12" height="22" transform="rotate(18 98 167)" class="fill-red"/>
+  <rect x="172" y="158" width="12" height="22" transform="rotate(-18 178 169)" class="fill-red"/>
+  <rect x="242" y="138" width="12" height="18" transform="rotate(-5 248 147)" class="fill-red"/>
+  <!-- Region labels -->
+  <text x="135" y="128" class="lbl">A</text>
+  <text x="138" y="204" class="lbl">B</text>
+  <text x="135" y="45" class="lbl">C</text>
+  <text x="275" y="126" class="lbl">D</text>
+  <!-- Bridge numbers -->
+  <text x="80" y="64" class="txt">1</text>
+  <text x="188" y="62" class="txt">2</text>
+  <text x="255" y="78" class="txt">3</text>
+  <text x="234" y="122" class="txt">4</text>
+  <text x="80" y="190" class="txt">5</text>
+  <text x="188" y="190" class="txt">6</text>
+  <text x="255" y="170" class="txt">7</text>
+
+  <!-- Right: Multigraph -->
+  <!-- C=(390,42), A=(390,115), B=(390,185), D=(485,115) -->
+  <path d="M 390,42 Q 368,78 390,115" class="accent"/>
+  <path d="M 390,42 Q 412,78 390,115" class="accent"/>
+  <path d="M 390,115 Q 368,150 390,185" class="accent"/>
+  <path d="M 390,115 Q 412,150 390,185" class="accent"/>
+  <line x1="390" y1="115" x2="485" y2="115" class="accent"/>
+  <path d="M 390,42 Q 450,58 485,115" class="accent"/>
+  <path d="M 390,185 Q 450,170 485,115" class="accent"/>
+  <circle cx="390" cy="42" r="3.5" class="pt"/>
+  <circle cx="390" cy="115" r="3.5" class="pt"/>
+  <circle cx="390" cy="185" r="3.5" class="pt"/>
+  <circle cx="485" cy="115" r="3.5" class="pt"/>
+  <text x="385" y="33" class="lbl">C</text>
+  <text x="366" y="120" class="lbl">A</text>
+  <text x="385" y="204" class="lbl">B</text>
+  <text x="492" y="120" class="lbl">D</text>
+  <text x="366" y="82" class="txt">1</text>
+  <text x="408" y="82" class="txt">2</text>
+  <text x="454" y="72" class="txt">3</text>
+  <text x="438" y="110" class="txt">4</text>
+  <text x="366" y="156" class="txt">5</text>
+  <text x="408" y="156" class="txt">6</text>
+  <text x="454" y="170" class="txt">7</text>
+
+</svg>

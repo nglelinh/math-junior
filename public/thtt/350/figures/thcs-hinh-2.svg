@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <polygon points="69.1,179.9 65.4,74.5 155.3,47.0 197.2,172.0" class="main"/>
+  <line x1="130.0" y1="125.0" x2="69.1" y2="179.9" class="aux"/>
+  <line x1="130.0" y1="125.0" x2="65.4" y2="74.5" class="aux"/>
+  <line x1="130.0" y1="125.0" x2="155.3" y2="47.0" class="aux"/>
+  <line x1="130.0" y1="125.0" x2="197.2" y2="172.0" class="aux"/>
+  <circle cx="130.0" cy="125.0" r="2.5" class="pt"/>
+  <text x="54.1" y="189.9" class="it">A</text>
+  <text x="49.4" y="72.5" class="it">B</text>
+  <text x="159.3" y="42.0" class="it">C</text>
+  <text x="204.2" y="180.0" class="it">D</text>
+  <text x="140.0" y="121.0" class="it">O</text>
+  <text x="116.0" y="135.0" class="sm">1</text>
+  <text x="122.0" y="115.0" class="sm">2</text>
+  <text x="139.0" y="139.0" class="sm">4</text>
+</svg>

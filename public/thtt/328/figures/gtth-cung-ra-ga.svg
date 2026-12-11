@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 235" width="270" height="235" font-family="serif" font-size="14">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.2; fill: none; }
+    .curve { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .green { stroke: #047857; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { fill: #0f172a; font-style: italic; font-size: 14px; }
+    .txt { fill: #0f172a; font-size: 12.5px; }
+  </style>
+  <rect width="270" height="235" fill="#ffffff"/>
+
+  <circle cx="130" cy="118" r="82" fill="rgba(225,29,72,0.12)" stroke="#be123c" stroke-width="2.5"/>
+  <circle cx="130" cy="118" r="68" fill="#ffffff" stroke="#be123c" stroke-width="1.5"/>
+  <!-- Các tuyến đường bên trong -->
+  <line x1="158" y1="56" x2="112" y2="120" class="red"/>
+  <line x1="184" y1="78" x2="128" y2="142" class="red"/>
+  <line x1="128" y1="142" x2="132" y2="186" class="red"/>
+  <line x1="76" y1="78" x2="128" y2="142" class="red"/>
+  <line x1="112" y1="120" x2="128" y2="142" class="red"/>
+  <line x1="158" y1="56" x2="184" y2="78" class="red"/>
+  <!-- Điểm nút -->
+  <circle cx="184" cy="78" r="3.5" fill="#be123c"/>
+  <circle cx="158" cy="56" r="3" fill="#be123c"/>
+  <circle cx="128" cy="142" r="3" fill="#be123c"/>
+  <circle cx="76" cy="78" r="3.5" fill="#be123c"/>
+  <circle cx="132" cy="186" r="3.5" fill="#be123c"/>
+  <!-- Nhãn -->
+  <text x="155" y="34" class="txt">Chợ Rồng</text>
+  <text x="198" y="76" class="txt">Khu Tám</text>
+  <text x="115" y="218" class="txt">Bến Thóc</text>
+  <text x="12" y="55" class="txt">Ga</text>
+  <text x="12" y="69" class="txt">Năng</text>
+  <text x="12" y="83" class="txt">Tĩnh</text>
+  <text x="86" y="96" class="txt">Cửa</text>
+  <text x="86" y="110" class="txt">Đông</text>
+  <text x="148" y="148" class="txt">Nhà</text>
+  <text x="148" y="160" class="txt">máy</text>
+  <text x="148" y="172" class="txt">xay</text>
+  <text x="163" y="68" class="lbl">A</text>
+  <text x="156" y="112" class="lbl">B</text>
+  <text x="135" y="92" class="lbl">C</text>
+  <text x="110" y="47" class="lbl">D</text>
+  <text x="122" y="138" class="lbl">E</text>
+  <text x="90" y="122" class="lbl">F</text>
+
+</svg>

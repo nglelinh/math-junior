@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#ffffff"/>
+  <g stroke="#be123c" stroke-width="1.6" fill="none">
+    <!-- Cardboard platform (parallelogram) -->
+    <polygon points="45,88 95,30 235,30 185,88" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+    <!-- Superconducting ring on top -->
+    <ellipse cx="140" cy="62" rx="46" ry="15" stroke="#be123c" stroke-width="2.2"/>
+    <ellipse cx="140" cy="62" rx="34" ry="10" stroke="#be123c" stroke-width="1.2" stroke-dasharray="3,2"/>
+    <!-- Diameter line D -->
+    <line x1="98" y1="62" x2="182" y2="62" stroke="#334155" stroke-width="1" stroke-dasharray="3,2"/>
+    <!-- Solenoid cylinder -->
+    <line x1="95" y1="68" x2="95" y2="170" stroke="#be123c" stroke-width="1.6"/>
+    <line x1="185" y1="68" x2="185" y2="170" stroke="#be123c" stroke-width="1.6"/>
+    <!-- Windings -->
+    <path d="M 95,88 Q 140,100 185,88"/>
+    <path d="M 95,102 Q 140,114 185,102"/>
+    <path d="M 95,116 Q 140,128 185,116"/>
+    <path d="M 95,130 Q 140,142 185,130"/>
+    <path d="M 95,144 Q 140,156 185,144"/>
+    <path d="M 95,158 Q 140,170 185,158"/>
+    <path d="M 95,170 Q 140,182 185,170"/>
+    <!-- Circuit to C, K, U -->
+    <polyline points="185,88 228,88 250,62"/>
+    <!-- Capacitor C -->
+    <line x1="250" y1="62" x2="262" y2="74"/>
+    <line x1="257" y1="80" x2="269" y2="68" stroke-width="2.2"/>
+    <line x1="263" y1="86" x2="275" y2="74" stroke-width="2.2"/>
+    <polyline points="269,80 282,93 268,108"/>
+    <!-- Switch K -->
+    <circle cx="268" cy="108" r="2.2" fill="#be123c"/>
+    <line x1="268" y1="108" x2="258" y2="124"/>
+    <circle cx="254" cy="126" r="2.2" fill="#be123c"/>
+    <!-- Power source U -->
+    <line x1="254" y1="126" x2="246" y2="136"/>
+    <line x1="238" y1="129" x2="254" y2="143" stroke-width="2.2"/>
+    <line x1="238" y1="138" x2="248" y2="147" stroke-width="2.8"/>
+    <polyline points="243,143 228,160 185,160"/>
+  </g>
+  <g font-family="Georgia, serif" font-style="italic" font-size="14" fill="#be123c">
+    <text x="135" y="55">D</text>
+    <text x="275" y="75">C</text>
+    <text x="276" y="114">K</text>
+    <text x="255" y="152">U</text>
+  </g>
+</svg>

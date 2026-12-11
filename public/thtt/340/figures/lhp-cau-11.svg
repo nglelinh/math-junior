@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 195">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c62828; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .fill-light { fill: #e3f2fd; stroke: #0277bd; stroke-width: 1.5; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <polygon points="35.0,165.0 80.0,85.0 230.0,85.0 185.0,165.0" class="line"/>
+  <line x1="230.0" y1="85.0" x2="258.5" y2="34.3" class="line"/>
+  <line x1="35.0" y1="165.0" x2="258.5" y2="34.3" class="line"/>
+  <line x1="200.9" y1="35.2" x2="80.0" y2="85.0" class="thin"/>
+  <line x1="200.9" y1="35.2" x2="230.0" y2="85.0" class="thin"/>
+  <line x1="200.9" y1="35.2" x2="185.0" y2="165.0" class="thin"/>
+  <line x1="200.9" y1="35.2" x2="258.5" y2="34.3" class="thin"/>
+  <line x1="200.9" y1="35.2" x2="171.8" y2="85.0" class="thin"/>
+  <circle cx="200.9" cy="35.2" r="2.2" class="pt"/>
+  <text x="19.0" y="175.0" class="lbl">A</text>
+  <text x="64.0" y="81.0" class="lbl">B</text>
+  <text x="236.0" y="91.0" class="lbl">C</text>
+  <text x="181.0" y="183.0" class="lbl">D</text>
+  <text x="161.8" y="101.0" class="lbl">M</text>
+  <text x="264.5" y="38.3" class="lbl">N</text>
+  <text x="194.9" y="27.2" class="lbl">K</text>
+</svg>

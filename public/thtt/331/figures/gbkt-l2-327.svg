@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" width="360" height="210">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8f0fe; stroke: #1a237e; stroke-width: 1.5; }
+    .fill-red { fill: #ef9a9a; stroke: #c62828; stroke-width: 1.5; }
+    .fill-water { fill: #b3e5fc; stroke: #0277bd; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111; }
+    .txt-b { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- Hình 1 -->
+  <rect x="35" y="55" width="95" height="120" class="fill-water"/>
+  <polyline points="35,28 35,175 130,175 130,28" class="line"/>
+  <!-- Floating cup -->
+  <path d="M 65,36 L 65,86 L 100,86 L 100,36" fill="#ffffff" stroke="#1a237e" stroke-width="1.6"/>
+  <!-- Pebble A in cup -->
+  <ellipse cx="82" cy="75" rx="9" ry="7" fill="#0277bd"/>
+  <text x="77" y="79" font-family="Times New Roman" font-size="13" fill="#fff" font-style="italic">A</text>
+  <!-- Height H -->
+  <line x1="145" y1="55" x2="145" y2="175" class="thin"/>
+  <line x1="130" y1="55" x2="152" y2="55" class="dash"/>
+  <line x1="130" y1="175" x2="152" y2="175" class="dash"/>
+  <text x="150" y="120" class="lbl">H</text>
+  <text x="62" y="198" class="lbl">Hình 1</text>
+
+  <!-- Hình 2 -->
+  <rect x="215" y="78" width="95" height="97" class="fill-water"/>
+  <polyline points="215,28 215,175 310,175 310,28" class="line"/>
+  <!-- Floating empty cup (higher) -->
+  <path d="M 245,44 L 245,88 L 280,88 L 280,44" fill="#ffffff" stroke="#1a237e" stroke-width="1.6"/>
+  <!-- Pebble A at bottom -->
+  <ellipse cx="268" cy="166" rx="10" ry="7" fill="#0277bd"/>
+  <text x="278" y="160" class="lbl-sm">A</text>
+  <text x="223" y="170" class="lbl-sm">S</text>
+  <!-- Height h -->
+  <line x1="198" y1="78" x2="198" y2="175" class="thin"/>
+  <line x1="192" y1="78" x2="215" y2="78" class="dash"/>
+  <line x1="192" y1="175" x2="215" y2="175" class="dash"/>
+  <text x="184" y="132" class="lbl">h</text>
+  <text x="242" y="198" class="lbl">Hình 2</text>
+
+</svg>

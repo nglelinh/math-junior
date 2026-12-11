@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 185">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .fill-light { fill: #e3f2fd; stroke: #0277bd; stroke-width: 1.6; }
+    .fill-accent { fill: #b3e5fc; stroke: #01579b; stroke-width: 1.6; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, sans-serif; font-size: 14px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- Main chamber V -->
+  <path d="M 30,30 L 145,30 L 145,125 L 185,125 L 185,45 L 225,45 L 225,145 L 30,145 Z" class="fill-light"/>
+  <path d="M 30,30 L 145,30 L 145,125 L 185,125 L 185,45 M 225,45 L 225,145 L 30,145 L 30,30" class="line"/>
+  <!-- Piston P -->
+  <rect x="187" y="85" width="36" height="10" fill="#90caf9" stroke="#1a237e" stroke-width="1.6"/>
+  <line x1="205" y1="85" x2="205" y2="25" class="line"/>
+  <line x1="190" y1="25" x2="220" y2="25" class="line"/>
+  <!-- Valve K1 at bottom of connecting tube -->
+  <line x1="165" y1="125" x2="165" y2="145" stroke="#c62828" stroke-width="2.2"/>
+  <!-- Valve K2 on right wall -->
+  <line x1="225" y1="108" x2="245" y2="108" class="line"/>
+  <line x1="232" y1="100" x2="232" y2="116" stroke="#c62828" stroke-width="2.2"/>
+  <text x="80" y="95" class="lbl">V</text>
+  <text x="168" y="88" class="lbl">P</text>
+  <text x="195" y="122" class="lbl">ΔV</text>
+  <text x="158" y="168" class="lbl">K₁</text>
+  <text x="236" y="98" class="lbl">K₂</text>
+</svg>

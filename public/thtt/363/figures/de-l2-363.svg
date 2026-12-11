@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+<style>
+  .line { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #3b82f6; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+  .fill-soft { fill: #dbeafe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .pt { fill: #1d4ed8; }
+</style>
+<rect width="300" height="200" fill="#ffffff"/>
+<line x1="55.0" y1="45.0" x2="55.0" y2="95.0" class="line"/>
+<line x1="42.0" y1="95.0" x2="68.0" y2="95.0" class="line"/>
+<line x1="48.0" y1="105.0" x2="62.0" y2="105.0" class="line"/>
+<line x1="55.0" y1="105.0" x2="55.0" y2="165.0" class="line"/>
+<text x="30.0" y="104.0" class="lbl" text-anchor="middle">U₀</text>
+<line x1="55.0" y1="45.0" x2="255.0" y2="45.0" class="line"/>
+<line x1="55.0" y1="165.0" x2="255.0" y2="165.0" class="line"/>
+<line x1="175.0" y1="45.0" x2="175.0" y2="165.0" class="line"/>
+<line x1="255.0" y1="45.0" x2="255.0" y2="165.0" class="line"/>
+<rect x="95" y="35" width="40" height="20" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><path d="M 105 45 q 5 -7 10 0 t 10 0" class="line"/>
+<rect x="195" y="35" width="40" height="20" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><path d="M 205 45 q 5 -7 10 0 t 10 0" class="line"/>
+<rect x="165" y="85" width="20" height="40" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><path d="M 175 95 q 7 5 0 10 t 0 10" class="line"/>
+<rect x="245" y="85" width="20" height="40" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><path d="M 255 95 q 7 5 0 10 t 0 10" class="line"/>
+<circle cx="115" cy="165" r="14" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="115.0" y="170.0" class="txt" text-anchor="middle">A</text>
+</svg>

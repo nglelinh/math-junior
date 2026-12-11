@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 235" width="270" height="235">
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .aux { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .aux-dash { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-dasharray: 4,3; }
+    .red { stroke: #be123c; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #dbeafe; fill-opacity: 0.35; stroke: #1d4ed8; stroke-width: 1.6; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .num { font-family: Georgia, "Times New Roman", serif; font-size: 12px; fill: #1e3a8a; }
+    .txt { font-family: Georgia, "Times New Roman", serif; font-size: 14px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- N=(45,205), E=(45,25), F=(245,205), Q=(65,205), A=(100,205), M=(120,205), D=(185,205) -->
+  <!-- P=(45,75), B=(65,90), C=(120,120) -->
+  <line x1="45" y1="205" x2="245" y2="205" class="line"/>
+  <line x1="45" y1="25" x2="45" y2="205" class="line"/>
+  <line x1="45" y1="25" x2="100" y2="205" class="line"/>
+  <line x1="45" y1="25" x2="185" y2="205" class="line"/>
+  <line x1="45" y1="75" x2="245" y2="205" class="aux"/>
+  <line x1="65" y1="90" x2="65" y2="205" class="aux-dash"/>
+  <line x1="120" y1="120" x2="120" y2="205" class="aux-dash"/>
+  <text x="41" y="19" class="lbl">E</text>
+  <text x="30" y="79" class="lbl">P</text>
+  <text x="51" y="100" class="lbl">B</text>
+  <text x="124" y="116" class="lbl">C</text>
+  <text x="39" y="223" class="lbl">N</text>
+  <text x="61" y="223" class="lbl">Q</text>
+  <text x="95" y="223" class="lbl">A</text>
+  <text x="116" y="223" class="lbl">M</text>
+  <text x="180" y="223" class="lbl">D</text>
+  <text x="241" y="223" class="lbl">F</text>
+  <text x="145" y="201" class="num">45</text>
+  <text x="206" y="201" class="num">35</text>
+  <text x="176" y="149" class="num">100</text>
+  <text x="155" y="168" class="num">75</text>
+  <text x="79" y="148" class="num">90</text>
+  <text x="84" y="74" class="num">75</text>
+
+</svg>

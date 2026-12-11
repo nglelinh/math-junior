@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250">
+  <style>
+    .s { fill: none; stroke: #be123c; stroke-width: 1.5; stroke-linejoin: round; }
+    .c { fill: none; stroke: #0284c7; stroke-width: 1.4; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #1e293b; }
+  </style>
+  <rect width="260" height="250" fill="#ffffff"/>
+  <!-- Square A=(45,35), D=(215,35), C=(215,205), B=(45,205) side=170 -->
+  <!-- (S1) tangent to AB, AD: center O=(85,75), r=40 -->
+  <!-- (S2) circle passing C, N, ...: center O'=(135,140), r=90 approx -->
+  <rect class="s" x="45" y="35" width="170" height="170"/>
+  <circle class="c" cx="85" cy="75" r="40"/>
+  <circle class="c" cx="140" cy="140" r="95"/>
+  <!-- Line AC -->
+  <line class="s" x1="45" y1="35" x2="215" y2="205"/>
+  <!-- Tangent PQ to (S1) at T=(113.3,103.3) -->
+  <!-- Tangent at T on circle (85,75) r=40: normal (1,1), line x+y=216.6 -->
+  <!-- Meets AB (x=45) at P=(45, 171.6), meets AD (y=35) at Q=(181.6, 35) -->
+  <line class="s" x1="45" y1="171.6" x2="181.6" y2="35"/>
+  <line class="s" x1="85" y1="75" x2="140" y2="140"/>
+  <line class="s" x1="85" y1="75" x2="45" y2="75"/>
+  <line class="s" x1="85" y1="75" x2="85" y2="35"/>
+  <line class="s" x1="45" y1="171.6" x2="140" y2="140"/>
+  <circle cx="85" cy="75" r="2.2" fill="#0f172a"/>
+  <circle cx="140" cy="140" r="2.2" fill="#0f172a"/>
+  <circle cx="113.3" cy="103.3" r="2.5" fill="#be123c"/>
+  <text x="32" y="32" class="lbl">A</text>
+  <text x="218" y="32" class="lbl">D</text>
+  <text x="218" y="218" class="lbl">C</text>
+  <text x="32" y="218" class="lbl">B</text>
+  <text x="29" y="79" class="lbl">P'</text>
+  <text x="82" y="28" class="lbl">Q'</text>
+  <text x="31" y="176" class="lbl">P</text>
+  <text x="178" y="28" class="lbl">Q</text>
+  <text x="88" y="72" class="lbl">O</text>
+  <text x="145" y="148" class="lbl">O'</text>
+  <text x="118" y="106" class="lbl">T</text>
+  <text x="50" y="24" class="lbl" fill="#0284c7">(S<tspan dy="2" font-size="9">1</tspan>)</text>
+  <text x="210" y="240" class="lbl" fill="#0284c7">(S<tspan dy="2" font-size="9">2</tspan>)</text>
+</svg>

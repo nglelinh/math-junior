@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 175" width="270" height="175">
+  <style>
+    .line { stroke: #0b7285; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-r { stroke: #c2255c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0b7285; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .dash-r { stroke: #c2255c; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .aux { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-r { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #c2255c; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-weight: bold; fill: #0f172a; }
+    .pt { fill: #0b7285; }
+    .pt-r { fill: #c2255c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Bình V -->
+  <rect x="25" y="25" width="115" height="115" class="line-r"/>
+  <!-- Ống nối đáy với van K1 -->
+  <line x1="140" y1="120" x2="195" y2="120" class="line-r"/>
+  <line x1="140" y1="136" x2="235" y2="136" class="line-r"/>
+  <!-- Xilanh bơm -->
+  <line x1="195" y1="25" x2="195" y2="120" class="line-r"/>
+  <line x1="235" y1="25" x2="235" y2="136" class="line-r"/>
+  <!-- Pittong P -->
+  <line x1="195" y1="78" x2="235" y2="78" class="line-r"/>
+  <line x1="215" y1="25" x2="215" y2="78" class="line-r"/>
+  <!-- Van K1 ở đáy ống nối -->
+  <line x1="168" y1="120" x2="168" y2="136" class="line-r"/>
+  <line x1="168" y1="128" x2="178" y2="122" class="line-r"/>
+  <!-- Van K2 ở thành phải -->
+  <line x1="235" y1="68" x2="250" y2="68" class="line-r"/>
+  <text x="72" y="90" class="lbl-r">V</text>
+  <text x="175" y="78" class="lbl-r">P</text>
+  <text x="204" y="106" class="lbl-r">Δv</text>
+  <text x="160" y="156" class="lbl-r">K₁</text>
+  <text x="248" y="73" class="lbl-r">K₂</text>
+
+</svg>

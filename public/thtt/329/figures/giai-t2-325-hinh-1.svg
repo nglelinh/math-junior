@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 185" width="300" height="185">
+  <style>
+    .s { fill: none; stroke: #be123c; stroke-width: 1.6; stroke-linejoin: round; }
+    .lbl { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1e293b; }
+  </style>
+  <rect width="300" height="185" fill="#ffffff"/>
+  <!-- Rectangle A=(40,35), B=(260,35), C=(260,145), D=(40,145) => AD=110, AB=220 -->
+  <!-- M=(150,35), Q=(150,145) -->
+  <!-- H on AB with angle ADH=15 deg => AH = 110*tan(15) = 29.47 => H=(69.5,35) -->
+  <!-- Equilateral triangle DHN: DH = 110/cos(15) = 113.88, angle of DH from horizontal = 75 deg (up-right). Rotating by -60 deg gives 15 deg up-right: N=(40+113.88*cos(15), 145-113.88*sin(15))=(150, 115.5) -->
+  <!-- K = CH cap DM: DM is from (40,145) to (150,35) (x+y=185). CH is from (260,145) to (69.5,35): t=(110)/(110+190.5) => K=(119.6, 65.4) -->
+  <rect class="s" x="40" y="35" width="220" height="110"/>
+  <line class="s" x1="40" y1="145" x2="69.5" y2="35"/>
+  <line class="s" x1="40" y1="145" x2="150" y2="35"/>
+  <line class="s" x1="260" y1="145" x2="69.5" y2="35"/>
+  <line class="s" x1="40" y1="145" x2="150" y2="115.5"/>
+  <line class="s" x1="69.5" y1="35" x2="150" y2="115.5"/>
+  <line class="s" x1="150" y1="145" x2="150" y2="115.5"/>
+  <line class="s" x1="260" y1="145" x2="150" y2="115.5"/>
+  <polyline fill="none" stroke="#be123c" stroke-width="1.2" points="40,45 50,45 50,35"/>
+  <text x="28" y="30" class="lbl">A</text>
+  <text x="66" y="28" class="lbl">H</text>
+  <text x="146" y="28" class="lbl">M</text>
+  <text x="262" y="30" class="lbl">B</text>
+  <text x="262" y="160" class="lbl">C</text>
+  <text x="145" y="162" class="lbl">Q</text>
+  <text x="28" y="160" class="lbl">D</text>
+  <text x="122" y="62" class="lbl">K</text>
+  <text x="155" y="114" class="lbl">N</text>
+</svg>

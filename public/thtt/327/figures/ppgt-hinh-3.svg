@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" width="260" height="150" font-family="serif" font-size="14">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.2; fill: none; }
+    .curve { stroke: #1d4ed8; stroke-width: 2; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+    .green { stroke: #047857; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { fill: #0f172a; font-style: italic; font-size: 14px; }
+    .txt { fill: #0f172a; font-size: 13px; }
+  </style>
+  <rect width="260" height="150" fill="#ffffff"/>
+
+  <line x1="20" y1="45" x2="245" y2="45" class="red"/>
+  <line x1="172" y1="15" x2="172" y2="135" class="red"/>
+  <line x1="120" y1="45" x2="120" y2="105" class="line"/>
+  <line x1="120" y1="105" x2="172" y2="105" class="line"/>
+  <rect x="120" y="45" width="7" height="7" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <rect x="165" y="98" width="7" height="7" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="52" cy="45" r="2.5" class="pt"/>
+  <circle cx="120" cy="45" r="2.5" class="pt"/>
+  <circle cx="141" cy="45" r="2.5" class="pt"/>
+  <circle cx="172" cy="45" r="2.5" class="pt"/>
+  <circle cx="230" cy="45" r="2.5" class="pt"/>
+  <circle cx="120" cy="105" r="2.5" class="pt"/>
+  <circle cx="172" cy="105" r="2.5" class="pt"/>
+  <text x="48" y="36" class="lbl">O</text>
+  <text x="115" y="36" class="lbl">K</text>
+  <text x="138" y="36" class="lbl">I</text>
+  <text x="176" y="36" class="lbl">H</text>
+  <text x="224" y="36" class="lbl">O'</text>
+  <text x="104" y="110" class="lbl">M</text>
+  <text x="177" y="110" class="lbl">N</text>
+  <text x="178" y="130" class="lbl">Δ</text>
+
+</svg>
