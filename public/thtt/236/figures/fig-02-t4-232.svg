@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 270" width="330" height="270">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #15803d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.5; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="330" height="270" fill="#ffffff"/>
+  <circle cx="145.0" cy="145.0" r="85.0" class="line"/>
+  <circle cx="216.3" cy="131.4" r="72.6" class="accent"/>
+  <line x1="60.3" y1="137.6" x2="287.6" y2="117.7" class="line"/>
+  <line x1="96.2" y1="75.4" x2="60.3" y2="137.6" class="thin"/>
+  <line x1="96.2" y1="75.4" x2="227.1" y2="123.0" class="thin"/>
+  <line x1="96.2" y1="75.4" x2="145.4" y2="230.0" class="thin"/>
+  <line x1="96.2" y1="75.4" x2="227.6" y2="165.1" class="thin"/>
+  <line x1="96.2" y1="75.4" x2="206.8" y2="203.3" class="thin"/>
+  <line x1="145.4" y1="230.0" x2="287.6" y2="117.7" class="red"/>
+  <line x1="127.6" y1="173.9" x2="227.6" y2="165.1" class="dash"/>
+  <line x1="177.6" y1="169.5" x2="186.5" y2="197.6" class="dash"/>
+  <line x1="145.0" y1="145.0" x2="287.6" y2="117.7" class="dash"/>
+  <circle cx="145.0" cy="145.0" r="2.4" class="pt"/>
+  <circle cx="96.2" cy="75.4" r="2.4" class="pt"/>
+  <circle cx="60.3" cy="137.6" r="2.4" class="pt"/>
+  <circle cx="227.1" cy="123.0" r="2.4" class="pt"/>
+  <circle cx="143.7" cy="130.3" r="2.4" class="pt"/>
+  <circle cx="114.5" cy="132.8" r="2.4" class="pt"/>
+  <circle cx="172.9" cy="127.7" r="2.4" class="pt"/>
+  <circle cx="145.4" cy="230.0" r="2.4" class="pt"/>
+  <circle cx="227.6" cy="165.1" r="2.4" class="pt"/>
+  <circle cx="206.8" cy="203.3" r="2.4" class="pt"/>
+  <circle cx="186.5" cy="197.6" r="2.4" class="pt-red"/>
+  <circle cx="287.6" cy="117.7" r="2.4" class="pt"/>
+  <circle cx="127.6" cy="173.9" r="2.4" class="pt"/>
+  <circle cx="177.6" cy="169.5" r="2.4" class="pt"/>
+  <circle cx="216.3" cy="131.4" r="2.4" class="pt-accent"/>
+  <circle cx="180.9" cy="68.0" r="2.4" class="pt"/>
+  <text x="135.0" y="137.0" class="lbl" text-anchor="middle">O</text>
+  <text x="88.2" y="65.4" class="lbl" text-anchor="middle">A</text>
+  <text x="46.3" y="141.6" class="lbl" text-anchor="middle">B</text>
+  <text x="235.1" y="113.0" class="lbl" text-anchor="middle">C</text>
+  <text x="139.7" y="120.3" class="lbl" text-anchor="middle">M</text>
+  <text x="108.5" y="147.8" class="lbl" text-anchor="middle">I</text>
+  <text x="176.9" y="142.7" class="lbl" text-anchor="middle">J</text>
+  <text x="133.4" y="242.0" class="lbl" text-anchor="middle">E</text>
+  <text x="239.6" y="175.1" class="lbl" text-anchor="middle">F</text>
+  <text x="214.8" y="218.3" class="lbl" text-anchor="middle">N</text>
+  <text x="190.5" y="212.6" class="lbl" text-anchor="middle">H</text>
+  <text x="299.6" y="113.7" class="lbl" text-anchor="middle">K</text>
+  <text x="115.6" y="177.9" class="lbl" text-anchor="middle">P</text>
+  <text x="167.6" y="163.5" class="lbl" text-anchor="middle">Q</text>
+  <text x="220.3" y="121.4" class="lbl" text-anchor="middle">S</text>
+  <text x="186.9" y="58.0" class="lbl" text-anchor="middle">D</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 225" width="280" height="225">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #15803d; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+    .lbl-blue { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0369a1; font-style: italic; }
+  </style>
+
+  
+  <rect width="280" height="225" fill="#ffffff" rx="4"/>
+
+  <line class="line" x1="210" y1="40" x2="78.6" y2="101.3"/>
+  <line class="line" x1="210" y1="40" x2="197.4" y2="184.4"/>
+  <line class="accent" stroke-width="3" x1="78.6" y1="101.3" x2="197.4" y2="184.4"/>
+  <line class="dash" x1="63.6" y1="184.4" x2="232.4" y2="184.4"/>
+  <path class="thin" d="M 161.4,184.4 A 36,36 0 0,1 167.9,163.8"/>
+  <circle class="pt" cx="210" cy="40" r="2.8"/>
+  <circle class="pt" cx="78.6" cy="101.3" r="2.8"/>
+  <circle class="pt" cx="197.4" cy="184.4" r="2.8"/>
+  <circle class="pt" cx="138.0" cy="142.9" r="2.8"/>
+  <text class="lbl" x="217" y="45">O</text>
+  <text class="lbl" x="62.6" y="105.3">A</text>
+  <text class="lbl" x="203.4" y="200.4">B</text>
+  <text class="lbl" x="126.0" y="158.9">H</text>
+  <text class="lbl-sm" x="149.4" y="178.4">α</text>
+
+</svg>

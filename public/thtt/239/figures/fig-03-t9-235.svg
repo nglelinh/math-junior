@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" width="340" height="240">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #15803d; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+    .lbl-blue { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0369a1; font-style: italic; }
+  </style>
+
+  
+  <rect width="340" height="240" fill="#ffffff" rx="4"/>
+
+  <polygon class="line" points="95,200 225,200 160.0,87.4"/>
+  <line class="thin" x1="225" y1="200" x2="295.0" y2="200.0"/>
+  <line class="thin" x1="160.0" y1="87.4" x2="182.3" y2="49.6"/>
+  <line class="blue" x1="275" y1="130" x2="95" y2="200"/>
+  <line class="blue" x1="275" y1="130" x2="225" y2="200"/>
+  <line class="blue" x1="275" y1="130" x2="160.0" y2="87.4"/>
+  <line class="accent" x1="275" y1="130" x2="207.2" y2="169.2"/>
+  <line class="accent" x1="275" y1="130" x2="170.3" y2="69.6"/>
+  <line class="accent" x1="275" y1="130" x2="275.0" y2="200.0"/>
+  <polygon class="dash" points="207.2,169.2 170.3,69.6 275.0,200.0"/>
+  <polyline class="thin" points="268.0,200.0 268.0,193.0 275.0,193.0"/>
+  <circle class="pt" cx="95.0" cy="200.0" r="2.3"/><circle class="pt" cx="225.0" cy="200.0" r="2.3"/><circle class="pt" cx="160.0" cy="87.4" r="2.3"/><circle class="pt" cx="160.0" cy="162.5" r="2.3"/><circle class="pt" cx="275.0" cy="130.0" r="2.3"/><circle class="pt" cx="207.2" cy="169.2" r="2.3"/><circle class="pt" cx="170.3" cy="69.6" r="2.3"/><circle class="pt" cx="275.0" cy="200.0" r="2.3"/><circle class="pt" cx="217.5" cy="146.2" r="2.3"/>
+  <text class="lbl" x="80" y="214">A</text>
+  <text class="lbl" x="219" y="216">B</text>
+  <text class="lbl" x="155.0" y="77.4">C</text>
+  <text class="lbl" x="146.0" y="167.5">O</text>
+  <text class="lbl" x="282" y="134">M</text>
+  <text class="lbl-red" x="189.2" y="167.2">A'</text>
+  <text class="lbl-red" x="176.3" y="65.6">B'</text>
+  <text class="lbl-red" x="270.0" y="216.0">C'</text>
+  <text class="lbl" x="221.5" y="142.2">G'</text>
+
+</svg>

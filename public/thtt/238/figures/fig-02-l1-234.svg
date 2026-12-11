@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230">
+  <style>
+    .rod { stroke: #0369a1; stroke-width: 5.5; stroke-linecap: round; fill: none; }
+    .rod-inner { stroke: #bae6fd; stroke-width: 2; stroke-linecap: round; fill: none; }
+    .table { stroke: #1e293b; stroke-width: 2; }
+    .hatch { stroke: #64748b; stroke-width: 1.1; }
+    .aux { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    text { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+  </style>
+  <rect width="380" height="230" fill="#ffffff"/>
+  <!-- Upper rod AB (angle ~15 deg) -->
+  <line x1="90" y1="68" x2="310" y2="30" class="rod"/>
+  <line x1="90" y1="68" x2="310" y2="30" class="rod-inner"/>
+  <!-- Lower rod A'B' touching table at A' -->
+  <line x1="90" y1="190" x2="310" y2="152" class="rod"/>
+  <line x1="90" y1="190" x2="310" y2="152" class="rod-inner"/>
+  <!-- Horizontal reference at A -->
+  <line x1="90" y1="68" x2="210" y2="68" class="aux"/>
+  <!-- Vertical fall dashed lines AA' and BB' -->
+  <line x1="90" y1="68" x2="90" y2="190" class="aux"/>
+  <line x1="310" y1="30" x2="310" y2="152" class="aux"/>
+  <!-- Angle arcs -->
+  <path d="M 155 68 A 65 65 0 0 0 153 57" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  <path d="M 155 190 A 65 65 0 0 0 153 179" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  <!-- Table surface -->
+  <line x1="40" y1="190" x2="340" y2="190" class="table"/>
+  <!-- Hatching under table -->
+  <g class="hatch">
+    <line x1="50" y1="190" x2="40" y2="202"/><line x1="68" y1="190" x2="58" y2="202"/>
+    <line x1="86" y1="190" x2="76" y2="202"/><line x1="104" y1="190" x2="94" y2="202"/>
+    <line x1="122" y1="190" x2="112" y2="202"/><line x1="140" y1="190" x2="130" y2="202"/>
+    <line x1="158" y1="190" x2="148" y2="202"/><line x1="176" y1="190" x2="166" y2="202"/>
+    <line x1="194" y1="190" x2="184" y2="202"/><line x1="212" y1="190" x2="202" y2="202"/>
+    <line x1="230" y1="190" x2="220" y2="202"/><line x1="248" y1="190" x2="238" y2="202"/>
+    <line x1="266" y1="190" x2="256" y2="202"/><line x1="284" y1="190" x2="274" y2="202"/>
+    <line x1="302" y1="190" x2="292" y2="202"/><line x1="320" y1="190" x2="310" y2="202"/>
+    <line x1="338" y1="190" x2="328" y2="202"/>
+  </g>
+  <!-- Labels -->
+  <text x="74" y="64">A</text>
+  <text x="315" y="28">B</text>
+  <text x="68" y="185">A'</text>
+  <text x="316" y="156">B'</text>
+  <text x="98" y="135">h</text>
+  <text x="162" y="64">φ</text>
+  <text x="162" y="186">φ</text>
+</svg>

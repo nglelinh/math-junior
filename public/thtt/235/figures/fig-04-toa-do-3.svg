@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 230" width="290" height="230">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12.5px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+  </style>
+  <rect width="290" height="230" fill="#ffffff"/>
+  <line x1="60.0" y1="200.0" x2="120.0" y2="150.0" class="dash"/>
+  <line x1="120.0" y1="150.0" x2="250.0" y2="150.0" class="dash"/>
+  <line x1="120.0" y1="150.0" x2="120.0" y2="20.0" class="dash"/>
+  <line x1="60.0" y1="200.0" x2="120.0" y2="20.0" class="dash"/>
+  <line x1="190.0" y1="200.0" x2="120.0" y2="150.0" class="dash"/>
+  <polygon points="60.0,200.0 190.0,200.0 190.0,70.0 60.0,70.0" class="line"/>
+  <line x1="190.0" y1="200.0" x2="250.0" y2="150.0" class="line"/>
+  <line x1="250.0" y1="150.0" x2="250.0" y2="20.0" class="line"/>
+  <line x1="190.0" y1="70.0" x2="250.0" y2="20.0" class="line"/>
+  <line x1="60.0" y1="70.0" x2="120.0" y2="20.0" class="line"/>
+  <line x1="120.0" y1="20.0" x2="250.0" y2="20.0" class="line"/>
+  <line x1="190.0" y1="200.0" x2="235.0" y2="200.0" class="thin"/>
+  <polygon points="235,200 227,196 227,204" class="pt"/>
+  <line x1="60.0" y1="70.0" x2="60.0" y2="22.0" class="thin"/>
+  <polygon points="60,22 56,30 64,30" class="pt"/>
+  <line x1="120.0" y1="150.0" x2="148.0" y2="127.0" class="dash"/>
+  <line x1="85.2" y1="124.4" x2="149.4" y2="171.0" class="red"/>
+  <circle cx="60.0" cy="200.0" r="2.4" class="pt"/>
+  <circle cx="190.0" cy="200.0" r="2.4" class="pt"/>
+  <circle cx="250.0" cy="150.0" r="2.4" class="pt"/>
+  <circle cx="120.0" cy="150.0" r="2.4" class="pt"/>
+  <circle cx="60.0" cy="70.0" r="2.4" class="pt"/>
+  <circle cx="190.0" cy="70.0" r="2.4" class="pt"/>
+  <circle cx="250.0" cy="20.0" r="2.4" class="pt"/>
+  <circle cx="120.0" cy="20.0" r="2.4" class="pt"/>
+  <circle cx="85.2" cy="124.4" r="2.4" class="pt-red"/>
+  <circle cx="149.4" cy="171.0" r="2.4" class="pt-red"/>
+  <text x="48.0" y="210.0" class="lbl" text-anchor="middle">A</text>
+  <text x="194.0" y="218.0" class="lbl" text-anchor="middle">B</text>
+  <text x="262.0" y="156.0" class="lbl" text-anchor="middle">C</text>
+  <text x="108.0" y="156.0" class="lbl" text-anchor="middle">D</text>
+  <text x="46.0" y="74.0" class="lbl" text-anchor="middle">A'</text>
+  <text x="198.0" y="63.0" class="lbl" text-anchor="middle">B'</text>
+  <text x="264.0" y="24.0" class="lbl" text-anchor="middle">C'</text>
+  <text x="116.0" y="13.0" class="lbl" text-anchor="middle">D'</text>
+  <text x="73.2" y="122.4" class="lbl" text-anchor="middle">M</text>
+  <text x="145.4" y="187.0" class="lbl" text-anchor="middle">N</text>
+  <text x="234.0" y="191.0" class="lbl" text-anchor="middle">x</text>
+  <text x="154.0" y="126.0" class="lbl" text-anchor="middle">y</text>
+  <text x="70.0" y="28.0" class="lbl" text-anchor="middle">z</text>
+</svg>

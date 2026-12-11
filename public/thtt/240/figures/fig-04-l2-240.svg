@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 155" width="420" height="155">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="420" height="155" fill="#ffffff"/>
+
+  <!-- Terminal A & C -->
+  <circle cx="24" cy="78" r="3" class="pt"/>
+  <line x1="27" y1="78" x2="48" y2="78" class="line"/>
+  <line x1="48" y1="64" x2="48" y2="92" class="line"/>
+  <line x1="56" y1="64" x2="56" y2="92" class="line"/>
+  <line x1="56" y1="78" x2="82" y2="78" class="line"/>
+  <circle cx="82" cy="78" r="2.5" class="pt"/>
+  <!-- Upper branch: R1, C1, L, (R2 // R3) -->
+  <polyline points="82,78 82,46 102,46" class="line"/>
+  <rect x="102" y="38" width="42" height="16" class="line"/>
+  <line x1="144" y1="46" x2="168" y2="46" class="line"/>
+  <line x1="168" y1="34" x2="168" y2="58" class="line"/>
+  <line x1="176" y1="34" x2="176" y2="58" class="line"/>
+  <line x1="176" y1="46" x2="200" y2="46" class="line"/>
+  <path d="M 200,46 A 6,6 0 0 1 212,46 A 6,6 0 0 1 224,46 A 6,6 0 0 1 236,46 A 6,6 0 0 1 248,46" class="accent"/>
+  <line x1="248" y1="46" x2="274" y2="46" class="line"/>
+  <circle cx="274" cy="46" r="2.3" class="pt"/>
+  <!-- R2 // R3 -->
+  <polyline points="274,46 274,26 292,26" class="line"/>
+  <rect x="292" y="18" width="42" height="16" class="line"/>
+  <polyline points="334,26 354,26 354,46" class="line"/>
+  <polyline points="274,46 274,66 292,66" class="line"/>
+  <rect x="292" y="58" width="42" height="16" class="line"/>
+  <polyline points="334,66 354,66 354,46" class="line"/>
+  <circle cx="354" cy="46" r="2.3" class="pt"/>
+  <polyline points="354,46 374,46 374,78" class="line"/>
+  <!-- Lower branch: Ammeter A, C2 -->
+  <polyline points="82,78 82,118 118,118" class="line"/>
+  <circle cx="132" cy="118" r="14" class="line"/>
+  <text x="132" y="123" class="lbl-rm" text-anchor="middle">A</text>
+  <line x1="146" y1="118" x2="180" y2="118" class="line"/>
+  <line x1="180" y1="106" x2="180" y2="130" class="line"/>
+  <line x1="188" y1="106" x2="188" y2="130" class="line"/>
+  <polyline points="188,118 374,118 374,78" class="line"/>
+  <circle cx="374" cy="78" r="2.5" class="pt"/>
+  <line x1="374" y1="78" x2="396" y2="78" class="line"/>
+  <circle cx="396" cy="78" r="3" class="pt"/>
+  <!-- Labels -->
+  <text x="20" y="68" class="lbl" text-anchor="middle">A</text>
+  <text x="52" y="56" class="lbl" text-anchor="middle">C</text>
+  <text x="123" y="31" class="lbl">R&#x2081;</text>
+  <text x="172" y="28" class="lbl" text-anchor="middle">C&#x2081;</text>
+  <text x="224" y="32" class="lbl" text-anchor="middle">L</text>
+  <text x="313" y="14" class="lbl" text-anchor="middle">R&#x2082;</text>
+  <text x="313" y="54" class="lbl" text-anchor="middle">R&#x2083;</text>
+  <text x="184" y="146" class="lbl" text-anchor="middle">C&#x2082;</text>
+  <text x="402" y="68" class="lbl" text-anchor="middle">B</text>
+
+</svg>

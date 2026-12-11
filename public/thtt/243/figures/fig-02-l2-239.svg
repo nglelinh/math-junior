@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 165" width="470" height="165">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .grid { stroke: #94a3b8; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-red { fill: #fee2e2; fill-opacity: 0.45; stroke: #dc2626; stroke-width: 1.4; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <rect width="470" height="165" fill="#ffffff"/>
+  <text x="115" y="18" class="lbl-rm" text-anchor="middle">Sơ đồ (1)</text>
+  <line x1="35" y1="83" x2="63" y2="83" class="line"/>
+  <circle cx="75" cy="83" r="12" class="line"/>
+  <text x="75" y="88" class="lbl-rm" text-anchor="middle">A</text>
+  <line x1="87" y1="83" x2="135" y2="83" class="line"/>
+  <rect x="135" y="75" width="44" height="16" class="line"/>
+  <text x="157" y="69" class="lbl-sm" text-anchor="middle">R</text>
+  <line x1="179" y1="83" x2="205" y2="83" class="line"/>
+  <polyline points="112,83 112,128 145,128" class="line"/>
+  <circle cx="157" cy="128" r="12" class="line"/>
+  <text x="157" y="133" class="lbl-rm" text-anchor="middle">V</text>
+  <polyline points="169,128 195,128 195,83" class="line"/>
+  <polyline points="35,83 35,43 112,43" class="line"/>
+  <polyline points="124,43 205,43 205,83" class="line"/>
+  <line x1="112" y1="34" x2="112" y2="52" class="line"/>
+  <line x1="124" y1="38" x2="124" y2="48" class="red"/>
+  <text x="118" y="62" class="lbl-sm" text-anchor="middle">U</text>
+  <text x="55" y="104" class="lbl-sm">I<tspan dy="3" font-size="9">A1</tspan></text>
+  <text x="118" y="148" class="lbl-sm">I<tspan dy="3" font-size="9">V1</tspan></text>
+  <text x="175" y="146" class="lbl-sm">U<tspan dy="3" font-size="9">V1</tspan></text>
+  <text x="350" y="18" class="lbl-rm" text-anchor="middle">Sơ đồ (2)</text>
+  <line x1="270" y1="83" x2="303" y2="83" class="line"/>
+  <circle cx="315" cy="83" r="12" class="line"/>
+  <text x="315" y="88" class="lbl-rm" text-anchor="middle">A</text>
+  <line x1="327" y1="83" x2="377" y2="83" class="line"/>
+  <rect x="377" y="75" width="44" height="16" class="line"/>
+  <text x="399" y="69" class="lbl-sm" text-anchor="middle">R</text>
+  <line x1="421" y1="83" x2="440" y2="83" class="line"/>
+  <polyline points="283,83 283,128 303,128" class="line"/>
+  <circle cx="315" cy="128" r="12" class="line"/>
+  <text x="315" y="133" class="lbl-rm" text-anchor="middle">V</text>
+  <polyline points="327,128 347,128 347,83" class="line"/>
+  <polyline points="270,83 270,43 347,43" class="line"/>
+  <polyline points="359,43 440,43 440,83" class="line"/>
+  <line x1="347" y1="34" x2="347" y2="52" class="line"/>
+  <line x1="359" y1="38" x2="359" y2="48" class="red"/>
+  <text x="353" y="62" class="lbl-sm" text-anchor="middle">U</text>
+  <text x="290" y="72" class="lbl-sm">I<tspan dy="3" font-size="9">A2</tspan></text>
+  <text x="287" y="148" class="lbl-sm">I<tspan dy="3" font-size="9">V2</tspan></text>
+  <text x="391" y="106" class="lbl-sm">I<tspan dy="3" font-size="9">R2</tspan></text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 165" width="330" height="165">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .grid { stroke: #94a3b8; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-red { fill: #fee2e2; fill-opacity: 0.45; stroke: #dc2626; stroke-width: 1.4; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <rect width="330" height="165" fill="#ffffff"/>
+  <line x1="60" y1="28" x2="60" y2="96" class="dash"/>
+  <line x1="60" y1="96" x2="128" y2="96" class="dash"/>
+  <line x1="32" y1="118" x2="60" y2="96" class="dash"/>
+  <polygon points="32,50 100,50 100,118 32,118" class="line"/>
+  <polyline points="32,50 60,28 128,28 100,50" class="line"/>
+  <polyline points="128,28 128,96 100,118" class="line"/>
+  <circle cx="60" cy="28" r="2.2" class="pt-red"/>
+  <text x="56" y="22" class="lbl-rm">1</text>
+  <circle cx="128" cy="28" r="2.2" class="pt-red"/>
+  <text x="136" y="24" class="lbl-rm">2</text>
+  <circle cx="32" cy="50" r="2.2" class="pt-red"/>
+  <text x="18" y="54" class="lbl-rm">3</text>
+  <circle cx="100" cy="50" r="2.2" class="pt-red"/>
+  <text x="106" y="64" class="lbl-rm">4</text>
+  <circle cx="32" cy="118" r="2.2" class="pt-red"/>
+  <text x="20" y="132" class="lbl-rm">5</text>
+  <circle cx="100" cy="118" r="2.2" class="pt-red"/>
+  <text x="104" y="134" class="lbl-rm">6</text>
+  <circle cx="60" cy="96" r="2.2" class="pt-red"/>
+  <text x="46" y="94" class="lbl-rm">7</text>
+  <circle cx="128" cy="96" r="2.2" class="pt-red"/>
+  <text x="136" y="104" class="lbl-rm">8</text>
+  <text x="76.0" y="152" class="lbl-rm" text-anchor="middle">Xúc xắc I</text>
+  <line x1="213" y1="28" x2="213" y2="96" class="dash"/>
+  <line x1="213" y1="96" x2="281" y2="96" class="dash"/>
+  <line x1="185" y1="118" x2="213" y2="96" class="dash"/>
+  <polygon points="185,50 253,50 253,118 185,118" class="line"/>
+  <polyline points="185,50 213,28 281,28 253,50" class="line"/>
+  <polyline points="281,28 281,96 253,118" class="line"/>
+  <circle cx="213" cy="28" r="2.2" class="pt-red"/>
+  <text x="209" y="22" class="lbl-rm">1</text>
+  <circle cx="281" cy="28" r="2.2" class="pt-red"/>
+  <text x="289" y="24" class="lbl-rm">6</text>
+  <circle cx="185" cy="50" r="2.2" class="pt-red"/>
+  <text x="171" y="54" class="lbl-rm">8</text>
+  <circle cx="253" cy="50" r="2.2" class="pt-red"/>
+  <text x="259" y="64" class="lbl-rm">3</text>
+  <circle cx="185" cy="118" r="2.2" class="pt-red"/>
+  <text x="173" y="132" class="lbl-rm">5</text>
+  <circle cx="253" cy="118" r="2.2" class="pt-red"/>
+  <text x="257" y="134" class="lbl-rm">2</text>
+  <circle cx="213" cy="96" r="2.2" class="pt-red"/>
+  <text x="199" y="94" class="lbl-rm">4</text>
+  <circle cx="281" cy="96" r="2.2" class="pt-red"/>
+  <text x="289" y="104" class="lbl-rm">7</text>
+  <text x="229.0" y="152" class="lbl-rm" text-anchor="middle">Xúc xắc II</text>
+</svg>

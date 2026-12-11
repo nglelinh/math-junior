@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 365" width="340" height="365">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #15803d; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+    .lbl-blue { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0369a1; font-style: italic; }
+  </style>
+
+  
+  <rect width="340" height="365" fill="#ffffff" rx="4"/>
+
+  <!-- (a) -->
+  
+      <line class="blue" x1="69" y1="42" x2="80" y2="42"/>
+      <line class="blue" x1="80" y1="28" x2="80" y2="56"/>
+      <line class="blue" x1="90" y1="28" x2="90" y2="56"/>
+      <line class="blue" x1="90" y1="42" x2="101" y2="42"/>
+      <text class="lbl-sm" x="69" y="26">A</text>
+      <text class="lbl-sm" x="93" y="26">B</text>
+    
+  <text class="lbl-rm" x="76" y="76">(a)</text>
+  <!-- (b) -->
+  
+      <line class="blue" x1="234" y1="42" x2="245" y2="42"/>
+      <line class="blue" x1="245" y1="28" x2="245" y2="56"/>
+      <line class="blue" x1="255" y1="28" x2="255" y2="56"/>
+      <line class="blue" x1="255" y1="42" x2="266" y2="42"/>
+      <text class="lbl-sm" x="234" y="26">D</text>
+      <text class="lbl-sm" x="258" y="26">E</text>
+    
+  <text class="lbl-rm" x="241" y="76">(b)</text>
+  <!-- (c): B nối với D -->
+  
+      <line class="blue" x1="69" y1="118" x2="80" y2="118"/>
+      <line class="blue" x1="80" y1="104" x2="80" y2="132"/>
+      <line class="blue" x1="90" y1="104" x2="90" y2="132"/>
+      <line class="blue" x1="90" y1="118" x2="101" y2="118"/>
+      <text class="lbl-sm" x="69" y="102">A</text>
+      <text class="lbl-sm" x="93" y="102">B</text>
+    
+  
+      <line class="blue" x1="69" y1="182" x2="80" y2="182"/>
+      <line class="blue" x1="80" y1="168" x2="80" y2="196"/>
+      <line class="blue" x1="90" y1="168" x2="90" y2="196"/>
+      <line class="blue" x1="90" y1="182" x2="101" y2="182"/>
+      <text class="lbl-sm" x="69" y="166">D</text>
+      <text class="lbl-sm" x="93" y="166">E</text>
+    
+  <polyline class="blue" points="101,118 118,118 118,150 52,150 52,182 69,182"/>
+  <text class="lbl-rm" x="76" y="212">(c)</text>
+  <!-- (d): B nối với E -->
+  
+      <line class="blue" x1="234" y1="118" x2="245" y2="118"/>
+      <line class="blue" x1="245" y1="104" x2="245" y2="132"/>
+      <line class="blue" x1="255" y1="104" x2="255" y2="132"/>
+      <line class="blue" x1="255" y1="118" x2="266" y2="118"/>
+      <text class="lbl-sm" x="234" y="102">A</text>
+      <text class="lbl-sm" x="258" y="102">B</text>
+    
+  
+      <line class="blue" x1="234" y1="182" x2="245" y2="182"/>
+      <line class="blue" x1="245" y1="168" x2="245" y2="196"/>
+      <line class="blue" x1="255" y1="168" x2="255" y2="196"/>
+      <line class="blue" x1="255" y1="182" x2="266" y2="182"/>
+      <text class="lbl-sm" x="234" y="166">D</text>
+      <text class="lbl-sm" x="258" y="166">E</text>
+    
+  <polyline class="blue" points="266,118 282,118 282,182 266,182"/>
+  <text class="lbl-rm" x="241" y="212">(d)</text>
+  <!-- (e): A nối với D, B nối với E -->
+  
+      <line class="blue" x1="69" y1="258" x2="80" y2="258"/>
+      <line class="blue" x1="80" y1="244" x2="80" y2="272"/>
+      <line class="blue" x1="90" y1="244" x2="90" y2="272"/>
+      <line class="blue" x1="90" y1="258" x2="101" y2="258"/>
+      <text class="lbl-sm" x="69" y="242">A</text>
+      <text class="lbl-sm" x="93" y="242">B</text>
+    
+  
+      <line class="blue" x1="69" y1="318" x2="80" y2="318"/>
+      <line class="blue" x1="80" y1="304" x2="80" y2="332"/>
+      <line class="blue" x1="90" y1="304" x2="90" y2="332"/>
+      <line class="blue" x1="90" y1="318" x2="101" y2="318"/>
+      <text class="lbl-sm" x="69" y="302">D</text>
+      <text class="lbl-sm" x="93" y="302">E</text>
+    
+  <polyline class="blue" points="69,258 52,258 52,318 69,318"/>
+  <polyline class="blue" points="101,258 118,258 118,318 101,318"/>
+  <text class="lbl-rm" x="76" y="348">(e)</text>
+  <!-- (f): A nối với E, B nối với D -->
+  
+      <line class="blue" x1="234" y1="258" x2="245" y2="258"/>
+      <line class="blue" x1="245" y1="244" x2="245" y2="272"/>
+      <line class="blue" x1="255" y1="244" x2="255" y2="272"/>
+      <line class="blue" x1="255" y1="258" x2="266" y2="258"/>
+      <text class="lbl-sm" x="234" y="242">A</text>
+      <text class="lbl-sm" x="258" y="242">B</text>
+    
+  
+      <line class="blue" x1="234" y1="318" x2="245" y2="318"/>
+      <line class="blue" x1="245" y1="304" x2="245" y2="332"/>
+      <line class="blue" x1="255" y1="304" x2="255" y2="332"/>
+      <line class="blue" x1="255" y1="318" x2="266" y2="318"/>
+      <text class="lbl-sm" x="234" y="302">E</text>
+      <text class="lbl-sm" x="258" y="302">D</text>
+    
+  <polyline class="blue" points="234,258 218,258 218,318 234,318"/>
+  <polyline class="blue" points="266,258 282,258 282,318 266,318"/>
+  <text class="lbl-rm" x="241" y="348">(f)</text>
+
+</svg>

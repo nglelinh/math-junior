@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190" width="280" height="190">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .grid { stroke: #94a3b8; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-red { fill: #fee2e2; fill-opacity: 0.45; stroke: #dc2626; stroke-width: 1.4; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <rect width="280" height="190" fill="#ffffff"/>
+  <line x1="50" y1="95" x2="50" y2="155" class="grid"/>
+  <line x1="110" y1="95" x2="110" y2="155" class="grid"/>
+  <line x1="170" y1="95" x2="170" y2="155" class="grid"/>
+  <line x1="230" y1="95" x2="230" y2="155" class="grid"/>
+  <line x1="50" y1="95" x2="230" y2="95" class="grid"/>
+  <line x1="50" y1="155" x2="230" y2="155" class="grid"/>
+  <rect x="50" y="35" width="60" height="60" class="grid"/>
+  <polygon points="50,155 110,35 230,95" class="accent"/>
+  <line x1="50" y1="155" x2="170" y2="95" class="line"/>
+  <text x="38" y="171" class="lbl">A</text>
+  <text x="106" y="171" class="lbl">E</text>
+  <text x="34" y="100" class="lbl">F</text>
+  <text x="106" y="27" class="lbl">D</text>
+  <text x="166" y="87" class="lbl">B</text>
+  <text x="238" y="99" class="lbl">C</text>
+  <text x="98" y="61" class="lbl-sm-rm">1</text>
+  <text x="117" y="59" class="lbl-sm-rm">2</text>
+  <text x="194" y="91" class="lbl-sm-rm">1</text>
+  <text x="138" y="110" class="lbl-sm">α</text>
+  <text x="188" y="109" class="lbl-sm">β</text>
+</svg>

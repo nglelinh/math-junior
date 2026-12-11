@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 145" width="380" height="145">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="380" height="145" fill="#ffffff"/>
+
+  <!-- Main wire A to C -->
+  <circle cx="30" cy="64" r="3" class="pt"/>
+  <line x1="33" y1="64" x2="88" y2="64" class="line"/>
+  <!-- Capacitor C (variable) -->
+  <line x1="88" y1="48" x2="88" y2="80" class="line"/>
+  <line x1="98" y1="48" x2="98" y2="80" class="line"/>
+  <line x1="78" y1="78" x2="108" y2="48" class="red"/>
+  <line x1="98" y1="64" x2="152" y2="64" class="line"/>
+  <circle cx="152" cy="64" r="3" class="pt"/>
+  <!-- Voltmeter V parallel to C -->
+  <polyline points="56,64 56,112 79,112" class="thin"/>
+  <circle cx="93" cy="112" r="14" class="line"/>
+  <text x="93" y="117" class="lbl-rm" text-anchor="middle">V</text>
+  <polyline points="107,112 132,112 132,64" class="thin"/>
+  <circle cx="56" cy="64" r="2.2" class="pt"/>
+  <circle cx="132" cy="64" r="2.2" class="pt"/>
+  <!-- Parallel branch R // L -->
+  <line x1="152" y1="64" x2="188" y2="64" class="line"/>
+  <circle cx="188" cy="64" r="2.5" class="pt"/>
+  <!-- Top branch R (variable) -->
+  <polyline points="188,64 188,36 220,36" class="line"/>
+  <rect x="220" y="27" width="54" height="18" class="line"/>
+  <line x1="226" y1="50" x2="268" y2="20" class="red"/>
+  <polyline points="274,36 306,36 306,64" class="line"/>
+  <!-- Bottom branch L -->
+  <polyline points="188,64 188,94 222,94" class="line"/>
+  <path d="M 222,94 A 6,6 0 0 1 234,94 A 6,6 0 0 1 246,94 A 6,6 0 0 1 258,94 A 6,6 0 0 1 270,94" class="accent"/>
+  <polyline points="270,94 306,94 306,64" class="line"/>
+  <circle cx="306" cy="64" r="2.5" class="pt"/>
+  <line x1="306" y1="64" x2="346" y2="64" class="line"/>
+  <circle cx="346" cy="64" r="3" class="pt"/>
+  <!-- Labels -->
+  <text x="26" y="54" class="lbl" text-anchor="middle">A</text>
+  <text x="93" y="40" class="lbl" text-anchor="middle">C</text>
+  <text x="152" y="52" class="lbl" text-anchor="middle">M</text>
+  <text x="247" y="19" class="lbl" text-anchor="middle">R</text>
+  <text x="247" y="80" class="lbl" text-anchor="middle">L</text>
+  <text x="352" y="54" class="lbl" text-anchor="middle">B</text>
+
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 225" width="320" height="225">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #15803d; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+    .lbl-blue { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0369a1; font-style: italic; }
+  </style>
+
+  
+  <rect width="320" height="225" fill="#ffffff" rx="4"/>
+
+  <polygon class="line" points="155,38 65,195 265,195"/>
+  <line class="blue" x1="155" y1="38" x2="155.0" y2="195.0"/>
+  <line class="accent" x1="65" y1="195" x2="199.1" y2="101.0"/>
+  <line class="green" x1="265" y1="195" x2="114.5" y2="108.7"/>
+  <polyline class="thin" points="163.0,195.0 163.0,187.0 155.0,187.0"/>
+  <polyline class="thin" points="203.2,106.7 197.4,110.8 193.4,105.0"/>
+  <polyline class="thin" points="111.0,114.8 117.1,118.3 120.5,112.2"/>
+  <circle class="pt" cx="155" cy="38" r="2.5"/>
+  <circle class="pt" cx="65" cy="195" r="2.5"/>
+  <circle class="pt" cx="265" cy="195" r="2.5"/>
+  <text class="lbl" x="150" y="29">A</text>
+  <text class="lbl" x="50" y="205">B</text>
+  <text class="lbl" x="272" y="205">C</text>
+  <text class="lbl-blue" x="160" y="110">h<tspan dy="3" font-size="10">a</tspan></text>
+  <text class="lbl-red" x="178" y="152">h<tspan dy="3" font-size="10">b</tspan></text>
+  <text class="lbl" x="122" y="162" fill="#15803d">h<tspan dy="3" font-size="10">c</tspan></text>
+
+</svg>

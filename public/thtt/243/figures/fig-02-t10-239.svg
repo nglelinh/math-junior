@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 240" width="310" height="240">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .grid { stroke: #94a3b8; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-red { fill: #fee2e2; fill-opacity: 0.45; stroke: #dc2626; stroke-width: 1.4; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <rect width="310" height="240" fill="#ffffff"/>
+  <polygon points="105,40 225,40 175,85 55,85" class="line"/>
+  <polyline points="55,85 93,210 213,210 263,165 225,40" class="line"/>
+  <line x1="175" y1="85" x2="213" y2="210" class="line"/>
+  <line x1="105" y1="40" x2="143" y2="165" class="dash"/>
+  <line x1="143" y1="165" x2="93" y2="210" class="dash"/>
+  <line x1="143" y1="165" x2="263" y2="165" class="dash"/>
+  <line x1="105" y1="40" x2="93" y2="210" class="red"/>
+  <line x1="105" y1="40" x2="175" y2="85" class="red"/>
+  <line x1="105" y1="40" x2="263" y2="165" class="red"/>
+  <line x1="93" y1="210" x2="175" y2="85" class="red"/>
+  <line x1="93" y1="210" x2="263" y2="165" class="dash"/>
+  <line x1="175" y1="85" x2="263" y2="165" class="red"/>
+  <line x1="105" y1="40" x2="213" y2="210" class="accent"/>
+  <line x1="55" y1="85" x2="263" y2="165" class="accent"/>
+  <circle cx="159.0" cy="125.0" r="2.6" class="pt-accent"/>
+  <text x="95" y="34" class="lbl">A</text>
+  <text x="231" y="36" class="lbl">D</text>
+  <text x="40" y="89" class="lbl">B</text>
+  <text x="181" y="89" class="lbl">C</text>
+  <text x="129" y="179" class="lbl">A′</text>
+  <text x="79" y="226" class="lbl">B′</text>
+  <text x="217" y="226" class="lbl">C′</text>
+  <text x="271" y="171" class="lbl">D′</text>
+  <text x="145.0" y="129.0" class="lbl-sm">O</text>
+</svg>
