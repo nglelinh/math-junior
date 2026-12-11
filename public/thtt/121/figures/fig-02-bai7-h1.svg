@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 285" width="360" height="285">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <!-- Circles (v), (v1), (v2) -->
+  <circle class="accent" cx="180.0" cy="148.0" r="92.0"/>
+  <circle class="line" cx="128.0" cy="118.0" r="69.7"/>
+  <circle class="line" cx="238.0" cy="152.0" r="71.3"/>
+  <!-- Diameters B1C1 and B2C2 -->
+  <line class="thin" x1="162.8" y1="57.6" x2="93.2" y2="178.4"/>
+  <line class="thin" x1="233.1" y1="223.1" x2="242.9" y2="80.9"/>
+  <!-- Chords AM1, AM2, A1A2 -->
+  <line class="thin" x1="127.2" y1="223.4" x2="128.3" y2="71.9"/>
+  <line class="thin" x1="127.2" y1="223.4" x2="270.4" y2="131.1"/>
+  <line class="thin" x1="97.0" y1="108.4" x2="270.9" y2="162.2"/>
+  <!-- Points -->
+  <circle class="dot" cx="128.0" cy="118.0" r="2.3"/>
+  <circle class="dot" cx="238.0" cy="152.0" r="2.3"/>
+  <circle class="dot" cx="127.2" cy="223.4" r="2.5"/>
+  <circle class="dot" cx="162.8" cy="57.6" r="2.2"/>
+  <circle class="dot" cx="93.2" cy="178.4" r="2.2"/>
+  <circle class="dot" cx="233.1" cy="223.1" r="2.2"/>
+  <circle class="dot" cx="242.9" cy="80.9" r="2.2"/>
+  <circle class="dot" cx="128.3" cy="71.9" r="2.2"/>
+  <circle class="dot" cx="270.4" cy="131.1" r="2.2"/>
+  <circle class="dot" cx="97.0" cy="108.4" r="2.2"/>
+  <circle class="dot" cx="270.9" cy="162.2" r="2.2"/>
+  <!-- Labels -->
+  <text class="lbl" x="115.2" y="239.4" text-anchor="middle">A</text>
+  <text class="lbl" x="142.0" y="132.0" text-anchor="middle">O<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="226.0" y="170.0" text-anchor="middle">O<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="170.8" y="49.6" text-anchor="middle">B<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="79.2" y="182.4" text-anchor="middle">C<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="252.9" y="72.9" text-anchor="middle">C<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="245.1" y="237.1" text-anchor="middle">B<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="120.3" y="61.9" text-anchor="middle">M<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="286.4" y="133.1" text-anchor="middle">M<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="83.0" y="104.4" text-anchor="middle">A<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="284.9" y="170.2" text-anchor="middle">A<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="108" y="138" text-anchor="middle">r<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="234" y="122" text-anchor="middle">r<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="62" y="54" text-anchor="middle">(v<tspan class="sub" dy="3">1</tspan>)</text>
+  <text class="lbl" x="314" y="218" text-anchor="middle">(v<tspan class="sub" dy="3">2</tspan>)</text>
+  <text class="lbl" x="180" y="260" text-anchor="middle">(v)</text>
+</svg>

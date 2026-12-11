@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 11px; font-style: normal; }
+  </style>
+  <circle class="accent" cx="155.0" cy="118.0" r="80.0"/>
+  <line class="line" x1="45.0" y1="228.0" x2="265.0" y2="228.0"/>
+  <line class="thin" x1="155.0" y1="38.0" x2="155.0" y2="198.0"/>
+  <line class="thin" x1="155.0" y1="38.0" x2="82.0" y2="228.0"/>
+  <circle class="dot" cx="155.0" cy="38.0" r="2.4"/>
+  <circle class="dot" cx="155.0" cy="118.0" r="2.4"/>
+  <circle class="dot" cx="82.0" cy="228.0" r="2.4"/>
+  <circle class="dot" cx="101.4" cy="177.4" r="2.4"/>
+  <text class="lbl" x="155.0" y="28.0" text-anchor="middle">O</text>
+  <text class="lbl" x="166.0" y="122.0" text-anchor="middle">C</text>
+  <text class="lbl-rm" x="250.0" y="86.0" text-anchor="middle">(C)</text>
+  <text class="lbl" x="78.0" y="246.0" text-anchor="middle">M</text>
+  <text class="lbl" x="88.4" y="181.4" text-anchor="middle">N</text>
+  <text class="lbl-rm" x="255.0" y="246.0" text-anchor="middle">&#916;</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="320" height="280">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a2a3a"/>
+    </marker>
+  </defs>
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 11px; font-style: normal; }
+  </style>
+  <line class="line" x1="115" y1="115" x2="105" y2="22" marker-end="url(#arr)"/>
+  <line class="line" x1="115" y1="115" x2="85" y2="255" marker-end="url(#arr)"/>
+  <line class="line" x1="115" y1="115" x2="242" y2="228" marker-end="url(#arr)"/>
+  <line class="accent" x1="115.0" y1="115.0" x2="165.0" y2="252.0"/>
+  <line class="accent" x1="115.0" y1="115.0" x2="48.0" y2="178.0"/>
+  <line class="accent" x1="115.0" y1="115.0" x2="285.0" y2="170.0"/>
+  <circle class="dot" cx="115.0" cy="115.0" r="2.4"/>
+  <circle class="dot" cx="143.0" cy="191.7" r="2.4"/>
+  <circle class="dot" cx="78.2" cy="149.7" r="2.4"/>
+  <circle class="dot" cx="210.2" cy="145.8" r="2.4"/>
+  <text class="lbl" x="103.0" y="111.0" text-anchor="middle">O</text>
+  <text class="lbl" x="93.0" y="30.0" text-anchor="middle">z</text>
+  <text class="lbl" x="72.0" y="257.0" text-anchor="middle">x</text>
+  <text class="lbl" x="232.0" y="240.0" text-anchor="middle">y</text>
+  <text class="lbl" x="155.0" y="258.0" text-anchor="middle">a</text>
+  <text class="lbl" x="38.0" y="184.0" text-anchor="middle">b</text>
+  <text class="lbl" x="279.0" y="184.0" text-anchor="middle">c</text>
+  <text class="lbl" x="131.0" y="197.7" text-anchor="middle">A</text>
+  <text class="lbl" x="67.2" y="144.7" text-anchor="middle">B</text>
+  <text class="lbl" x="216.2" y="136.8" text-anchor="middle">C</text>
+</svg>

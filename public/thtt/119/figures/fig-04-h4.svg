@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 250" width="330" height="250">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 11px; font-style: normal; }
+  </style>
+  <circle class="line" cx="118.0" cy="130.0" r="56.0"/>
+  <circle class="accent" cx="188.5" cy="130.0" r="101.9"/>
+  <line class="thin" x1="32.0" y1="130.0" x2="308.4" y2="130.0"/>
+  <line class="thin" x1="32.0" y1="130.0" x2="328.6" y2="58.8"/>
+  <circle class="dot" cx="32.0" cy="130.0" r="2.4"/>
+  <circle class="dot" cx="118.0" cy="130.0" r="2.4"/>
+  <circle class="dot" cx="188.5" cy="130.0" r="2.4"/>
+  <circle class="dot" cx="62.0" cy="130.0" r="2.4"/>
+  <circle class="dot" cx="174.0" cy="130.0" r="2.4"/>
+  <circle class="dot" cx="86.6" cy="130.0" r="2.4"/>
+  <circle class="dot" cx="290.4" cy="130.0" r="2.4"/>
+  <circle class="dot" cx="62.5" cy="122.7" r="2.4"/>
+  <circle class="dot" cx="164.1" cy="98.3" r="2.4"/>
+  <circle class="dot" cx="87.5" cy="116.7" r="2.4"/>
+  <circle class="dot" cx="272.5" cy="72.3" r="2.4"/>
+  <text class="lbl" x="34.0" y="147.0" text-anchor="middle">O</text>
+  <text class="lbl" x="56.0" y="147.0" text-anchor="middle">A</text>
+  <text class="lbl" x="122.0" y="147.0" text-anchor="middle">C</text>
+  <text class="lbl" x="181.0" y="147.0" text-anchor="middle">B</text>
+  <text class="lbl" x="76.6" y="147.0" text-anchor="middle">B'</text>
+  <text class="lbl" x="196.5" y="147.0" text-anchor="middle">C'</text>
+  <text class="lbl" x="300.4" y="147.0" text-anchor="middle">A'</text>
+  <text class="lbl" x="55.5" y="113.7" text-anchor="middle">N</text>
+  <text class="lbl" x="83.5" y="106.7" text-anchor="middle">M'</text>
+  <text class="lbl" x="168.1" y="88.3" text-anchor="middle">M</text>
+  <text class="lbl" x="278.5" y="62.3" text-anchor="middle">N'</text>
+</svg>

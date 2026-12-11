@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" width="380" height="300">
+  <rect width="380" height="300" fill="#ffffff"/>
+  <!-- Shaded MNP and DEF -->
+  <polygon points="176.3,265.0 225.1,144.1 93.0,155.7" fill="#dbeafe" fill-opacity="0.4" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <polygon points="155.7,150.0 140.1,204.5 209.0,210.4" fill="#fecaca" fill-opacity="0.55" stroke="#b91c1c" stroke-width="1.8"/>
+  <!-- Medial triangle A'B'C' -->
+  <polygon points="190.0,265.0 230.0,150.0 95.0,150.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+  <!-- Angle bisectors -->
+  <line x1="135.0" y1="35.0" x2="176.3" y2="265.0" stroke="#334155" stroke-width="1.3"/>
+  <line x1="55.0" y1="265.0" x2="225.1" y2="144.1" stroke="#334155" stroke-width="1.3"/>
+  <line x1="325.0" y1="265.0" x2="93.0" y2="155.7" stroke="#334155" stroke-width="1.3"/>
+  <!-- Outer triangle ABC -->
+  <polygon points="135.0,35.0 55.0,265.0 325.0,265.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <!-- Points -->
+  <g fill="#0f172a">
+    <circle cx="162.6" cy="188.5" r="2.6"/>
+    <circle cx="176.3" cy="265.0" r="2.6" fill="#2563eb"/>
+    <circle cx="225.1" cy="144.1" r="2.6" fill="#2563eb"/>
+    <circle cx="93.0" cy="155.7" r="2.6" fill="#2563eb"/>
+    <circle cx="190.0" cy="265.0" r="2.6"/>
+    <circle cx="230.0" cy="150.0" r="2.6"/>
+    <circle cx="95.0" cy="150.0" r="2.6"/>
+    <circle cx="155.7" cy="150.0" r="3" fill="#b91c1c"/>
+    <circle cx="140.1" cy="204.5" r="3" fill="#b91c1c"/>
+    <circle cx="209.0" cy="210.4" r="3" fill="#b91c1c"/>
+  </g>
+  <!-- Labels -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#0f172a">
+    <text x="129.0" y="25.0">A</text>
+    <text x="35.0" y="281.0">B</text>
+    <text x="333.0" y="281.0">C</text>
+    <text x="166.3" y="285.0" fill="#1d4ed8">D</text>
+    <text x="233.1" y="142.1" fill="#1d4ed8">E</text>
+    <text x="73.0" y="159.7" fill="#1d4ed8">F</text>
+    <text x="186.0" y="285.0">A'</text>
+    <text x="238.0" y="146.0">B'</text>
+    <text x="71.0" y="146.0">C'</text>
+    <text x="159.7" y="143.0" fill="#b91c1c" font-weight="bold">M</text>
+    <text x="122.1" y="220.5" fill="#b91c1c" font-weight="bold">N</text>
+    <text x="216.0" y="222.4" fill="#b91c1c" font-weight="bold">P</text>
+    <text x="147.6" y="206.5" font-size="14">O</text>
+  </g>
+</svg>

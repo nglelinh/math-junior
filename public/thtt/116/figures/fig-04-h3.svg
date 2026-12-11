@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="320" height="300">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.4; fill: none; stroke-dasharray: 6,4; }
+      .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+  <!-- Tứ diện ABCD:
+       A = (160, 40)
+       B = (55, 195)
+       C = (265, 185)
+       D = (195, 265)
+       I = trung điểm CD = (230, 225)
+       G = trọng tâm tam giác BCD = ((55+265+195)/3, (195+185+265)/3) = (171.7, 215)
+  -->
+  <!-- Các cạnh khuất (nét đứt) -->
+  <line x1="55" y1="195" x2="265" y2="185" class="dash"/>
+  <line x1="55" y1="195" x2="230" y2="225" class="dash"/>
+  <line x1="160" y1="40" x2="171.7" y2="215" class="dash"/>
+
+  <!-- Các cạnh thấy (nét liền) -->
+  <polygon points="160,40 55,195 195,265" class="line"/>
+  <polygon points="160,40 195,265 265,185" class="line"/>
+  <line x1="160" y1="40" x2="230" y2="225" class="line"/>
+
+  <!-- Điểm -->
+  <circle cx="160" cy="40" r="2.6" class="pt"/>
+  <circle cx="55" cy="195" r="2.6" class="pt"/>
+  <circle cx="265" cy="185" r="2.6" class="pt"/>
+  <circle cx="195" cy="265" r="2.6" class="pt"/>
+  <circle cx="230" cy="225" r="2.6" class="pt"/>
+  <circle cx="171.7" cy="215" r="2.6" class="pt"/>
+
+  <!-- Nhãn -->
+  <text x="154" y="30" class="lbl">A</text>
+  <text x="36" y="200" class="lbl">B</text>
+  <text x="273" y="188" class="lbl">C</text>
+  <text x="195" y="285" class="lbl">D</text>
+  <text x="240" y="236" class="lbl">I</text>
+  <text x="155" y="232" class="lbl">G</text>
+</svg>

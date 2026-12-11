@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 240" width="310" height="240">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 11px; font-style: normal; }
+  </style>
+  <!-- Hidden edge AC and altitude OH -->
+  <line class="dash" x1="45" y1="148" x2="265" y2="148"/>
+  <line class="dash" x1="155" y1="28" x2="155" y2="165"/>
+  <!-- Altitudes in base ABC through H -->
+  <line class="dash" x1="135" y1="212" x2="162.2" y2="148"/>
+  <line class="dash" x1="45" y1="148" x2="212.4" y2="173.9"/>
+  <!-- Visible edges of tetrahedron OABC -->
+  <line class="line" x1="155" y1="28" x2="45" y2="148"/>
+  <line class="line" x1="155" y1="28" x2="135" y2="212"/>
+  <line class="line" x1="155" y1="28" x2="265" y2="148"/>
+  <line class="line" x1="45" y1="148" x2="135" y2="212"/>
+  <line class="line" x1="135" y1="212" x2="265" y2="148"/>
+  <!-- Points -->
+  <circle class="dot" cx="155" cy="28" r="2.5"/>
+  <circle class="dot" cx="45" cy="148" r="2.5"/>
+  <circle class="dot" cx="135" cy="212" r="2.5"/>
+  <circle class="dot" cx="265" cy="148" r="2.5"/>
+  <circle class="dot" cx="155" cy="165" r="2.5"/>
+  <!-- Labels -->
+  <text class="lbl" x="155" y="19" text-anchor="middle">O</text>
+  <text class="lbl" x="32" y="153">A</text>
+  <text class="lbl" x="135" y="230" text-anchor="middle">B</text>
+  <text class="lbl" x="275" y="153">C</text>
+  <text class="lbl" x="164" y="179">H</text>
+</svg>

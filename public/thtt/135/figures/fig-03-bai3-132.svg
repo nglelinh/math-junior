@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="360" height="280">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(29, 78, 137, 0.14); stroke: #1d4e89; stroke-width: 1.4; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1a2a3a"/>
+    </marker>
+    <marker id="arr-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1d4e89"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#b83227"/>
+    </marker>
+  </defs>
+  <!-- Semicircle on diameter BC -->
+  <path class="accent" d="M 55.0 245.0 A 130.0 130.0 0 0 1 315.0 245.0"/>
+  <!-- Triangle ABC -->
+  <polygon class="line" points="125.0,180.0 55.0,245.0 315.0,245.0"/>
+  <!-- Extended altitudes meeting at H -->
+  <line class="thin" x1="125.0" y1="40.4" x2="125.0" y2="245.0"/>
+  <line class="thin" x1="125.0" y1="40.4" x2="55.0" y2="245.0"/>
+  <line class="thin" x1="125.0" y1="40.4" x2="315.0" y2="245.0"/>
+  <line class="dash" x1="125.0" y1="180.0" x2="82.2" y2="165.4"/>
+  <line class="dash" x1="125.0" y1="180.0" x2="194.6" y2="115.4"/>
+  <!-- HM, HT (R), MT -->
+  <line class="red" x1="125.0" y1="40.4" x2="261.6" y2="140.0"/>
+  <line class="dash" x1="125.0" y1="40.4" x2="185.0" y2="245.0"/>
+  <line class="thin" x1="185.0" y1="245.0" x2="261.6" y2="140.0"/>
+  <!-- Points -->
+  <circle class="dot" cx="125.0" cy="180.0" r="2.5"/>
+  <circle class="dot" cx="55.0" cy="245.0" r="2.5"/>
+  <circle class="dot" cx="315.0" cy="245.0" r="2.5"/>
+  <circle class="dot" cx="125.0" cy="40.4" r="2.8"/>
+  <circle class="dot" cx="125.0" cy="245.0" r="2.2"/>
+  <circle class="dot" cx="82.2" cy="165.4" r="2.2"/>
+  <circle class="dot" cx="194.6" cy="115.4" r="2.2"/>
+  <circle class="dot" cx="185.0" cy="245.0" r="2.5"/>
+  <circle class="dot" cx="261.6" cy="140.0" r="2.5"/>
+  <!-- Labels -->
+  <text class="lbl" x="121.0" y="30.4">H</text>
+  <text class="lbl" x="131.0" y="182.0">A</text>
+  <text class="lbl" x="41.0" y="259.0">B</text>
+  <text class="lbl" x="321.0" y="259.0">C</text>
+  <text class="lbl" x="119.0" y="263.0">A<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="64.2" y="161.4">B<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="198.6" y="109.4">C<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="179.0" y="263.0">M</text>
+  <text class="lbl" x="199.3" y="84.2">R</text>
+  <text class="lbl" x="76.0" y="216.5">c</text>
+  <text class="lbl" x="226.0" y="206.5">b</text>
+  <text class="lbl" x="250.0" y="261.0">a</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.75; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #9b2226; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <circle class="accent" cx="142.2" cy="153.4" r="61.6"/>
+  <line class="line" x1="135.0" y1="35.0" x2="40.0" y2="215.0"/>
+  <line class="line" x1="40.0" y1="215.0" x2="260.0" y2="215.0"/>
+  <line class="line" x1="260.0" y1="215.0" x2="135.0" y2="35.0"/>
+  <line class="thin" x1="142.2" y1="153.4" x2="135.0" y2="35.0"/>
+  <line class="thin" x1="142.2" y1="153.4" x2="40.0" y2="215.0"/>
+  <line class="thin" x1="142.2" y1="153.4" x2="260.0" y2="215.0"/>
+  <line class="dash" x1="142.2" y1="153.4" x2="192.8" y2="118.2"/>
+  <polyline class="thin" points="187.9,121.7 191.3,126.6 196.2,123.2"/>
+  <circle class="dot" cx="135.0" cy="35.0" r="2.3"/>
+  <circle class="dot" cx="40.0" cy="215.0" r="2.3"/>
+  <circle class="dot" cx="260.0" cy="215.0" r="2.3"/>
+  <circle class="dot" cx="142.2" cy="153.4" r="2.3"/>
+  <text class="lbl" x="131.0" y="25.0" text-anchor="middle">A</text>
+  <text class="lbl" x="28.0" y="225.0" text-anchor="middle">B</text>
+  <text class="lbl" x="272.0" y="225.0" text-anchor="middle">C</text>
+  <text class="lbl" x="132.2" y="165.4" text-anchor="middle">O</text>
+  <text class="lbl" x="174.0" y="148.1" text-anchor="middle">r</text>
+</svg>

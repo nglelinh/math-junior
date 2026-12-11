@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" width="300" height="250">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 11px; font-style: normal; }
+  </style>
+  <!-- Line a -->
+  <line class="line" x1="30" y1="135" x2="275" y2="135"/>
+  <!-- Line A'B (accent) and line AB' -->
+  <line class="accent" x1="70" y1="183.75" x2="255" y2="45"/>
+  <line class="line" x1="70" y1="86.25" x2="255" y2="225"/>
+  <!-- Vertical symmetry segments -->
+  <line class="thin" x1="85" y1="97.5" x2="85" y2="172.5"/>
+  <line class="thin" x1="108" y1="114.75" x2="108" y2="155.25"/>
+  <line class="thin" x1="240" y1="56.25" x2="240" y2="213.75"/>
+  <!-- Right angle marks on line a -->
+  <polyline class="thin" points="85,128 92,128 92,135"/>
+  <polyline class="thin" points="240,128 233,128 233,135"/>
+  <!-- Points -->
+  <circle class="dot" cx="85" cy="97.5" r="2.4"/>
+  <circle class="dot" cx="85" cy="172.5" r="2.4"/>
+  <circle class="dot" cx="108" cy="114.75" r="2.4"/>
+  <circle class="dot" cx="108" cy="155.25" r="2.4"/>
+  <circle class="dot" cx="240" cy="56.25" r="2.4"/>
+  <circle class="dot" cx="240" cy="213.75" r="2.4"/>
+  <!-- Labels -->
+  <text class="lbl" x="38" y="128">a</text>
+  <text class="lbl" x="72" y="96">A</text>
+  <text class="lbl" x="70" y="186">A'</text>
+  <text class="lbl" x="112" y="108">A<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="112" y="170">A'<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="246" y="54">B</text>
+  <text class="lbl" x="246" y="222">B'</text>
+</svg>

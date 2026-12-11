@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 285" width="310" height="285">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 11px; font-style: normal; }
+  </style>
+  <circle class="accent" cx="165.0" cy="165.0" r="90.0"/>
+  <line class="line" x1="132.0" y1="28.0" x2="132.0" y2="265.0"/>
+  <line class="line" x1="75.0" y1="165.0" x2="255.0" y2="165.0"/>
+  <line class="thin" x1="255.0" y1="165.0" x2="132.0" y2="42.0"/>
+  <line class="thin" x1="75.0" y1="165.0" x2="165.0" y2="75.0"/>
+  <polyline class="thin" points="140.0,165.0 140.0,173.0 132.0,173.0"/>
+  <polyline class="thin" points="170.7,80.7 165.0,86.3 159.3,80.7"/>
+  <circle class="dot" cx="255.0" cy="165.0" r="2.4"/>
+  <circle class="dot" cx="132.0" cy="165.0" r="2.4"/>
+  <circle class="dot" cx="75.0" cy="165.0" r="2.4"/>
+  <circle class="dot" cx="132.0" cy="42.0" r="2.4"/>
+  <circle class="dot" cx="165.0" cy="75.0" r="2.4"/>
+  <text class="lbl" x="267.0" y="170.0" text-anchor="middle">O</text>
+  <text class="lbl" x="62.0" y="170.0" text-anchor="middle">B</text>
+  <text class="lbl" x="121.0" y="158.0" text-anchor="middle">A</text>
+  <text class="lbl" x="144.0" y="46.0" text-anchor="middle">M</text>
+  <text class="lbl" x="173.0" y="65.0" text-anchor="middle">N</text>
+  <text class="lbl-rm" x="120.0" y="262.0" text-anchor="middle">&#916;</text>
+</svg>

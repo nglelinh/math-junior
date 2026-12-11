@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 340" width="380" height="340" role="img" aria-label="Hình 3: Đa giác lồi C1C2...Cn và điểm A(z) nằm ngoài cùng các đường thẳng (l), (l'), (l'')">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.7; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.5; fill: rgba(190, 18, 60, 0.07); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue-fill { stroke: #1d4ed8; stroke-width: 1.5; fill: rgba(29, 78, 216, 0.06); stroke-linejoin: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .axis { stroke: #334155; stroke-width: 1.35; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-n { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; }
+  </style>
+  <rect class="bg" x="0" y="0" width="380" height="340"/>
+  <line class="axis" x1="35" y1="215.0" x2="345" y2="215.0" marker-end="url(#arr)"/>
+  <line class="axis" x1="165.0" y1="320" x2="165.0" y2="25" marker-end="url(#arr)"/>
+  <polygon class="main-fill" points="242.0,165.0 238.0,118.0 198.0,90.0 158.0,122.0 182.0,165.0"/>
+  <line class="accent" x1="255.5" y1="74.3" x2="318.0" y2="182.6"/>
+  <line class="blue" x1="112.5" y1="124.1" x2="222.5" y2="314.6"/>
+  <line class="aux" x1="112.5" y1="305.9" x2="207.5" y2="141.4"/>
+  <path class="aux" d="M 201.0 215.0 A 36.0 36.0 0 0 1 183.0 246.2"/>
+  <circle class="pt" cx="242.0" cy="165.0" r="2.5"/>
+  <circle class="pt" cx="238.0" cy="118.0" r="2.5"/>
+  <circle class="pt" cx="198.0" cy="90.0" r="2.5"/>
+  <circle class="pt" cx="158.0" cy="122.0" r="2.5"/>
+  <circle class="pt" cx="182.0" cy="165.0" r="2.5"/>
+  <circle class="pt" cx="268.0" cy="96.0" r="2.5"/>
+  <circle class="pt" cx="127.5" cy="280.0" r="2.5"/>
+  <circle class="pt" cx="165.0" cy="215.0" r="2.5"/>
+  <text class="lbl" x="342" y="233.0" text-anchor="end">x</text>
+  <text class="lbl" x="151.0" y="35" text-anchor="end">y</text>
+  <text class="lbl" x="153.0" y="231.0" text-anchor="end">O</text>
+  <text class="lbl-sm" x="246.0" y="179.0">C<tspan dy="3" font-size="9">1</tspan><tspan dy="-3">(c</tspan><tspan dy="3" font-size="9">1</tspan><tspan dy="-3">)</tspan></text>
+  <text class="lbl-sm" x="244.0" y="122.0">C<tspan dy="3" font-size="9">2</tspan><tspan dy="-3">(c</tspan><tspan dy="3" font-size="9">2</tspan><tspan dy="-3">)</tspan></text>
+  <text class="lbl-sm" x="194.0" y="82.0" text-anchor="middle">C<tspan dy="3" font-size="9">j</tspan><tspan dy="-3">(c</tspan><tspan dy="3" font-size="9">j</tspan><tspan dy="-3">)</tspan></text>
+  <text class="lbl-sm" x="150.0" y="126.0" text-anchor="end">C<tspan dy="3" font-size="9">4</tspan></text>
+  <text class="lbl-sm" x="186.0" y="181.0" text-anchor="middle">C<tspan dy="3" font-size="9">n</tspan><tspan dy="-3">(c</tspan><tspan dy="3" font-size="9">n</tspan><tspan dy="-3">)</tspan></text>
+  <text class="lbl-red" x="276.0" y="92.0">A(z)</text>
+  <text class="lbl-red" x="324.0" y="162.6">(l)</text>
+  <text class="lbl" x="228.5" y="306.6">(l&apos;)</text>
+  <text class="lbl" x="212.5" y="159.4">(l&quot;)</text>
+  <text class="lbl" x="209.0" y="239.0">&#952;<tspan dy="3" font-size="10">0</tspan></text>
+  <text class="lbl" x="137.5" y="288.0">z<tspan dy="3" font-size="10">0</tspan></text>
+</svg>
