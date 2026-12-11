@@ -75,8 +75,8 @@ Lập bảng khử dấu giá trị tuyệt đối:
 
 | $x$ | | $-2$ | | $0$ | |
 |---|---|---|---|---|---|
-| $|x + 2|$ | $-(x + 2)$ | $0$ | $x + 2$ | $2$ | $x + 2$ |
-| $|x| - 2$ | $-x - 2$ | $0$ | $-x - 2$ | $-2$ | $x - 2$ |
+| $\lvert x + 2 \rvert$ | $-(x + 2)$ | $0$ | $x + 2$ | $2$ | $x + 2$ |
+| $\lvert x \rvert - 2$ | $-x - 2$ | $0$ | $-x - 2$ | $-2$ | $x - 2$ |
 
 Từ đó tính được:
 $$C = \begin{cases} 1 & \text{nếu } x < -2 \\ -1 & \text{nếu } -2 < x < 0 \\ \dfrac{x + 2}{x - 2} & \text{nếu } x \ge 0 \text{ và } x \ne 2 \end{cases}$$

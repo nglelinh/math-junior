@@ -136,11 +136,13 @@ $$\sqrt{2(x^2 - x\sqrt{x^2 - a^2}) - a^2} + \sqrt{2(x^2 + x\sqrt{x^2 - a^2}) - a
 
 **Lời giải.** *(Sử dụng hai chiều tính chất 1-2)*
 
-$$(1) \Leftrightarrow \begin{cases} x^2 \ge a^2 \\ \sqrt{(x - \sqrt{x^2 - a^2})^2} + \sqrt{(x + \sqrt{x^2 - a^2})^2} = |x - b| + |x + b| \end{cases}$$
-$$\Leftrightarrow \begin{cases} x^2 \ge a^2 \\ |x - \sqrt{x^2 - a^2}| + |x + \sqrt{x^2 - a^2}| = |x - b| + |x + b|. \end{cases}$$
+$$(1) \Leftrightarrow \begin{cases} x^2 \ge a^2 \\ \sqrt{(x - \sqrt{x^2 - a^2})^2} + \sqrt{(x + \sqrt{x^2 - a^2})^2} = \lvert x - b \rvert + \lvert x + b \rvert \end{cases}$$
+
+$$\Leftrightarrow \begin{cases} x^2 \ge a^2 \\ \lvert x - \sqrt{x^2 - a^2} \rvert + \lvert x + \sqrt{x^2 - a^2} \rvert = \lvert x - b \rvert + \lvert x + b \rvert. \end{cases}$$
 
 Vì $(x - \sqrt{x^2 - a^2})(x + \sqrt{x^2 - a^2}) = a^2 \ge 0$ với mọi $x^2 \ge a^2$, hệ tương đương với:
-$$\begin{cases} x^2 \ge a^2 \\ |2x| = |x - b| + |x + b| \end{cases} \Leftrightarrow \begin{cases} x^2 \ge a^2 \\ |(x - b) + (x + b)| = |x - b| + |x + b| \end{cases}$$
+$$\begin{cases} x^2 \ge a^2 \\ \lvert 2x \rvert = \lvert x - b \rvert + \lvert x + b \rvert \end{cases} \Leftrightarrow \begin{cases} x^2 \ge a^2 \\ \lvert (x - b) + (x + b) \rvert = \lvert x - b \rvert + \lvert x + b \rvert \end{cases}$$
+
 $$\Leftrightarrow \begin{cases} x^2 \ge a^2 \\ (x - b)(x + b) \ge 0 \end{cases} \Leftrightarrow \begin{cases} x^2 \ge a^2 \\ x^2 \ge b^2. \end{cases}$$
 
 *Kết luận:*

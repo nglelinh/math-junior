@@ -23,7 +23,7 @@ summary: "Số đặc biệt kỉ niệm 35 năm ngày ra số báo đầu tiên
 - **Bìa 2** — [Những gương mặt, những tấm lòng dành cho Toán học và Tuổi trẻ]({{ '/thtt/269/01-nhung-guong-mat-nhung-tam-long-danh-cho-toan-hoc-va-tuoi-tre/' | relative_url }}) *(Bìa 2)*
 - **Kỉ niệm 35 năm** — [Thư chúc mừng của Phó Thủ tướng Phạm Gia Khiêm và Lời cảm ơn]({{ '/thtt/269/02-thu-chuc-mung-cua-pho-thu-tuong-pham-gia-khiem/' | relative_url }}) *(Phạm Gia Khiêm – Tạp chí Toán học và Tuổi trẻ, tr. 2)*
 - **Kỉ niệm 35 năm** — [35 năm trong lòng bạn trẻ yêu toán]({{ '/thtt/269/03-35-nam-trong-long-ban-tre-yeu-toan/' | relative_url }}) *(THVTT, tr. 3)*
-- **Dành cho Trung học cơ sở** — [Vận dụng hằng đẳng thức √(A²) = |A| vào giải toán]({{ '/thtt/269/04-van-dung-hang-dang-thuc-can-a-binh-bang-tri-tuyet-doi-a/' | relative_url }}) *(Tôn Nữ Bích Vân, tr. 4–5)*
+- **Dành cho Trung học cơ sở** — [Vận dụng hằng đẳng thức √(A²) = &#124;A&#124; vào giải toán]({{ '/thtt/269/04-van-dung-hang-dang-thuc-can-a-binh-bang-tri-tuyet-doi-a/' | relative_url }}) *(Tôn Nữ Bích Vân, tr. 4–5)*
 - **Các cuộc thi tuyển sinh vào Đại học** — [Đề thi tuyển sinh môn Toán – ĐHQG TP Hồ Chí Minh năm 1998 (Khối A – Đợt 1)]({{ '/thtt/269/05-de-thi-tuyen-sinh-dhqg-tp-ho-chi-minh-1998/' | relative_url }}) *(Trần Nam Dũng, tr. 6–7)*
 - **Lịch sử toán học** — [Câu chuyện hấp dẫn về bài toán Phécma]({{ '/thtt/269/06-cau-chuyen-hap-dan-ve-bai-toan-phecma/' | relative_url }}) *(Trần Văn Nhung, tr. 8)*
 - **Lịch sử toán học** — [Từ Số học đến... Số học]({{ '/thtt/269/07-tu-so-hoc-den-so-hoc/' | relative_url }}) *(Vũ Kim Thủy, tr. 9)*
