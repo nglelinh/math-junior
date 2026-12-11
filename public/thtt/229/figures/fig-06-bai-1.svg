@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265" width="100%">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #eff6ff; fill-opacity: 0.45; }
+    .fill-sec { fill: #fee2e2; fill-opacity: 0.45; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .sub { font-size: 11px; baseline-shift: sub; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Vertices: A=(150,25), B=(60,155), C=(155,240), D=(270,130), E on CD=(218,180) -->
+  <polygon points="150,25 60,155 218,180" class="fill-sec"/>
+  <line x1="150" y1="25" x2="60" y2="155" class="line"/>
+  <line x1="60" y1="155" x2="155" y2="240" class="line"/>
+  <line x1="155" y1="240" x2="270" y2="130" class="line"/>
+  <line x1="150" y1="25" x2="270" y2="130" class="line"/>
+  <line x1="150" y1="25" x2="155" y2="240" class="line"/>
+  <line x1="60" y1="155" x2="270" y2="130" class="dash"/>
+  <!-- Cross section ABE -->
+  <line x1="150" y1="25" x2="218" y2="180" class="accent"/>
+  <line x1="60" y1="155" x2="218" y2="180" class="accent"/>
+
+  <!-- Center O -->
+  <circle cx="152" cy="145" r="3" fill="#b91c1c"/>
+  <circle cx="150" cy="25" r="2.8" class="pt"/>
+  <circle cx="60" cy="155" r="2.8" class="pt"/>
+  <circle cx="155" cy="240" r="2.8" class="pt"/>
+  <circle cx="270" cy="130" r="2.8" class="pt"/>
+
+  <text x="145" y="18" class="lbl">A</text>
+  <text x="42" y="162" class="lbl">B</text>
+  <text x="150" y="258" class="lbl">C</text>
+  <text x="278" y="135" class="lbl">D</text>
+  <text x="122" y="140" class="lbl">S</text>
+  <text x="160" y="150" class="lbl">O</text>
+
+</svg>

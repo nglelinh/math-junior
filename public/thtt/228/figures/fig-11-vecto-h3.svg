@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 240" width="290" height="240" font-family="serif" font-size="14">
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <rect width="290" height="240" fill="#fffdf8" rx="6"/>
+  <circle cx="145.0" cy="125.0" r="82.0" fill="none" stroke="#1d4ed8" stroke-width="1.4"/>
+  <polygon points="119.7,47.0 75.5,168.5 221.0,155.7" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="119.7" y1="47.0" x2="129.9" y2="163.7" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="75.5" y1="168.5" x2="159.7" y2="89.9" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="145.0" y1="125.0" x2="148.2" y2="162.1" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <polyline points="129.2,155.7 137.1,155.0 137.8,163.0" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+  <polyline points="153.8,95.4 159.3,101.2 165.1,95.8" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+  <polyline points="147.5,154.1 155.5,153.4 156.2,161.4" fill="none" stroke="#0f766e" stroke-width="1.2"/>
+  <circle cx="119.7" cy="47.0" r="2.5" fill="#1f2937"/>
+  <circle cx="75.5" cy="168.5" r="2.5" fill="#1f2937"/>
+  <circle cx="221.0" cy="155.7" r="2.5" fill="#1f2937"/>
+  <circle cx="145.0" cy="125.0" r="2.5" fill="#1d4ed8"/>
+  <circle cx="126.1" cy="121.2" r="2.5" fill="#b91c1c"/>
+  <text x="111.7" y="39.0" fill="#1f2937" font-size="14" font-style="italic" font-weight="bold">A</text>
+  <text x="59.5" y="178.5" fill="#1f2937" font-size="14" font-style="italic" font-weight="bold">B</text>
+  <text x="228.0" y="165.7" fill="#1f2937" font-size="14" font-style="italic" font-weight="bold">C</text>
+  <text x="151.0" y="129.0" fill="#1d4ed8" font-size="14" font-style="italic" font-weight="bold">O</text>
+  <text x="132.1" y="117.2" fill="#b91c1c" font-size="14" font-style="italic" font-weight="bold">H</text>
+  <text x="143.2" y="178.1" fill="#0f766e" font-size="12" font-style="italic">M</text>
+</svg>

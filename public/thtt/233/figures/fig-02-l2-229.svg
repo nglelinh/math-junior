@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 265" width="330" height="265">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+  <rect width="330" height="265" fill="#ffffff"/>
+  <!-- Top branch: x and source (E, r) -->
+  <line x1="50" y1="50" x2="100" y2="50" class="line"/>
+  <rect x="100" y="40" width="44" height="20" class="line"/>
+  <text x="122" y="34" class="lbl" text-anchor="middle">x</text>
+  <line x1="144" y1="50" x2="195" y2="50" class="line"/>
+  <!-- Battery -->
+  <line x1="195" y1="34" x2="195" y2="66" class="line"/>
+  <line x1="205" y1="42" x2="205" y2="58" class="line" stroke-width="3"/>
+  <text x="200" y="80" class="lbl" text-anchor="middle">r</text>
+  <text x="235" y="36" class="lbl-rm" text-anchor="middle">E = 80 V</text>
+  <line x1="205" y1="50" x2="290" y2="50" class="line"/>
+
+  <!-- Left and right vertical rails -->
+  <line x1="50" y1="50" x2="50" y2="170" class="line"/>
+  <line x1="290" y1="50" x2="290" y2="230" class="line"/>
+
+  <!-- Upper parallel branch: R1 and Galvanometer G -->
+  <line x1="50" y1="110" x2="90" y2="110" class="line"/>
+  <rect x="90" y="100" width="54" height="20" class="line"/>
+  <text x="117" y="94" class="lbl-rm" text-anchor="middle">R₁ = 30 Ω</text>
+  <line x1="144" y1="110" x2="205" y2="110" class="line"/>
+  <circle cx="220" cy="110" r="15" class="line"/>
+  <text x="220" y="115" class="lbl-rm" text-anchor="middle">G</text>
+  <text x="242" y="96" class="lbl" text-anchor="middle">g</text>
+  <line x1="235" y1="110" x2="290" y2="110" class="line"/>
+
+  <!-- Lower parallel branch: R2, node C, Voltmeter V and R3 -->
+  <line x1="50" y1="170" x2="80" y2="170" class="line"/>
+  <rect x="80" y="160" width="54" height="20" class="line"/>
+  <text x="107" y="154" class="lbl-rm" text-anchor="middle">R₂ = 40 Ω</text>
+  <line x1="134" y1="170" x2="205" y2="170" class="line"/>
+  <circle cx="220" cy="170" r="15" class="line"/>
+  <text x="220" y="175" class="lbl-rm" text-anchor="middle">V</text>
+  <text x="245" y="155" class="lbl-sm" text-anchor="middle">Rᵥ</text>
+  <line x1="235" y1="170" x2="290" y2="170" class="line"/>
+
+  <!-- R3 parallel to V from node C (165, 170) to B (290, 230) -->
+  <line x1="165" y1="170" x2="165" y2="230" class="line"/>
+  <line x1="165" y1="230" x2="195" y2="230" class="line"/>
+  <rect x="195" y="220" width="54" height="20" class="line"/>
+  <text x="222" y="214" class="lbl-rm" text-anchor="middle">R₃ = 150 Ω</text>
+  <line x1="249" y1="230" x2="290" y2="230" class="line"/>
+
+  <!-- Nodes A, B, C -->
+  <circle cx="50" cy="110" r="3" class="pt"/>
+  <text x="36" y="116" class="lbl" text-anchor="middle">A</text>
+  <circle cx="290" cy="110" r="3" class="pt"/>
+  <text x="304" y="116" class="lbl" text-anchor="middle">B</text>
+  <circle cx="165" cy="170" r="3" class="pt"/>
+  <text x="155" y="162" class="lbl" text-anchor="middle">C</text>
+</svg>

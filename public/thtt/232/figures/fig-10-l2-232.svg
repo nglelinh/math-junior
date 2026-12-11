@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" width="380" height="300" font-family="serif" font-size="13">
+  <rect width="380" height="300" fill="#fffdf8" rx="6"/>
+  <!-- Coordinates of nodes:
+       D=(110, 42), C=(310, 42)
+       A=(50, 122), B=(250, 122)
+       H=(110, 196), G=(310, 196)
+       E=(50, 266), F=(250, 266) -->
+  <!-- Helper macro concept: draw wires & resistors cleanly -->
+  <!-- Top edge D-C: R5 -->
+  <line x1="110" y1="42" x2="180" y2="42" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="180" y="34" width="46" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="226" y1="42" x2="310" y2="42" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="195" y="28" fill="#1f2937" font-style="italic">R₅</text>
+
+  <!-- Left slanted edge D-A: R4 -->
+  <line x1="110" y1="42" x2="50" y2="122" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="90,62 98,68 72,102 64,96" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="58" y="75" fill="#1f2937" font-style="italic">R₄</text>
+
+  <!-- Right slanted edge C-B: R6 -->
+  <line x1="310" y1="42" x2="250" y2="122" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="290,62 298,68 272,102 264,96" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="255" y="74" fill="#1f2937" font-style="italic">R₆</text>
+
+  <!-- Middle horizontal edge A-B: R7 -->
+  <line x1="50" y1="122" x2="128" y2="122" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="128" y="114" width="46" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="174" y1="122" x2="250" y2="122" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="145" y="109" fill="#1f2937" font-style="italic">R₇</text>
+
+  <!-- Vertical edge D-H: Capacitor C1 -->
+  <line x1="110" y1="42" x2="110" y2="80" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="98" y1="80" x2="122" y2="80" stroke="#0f766e" stroke-width="2.2"/>
+  <line x1="98" y1="88" x2="122" y2="88" stroke="#0f766e" stroke-width="2.2"/>
+  <line x1="110" y1="88" x2="110" y2="196" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="124" y="88" fill="#0f766e" font-style="italic">C₁</text>
+
+  <!-- Vertical edge C-G: R8 -->
+  <line x1="310" y1="42" x2="310" y2="98" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="302" y="98" width="16" height="44" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="310" y1="142" x2="310" y2="196" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="323" y="125" fill="#1f2937" font-style="italic">R₈</text>
+
+  <!-- Vertical edge A-E: Ammeter A1 and R1 -->
+  <line x1="50" y1="122" x2="50" y2="266" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="50" cy="162" r="12" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="43" y="167" fill="#1d4ed8" font-size="11" font-weight="bold">A₁</text>
+  <rect x="42" y="198" width="16" height="42" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="22" y="224" fill="#1f2937" font-style="italic">R₁</text>
+
+  <!-- Vertical edge B-F: R3 -->
+  <line x1="250" y1="122" x2="250" y2="196" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="242" y="196" width="16" height="42" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="250" y1="238" x2="250" y2="266" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="224" y="222" fill="#1f2937" font-style="italic">R₃</text>
+
+  <!-- Back horizontal edge H-G: R9 -->
+  <line x1="110" y1="196" x2="180" y2="196" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="180" y="188" width="46" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="226" y1="196" x2="310" y2="196" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="196" y="183" fill="#1f2937" font-style="italic">R₉</text>
+
+  <!-- Bottom horizontal edge E-F: Ammeter A2 and R2 -->
+  <line x1="50" y1="266" x2="250" y2="266" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="105" cy="266" r="12" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="98" y="271" fill="#1d4ed8" font-size="11" font-weight="bold">A₂</text>
+  <rect x="155" y="258" width="46" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="172" y="289" fill="#1f2937" font-style="italic">R₂</text>
+
+  <!-- Left bottom slanted edge H-E: R10 and source ε -->
+  <line x1="110" y1="196" x2="50" y2="266" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="94,208 102,214 82,238 74,232" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="100" y="225" fill="#1f2937" font-style="italic">R₁₀</text>
+  <!-- Source ε near E -->
+  <line x1="64" y1="240" x2="76" y2="250" stroke="#b91c1c" stroke-width="2.0"/>
+  <line x1="60" y1="247" x2="68" y2="254" stroke="#b91c1c" stroke-width="3.2"/>
+  <text x="74" y="254" fill="#b91c1c" font-style="italic">ε</text>
+
+  <!-- Right bottom slanted edge G-F: Capacitor C2 -->
+  <line x1="310" y1="196" x2="283" y2="228" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="274" y1="221" x2="292" y2="235" stroke="#0f766e" stroke-width="2.2"/>
+  <line x1="269" y1="227" x2="287" y2="241" stroke="#0f766e" stroke-width="2.2"/>
+  <line x1="278" y1="234" x2="250" y2="266" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="292" y="242" fill="#0f766e" font-style="italic">C₂</text>
+
+  <!-- Node dots & labels -->
+  <circle cx="110" cy="42" r="2.6" fill="#1f2937"/>
+  <circle cx="310" cy="42" r="2.6" fill="#1f2937"/>
+  <circle cx="50" cy="122" r="2.6" fill="#1f2937"/>
+  <circle cx="250" cy="122" r="2.6" fill="#1f2937"/>
+  <circle cx="110" cy="196" r="2.6" fill="#1f2937"/>
+  <circle cx="310" cy="196" r="2.6" fill="#1f2937"/>
+  <circle cx="50" cy="266" r="2.6" fill="#1f2937"/>
+  <circle cx="250" cy="266" r="2.6" fill="#1f2937"/>
+  <text x="102" y="32" fill="#1f2937" font-style="italic" font-weight="bold">D</text>
+  <text x="316" y="38" fill="#1f2937" font-style="italic" font-weight="bold">C</text>
+  <text x="33" y="125" fill="#1f2937" font-style="italic" font-weight="bold">A</text>
+  <text x="256" y="135" fill="#1f2937" font-style="italic" font-weight="bold">B</text>
+  <text x="116" y="191" fill="#1f2937" font-style="italic" font-weight="bold">H</text>
+  <text x="318" y="201" fill="#1f2937" font-style="italic" font-weight="bold">G</text>
+  <text x="35" y="276" fill="#1f2937" font-style="italic" font-weight="bold">E</text>
+  <text x="254" y="278" fill="#1f2937" font-style="italic" font-weight="bold">F</text>
+</svg>

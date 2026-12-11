@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 255" width="320" height="255" font-family="serif" font-size="14">
+  <rect width="320" height="255" fill="#fffdf8" rx="6"/>
+  <line x1="160.0" y1="33.0" x2="225.1" y2="59.9" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="160.0" y1="33.0" x2="252.0" y2="125.0" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="160.0" y1="33.0" x2="225.1" y2="190.1" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="160.0" y1="33.0" x2="160.0" y2="217.0" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="160.0" y1="33.0" x2="94.9" y2="190.1" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="160.0" y1="33.0" x2="68.0" y2="125.0" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="160.0" y1="33.0" x2="94.9" y2="59.9" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="225.1" y1="59.9" x2="252.0" y2="125.0" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="225.1" y1="59.9" x2="225.1" y2="190.1" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="225.1" y1="59.9" x2="160.0" y2="217.0" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="225.1" y1="59.9" x2="94.9" y2="190.1" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="225.1" y1="59.9" x2="68.0" y2="125.0" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="225.1" y1="59.9" x2="94.9" y2="59.9" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="252.0" y1="125.0" x2="225.1" y2="190.1" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="252.0" y1="125.0" x2="160.0" y2="217.0" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="252.0" y1="125.0" x2="94.9" y2="190.1" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="252.0" y1="125.0" x2="68.0" y2="125.0" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="252.0" y1="125.0" x2="94.9" y2="59.9" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="225.1" y1="190.1" x2="160.0" y2="217.0" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="225.1" y1="190.1" x2="94.9" y2="190.1" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="225.1" y1="190.1" x2="68.0" y2="125.0" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="225.1" y1="190.1" x2="94.9" y2="59.9" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="160.0" y1="217.0" x2="94.9" y2="190.1" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="160.0" y1="217.0" x2="68.0" y2="125.0" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="160.0" y1="217.0" x2="94.9" y2="59.9" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="94.9" y1="190.1" x2="68.0" y2="125.0" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="94.9" y1="190.1" x2="94.9" y2="59.9" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="68.0" y1="125.0" x2="94.9" y2="59.9" stroke="#b91c1c" stroke-width="1.8"/>
+  <circle cx="160.0" cy="33.0" r="3.2" fill="#1f2937"/>
+  <circle cx="225.1" cy="59.9" r="3.2" fill="#1f2937"/>
+  <circle cx="252.0" cy="125.0" r="3.2" fill="#1f2937"/>
+  <circle cx="225.1" cy="190.1" r="3.2" fill="#1f2937"/>
+  <circle cx="160.0" cy="217.0" r="3.2" fill="#1f2937"/>
+  <circle cx="94.9" cy="190.1" r="3.2" fill="#1f2937"/>
+  <circle cx="68.0" cy="125.0" r="3.2" fill="#1f2937"/>
+  <circle cx="94.9" cy="59.9" r="3.2" fill="#1f2937"/>
+  <text x="160.0" y="242.0" fill="#374151" font-size="12" text-anchor="middle">Hình 4 (8 đỉnh: không có K₃ liền và không có K₄ đứt)</text>
+</svg>

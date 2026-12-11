@@ -3916,6 +3916,126 @@ issues:
     title: 'Giải trí toán học: Giải đáp bài «Ai bắn trúng vòng 10?» — Có những đa giác nào?'
     pages: Bìa 4
     url: /thtt/222/10-giai-tri-toan-hoc/
+- issue: 223
+  volume: 32
+  month: '01'
+  year: 1996
+  pages: 20
+  title: Toán học và Tuổi trẻ — Số 223 (01/1996)
+  url: /thtt/223/
+  cover: /public/thtt/223/photos/cover.webp
+  articles:
+  - slug: 01-le-don-nhan-huan-chuong-lao-dong-hang-nhi
+    section: Sự kiện
+    title: Chúc mừng năm mới — Toán học và Tuổi trẻ nhận Huân chương Lao động hạng Nhì & Trích báo cáo của Tổng biên tập
+    pages: Bìa 2, 1–2, Bìa 3
+    url: /thtt/223/01-le-don-nhan-huan-chuong-lao-dong-hang-nhi/
+    author: VKT, GS Nguyễn Cảnh Toàn
+  - slug: 02-mot-dau-hieu-ve-tu-giac-ngoai-tiep
+    section: Dành cho các bạn Trung học cơ sở
+    title: Một dấu hiệu về tứ giác ngoại tiếp
+    pages: 3, Bìa 4
+    url: /thtt/223/02-mot-dau-hieu-ve-tu-giac-ngoai-tiep/
+    author: Nguyễn Khánh Nguyên (Hải Phòng)
+  - slug: 03-giai-bai-ky-truoc-219
+    section: Giải bài kì trước
+    title: Giải bài kì trước (Bài T1/219 – Bài T10/219 và L1/219 – L2/219)
+    pages: 4–9
+    url: /thtt/223/03-giai-bai-ky-truoc-219/
+    author: Đặng Hùng Thắng, Vũ Kim Thủy, Tố Nguyên, Đặng Viễn, Nguyễn Khắc Minh, Nguyễn Văn Mậu, Nguyễn Đăng Phát, M.A.
+  - slug: 04-de-ra-ky-nay-223
+    section: Đề ra kì này
+    title: Đề ra kì này (Bài T1/223 – Bài T10/223 và L1/223 – L2/223)
+    pages: 10–11
+    url: /thtt/223/04-de-ra-ky-nay-223/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 05-mot-bai-toan-to-mau-graph
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Một bài toán tô màu graph
+    pages: 11–12
+    url: /thtt/223/05-mot-bai-toan-to-mau-graph/
+    author: Nguyễn Văn Ngọc (Hà Nội)
+  - slug: 06-cac-bai-toan-thi-hsg-thpt-toan-quoc-1995-bang-a
+    section: Đề thi và lời giải
+    title: Các bài toán thi học sinh giỏi THPT toàn quốc năm 1995 (Bảng A)
+    pages: 13–15
+    url: /thtt/223/06-cac-bai-toan-thi-hsg-thpt-toan-quoc-1995-bang-a/
+    author: Nguyễn Khắc Minh
+  - slug: 07-trung-binh-cesaro-va-vai-ap-dung
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Trung bình Césaro và vài áp dụng trong việc tìm giới hạn của dãy số
+    pages: '16'
+    url: /thtt/223/07-trung-binh-cesaro-va-vai-ap-dung/
+    author: Lê Quang Ánh (TP Hồ Chí Minh)
+  - slug: 08-giai-tri-toan-hoc
+    section: Giải trí toán học
+    title: 'Giải trí toán học: Giải đáp bài «Cô giáo phạt ai?» — Vui năm mới'
+    pages: Bìa 4
+    url: /thtt/223/08-giai-tri-toan-hoc/
+    author: Bình Phương, Ngô Hân
+- issue: 224
+  volume: 33
+  month: '02'
+  year: 1996
+  pages: 20
+  title: Toán học và Tuổi trẻ — Số 224 (02/1996)
+  url: /thtt/224/
+  cover: /public/thtt/224/photos/cover.webp
+  articles:
+  - slug: 01-dinh-li-rolle-va-nhung-ap-dung
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Định lí Rolle và những áp dụng
+    pages: 1–2
+    url: /thtt/224/01-dinh-li-rolle-va-nhung-ap-dung/
+    author: Đàm Văn Nhỉ (Thái Bình)
+  - slug: 02-giai-bai-ky-truoc-220
+    section: Giải bài kì trước
+    title: Giải bài kì trước (Bài T1/220 – Bài T10/220 và L1/220 – L2/220)
+    pages: 3–9
+    url: /thtt/224/02-giai-bai-ky-truoc-220/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 03-de-thi-hoc-sinh-gioi-toan-9-hai-phong
+    section: Đề thi học sinh giỏi
+    title: Đề thi chọn đội tuyển học sinh giỏi môn Toán lớp 9 Hải Phòng (1995–1996)
+    pages: '9'
+    url: /thtt/224/03-de-thi-hoc-sinh-gioi-toan-9-hai-phong/
+    author: Nguyễn Đế (Hải Phòng)
+  - slug: 04-de-ra-ky-nay-224
+    section: Đề ra kì này
+    title: Đề ra kì này (Bài T1/224 – Bài T10/224 và L1/224 – L2/224)
+    pages: 10–11
+    url: /thtt/224/04-de-ra-ky-nay-224/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 05-nguyen-li-cai-am-dun-nuoc
+    section: Giai thoại toán học
+    title: Nguyên lí cái ấm đun nước
+    pages: '11'
+    url: /thtt/224/05-nguyen-li-cai-am-dun-nuoc/
+    author: N.K.M. (sưu tầm)
+  - slug: 06-loi-giai-olympic-toan-quoc-te-lan-thu-36
+    section: Các kì thi toán
+    title: Lời giải các bài toán thi Olympic Toán Quốc tế lần thứ 36 tại Toronto (Canada)
+    pages: 12–14
+    url: /thtt/224/06-loi-giai-olympic-toan-quoc-te-lan-thu-36/
+    author: Nguyễn Văn Mậu
+  - slug: 07-mo-rong-cac-bat-dang-thuc
+    section: Dành cho các bạn chuẩn bị thi vào Đại học
+    title: Mở rộng các bất đẳng thức
+    pages: 15–16
+    url: /thtt/224/07-mo-rong-cac-bat-dang-thuc/
+    author: Phạm Tấn Phước (Phú Khánh)
+  - slug: 08-tiep-tuc-khai-thac-nhung-tinh-chat-dep-cua-da-giac-deu
+    section: Học sinh tìm tòi
+    title: Tiếp tục khai thác những tính chất đẹp của đa giác đều
+    pages: Bìa 3
+    url: /thtt/224/08-tiep-tuc-khai-thac-nhung-tinh-chat-dep-cua-da-giac-deu/
+    author: Nguyễn Tiến Thắng (Lớp 11A1, trường PTTH Chu Văn An, Hà Nội)
+  - slug: 09-giai-tri-toan-hoc
+    section: Giải trí toán học
+    title: 'Giải trí toán học: Giải đáp bài «Có những đa giác nào» — Cắt hình chữ nhật'
+    pages: Bìa 4
+    url: /thtt/224/09-giai-tri-toan-hoc/
+    author: Vũ Hoàng Thái · Phạm Hùng
 - issue: 225
   volume: 33
   month: 3
@@ -3970,6 +4090,510 @@ issues:
     title: Giải đáp «Vui năm mới», Trò chơi đoán cầu & Trillion là gì
     pages: Bìa 4
     url: /thtt/225/09-giai-tri-toan-hoc-va-ban-co-biet/
+- issue: 226
+  volume: 33
+  month: '04'
+  year: 1996
+  pages: 20
+  title: Toán học và Tuổi trẻ — Số 226 (04/1996)
+  url: /thtt/226/
+  cover: /public/thtt/226/photos/cover.webp
+  articles:
+  - slug: 01-suy-nghi-ve-hai-hang-dang-thuc
+    section: Dành cho các bạn Trung học cơ sở
+    title: Suy nghĩ về hai hằng đẳng thức
+    pages: 1, 9
+    url: /thtt/226/01-suy-nghi-ve-hai-hang-dang-thuc/
+    author: Hoàng Ngọc Cảnh (Hà Tĩnh)
+  - slug: 02-de-thi-chon-hsg-thua-thien-hue-1995-1996
+    section: Đề thi học sinh giỏi
+    title: Đề thi chọn học sinh giỏi tỉnh Thừa Thiên – Huế năm học 1995 – 1996
+    pages: '2'
+    url: /thtt/226/02-de-thi-chon-hsg-thua-thien-hue-1995-1996/
+    author: Nguyễn Dư Ba
+  - slug: 03-giai-bai-ky-truoc-222
+    section: Giải bài kì trước
+    title: Giải bài kì trước (Bài T1/222 – Bài T10/222 và L1/222 – L2/222)
+    pages: 3–9
+    url: /thtt/226/03-giai-bai-ky-truoc-222/
+    author: Đặng Hùng Thắng, Tổ Nguyên, Đặng Viễn, Vũ Kim Thủy, Nguyễn Văn Mậu, Nguyễn Khắc Minh, Nguyễn Đăng Phát, Mai Anh
+  - slug: 04-de-ra-ky-nay-226
+    section: Đề ra kì này
+    title: Đề ra kì này (Bài T1/226 – Bài T10/226 và L1/226 – L2/226)
+    pages: 10–11
+    url: /thtt/226/04-de-ra-ky-nay-226/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 05-ong-kinh-cai-cach-day-va-hoc-toan
+    section: Ống kính cải cách dạy và học toán
+    title: √x − 3 = 1/5 ?
+    pages: '11'
+    url: /thtt/226/05-ong-kinh-cai-cach-day-va-hoc-toan/
+    author: Phan Thanh Quang – Nguyễn Đức Tấn
+  - slug: 06-de-thi-tuyen-sinh-dh-xay-dung-1995-1996
+    section: Đề thi tuyển sinh đại học
+    title: Đề thi tuyển sinh đại học năm học 1995 – 1996 trường Đại học Xây dựng Hà Nội
+    pages: 12–13, Bìa 3
+    url: /thtt/226/06-de-thi-tuyen-sinh-dh-xay-dung-1995-1996/
+    author: Đặng Đình Bích
+  - slug: 07-ve-mot-bai-toan-nho
+    section: Dành cho các bạn chuẩn bị thi vào Đại học
+    title: Về một bài toán nhỏ
+    pages: 14–15
+    url: /thtt/226/07-ve-mot-bai-toan-nho/
+    author: Đoàn Quang Mạnh (Hải Phòng)
+  - slug: 08-suy-nghi-ve-mo-rong-mot-bai-toan
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Suy nghĩ về mở rộng một bài toán
+    pages: 16, Bìa 3
+    url: /thtt/226/08-suy-nghi-ve-mo-rong-mot-bai-toan/
+    author: Lê Quốc Hán (Nghệ An)
+  - slug: 09-giai-tri-toan-hoc
+    section: Giải trí toán học
+    title: 'Giải trí toán học: Giải đáp bài «Cắt hình chữ nhật» — Điểm của mỗi người'
+    pages: Bìa 4
+    url: /thtt/226/09-giai-tri-toan-hoc/
+    author: Bình Phương, Ngân Hồ
+- issue: 227
+  volume: 33
+  month: '05'
+  year: 1996
+  pages: 20
+  title: Toán học và Tuổi trẻ — Số 227 (05/1996)
+  url: /thtt/227/
+  cover: /public/thtt/227/photos/cover.webp
+  articles:
+  - slug: 01-tim-them-nhung-he-thuc-vecto-trong-tam-giac
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Tìm thêm những hệ thức véctơ trong tam giác
+    pages: 1, 11
+    url: /thtt/227/01-tim-them-nhung-he-thuc-vecto-trong-tam-giac/
+    author: Mỵ Duy Thọ (Thanh Hóa)
+  - slug: 02-giai-bai-ky-truoc-223
+    section: Giải bài kì trước
+    title: Giải bài kì trước (Bài T1/223 – Bài T10/223 và L1/223 – L2/223)
+    pages: 2–7
+    url: /thtt/227/02-giai-bai-ky-truoc-223/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 03-ket-qua-thi-hsg-quoc-gia-lop-9-1995-1996
+    section: Kì thi học sinh giỏi
+    title: Kết quả kì thi chọn học sinh giỏi quốc gia môn Toán lớp 9 — Năm học 1995 – 1996
+    pages: 8–9
+    url: /thtt/227/03-ket-qua-thi-hsg-quoc-gia-lop-9-1995-1996/
+    author: Nguyễn Hữu Thảo
+  - slug: 04-de-ra-ky-nay-227
+    section: Đề ra kì này
+    title: Đề ra kì này (Bài T1/227 – Bài T10/227 và L1/227 – L2/227)
+    pages: 10–11
+    url: /thtt/227/04-de-ra-ky-nay-227/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 05-de-thi-tuyen-sinh-1995-dhqg-ha-noi
+    section: Đề thi tuyển sinh đại học
+    title: Đề thi tuyển sinh 1995 môn Toán — Đại học Quốc gia Hà Nội
+    pages: 12–14, Bìa 3
+    url: /thtt/227/05-de-thi-tuyen-sinh-1995-dhqg-ha-noi/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 06-de-thi-tuyen-sinh-lop-10-dhsp-ha-noi-1995-1996
+    section: Đề thi tuyển sinh lớp 10
+    title: Đề thi tuyển sinh lớp 10 chuyên Toán - Tin — Đại học Sư phạm (ĐHQG Hà Nội) năm học 1995 – 1996
+    pages: 15–16, 7
+    url: /thtt/227/06-de-thi-tuyen-sinh-lop-10-dhsp-ha-noi-1995-1996/
+    author: Nguyễn Huy Đoan
+  - slug: 07-so-a-rap
+    section: Bạn có biết
+    title: Số Ả Rập
+    pages: Bìa 3
+    url: /thtt/227/07-so-a-rap/
+    author: Nguyễn Cao Thắng (sưu tầm)
+  - slug: 08-giai-tri-toan-hoc
+    section: Giải trí toán học
+    title: 'Giải trí toán học: Giải đáp bài «Trò chơi đoán cầu» — Điền số vào hình vuông'
+    pages: Bìa 4
+    url: /thtt/227/08-giai-tri-toan-hoc/
+    author: Bình Phương, Ngô Hân
+  - slug: 09-mot-de-toan-sai
+    section: Ống kính cải cách dạy và học toán
+    title: Một đề toán sai
+    pages: Bìa 4
+    url: /thtt/227/09-mot-de-toan-sai/
+    author: Đặng Kỳ Phong
+- issue: 228
+  volume: 33
+  month: '06'
+  year: 1996
+  pages: 20
+  title: Toán học và Tuổi trẻ — Số 228 (06/1996)
+  url: /thtt/228/
+  cover: /public/thtt/228/photos/cover.webp
+  articles:
+  - slug: 01-mot-chut-sang-tao-tu-mot-bai-toan
+    section: Dành cho các bạn Trung học cơ sở
+    title: Một chút sáng tạo từ một bài toán
+    pages: '1'
+    url: /thtt/228/01-mot-chut-sang-tao-tu-mot-bai-toan/
+    author: Nguyễn Đức Tấn (TP Hồ Chí Minh)
+  - slug: 02-giai-bai-ky-truoc-224
+    section: Giải bài kì trước
+    title: 'Giải bài kì trước (Các bài của số 224: T1/224 – T10/224 và L1/224 – L2/224)'
+    pages: 2–7
+    url: /thtt/228/02-giai-bai-ky-truoc-224/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 03-de-ra-ky-nay-228
+    section: Đề ra kì này
+    title: Đề ra kì này (Bài T1/228 – Bài T10/228 và L1/228 – L2/228)
+    pages: 8–9
+    url: /thtt/228/03-de-ra-ky-nay-228/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 04-ket-qua-ki-thi-hoc-sinh-gioi-thpt-1995-1996
+    section: Kì thi học sinh giỏi
+    title: Kết quả kì thi học sinh giỏi THPT môn Toán năm học 1995 – 1996
+    pages: 10–11
+    url: /thtt/228/04-ket-qua-ki-thi-hoc-sinh-gioi-thpt-1995-1996/
+    author: Nguyễn Việt Hải
+  - slug: 05-ho-duong-cong-tiep-xuc-voi-mot-duong-co-dinh
+    section: Dành cho các bạn chuẩn bị thi vào Đại học
+    title: Họ đường cong tiếp xúc với một đường cố định
+    pages: 12–14, 9
+    url: /thtt/228/05-ho-duong-cong-tiep-xuc-voi-mot-duong-co-dinh/
+    author: Trần Phương
+  - slug: 06-ve-mot-phuong-phap-chung-minh-dang-thuc-vecto
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Về một phương pháp chứng minh đẳng thức véctơ
+    pages: 15–16
+    url: /thtt/228/06-ve-mot-phuong-phap-chung-minh-dang-thuc-vecto/
+    author: Nguyễn Việt Hải (Hải Phòng)
+  - slug: 07-de-thi-tuyen-sinh-lop-chuyen-dai-hoc-tong-hop-1995-1996
+    section: Đề thi tuyển sinh
+    title: Đề thi tuyển sinh vào các lớp chuyên Đại học Tổng hợp (Đại học Quốc gia Hà Nội) năm học 1995 – 1996
+    pages: Bìa 3 – Bìa 4
+    url: /thtt/228/07-de-thi-tuyen-sinh-lop-chuyen-dai-hoc-tong-hop-1995-1996/
+    author: Nguyễn Văn Mậu
+  - slug: 08-giai-tri-toan-hoc
+    section: Giải trí toán học
+    title: 'Giải trí toán học: Giải đáp bài «Điểm của mỗi người» — Viết số trong bàn cờ'
+    pages: Bìa 4
+    url: /thtt/228/08-giai-tri-toan-hoc/
+    author: Bình Phương, Ngân Hồ
+- issue: 229
+  volume: 33
+  month: '07'
+  year: 1996
+  pages: 20
+  title: Toán học và Tuổi trẻ — Số 229 (07/1996)
+  url: /thtt/229/
+  cover: /public/thtt/229/photos/cover.webp
+  articles:
+  - slug: 01-phuong-phap-noi-suy-xac-dinh-da-thuc
+    section: Dành cho các bạn Trung học cơ sở
+    title: Phương pháp nội suy và các bài toán về xác định đa thức
+    pages: 1–2
+    url: /thtt/229/01-phuong-phap-noi-suy-xac-dinh-da-thuc/
+    author: Nguyễn Văn Vĩnh (TP Hồ Chí Minh)
+  - slug: 02-de-thi-tuyen-sinh-ptnk-hai-hung-1995-1996
+    section: Đề thi
+    title: Đề thi tuyển sinh phổ thông năng khiếu Toán lớp 10 vòng 2 năm học 1995 – 1996 tỉnh Hải Hưng
+    pages: '2'
+    url: /thtt/229/02-de-thi-tuyen-sinh-ptnk-hai-hung-1995-1996/
+    author: Phan Tuấn Cộng
+  - slug: 03-giai-bai-ky-truoc-225
+    section: Giải bài kì trước
+    title: Giải bài kì trước (Bài T1/225 – Bài T10/225 và L1/225 – L2/225)
+    pages: 3–8
+    url: /thtt/229/03-giai-bai-ky-truoc-225/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 04-de-ra-ky-nay-229
+    section: Đề ra kì này
+    title: Đề ra kì này (Bài T1/229 – Bài T10/229 và L1/229 – L2/229)
+    pages: 9–10
+    url: /thtt/229/04-de-ra-ky-nay-229/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 05-day-fibonacci-va-mach-dien
+    section: Toán học và ứng dụng
+    title: Dãy Fibonacci và mạch điện
+    pages: '10'
+    url: /thtt/229/05-day-fibonacci-va-mach-dien/
+    author: Nguyễn Dũng
+  - slug: 06-xung-quanh-cong-thuc-tinh-the-tich-tu-dien
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Xung quanh một công thức tính thể tích của tứ diện
+    pages: 11–12
+    url: /thtt/229/06-xung-quanh-cong-thuc-tinh-the-tich-tu-dien/
+    author: Trịnh Vinh Ngọc (Hà Tĩnh)
+  - slug: 07-mot-phuong-phap-chung-minh-bat-dang-thuc-dai-so
+    section: Học sinh tìm tòi
+    title: Một phương pháp chứng minh các bất đẳng thức đại số
+    pages: '13'
+    url: /thtt/229/07-mot-phuong-phap-chung-minh-bat-dang-thuc-dai-so/
+    author: Lê Hoàng Anh, Bùi Đức Hoàng, Trần Vĩnh Linh, Đặng Hữu Minh, Nguyễn Quốc Tuấn (Lớp 9A1, Trường PTCS Giảng Võ, Ba Đình, Hà Nội)
+  - slug: 08-tim-hieu-them-bat-dang-thuc-luong-giac-trong-tam-giac
+    section: Dành cho các bạn chuẩn bị vào Đại học
+    title: Tìm hiểu thêm về bất đẳng thức lượng giác trong tam giác
+    pages: 14–15
+    url: /thtt/229/08-tim-hieu-them-bat-dang-thuc-luong-giac-trong-tam-giac/
+    author: Lê Thống Nhất (Hà Nội)
+  - slug: 09-giao-su-le-van-thiem
+    section: Nhân vật toán học
+    title: Giáo sư Lê Văn Thiêm, nhà toán học có công đầu trong việc xây dựng và phát triển nền toán học nước ta
+    pages: '16'
+    url: /thtt/229/09-giao-su-le-van-thiem/
+    author: Ngô Đạt Tứ
+  - slug: 10-thi-chon-doi-tuyen-toan-quoc-te-1996
+    section: Tin tức – Đề thi
+    title: Thi chọn đội tuyển học sinh Việt Nam dự thi Toán Quốc tế 1996
+    pages: Bìa 3
+    url: /thtt/229/10-thi-chon-doi-tuyen-toan-quoc-te-1996/
+    author: Nguyễn Việt Hải
+  - slug: 11-giai-tri-toan-hoc
+    section: Giải trí toán học
+    title: 'Giải trí toán học: Giải đáp bài «Điền số vào hình vuông» — Kết quả trận đấu?'
+    pages: Bìa 4
+    url: /thtt/229/11-giai-tri-toan-hoc/
+    author: Bình Phương, Nguyễn Huy Đoan
+- issue: 230
+  volume: 33
+  month: 08
+  year: 1996
+  pages: 20
+  title: Toán học và Tuổi trẻ — Số 230 (08/1996)
+  url: /thtt/230/
+  cover: /public/thtt/230/photos/cover.webp
+  articles:
+  - slug: 01-ve-bai-toan-so-sanh-phan-so
+    section: Dành cho các bạn Trung học cơ sở
+    title: Về bài toán so sánh phân số
+    pages: 1, 10
+    url: /thtt/230/01-ve-bai-toan-so-sanh-phan-so/
+    author: Nguyễn Hữu Bằng (Nghệ An)
+  - slug: 02-giai-bai-ky-truoc-226
+    section: Giải bài kì trước
+    title: Giải bài kì trước (Bài T1/226 – Bài T10/226 và L1/226 – L2/226)
+    pages: 2–7
+    url: /thtt/230/02-giai-bai-ky-truoc-226/
+    author: Nhiều tác giả (Đặng Viễn, Tố Nguyên, Đặng Hùng Thắng, Vũ Kim Thủy, Nguyễn Văn Mậu, Nguyễn Đăng Phát, Mai Anh)
+  - slug: 03-mot-qua-trung-vang-vi-dai
+    section: Tiểu sử các nhà toán học
+    title: Một quả trứng vàng vĩ đại
+    pages: 8, 15
+    url: /thtt/230/03-mot-qua-trung-vang-vi-dai/
+    author: Nguyễn Cảnh Toàn
+  - slug: 04-de-ra-ky-nay-230
+    section: Đề ra kì này
+    title: Đề ra kì này (Bài T1/230 – Bài T10/230 và L1/230 – L2/230)
+    pages: 9–10
+    url: /thtt/230/04-de-ra-ky-nay-230/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 05-suy-nghi-ve-mot-bai-toan
+    section: Học sinh tìm tòi
+    title: Suy nghĩ về một bài toán
+    pages: 11, 15
+    url: /thtt/230/05-suy-nghi-ve-mot-bai-toan/
+    author: Ngô Minh Nghĩa (Lớp 12T2, chuyên cấp 2–3 Lê Khiết, Quảng Ngãi)
+  - slug: 06-cach-nhin-mot-dang-toan-quy-tich-trong-khong-gian
+    section: Dành cho các bạn chuẩn bị thi vào Đại học
+    title: Cách nhìn một dạng toán quỹ tích trong không gian
+    pages: 12, 14
+    url: /thtt/230/06-cach-nhin-mot-dang-toan-quy-tich-trong-khong-gian/
+    author: Hồ Quang Vinh (Nghệ An)
+  - slug: 07-cac-so-ramsey
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Các số Ramsey
+    pages: 13–14
+    url: /thtt/230/07-cac-so-ramsey/
+    author: Hoàng Chúng (TP Hồ Chí Minh)
+  - slug: 08-ki-thi-olempic-toan-quoc-te-lan-thu-37
+    section: Thi học sinh giỏi
+    title: Kì thi Olempic Toán Quốc tế (IMO) lần thứ 37
+    pages: 16, Bìa 3
+    url: /thtt/230/08-ki-thi-olempic-toan-quoc-te-lan-thu-37/
+    author: Phan Đức Chính – Nguyễn Khắc Minh
+  - slug: 09-giai-tri-toan-hoc
+    section: Giải trí toán học
+    title: 'Giải trí toán học: Giải đáp bài «Viết số trong bàn cờ» — Tìm cửa vào và đường đi'
+    pages: Bìa 4
+    url: /thtt/230/09-giai-tri-toan-hoc/
+    author: Bình Phương, Tuấn Đăng
+- issue: 231
+  volume: 33
+  month: 09
+  year: 1996
+  pages: 20
+  title: Toán học và Tuổi trẻ — Số 231 (09/1996)
+  url: /thtt/231/
+  cover: /public/thtt/231/photos/cover.webp
+  articles:
+  - slug: 01-chuc-mung-70-nam-ngay-sinh-gs-nguyen-canh-toan
+    section: Kỉ niệm
+    title: Chúc mừng 70 năm ngày sinh Giáo sư Nguyễn Cảnh Toàn
+    pages: Bìa 2
+    url: /thtt/231/01-chuc-mung-70-nam-ngay-sinh-gs-nguyen-canh-toan/
+    author: Tạp chí Toán học và Tuổi trẻ
+  - slug: 02-tinh-dong-thoi-voi-viec-giai-mot-so-loai-toan
+    section: Dành cho các bạn THCS
+    title: Tính "đồng thời" với việc giải một số loại toán đại số và số học
+    pages: 1–2
+    url: /thtt/231/02-tinh-dong-thoi-voi-viec-giai-mot-so-loai-toan/
+    author: Trần Đình Châu (Hà Tây)
+  - slug: 03-giai-bai-ky-truoc-227
+    section: Giải bài kì trước
+    title: Giải bài kì trước (Bài T1/227 – Bài T10/227 và L1/227 – L2/227)
+    pages: 3–8
+    url: /thtt/231/03-giai-bai-ky-truoc-227/
+    author: Tố Nguyên, Đặng Viễn, Đặng Hùng Thắng, Vũ Kim Thủy, Nguyễn Khắc Minh, Nguyễn Văn Mậu, Nguyễn Đăng Phát, Mai Anh
+  - slug: 04-de-ra-ky-nay-231
+    section: Đề ra kì này
+    title: Đề ra kì này (Bài T1/231 – Bài T10/231 và L1/231 – L2/231)
+    pages: 9–10
+    url: /thtt/231/04-de-ra-ky-nay-231/
+    author: Tòa soạn
+  - slug: 05-mot-so-bai-toan-trong-de-thi-tuyen-sinh-1996-1997
+    section: Dành cho các bạn chuẩn bị thi vào Đại học
+    title: Một số bài toán trong đề thi tuyển sinh đợt I và II năm học 1996 – 1997
+    pages: 10–11, 13
+    url: /thtt/231/05-mot-so-bai-toan-trong-de-thi-tuyen-sinh-1996-1997/
+    author: Tạ Ngọc Trí
+  - slug: 06-ve-mot-ung-dung-cua-so-gauss-nguyen-to
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Về một ứng dụng của số Gauss nguyên tố
+    pages: 12–13
+    url: /thtt/231/06-ve-mot-ung-dung-cua-so-gauss-nguyen-to/
+    author: Lê Hào (Phú Yên)
+  - slug: 07-de-thi-chon-doi-tuyen-tinh-thanh-hoa-1995-1996
+    section: Các đề thi học sinh giỏi
+    title: Đề thi chọn đội tuyển Toán lớp 9 và lớp 12 năm học 1995 – 1996 tỉnh Thanh Hóa
+    pages: '14'
+    url: /thtt/231/07-de-thi-chon-doi-tuyen-tinh-thanh-hoa-1995-1996/
+    author: Lưu Xuân Tình, Phạm Ngọc Quang (Thanh Hóa)
+  - slug: 08-he-phuong-trinh-dang-hoan-vi-vong-quanh
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Hệ phương trình dạng hoán vị vòng quanh
+    pages: 15–16, Bìa 3
+    url: /thtt/231/08-he-phuong-trinh-dang-hoan-vi-vong-quanh/
+    author: Nguyễn Đức Huy (Long An)
+  - slug: 09-giai-tri-toan-hoc-va-tin-tuc
+    section: Giải trí toán học & Tin tức
+    title: 'Giải trí toán học: Kết quả trận đấu — Đoán ngày sinh & Hội thi Tin học trẻ không chuyên toàn quốc lần thứ II'
+    pages: Bìa 4
+    url: /thtt/231/09-giai-tri-toan-hoc-va-tin-tuc/
+    author: Bình Phương, Ngân Hồ, VKT
+- issue: 232
+  volume: 33
+  month: '10'
+  year: 1996
+  pages: 20
+  title: Toán học và Tuổi trẻ — Số 232 (10/1996)
+  url: /thtt/232/
+  cover: /public/thtt/232/photos/cover.webp
+  articles:
+  - slug: 01-khi-dac-biet-hoa-bai-toan
+    section: Dành cho các bạn Trung học cơ sở
+    title: Khi đặc biệt hóa bài toán
+    pages: '1'
+    url: /thtt/232/01-khi-dac-biet-hoa-bai-toan/
+    author: Vũ Hữu Bình (Hà Nội)
+  - slug: 02-hay-nhin-bang-con-mat-luong-giac
+    section: Dành cho các bạn chuẩn bị thi vào đại học
+    title: Hãy nhìn bằng "con mắt lượng giác"
+    pages: 2, 16, Bìa 3
+    url: /thtt/232/02-hay-nhin-bang-con-mat-luong-giac/
+    author: Phạm Bảo (Hà Nội)
+  - slug: 03-giai-bai-ky-truoc-228
+    section: Giải bài kì trước
+    title: Giải bài kì trước (Bài T1/228 – Bài T10/228 và L1/228 – L2/228)
+    pages: 3–8
+    url: /thtt/232/03-giai-bai-ky-truoc-228/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 04-de-ra-ky-nay-232
+    section: Đề ra kì này
+    title: Đề ra kì này (Bài T1/232 – Bài T10/232 và L1/232 – L2/232)
+    pages: 9–10
+    url: /thtt/232/04-de-ra-ky-nay-232/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 05-sai-sot-nho-nhung-hau-qua
+    section: Bạn đọc trao đổi ý kiến
+    title: Sai sót nhỏ nhưng hậu quả...
+    pages: '10'
+    url: /thtt/232/05-sai-sot-nho-nhung-hau-qua/
+    author: Nguyễn Thị Phương Thảo (PTCS Lê Lợi Hà Đông – Hà Tây)
+  - slug: 06-dien-tich-afin-trong-mat-phang
+    section: Chuyên đề toán học
+    title: Diện tích a-fin trong mặt phẳng
+    pages: 11–13
+    url: /thtt/232/06-dien-tich-afin-trong-mat-phang/
+    author: Nguyễn Thúc Hào (Hà Nội)
+  - slug: 07-tu-mot-bai-toan-thi-olympic-quoc-te-den-khai-niem-doi-phuong-tich
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Từ một bài toán thi Olympic quốc tế đến khái niệm "đối phương tích"
+    pages: 14–15
+    url: /thtt/232/07-tu-mot-bai-toan-thi-olympic-quoc-te-den-khai-niem-doi-phuong-tich/
+    author: Ngô Thế Phiệt (Quảng Nam – Đà Nẵng)
+  - slug: 08-thi-chon-hoc-sinh-gioi-khoi-ptct-dhsp-ha-noi-1995-1996
+    section: Thi học sinh giỏi
+    title: Đề thi chọn học sinh giỏi khối PTCT – Trường ĐHSP Hà Nội năm học 1995 – 1996
+    pages: Bìa 3
+    url: /thtt/232/08-thi-chon-hoc-sinh-gioi-khoi-ptct-dhsp-ha-noi-1995-1996/
+    author: Nguyễn Huy Đoan
+  - slug: 09-giai-tri-toan-hoc
+    section: Giải trí toán học
+    title: 'Giải trí toán học: Giải đáp bài «Tìm cửa vào và đường đi» — Điền số vào hình lục giác'
+    pages: Bìa 4
+    url: /thtt/232/09-giai-tri-toan-hoc/
+    author: Bình Phương, Tuấn Đăng
+- issue: 233
+  volume: 33
+  month: '11'
+  year: 1996
+  pages: 20
+  title: Toán học và Tuổi trẻ — Số 233 (11/1996)
+  url: /thtt/233/
+  cover: /public/thtt/233/photos/cover.webp
+  articles:
+  - slug: 01-ve-mot-tinh-chat-thu-vi-cua-hinh-vuong
+    section: Dành cho các bạn Trung học cơ sở
+    title: Về một tính chất thú vị của hình vuông
+    pages: 1, 7
+    url: /thtt/233/01-ve-mot-tinh-chat-thu-vi-cua-hinh-vuong/
+    author: Lê Quốc Hán (Nghệ An)
+  - slug: 02-giai-bai-ky-truoc-229
+    section: Giải bài kì trước
+    title: Giải bài kì trước (Các bài T1/229 – T10/229 và L1/229 – L2/229)
+    pages: 2–7
+    url: /thtt/233/02-giai-bai-ky-truoc-229/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 03-de-ra-ky-nay-233
+    section: Đề ra kì này
+    title: Đề ra kì này (Bài T1/233 – Bài T10/233 và L1/233 – L2/233)
+    pages: 8–9
+    url: /thtt/233/03-de-ra-ky-nay-233/
+    author: Tòa soạn Toán học và Tuổi trẻ
+  - slug: 04-xay-dung-cong-thuc-tinh-do-dai-trung-tuyen-tam-giac
+    section: Trao đổi giảng dạy
+    title: Xây dựng công thức tính độ dài trung tuyến của tam giác
+    pages: 9, 7
+    url: /thtt/233/04-xay-dung-cong-thuc-tinh-do-dai-trung-tuyen-tam-giac/
+    author: Đỗ Như Ngọc (Hải Hưng)
+  - slug: 05-ung-dung-tich-phan-tinh-gioi-han
+    section: Dành cho các bạn chuẩn bị thi vào đại học
+    title: Ứng dụng tích phân tính giới hạn
+    pages: 10–11, 13
+    url: /thtt/233/05-ung-dung-tich-phan-tinh-gioi-han/
+    author: Nguyễn Thanh Giang (Hải Hưng)
+  - slug: 06-dinh-nghia-3-duong-conic-trong-mat-phang-afin
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Định nghĩa 3 đường cônic trong mặt phẳng afin
+    pages: 12–13
+    url: /thtt/233/06-dinh-nghia-3-duong-conic-trong-mat-phang-afin/
+    author: Nguyễn Thúc Hào (Hà Nội)
+  - slug: 07-de-thi-quoc-gia-chon-hoc-sinh-gioi-toan-lop-9-1995-1996
+    section: Các kì thi toán
+    title: Đề thi quốc gia chọn học sinh giỏi toán lớp 9 năm học 1995 – 1996
+    pages: 14–16, Bìa 3
+    url: /thtt/233/07-de-thi-quoc-gia-chon-hoc-sinh-gioi-toan-lop-9-1995-1996/
+    author: Nguyễn Hữu Thảo (Hà Nội)
+  - slug: 08-giai-tri-toan-hoc
+    section: Giải trí toán học
+    title: 'Giải trí toán học: Giải đáp bài «Đoán ngày sinh» — Xác định tâm đường tròn — Những dãy số kì lạ'
+    pages: Bìa 4
+    url: /thtt/233/08-giai-tri-toan-hoc/
+    author: Bình Phương, Võ Kim Huệ, Thanh Tuấn
 - issue: 259
   volume: 36
   month: 1
