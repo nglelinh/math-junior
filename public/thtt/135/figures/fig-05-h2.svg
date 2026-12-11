@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(29, 78, 137, 0.14); stroke: #1d4e89; stroke-width: 1.4; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1a2a3a"/>
+    </marker>
+    <marker id="arr-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1d4e89"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#b83227"/>
+    </marker>
+  </defs>
+  <!-- Outer square [40, 20] to [260, 240] (size 220) -->
+  <rect class="line" x="40" y="20" width="220" height="220"/>
+  <!-- First subdivision: 4 quadrants (mid=150, 130) -->
+  <line class="thin" x1="150" y1="20" x2="150" y2="240"/>
+  <line class="thin" x1="40" y1="130" x2="260" y2="130"/>
+  <!-- Second subdivision in bottom-left quadrant [40,130]-[150,240] (mid=95,185) -->
+  <line class="thin" x1="95" y1="130" x2="95" y2="240"/>
+  <line class="thin" x1="40" y1="185" x2="150" y2="185"/>
+  <!-- Third subdivision in [95,130]-[150,185] (mid=122.5,157.5) -->
+  <line class="thin" x1="122.5" y1="130" x2="122.5" y2="185"/>
+  <line class="thin" x1="95" y1="157.5" x2="150" y2="157.5"/>
+  <!-- Fourth subdivision in [95,130]-[122.5,157.5] (mid=108.75,143.75) -->
+  <rect class="shade" x="95" y="130" width="27.5" height="27.5"/>
+  <line class="thin" x1="108.75" y1="130" x2="108.75" y2="157.5"/>
+  <line class="thin" x1="95" y1="143.75" x2="122.5" y2="143.75"/>
+  <!-- Closed domain Omega -->
+  <path class="accent" d="M 80 85 C 100 50, 185 45, 215 80 C 245 115, 232 185, 190 205 C 148 225, 85 215, 68 175 C 55 145, 62 115, 80 85 Z"/>
+  <!-- Point b -->
+  <circle class="dot" cx="105" cy="147" r="2.8"/>
+  <text class="lbl" x="109" y="144">b</text>
+  <text class="lbl-rm" x="188" y="88">&#937;</text>
+</svg>

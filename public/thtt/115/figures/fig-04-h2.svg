@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 325" width="330" height="325" role="img" aria-label="Hình 2: Phép đối xứng điểm C qua đường thẳng d song song với BC chứng minh tam giác cân có chu vi nhỏ nhất">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.7; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.5; fill: rgba(190, 18, 60, 0.07); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-upright { font-family: "Inter", "Segoe UI", Arial, sans-serif; font-size: 13px; fill: #334155; }
+    .lbl-red { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #be123c; }
+    .lbl-teal { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f766e; }
+  </style>
+
+  <rect class="bg" width="330" height="325" rx="6"/>
+  <!-- Line d -->
+  <line class="dashed" x1="30" y1="165.0" x2="300" y2="165.0"/>
+  <!-- Triangle ABC -->
+  <polygon class="main-fill" points="200.0,165.0 55.0,290.0 265.0,290.0"/>
+  <!-- Segment BA'C' (dashed accent) -->
+  <line class="accent" stroke-dasharray="5,3.5" x1="55.0" y1="290.0" x2="265.0" y2="40.0"/>
+  <!-- Segment AC' -->
+  <line class="blue" x1="200.0" y1="165.0" x2="265.0" y2="40.0"/>
+  <!-- Vertical segments: A'I, AH, CC' -->
+  <line class="aux" x1="160.0" y1="165.0" x2="160.0" y2="290.0"/>
+  <line class="dashed" x1="200.0" y1="165.0" x2="200.0" y2="290.0"/>
+  <line class="dashed" x1="265.0" y1="290.0" x2="265.0" y2="40.0"/>
+  <!-- Equal ticks on C'M and MC where M=(265, yd) -->
+  <line class="aux" x1="270.0" y1="100.5" x2="260.0" y2="100.5"/>
+  <line class="aux" x1="270.0" y1="104.5" x2="260.0" y2="104.5"/>
+  <line class="aux" x1="270.0" y1="225.5" x2="260.0" y2="225.5"/>
+  <line class="aux" x1="270.0" y1="229.5" x2="260.0" y2="229.5"/>
+  <!-- Right angle marks -->
+  <polyline class="ra" points="160.0,174.0 169.0,174.0 169.0,165.0"/>
+  <polyline class="ra" points="200.0,281.0 209.0,281.0 209.0,290.0"/>
+  <polyline class="ra" points="256.0,165.0 256.0,174.0 265.0,174.0"/>
+  <!-- Points -->
+  <circle class="pt" cx="55.0" cy="290.0" r="2.6"/>
+  <circle class="pt" cx="265.0" cy="290.0" r="2.6"/>
+  <circle class="pt" cx="160.0" cy="290.0" r="2.4"/>
+  <circle class="pt" cx="200.0" cy="290.0" r="2.4"/>
+  <circle class="pt" cx="200.0" cy="165.0" r="2.6"/>
+  <circle class="pt" cx="160.0" cy="165.0" r="2.6"/>
+  <circle class="pt" cx="265.0" cy="40.0" r="2.6"/>
+  <!-- Labels -->
+  <text class="lbl" x="34" y="157.0">d</text>
+  <text class="lbl" x="138.0" y="157.0">A'</text>
+  <text class="lbl" x="186.0" y="157.0">A</text>
+  <text class="lbl" x="245.0" y="46.0">C'</text>
+  <text class="lbl" x="39.0" y="306.0">B</text>
+  <text class="lbl" x="156.0" y="308.0">I</text>
+  <text class="lbl" x="195.0" y="308.0">H</text>
+  <text class="lbl" x="271.0" y="306.0">C</text>
+</svg>

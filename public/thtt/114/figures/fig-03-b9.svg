@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 290" width="320" height="290">
+  <rect width="320" height="290" fill="#ffffff"/>
+  <!-- Shaded triangle AEF -->
+  <polygon points="55,249 90.0,249 55,109" fill="#dbeafe" fill-opacity="0.6"/>
+  <!-- 8x8 Grid -->
+  <line x1="55" y1="25" x2="55" y2="249" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="55" y1="25" x2="279" y2="25" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="83" y1="25" x2="83" y2="249" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="55" y1="53" x2="279" y2="53" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="111" y1="25" x2="111" y2="249" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="55" y1="81" x2="279" y2="81" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="139" y1="25" x2="139" y2="249" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="55" y1="109" x2="279" y2="109" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="167" y1="25" x2="167" y2="249" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="55" y1="137" x2="279" y2="137" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="195" y1="25" x2="195" y2="249" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="55" y1="165" x2="279" y2="165" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="223" y1="25" x2="223" y2="249" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="55" y1="193" x2="279" y2="193" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="251" y1="25" x2="251" y2="249" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="55" y1="221" x2="279" y2="221" stroke="#94a3b8" stroke-width="0.9"/>
+  <line x1="279" y1="25" x2="279" y2="249" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="55" y1="249" x2="279" y2="249" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Segment EF through L -->
+  <line x1="55" y1="109" x2="90.0" y2="249" stroke="#b91c1c" stroke-width="2.2"/>
+  <circle cx="83" cy="221" r="3.5" fill="#b91c1c"/>
+  <circle cx="55" cy="109" r="3" fill="#0f172a"/>
+  <circle cx="90.0" cy="249" r="3" fill="#0f172a"/>
+  <!-- Labels -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#0f172a">
+    <text x="35" y="265">A</text>
+    <text x="33" y="37">D</text>
+    <text x="35" y="115">F</text>
+    <text x="86.0" y="271">E</text>
+    <text x="89" y="216" fill="#b91c1c" font-weight="bold">L</text>
+  </g>
+</svg>

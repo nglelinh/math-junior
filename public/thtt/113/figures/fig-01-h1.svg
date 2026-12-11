@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 230" width="420" height="230">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect width="420" height="230" fill="#ffffff"/>
+  <!-- x-axis -->
+  <line x1="25" y1="125" x2="395" y2="125" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="400" y="130" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">x</text>
+
+  <!-- Vertical symmetry guide A to A' -->
+  <line x1="70" y1="75" x2="70" y2="175" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- Path from A to P (touching/crossing x-axis at (170, 125)) -->
+  <polyline points="70,75 110,40 170,125" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- Reflected path from A' to P -->
+  <polyline points="70,175 110,210 170,125" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="6,4"/>
+  <!-- Continuation from P to B -->
+  <polyline points="170,125 210,85 250,125 280,155 360,55" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Points -->
+  <circle cx="70" cy="75" r="3.5" fill="#1e293b"/>
+  <circle cx="70" cy="175" r="3.5" fill="#2563eb"/>
+  <circle cx="170" cy="125" r="3.5" fill="#dc2626"/>
+  <circle cx="360" cy="55" r="3.5" fill="#1e293b"/>
+
+  <!-- Labels -->
+  <text x="52" y="72" font-family="serif" font-style="italic" font-size="17" fill="#1e293b">A</text>
+  <text x="48" y="182" font-family="serif" font-style="italic" font-size="17" fill="#2563eb">A'</text>
+  <text x="368" y="52" font-family="serif" font-style="italic" font-size="17" fill="#1e293b">B</text>
+</svg>

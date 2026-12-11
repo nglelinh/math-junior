@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 190" width="275" height="190">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="25.0" y1="148.0" x2="255.0" y2="148.0" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="125.0" y1="172.0" x2="125.0" y2="16.0" stroke="#64748b" stroke-width="1.2"/>
+  <polygon points="255.0,148.0 248.0,144.5 248.0,151.5" fill="#64748b" stroke="#64748b" stroke-width="1.0"/>
+  <polygon points="125.0,16.0 121.5,23.0 128.5,23.0" fill="#64748b" stroke="#64748b" stroke-width="1.0"/>
+  <text x="258.0" y="142.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" fill="#64748b" text-anchor="middle">x</text>
+  <text x="116.0" y="22.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" fill="#64748b" text-anchor="middle">y</text>
+  <polygon points="125.0,42.0 45.0,148.0 205.0,148.0" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="125.0" y1="148.0" x2="176.0" y2="109.5" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="125.0" y1="42.0" x2="150.5" y2="128.8" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="45.0" y1="148.0" x2="176.0" y2="109.5" stroke="#1d4ed8" stroke-width="1.4"/>
+  <circle cx="125.0" cy="42.0" r="2.2" fill="#0f172a"/>
+  <text x="149.0" y="40.0" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#0f172a" text-anchor="middle">A(0; h)</text>
+  <circle cx="45.0" cy="148.0" r="2.2" fill="#0f172a"/>
+  <text x="39.0" y="163.0" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#0f172a" text-anchor="middle">B(-1; 0)</text>
+  <circle cx="205.0" cy="148.0" r="2.2" fill="#0f172a"/>
+  <text x="211.0" y="163.0" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#0f172a" text-anchor="middle">C(1; 0)</text>
+  <circle cx="125.0" cy="148.0" r="2.2" fill="#0f172a"/>
+  <text x="125.0" y="163.0" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#0f172a" text-anchor="middle">H(0; 0)</text>
+  <circle cx="176.0" cy="109.5" r="2.2" fill="#0f172a"/>
+  <text x="186.0" y="105.5" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#0f172a" text-anchor="middle">D</text>
+  <circle cx="150.5" cy="128.8" r="2.2" fill="#0f172a"/>
+  <text x="158.5" y="138.8" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#0f172a" text-anchor="middle">E</text>
+</svg>

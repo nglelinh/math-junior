@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 285" width="310" height="285">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(29, 78, 137, 0.14); stroke: #1d4e89; stroke-width: 1.4; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1a2a3a"/>
+    </marker>
+    <marker id="arr-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1d4e89"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#b83227"/>
+    </marker>
+  </defs>
+  <circle class="accent" cx="155.0" cy="145.0" r="110.0"/>
+  <circle class="thin" cx="155.0" cy="145.0" r="92.0"/>
+  <circle class="dash" cx="155.0" cy="145.0" r="20.0"/>
+  <!-- Ray O-n-p -->
+  <line class="thin" x1="155.0" y1="145.0" x2="236.7" y2="71.4"/>
+  <!-- Displacement vectors -->
+  <line class="red" x1="236.7" y1="71.4" x2="194.7" y2="85.4" marker-end="url(#arr-red)"/>
+  <line class="red" x1="223.4" y1="83.4" x2="185.4" y2="101.4" marker-end="url(#arr-red)"/>
+  <line class="red" x1="77.2" y1="67.2" x2="111.2" y2="109.2" marker-end="url(#arr-red)"/>
+  <line class="red" x1="127.0" y1="95.0" x2="139.0" y2="129.0" marker-end="url(#arr-red)"/>
+  <!-- Vector from tiny circle -->
+  <line class="red" x1="167.0" y1="129.0" x2="205.0" y2="107.0" marker-end="url(#arr-red)"/>
+  <!-- Points -->
+  <circle class="dot" cx="155.0" cy="145.0" r="2.5"/>
+  <circle class="dot" cx="236.7" cy="71.4" r="2.4"/>
+  <circle class="dot" cx="223.4" cy="83.4" r="2.4"/>
+  <circle class="dot" cx="77.2" cy="67.2" r="2.4"/>
+  <circle class="dot" cx="127.0" cy="95.0" r="2.4"/>
+  <circle class="dot" cx="203.0" cy="173.0" r="2.8"/>
+  <!-- Labels -->
+  <text class="lbl" x="141.0" y="159.0">O</text>
+  <text class="lbl" x="242.7" y="67.4">p</text>
+  <text class="lbl" x="180.7" y="87.4">p'</text>
+  <text class="lbl" x="231.4" y="89.4">n</text>
+  <text class="lbl" x="171.4" y="111.4">n'</text>
+  <text class="lbl" x="61.2" y="61.2">m</text>
+  <text class="lbl" x="105.2" y="124.2">m'</text>
+  <text class="lbl" x="113.0" y="91.0">m</text>
+  <text class="lbl" x="143.0" y="139.0">m'</text>
+  <text class="lbl" x="209.0" y="177.0">b</text>
+</svg>

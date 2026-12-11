@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="320" height="300">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.4; fill: none; stroke-dasharray: 6,4; }
+      .accent { stroke: #b91c1c; stroke-width: 1.5; fill: none; stroke-dasharray: 5,3; }
+      .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+  <!-- Tứ diện OABC (theo Hình 5 tr. 13):
+       O = (130, 38)
+       B = (55, 165)
+       A = (265, 158)
+       C = (140, 265)
+       H = (130, 190) (chân đường cao OH vuông góc đáy ABC)
+       A' = chân đường vuông góc hạ từ H lên BC (tọa độ xấp xỉ trên đoạn BC: B=(55,165), C=(140,265) => A'=(93, 210))
+  -->
+  <!-- Cạnh khuất BA và đường cao OH, HA', OA' -->
+  <line x1="55" y1="165" x2="265" y2="158" class="dash"/>
+  <line x1="130" y1="38" x2="130" y2="190" class="dash"/>
+  <line x1="130" y1="190" x2="93" y2="210" class="accent"/>
+  <line x1="130" y1="38" x2="93" y2="210" class="accent"/>
+
+  <!-- Các cạnh thấy -->
+  <polygon points="130,38 55,165 140,265" class="line"/>
+  <polygon points="130,38 140,265 265,158" class="line"/>
+
+  <!-- Điểm -->
+  <circle cx="130" cy="38" r="2.6" class="pt"/>
+  <circle cx="55" cy="165" r="2.6" class="pt"/>
+  <circle cx="265" cy="158" r="2.6" class="pt"/>
+  <circle cx="140" cy="265" r="2.6" class="pt"/>
+  <circle cx="130" cy="190" r="2.6" class="pt"/>
+  <circle cx="93" cy="210" r="2.6" fill="#b91c1c"/>
+
+  <!-- Nhãn -->
+  <text x="124" y="28" class="lbl">O</text>
+  <text x="36" y="170" class="lbl">B</text>
+  <text x="272" y="162" class="lbl">A</text>
+  <text x="136" y="285" class="lbl">C</text>
+  <text x="137" y="198" class="lbl">H</text>
+  <text x="72" y="225" class="lbl">A'</text>
+</svg>

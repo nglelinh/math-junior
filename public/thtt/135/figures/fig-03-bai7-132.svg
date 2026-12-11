@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 265" width="345" height="265">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(29, 78, 137, 0.14); stroke: #1d4e89; stroke-width: 1.4; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1a2a3a"/>
+    </marker>
+    <marker id="arr-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#1d4e89"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#b83227"/>
+    </marker>
+  </defs>
+  <polygon class="line" points="125.0,35.0 50.0,230.0 305.0,230.0"/>
+  <line class="accent" x1="125.0" y1="35.0" x2="162.3" y2="230.0"/>
+  <line class="thin" x1="50.0" y1="230.0" x2="215.0" y2="132.5"/>
+  <line class="thin" x1="305.0" y1="230.0" x2="87.5" y2="132.5"/>
+  <line class="dash" x1="162.3" y1="230.0" x2="66.5" y2="187.1"/>
+  <circle class="dot" cx="125.0" cy="35.0" r="2.5"/>
+  <circle class="dot" cx="50.0" cy="230.0" r="2.5"/>
+  <circle class="dot" cx="305.0" cy="230.0" r="2.5"/>
+  <circle class="dot" cx="162.3" cy="230.0" r="2.4"/>
+  <circle class="dot" cx="215.0" cy="132.5" r="2.4"/>
+  <circle class="dot" cx="87.5" cy="132.5" r="2.4"/>
+  <circle class="dot" cx="66.5" cy="187.1" r="2.4"/>
+  <circle class="dot" cx="160.0" cy="165.0" r="2.4"/>
+  <circle class="dot" cx="148.9" cy="160.0" r="2.4"/>
+  <circle class="dot" cx="150.9" cy="170.4" r="2.4"/>
+  <text class="lbl" x="121.0" y="25.0">A</text>
+  <text class="lbl" x="36.0" y="244.0">B</text>
+  <text class="lbl" x="311.0" y="244.0">C</text>
+  <text class="lbl" x="156.3" y="248.0">A<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="223.0" y="128.5">B<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="67.5" y="130.5">C<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="44.5" y="191.1">A<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="166.0" y="161.0">G</text>
+  <text class="lbl" x="132.9" y="156.0">M</text>
+  <text class="lbl" x="158.9" y="184.4">N</text>
+</svg>

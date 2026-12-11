@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 215" width="280" height="215">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <polygon class="line" points="108,48 232,32 224,176"/>
+  <line class="accent" x1="56" y1="162" x2="229" y2="86"/>
+  <circle class="dot" cx="229" cy="86" r="2.5"/>
+  <circle class="dot" cx="136" cy="126.8" r="2.6"/>
+  <circle class="dot" cx="56" cy="162" r="2.6"/>
+  <circle class="dot" cx="224" cy="176" r="2.4"/>
+  <circle class="dot" cx="232" cy="32" r="2.4"/>
+  <text class="lbl" x="236" y="23" text-anchor="middle">A<tspan class="sub" dy="3">i</tspan></text>
+  <text class="lbl" x="242" y="92" text-anchor="start">N</text>
+  <text class="lbl" x="233" y="194" text-anchor="middle">A<tspan class="sub" dy="3">k</tspan></text>
+  <text class="lbl" x="134" y="146" text-anchor="middle">M</text>
+  <text class="lbl" x="58" y="182" text-anchor="middle">A<tspan class="sub" dy="3">k+1</tspan></text>
+</svg>

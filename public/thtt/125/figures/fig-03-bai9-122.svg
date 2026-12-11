@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 265" width="310" height="265">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 11px; font-style: normal; }
+  </style>
+  <!-- Tetrahedron edges -->
+  <line class="dash" x1="55.0" y1="165.0" x2="255.0" y2="165.0"/>
+  <line class="line" x1="55.0" y1="165.0" x2="130.0" y2="235.0"/>
+  <line class="line" x1="130.0" y1="235.0" x2="255.0" y2="165.0"/>
+  <line class="line" x1="140.0" y1="35.0" x2="55.0" y2="165.0"/>
+  <line class="line" x1="140.0" y1="35.0" x2="130.0" y2="235.0"/>
+  <line class="line" x1="140.0" y1="35.0" x2="255.0" y2="165.0"/>
+  <!-- Ray Bx and triangle DAE -->
+  <line class="accent" x1="130.0" y1="235.0" x2="276.4" y2="64.2"/>
+  <line class="accent" x1="140.0" y1="35.0" x2="250.0" y2="95.0"/>
+  <line class="accent" x1="255.0" y1="165.0" x2="250.0" y2="95.0"/>
+  <!-- Equal segment ticks on DB and BE -->
+  <line class="thin" x1="140.1" y1="133.1" x2="130.1" y2="132.6"/>
+  <line class="thin" x1="139.9" y1="137.4" x2="129.9" y2="136.9"/>
+  <line class="thin" x1="184.8" y1="163.4" x2="192.4" y2="169.9"/>
+  <line class="thin" x1="187.6" y1="160.1" x2="195.2" y2="166.6"/>
+  <!-- Dots -->
+  <circle class="dot" cx="140.0" cy="35.0" r="2.3"/>
+  <circle class="dot" cx="55.0" cy="165.0" r="2.3"/>
+  <circle class="dot" cx="130.0" cy="235.0" r="2.3"/>
+  <circle class="dot" cx="255.0" cy="165.0" r="2.3"/>
+  <circle class="dot" cx="250.0" cy="95.0" r="2.3"/>
+  <!-- Labels -->
+  <text class="lbl" x="140.0" y="25.0" text-anchor="middle">D</text>
+  <text class="lbl" x="41.0" y="170.0" text-anchor="middle">C</text>
+  <text class="lbl" x="130.0" y="254.0" text-anchor="middle">B</text>
+  <text class="lbl" x="269.0" y="170.0" text-anchor="middle">A</text>
+  <text class="lbl" x="264.0" y="99.0" text-anchor="middle">E</text>
+  <text class="lbl" x="286.4" y="66.2" text-anchor="middle">x</text>
+</svg>
