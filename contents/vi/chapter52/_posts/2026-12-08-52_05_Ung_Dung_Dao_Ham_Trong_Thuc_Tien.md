@@ -41,6 +41,18 @@ Hãy kéo thanh trượt độ dài cạnh cắt góc $x$ trong hình minh hoạ
 
 {% include interactive-frame.html path="interactives/chapter52/box-optimizer.html" title="Minh hoạ: Tối ưu cắt góc bìa gấp hộp" description="Kéo cạnh cắt x để tìm thể tích lớn nhất của hộp chữ nhật không nắp." height="450px" %}
 
+
+### Video ngắn: Tối ưu thể tích hộp cắt góc bằng đạo hàm
+
+Quan sát tấm bìa $12 \times 12$ và đồ thị $V(x) = x(12 - 2x)^2$ đồng bộ tìm điểm cân bằng tối ưu tại $x = 2$.
+
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5205-optimization-realworld.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5205-optimization-realworld.vtt" default>
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-statement" markdown="1">

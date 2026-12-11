@@ -39,6 +39,18 @@ Hãy quan sát điểm chạy dọc trên đồ thị $f(x) = x^3 - 3x$ (xanh) �
 
 {% include interactive-frame.html path="interactives/chapter52/function-analyzer.html" title="Minh hoạ: Dấu đạo hàm và cực trị" description="Theo dõi đồng thời f(x) và f'(x) để thấy mối liên hệ giữa dấu đạo hàm và chiều biến thiên." height="450px" %}
 
+
+### Video ngắn: Tiếp tuyến, quy tắc đổi dấu đạo hàm và cực trị
+
+Quan sát hệ số góc tiếp tuyến đổi dấu qua cực đại, cực tiểu và phản ví dụ $y = x^3$ tại $x = 0$.
+
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5201-monotonicity-extrema.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5201-monotonicity-extrema.vtt" default>
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-theorem" markdown="1">

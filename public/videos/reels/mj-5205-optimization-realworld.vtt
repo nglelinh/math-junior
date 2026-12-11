@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.946
+Mọi bài toán tối ưu thực tiễn đều là cuộc kéo co giữa hai xu hướng đối nghịch.
+
+2
+00:00:06.200 --> 00:00:11.075
+Giả sử ta có một tấm bìa vuông cạnh mười hai, cắt bốn góc vuông cạnh x rồi gấp thành hộp không nắp.
+
+3
+00:00:13.800 --> 00:00:18.000
+Nếu cắt x quá nhỏ, đáy hộp rất rộng nhưng thành hộp lại quá thấp nên thể tích bé.
+
+4
+00:00:21.200 --> 00:00:25.644
+Ngược lại, nếu cắt x quá lớn, hộp cao lên nhưng phần đáy lại co nhỏ gần như bằng không.
+
+5
+00:00:28.800 --> 00:00:33.613
+Thể tích V bằng x nhân mười hai trừ hai x bình phương tạo ra một đường cong có đỉnh cực đại duy nhất.
+
+6
+00:00:36.800 --> 00:00:41.230
+Đạo hàm bằng không ngay tại x bằng hai — điểm cân bằng hoàn hảo giữa chiều cao và diện tích đáy.
+
+7
+00:00:44.400 --> 00:00:49.928
+Lúc đó thể tích đạt lớn nhất bằng một trăm hai mươi tám. Đạo hàm biến bài toán khó thành điểm rơi chính xác.

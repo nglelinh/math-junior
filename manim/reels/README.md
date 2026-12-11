@@ -13,3 +13,13 @@ Vertical 9:16 (`1080×1920`, `30 fps`, H.264 + AAC 256k stereo, VieNeu-TTS v3tur
 | `mj_0401_regular_polygons.py` | `RegularPolygonsReel` | `public/videos/reels/mj-0401-regular-polygons.mp4` | 53.7s | `contents/vi/chapter04/_posts/2026-12-08-04_01_Tam_Giac_Deu_Hinh_Vuong_Luc_Giac_Deu.md` |
 | `mj_0402_quadrilaterals_diagonals.py` | `QuadrilateralsDiagonalsReel` | `public/videos/reels/mj-0402-quadrilaterals-diagonals.mp4` | 48.9s | `contents/vi/chapter04/_posts/2026-12-08-04_02_Chu_Nhat_Thoi_Binh_Hanh_Thang_Can.md` |
 | `mj_0403_perimeter_area_cutpaste.py` | `PerimeterAreaCutPasteReel` | `public/videos/reels/mj-0403-perimeter-area-cutpaste.mp4` | 50.0s | `contents/vi/chapter04/_posts/2026-12-08-04_03_Chu_Vi_Va_Dien_Tich.md` |
+
+### Chương 52 — Ứng dụng đạo hàm (Lớp 12, 5/5 bài)
+
+| Bài | Script | Video & Phụ đề |
+| :--- | :--- | :--- |
+| `52_01` | `mj_5201_monotonicity_extrema.py` | `mj-5201-monotonicity-extrema.mp4` + `.vtt` |
+| `52_02` | `mj_5202_global_extrema.py` | `mj-5202-global-extrema.mp4` + `.vtt` |
+| `52_03` | `mj_5203_asymptotes.py` | `mj-5203-asymptotes.mp4` + `.vtt` |
+| `52_04` | `mj_5204_curve_sketching.py` | `mj-5204-curve-sketching.mp4` + `.vtt` |
+| `52_05` | `mj_5205_optimization_realworld.py` | `mj-5205-optimization-realworld.mp4` + `.vtt` |

@@ -35,6 +35,18 @@ Hãy phân biệt hai khái niệm hay bị nhầm lẫn nhất trong giải tí
 - **GTLN / GTNN là chuyện "toàn quốc" (toàn cục trên $D$):** Số $M$ là GTLN trên tập $D$ khi **không có bất kì điểm nào** trên $D$ vượt qua được $M$ ($f(x) \le M\;\forall x \in D$), và phải có **ít nhất một điểm** $x_0 \in D$ chạm tới $M$ ($f(x_0) = M$).
 - **Tại sao đoạn đóng $[a; b]$ rất đặc biệt?** Một hàm số liên tục trên đoạn đóng $[a; b]$ giống như một sợi dây không đứt nối hai điểm đầu $a$ và $b$. Điểm cao nhất của sợi dây chỉ có thể nằm ở **một đỉnh nhô lên ở giữa** (nơi $f'(x) = 0$ hoặc không có đạo hàm) hoặc nằm ngay tại **hai đầu mút $a, b$**! Do đó ta chỉ cần tính giá trị ở hai đầu mút và các điểm dừng bên trong $(a; b)$ rồi đem so sánh trực tiếp.
 
+
+### Video ngắn: Cực trị cục bộ so với GTLN – GTNN trên đoạn đóng
+
+So sánh trực quan hai đầu mút $a, b$ và các điểm cực trị bên trong để tìm đúng giá trị lớn nhất, nhỏ nhất toàn cục.
+
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5202-global-extrema.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5202-global-extrema.vtt" default>
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">
