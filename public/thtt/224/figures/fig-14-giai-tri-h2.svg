@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 225" width="300" height="225" font-family="serif" font-size="13">
+  <rect width="300" height="225" fill="#fffdf8" rx="6"/>
+  <rect x="37.0" y="28.0" width="226.0" height="159.8" fill="#fef3c7" fill-opacity="0.35" stroke="#1f2937" stroke-width="2"/>
+  <!-- Vertical halving (step 1) -->
+  <line x1="150.0" y1="28.0" x2="150.0" y2="187.8" stroke="#1d4ed8" stroke-width="1.6"/>
+  <!-- Horizontal halving (step 2) -->
+  <line x1="37.0" y1="107.9" x2="263.0" y2="107.9" stroke="#0f766e" stroke-width="1.5"/>
+  <!-- Quarter vertical lines (step 3) -->
+  <line x1="93.5" y1="28.0" x2="93.5" y2="187.8" stroke="#b91c1c" stroke-width="1.2"/>
+  <line x1="206.5" y1="28.0" x2="206.5" y2="187.8" stroke="#b91c1c" stroke-width="1.2"/>
+  <text x="137" y="212" font-style="italic" fill="#475569">H. 2</text>
+</svg>

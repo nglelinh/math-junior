@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 230" width="310" height="230" font-family="serif" font-size="14">
+  <rect width="310" height="230" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <line x1="150" y1="205" x2="62" y2="75" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="150" y1="205" x2="248" y2="95" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="150" y1="205" x2="145" y2="32" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arrG)"/>
+  <path d="M 122 164 Q 134 153 148 156" fill="none" stroke="#b91c1c" stroke-width="1.3"/>
+  <path d="M 148 164 Q 163 163 174 178" fill="none" stroke="#b91c1c" stroke-width="1.3"/>
+  <path d="M 130 176 Q 152 172 170 182" fill="none" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <circle cx="150" cy="205" r="2.6" fill="#1f2937"/>
+  <text x="145" y="222" fill="#1f2937" font-style="italic" font-weight="bold">O</text>
+  <text x="30" y="65" fill="#1d4ed8" font-style="italic">u(a, b, c)</text>
+  <text x="235" y="88" fill="#1d4ed8" font-style="italic">v(x, y, z)</text>
+  <text x="155" y="36" fill="#0f766e" font-style="italic">w(1, 1, 1)</text>
+  <text x="122" y="148" fill="#b91c1c" font-style="italic">β</text>
+  <text x="167" y="158" fill="#b91c1c" font-style="italic">γ</text>
+  <text x="146" y="191" fill="#1f2937" font-style="italic">α</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230" font-family="serif" font-size="13">
+  <rect width="320" height="230" fill="#fffdf8" rx="6"/>
+  <!-- Top wire with battery E, r -->
+  <line x1="65" y1="45" x2="155" y2="45" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="155" y1="30" x2="155" y2="60" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="164" y1="38" x2="164" y2="52" stroke="#1f2937" stroke-width="3.0"/>
+  <line x1="164" y1="45" x2="255" y2="45" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Left branch: V1 -->
+  <line x1="65" y1="45" x2="65" y2="85" stroke="#1f2937" stroke-width="1.6"/>
+  <circle cx="65" cy="98" r="13" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text x="58" y="102" fill="#1d4ed8" font-style="italic" font-weight="bold">V<tspan dy="3" font-size="9">1</tspan></text>
+  <line x1="65" y1="111" x2="65" y2="128" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Lamp R4 below V1 -->
+  <line x1="65" y1="128" x2="65" y2="145" stroke="#1f2937" stroke-width="1.6"/>
+  <circle cx="65" cy="157" r="11" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.6"/>
+  <line x1="57" y1="149" x2="73" y2="165" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="73" y1="149" x2="57" y2="165" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="65" y1="168" x2="65" y2="200" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Middle vertical wire with R2 -->
+  <line x1="160" y1="45" x2="160" y2="100" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="65" y1="128" x2="132" y2="128" stroke="#1f2937" stroke-width="1.6"/>
+  <rect x="132" y="120" width="56" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="188" y1="128" x2="255" y2="128" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Right branch: R1 -->
+  <line x1="255" y1="45" x2="255" y2="68" stroke="#1f2937" stroke-width="1.6"/>
+  <rect x="247" y="68" width="16" height="44" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="255" y1="112" x2="255" y2="128" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Lower horizontal branch: R3 -->
+  <line x1="108" y1="128" x2="108" y2="168" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="108" y1="168" x2="132" y2="168" stroke="#1f2937" stroke-width="1.6"/>
+  <rect x="132" y="160" width="56" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="188" y1="168" x2="215" y2="168" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="215" y1="128" x2="215" y2="200" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Bottom wire with V2 -->
+  <line x1="65" y1="200" x2="147" y2="200" stroke="#1f2937" stroke-width="1.6"/>
+  <circle cx="160" cy="200" r="13" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text x="153" y="204" fill="#1d4ed8" font-style="italic" font-weight="bold">V<tspan dy="3" font-size="9">2</tspan></text>
+  <line x1="173" y1="200" x2="215" y2="200" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Nodes -->
+  <circle cx="65" cy="128" r="2.8" fill="#1f2937"/>
+  <circle cx="108" cy="128" r="2.8" fill="#1f2937"/>
+  <circle cx="215" cy="128" r="2.8" fill="#1f2937"/>
+  <circle cx="160" cy="45" r="2.8" fill="#1f2937"/>
+  <!-- Labels -->
+  <text x="150" y="24" fill="#1f2937" font-style="italic">E, r</text>
+  <text x="270" y="95" fill="#1f2937" font-style="italic">R<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="153" y="114" fill="#1f2937" font-style="italic">R<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="153" y="155" fill="#1f2937" font-style="italic">R<tspan dy="3" font-size="10">3</tspan></text>
+  <text x="82" y="162" fill="#b91c1c" font-style="italic">R<tspan dy="3" font-size="10">4</tspan></text>
+</svg>

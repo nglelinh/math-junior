@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 205" width="455" height="205" font-family="serif" font-size="13">
+  <rect width="455" height="205" fill="#fffdf8" rx="6"/>
+  <!-- Left: 9 x 16 rectangle -->
+  <polygon points="35,50 179,50 179,86 131,86 131,122 83,122 83,158 35,158" fill="#dbeafe" fill-opacity="0.55" stroke="none"/>
+  <polygon points="179,50 227,50 227,158 83,158 83,122 131,122 131,86 179,86" fill="#fce7f3" fill-opacity="0.55" stroke="none"/>
+  <rect x="35" y="50" width="192" height="108" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <polyline points="83,158 83,122 131,122 131,86 179,86 179,50" fill="none" stroke="#b91c1c" stroke-width="2"/>
+  <text x="18" y="109" font-style="italic" fill="#1f2937">9</text>
+  <text x="55" y="175" font-style="italic" fill="#1f2937">4</text>
+  <text x="148" y="175" font-style="italic" fill="#1f2937">12</text>
+  <text x="198" y="42" font-style="italic" fill="#1f2937">4</text>
+  <text x="89" y="145" font-style="italic" fill="#b91c1c">3</text>
+  <text x="137" y="109" font-style="italic" fill="#b91c1c">3</text>
+  <text x="185" y="73" font-style="italic" fill="#b91c1c">3</text>
+  <text x="86" y="195" font-size="12" fill="#475569">Hình chữ nhật 9 × 16</text>
+
+  <!-- Arrow -->
+  <text x="242" y="108" font-size="18" fill="#64748b">→</text>
+
+  <!-- Right: 12 x 12 square -->
+  <polygon points="275,32 419,32 419,68 371,68 371,104 323,104 323,140 275,140" fill="#dbeafe" fill-opacity="0.55" stroke="none"/>
+  <polygon points="419,68 419,176 275,176 275,140 323,140 323,104 371,104 371,68" fill="#fce7f3" fill-opacity="0.55" stroke="none"/>
+  <rect x="275" y="32" width="144" height="144" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <polyline points="275,140 323,140 323,104 371,104 371,68 419,68" fill="none" stroke="#b91c1c" stroke-width="2"/>
+  <text x="303" y="195" font-size="12" fill="#475569">Hình vuông 12 × 12</text>
+</svg>

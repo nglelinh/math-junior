@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 235" width="290" height="235">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+  <rect width="290" height="235" fill="#ffffff"/>
+  <polygon points="125,35 45,200 245,200" class="line"/>
+  <polygon points="139.7,200.0 182.4,113.9 84.6,118.3" class="accent"/>
+  <line x1="125.0" y1="35.0" x2="139.7" y2="200.0" class="thin"/>
+  <line x1="45.0" y1="200.0" x2="182.4" y2="113.9" class="thin"/>
+  <line x1="245.0" y1="200.0" x2="84.6" y2="118.3" class="thin"/>
+  <circle cx="125.0" cy="35.0" r="2.5" class="pt"/>
+  <circle cx="45.0" cy="200.0" r="2.5" class="pt"/>
+  <circle cx="245.0" cy="200.0" r="2.5" class="pt"/>
+  <circle cx="139.7" cy="200.0" r="2.5" class="pt"/>
+  <circle cx="182.4" cy="113.9" r="2.5" class="pt"/>
+  <circle cx="84.6" cy="118.3" r="2.5" class="pt"/>
+  <text x="125.0" y="24.0" class="lbl" text-anchor="middle">A</text>
+  <text x="34.0" y="210.0" class="lbl" text-anchor="middle">B</text>
+  <text x="256.0" y="210.0" class="lbl" text-anchor="middle">C</text>
+  <text x="139.7" y="218.0" class="lbl" text-anchor="middle">D</text>
+  <text x="194.4" y="109.9" class="lbl" text-anchor="middle">E</text>
+  <text x="72.6" y="114.3" class="lbl" text-anchor="middle">F</text>
+</svg>
