@@ -31,3 +31,20 @@ Vertical 9:16 (`1080×1920`, `30 fps`, H.264 + AAC 256k stereo, VieNeu-TTS v3tur
 | `53_01` | `mj_5301_antiderivative.py` | `mj-5301-antiderivative.mp4` + `.vtt` |
 | `53_02` | `mj_5302_definite_integral.py` | `mj-5302-definite-integral.mp4` + `.vtt` |
 | `53_03` | `mj_5303_integral_geometry.py` | `mj-5303-integral-geometry.mp4` + `.vtt` |
+
+### Chương 54 — Vectơ và Hệ trục tọa độ Oxyz (Lớp 12, 3/3 bài)
+
+| Bài | Script | Video & Phụ đề |
+| :--- | :--- | :--- |
+| `54_01` | `mj_5401_space_vectors.py` | `mj-5401-space-vectors.mp4` + `.vtt` |
+| `54_02` | `mj_5402_oxyz_coordinates.py` | `mj-5402-oxyz-coordinates.mp4` + `.vtt` |
+| `54_03` | `mj_5403_vector_operations_oxyz.py` | `mj-5403-vector-operations-oxyz.mp4` + `.vtt` |
+
+### Chương 55 — Phương pháp tọa độ trong không gian Oxyz (Lớp 12, 4/4 bài)
+
+| Bài | Script | Video & Phụ đề |
+| :--- | :--- | :--- |
+| `55_01` | `mj_5501_plane_equation.py` | `mj-5501-plane-equation.mp4` + `.vtt` |
+| `55_02` | `mj_5502_line_equation.py` | `mj-5502-line-equation.mp4` + `.vtt` |
+| `55_03` | `mj_5503_angle_formulas.py` | `mj-5503-angle-formulas.mp4` + `.vtt` |
+| `55_04` | `mj_5504_sphere_equation.py` | `mj-5504-sphere-equation.mp4` + `.vtt` |

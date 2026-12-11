@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:06.684
+Để gắn địa chỉ số cho mọi điểm trong không gian, ta dựng hệ trục O x y z gồm ba trục đôi một vuông góc tại gốc O.
+
+2
+00:00:08.600 --> 00:00:13.444
+Trên ba trục lần lượt đặt ba vectơ đơn vị i, j, k có độ dài bằng một và vuông góc từng đôi một.
+
+3
+00:00:16.200 --> 00:00:21.817
+Lấy một điểm M bất kì. Hạ hình chiếu vuông góc lên ba trục, ta đọc được hoành độ x, tung độ y và cao độ z.
+
+4
+00:00:24.600 --> 00:00:29.832
+Theo quy tắc hình hộp, vectơ O M chính là đường chéo của hình hộp chữ nhật có ba cạnh x, y, z.
+
+5
+00:00:32.800 --> 00:00:38.448
+Khi di chuyển điểm M trong không gian, hình hộp chiếu co giãn nhịp nhàng, còn bộ ba tọa độ cập nhật ngay tức thì.
+
+6
+00:00:41.200 --> 00:00:45.919
+Nhờ đó, mọi bài toán hình học không gian đều quy về đại số với bộ ba số thực x, y, z.
