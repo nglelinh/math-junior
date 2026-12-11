@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 245" width="345" height="245">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #047857; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: #fca5a5; fill-opacity: 0.38; stroke: none; }
+    .shade-b { fill: #93c5fd; fill-opacity: 0.35; stroke: none; }
+    .pt { fill: #1e293b; }
+    .pt-r { fill: #b91c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-s { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-r { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #334155; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-weight: bold; font-size: 14px; fill: #0f172a; }
+  </style>
+  <polygon points="80,95 165,35 295,200 55,200" class="line"/>
+  <line x1="165" y1="35" x2="55" y2="200" class="blue"/>
+  <line x1="80" y1="95" x2="140.0" y2="140.0" class="accent"/>
+  <line x1="165" y1="35" x2="140.0" y2="140.0" class="dash"/>
+  <line x1="55" y1="200" x2="140.0" y2="140.0" class="dash"/>
+  <circle cx="110.0" cy="117.5" r="2.8" class="pt"/>
+  <circle cx="140.0" cy="140.0" r="2.8" class="pt-r"/>
+  <text x="170" y="37" class="lbl">B</text>
+  <text x="62" y="97" class="lbl">A</text>
+  <text x="40" y="214" class="lbl">D</text>
+  <text x="301" y="214" class="lbl">C</text>
+  <text x="96.0" y="113.5" class="lbl">E</text>
+  <text x="146.0" y="152.0" class="lbl">I</text>
+  <text x="150" y="232" class="lbl-b">Hình 3</text>
+</svg>

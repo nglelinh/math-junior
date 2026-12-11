@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111827; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bold { font-weight: bold; }
+    .line { stroke: #1f2937; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .dash { stroke: #6b7280; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1f2937; }
+    .grid { stroke: #374151; stroke-width: 1.4; fill: none; }
+    .shade { fill: #e5e7eb; }
+  </style>
+
+
+  <!-- A(130,35), B(65,180), C(265,180), D(148,180), E(138,105), F(143,145) -->
+  <!-- I reflection of E across AB: (66,76), H reflection of E across AC: (192,62), K reflection of F across BC: (143,215) -->
+  <polygon points="130,35 65,180 265,180" class="line"/>
+  <line x1="130" y1="35" x2="148" y2="180" class="aux"/>
+  <line x1="65" y1="180" x2="138" y2="105" class="line"/>
+  <line x1="65" y1="180" x2="143" y2="145" class="line"/>
+  <line x1="265" y1="180" x2="138" y2="105" class="line"/>
+  <line x1="265" y1="180" x2="143" y2="145" class="line"/>
+  <!-- Reflections -->
+  <line x1="130" y1="35" x2="66" y2="76" class="aux"/>
+  <line x1="130" y1="35" x2="192" y2="62" class="aux"/>
+  <line x1="66" y1="76" x2="192" y2="62" class="dash"/>
+  <line x1="65" y1="180" x2="66" y2="76" class="aux"/>
+  <line x1="66" y1="76" x2="143" y2="145" class="aux"/>
+  <line x1="192" y1="62" x2="143" y2="145" class="aux"/>
+  <line x1="192" y1="62" x2="265" y2="180" class="aux"/>
+  <line x1="65" y1="180" x2="143" y2="215" class="aux"/>
+  <line x1="265" y1="180" x2="143" y2="215" class="aux"/>
+  <line x1="138" y1="105" x2="143" y2="215" class="dash"/>
+  <circle cx="130" cy="35" r="2.5" class="pt"/>
+  <circle cx="65" cy="180" r="2.5" class="pt"/>
+  <circle cx="265" cy="180" r="2.5" class="pt"/>
+  <circle cx="148" cy="180" r="2.5" class="pt"/>
+  <circle cx="138" cy="105" r="2.5" class="pt"/>
+  <circle cx="143" cy="145" r="2.5" class="pt"/>
+  <circle cx="66" cy="76" r="2.5" class="pt"/>
+  <circle cx="192" cy="62" r="2.5" class="pt"/>
+  <circle cx="143" cy="215" r="2.5" class="pt"/>
+  <text x="125" y="25" class="it">A</text>
+  <text x="48" y="188" class="it">B</text>
+  <text x="272" y="188" class="it">C</text>
+  <text x="152" y="196" class="it">D</text>
+  <text x="145" y="103" class="it">E</text>
+  <text x="150" y="146" class="it">F</text>
+  <text x="51" y="75" class="it">I</text>
+  <text x="197" y="60" class="it">H</text>
+  <text x="139" y="233" class="it">K</text>
+
+</svg>

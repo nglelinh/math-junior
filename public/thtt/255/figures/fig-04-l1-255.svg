@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 155" width="360" height="155">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #047857; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: #fca5a5; fill-opacity: 0.38; stroke: none; }
+    .shade-b { fill: #93c5fd; fill-opacity: 0.35; stroke: none; }
+    .pt { fill: #1e293b; }
+    .pt-r { fill: #b91c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-s { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-r { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #334155; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-weight: bold; font-size: 14px; fill: #0f172a; }
+  </style>
+  <!-- Table surface and walls -->
+  <line x1="25" y1="125" x2="335" y2="125" class="line"/>
+  <line x1="45" y1="55" x2="45" y2="125" class="line"/>
+  <line x1="315" y1="55" x2="315" y2="125" class="line"/>
+  <!-- Springs -->
+  <line x1="45" y1="92" x2="62" y2="92" class="line"/>
+  <path d="M 62 92 L 65.2 84.0 L 68.3 92 L 71.5 100.0 L 74.7 92 L 77.8 84.0 L 81.0 92 L 84.2 100.0 L 87.3 92 L 90.5 84.0 L 93.7 92 L 96.8 100.0 L 100.0 92 L 103.2 84.0 L 106.3 92 L 109.5 100.0 L 112.7 92 L 115.8 84.0 L 119.0 92 L 122.2 100.0 L 125.3 92 L 128.5 84.0 L 131.7 92 L 134.8 100.0 L 138.0 92" class="blue"/>
+  <line x1="138" y1="92" x2="155" y2="92" class="line"/>
+  <line x1="205" y1="92" x2="222" y2="92" class="line"/>
+  <path d="M 222 92 L 225.2 84.0 L 228.3 92 L 231.5 100.0 L 234.7 92 L 237.8 84.0 L 241.0 92 L 244.2 100.0 L 247.3 92 L 250.5 84.0 L 253.7 92 L 256.8 100.0 L 260.0 92 L 263.2 84.0 L 266.3 92 L 269.5 100.0 L 272.7 92 L 275.8 84.0 L 279.0 92 L 282.2 100.0 L 285.3 92 L 288.5 84.0 L 291.7 92 L 294.8 100.0 L 298.0 92" class="blue"/>
+  <line x1="298" y1="92" x2="315" y2="92" class="line"/>
+  <!-- Mass m -->
+  <rect x="155" y="65" width="50" height="60" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="174" y="55" class="lbl">m</text>
+  <text x="90" y="72" class="lbl-r">k/2</text>
+  <text x="250" y="72" class="lbl-r">k/2</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .accent { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .euler { stroke: #0d9488; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+  </style>
+  <!-- Circumcircle O=(140,130), R=95 -->
+  <!-- A=(108, 41), B=(56, 175), C=(224, 175) -->
+  <!-- Check distances: A: (-32,-89) -> 1024+7921=8945 ~ 94.6^2; B: (-84,45) -> 7056+2025=9081 ~ 95.3^2; C: (84,45) -->
+  <!-- Midpoints: D=(140,175), E=(166,108), F=(82,108) -->
+  <!-- Orthocenter H: x=108, y: (A-B).(C-H)=0 -> (-52,134).(116, y-175)=0 -> y = 175 - 6032/134 = 130? Let's compute exact: -->
+  <!-- Vector BC = (168,0), so altitude from A is x=108. Vector AC = (116,134), altitude from B: 116(x-56)+134(y-175)=0 -->
+  <!-- At x=108: 116*52 + 134(y-175)=0 => y = 175 - 6032/134 = 130.0 -->
+  <!-- So H=(108,130)! Euler center omega = midpoint(O,H) = (124, 130), radius R/2 = 47.5 -->
+  <!-- A' on (O) opposite? Line AD: A=(108,41), D=(140,175). Dir=(32,134). Parametric: (108+32t, 41+134t). -->
+  <!-- Circle (x-140)^2+(y-130)^2=9025. At t=1.35: (151, 222) -> (-11)^2+92^2=8585; t=1.38: (152,226) -> 144+9216=9360 -> A'=(151,224) -->
+  <circle cx="140" cy="130" r="95" class="accent"/>
+  <circle cx="124" cy="130" r="47.5" class="euler"/>
+  <polygon points="108,41 56,175 224,175" class="line"/>
+  <line x1="108" y1="41" x2="151" y2="224" class="line"/>
+  <line x1="56" y1="175" x2="166" y2="108" class="line"/>
+  <line x1="224" y1="175" x2="82" y2="108" class="line"/>
+  <line x1="108" y1="41" x2="108" y2="175" class="accent"/>
+  <line x1="140" y1="130" x2="140" y2="175" class="accent"/>
+  <line x1="108" y1="130" x2="140" y2="175" class="accent"/>
+  <circle cx="108" cy="41" r="2.2" class="pt"/>
+  <circle cx="56" cy="175" r="2.2" class="pt"/>
+  <circle cx="224" cy="175" r="2.2" class="pt"/>
+  <circle cx="140" cy="130" r="2.2" class="pt"/>
+  <circle cx="108" cy="130" r="2.2" class="pt"/>
+  <circle cx="124" cy="130" r="2.2" class="pt"/>
+  <circle cx="140" cy="175" r="2.2" class="pt"/>
+  <circle cx="166" cy="108" r="2.2" class="pt"/>
+  <circle cx="82" cy="108" r="2.2" class="pt"/>
+  <circle cx="151" cy="224" r="2.2" class="pt"/>
+  <text x="103" y="33" class="lbl">A</text>
+  <text x="42" y="182" class="lbl">B</text>
+  <text x="229" y="182" class="lbl">C</text>
+  <text x="145" y="136" class="lbl">O</text>
+  <text x="95" y="128" class="lbl">H</text>
+  <text x="121" y="123" class="lbl">ω</text>
+  <text x="135" y="191" class="lbl">D</text>
+  <text x="172" y="106" class="lbl">E</text>
+  <text x="68" y="106" class="lbl">F</text>
+  <text x="155" y="236" class="lbl">A'</text>
+</svg>

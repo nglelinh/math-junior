@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 270" width="280" height="270">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111827; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bold { font-weight: bold; }
+    .line { stroke: #1f2937; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .dash { stroke: #6b7280; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1f2937; }
+    .grid { stroke: #374151; stroke-width: 1.4; fill: none; }
+    .shade { fill: #e5e7eb; }
+  </style>
+
+
+  <!-- Big square ABCD: side = 7*28 = 196. D(42,35), C(238,35), B(238,231), A(42,231) -->
+  <!-- a=3*28=84, b=4*28=112 -->
+  <!-- G on DC: DG=a=84 => G(126,35) -->
+  <!-- F on CB: CF=a=84 => F(238,119) -->
+  <!-- E on BA: BE=a=84 => E(154,231) -->
+  <!-- H on AD: AH=a=84 => H(42,147) -->
+  <!-- Also inner grid lines for rectangles: vertical at M(126,231) to G(126,35)? Wait: -->
+  <!-- Looking at page 21 figure: D top-left, G on DC (DG=a), C top-right; F on CB (CF=a), B bottom-right; -->
+  <!-- E on AB (AE=b=112 => E(154,231)), H on AD (AH=a=84 => H(42,147)) -->
+  <!-- Vertical line M-G at x=126? Let's check intersections: -->
+  <!-- Horizontal through H(42,147) to J(154,147) and vertical through E(154,231) to J(154,147) -> rect AHJE? -->
+  <!-- Horizontal through F(238,119) to L(126,119) and vertical through G(126,35) to M(126,231)? -->
+  <!-- Yes! Look at page 21: G-M is vertical (x=126), H-J is horizontal (y=147), L-F is horizontal (y=119), K is on GF/JE -->
+  <rect x="42" y="35" width="196" height="196" class="line"/>
+  <polygon points="126,35 238,119 154,231 42,147" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <!-- Internal dissection lines -->
+  <line x1="126" y1="35" x2="126" y2="231" class="dash"/>
+  <line x1="42" y1="147" x2="154" y2="147" class="dash"/>
+  <line x1="126" y1="119" x2="238" y2="119" class="dash"/>
+  <line x1="154" y1="119" x2="154" y2="231" class="dash"/>
+  <text x="30" y="32" class="it">D</text>
+  <text x="122" y="28" class="it">G</text>
+  <text x="242" y="32" class="it">C</text>
+  <text x="244" y="124" class="it">F</text>
+  <text x="242" y="242" class="it">B</text>
+  <text x="150" y="248" class="it">E</text>
+  <text x="120" y="248" class="it">M</text>
+  <text x="29" y="242" class="it">A</text>
+  <text x="26" y="152" class="it">H</text>
+  <text x="112" y="122" class="sm it">L</text>
+  <text x="158" y="114" class="sm it">K</text>
+  <text x="115" y="160" class="sm it">I</text>
+  <text x="158" y="160" class="sm it">J</text>
+  <!-- Side labels a, b, c -->
+  <text x="80" y="29" class="sm it">a</text>
+  <text x="28" y="95" class="sm it">b</text>
+  <text x="76" y="95" class="sm it">c</text>
+
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150" width="320" height="150">
+  <style>
+    text { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #1a202c; }
+    .plain { font-style: normal; }
+    .wire { stroke: #1e3a5f; stroke-width: 1.6; fill: none; }
+    .elem { stroke: #1e3a5f; stroke-width: 1.6; fill: #ffffff; }
+    .node { fill: #1e3a5f; }
+  </style>
+  <!-- A to M via R -->
+  <line x1="25" y1="75" x2="55" y2="75" class="wire"/>
+  <line x1="55" y1="75" x2="55" y2="35" class="wire"/>
+  <line x1="55" y1="35" x2="82" y2="35" class="wire"/>
+  <rect x="82" y="27" width="38" height="16" class="elem"/>
+  <line x1="120" y1="35" x2="155" y2="35" class="wire"/>
+  <!-- M to B via L (inductor coil) -->
+  <line x1="155" y1="35" x2="195" y2="35" class="wire"/>
+  <path d="M 195,35 C 195,22 207,22 207,35 C 207,22 219,22 219,35 C 219,22 231,22 231,35 C 231,22 243,22 243,35" class="wire"/>
+  <line x1="243" y1="35" x2="275" y2="35" class="wire"/>
+  <line x1="275" y1="35" x2="275" y2="75" class="wire"/>
+  <line x1="275" y1="75" x2="300" y2="75" class="wire"/>
+  <!-- M to N via C -->
+  <line x1="155" y1="35" x2="155" y2="70" class="wire"/>
+  <line x1="141" y1="70" x2="169" y2="70" class="wire"/>
+  <line x1="141" y1="78" x2="169" y2="78" class="wire"/>
+  <line x1="155" y1="78" x2="155" y2="115" class="wire"/>
+  <!-- A to N via Voltmeter V -->
+  <line x1="55" y1="75" x2="55" y2="115" class="wire"/>
+  <line x1="55" y1="115" x2="90" y2="115" class="wire"/>
+  <circle cx="105" cy="115" r="14" class="elem"/>
+  <text x="100" y="120" class="plain">V</text>
+  <line x1="119" y1="115" x2="155" y2="115" class="wire"/>
+  <!-- N to B via R -->
+  <line x1="155" y1="115" x2="198" y2="115" class="wire"/>
+  <rect x="198" y="107" width="38" height="16" class="elem"/>
+  <line x1="236" y1="115" x2="275" y2="115" class="wire"/>
+  <line x1="275" y1="115" x2="275" y2="75" class="wire"/>
+  <!-- Nodes -->
+  <circle cx="25" cy="75" r="3" class="node"/>
+  <circle cx="300" cy="75" r="3" class="node"/>
+  <circle cx="155" cy="35" r="2.8" class="node"/>
+  <circle cx="155" cy="115" r="2.8" class="node"/>
+  <circle cx="55" cy="75" r="2.5" class="node"/>
+  <circle cx="275" cy="75" r="2.5" class="node"/>
+  <!-- Labels -->
+  <text x="16" y="94">A</text>
+  <text x="295" y="94">B</text>
+  <text x="96" y="21">R</text>
+  <text x="150" y="21">M</text>
+  <text x="215" y="20">L</text>
+  <text x="174" y="79">C</text>
+  <text x="150" y="135">N</text>
+  <text x="213" y="102">R</text>
+</svg>

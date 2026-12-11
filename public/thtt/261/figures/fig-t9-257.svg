@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 215" width="280" height="215">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #1a202c; }
+    .axis { stroke: #1e3a5f; stroke-width: 1.4; fill: none; }
+    .line { stroke: #c53030; stroke-width: 1.5; fill: none; }
+    .arc { stroke: #1e3a5f; stroke-width: 1.1; fill: none; }
+  </style>
+  <line x1="50" y1="175" x2="262" y2="175" class="axis" marker-end="url(#arr)"/>
+  <line x1="50" y1="175" x2="50" y2="18" class="axis" marker-end="url(#arr)"/>
+  <polyline points="50,165 60,165 60,175" class="axis"/>
+  <line x1="50.0" y1="45.0" x2="230.0" y2="175.0" class="line"/>
+  <line x1="230.0" y1="175.0" x2="50.0" y2="110.0" class="line"/>
+  <line x1="50.0" y1="45.0" x2="140.0" y2="175.0" class="line"/>
+  <path d="M 124.0,151.7 A 24,24 0 0,0 132.0,139.7" class="arc"/>
+  <text x="260" y="192">x</text>
+  <text x="34" y="24">y</text>
+  <text x="34" y="192">C</text>
+  <text x="226" y="194">A</text>
+  <text x="33" y="50">B</text>
+  <text x="33" y="114">D</text>
+  <text x="136" y="194">E</text>
+  <text x="114.0" y="125.7">G</text>
+  <text x="133.0" y="153.7">θ</text>
+</svg>

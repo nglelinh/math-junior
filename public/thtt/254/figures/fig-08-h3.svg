@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="280" height="230">
+  <rect width="280" height="230" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <polygon points="125,28 55,140 120,202 230,128"/>
+    <line x1="125" y1="28" x2="120" y2="202"/>
+    <line x1="55" y1="140" x2="230" y2="128" stroke-dasharray="5,3"/>
+    <!-- Plane ICD -->
+    <polygon points="90,84 120,202 230,128" fill="#fee2e2" fill-opacity="0.4" stroke="#dc2626" stroke-width="1.5"/>
+  </g>
+  <g fill="#1e293b">
+    <circle cx="125" cy="28" r="2.8"/><circle cx="55" cy="140" r="2.8"/>
+    <circle cx="120" cy="202" r="2.8"/><circle cx="230" cy="128" r="2.8"/>
+    <circle cx="90" cy="84" r="3" fill="#dc2626"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="15" fill="#0f172a">
+    <text x="120" y="20">A</text>
+    <text x="38" y="145">B</text>
+    <text x="115" y="220">C</text>
+    <text x="237" y="133">D</text>
+    <text x="73" y="84" fill="#dc2626">I</text>
+  </g>
+</svg>

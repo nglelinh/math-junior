@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 190" width="290" height="190">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c53030"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: "Times New Roman", serif; font-size: 13px; font-style: italic; fill: #1a202c; }
+    .sub { font-size: 9px; font-style: normal; }
+    .vec { stroke: #1e3a5f; stroke-width: 1.6; fill: none; }
+    .vecRed { stroke: #c53030; stroke-width: 1.7; fill: none; }
+    .dash { stroke: #718096; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <!-- Horizontal axis U_MB -->
+  <line x1="35" y1="75" x2="235" y2="75" class="vec" marker-end="url(#arr2)"/>
+  <!-- U_AM along horizontal -->
+  <line x1="35" y1="75" x2="125" y2="75" class="vecRed" marker-end="url(#arrRed)"/>
+  <!-- I along horizontal -->
+  <line x1="35" y1="75" x2="92" y2="75" class="vec" marker-end="url(#arr2)"/>
+  <!-- I_C at +45 deg -->
+  <line x1="35" y1="75" x2="90" y2="20" class="vec" marker-end="url(#arr2)"/>
+  <!-- I_L at -45 deg -->
+  <line x1="35" y1="75" x2="72" y2="112" class="vec" marker-end="url(#arr2)"/>
+  <!-- U_MN at -45 deg (length ~113) -->
+  <line x1="35" y1="75" x2="125" y2="165" class="vecRed" marker-end="url(#arrRed)"/>
+  <!-- U_AN = U_AM + U_MN -->
+  <line x1="125" y1="75" x2="215" y2="165" class="dash"/>
+  <line x1="125" y1="165" x2="215" y2="165" class="dash"/>
+  <line x1="35" y1="75" x2="215" y2="165" class="vec" marker-end="url(#arr2)"/>
+  <!-- Angle arcs -->
+  <path d="M 65,75 A 30,30 0 0,0 56,54" stroke="#4a5568" stroke-width="1" fill="none"/>
+  <path d="M 65,75 A 30,30 0 0,1 56,96" stroke="#4a5568" stroke-width="1" fill="none"/>
+  <!-- Labels -->
+  <text x="95" y="24">I<tspan class="sub" dy="3">C</tspan></text>
+  <text x="86" y="65">I</text>
+  <text x="115" y="65">U<tspan class="sub" dy="3">AM</tspan></text>
+  <text x="225" y="92">U<tspan class="sub" dy="3">MB</tspan></text>
+  <text x="58" y="124">I<tspan class="sub" dy="3">L</tspan></text>
+  <text x="116" y="182">U<tspan class="sub" dy="3">MN</tspan></text>
+  <text x="218" y="176">U<tspan class="sub" dy="3">AN</tspan></text>
+  <text x="64" y="60" style="font-size:11px;font-style:normal;">π/4</text>
+  <text x="72" y="95" style="font-size:11px;font-style:normal;">π/4</text>
+</svg>

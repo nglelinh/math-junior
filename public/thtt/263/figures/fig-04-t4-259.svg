@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260">
+
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .line-accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; }
+    .line-blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sub { font-size: 10px; }
+  </style>
+
+  <rect width="340" height="260" fill="#ffffff"/>
+  <circle cx="70.0" cy="135.0" r="90.0" class="line"/>
+  <circle cx="210.0" cy="175.0" r="50.0" class="line"/>
+  <!-- Tangents -->
+  <line x1="45.0" y1="225.0" x2="235.0" y2="225.0" class="line"/>
+  <line x1="160.0" y1="235.0" x2="160.0" y2="110.0" class="line"/>
+  <line x1="105.0" y1="237.0" x2="189.5" y2="131.6" class="line"/>
+  <!-- Center line and radii -->
+  <line x1="70.0" y1="135.0" x2="210.0" y2="175.0" class="line"/>
+  <line x1="70.0" y1="135.0" x2="70.0" y2="225.0" class="dashed"/>
+  <line x1="70.0" y1="135.0" x2="160.0" y2="135.0" class="dashed"/>
+  <line x1="210.0" y1="175.0" x2="210.0" y2="225.0" class="dashed"/>
+  <line x1="210.0" y1="175.0" x2="160.0" y2="175.0" class="dashed"/>
+  <!-- Triangle AP1P2 and altitude AH -->
+  <polygon points="160.0,225.0 146.4,182.5 167.5,148.6" fill="#fee2e2" fill-opacity="0.45" stroke="#b91c1c" stroke-width="1.6"/>
+  <line x1="160.0" y1="225.0" x2="131.2" y2="207.1" class="line-blue"/>
+  <!-- Points -->
+  <circle cx="70.0" cy="135.0" r="2.6" class="pt"/><circle cx="210.0" cy="175.0" r="2.6" class="pt"/><circle cx="70.0" cy="225.0" r="2.6" class="pt"/><circle cx="210.0" cy="225.0" r="2.6" class="pt"/><circle cx="160.0" cy="225.0" r="2.6" class="pt"/><circle cx="160.0" cy="135.0" r="2.6" class="pt"/><circle cx="160.0" cy="175.0" r="2.6" class="pt"/><circle cx="160.0" cy="160.7" r="2.6" class="pt"/><circle cx="146.4" cy="182.5" r="2.6" class="pt"/><circle cx="167.5" cy="148.6" r="2.6" class="pt"/><circle cx="120.0" cy="225.0" r="2.6" class="pt"/><circle cx="131.2" cy="207.1" r="2.6" class="pt"/>
+  <text x="52.0" y="129.0" class="lbl">O<tspan dy="3" class="lbl-sub">1</tspan></text>
+  <text x="217.0" y="180.0" class="lbl">O<tspan dy="3" class="lbl-sub">2</tspan></text>
+  <text x="62.0" y="243.0" class="lbl">M<tspan dy="3" class="lbl-sub">1</tspan></text>
+  <text x="204.0" y="243.0" class="lbl">M<tspan dy="3" class="lbl-sub">2</tspan></text>
+  <text x="155.0" y="243.0" class="lbl">A</text>
+  <text x="114.0" y="243.0" class="lbl">E</text>
+  <text x="140.0" y="131.0" class="lbl">N<tspan dy="3" class="lbl-sub">1</tspan></text>
+  <text x="166.0" y="187.0" class="lbl">N<tspan dy="3" class="lbl-sub">2</tspan></text>
+  <text x="166.0" y="154.7" class="lbl">K</text>
+  <text x="126.4" y="180.5" class="lbl">P<tspan dy="3" class="lbl-sub">1</tspan></text>
+  <text x="173.5" y="146.6" class="lbl">P<tspan dy="3" class="lbl-sub">2</tspan></text>
+  <text x="117.2" y="221.1" class="lbl">H</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111827; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bold { font-weight: bold; }
+    .line { stroke: #1f2937; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .dash { stroke: #6b7280; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1f2937; }
+    .grid { stroke: #374151; stroke-width: 1.4; fill: none; }
+    .shade { fill: #e5e7eb; }
+  </style>
+
+
+  <!-- Circle O(130,125), R=85 -->
+  <!-- A(130,40), B(56,168), C(204,168) -> AD vertical, D(130,168) -->
+  <circle cx="130" cy="125" r="85" class="line"/>
+  <polygon points="130,40 56,168 204,168" class="line"/>
+  <line x1="130" y1="40" x2="130" y2="168" class="aux"/>
+  <line x1="130" y1="125" x2="56" y2="168" class="accent"/>
+  <line x1="130" y1="125" x2="204" y2="168" class="dash"/>
+  <circle cx="130" cy="125" r="2.5" class="pt"/>
+  <circle cx="130" cy="40" r="2.5" class="pt"/>
+  <circle cx="56" cy="168" r="2.5" class="pt"/>
+  <circle cx="204" cy="168" r="2.5" class="pt"/>
+  <circle cx="130" cy="168" r="2.5" class="pt"/>
+  <text x="125" y="32" class="it">A</text>
+  <text x="41" y="176" class="it">B</text>
+  <text x="208" y="176" class="it">C</text>
+  <text x="125" y="185" class="it">D</text>
+  <text x="136" y="123" class="it">O</text>
+  <text x="74" y="102" class="sm">50</text>
+  <text x="172" y="102" class="sm">50</text>
+  <text x="86" y="183" class="sm">30</text>
+  <text x="90" y="142" class="sm it">r</text>
+
+</svg>

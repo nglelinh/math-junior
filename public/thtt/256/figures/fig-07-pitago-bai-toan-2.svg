@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195" width="260" height="195">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111827; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bold { font-weight: bold; }
+    .line { stroke: #1f2937; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .dash { stroke: #6b7280; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1f2937; }
+    .grid { stroke: #374151; stroke-width: 1.4; fill: none; }
+    .shade { fill: #e5e7eb; }
+  </style>
+
+
+  <!-- Vertical stem from (80,160) up to (80,30); break at (80,95) -->
+  <line x1="80" y1="30" x2="80" y2="95" class="dash"/>
+  <polygon points="80,95 80,160 185,160" class="line"/>
+  <polyline points="80,150 90,150 90,160" class="line"/>
+  <text x="86" y="34" class="sm">ngọn tre</text>
+  <text x="86" y="92" class="sm">chỗ gãy</text>
+  <text x="64" y="178" class="sm">gốc tre</text>
+  <text x="64" y="68" class="it">c</text>
+  <text x="64" y="132" class="it">b</text>
+  <text x="138" y="122" class="it">c</text>
+  <text x="128" y="175" class="it">a</text>
+
+</svg>

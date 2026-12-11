@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 140" width="540" height="140">
+  <rect width="540" height="140" fill="#ffffff"/>
+  <!-- Case 1: Balanced -->
+  <g transform="translate(15, 10)">
+    <polygon points="75,95 67,110 83,110" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="25" y1="95" x2="125" y2="95" stroke="#1e293b" stroke-width="2"/>
+    <line x1="25" y1="95" x2="25" y2="75" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="125" y1="95" x2="125" y2="75" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="5" y1="75" x2="45" y2="75" stroke="#2563eb" stroke-width="2"/>
+    <line x1="105" y1="75" x2="145" y2="75" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="16" cy="65" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+    <line x1="11" y1="60" x2="21" y2="70" stroke="#2563eb" stroke-width="1.2"/>
+    <line x1="21" y1="60" x2="11" y2="70" stroke="#2563eb" stroke-width="1.2"/>
+    <circle cx="34" cy="65" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="116" cy="65" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="134" cy="65" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    <g font-family="serif" font-size="12" fill="#0f172a" text-anchor="middle">
+      <text x="34" y="52">O<tspan dy="2" font-size="9">1</tspan></text>
+      <text x="116" y="52">O<tspan dy="2" font-size="9">2</tspan></text>
+      <text x="134" y="52">O<tspan dy="2" font-size="9">3</tspan></text>
+      <text x="25" y="112" font-style="italic">A</text>
+      <text x="125" y="112" font-style="italic">B</text>
+      <text x="75" y="126" font-size="11" fill="#475569">1. Thăng bằng</text>
+    </g>
+  </g>
+  <!-- Case 2: A heavier than B -->
+  <g transform="translate(195, 10)">
+    <polygon points="75,95 67,110 83,110" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="25" y1="103" x2="125" y2="87" stroke="#1e293b" stroke-width="2"/>
+    <line x1="25" y1="103" x2="25" y2="83" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="125" y1="87" x2="125" y2="67" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="5" y1="83" x2="45" y2="83" stroke="#2563eb" stroke-width="2"/>
+    <line x1="105" y1="67" x2="145" y2="67" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="16" cy="73" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+    <line x1="11" y1="68" x2="21" y2="78" stroke="#2563eb" stroke-width="1.2"/>
+    <line x1="21" y1="68" x2="11" y2="78" stroke="#2563eb" stroke-width="1.2"/>
+    <circle cx="34" cy="73" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="116" cy="57" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="134" cy="57" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    <g font-family="serif" font-size="12" fill="#0f172a" text-anchor="middle">
+      <text x="34" y="60">O<tspan dy="2" font-size="9">1</tspan></text>
+      <text x="116" y="44">O<tspan dy="2" font-size="9">2</tspan></text>
+      <text x="134" y="44">O<tspan dy="2" font-size="9">3</tspan></text>
+      <text x="25" y="116" font-style="italic">A</text>
+      <text x="125" y="106" font-style="italic">B</text>
+      <text x="75" y="126" font-size="11" fill="#475569">2. Đĩa A nặng hơn</text>
+    </g>
+  </g>
+  <!-- Case 3: B heavier than A -->
+  <g transform="translate(375, 10)">
+    <polygon points="75,95 67,110 83,110" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="25" y1="87" x2="125" y2="103" stroke="#1e293b" stroke-width="2"/>
+    <line x1="25" y1="87" x2="25" y2="67" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="125" y1="103" x2="125" y2="83" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="5" y1="67" x2="45" y2="67" stroke="#2563eb" stroke-width="2"/>
+    <line x1="105" y1="83" x2="145" y2="83" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="16" cy="57" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+    <line x1="11" y1="52" x2="21" y2="62" stroke="#2563eb" stroke-width="1.2"/>
+    <line x1="21" y1="52" x2="11" y2="62" stroke="#2563eb" stroke-width="1.2"/>
+    <circle cx="34" cy="57" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="116" cy="73" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="134" cy="73" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"/>
+    <g font-family="serif" font-size="12" fill="#0f172a" text-anchor="middle">
+      <text x="34" y="44">O<tspan dy="2" font-size="9">1</tspan></text>
+      <text x="116" y="60">O<tspan dy="2" font-size="9">2</tspan></text>
+      <text x="134" y="60">O<tspan dy="2" font-size="9">3</tspan></text>
+      <text x="25" y="106" font-style="italic">A</text>
+      <text x="125" y="116" font-style="italic">B</text>
+      <text x="75" y="126" font-size="11" fill="#475569">3. Đĩa B nặng hơn</text>
+    </g>
+  </g>
+</svg>
