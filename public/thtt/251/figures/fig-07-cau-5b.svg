@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 185" width="310" height="185">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-red { fill: #fee2e2; fill-opacity: 0.45; stroke: #dc2626; stroke-width: 1.4; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <rect width="310" height="185" fill="#ffffff"/>
+  <line x1="35.0" y1="95.0" x2="290.0" y2="95.0" class="line"/>
+  <line x1="42.0" y1="165.0" x2="262.0" y2="23.0" class="line"/>
+  <line x1="232.0" y1="42.0" x2="255.0" y2="95.0" class="accent"/>
+  <line x1="68.0" y1="148.0" x2="255.0" y2="95.0" class="red"/>
+  <circle cx="150.0" cy="95.0" r="2.6" class="pt"/>
+  <circle cx="255.0" cy="95.0" r="2.6" class="pt"/>
+  <circle cx="232.0" cy="42.0" r="2.6" class="pt"/>
+  <circle cx="68.0" cy="148.0" r="2.6" class="pt"/>
+  <text x="138.0" y="87.0" class="lbl">B</text>
+  <text x="261.0" y="111.0" class="lbl">N</text>
+  <text x="210.0" y="36.0" class="lbl">M'</text>
+  <text x="46.0" y="144.0" class="lbl">M'₁</text>
+</svg>

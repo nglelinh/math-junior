@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 188" width="200" height="188">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.42; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-water { fill: #bae6fd; fill-opacity: 0.45; stroke: none; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12.5px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 11.5px; fill: #0f172a; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="200" height="188" fill="#ffffff"/>
+  <rect x="82" y="34" width="38" height="20" class="fill-soft"/>
+  <text x="101" y="48" class="lbl-sm" text-anchor="middle">m<tspan dy="3" font-size="9">0</tspan></text>
+  <line x1="101" y1="34" x2="101" y2="12" class="red" marker-end="url(#arr-red)"/>
+  <text x="108" y="23" class="lbl">v<tspan dy="3" font-size="10">0</tspan></text>
+  <path d="M 101 54 C 76 76, 128 96, 101 138" class="accent"/>
+  <text x="118" y="102" class="lbl">l</text>
+  <rect x="82" y="138" width="38" height="20" class="fill-soft"/>
+  <text x="101" y="152" class="lbl-sm" text-anchor="middle">m</text>
+  <line x1="20" y1="158" x2="180" y2="158" class="line"/>
+  <line x1="28" y1="158" x2="21" y2="165" class="thin"/>
+  <line x1="40" y1="158" x2="33" y2="165" class="thin"/>
+  <line x1="52" y1="158" x2="45" y2="165" class="thin"/>
+  <line x1="64" y1="158" x2="57" y2="165" class="thin"/>
+  <line x1="76" y1="158" x2="69" y2="165" class="thin"/>
+  <line x1="88" y1="158" x2="81" y2="165" class="thin"/>
+  <line x1="100" y1="158" x2="93" y2="165" class="thin"/>
+  <line x1="112" y1="158" x2="105" y2="165" class="thin"/>
+  <line x1="124" y1="158" x2="117" y2="165" class="thin"/>
+  <line x1="136" y1="158" x2="129" y2="165" class="thin"/>
+  <line x1="148" y1="158" x2="141" y2="165" class="thin"/>
+  <line x1="160" y1="158" x2="153" y2="165" class="thin"/>
+  <line x1="172" y1="158" x2="165" y2="165" class="thin"/>
+  <text x="22" y="176" class="lbl">A</text>
+  <text x="168" y="176" class="lbl">B</text>
+</svg>

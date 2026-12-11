@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 198" width="230" height="198">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.42; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-water { fill: #bae6fd; fill-opacity: 0.45; stroke: none; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12.5px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 11.5px; fill: #0f172a; }
+  </style>
+
+  <rect width="230" height="198" fill="#ffffff"/>
+  <circle cx="115.0" cy="96.0" r="72.0" class="accent"/>
+  <polygon points="70.1,39.7 43.0,96.0 179.9,64.8" class="line"/>
+  <line x1="70.1" y1="39.7" x2="70.1" y2="152.3" class="accent"/>
+  <line x1="43.0" y1="96.0" x2="70.1" y2="152.3" class="accent"/>
+  <line x1="179.9" y1="64.8" x2="70.1" y2="152.3" class="accent"/>
+  <circle cx="115.0" cy="96.0" r="2.2" class="pt"/>
+  <circle cx="70.1" cy="39.7" r="2.2" class="pt"/>
+  <circle cx="43.0" cy="96.0" r="2.2" class="pt"/>
+  <circle cx="179.9" cy="64.8" r="2.2" class="pt"/>
+  <circle cx="70.1" cy="152.3" r="2.2" class="pt-accent"/>
+  <text x="58.1" y="32.7" class="lbl">A</text>
+  <text x="27.0" y="101.0" class="lbl">B</text>
+  <text x="185.9" y="68.8" class="lbl">C</text>
+  <text x="58.1" y="168.3" class="lbl">D</text>
+  <text x="120.0" y="110.0" class="lbl-sm">O</text>
+  <text x="57.0" y="89.0" class="lbl-sm">2α</text>
+  <text x="57.0" y="110.0" class="lbl-sm">3α</text>
+  <text x="149.9" y="59.8" class="lbl-sm">α</text>
+  <text x="151.9" y="79.8" class="lbl-sm">α</text>
+  <text x="80.1" y="140.3" class="lbl-sm">2α</text>
+  <text x="115.0" y="190" class="lbl-sm" text-anchor="middle">h.2</text>
+</svg>

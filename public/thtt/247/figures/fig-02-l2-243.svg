@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260">
+<style>
+  .bg { fill: #ffffff; }
+  .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+  .accent2 { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+  .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+  .fill-red { fill: #fee2e2; fill-opacity: 0.45; }
+  .pt { fill: #0f172a; }
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 12.5px; }
+</style>
+<rect width="380" height="260" class="bg"/>
+<!-- Top branch: Source (E, r) and R1 -->
+<line x1="55" y1="55" x2="125" y2="55" class="line"/>
+<!-- Battery -->
+<line x1="125" y1="40" x2="125" y2="70" class="line" style="stroke-width:2.2;"/>
+<line x1="135" y1="47" x2="135" y2="63" class="line" style="stroke-width:3.5;"/>
+<line x1="135" y1="55" x2="210" y2="55" class="line"/>
+<text x="112.0" y="34.0">E, r</text>
+<!-- R1 -->
+<rect x="210" y="45" width="60" height="20" class="line fill-soft"/>
+<text x="232.0" y="38.0">R&#x2081;</text>
+<line x1="270" y1="55" x2="325" y2="55" class="line"/>
+<!-- Vertical rails A and B -->
+<line x1="55" y1="55" x2="55" y2="205" class="line"/>
+<line x1="325" y1="55" x2="325" y2="205" class="line"/>
+<circle cx="55.0" cy="120.0" r="2.6" class="pt"/><circle cx="325.0" cy="120.0" r="2.6" class="pt"/>
+<text x="36.0" y="125.0">A</text><text x="335.0" y="125.0">B</text>
+<!-- Middle branch: R2 and R3 -->
+<line x1="55" y1="120" x2="90" y2="120" class="line"/>
+<rect x="90" y="110" width="60" height="20" class="line fill-soft"/>
+<text x="112.0" y="103.0">R&#x2082;</text>
+<line x1="150" y1="120" x2="230" y2="120" class="line"/>
+<rect x="230" y="110" width="60" height="20" class="line fill-soft"/>
+<text x="252.0" y="103.0">R&#x2083;</text>
+<line x1="290" y1="120" x2="325" y2="120" class="line"/>
+<!-- Vertical variable resistor Rb between mid-node and C -->
+<circle cx="190.0" cy="120.0" r="2.6" class="pt"/><circle cx="190.0" cy="205.0" r="2.6" class="pt"/>
+<line x1="190" y1="120" x2="190" y2="138" class="line"/>
+<rect x="181" y="138" width="18" height="48" class="line fill-soft"/>
+<line x1="190" y1="186" x2="190" y2="205" class="line"/>
+<!-- Slider arrow for Rb -->
+<line x1="210" y1="162" x2="199" y2="162" class="accent2"/>
+<polyline points="204,158 199,162 204,166" class="accent2"/>
+<line x1="210" y1="162" x2="210" y2="205" class="thin"/>
+<text x="155.0" y="168.0">R&#x1D47;</text>
+<text x="185.0" y="224.0">C</text>
+<!-- Bottom branch: Lamp D and Ammeter A -->
+<line x1="55" y1="205" x2="110" y2="205" class="line"/>
+<circle cx="125" cy="205" r="15" class="line fill-red"/>
+<line x1="115" y1="195" x2="135" y2="215" class="line"/>
+<line x1="135" y1="195" x2="115" y2="215" class="line"/>
+<text x="119.0" y="183.0">D</text>
+<line x1="140" y1="205" x2="245" y2="205" class="line"/>
+<circle cx="260" cy="205" r="15" class="line fill-soft"/>
+<text x="254.0" y="210.0" class="rm">A</text>
+<line x1="275" y1="205" x2="325" y2="205" class="line"/>
+
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 170" width="300" height="170">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 1.4; }
+    .pt { fill: #0f172a; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .num { font-family: system-ui, sans-serif; font-size: 12px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <ellipse cx="150" cy="88" rx="100" ry="48" transform="rotate(-10 150 88)" class="accent"/>
+  <!-- Chord BC through A -->
+  <line x1="40" y1="88" x2="258" y2="30" class="red"/>
+  <!-- Parallel diameter B0C0 through O -->
+  <line x1="42" y1="117" x2="262" y2="59" class="line"/>
+  <circle cx="150" cy="88" r="2.5" class="pt"/>
+  <circle cx="145" cy="60" r="2.5" class="pt"/>
+  <text x="148" y="106" class="lbl">O</text>
+  <text x="142" y="53" class="lbl">A</text>
+  <text x="72" y="72" class="lbl">B</text>
+  <text x="208" y="36" class="lbl">C</text>
+  <text x="58" y="128" class="lbl">B₀</text>
+  <text x="247" y="78" class="lbl">C₀</text>
+
+</svg>

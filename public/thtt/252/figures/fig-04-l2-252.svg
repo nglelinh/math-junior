@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.15; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.35; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; font-style: italic; }
+    .rm { font-style: normal; font-size: 13px; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Left diagram (Cách 1) -->
+  <text x="85" y="20" class="rm">Sơ đồ 1</text>
+  <!-- Battery E, r -->
+  <line x1="35" y1="45" x2="105" y2="45" class="line"/>
+  <line x1="105" y1="35" x2="105" y2="55" class="line"/>
+  <line x1="113" y1="40" x2="113" y2="50" stroke="#1e293b" stroke-width="3"/>
+  <line x1="113" y1="45" x2="185" y2="45" class="line"/>
+  <text x="98" y="32">E, r</text>
+  <!-- Down to B and D -->
+  <line x1="35" y1="45" x2="35" y2="115" class="line"/>
+  <line x1="185" y1="45" x2="185" y2="165" class="line"/>
+  <text x="20" y="92">B</text>
+  <text x="192" y="92">D</text>
+  <!-- Top row: B -> A -> C -> A -> D -->
+  <line x1="35" y1="85" x2="185" y2="85" class="line"/>
+  <line x1="35" y1="115" x2="108" y2="115" class="line"/>
+  <line x1="108" y1="85" x2="108" y2="165" class="line"/>
+  <line x1="108" y1="115" x2="185" y2="115" class="line"/>
+  <line x1="108" y1="140" x2="185" y2="140" class="line"/>
+  <line x1="108" y1="165" x2="185" y2="165" class="line"/>
+  <text x="103" y="75">C</text>
+  <circle cx="70" cy="85" r="11" class="line" fill="#ffffff"/><text x="65" y="90" class="rm">A</text>
+  <circle cx="70" cy="115" r="11" class="line" fill="#ffffff"/><text x="65" y="120" class="rm">A</text>
+  <circle cx="146" cy="85" r="11" class="line" fill="#ffffff"/><text x="141" y="90" class="rm">A</text>
+  <circle cx="146" cy="115" r="11" class="line" fill="#ffffff"/><text x="141" y="120" class="rm">V</text>
+  <circle cx="146" cy="140" r="11" class="line" fill="#ffffff"/><text x="141" y="145" class="rm">V</text>
+  <circle cx="146" cy="165" r="11" class="line" fill="#ffffff"/><text x="141" y="170" class="rm">V</text>
+
+  <!-- Right diagram (Cách 2) -->
+  <text x="290" y="20" class="rm">Sơ đồ 2</text>
+  <line x1="255" y1="45" x2="310" y2="45" class="line"/>
+  <line x1="310" y1="35" x2="310" y2="55" class="line"/>
+  <line x1="318" y1="40" x2="318" y2="50" stroke="#1e293b" stroke-width="3"/>
+  <line x1="318" y1="45" x2="375" y2="45" class="line"/>
+  <text x="302" y="32">E, r</text>
+  <line x1="255" y1="45" x2="255" y2="195" class="line"/>
+  <line x1="375" y1="45" x2="375" y2="195" class="line"/>
+  <text x="238" y="72">M</text>
+  <text x="382" y="72">N</text>
+  <line x1="255" y1="70" x2="375" y2="70" class="line"/>
+  <line x1="255" y1="95" x2="375" y2="95" class="line"/>
+  <line x1="255" y1="120" x2="375" y2="120" class="line"/>
+  <line x1="255" y1="145" x2="375" y2="145" class="line"/>
+  <line x1="255" y1="170" x2="375" y2="170" class="line"/>
+  <line x1="255" y1="195" x2="375" y2="195" class="line"/>
+  <circle cx="315" cy="70" r="11" class="line" fill="#ffffff"/><text x="310" y="75" class="rm">A</text>
+  <circle cx="315" cy="95" r="11" class="line" fill="#ffffff"/><text x="310" y="100" class="rm">A</text>
+  <circle cx="315" cy="120" r="11" class="line" fill="#ffffff"/><text x="310" y="125" class="rm">A</text>
+  <circle cx="315" cy="145" r="11" class="line" fill="#ffffff"/><text x="310" y="150" class="rm">V</text>
+  <circle cx="315" cy="170" r="11" class="line" fill="#ffffff"/><text x="310" y="175" class="rm">V</text>
+  <circle cx="315" cy="195" r="11" class="line" fill="#ffffff"/><text x="310" y="200" class="rm">V</text>
+
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 270" width="100%" height="100%">
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+    .lbl { font-size: 15px; font-style: italic; }
+    .lbl-sm { font-size: 13px; font-style: italic; }
+    .lbl-reg { font-size: 13px; font-style: normal; }
+    .solid { stroke: #1a1a1a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #444; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #555; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .axis { stroke: #1a1a1a; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Hidden edges -->
+  <line x1="105" y1="175" x2="255" y2="175" class="dash"/>
+  <line x1="105" y1="175" x2="55" y2="240" class="dash"/>
+  <line x1="105" y1="175" x2="105" y2="35" class="dash"/>
+  <!-- Visible edges -->
+  <line x1="55" y1="240" x2="205" y2="240" class="solid"/>
+  <line x1="205" y1="240" x2="255" y2="175" class="solid"/>
+  <line x1="105" y1="35" x2="55" y2="240" class="solid"/>
+  <line x1="105" y1="35" x2="205" y2="240" class="solid"/>
+  <line x1="105" y1="35" x2="255" y2="175" class="solid"/>
+  <!-- Section MNCD -->
+  <polygon points="105,112 187.5,112 205,240 55,240" fill="#fee2e2" fill-opacity="0.35" stroke="none"/>
+  <line x1="105" y1="112" x2="187.5" y2="112" class="accent" stroke-dasharray="5,3"/>
+  <line x1="105" y1="112" x2="55" y2="240" class="accent" stroke-dasharray="5,3"/>
+  <line x1="187.5" y1="112" x2="205" y2="240" class="accent"/>
+  <line x1="55" y1="240" x2="205" y2="240" class="accent"/>
+  <!-- Right angle mark at A -->
+  <path d="M 105 163 L 117 163 L 117 175" class="thin"/>
+  <!-- Points -->
+  <circle cx="105" cy="35" r="2.8" class="pt"/>
+  <circle cx="105" cy="175" r="2.8" class="pt"/>
+  <circle cx="255" cy="175" r="2.8" class="pt"/>
+  <circle cx="205" cy="240" r="2.8" class="pt"/>
+  <circle cx="55" cy="240" r="2.8" class="pt"/>
+  <circle cx="105" cy="112" r="2.8" fill="#b91c1c"/>
+  <circle cx="187.5" cy="112" r="2.8" fill="#b91c1c"/>
+  <!-- Labels -->
+  <text x="100" y="25" class="lbl">S</text>
+  <text x="112" y="170" class="lbl">A</text>
+  <text x="262" y="180" class="lbl">B</text>
+  <text x="208" y="256" class="lbl">C</text>
+  <text x="40" y="256" class="lbl">D</text>
+  <text x="86" y="114" class="lbl">M</text>
+  <text x="195" y="110" class="lbl">N</text>
+  <text x="111" y="148" class="lbl-sm">x</text>
+
+</svg>

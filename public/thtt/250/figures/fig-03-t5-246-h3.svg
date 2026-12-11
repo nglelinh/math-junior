@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 185" width="260" height="185">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.42; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-water { fill: #bae6fd; fill-opacity: 0.45; stroke: none; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12.5px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 11.5px; fill: #0f172a; }
+  </style>
+
+  <rect width="260" height="185" fill="#ffffff"/>
+  <polygon points="165.0,26.0 35.0,148.0 225.0,148.0" class="line"/>
+  <line x1="165.0" y1="26.0" x2="142.8" y2="148.0" class="accent"/>
+  <circle cx="165.0" cy="26.0" r="2.2" class="pt"/>
+  <circle cx="35.0" cy="148.0" r="2.2" class="pt"/>
+  <circle cx="225.0" cy="148.0" r="2.2" class="pt"/>
+  <circle cx="142.8" cy="148.0" r="2.2" class="pt-accent"/>
+  <text x="161.0" y="18.0" class="lbl">A</text>
+  <text x="20.0" y="153.0" class="lbl">B</text>
+  <text x="231.0" y="153.0" class="lbl">C</text>
+  <text x="137.8" y="164.0" class="lbl">D</text>
+  <text x="130" y="176" class="lbl-sm" text-anchor="middle">h.3</text>
+</svg>

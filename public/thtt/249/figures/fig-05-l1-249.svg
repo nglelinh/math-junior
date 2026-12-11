@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 178" width="305" height="178">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #16a34a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.35; stroke: #0284c7; stroke-width: 1.4; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <rect width="305" height="178" fill="#ffffff"/>
+  <path d="M 105,35 A 55,55 0 0,0 105,145 L 255,145 L 255,35 Z" class="fill-soft"/>
+  <path d="M 105,35 A 55,55 0 0,0 105,145 L 255,145 L 255,35 Z" class="line"/>
+  <line x1="105" y1="35" x2="105" y2="145" class="dash"/>
+  <line x1="25" y1="90" x2="280" y2="90" class="accent"/>
+  <circle cx="50.0" cy="90.0" r="3" class="pt-red"/>
+  <circle cx="105.0" cy="90.0" r="2.8" class="pt-accent"/>
+  <circle cx="255.0" cy="90.0" r="3" class="pt-red"/>
+  <circle cx="105.0" cy="35.0" r="2.4" class="pt"/>
+  <circle cx="105.0" cy="145.0" r="2.4" class="pt"/>
+  <circle cx="255.0" cy="35.0" r="2.4" class="pt"/>
+  <circle cx="255.0" cy="145.0" r="2.4" class="pt"/>
+  <text x="38.0" y="83.0" text-anchor="middle" class="lbl">O</text>
+  <text x="96.0" y="107.0" text-anchor="middle" class="lbl">C</text>
+  <text x="268.0" y="84.0" text-anchor="middle" class="lbl">O'</text>
+  <text x="105.0" y="25.0" text-anchor="middle" class="lbl">M</text>
+  <text x="105.0" y="163.0" text-anchor="middle" class="lbl">N</text>
+  <text x="255.0" y="25.0" text-anchor="middle" class="lbl">M'</text>
+  <text x="255.0" y="163.0" text-anchor="middle" class="lbl">N'</text>
+</svg>
