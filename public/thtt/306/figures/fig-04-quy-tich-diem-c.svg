@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 240" font-family="DejaVu Serif, Georgia, serif">
+  <line x1="120" y1="145" x2="255" y2="145" stroke="#1a7ea0" stroke-width="1.5"/>
+  <line x1="120" y1="145" x2="100" y2="35" stroke="#1a7ea0" stroke-width="1.5"/>
+  <!-- Equilateral PAE, PAE' -->
+  <polygon points="120,145 185,145 152.5,88.7" fill="none" stroke="#1a7ea0" stroke-width="1.3"/>
+  <polygon points="120,145 185,145 152.5,201.3" fill="none" stroke="#1a7ea0" stroke-width="1.3"/>
+  <!-- Equilateral ABC, ABC' -->
+  <polygon points="185,145 106.1,66.2 213.8,37.3" fill="none" stroke="#1a7ea0" stroke-width="1.6"/>
+  <polygon points="185,145 106.1,66.2 77.3,173.9" fill="none" stroke="#1a7ea0" stroke-width="1.4"/>
+  <!-- Rays Et and E't' -->
+  <line x1="152.5" y1="88.7" x2="258.8" y2="12.3" stroke="#2d7a4d" stroke-width="1.5"/>
+  <line x1="152.5" y1="201.3" x2="37.3" y2="161.9" stroke="#2d7a4d" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="255" y="158" font-size="13" font-style="italic" fill="#1a5c73">x</text>
+  <text x="90" y="38" font-size="13" font-style="italic" fill="#1a5c73">y</text>
+  <text x="106" y="158" font-size="13" font-style="italic" fill="#1a5c73">P</text>
+  <text x="189" y="160" font-size="13" font-style="italic" fill="#1a5c73">A</text>
+  <text x="91.1" y="70.2" font-size="13" font-style="italic" fill="#1a5c73">B</text>
+  <text x="146.5" y="80.7" font-size="13" font-style="italic" fill="#2d7a4d">E</text>
+  <text x="156.5" y="215.3" font-size="13" font-style="italic" fill="#2d7a4d">E'</text>
+  <text x="209.8" y="29.3" font-size="13" font-style="italic" fill="#1a5c73">C</text>
+  <text x="65.3" y="188.9" font-size="13" font-style="italic" fill="#1a5c73">C'</text>
+  <text x="253.8" y="7.3" font-size="13" font-style="italic" fill="#2d7a4d">t</text>
+  <text x="32.3" y="158.9" font-size="13" font-style="italic" fill="#2d7a4d">t'</text>
+</svg>

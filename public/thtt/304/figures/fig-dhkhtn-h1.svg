@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b4b63; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.65; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .sub { font-size: 10px; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- Square A=(45,35), B=(205,35), C=(205,195), D=(45,195), side=160 -->
+  <rect x="45" y="35" width="160" height="160" class="line"/>
+  <!-- Diagonal BD -->
+  <line x1="205" y1="35" x2="45" y2="195" class="thin"/>
+  <!-- M=(205,83) on BC (tan a = 48/160 = 0.3), N=(131.5,195) on CD (tan(45-a) = 7/13 -> DN=86.15) -->
+  <!-- Wait: angle MAN = 45 -> if BM=48, tan(BAM)=0.3, tan(DAN)=(1-0.3)/(1+0.3)=7/13 -> DN=86.15 -> N=(131.15, 195) -->
+  <line x1="45" y1="35" x2="205" y2="83" class="red"/>
+  <line x1="45" y1="35" x2="131.2" y2="195" class="red"/>
+  <line x1="205" y1="83" x2="131.2" y2="195" class="accent"/>
+  <!-- Circle with diameter MN: center=(168.1, 139), r=sqrt(36.9^2+56^2)=67.06 -->
+  <circle cx="168.1" cy="139" r="67.1" class="accent"/>
+  <!-- Q = AM cap BD: (168.1, 71.9), P = AN cap BD: (101, 139) -->
+  <!-- AH perp MN: H=(179.3, 122.0) -->
+  <line x1="45" y1="35" x2="179.3" y2="122" class="dash"/>
+  <line x1="168.1" y1="71.9" x2="131.2" y2="195" class="thin"/>
+  <line x1="101" y1="139" x2="205" y2="83" class="thin"/>
+  <circle cx="168.1" cy="71.9" r="2.5" class="pt"/>
+  <circle cx="101" cy="139" r="2.5" class="pt"/>
+  <circle cx="179.3" cy="122" r="2.5" class="pt"/>
+  <text x="32" y="34" class="lbl">A</text>
+  <text x="209" y="34" class="lbl">B</text>
+  <text x="209" y="206" class="lbl">C</text>
+  <text x="30" y="206" class="lbl">D</text>
+  <text x="211" y="86" class="lbl">M</text>
+  <text x="128" y="212" class="lbl">N</text>
+  <text x="163" y="65" class="lbl">Q</text>
+  <text x="86" y="143" class="lbl">P</text>
+  <text x="184" y="129" class="lbl">H</text>
+  <text x="64" y="60" class="txt" font-size="11">45°</text>
+  <text x="125" y="238" text-anchor="middle" class="txt">Hình 1</text>
+</svg>

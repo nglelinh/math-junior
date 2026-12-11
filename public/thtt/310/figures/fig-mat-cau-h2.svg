@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" font-family="serif" font-size="13">
+  <line x1="40" y1="145" x2="210" y2="25" stroke="#1e3a5f" stroke-width="1.5"/>
+  <line x1="40" y1="145" x2="280" y2="230" stroke="#1e3a5f" stroke-width="1.5"/>
+  <line x1="40" y1="145" x2="310" y2="145" stroke="#1e3a5f" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <polygon points="130,82 145,182 200,145" fill="none" stroke="#1e3a5f" stroke-width="1.8"/>
+  <!-- O, O1, O2 -->
+  <circle cx="245" cy="80" r="2.6" fill="#c53030"/>
+  <circle cx="160" cy="135" r="2.4" fill="#2b6cb0"/>
+  <circle cx="250" cy="180" r="2.4" fill="#2b6cb0"/>
+  <line x1="245" y1="80" x2="160" y2="135" stroke="#c53030" stroke-width="1.4"/>
+  <line x1="245" y1="80" x2="250" y2="180" stroke="#c53030" stroke-width="1.4"/>
+  <line x1="160" y1="135" x2="176" y2="161" stroke="#2b6cb0" stroke-width="1.3"/>
+  <line x1="250" y1="180" x2="176" y2="161" stroke="#2b6cb0" stroke-width="1.3"/>
+  <line x1="245" y1="80" x2="176" y2="161" stroke="#38a169" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="245" y1="80" x2="166" y2="56" stroke="#718096" stroke-width="1.1"/>
+  <line x1="250" y1="180" x2="205" y2="204" stroke="#718096" stroke-width="1.1"/>
+  <line x1="250" y1="180" x2="262" y2="145" stroke="#718096" stroke-width="1.1"/>
+  <text x="26" y="150" font-style="italic">A</text>
+  <text x="132" y="196" font-style="italic">B</text>
+  <text x="204" y="140" font-style="italic">C</text>
+  <text x="116" y="80" font-style="italic">D</text>
+  <text x="252" y="78" font-style="italic" fill="#c53030">O</text>
+  <text x="148" y="128" font-style="italic" fill="#2b6cb0">O<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="256" y="190" font-style="italic" fill="#2b6cb0">O<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="172" y="178" font-style="italic">N, N<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="155" y="52" font-style="italic">Q</text>
+  <text x="195" y="218" font-style="italic">M</text>
+  <text x="266" y="142" font-style="italic">T</text>
+  <text x="165" y="106" font-style="italic">P</text>
+  <text x="128" y="138" font-style="italic">S</text>
+</svg>

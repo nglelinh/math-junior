@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="270" height="200">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #4a6b8a; stroke-width: 1.25; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.0; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111827; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .city { font-family: Arial, sans-serif; font-size: 10px; fill: #111827; text-anchor: middle; }
+  </style>
+
+  <rect width="270" height="200" fill="#ffffff"/>
+
+  <polygon points="105,26 55,112 185,126" class="line"/>
+  <line x1="55" y1="112" x2="28" y2="160" class="line"/>
+  <line x1="185" y1="126" x2="242" y2="176" class="line"/>
+  <line x1="55" y1="112" x2="242" y2="176" class="aux"/>
+  <line x1="185" y1="126" x2="28" y2="160" class="aux"/>
+  <text x="102" y="20" class="lbl">A</text>
+  <text x="39" y="114" class="lbl">B</text>
+  <text x="190" y="122" class="lbl">C</text>
+  <text x="14" y="172" class="lbl">E</text>
+  <text x="246" y="184" class="lbl">F</text>
+  <text x="130" y="154" class="lbl">M</text>
+
+</svg>

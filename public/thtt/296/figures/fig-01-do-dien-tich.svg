@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 185">
+  <rect width="480" height="185" fill="#ffffff"/>
+  <!-- Baseline C'-B'-A-K-H-G'-E'-F' at y=145 -->
+  <line x1="25" y1="145" x2="460" y2="145" stroke="#b8255f" stroke-width="1.5"/>
+  <!-- Original polygon ABCDEFGH -->
+  <polygon points="88,145 55,105 70,70 120,55 150,92 198,32 252,78 212,145" fill="#f0f9ff" fill-opacity="0.55" stroke="#0284c7" stroke-width="1.6"/>
+  <!-- Altitude DK -->
+  <line x1="120" y1="55" x2="120" y2="145" stroke="#1e293b" stroke-width="1.4"/>
+  <rect x="120" y="137" width="8" height="8" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <!-- Reduction lines on left: CA, BB'//CA, DB', CC'//DB' -->
+  <g stroke="#b8255f" stroke-width="1.1" fill="none">
+    <line x1="70" y1="70" x2="88" y2="145"/>
+    <line x1="55" y1="105" x2="64" y2="145"/>
+    <line x1="120" y1="55" x2="64" y2="145"/>
+    <line x1="70" y1="70" x2="25" y2="145"/>
+    <line x1="120" y1="55" x2="25" y2="145" stroke-width="1.6"/>
+  </g>
+  <!-- Reduction lines on right to G', F', E' -->
+  <g stroke="#1e293b" stroke-width="1.1" fill="none">
+    <line x1="198" y1="32" x2="212" y2="145" stroke-dasharray="4,3"/>
+    <line x1="252" y1="78" x2="256" y2="145"/>
+    <line x1="150" y1="92" x2="256" y2="145"/>
+    <line x1="198" y1="32" x2="455" y2="145"/>
+    <line x1="150" y1="92" x2="455" y2="145" stroke="#b8255f"/>
+    <line x1="120" y1="55" x2="328" y2="145" stroke="#b8255f" stroke-width="1.6"/>
+    <line x1="150" y1="92" x2="328" y2="145" stroke="#b8255f"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#1e293b">
+    <text x="18" y="162">C'</text>
+    <text x="58" y="162">B'</text>
+    <text x="84" y="162">A</text>
+    <text x="116" y="162">K</text>
+    <text x="206" y="162">H</text>
+    <text x="250" y="162">G'</text>
+    <text x="324" y="162">E'</text>
+    <text x="450" y="162">F'</text>
+    <text x="43" y="104">B</text>
+    <text x="64" y="64">C</text>
+    <text x="116" y="48">D</text>
+    <text x="136" y="106">E</text>
+    <text x="192" y="25">F</text>
+    <text x="256" y="76">G</text>
+  </g>
+  <text x="240" y="179" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#1e293b">Hình 2</text>
+</svg>

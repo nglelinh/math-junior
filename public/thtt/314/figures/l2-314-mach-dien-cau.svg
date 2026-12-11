@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 185" width="320" height="185">
+  <style>
+    .w { stroke: #922b21; stroke-width: 1.5; fill: none; }
+    .r { fill: #fff; stroke: #922b21; stroke-width: 1.5; }
+    .txt { font-family: Georgia, serif; font-size: 13px; fill: #922b21; }
+  </style>
+  <!-- Left & right vertical rails -->
+  <line x1="40" y1="22" x2="40" y2="165" class="w"/>
+  <line x1="280" y1="22" x2="280" y2="165" class="w"/>
+  <!-- Bottom terminals -->
+  <circle cx="40" cy="165" r="3" fill="#922b21"/>
+  <circle cx="280" cy="165" r="3" fill="#922b21"/>
+  <!-- Top rail with 2 resistors -->
+  <line x1="40" y1="22" x2="280" y2="22" class="w"/>
+  <rect x="75" y="13" width="52" height="18" class="r"/>
+  <rect x="195" y="13" width="52" height="18" class="r"/>
+  <!-- Mid rail with 2 resistors -->
+  <line x1="40" y1="78" x2="280" y2="78" class="w"/>
+  <rect x="75" y="69" width="52" height="18" class="r"/>
+  <rect x="195" y="69" width="52" height="18" class="r"/>
+  <!-- Ammeter A2 between mid-top and mid-mid -->
+  <line x1="160" y1="22" x2="160" y2="78" class="w"/>
+  <circle cx="160" cy="50" r="15" class="r"/>
+  <text x="151" y="55" class="txt">A<tspan dy="3" font-size="9">2</tspan></text>
+  <!-- Ammeter A1 on left rail -->
+  <circle cx="40" cy="112" r="15" class="r"/>
+  <text x="31" y="117" class="txt">A<tspan dy="3" font-size="9">1</tspan></text>
+  <!-- Voltmeter V across bottom rail -->
+  <line x1="40" y1="140" x2="280" y2="140" class="w"/>
+  <circle cx="160" cy="140" r="15" class="r"/>
+  <text x="155" y="145" class="txt">V</text>
+</svg>

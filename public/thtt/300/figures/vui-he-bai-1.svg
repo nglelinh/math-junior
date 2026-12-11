@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 130" width="380" height="130">
+  <rect width="380" height="130" fill="#ffffff"/>
+  <!-- Stylized block "3" -->
+  <polygon points="24,22 92,22 92,108 24,108 24,90 70,90 70,73 48,73 48,57 70,57 70,40 24,40" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+  <!-- First octagon (0) -->
+  <polygon points="226.3,83.4 200.4,109.3 163.6,109.3 137.7,83.4 137.7,46.6 163.6,20.7 200.4,20.7 226.3,46.6" fill="#f9a8d4" fill-opacity="0.6" stroke="#be185d" stroke-width="2"/>
+  <!-- Second octagon (0) -->
+  <polygon points="356.3,83.4 330.4,109.3 293.6,109.3 267.7,83.4 267.7,46.6 293.6,20.7 330.4,20.7 356.3,46.6" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+</svg>

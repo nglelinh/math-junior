@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 205" font-family="serif" font-size="13">
+  <circle cx="95" cy="100" r="68" fill="none" stroke="#b03a2e" stroke-width="1.5"/>
+  <circle cx="196" cy="112" r="48" fill="none" stroke="#b03a2e" stroke-width="1.5"/>
+  <!-- Common tangent T1T2 extended -->
+  <line x1="55.4" y1="174.8" x2="244.8" y2="152.8" stroke="#b03a2e" stroke-width="1.5"/>
+  <!-- Center line OO' -->
+  <line x1="95" y1="100" x2="196" y2="112" stroke="#b03a2e" stroke-width="1.3"/>
+  <!-- Line ABI -->
+  <line x1="160.1" y1="80.2" x2="150.1" y2="163.8" stroke="#b03a2e" stroke-width="1.4"/>
+  <!-- Triangle ATT' and radii OT, O'T' -->
+  <line x1="95" y1="100" x2="100.4" y2="167.8" stroke="#b03a2e" stroke-width="1.2"/>
+  <line x1="196" y1="112" x2="199.8" y2="159.8" stroke="#b03a2e" stroke-width="1.2"/>
+  <line x1="160.1" y1="80.2" x2="100.4" y2="167.8" stroke="#1a5276" stroke-width="1.3"/>
+  <line x1="160.1" y1="80.2" x2="199.8" y2="159.8" stroke="#1a5276" stroke-width="1.3"/>
+  <line x1="95" y1="100" x2="150.1" y2="163.8" stroke="#7f8c8d" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="196" y1="112" x2="150.1" y2="163.8" stroke="#7f8c8d" stroke-width="1" stroke-dasharray="4,3"/>
+  <circle cx="95" cy="100" r="2.2" fill="#b03a2e"/>
+  <circle cx="196" cy="112" r="2.2" fill="#b03a2e"/>
+  <text x="82" y="97" font-style="italic">O</text>
+  <text x="202" y="114" font-style="italic">O'</text>
+  <text x="156.1" y="73.2" font-style="italic">A</text>
+  <text x="141.6" y="138.5" font-style="italic">B</text>
+  <text x="142.8" y="102.3" font-style="italic">H</text>
+  <text x="96.4" y="183.8" font-style="italic">T</text>
+  <text x="197.8" y="175.8" font-style="italic">T'</text>
+  <text x="147.1" y="179.8" font-style="italic">I</text>
+</svg>

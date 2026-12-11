@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 225">
+  <rect width="320" height="225" fill="#ffffff"/>
+  <g stroke="#0284c7" stroke-width="1.6" fill="none">
+    <!-- Outer edges SP, SQ, SR, PQ, QR -->
+    <line x1="160" y1="25" x2="40" y2="155"/>
+    <line x1="160" y1="25" x2="145" y2="205"/>
+    <line x1="160" y1="25" x2="285" y2="145"/>
+    <line x1="40" y1="155" x2="145" y2="205"/>
+    <line x1="145" y1="205" x2="285" y2="145"/>
+    <!-- Hidden edges PR, SA, SB, SC, ABC, SH -->
+    <line x1="40" y1="155" x2="285" y2="145" stroke-dasharray="5,4"/>
+    <line x1="160" y1="25" x2="92.5" y2="180"/>
+    <line x1="160" y1="25" x2="215" y2="175"/>
+    <line x1="160" y1="25" x2="162.5" y2="150" stroke-dasharray="5,4"/>
+    <polygon points="92.5,180 215,175 162.5,150" fill="#e0f2fe" fill-opacity="0.45" stroke-dasharray="4,3"/>
+    <line x1="160" y1="25" x2="160" y2="168" stroke-dasharray="4,3" stroke="#0369a1"/>
+  </g>
+  <g font-family="serif" font-size="14" font-style="italic" fill="#0369a1">
+    <text x="155" y="18">S</text>
+    <text x="24" y="159">P</text>
+    <text x="140" y="220">Q</text>
+    <text x="290" y="149">R</text>
+    <text x="76" y="191">A</text>
+    <text x="220" y="189">B</text>
+    <text x="168" y="145">C</text>
+    <text x="164" y="172">H</text>
+  </g>
+</svg>

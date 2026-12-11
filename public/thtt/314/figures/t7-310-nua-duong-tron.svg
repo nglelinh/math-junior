@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 200" width="275" height="200">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.4; fill: none; }
+    .a { stroke: #c0392b; stroke-width: 1.1; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #922b21; }
+  </style>
+  <!-- Semicircle -->
+  <path d="M 40 175 A 100 100 0 0 1 240 175 Z" class="s"/>
+  <!-- Tangents Ax, By -->
+  <line x1="40" y1="175" x2="40" y2="25" class="s"/>
+  <line x1="240" y1="175" x2="240" y2="15" class="s"/>
+  <!-- EF, CM, CE, CF, AM, BM -->
+  <line x1="40.0" y1="120.0" x2="240.0" y2="30.0" class="s"/>
+  <line x1="95.0" y1="175.0" x2="65.2" y2="108.7" class="a"/>
+  <line x1="95.0" y1="175.0" x2="40.0" y2="120.0" class="a"/>
+  <line x1="95.0" y1="175.0" x2="240.0" y2="30.0" class="a"/>
+  <line x1="40.0" y1="175.0" x2="65.2" y2="108.7" class="a"/>
+  <line x1="240.0" y1="175.0" x2="65.2" y2="108.7" class="a"/>
+  <text x="35" y="192" class="txt">A</text>
+  <text x="90" y="192" class="txt">C</text>
+  <text x="236" y="192" class="txt">B</text>
+  <text x="24" y="34" class="txt">x</text>
+  <text x="246" y="24" class="txt">y</text>
+  <text x="24" y="124.0" class="txt">E</text>
+  <text x="246" y="34.0" class="txt">F</text>
+  <text x="55.2" y="100.7" class="txt">M</text>
+</svg>

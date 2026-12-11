@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 225">
+  <rect width="320" height="225" fill="#ffffff"/>
+  <g stroke="#b8255f" stroke-width="1.4" fill="none">
+    <!-- Plane (P) parallelogram at bottom -->
+    <polygon points="30,198 255,198 295,125 70,125" fill="#fff1f2" fill-opacity="0.35"/>
+    <!-- Vertical edge AB -> A1 -->
+    <line x1="78" y1="22" x2="78" y2="162"/>
+    <!-- Tetrahedron ABCD: A(78,22), B(78,120), C(148,142), D(268,95) -->
+    <line x1="78" y1="22" x2="148" y2="142"/>
+    <line x1="78" y1="22" x2="268" y2="95"/>
+    <line x1="78" y1="120" x2="148" y2="142"/>
+    <line x1="78" y1="120" x2="268" y2="95" stroke-dasharray="4,3"/>
+    <line x1="148" y1="142" x2="268" y2="95"/>
+    <!-- Altitudes DK (K at 78,95) and CH (H at 78,110) -->
+    <line x1="78" y1="95" x2="268" y2="95"/>
+    <line x1="78" y1="110" x2="148" y2="142"/>
+    <!-- Vertical projections C->C1(148,190), D->D1(268,162) -->
+    <line x1="148" y1="142" x2="148" y2="190" stroke-dasharray="3,3"/>
+    <line x1="268" y1="95" x2="268" y2="162" stroke-dasharray="3,3"/>
+    <!-- Projected triangle A1 C1 D1 -->
+    <polygon points="78,162 148,190 268,162" stroke-width="1.6"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#b8255f">
+    <text x="64" y="24">A</text>
+    <text x="62" y="96">K</text>
+    <text x="62" y="112">H</text>
+    <text x="62" y="128">B</text>
+    <text x="58" y="168">A<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="153" y="148">C</text>
+    <text x="273" y="96">D</text>
+    <text x="144" y="210">C<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="272" y="172">D<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="98" y="175">&#966;</text>
+    <text x="252" y="112">&#945;</text>
+    <text x="45" y="191">P</text>
+  </g>
+</svg>

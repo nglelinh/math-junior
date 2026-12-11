@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 175" width="320" height="175">
+  <defs>
+    <marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#be185d"/>
+    </marker>
+  </defs>
+  <rect width="320" height="175" fill="#ffffff"/>
+  <!-- Origin O(140, 42) -->
+  <line x1="45" y1="42" x2="290" y2="42" stroke="#94a3b8" stroke-width="1.2"/>
+  <!-- I_R along +x -->
+  <line x1="140" y1="42" x2="220" y2="42" stroke="#be185d" stroke-width="2" marker-end="url(#av)"/>
+  <!-- U_MN = U_R along +x -->
+  <line x1="220" y1="42" x2="275" y2="42" stroke="#be185d" stroke-width="1.6" marker-end="url(#av)"/>
+  <!-- I_L pointing down -->
+  <line x1="140" y1="42" x2="140" y2="122" stroke="#be185d" stroke-width="2" marker-end="url(#av)"/>
+  <!-- I = I_C pointing down-right at 45 deg -->
+  <line x1="140" y1="42" x2="220" y2="122" stroke="#be185d" stroke-width="2" marker-end="url(#av)"/>
+  <!-- Dashed rectangle -->
+  <line x1="220" y1="42" x2="220" y2="122" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="140" y1="122" x2="220" y2="122" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- U_C pointing down-left at 45 deg (perpendicular to I) -->
+  <line x1="140" y1="42" x2="60" y2="122" stroke="#0284c7" stroke-width="2" marker-end="url(#av)"/>
+  <!-- Angle alpha arcs -->
+  <path d="M 140 68 A 26 26 0 0 0 158 60" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+  <path d="M 114 42 A 26 26 0 0 0 122 60" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="195" y="30" fill="#be185d">I<tspan dy="3" font-size="10" font-style="normal">R</tspan></text>
+    <text x="242" y="64" fill="#be185d">U<tspan dy="3" font-size="10" font-style="normal">MN</tspan><tspan dy="-3"> ≡ U</tspan><tspan dy="3" font-size="10" font-style="normal">R</tspan></text>
+    <text x="128" y="144" fill="#be185d">I<tspan dy="3" font-size="10" font-style="normal">L</tspan></text>
+    <text x="206" y="144" fill="#be185d">I ≡ I<tspan dy="3" font-size="10" font-style="normal">C</tspan></text>
+    <text x="48" y="144" fill="#0284c7">U<tspan dy="3" font-size="10" font-style="normal">C</tspan></text>
+    <text x="148" y="79" font-size="13">α</text>
+    <text x="102" y="59" font-size="13">α</text>
+  </g>
+</svg>

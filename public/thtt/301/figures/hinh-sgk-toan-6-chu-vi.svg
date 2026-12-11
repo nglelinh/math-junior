@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 90" width="320" height="90">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .bold { font-weight: bold; }
+</style>
+
+
+  <rect x="20" y="15" width="120" height="60" fill="none" stroke="#1f618d" stroke-width="1.8"/>
+  <path d="M 180 15 L 255 15 L 255 40 L 275 40 L 275 15 L 300 15 L 300 75 L 180 75 Z" fill="none" stroke="#1f618d" stroke-width="1.8"/>
+
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 155" width="330" height="155">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+  .green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+  .fill-pink { fill: #fbcfe8; fill-opacity: 0.55; stroke: #be185d; stroke-width: 1.3; }
+  .fill-blue { fill: #bfdbfe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.3; }
+  .pt { fill: #1e293b; }
+</style>
+  <!-- Main line A=(25,75) to B=(305,75) -->
+  <circle cx="25" cy="75" r="2.5" class="pt"/>
+  <circle cx="305" cy="75" r="2.5" class="pt"/>
+  <line x1="25" y1="75" x2="60" y2="75" class="line"/>
+  <!-- Resistor R -->
+  <rect x="60" y="65" width="44" height="20" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="104" y1="75" x2="152" y2="75" class="line"/>
+  <!-- Variable Capacitor C -->
+  <line x1="152" y1="60" x2="152" y2="90" class="line"/>
+  <line x1="162" y1="60" x2="162" y2="90" class="line"/>
+  <line x1="145" y1="88" x2="170" y2="62" class="thin"/>
+  <polygon points="170,62 163,65 167,69" class="pt"/>
+  <line x1="162" y1="75" x2="205" y2="75" class="line"/>
+  <!-- Inductor L, r -->
+  <path d="M 205,75 Q 210,58 215,75 Q 220,58 225,75 Q 230,58 235,75 Q 240,58 245,75 Q 250,58 255,75 Q 260,58 265,75" class="line"/>
+  <line x1="265" y1="75" x2="305" y2="75" class="line"/>
+  <!-- Voltmeter V1 across R and C (x=42 to x=184) -->
+  <polyline points="42,75 42,122 98,122" class="blue"/>
+  <polyline points="128,122 184,122 184,75" class="blue"/>
+  <circle cx="113" cy="122" r="15" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="105" y="127" class="lbl small">V<tspan dy="3" font-size="9">1</tspan></text>
+  <!-- Voltmeter V2 across C and L,r (x=125 to x=286) -->
+  <polyline points="125,75 125,28 190,28" class="blue"/>
+  <polyline points="220,28 286,28 286,75" class="blue"/>
+  <circle cx="205" cy="28" r="15" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="197" y="33" class="lbl small">V<tspan dy="3" font-size="9">2</tspan></text>
+  <!-- Labels -->
+  <text x="18" y="68" class="lbl">A</text>
+  <text x="302" y="68" class="lbl">B</text>
+  <text x="77" y="59" class="lbl">R</text>
+  <text x="225" y="96" class="lbl small">L, r</text>
+</svg>

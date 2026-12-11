@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 185">
+  <rect width="500" height="185" fill="#ffffff"/>
+  <defs>
+    <marker id="ar3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Table grid -->
+  <rect x="10" y="10" width="480" height="165" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="60" y1="10" x2="60" y2="175" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="10" y1="45" x2="490" y2="45" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="10" y1="75" x2="490" y2="75" stroke="#1e293b" stroke-width="1.3"/>
+  <!-- Double vertical bars at t = -1 (x=235) and t = 1/2 (x=395) -->
+  <line x1="233" y1="45" x2="233" y2="175" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="237" y1="45" x2="237" y2="175" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="393" y1="45" x2="393" y2="175" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="397" y1="45" x2="397" y2="175" stroke="#1e293b" stroke-width="1.1"/>
+  <!-- Shaded excluded region (-1, 1/2) -->
+  <rect x="237" y="75" width="156" height="100" fill="#f1f5f9" fill-opacity="0.7"/>
+  <!-- Headers -->
+  <g font-family="serif" font-size="14" fill="#1e293b" text-anchor="middle">
+    <text x="35" y="33" font-style="italic">t</text>
+    <text x="35" y="65" font-style="italic">f'(t)</text>
+    <text x="35" y="130" font-style="italic">f(t)</text>
+    <!-- Row t -->
+    <text x="80" y="33">-&#8734;</text>
+    <text x="150" y="33">-3 - &#8730;7</text>
+    <text x="235" y="33">-1</text>
+    <text x="315" y="33">-3 + &#8730;7</text>
+    <text x="395" y="33">1/2</text>
+    <text x="470" y="33">+&#8734;</text>
+    <!-- Row f'(t) -->
+    <text x="110" y="65">-</text>
+    <text x="150" y="65">0</text>
+    <text x="195" y="65">+</text>
+    <text x="275" y="65">+</text>
+    <text x="315" y="65">0</text>
+    <text x="355" y="65">-</text>
+    <text x="440" y="65">-</text>
+    <!-- Values in f(t) -->
+    <text x="82" y="95" font-size="13">1/2</text>
+    <text x="150" y="150" font-size="12">14 + 5&#8730;7</text>
+    <line x1="118" y1="154" x2="182" y2="154" stroke="#1e293b" stroke-width="1"/>
+    <text x="150" y="168" font-size="12">28 + 11&#8730;7</text>
+    <text x="216" y="95" font-size="13">+&#8734;</text>
+    <text x="254" y="166" font-size="13">-&#8734;</text>
+    <text x="376" y="166" font-size="13">-&#8734;</text>
+    <text x="415" y="95" font-size="13">+&#8734;</text>
+    <text x="470" y="166" font-size="13">1/2</text>
+  </g>
+  <!-- Arrows -->
+  <g stroke="#1e293b" stroke-width="1.5" marker-end="url(#ar3)">
+    <line x1="90" y1="100" x2="128" y2="136"/>
+    <line x1="172" y1="136" x2="210" y2="100"/>
+    <line x1="262" y1="152" x2="305" y2="95"/>
+    <line x1="325" y1="95" x2="368" y2="152"/>
+    <line x1="420" y1="102" x2="460" y2="152"/>
+  </g>
+</svg>

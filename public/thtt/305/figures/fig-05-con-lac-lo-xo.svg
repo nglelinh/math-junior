@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" font-family="DejaVu Serif, Georgia, serif">
+  <!-- Wall -->
+  <line x1="45" y1="22" x2="45" y2="80" stroke="#1a7ea0" stroke-width="2.2"/>
+  <line x1="37" y1="28" x2="45" y2="20" stroke="#1a7ea0" stroke-width="1.2"/>
+  <line x1="37" y1="40" x2="45" y2="32" stroke="#1a7ea0" stroke-width="1.2"/>
+  <line x1="37" y1="52" x2="45" y2="44" stroke="#1a7ea0" stroke-width="1.2"/>
+  <line x1="37" y1="64" x2="45" y2="56" stroke="#1a7ea0" stroke-width="1.2"/>
+  <line x1="37" y1="76" x2="45" y2="68" stroke="#1a7ea0" stroke-width="1.2"/>
+  <!-- Ground & Ox axis -->
+  <line x1="35" y1="78" x2="335" y2="78" stroke="#1a7ea0" stroke-width="1.6"/>
+  <polygon points="340,78 330,74 330,82" fill="#1a7ea0"/>
+  <text x="332" y="96" font-size="14" font-style="italic" fill="#1a5c73">x</text>
+  <!-- Spring -->
+  <path d="M 45,55 L 60,55 L 66,42 L 74,68 L 82,42 L 90,68 L 98,42 L 106,68 L 114,42 L 122,68 L 130,42 L 138,68 L 146,42 L 154,68 L 162,42 L 170,68 L 176,55 L 195,55" fill="none" stroke="#1a7ea0" stroke-width="1.7" stroke-linejoin="round"/>
+  <!-- Mass m -->
+  <circle cx="212" cy="55" r="17" fill="#e6f4f9" stroke="#1a7ea0" stroke-width="2"/>
+  <text x="206" y="60" font-size="14" font-style="italic" fill="#1a5c73">m</text>
+  <!-- Equilibrium O -->
+  <line x1="212" y1="72" x2="212" y2="84" stroke="#1a7ea0" stroke-width="1.3"/>
+  <text x="206" y="99" font-size="14" font-style="italic" fill="#1a5c73">O</text>
+  <!-- Force F -->
+  <line x1="229" y1="55" x2="292" y2="55" stroke="#c04832" stroke-width="2"/>
+  <polygon points="298,55 288,50 288,60" fill="#c04832"/>
+  <text x="260" y="44" font-size="15" font-style="italic" fill="#c04832">F</text>
+</svg>

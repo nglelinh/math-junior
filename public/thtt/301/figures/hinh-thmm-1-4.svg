@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 290" width="340" height="290">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+</style>
+
+
+  <!-- Hinh 1: Triangle ABC with interior D -->
+  <g transform="translate(10, 10)">
+    <polygon points="75,20 35,105 125,105" fill="none" stroke="#c0392b" stroke-width="1.4"/>
+    <line x1="75" y1="20" x2="72" y2="78" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="35" y1="105" x2="72" y2="78" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="125" y1="105" x2="72" y2="78" stroke="#c0392b" stroke-width="1.2"/>
+    <text x="71" y="14" class="it sm">A</text><text x="23" y="114" class="it sm">B</text>
+    <text x="128" y="114" class="it sm">C</text><text x="58" y="80" class="it sm">D</text>
+    <text x="56" y="132" class="it">Hình 1</text>
+  </g>
+  <!-- Hinh 2: Quad ABEC with interior D -->
+  <g transform="translate(175, 10)">
+    <polygon points="65,15 35,105 105,105 120,62" fill="none" stroke="#c0392b" stroke-width="1.4"/>
+    <line x1="65" y1="15" x2="80" y2="55" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="35" y1="105" x2="80" y2="55" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="120" y1="62" x2="80" y2="55" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="35" y1="105" x2="120" y2="62" stroke="#c0392b" stroke-width="1.2"/>
+    <text x="61" y="10" class="it sm">A</text><text x="22" y="114" class="it sm">B</text>
+    <text x="105" y="117" class="it sm">E</text><text x="124" y="65" class="it sm">C</text>
+    <text x="66" y="57" class="it sm">D</text>
+    <text x="56" y="132" class="it">Hình 2</text>
+  </g>
+  <!-- Hinh 3: Triangle ABC with interior D, E -->
+  <g transform="translate(10, 150)">
+    <polygon points="80,15 30,105 130,105" fill="none" stroke="#c0392b" stroke-width="1.4"/>
+    <line x1="80" y1="15" x2="68" y2="68" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="80" y1="15" x2="92" y2="68" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="68" y1="68" x2="92" y2="68" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="30" y1="105" x2="68" y2="68" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="30" y1="105" x2="92" y2="68" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="130" y1="105" x2="92" y2="68" stroke="#c0392b" stroke-width="1.2"/>
+    <text x="76" y="10" class="it sm">A</text><text x="17" y="114" class="it sm">B</text>
+    <text x="133" y="114" class="it sm">C</text><text x="67" y="63" class="it sm">D</text>
+    <text x="86" y="81" class="it sm">E</text>
+    <text x="56" y="132" class="it">Hình 3</text>
+  </g>
+  <!-- Hinh 4: Triangle BCA with interior D, E -->
+  <g transform="translate(175, 150)">
+    <polygon points="75,15 35,105 115,105" fill="none" stroke="#c0392b" stroke-width="1.4"/>
+    <line x1="75" y1="15" x2="82" y2="60" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="75" y1="15" x2="65" y2="80" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="82" y1="60" x2="65" y2="80" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="35" y1="105" x2="65" y2="80" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="115" y1="105" x2="65" y2="80" stroke="#c0392b" stroke-width="1.2"/>
+    <line x1="115" y1="105" x2="82" y2="60" stroke="#c0392b" stroke-width="1.2"/>
+    <text x="71" y="10" class="it sm">B</text><text x="23" y="114" class="it sm">C</text>
+    <text x="118" y="114" class="it sm">A</text><text x="83" y="62" class="it sm">D</text>
+    <text x="53" y="83" class="it sm">E</text>
+    <text x="56" y="132" class="it">Hình 4</text>
+  </g>
+
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 245" width="245" height="245">
+  <rect width="245" height="245" fill="#ffffff"/>
+  <rect x="40" y="40" width="160" height="160" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="40" y1="40" x2="200" y2="200" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="40" y1="200" x2="200" y2="40" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="120" y1="40" x2="120" y2="200" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="40" y1="120" x2="200" y2="120" stroke="#64748b" stroke-width="1.1"/>
+  <polygon points="85.4,200.0 40.0,110.8 110.8,40.0 200.0,85.4 183.7,183.7" fill="#fdf2f8" fill-opacity="0.65" stroke="#be185d" stroke-width="2"/>
+  <circle cx="120" cy="120" r="2.5" fill="#0f172a"/>
+  <g font-family="serif" font-style="italic" font-size="13" fill="#0f172a">
+    <text x="24" y="212">A</text><text x="24" y="38">B</text><text x="204" y="38">C</text><text x="204" y="212">D</text>
+    <text x="122" y="32">F</text><text x="116" y="218">E</text>
+    <text x="23" y="128">H</text><text x="205" y="124">K</text>
+    <text x="79.4" y="218">M</text><text x="22" y="112.8">N</text>
+    <text x="102.8" y="32">P</text><text x="205" y="89.4">Q</text>
+    <text x="187.7" y="179.7">R</text><text x="125" y="115">O</text>
+  </g>
+</svg>

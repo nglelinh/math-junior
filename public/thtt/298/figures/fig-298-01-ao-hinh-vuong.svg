@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" font-family="serif" font-size="14">
+  <!-- Organic pond shape inside square -->
+  <path d="M 65,180 C 48,140 85,95 110,72 C 135,50 185,55 198,95 C 210,135 220,185 195,198 C 165,212 85,212 65,180 Z" fill="#29b6f6" opacity="0.85"/>
+  <!-- Square surrounding pond -->
+  <rect x="45" y="35" width="170" height="170" fill="none" stroke="#c0392b" stroke-width="1.6"/>
+  <!-- 4 trees A, D on top edge; B at bottom-left; C at bottom-right -->
+  <circle cx="118" cy="35" r="3.5" fill="#1a252f"/>
+  <circle cx="155" cy="35" r="3.5" fill="#1a252f"/>
+  <circle cx="45" cy="205" r="3.5" fill="#1a252f"/>
+  <circle cx="215" cy="205" r="3.5" fill="#1a252f"/>
+  <text x="112" y="26" font-style="italic">A</text>
+  <text x="150" y="26" font-style="italic">D</text>
+  <text x="28" y="205" font-style="italic">B</text>
+  <text x="223" y="205" font-style="italic">C</text>
+  <text x="130" y="236" text-anchor="middle" font-style="italic" font-size="13">Hình 1</text>
+</svg>

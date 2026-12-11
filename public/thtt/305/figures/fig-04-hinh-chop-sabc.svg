@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 280" font-family="DejaVu Serif, Georgia, serif">
+  <!-- S=(135,28), A=(135,155), B=(215,235), C=(295,155), D=(175,195), E=(80,195) -->
+  <!-- F on SE: 0.45 from S -> (110,103) -->
+  <!-- I on SD: 0.45 from S -> (153,103) -->
+  <!-- J on AC: (153,155) -->
+  <!-- Visible edges -->
+  <line x1="135" y1="28" x2="80" y2="195" stroke="#1a7ea0" stroke-width="1.7"/>
+  <line x1="135" y1="28" x2="215" y2="235" stroke="#1a7ea0" stroke-width="1.7"/>
+  <line x1="135" y1="28" x2="295" y2="155" stroke="#1a7ea0" stroke-width="1.7"/>
+  <line x1="135" y1="28" x2="175" y2="195" stroke="#1a7ea0" stroke-width="1.4"/>
+  <line x1="80" y1="195" x2="175" y2="195" stroke="#1a7ea0" stroke-width="1.6"/>
+  <line x1="215" y1="235" x2="295" y2="155" stroke="#1a7ea0" stroke-width="1.7"/>
+  <!-- Hidden edges -->
+  <line x1="135" y1="28" x2="135" y2="155" stroke="#1a7ea0" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="135" y1="155" x2="295" y2="155" stroke="#1a7ea0" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="135" y1="155" x2="215" y2="235" stroke="#1a7ea0" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="135" y1="155" x2="80" y2="195" stroke="#1a7ea0" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <!-- AF, FI, IJ -->
+  <line x1="135" y1="155" x2="110" y2="103" stroke="#c04832" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="110" y1="103" x2="153" y2="103" stroke="#c04832" stroke-width="1.5"/>
+  <line x1="153" y1="103" x2="178" y2="155" stroke="#c04832" stroke-width="1.7"/>
+  <circle cx="110" cy="103" r="2.6" fill="#c04832"/>
+  <circle cx="153" cy="103" r="2.6" fill="#c04832"/>
+  <circle cx="178" cy="155" r="2.6" fill="#c04832"/>
+  <circle cx="175" cy="195" r="2.6" fill="#1a7ea0"/>
+
+  <!-- Labels -->
+  <text x="131" y="21" font-size="15" font-style="italic" fill="#1a5c73">S</text>
+  <text x="140" y="148" font-size="14" font-style="italic" fill="#1a5c73">A</text>
+  <text x="215" y="253" font-size="14" font-style="italic" fill="#1a5c73">B</text>
+  <text x="301" y="159" font-size="14" font-style="italic" fill="#1a5c73">C</text>
+  <text x="166" y="213" font-size="14" font-style="italic" fill="#1a5c73">D</text>
+  <text x="64" y="200" font-size="14" font-style="italic" fill="#1a5c73">E</text>
+  <text x="95" y="103" font-size="14" font-style="italic" fill="#c04832">F</text>
+  <text x="157" y="99" font-size="14" font-style="italic" fill="#c04832">I</text>
+  <text x="182" y="170" font-size="14" font-style="italic" fill="#c04832">J</text>
+  <text x="139" y="100" font-size="13" font-style="italic" fill="#1a5c73">h</text>
+  <text x="260" y="208" font-size="13" font-style="italic" fill="#1a5c73">a</text>
+</svg>

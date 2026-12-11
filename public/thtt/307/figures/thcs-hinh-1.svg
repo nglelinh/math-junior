@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="320" height="280">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+  .green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+  .fill-pink { fill: #fbcfe8; fill-opacity: 0.55; stroke: #be185d; stroke-width: 1.3; }
+  .fill-blue { fill: #bfdbfe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.3; }
+  .fill-green { fill: #bbf7d0; fill-opacity: 0.45; stroke: #15803d; stroke-width: 1.3; }
+  .pt { fill: #1e293b; }
+</style>
+  <!-- Triangle D'M'C with ABC inside -->
+  <!-- M'=(40,185), B=(130,185), M=(170,185), C=(275,185), A=(168,98), D'=(115,28) -->
+  <!-- Wait: let's make D'A C collinear and D'F M' collinear, AB || D'M' -->
+  <!-- Let C=(275,185), B=(130,185), M=(175,185), M'=(45,185) -->
+  <!-- A=(170,85). Vector BA=(40,-100). Line D'M' through M' parallel to BA: dir (40,-100). -->
+  <!-- Line CA: from (275,185) through (170,85), dir (-105,-100). -->
+  <!-- Intersection D' of M'+t(40,-100) and C+s(-105,-100): 45+40t = 275-105s, 185-100t = 185-100s => t=s => 145t=230 => t=1.5862 -->
+  <!-- D'=(108.4, 26.4). -->
+  <!-- D on AC with MD||AB: M=(175,185), dir(40,-100) meets CA at t_d: 175+40t = 275-105t => 145t=100 => t=0.6897 => D=(202.6, 116.0) -->
+  <!-- E on AB with ME||AC: dir(-105,-100) from M=(175,185) meets BA (130+40u, 185-100u): 175-105s=130+40u, s=u => 145s=45 => s=0.3103 => E=(142.4, 154.0) -->
+  <!-- F on D'M' with BF||AC: from B=(130,185) dir(-105,-100) meets D'M'(45+40t,185-100t): 130-105s=45+40t, s=t => 145t=85 => t=0.5862 => F=(68.4, 126.4) -->
+  <!-- E' symmetric to F across midpoint of M'B: M'+B-F = (45+130-68.4, 185+185-126.4) = (106.6, 243.6) -->
+  <polygon points="175,185 202.6,116 275,185" class="fill-pink"/>
+  <polygon points="130,185 142.4,154 175,185" class="fill-pink"/>
+  <polygon points="45,185 108.4,26.4 275,185" class="line"/>
+  <line x1="130" y1="185" x2="170" y2="85" class="line"/>
+  <line x1="130" y1="185" x2="68.4" y2="126.4" class="line"/>
+  <line x1="45" y1="185" x2="106.6" y2="243.6" class="line"/>
+  <line x1="106.6" y1="243.6" x2="130" y2="185" class="line"/>
+  <line x1="175" y1="185" x2="202.6" y2="116" class="accent"/>
+  <line x1="175" y1="185" x2="142.4" y2="154" class="accent"/>
+  <text x="104" y="20" class="lbl">D&#39;</text>
+  <text x="172" y="80" class="lbl">A</text>
+  <text x="208" y="114" class="lbl">D</text>
+  <text x="52" y="126" class="lbl">F</text>
+  <text x="128" y="152" class="lbl">E</text>
+  <text x="26" y="190" class="lbl">M&#39;</text>
+  <text x="124" y="203" class="lbl">B</text>
+  <text x="172" y="203" class="lbl">M</text>
+  <text x="281" y="190" class="lbl">C</text>
+  <text x="102" y="261" class="lbl">E&#39;</text>
+</svg>

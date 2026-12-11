@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 165">
+  <rect width="340" height="165" fill="#ffffff"/>
+  <defs>
+    <marker id="ar11" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <line x1="20" y1="88" x2="320" y2="88" stroke="#0284c7" stroke-width="1.5"/>
+  <circle cx="85" cy="88" r="3" fill="#0284c7"/>
+  <!-- Lens L1 at B(180) -->
+  <line x1="180" y1="22" x2="180" y2="152" stroke="#0284c7" stroke-width="1.6" marker-start="url(#ar11)" marker-end="url(#ar11)"/>
+  <!-- Lens L2 at C(245) -->
+  <line x1="245" y1="22" x2="245" y2="152" stroke="#0284c7" stroke-width="1.6" marker-start="url(#ar11)" marker-end="url(#ar11)"/>
+  <g font-family="serif" font-size="14" font-style="italic" fill="#0369a1">
+    <text x="79" y="108">A</text>
+    <text x="164" y="108">B</text>
+    <text x="228" y="108">C</text>
+    <text x="188" y="34">(L<tspan dy="3" font-size="10">1</tspan><tspan dy="-3">)</tspan></text>
+    <text x="253" y="34">(L<tspan dy="3" font-size="10">2</tspan><tspan dy="-3">)</tspan></text>
+  </g>
+</svg>

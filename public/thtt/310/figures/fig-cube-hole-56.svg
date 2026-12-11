@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" font-family="serif" font-size="13">
+  <!-- Cube back edges dashed -->
+  <line x1="130" y1="45" x2="130" y2="200" stroke="#718096" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="130" y1="200" x2="295" y2="200" stroke="#718096" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="130" y1="200" x2="65" y2="240" stroke="#718096" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Cube visible edges -->
+  <polygon points="65,85 230,85 230,240 65,240" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+  <polyline points="65,85 130,45 295,45 295,200 230,240" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+  <line x1="230" y1="85" x2="295" y2="45" stroke="#1e3a5f" stroke-width="1.6"/>
+  <!-- Hexagon KLMNPQ -->
+  <polygon points="81.2,75.0 253.8,45.0 295.0,122.5 278.8,210.0 106.2,240.0 65.0,162.5" fill="#ebf8ff" fill-opacity="0.45" stroke="#2b6cb0" stroke-width="1.5"/>
+  <!-- Square KLNP diagonals -->
+  <line x1="81.2" y1="75.0" x2="278.8" y2="210.0" stroke="#2b6cb0" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="253.8" y1="45.0" x2="106.2" y2="240.0" stroke="#2b6cb0" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <!-- Inner square STUV -->
+  <polygon points="105.0,91.2 236.1,68.4 255.1,193.8 124.0,216.6" fill="#fed7d7" fill-opacity="0.4" stroke="#c53030" stroke-width="1.5"/>
+  <circle cx="180.0" cy="142.5" r="2.2" fill="#c53030"/>
+  <text x="51" y="87" font-style="italic">A</text>
+  <text x="126" y="37" font-style="italic">E</text>
+  <text x="300" y="47" font-style="italic">F</text>
+  <text x="300" y="204" font-style="italic">G</text>
+  <text x="134" y="196" font-style="italic">H</text>
+  <text x="50" y="246" font-style="italic">D</text>
+  <text x="235" y="250" font-style="italic">C</text>
+  <text x="73.25" y="69.0" font-style="italic" fill="#2b6cb0">K</text>
+  <text x="249.75" y="37.0" font-style="italic" fill="#2b6cb0">L</text>
+  <text x="301.0" y="126.5" font-style="italic" fill="#2b6cb0">M</text>
+  <text x="284.75" y="222.0" font-style="italic" fill="#2b6cb0">N</text>
+  <text x="102.25" y="255.0" font-style="italic" fill="#2b6cb0">P</text>
+  <text x="50.0" y="166.5" font-style="italic" fill="#2b6cb0">Q</text>
+  <text x="168.0" y="146.5" font-style="italic" fill="#c53030">O</text>
+  <text x="108.95" y="103.2" font-style="italic" font-size="11" fill="#c53030">S</text>
+  <text x="226.05" y="80.4" font-style="italic" font-size="11" fill="#c53030">T</text>
+  <text x="243.05" y="189.8" font-style="italic" font-size="11" fill="#c53030">U</text>
+  <text x="127.95" y="212.6" font-style="italic" font-size="11" fill="#c53030">V</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 205">
+  <rect width="320" height="205" fill="#ffffff"/>
+  <g stroke="#b8255f" stroke-width="1.5" fill="none">
+    <polygon points="200,25 40,175 280,175"/>
+    <!-- Segments AA', BB', CC' -->
+    <line x1="200" y1="25" x2="110" y2="175" stroke-width="1.1"/>
+    <line x1="40" y1="175" x2="245" y2="109.4" stroke-width="1.1"/>
+    <line x1="280" y1="175" x2="160" y2="62.5" stroke-width="1.1"/>
+    <!-- Triangle A''B''C'' -->
+    <polygon points="155,100 142.5,142.2 220,118.8" fill="#fce7f3" fill-opacity="0.5" stroke="#b8255f" stroke-width="1.6"/>
+  </g>
+  <g fill="#b8255f" font-family="serif" font-size="14" font-style="italic">
+    <text x="200" y="18">A</text>
+    <text x="25" y="185">B</text>
+    <text x="284" y="185">C</text>
+    <text x="104" y="192">A'</text>
+    <text x="252" y="110">B'</text>
+    <text x="142" y="58">C'</text>
+    <text x="134" y="102">A''</text>
+    <text x="146" y="160">B''</text>
+    <text x="225" y="116">C''</text>
+  </g>
+</svg>

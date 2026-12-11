@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.5; fill: none; }
+    .tri { fill: #f5b7b1; stroke: #922b21; stroke-width: 1.4; }
+    .node { fill: #fff; stroke: #922b21; stroke-width: 1.5; }
+  </style>
+  <rect x="26" y="26" width="148" height="148" fill="#fff" stroke="#922b21" stroke-width="1.5"/>
+  <!-- 4 shaded triangles sharing outer sides -->
+  <polygon points="26,26 174,26 100,66" class="tri"/>
+  <polygon points="174,26 174,174 134,100" class="tri"/>
+  <polygon points="174,174 26,174 100,134" class="tri"/>
+  <polygon points="26,174 26,26 66,100" class="tri"/>
+  <!-- Inner diamond -->
+  <polygon points="100,66 134,100 100,134 66,100" fill="#fff" stroke="#922b21" stroke-width="1.4"/>
+  <!-- 8 vertex circles -->
+  <circle cx="26" cy="26" r="10" class="node"/>
+  <circle cx="174" cy="26" r="10" class="node"/>
+  <circle cx="174" cy="174" r="10" class="node"/>
+  <circle cx="26" cy="174" r="10" class="node"/>
+  <circle cx="100" cy="66" r="10" class="node"/>
+  <circle cx="134" cy="100" r="10" class="node"/>
+  <circle cx="100" cy="134" r="10" class="node"/>
+  <circle cx="66" cy="100" r="10" class="node"/>
+</svg>

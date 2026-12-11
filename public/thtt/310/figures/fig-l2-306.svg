@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" font-family="serif" font-size="13">
+  <!-- Left schematic: plate 3 near plate 1 -->
+  <line x1="40" y1="25" x2="40" y2="125" stroke="#1e3a5f" stroke-width="2.5"/>
+  <line x1="50" y1="25" x2="50" y2="125" stroke="#c53030" stroke-width="2"/>
+  <line x1="140" y1="25" x2="140" y2="125" stroke="#1e3a5f" stroke-width="2.5"/>
+  <!-- Connecting wire -->
+  <polyline points="40,75 20,75 20,148 160,148 160,75 140,75" fill="none" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="35" y="18">1</text><text x="48" y="18" fill="#c53030">3</text><text x="136" y="18">2</text>
+  <text x="55" y="45" fill="#c53030">+</text><text x="55" y="70" fill="#c53030">+</text><text x="55" y="95" fill="#c53030">+</text><text x="55" y="118" fill="#c53030">+q</text>
+  <!-- Right schematic: plate 3 in middle -->
+  <line x1="225" y1="25" x2="225" y2="125" stroke="#1e3a5f" stroke-width="2.5"/>
+  <line x1="280" y1="25" x2="280" y2="125" stroke="#c53030" stroke-width="2"/>
+  <line x1="335" y1="25" x2="335" y2="125" stroke="#1e3a5f" stroke-width="2.5"/>
+  <polyline points="225,75 205,75 205,148 355,148 355,75 335,75" fill="none" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="220" y="18">1</text><text x="276" y="18" fill="#c53030">3</text><text x="331" y="18">2</text>
+  <text x="230" y="55" fill="#2b6cb0">−</text><text x="230" y="95" fill="#2b6cb0">−</text>
+  <text x="268" y="55" fill="#c53030">+</text><text x="268" y="95" fill="#c53030">+</text>
+  <text x="284" y="55" fill="#c53030">+</text><text x="284" y="95" fill="#c53030">+</text>
+  <text x="323" y="55" fill="#2b6cb0">−</text><text x="323" y="95" fill="#2b6cb0">−</text>
+  <text x="218" y="140" font-style="italic" font-size="11">−q<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="256" y="140" font-style="italic" font-size="11" fill="#c53030">+q<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="283" y="140" font-style="italic" font-size="11" fill="#c53030">+q<tspan dy="2" font-size="9">2</tspan></text>
+  <text x="320" y="140" font-style="italic" font-size="11">−q<tspan dy="2" font-size="9">2</tspan></text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" width="220" height="140">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #4a6b8a; stroke-width: 1.25; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.0; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111827; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; }
+    .sub { font-size: 11px; }
+  </style>
+
+  <rect width="220" height="140" fill="#ffffff"/>
+
+  <ellipse cx="110" cy="74" rx="64" ry="34" class="line"/>
+  <line x1="110" y1="40" x2="110" y2="14" class="line"/>
+  <line x1="65" y1="98" x2="36" y2="120" class="line"/>
+  <line x1="155" y1="98" x2="184" y2="120" class="line"/>
+  <text x="95" y="28" class="txt">2</text>
+  <text x="26" y="114" class="txt">1</text>
+  <text x="184" y="114" class="txt">3</text>
+
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 235" width="240" height="235">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+</style>
+
+
+  <path d="M 75 75 C 95 52, 165 55, 182 88 C 192 120, 175 162, 140 172 C 102 178, 68 145, 72 105 Z" fill="#d4efdf" stroke="#52be80" stroke-width="1" opacity="0.8"/>
+  <rect x="55" y="35" width="150" height="150" fill="none" stroke="#c0392b" stroke-width="1.6"/>
+  <line x1="55" y1="60" x2="205" y2="62" stroke="#1f618d" stroke-width="1.2"/>
+  <line x1="130" y1="185" x2="132" y2="35" stroke="#1f618d" stroke-width="1.2"/>
+  <line x1="55" y1="60" x2="132" y2="35" stroke="#1f618d" stroke-width="1.1"/>
+  <line x1="55" y1="60" x2="48" y2="210" stroke="#1f618d" stroke-width="1.1"/>
+  <line x1="48" y1="210" x2="130" y2="185" stroke="#1f618d" stroke-width="1.1"/>
+  <circle cx="55" cy="60" r="3" fill="#1f618d"/><circle cx="205" cy="62" r="3" fill="#1f618d"/>
+  <circle cx="130" cy="185" r="3" fill="#1f618d"/><circle cx="72" cy="35" r="3" fill="#1f618d"/>
+  <text x="48" y="29" class="it sm">Q</text><text x="69" y="29" class="it sm">D</text>
+  <text x="128" y="29" class="it sm">E</text><text x="203" y="29" class="it sm">H</text>
+  <text x="40" y="64" class="it sm">A</text><text x="210" y="66" class="it sm">C</text>
+  <text x="59" y="180" class="it sm">G</text><text x="126" y="200" class="it sm">B</text>
+  <text x="202" y="200" class="it sm">J</text><text x="42" y="222" class="it sm">F</text>
+  <text x="105" y="228" class="it">Hình 6</text>
+
+</svg>
