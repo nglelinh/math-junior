@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 275" width="310" height="275">
+
+  <style>
+    .line { stroke: #1a2433; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a2433; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .axis { stroke: #1a2433; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .num { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+    .small { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a2433"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <rect width="310" height="275" fill="#ffffff"/>
+
+  <line x1="25" y1="140" x2="280" y2="140" class="axis" marker-end="url(#arr)"/>
+  <line x1="150" y1="255" x2="150" y2="20" class="axis" marker-end="url(#arr)"/>
+  <circle cx="150" cy="140" r="82" class="line"/>
+  <line x1="150" y1="140" x2="219.5" y2="96.5" class="accent"/>
+  <line x1="106.5" y1="70.5" x2="193.5" y2="209.5" class="blue"/>
+  <line x1="219.5" y1="96.5" x2="219.5" y2="140" class="dash"/>
+  <line x1="219.5" y1="96.5" x2="150" y2="96.5" class="dash"/>
+  <line x1="106.5" y1="70.5" x2="106.5" y2="140" class="dash"/>
+  <line x1="106.5" y1="70.5" x2="150" y2="70.5" class="dash"/>
+  <circle cx="219.5" cy="96.5" r="2.5" class="dot"/>
+  <circle cx="106.5" cy="70.5" r="2.5" class="dot"/>
+  <text x="278" y="158" class="lbl">x, u</text>
+  <text x="158" y="26" class="lbl">y, v</text>
+  <text x="225.5" y="92.5" class="lbl">M</text>
+  <text x="88.5" y="64.5" class="lbl">N</text>
+  <text x="215.5" y="155" class="small">x</text>
+  <text x="138" y="101.5" class="small">y</text>
+  <text x="102.5" y="155" class="small">u</text>
+  <text x="156" y="75.5" class="small">v</text>
+  <text x="236" y="155" class="small">1</text>
+  <text x="138" y="54" class="small">1</text>
+  <text x="228" y="65" class="num">I</text>
+  <text x="58" y="65" class="num">II</text>
+  <text x="54" y="220" class="num">III</text>
+  <text x="225" y="220" class="num">IV</text>
+
+</svg>

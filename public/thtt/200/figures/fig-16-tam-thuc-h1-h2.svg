@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 190" width="410" height="190" font-family="serif" font-size="15">
+  <rect width="410" height="190" fill="#fffdf8" rx="6"/>
+  <line x1="29.0" y1="95.0" x2="181.0" y2="95.0" stroke="#1f2937" stroke-width="1.3"/>
+  <polyline points="47.0,33.5 49.0,42.8 51.0,51.5 53.0,59.9 55.0,67.8 57.0,75.2 59.0,82.3 61.0,88.9 63.0,95.0 65.0,100.7 67.0,106.0 69.0,110.8 71.0,115.2 73.0,119.1 75.0,122.7 77.0,125.7 79.0,128.4 81.0,130.6 83.0,132.3 85.0,133.6 87.0,134.5 89.0,134.9 91.0,134.9 93.0,134.5 95.0,133.6 97.0,132.3 99.0,130.6 101.0,128.4 103.0,125.7 105.0,122.7 107.0,119.1 109.0,115.2 111.0,110.8 113.0,106.0 115.0,100.7 117.0,95.0 119.0,88.9 121.0,82.3 123.0,75.2 125.0,67.8 127.0,59.9 129.0,51.5 131.0,42.8 133.0,33.5" fill="none" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="147.0" y1="95.0" x2="147.0" y2="33.0" stroke="#1d4ed8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <circle cx="63.0" cy="95.0" r="2.5" fill="#b91c1c"/>
+  <circle cx="117.0" cy="95.0" r="2.5" fill="#b91c1c"/>
+  <circle cx="147.0" cy="95.0" r="2.5" fill="#1d4ed8"/>
+  <text x="59.0" y="111.0" fill="#b91c1c" font-size="13" text-anchor="middle" font-style="italic" font-weight="bold">t₁</text>
+  <text x="121.0" y="111.0" fill="#b91c1c" font-size="13" text-anchor="middle" font-style="italic" font-weight="bold">t₂</text>
+  <text x="147.0" y="111.0" fill="#1d4ed8" font-size="13" text-anchor="middle" font-style="italic" font-weight="bold">α</text>
+  <text x="105.0" y="177.0" fill="#1f2937" font-size="13" text-anchor="middle" font-weight="bold">H. 1 (a &gt; 0, f(α) &gt; 0)</text>
+  <circle cx="90.0" cy="95.0" r="2.2" fill="#0f766e"/>
+  <text x="90.0" y="87.0" fill="#0f766e" font-size="12" text-anchor="middle" font-style="italic" font-weight="bold">s/2</text>
+  <text x="80.0" y="50.0" fill="#1f2937" font-size="12" text-anchor="start" font-style="italic" font-weight="bold">a &gt; 0, Δ ≥ 0</text>
+  <text x="117.0" y="43.0" fill="#1d4ed8" font-size="12" text-anchor="start" font-style="italic" font-weight="bold">f(α) &gt; 0</text>
+  <line x1="229.0" y1="95.0" x2="381.0" y2="95.0" stroke="#1f2937" stroke-width="1.3"/>
+  <polyline points="247.0,156.5 249.0,147.2 251.0,138.5 253.0,130.1 255.0,122.2 257.0,114.8 259.0,107.7 261.0,101.1 263.0,95.0 265.0,89.3 267.0,84.0 269.0,79.2 271.0,74.8 273.0,70.9 275.0,67.3 277.0,64.3 279.0,61.6 281.0,59.4 283.0,57.7 285.0,56.4 287.0,55.5 289.0,55.1 291.0,55.1 293.0,55.5 295.0,56.4 297.0,57.7 299.0,59.4 301.0,61.6 303.0,64.3 305.0,67.3 307.0,70.9 309.0,74.8 311.0,79.2 313.0,84.0 315.0,89.3 317.0,95.0 319.0,101.1 321.0,107.7 323.0,114.8 325.0,122.2 327.0,130.1 329.0,138.5 331.0,147.2 333.0,156.5" fill="none" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="347.0" y1="95.0" x2="347.0" y2="157.0" stroke="#1d4ed8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <circle cx="263.0" cy="95.0" r="2.5" fill="#b91c1c"/>
+  <circle cx="317.0" cy="95.0" r="2.5" fill="#b91c1c"/>
+  <circle cx="347.0" cy="95.0" r="2.5" fill="#1d4ed8"/>
+  <text x="259.0" y="87.0" fill="#b91c1c" font-size="13" text-anchor="middle" font-style="italic" font-weight="bold">t₁</text>
+  <text x="321.0" y="87.0" fill="#b91c1c" font-size="13" text-anchor="middle" font-style="italic" font-weight="bold">t₂</text>
+  <text x="347.0" y="87.0" fill="#1d4ed8" font-size="13" text-anchor="middle" font-style="italic" font-weight="bold">α</text>
+  <text x="305.0" y="177.0" fill="#1f2937" font-size="13" text-anchor="middle" font-weight="bold">H. 2 (a &lt; 0, f(α) &lt; 0)</text>
+  <circle cx="290.0" cy="95.0" r="2.2" fill="#0f766e"/>
+  <text x="290.0" y="111.0" fill="#0f766e" font-size="12" text-anchor="middle" font-style="italic" font-weight="bold">s/2</text>
+  <text x="280.0" y="43.0" fill="#1f2937" font-size="12" text-anchor="start" font-style="italic" font-weight="bold">a &lt; 0, Δ ≥ 0</text>
+  <text x="319.0" y="147.0" fill="#1d4ed8" font-size="12" text-anchor="start" font-style="italic" font-weight="bold">f(α) &lt; 0</text>
+</svg>

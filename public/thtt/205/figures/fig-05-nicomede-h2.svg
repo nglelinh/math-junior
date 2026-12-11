@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 95" width="360" height="95" font-family="serif" font-size="14">
+  <rect width="360" height="95" fill="#fffdf8" rx="6"/>
+  <!-- Ruler body -->
+  <rect x="20" y="28" width="320" height="32" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.8" rx="2"/>
+  <!-- Slot -->
+  <rect x="125" y="40" width="195" height="8" fill="#fffdf8" stroke="#4b5563" stroke-width="1.2" rx="4"/>
+  <!-- Fixed pin A inside slot -->
+  <circle cx="195" cy="44" r="3.8" fill="#b91c1c"/>
+  <!-- Points M' and M -->
+  <circle cx="42" cy="44" r="3.2" fill="#1d4ed8"/>
+  <circle cx="95" cy="44" r="3.2" fill="#1d4ed8"/>
+  <text x="48" y="48" font-style="italic" font-weight="bold" fill="#1d4ed8">M&#x2032;</text>
+  <text x="102" y="48" font-style="italic" font-weight="bold" fill="#1d4ed8">M</text>
+  <text x="190" y="78" font-style="italic" font-weight="bold" fill="#b91c1c">A</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230" font-family="serif" font-size="14">
+  <rect width="380" height="230" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr2k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <!-- Principal axis -->
+  <line x1="20" y1="150" x2="365" y2="150" stroke="#1f2937" stroke-width="1.4"/>
+  <!-- Lens at x=210 -->
+  <line x1="210" y1="60" x2="210" y2="195" stroke="#1d4ed8" stroke-width="2.2" marker-start="url(#arr2k)" marker-end="url(#arr2k)"/>
+  <!-- Object AB at x=150, h=42 (B=(150,108)), f=110 => F=(320,150). Image A'B': d=60, d'=-60*110/50=-132 => x=78, h'=42*132/60=92.4 => B'=(78,57.6) -->
+  <!-- Virtual image A'B' -->
+  <line x1="78" y1="150" x2="78" y2="57.6" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="150" y1="150" x2="150" y2="108" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arr2)"/>
+  <!-- Ray BI parallel to axis then to F=(320,150), back-extended to B'=(78,57.6) -->
+  <line x1="150" y1="108" x2="210" y2="108" stroke="#b91c1c" stroke-width="1.5"/>
+  <line x1="210" y1="108" x2="350" y2="161.5" stroke="#b91c1c" stroke-width="1.5"/>
+  <line x1="78" y1="57.6" x2="210" y2="108" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Ray BO straight through O=(210,150) -->
+  <line x1="78" y1="57.6" x2="150" y2="108" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="150" y1="108" x2="270" y2="192" stroke="#1f2937" stroke-width="1.3"/>
+  <!-- Ray from B' to eye M=(275,150) -->
+  <line x1="78" y1="57.6" x2="275" y2="150" stroke="#047857" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <!-- Eye at M=(275,150) -->
+  <circle cx="275" cy="150" r="3" fill="#047857"/>
+  <circle cx="320" cy="150" r="3" fill="#b91c1c"/>
+  <circle cx="210" cy="150" r="2.8" fill="#1f2937"/>
+  <circle cx="210" cy="108" r="2.8" fill="#b91c1c"/>
+  <text x="68" y="168" font-style="italic" font-weight="bold" fill="#b91c1c">A&#x2032;</text>
+  <text x="64" y="50" font-style="italic" font-weight="bold" fill="#b91c1c">B&#x2032;</text>
+  <text x="145" y="168" font-style="italic" font-weight="bold">A</text>
+  <text x="136" y="106" font-style="italic" font-weight="bold" fill="#b91c1c">B</text>
+  <text x="196" y="168" font-style="italic" font-weight="bold">O</text>
+  <text x="215" y="102" font-style="italic" font-weight="bold" fill="#b91c1c">I</text>
+  <text x="270" y="168" font-style="italic" font-weight="bold" fill="#047857">M</text>
+  <text x="322" y="143" font-style="italic" font-weight="bold" fill="#b91c1c">F</text>
+  <text x="234" y="144" font-style="italic" fill="#047857">&#x03B1;&#x2032;</text>
+  <!-- Dimension bars l (A' to M) and a (M to F) -->
+  <line x1="78" y1="155" x2="78" y2="208" stroke="#6b7280" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="275" y1="155" x2="275" y2="208" stroke="#6b7280" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="320" y1="155" x2="320" y2="208" stroke="#6b7280" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="80" y1="202" x2="273" y2="202" stroke="#1f2937" stroke-width="1.2"/>
+  <line x1="277" y1="202" x2="318" y2="202" stroke="#1f2937" stroke-width="1.2"/>
+  <text x="172" y="218" font-style="italic">l</text>
+  <text x="294" y="218" font-style="italic">a</text>
+</svg>

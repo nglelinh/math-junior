@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 250" width="265" height="250" font-family="serif" font-size="14">
+  <rect width="265" height="250" fill="#fffdf8" rx="6"/>
+  <!-- Outer square ABCD -->
+  <rect x="40" y="30" width="180" height="180" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Highlighted squares a^2 (AMIH) and b^2 (MBFL) -->
+  <rect x="40" y="140" width="70" height="70" fill="#dbeafe" fill-opacity="0.45" stroke="none"/>
+  <rect x="110" y="100" width="110" height="110" fill="#dcfce7" fill-opacity="0.45" stroke="none"/>
+  <!-- Subdivisions -->
+  <line x1="110" y1="30" x2="110" y2="210" stroke="#1f2937" stroke-width="1.4"/>
+  <line x1="40" y1="140" x2="150" y2="140" stroke="#1f2937" stroke-width="1.4"/>
+  <line x1="110" y1="100" x2="220" y2="100" stroke="#1f2937" stroke-width="1.4"/>
+  <line x1="150" y1="100" x2="150" y2="210" stroke="#1f2937" stroke-width="1.4"/>
+  <!-- Hypotenuse GH -->
+  <line x1="110" y1="30" x2="40" y2="140" stroke="#b91c1c" stroke-width="1.9"/>
+  <!-- Labels -->
+  <text x="45" y="47" font-style="italic" font-weight="bold">D</text>
+  <text x="204" y="47" font-style="italic" font-weight="bold">C</text>
+  <text x="204" y="203" font-style="italic" font-weight="bold">B</text>
+  <text x="45" y="203" font-style="italic" font-weight="bold">A</text>
+  <text x="115" y="46" font-style="italic" font-weight="bold">G</text>
+  <text x="45" y="135" font-style="italic" font-weight="bold">H</text>
+  <text x="95" y="135" font-style="italic" font-weight="bold">I</text>
+  <text x="155" y="145" font-style="italic" font-weight="bold">J</text>
+  <text x="148" y="95" font-style="italic" font-weight="bold">K</text>
+  <text x="95" y="105" font-style="italic" font-weight="bold">L</text>
+  <text x="93" y="203" font-style="italic" font-weight="bold">M</text>
+  <text x="135" y="203" font-style="italic" font-weight="bold">E</text>
+  <text x="205" y="115" font-style="italic" font-weight="bold">F</text>
+  <text x="72" y="46" font-style="italic" fill="#1d4ed8">a</text>
+  <text x="46" y="88" font-style="italic" fill="#1d4ed8">b</text>
+  <text x="78" y="95" font-style="italic" fill="#b91c1c">c</text>
+</svg>

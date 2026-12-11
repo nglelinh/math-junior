@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 185" width="600" height="185" font-family="serif" font-size="14">
+  <rect width="600" height="185" fill="#fffdf8" rx="6"/>
+  <!-- A=(28,25), B=(138,38), C=(160,128), D=(38,142), M=(92,58) -->
+  <!-- Way 1: BD + MA, MB, MD -->
+  <g transform="translate(15, 10)">
+    <polygon points="28,25 138,38 160,128 38,142" fill="#dbeafe" fill-opacity="0.25" stroke="#1f2937" stroke-width="1.6"/>
+    <line x1="138" y1="38" x2="38" y2="142" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="28" y1="25" x2="92" y2="58" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="138" y1="38" x2="92" y2="58" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="38" y1="142" x2="92" y2="58" stroke="#1d4ed8" stroke-width="1.4"/>
+    <circle cx="92" cy="58" r="2.8" fill="#b91c1c"/>
+    <text x="16" y="22" font-style="italic" font-weight="bold">A</text>
+    <text x="142" y="36" font-style="italic" font-weight="bold">B</text>
+    <text x="164" y="135" font-style="italic" font-weight="bold">C</text>
+    <text x="26" y="156" font-style="italic" font-weight="bold">D</text>
+    <text x="84" y="50" font-style="italic" font-weight="bold" fill="#b91c1c">M</text>
+    <text x="95" y="168" text-anchor="middle" font-size="13" fill="#4b5563">Cách 1</text>
+  </g>
+  <!-- Way 2: AC + MA, MB, MC -->
+  <g transform="translate(210, 10)">
+    <polygon points="28,25 138,38 160,128 38,142" fill="#dbeafe" fill-opacity="0.25" stroke="#1f2937" stroke-width="1.6"/>
+    <line x1="28" y1="25" x2="160" y2="128" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="28" y1="25" x2="98" y2="55" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="138" y1="38" x2="98" y2="55" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="160" y1="128" x2="98" y2="55" stroke="#1d4ed8" stroke-width="1.4"/>
+    <circle cx="98" cy="55" r="2.8" fill="#b91c1c"/>
+    <text x="16" y="22" font-style="italic" font-weight="bold">A</text>
+    <text x="142" y="36" font-style="italic" font-weight="bold">B</text>
+    <text x="164" y="135" font-style="italic" font-weight="bold">C</text>
+    <text x="26" y="156" font-style="italic" font-weight="bold">D</text>
+    <text x="90" y="47" font-style="italic" font-weight="bold" fill="#b91c1c">M</text>
+    <text x="95" y="168" text-anchor="middle" font-size="13" fill="#4b5563">Cách 2</text>
+  </g>
+  <!-- Way 3: Star MA, MB, MC, MD -->
+  <g transform="translate(405, 10)">
+    <polygon points="28,25 138,38 160,128 38,142" fill="#dbeafe" fill-opacity="0.25" stroke="#1f2937" stroke-width="1.6"/>
+    <line x1="28" y1="25" x2="92" y2="66" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="138" y1="38" x2="92" y2="66" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="160" y1="128" x2="92" y2="66" stroke="#1d4ed8" stroke-width="1.4"/>
+    <line x1="38" y1="142" x2="92" y2="66" stroke="#1d4ed8" stroke-width="1.4"/>
+    <circle cx="92" cy="66" r="2.8" fill="#b91c1c"/>
+    <text x="16" y="22" font-style="italic" font-weight="bold">A</text>
+    <text x="142" y="36" font-style="italic" font-weight="bold">B</text>
+    <text x="164" y="135" font-style="italic" font-weight="bold">C</text>
+    <text x="26" y="156" font-style="italic" font-weight="bold">D</text>
+    <text x="84" y="58" font-style="italic" font-weight="bold" fill="#b91c1c">M</text>
+    <text x="95" y="168" text-anchor="middle" font-size="13" fill="#4b5563">Cách 3</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265" width="320" height="265" font-family="serif" font-size="13">
+  <rect width="320" height="265" fill="#fffdf8" rx="6"/>
+  <polygon points="165.0,95.0 115.0,175.0 35.0,125.0 85.0,45.0" fill="none" stroke="#15803d" stroke-width="1.3"/>
+  <polygon points="205.0,175.0 165.0,95.0 245.0,55.0 285.0,135.0" fill="none" stroke="#15803d" stroke-width="1.3"/>
+  <polygon points="165.0,95.0 115.0,175.0 205.0,175.0" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <polyline points="115.0,175.0 160.0,220.0 205.0,175.0" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="205.0" y1="175.0" x2="85.0" y2="45.0" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="115.0" y1="175.0" x2="245.0" y2="55.0" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="165.0" y1="95.0" x2="160.0" y2="220.0" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="163.6" cy="130.1" r="2.8" fill="#b91c1c"/>
+  <text x="161.0" y="87.0" font-style="italic" font-weight="bold">A</text>
+  <text x="103.0" y="190.0" font-style="italic" font-weight="bold">B</text>
+  <text x="211.0" y="189.0" font-style="italic" font-weight="bold">D</text>
+  <text x="75.0" y="40.0" font-style="italic">F</text>
+  <text x="250.0" y="51.0" font-style="italic">K</text>
+  <text x="156.0" y="237.0" font-style="italic" font-weight="bold">A&#x2032;</text>
+  <text x="137.6" y="134.1" font-style="italic" font-weight="bold" fill="#b91c1c">A&#x2033;</text>
+  <text x="153.6" y="146.1" font-size="11" fill="#1d4ed8">1</text>
+  <text x="169.6" y="146.1" font-size="11" fill="#1d4ed8">2</text>
+  <text x="153.6" y="124.1" font-size="11" fill="#1d4ed8">3</text>
+  <text x="169.6" y="124.1" font-size="11" fill="#1d4ed8">4</text>
+</svg>

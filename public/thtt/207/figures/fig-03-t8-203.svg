@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210" font-family="serif" font-size="15">
+  <rect width="440" height="210" fill="#fffdf8" rx="6"/>
+  <!-- Hình 1a -->
+  <rect x="65" y="45" width="120" height="120" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <rect x="65" y="45" width="60" height="60" fill="#dbeafe" fill-opacity="0.5"/>
+  <rect x="125" y="105" width="60" height="60" fill="#dbeafe" fill-opacity="0.5"/>
+  <line x1="125" y1="45" x2="125" y2="165" stroke="#1f2937" stroke-width="1.4"/>
+  <line x1="65" y1="105" x2="185" y2="105" stroke="#1f2937" stroke-width="1.4"/>
+  <text x="90" y="80" font-style="italic" font-weight="bold" fill="#1d4ed8">A</text>
+  <text x="150" y="80" font-style="italic" font-weight="bold">B</text>
+  <text x="90" y="140" font-style="italic" font-weight="bold">D</text>
+  <text x="150" y="140" font-style="italic" font-weight="bold" fill="#1d4ed8">C</text>
+  <text x="148" y="34" font-size="13" font-style="italic">n/2</text>
+  <text x="34" y="80" font-size="13" font-style="italic">n/2</text>
+  <text x="98" y="192" font-size="14" font-style="italic">Hình 1a</text>
+
+  <!-- Hình 1b -->
+  <rect x="260" y="45" width="120" height="120" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <rect x="260" y="45" width="72" height="72" fill="#dbeafe" fill-opacity="0.5"/>
+  <rect x="332" y="117" width="48" height="48" fill="#dbeafe" fill-opacity="0.5"/>
+  <line x1="332" y1="45" x2="332" y2="165" stroke="#1f2937" stroke-width="1.4"/>
+  <line x1="260" y1="117" x2="380" y2="117" stroke="#1f2937" stroke-width="1.4"/>
+  <text x="291" y="86" font-style="italic" font-weight="bold" fill="#1d4ed8">A</text>
+  <text x="351" y="86" font-style="italic" font-weight="bold">B</text>
+  <text x="291" y="146" font-style="italic" font-weight="bold">D</text>
+  <text x="351" y="146" font-style="italic" font-weight="bold" fill="#1d4ed8">C</text>
+  <text x="275" y="34" font-size="13" font-style="italic">(n+1)/2</text>
+  <text x="386" y="86" font-size="13" font-style="italic">(n+1)/2</text>
+  <text x="293" y="192" font-size="14" font-style="italic">Hình 1b</text>
+</svg>

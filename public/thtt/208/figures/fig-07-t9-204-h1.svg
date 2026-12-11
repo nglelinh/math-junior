@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="360" height="270" font-family="serif" font-size="15">
+  <rect width="360" height="270" fill="#fffdf8" rx="6"/>
+  <polygon points="165,55 85,178 275,178" fill="#dbeafe" fill-opacity="0.3" stroke="#1f2937" stroke-width="1.8"/>
+  <polyline points="85,178 86.6,91.5 165,55" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+  <polyline points="165,55 258.4,82.1 275,178" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+  <polyline points="275,178 180.0,237.4 85,178" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+  <line x1="165" y1="55" x2="180.0" y2="237.4" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="85" y1="178" x2="258.4" y2="82.1" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="275" y1="178" x2="86.6" y2="91.5" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="85" y1="178" x2="174.5" y2="170.6" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="275" y1="178" x2="175.8" y2="186.2" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <g fill="#1f2937">
+    <circle cx="165" cy="55" r="2.6"/><circle cx="85" cy="178" r="2.6"/><circle cx="275" cy="178" r="2.6"/>
+    <circle cx="180.0" cy="237.4" r="2.6" fill="#1d4ed8"/><circle cx="258.4" cy="82.1" r="2.6" fill="#1d4ed8"/><circle cx="86.6" cy="91.5" r="2.6" fill="#1d4ed8"/>
+    <circle cx="175.1" cy="178.0" r="2.4" fill="#1d4ed8"/><circle cx="212.1" cy="107.7" r="2.4" fill="#1d4ed8"/><circle cx="128.7" cy="110.8" r="2.4" fill="#1d4ed8"/>
+  </g>
+  <text x="159" y="45" font-style="italic" font-weight="bold">A</text>
+  <text x="67" y="184" font-style="italic" font-weight="bold">B</text>
+  <text x="283" y="184" font-style="italic" font-weight="bold">C</text>
+  <text x="176.0" y="255.36258843138611" font-style="italic" font-weight="bold" fill="#1d4ed8">A<tspan dy="3" font-size="11">1</tspan></text>
+  <text x="264.4294651424236" y="78.13218564498699" font-style="italic" font-weight="bold" fill="#1d4ed8">B<tspan dy="3" font-size="11">1</tspan></text>
+  <text x="64.57053485757636" y="87.5052259236269" font-style="italic" font-weight="bold" fill="#1d4ed8">C<tspan dy="3" font-size="11">1</tspan></text>
+  <text x="180.11720669173425" y="194.0" font-style="italic" font-size="13" fill="#1d4ed8">M</text>
+  <text x="217.1452933969968" y="101.71700988936915" font-style="italic" font-size="13" fill="#1d4ed8">N</text>
+  <text x="113.6836398307857" y="106.83640376016702" font-style="italic" font-size="13" fill="#1d4ed8">P</text>
+  <text x="180.51160044721345" y="174.63733851193177" font-style="italic" font-size="12" fill="#b91c1c">H<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="155.7884396955998" y="196.16051920169977" font-style="italic" font-size="12" fill="#b91c1c">H<tspan dy="3" font-size="9">2</tspan></text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 260" width="350" height="260" font-family="serif" font-size="15">
+  <rect width="350" height="260" fill="#fffdf8" rx="6"/>
+  <circle cx="115.0" cy="191.1" r="57.7" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <circle cx="210.0" cy="142.1" r="90.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="65.0" y1="220.0" x2="255.0" y2="220.0" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="165.0" y1="220.0" x2="165.0" y2="49.1" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="65.0" y1="220.0" x2="165.0" y2="64.1" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="255.0" y1="220.0" x2="165.0" y2="64.1" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="65.0" y1="220.0" x2="207.5" y2="137.7" stroke="#6b7280" stroke-width="1.3"/>
+  <line x1="255.0" y1="220.0" x2="120.4" y2="133.6" stroke="#6b7280" stroke-width="1.3"/>
+  <line x1="165.0" y1="220.0" x2="120.4" y2="133.6" stroke="#b91c1c" stroke-width="1.7"/>
+  <g fill="#1f2937">
+    <circle cx="65.0" cy="220.0" r="2.8"/>
+    <circle cx="255.0" cy="220.0" r="2.8"/>
+    <circle cx="165.0" cy="220.0" r="2.8"/>
+    <circle cx="165.0" cy="162.3" r="2.8"/>
+    <circle cx="165.0" cy="64.1" r="2.8"/>
+    <circle cx="120.4" cy="133.6" r="3.2" fill="#b91c1c"/>
+    <circle cx="207.5" cy="137.7" r="2.8"/>
+  </g>
+  <text x="50.0" y="226.0" font-style="italic" font-weight="bold">A</text>
+  <text x="262.0" y="226.0" font-style="italic" font-weight="bold">B</text>
+  <text x="161.0" y="238.0" font-style="italic" font-weight="bold">C</text>
+  <text x="172.0" y="166.3" font-style="italic" font-weight="bold">D</text>
+  <text x="171.0" y="60.1" font-style="italic" font-weight="bold">E</text>
+  <text x="103.4" y="127.6" font-style="italic" font-weight="bold" fill="#b91c1c">H</text>
+  <text x="214.5" y="135.7" font-style="italic" font-weight="bold">K</text>
+</svg>

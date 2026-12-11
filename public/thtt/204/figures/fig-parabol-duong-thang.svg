@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 265" width="360" height="265" font-family="serif" font-size="15">
+  <rect width="360" height="265" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <!-- Axes -->
+  <line x1="25" y1="215" x2="340" y2="215" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ax)"/>
+  <line x1="170" y1="248" x2="170" y2="18" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ax)"/>
+  <text x="342" y="220" font-style="italic">x</text>
+  <text x="176" y="24" font-style="italic">y</text>
+  <!-- Parabola -->
+  <polyline points="33.2,7.6 37.0,19.0 40.8,30.0 44.6,40.8 48.4,51.2 52.2,61.2 56.0,71.0 59.8,80.4 63.6,89.6 67.4,98.4 71.2,106.8 75.0,115.0 78.8,122.8 82.6,130.4 86.4,137.6 90.2,144.4 94.0,151.0 97.8,157.2 101.6,163.2 105.4,168.8 109.2,174.0 113.0,179.0 116.8,183.6 120.6,188.0 124.4,192.0 128.2,195.6 132.0,199.0 135.8,202.0 139.6,204.8 143.4,207.2 147.2,209.2 151.0,211.0 154.8,212.4 158.6,213.6 162.4,214.4 166.2,214.8 170.0,215.0 173.8,214.8 177.6,214.4 181.4,213.6 185.2,212.4 189.0,211.0 192.8,209.2 196.6,207.2 200.4,204.8 204.2,202.0 208.0,199.0 211.8,195.6 215.6,192.0 219.4,188.0 223.2,183.6 227.0,179.0 230.8,174.0 234.6,168.8 238.4,163.2 242.2,157.2 246.0,151.0 249.8,144.4 253.6,137.6 257.4,130.4 261.2,122.8 265.0,115.0 268.8,106.8 272.6,98.4 276.4,89.6 280.2,80.4 284.0,71.0 287.8,61.2 291.6,51.2 295.4,40.8 299.2,30.0 303.0,19.0 306.8,7.6" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <!-- Line (D) -->
+  <line x1="63.6" y1="232.5" x2="310.6" y2="43.4" stroke="#b91c1c" stroke-width="1.7"/>
+  <!-- OA, OB -->
+  <line x1="170.0" y1="215.0" x2="121.1" y2="188.5" stroke="#1f2937" stroke-width="1.3"/>
+  <line x1="170.0" y1="215.0" x2="288.0" y2="60.6" stroke="#1f2937" stroke-width="1.3"/>
+  <!-- Projections AH, BK -->
+  <line x1="121.1" y1="188.5" x2="121.1" y2="215.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="288.0" y1="60.6" x2="288.0" y2="215.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- IH, IK -->
+  <line x1="170.0" y1="151.0" x2="121.1" y2="215.0" stroke="#047857" stroke-width="1.5"/>
+  <line x1="170.0" y1="151.0" x2="288.0" y2="215.0" stroke="#047857" stroke-width="1.5"/>
+  <g fill="#1f2937">
+    <circle cx="170.0" cy="215.0" r="2.8"/>
+    <circle cx="170.0" cy="151.0" r="3" fill="#047857"/>
+    <circle cx="86.4" cy="215.0" r="3" fill="#b91c1c"/>
+    <circle cx="121.1" cy="188.5" r="3" fill="#b91c1c"/>
+    <circle cx="288.0" cy="60.6" r="3" fill="#b91c1c"/>
+    <circle cx="121.1" cy="215.0" r="2.8" fill="#047857"/>
+    <circle cx="288.0" cy="215.0" r="2.8" fill="#047857"/>
+  </g>
+  <text x="175.0" y="232.0" font-style="italic" font-weight="bold">O</text>
+  <text x="155.0" y="145.0" font-style="italic" font-weight="bold" fill="#047857">I</text>
+  <text x="76.4" y="232.0" font-style="italic" font-weight="bold" fill="#b91c1c">M</text>
+  <text x="103.1" y="184.5" font-style="italic" font-weight="bold" fill="#b91c1c">A</text>
+  <text x="272.0" y="52.6" font-style="italic" font-weight="bold" fill="#b91c1c">B</text>
+  <text x="115.1" y="232.0" font-style="italic" font-weight="bold" fill="#047857">H</text>
+  <text x="283.0" y="232.0" font-style="italic" font-weight="bold" fill="#047857">K</text>
+</svg>

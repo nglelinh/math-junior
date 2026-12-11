@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" font-family="serif" font-size="16">
+  <rect width="220" height="220" fill="#fffdf8" rx="6"/>
+  <rect x="40" y="30" width="140" height="140" fill="#eff6ff" fill-opacity="0.4" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="40" y1="170" x2="180" y2="30" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="106" y="192" font-style="italic">a</text>
+  <text x="108" y="114" font-style="italic" fill="#b91c1c">b = a&#x221A;2</text>
+</svg>

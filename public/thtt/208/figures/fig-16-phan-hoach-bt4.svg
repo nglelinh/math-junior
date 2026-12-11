@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 260" width="290" height="260" font-family="serif" font-size="15">
+  <rect width="290" height="260" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <!-- A=(55,215), B=(55,55), C=(215,55), D=(215,215) -->
+  <!-- Axes Ax, Ay -->
+  <line x1="55" y1="215" x2="255" y2="215" stroke="#6b7280" stroke-width="1.2" marker-end="url(#ax)"/>
+  <line x1="55" y1="215" x2="55" y2="25" stroke="#6b7280" stroke-width="1.2" marker-end="url(#ax)"/>
+  <!-- Square -->
+  <rect x="55" y="55" width="160" height="160" fill="#dbeafe" fill-opacity="0.2" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Diagonals AC, BD meeting at E=(135,135) -->
+  <line x1="55" y1="215" x2="215" y2="55" stroke="#1f2937" stroke-width="1.2"/>
+  <line x1="55" y1="55" x2="215" y2="215" stroke="#1f2937" stroke-width="1.2"/>
+  <!-- EF: E=(135,135), F=(135,215), M=(135,175) -->
+  <line x1="135" y1="135" x2="135" y2="215" stroke="#1d4ed8" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <polygon points="55,215 215,215 135,175" fill="#bfdbfe" fill-opacity="0.5" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="55" y1="55" x2="135" y2="175" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <g fill="#1f2937">
+    <circle cx="55" cy="215" r="2.8"/><circle cx="55" cy="55" r="2.8"/>
+    <circle cx="215" cy="55" r="2.8"/><circle cx="215" cy="215" r="2.8"/>
+    <circle cx="135" cy="135" r="2.8"/><circle cx="135" cy="215" r="2.8" fill="#1d4ed8"/>
+    <circle cx="135" cy="175" r="3.2" fill="#b91c1c"/>
+  </g>
+  <text x="38" y="226" font-style="italic" font-weight="bold">A</text>
+  <text x="38" y="55" font-style="italic" font-weight="bold">B</text>
+  <text x="222" y="55" font-style="italic" font-weight="bold">C</text>
+  <text x="220" y="232" font-style="italic" font-weight="bold">D</text>
+  <text x="142" y="133" font-style="italic" font-weight="bold">E</text>
+  <text x="131" y="234" font-style="italic" font-weight="bold" fill="#1d4ed8">F</text>
+  <text x="143" y="175" font-style="italic" font-weight="bold" fill="#b91c1c">M</text>
+  <text x="260" y="220" font-style="italic" font-size="14" fill="#6b7280">x</text>
+  <text x="63" y="32" font-style="italic" font-size="14" fill="#6b7280">y</text>
+</svg>

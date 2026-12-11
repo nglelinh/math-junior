@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 245" width="340" height="245" font-family="serif" font-size="16">
+  <rect width="340" height="245" fill="#fffdf8" rx="6"/>
+  <!-- d: y=40, d': y=205. H=(245,40), K=(245,205), A=(245,120) so a=80, b=85 -->
+  <!-- Choose alpha=32 deg: tan(alpha)=0.6249 -->
+  <!-- B on d: x_B = 245 - 80*tan(32) = 195, y=40 -->
+  <!-- C on d': AB vector = (-50,-80), AC perpendicular = (-85*80/50, 85) = (-136, 85) => C=(109, 205) -->
+  <line x1="35" y1="40" x2="305" y2="40" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="35" y1="205" x2="305" y2="205" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="245" y1="40" x2="245" y2="205" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <polygon points="245,120 195,40 109,205" fill="#dbeafe" fill-opacity="0.35" stroke="#1d4ed8" stroke-width="1.8"/>
+  <!-- Right angle at H, K, and A -->
+  <polyline points="235,40 235,50 245,50" fill="none" stroke="#b91c1c" stroke-width="1.1"/>
+  <polyline points="235,205 235,195 245,195" fill="none" stroke="#b91c1c" stroke-width="1.1"/>
+  <!-- Right angle at A: unit AB=(-0.53,-0.848), unit AC=(-0.848,0.53) -->
+  <polyline points="238.6,109.8 228.5,116.2 234.8,126.4" fill="none" stroke="#1d4ed8" stroke-width="1.2"/>
+  <!-- Angle arcs alpha at A (HAB) and C (ACK) -->
+  <path d="M 245,92 A 28,28 0 0 0 230.2,96.3" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+  <path d="M 137,205 A 28,28 0 0 0 132.7,190.2" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+  <g fill="#1f2937">
+    <circle cx="245" cy="120" r="2.8" fill="#1d4ed8"/>
+    <circle cx="195" cy="40" r="2.8" fill="#1d4ed8"/>
+    <circle cx="109" cy="205" r="2.8" fill="#1d4ed8"/>
+    <circle cx="245" cy="40" r="2.5" fill="#b91c1c"/>
+    <circle cx="245" cy="205" r="2.5" fill="#b91c1c"/>
+  </g>
+  <text x="42" y="33" font-style="italic">d</text>
+  <text x="42" y="198" font-style="italic">d&#x2032;</text>
+  <text x="190" y="30" font-style="italic" font-weight="bold" fill="#1d4ed8">B</text>
+  <text x="240" y="30" font-style="italic" font-weight="bold" fill="#b91c1c">H</text>
+  <text x="253" y="125" font-style="italic" font-weight="bold" fill="#1d4ed8">A</text>
+  <text x="98" y="224" font-style="italic" font-weight="bold" fill="#1d4ed8">C</text>
+  <text x="240" y="224" font-style="italic" font-weight="bold" fill="#b91c1c">K</text>
+  <text x="253" y="84" font-style="italic" fill="#b91c1c">a</text>
+  <text x="253" y="168" font-style="italic" fill="#b91c1c">b</text>
+  <text x="230" y="86" font-style="italic" font-size="14" fill="#b91c1c">&#x03B1;</text>
+  <text x="142" y="198" font-style="italic" font-size="14" fill="#b91c1c">&#x03B1;</text>
+</svg>

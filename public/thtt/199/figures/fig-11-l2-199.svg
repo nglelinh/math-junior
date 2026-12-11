@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 185" width="320" height="185" font-family="serif" font-size="14">
+  <rect width="320" height="185" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <!-- Top wire from V/R junction to A(+) -->
+  <line x1="55" y1="38" x2="275" y2="38" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Bottom wire from V/R junction C through Ammeter A to B(-) -->
+  <line x1="55" y1="145" x2="188" y2="145" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="224" y1="145" x2="275" y2="145" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Voltmeter V branch (x=55) -->
+  <line x1="55" y1="38" x2="55" y2="74" stroke="#1f2937" stroke-width="1.8"/>
+  <circle cx="55" cy="92" r="18" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="49" y="97" font-weight="bold" fill="#1d4ed8">V</text>
+  <line x1="55" y1="110" x2="55" y2="145" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Resistor R branch (x=125) -->
+  <line x1="125" y1="38" x2="125" y2="67" stroke="#1f2937" stroke-width="1.8"/>
+  <rect x="117" y="67" width="16" height="50" fill="#fffdf8" stroke="#15803d" stroke-width="1.8"/>
+  <line x1="125" y1="117" x2="125" y2="145" stroke="#1f2937" stroke-width="1.8"/>
+  <circle cx="125" cy="38" r="2.6" fill="#1f2937"/>
+  <circle cx="125" cy="145" r="2.6" fill="#1f2937"/>
+  <!-- Ammeter A -->
+  <circle cx="206" cy="145" r="18" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="200" y="150" font-weight="bold" fill="#b91c1c">A</text>
+  <!-- Terminals A and B -->
+  <circle cx="275" cy="38" r="3" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <circle cx="275" cy="145" r="3" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Current arrows -->
+  <line x1="125" y1="45" x2="125" y2="61" stroke="#15803d" stroke-width="1.6" marker-end="url(#arr-c)"/>
+  <line x1="142" y1="145" x2="176" y2="145" stroke="#15803d" stroke-width="1.6" marker-end="url(#arr-c)"/>
+  <!-- Labels -->
+  <text x="140" y="96" font-style="italic" font-weight="bold" fill="#15803d">R</text>
+  <text x="134" y="56" font-style="italic" fill="#15803d">I<tspan dy="3" font-size="10">R</tspan></text>
+  <text x="150" y="165" font-style="italic" fill="#15803d">I<tspan dy="3" font-size="10">A</tspan></text>
+  <text x="119" y="164" font-style="italic" font-weight="bold">C</text>
+  <text x="270" y="26" font-style="italic" font-weight="bold">A</text>
+  <text x="268" y="57" font-weight="bold" fill="#b91c1c">+</text>
+  <text x="270" y="166" font-style="italic" font-weight="bold">B</text>
+  <text x="269" y="135" font-weight="bold" fill="#1d4ed8">&#x2212;</text>
+</svg>
