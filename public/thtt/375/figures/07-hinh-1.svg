@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 150" width="270" height="150">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; }
+  .line { stroke: #1a2332; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.0; fill: none; stroke-dasharray: 4 3; }
+  .accent { stroke: #0d6efd; stroke-width: 1.5; fill: none; }
+  .red { stroke: #c62828; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2332; }
+  .fill-soft { fill: #e8f1fb; stroke: #1a2332; stroke-width: 1.3; }
+</style>
+
+  <!-- scale: 1 unit = 30px; AB=60, AD=210, x=sqrt(14)=3.742 -> 112.2px -->
+  <rect class="line" x="30" y="72" width="210" height="60"/>
+  <rect class="accent" x="30" y="20" width="112.2" height="112.2"/>
+  <line class="red" x1="30" y1="20" x2="240" y2="132"/>
+  <text x="25" y="146">A</text>
+  <text x="17" y="76">B</text>
+  <text x="242" y="76">C</text>
+  <text x="238" y="146">D</text>
+  <text x="20" y="18">E</text>
+  <text x="142" y="18">F</text>
+  <text x="139" y="146">G</text>
+  <text x="122" y="67">K</text>
+  <text x="146" y="67">H</text>
+  <text x="127" y="92">M</text>
+
+</svg>

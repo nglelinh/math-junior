@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0f4c81; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .dot { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .small { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+  </style>
+  <rect width="240" height="220" fill="#ffffff"/>
+  <line x1="95.0" y1="30.0" x2="95.0" y2="195.0" class="line"/>
+  <line x1="175.0" y1="30.0" x2="175.0" y2="195.0" class="line"/>
+  <line x1="95.0" y1="195.0" x2="175.0" y2="195.0" class="line"/>
+  <rect x="96" y="62" width="78" height="8" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.4"/>
+  <rect x="96" y="127" width="78" height="8" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="78.0" y1="66.0" x2="78.0" y2="131.0" class="thin"/>
+  <line x1="78.0" y1="131.0" x2="78.0" y2="195.0" class="thin"/>
+  <line x1="72.0" y1="66.0" x2="92.0" y2="66.0" class="thin"/>
+  <line x1="72.0" y1="131.0" x2="92.0" y2="131.0" class="thin"/>
+  <line x1="72.0" y1="195.0" x2="92.0" y2="195.0" class="thin"/>
+  <text x="66.0" y="102.0" class="lbl" text-anchor="middle">l</text>
+  <text x="66.0" y="168.0" class="lbl" text-anchor="middle">l</text>
+
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 155" width="190" height="155">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #37474f; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #546e7a; stroke-width: 1.1; fill: none; stroke-dasharray: 4,3; }
+    .axis { stroke: #263238; stroke-width: 1.3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 1.8; fill: none; }
+    .grid { stroke: #cfd8dc; stroke-width: 0.8; fill: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+  </style>
+
+  <rect width="190" height="155" fill="#ffffff"/>
+  <polygon points="78,52 104,52 90,41 64,41" fill="#f8bbd0" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="64,41 90,41 76,30 50,30" fill="#f48fb1" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="50,30 76,30 62,19 36,19" fill="#ffffff" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="104,52 130,52 116,41 90,41" fill="#f48fb1" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="90,41 116,41 102,30 76,30" fill="#ffffff" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="76,30 102,30 88,19 62,19" fill="#f8bbd0" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="130,52 156,52 142,41 116,41" fill="#ffffff" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="116,41 142,41 128,30 102,30" fill="#f8bbd0" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="102,30 128,30 114,19 88,19" fill="#f48fb1" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="78,52 104,52 104,78 78,78" fill="#f8bbd0" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="78,78 104,78 104,104 78,104" fill="#f48fb1" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="78,104 104,104 104,130 78,130" fill="#ffffff" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="104,52 130,52 130,78 104,78" fill="#f48fb1" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="104,78 130,78 130,104 104,104" fill="#ffffff" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="104,104 130,104 130,130 104,130" fill="#f8bbd0" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="130,52 156,52 156,78 130,78" fill="#ffffff" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="130,78 156,78 156,104 130,104" fill="#f8bbd0" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="130,104 156,104 156,130 130,130" fill="#f48fb1" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="78,52 64,41 64,67 78,78" fill="#f8bbd0" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="78,78 64,67 64,93 78,104" fill="#f48fb1" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="78,104 64,93 64,119 78,130" fill="#ffffff" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="64,41 50,30 50,56 64,67" fill="#f48fb1" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="64,67 50,56 50,82 64,93" fill="#ffffff" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="64,93 50,82 50,108 64,119" fill="#f8bbd0" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="50,30 36,19 36,45 50,56" fill="#ffffff" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="50,56 36,45 36,71 50,82" fill="#f8bbd0" stroke="#880e4f" stroke-width="1.2"/>
+  <polygon points="50,82 36,71 36,97 50,108" fill="#f48fb1" stroke="#880e4f" stroke-width="1.2"/>
+
+</svg>

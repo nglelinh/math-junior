@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+    .num { font-family: "Times New Roman", serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+  </style>
+  <rect x="26" y="28" width="208" height="140" class="line"/>
+  <line x1="26" y1="98" x2="234" y2="98" class="line"/>
+  <line x1="78" y1="28" x2="78" y2="168" class="line"/>
+  <line x1="130" y1="28" x2="130" y2="168" class="line"/>
+  <line x1="182" y1="28" x2="182" y2="168" class="line"/>
+  <text x="20" y="22" class="lbl">C</text>
+  <text x="234" y="22" class="lbl">D</text>
+  <text x="240" y="102" class="lbl">G</text>
+  <text x="20" y="185" class="lbl">B</text>
+  <text x="178" y="185" class="lbl">K</text>
+  <text x="234" y="185" class="lbl">A</text>
+  <text x="115" y="92" class="lbl">Q</text>
+  <text x="167" y="92" class="lbl">H</text>
+  <!-- Top row: c'(5), g'(12), h'(9), d'(8) -->
+  <text x="52" y="47" class="num" transform="rotate(180 52 43)">5</text>
+  <text x="104" y="47" class="num" transform="rotate(180 104 43)">12</text>
+  <text x="156" y="47" class="num" transform="rotate(180 156 43)">9</text>
+  <text x="208" y="47" class="num" transform="rotate(180 208 43)">8</text>
+  <text x="46" y="76" class="lbl">c'</text>
+  <text x="98" y="76" class="lbl">g'</text>
+  <text x="150" y="76" class="lbl">h'</text>
+  <text x="202" y="76" class="lbl">d'</text>
+  <!-- Bottom row: b'(4), f'(13), e'(16), a'(1) -->
+  <text x="46" y="128" class="lbl">b'</text>
+  <text x="98" y="128" class="lbl">f'</text>
+  <text x="150" y="128" class="lbl">e'</text>
+  <text x="202" y="128" class="lbl">a'</text>
+  <text x="52" y="156" class="num">4</text>
+  <text x="104" y="156" class="num">13</text>
+  <text x="156" y="156" class="num">16</text>
+  <text x="208" y="156" class="num">1</text>
+</svg>

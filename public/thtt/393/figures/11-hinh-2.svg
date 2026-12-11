@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .pt-blue { fill: #1d4ed8; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bd { font-weight: bold; }
+  </style>
+
+
+  <polygon class="ln" points="75.0,145.0 103.0,96.5 159.0,96.5 187.0,145.0 159.0,193.5 103.0,193.5"/>
+  <line class="thin" x1="75.0" y1="145.0" x2="187.0" y2="145.0"/>
+  <line class="thin" x1="103.0" y1="145.0" x2="103.0" y2="193.5"/>
+  <line class="thin" x1="103.0" y1="145.0" x2="159.0" y2="193.5"/>
+  <rect class="accent" x="103.0" y="54.7" width="90.3" height="90.3"/>
+  <line class="dash" x1="54.5" y1="145.0" x2="243.0" y2="145.0"/>
+  <line class="dash" x1="103.0" y1="54.7" x2="243.0" y2="145.0"/>
+  <line class="thin" x1="103.0" y1="54.7" x2="193.3" y2="145.0"/>
+  <path class="thin" d="M 54.5 145.0 A 94.2 94.2 0 0 1 243.0 145.0"/>
+  <text class="it" x="62.0" y="149.0">A</text>
+  <text class="it" x="90.0" y="92.5">B</text>
+  <text class="it" x="155.0" y="90.5">C</text>
+  <text class="it" x="190.0" y="159.0">D</text>
+  <text class="it" x="163.0" y="207.5">E</text>
+  <text class="it" x="91.0" y="207.5">F</text>
+  <text class="it" x="91.0" y="50.7">G</text>
+  <text class="it" x="197.3" y="50.7">P</text>
+  <text class="it" x="197.3" y="159.0">Q</text>
+  <text class="it" x="107.0" y="158.0">H</text>
+  <text class="it" x="40.5" y="149.0">K</text>
+  <text class="it" x="247.0" y="149.0">M</text>
+  <text class="sm" x="121.0" y="129.0">1 = 1'</text>
+  <text class="sm" x="143.0" y="167.0">2</text>
+  <text class="sm" x="123.0" y="183.0">3</text>
+  <text class="sm" x="96.0" y="167.0">4</text>
+  <text class="sm" x="117.0" y="82.7">3'</text>
+  <text class="sm" x="151.0" y="72.7">2'</text>
+  <text class="sm" x="171.3" y="119.0">4'</text>
+
+</svg>

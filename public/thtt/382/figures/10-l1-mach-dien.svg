@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 75" width="270" height="75">
+<style>
+  .line { stroke: #1a2a4a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #4a6080; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #4a6080; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1f618d; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2a4a; }
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2a4a; }
+  .lbl { font-style: italic; font-size: 15px; }
+  .cap { font-family: sans-serif; font-size: 13px; fill: #333; }
+</style>
+<rect width="270" height="75" fill="#ffffff"/>
+
+<line x1="25" y1="40" x2="65" y2="40" class="accent"/>
+<rect x="65" y="25" width="48" height="30" class="accent" fill="#fdf2f2"/>
+<text x="83" y="45" class="lbl">X</text>
+<line x1="113" y1="40" x2="157" y2="40" class="accent"/>
+<rect x="157" y="25" width="48" height="30" class="accent" fill="#fdf2f2"/>
+<text x="175" y="45" class="lbl">Y</text>
+<line x1="205" y1="40" x2="245" y2="40" class="accent"/>
+<circle cx="25" cy="40" r="2.5" class="pt"/>
+<circle cx="135" cy="40" r="2.5" class="pt"/>
+<circle cx="245" cy="40" r="2.5" class="pt"/>
+<text x="20" y="60" class="lbl">A</text>
+<text x="130" y="60" class="lbl">B</text>
+<text x="240" y="60" class="lbl">C</text>
+
+</svg>

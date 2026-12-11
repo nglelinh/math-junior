@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 165" width="295" height="165">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .pt-blue { fill: #1d4ed8; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2332; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+  </style>
+
+
+  <!-- Optical axis -->
+  <line class="thin" x1="15" y1="90" x2="285" y2="90"/>
+  <!-- Lens O1 (converging) at x=125 -->
+  <line class="accent" x1="125" y1="30" x2="125" y2="150"/>
+  <polyline class="accent" points="120,38 125,30 130,38"/>
+  <polyline class="accent" points="120,142 125,150 130,142"/>
+  <!-- Lens O2 (diverging) at x=195 -->
+  <line class="accent" x1="195" y1="30" x2="195" y2="150"/>
+  <polyline class="accent" points="190,26 195,34 200,26"/>
+  <polyline class="accent" points="190,154 195,146 200,154"/>
+  <!-- Object AB at x=35, height 35 -->
+  <line class="ln" x1="35" y1="90" x2="35" y2="55"/>
+  <polyline class="ln" points="31,61 35,55 39,61"/>
+  <!-- Focus points: f1=110px (F1 at 15, F1' at 235), f2=-40px (F2' at 235! l=70px = f1+f2) -->
+  <!-- Ray 1: parallel from B(35,55) to (125,55), then toward F1'(235,90), hits O2 at x=195, y=55+35*(70/110)=77.3, then emerges parallel! -->
+  <line class="red" x1="35" y1="55" x2="125" y2="55"/>
+  <line class="red" x1="125" y1="55" x2="195" y2="77.3"/>
+  <line class="dash" x1="195" y1="77.3" x2="235" y2="90"/>
+  <line class="red" x1="195" y1="77.3" x2="275" y2="77.3"/>
+  <!-- Ray 2: through O1(125,90) straight to O2 at x=195, y=90+35*(70/90)=117.2 -->
+  <line class="red" x1="35" y1="55" x2="195" y2="117.2"/>
+  <!-- Virtual image A'B' -->
+  <line class="ln" x1="150" y1="90" x2="150" y2="77.3"/>
+  <circle class="pt" cx="235" cy="90" r="2.2"/>
+  <circle class="pt" cx="55" cy="90" r="2.2"/>
+  <text class="it sm" x="30" y="104">A</text>
+  <text class="it sm" x="30" y="50">B</text>
+  <text class="it sm" x="50" y="104">F₁</text>
+  <text class="it sm" x="110" y="104">O₁</text>
+  <text class="it sm" x="198" y="104">O₂</text>
+  <text class="it sm" x="225" y="106">F'₁ ≡ F'₂</text>
+  <text class="it sm" x="145" y="72">B'</text>
+  <text class="it sm" x="145" y="104">A'</text>
+
+</svg>

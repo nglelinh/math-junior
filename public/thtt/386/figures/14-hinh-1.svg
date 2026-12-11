@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 165" width="300" height="165">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0f4c81; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .small { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+  </style>
+  <rect width="300" height="165" fill="#ffffff"/>
+  <rect x="30" y="30" width="240" height="100" class="line"/>
+  <line x1="30.0" y1="130.0" x2="90.0" y2="30.0" class="dash"/>
+  <line x1="90.0" y1="30.0" x2="150.0" y2="130.0" class="dash"/>
+  <line x1="150.0" y1="130.0" x2="210.0" y2="30.0" class="dash"/>
+  <line x1="210.0" y1="30.0" x2="270.0" y2="130.0" class="dash"/>
+  <circle cx="30.0" cy="30.0" r="2.2" class="dot"/>
+  <text x="30.0" y="22.0" class="lbl" text-anchor="middle">B</text>
+  <circle cx="90.0" cy="30.0" r="2.2" class="dot"/>
+  <text x="90.0" y="22.0" class="lbl" text-anchor="middle">M</text>
+  <circle cx="150.0" cy="30.0" r="2.2" class="dot"/>
+  <text x="150.0" y="22.0" class="lbl" text-anchor="middle">F</text>
+  <circle cx="210.0" cy="30.0" r="2.2" class="dot"/>
+  <text x="210.0" y="22.0" class="lbl" text-anchor="middle">N</text>
+  <circle cx="270.0" cy="30.0" r="2.2" class="dot"/>
+  <text x="270.0" y="22.0" class="lbl" text-anchor="middle">C</text>
+  <circle cx="30.0" cy="130.0" r="2.2" class="dot"/>
+  <text x="30.0" y="146.0" class="lbl" text-anchor="middle">A</text>
+  <circle cx="90.0" cy="130.0" r="2.2" class="dot"/>
+  <text x="90.0" y="146.0" class="lbl" text-anchor="middle">P</text>
+  <circle cx="150.0" cy="130.0" r="2.2" class="dot"/>
+  <text x="150.0" y="146.0" class="lbl" text-anchor="middle">E</text>
+  <circle cx="270.0" cy="130.0" r="2.2" class="dot"/>
+  <text x="270.0" y="146.0" class="lbl" text-anchor="middle">D</text>
+
+</svg>

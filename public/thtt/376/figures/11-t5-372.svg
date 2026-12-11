@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" width="200" height="190">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #1a2332; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; }
+  .line { stroke: #1a2332; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.0; fill: none; stroke-dasharray: 4 3; }
+  .accent { stroke: #0d6efd; stroke-width: 1.5; fill: none; }
+  .red { stroke: #c62828; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2332; }
+  .shade { fill: #e2e8f0; }
+  .fill-soft { fill: #e8f1fb; stroke: #1a2332; stroke-width: 1.3; }
+</style>
+
+  <circle class="line" cx="100" cy="95" r="66"/>
+  <polygon class="line" points="100.0,29.0 42.8,62.0 77.4,157.0 142.4,145.6 157.2,62.0"/>
+  <polygon class="accent" points="100.0,29.0 60.1,109.5 149.8,103.8"/>
+  <line class="thin" x1="100" y1="95" x2="100.0" y2="29.0"/>
+  <line class="thin" x1="100" y1="95" x2="42.8" y2="62.0"/>
+  <line class="thin" x1="100" y1="95" x2="157.2" y2="62.0"/>
+  <line class="thin" x1="100" y1="95" x2="60.1" y2="109.5"/>
+  <line class="thin" x1="100" y1="95" x2="149.8" y2="103.8"/>
+  <circle class="pt" cx="100" cy="95" r="2"/>
+  <text x="96" y="22">A</text>
+  <text x="28" y="60">B</text>
+  <text x="72" y="175">C</text>
+  <text x="148" y="158">D</text>
+  <text x="163" y="62">E</text>
+  <text x="42" y="122">M</text>
+  <text x="162" y="114">N</text>
+  <text x="103" y="92">O</text>
+
+</svg>

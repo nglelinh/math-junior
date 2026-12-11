@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 140" width="380" height="140">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; }
+  .line { stroke: #1a2332; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.0; fill: none; stroke-dasharray: 4 3; }
+  .accent { stroke: #0d6efd; stroke-width: 1.5; fill: none; }
+  .red { stroke: #c62828; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2332; }
+  .fill-soft { fill: #e8f1fb; stroke: #1a2332; stroke-width: 1.3; }
+</style>
+
+  <!-- scale: 1 dm = 16px -->
+  <!-- A: 2x2 = 32x32 -->
+  <rect class="fill-soft" x="10" y="92" width="32" height="32"/>
+  <text x="22" y="113">A</text>
+  <!-- B: 3x3 = 48x48 -->
+  <rect class="fill-soft" x="52" y="76" width="48" height="48"/>
+  <text x="72" y="105">B</text>
+  <!-- 6x6 = 96x96 cut into C, D (4x1), E (2x1) -->
+  <rect class="fill-soft" x="112" y="28" width="96" height="96"/>
+  <!-- D is 4x1 at top right (x=144..208, y=28..44), E is 2x1 below right of D (x=176..208, y=44..60) -->
+  <rect class="accent" x="144" y="28" width="64" height="16"/>
+  <rect class="accent" x="176" y="44" width="32" height="16"/>
+  <text x="150" y="90">C</text>
+  <text class="sm" x="172" y="40">D</text>
+  <text class="sm" x="188" y="56">E</text>
+  <!-- Arrow -->
+  <line class="accent" x1="220" y1="76" x2="246" y2="76"/>
+  <polygon class="pt" points="246,76 238,72 238,80"/>
+  <!-- 7x7 = 112x112 at x=258, y=12 -->
+  <rect class="fill-soft" x="258" y="12" width="112" height="112"/>
+  <!-- E (2x1) at top left (258,12, 32x16); A (2x2) at (290,12, 32x32); B (3x3) at (322,12, 48x48); D (1x4) at right (354,60, 16x64) -->
+  <rect class="accent" x="258" y="12" width="32" height="16"/>
+  <rect class="accent" x="290" y="12" width="32" height="32"/>
+  <rect class="accent" x="322" y="12" width="48" height="48"/>
+  <rect class="accent" x="354" y="60" width="16" height="64"/>
+  <text class="sm" x="270" y="24">E</text>
+  <text class="sm" x="302" y="32">A</text>
+  <text x="341" y="41">B</text>
+  <text x="298" y="88">C</text>
+  <text class="sm" x="358" y="96">D</text>
+
+</svg>

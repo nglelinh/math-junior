@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 100" width="315" height="100">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.6; fill: none; }
+    .axis { stroke: #37474f; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+
+  <line x1="20" y1="55" x2="60" y2="55" class="line"/>
+  <circle cx="20" cy="55" r="3" fill="#fff" stroke="#1a237e" stroke-width="1.5"/>
+  <text x="14" y="75" class="lbl">A</text>
+  <rect x="60" y="45" width="50" height="20" class="line"/>
+  <text x="79" y="82" class="lbl">R</text>
+  <line x1="110" y1="55" x2="145" y2="55" class="line"/>
+  <circle cx="128" cy="55" r="2.5" class="pt"/>
+  <text x="122" y="75" class="lbl">M</text>
+  <path d="M145,55 C145,42 155,42 155,55 C155,42 165,42 165,55 C165,42 175,42 175,55 C175,42 185,42 185,55 C185,42 195,42 195,55" class="line"/>
+  <text x="165" y="78" class="lbl">D</text>
+  <line x1="195" y1="55" x2="235" y2="55" class="line"/>
+  <circle cx="215" cy="55" r="2.5" class="pt"/>
+  <text x="210" y="75" class="lbl">N</text>
+  <line x1="235" y1="40" x2="235" y2="70" class="line"/>
+  <line x1="245" y1="40" x2="245" y2="70" class="line"/>
+  <text x="236" y="84" class="lbl">C</text>
+  <line x1="245" y1="55" x2="290" y2="55" class="line"/>
+  <circle cx="290" cy="55" r="3" fill="#fff" stroke="#1a237e" stroke-width="1.5"/>
+  <text x="285" y="75" class="lbl">B</text>
+
+</svg>

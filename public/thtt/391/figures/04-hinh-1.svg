@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" width="380" height="260" font-family="Georgia, 'Times New Roman', serif" font-size="15">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="60,130 190,45 320,130 190,215" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="60" y1="130" x2="320" y2="130" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="190" y1="45" x2="190" y2="215" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="125" y1="87.5" x2="190" y2="186.9" stroke="#2563eb" stroke-width="1.6"/>
+  <!-- Right angle at I -->
+  <polyline points="133.4,82 138.9,90.4 130.5,95.9" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+  <!-- Right angle at H -->
+  <polyline points="190,120 200,120 200,130" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Angle arcs alpha -->
+  <path d="M 88,130 A 28,28 0 0,0 83.5,114.6" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <path d="M 190,159 A 28,28 0 0,0 174.6,163.5" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <circle cx="125" cy="87.5" r="2.5" fill="#2563eb"/>
+  <circle cx="152.8" cy="130" r="2.5" fill="#2563eb"/>
+  <circle cx="190" cy="186.9" r="2.5" fill="#2563eb"/>
+  <circle cx="190" cy="130" r="2.5" fill="#1e293b"/>
+  <text x="42" y="135" font-style="italic">A</text>
+  <text x="185" y="36" font-style="italic">B</text>
+  <text x="328" y="135" font-style="italic">C</text>
+  <text x="185" y="236" font-style="italic">D</text>
+  <text x="196" y="123" font-style="italic">H</text>
+  <text x="110" y="80" font-style="italic" fill="#2563eb">I</text>
+  <text x="142" y="148" font-style="italic" fill="#2563eb">O<tspan dy="4" font-size="11">2</tspan></text>
+  <text x="198" y="191" font-style="italic" fill="#2563eb">O<tspan dy="4" font-size="11">1</tspan></text>
+  <text x="92" y="123" font-style="italic" fill="#dc2626" font-size="14">α</text>
+  <text x="174" y="156" font-style="italic" fill="#dc2626" font-size="14">α</text>
+
+</svg>

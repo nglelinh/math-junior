@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+<style>
+  .line { stroke: #1a2a4a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #4a6080; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #4a6080; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1f618d; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2a4a; }
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2a4a; }
+  .lbl { font-style: italic; font-size: 15px; }
+  .sub { font-size: 10px; }
+  .cap { font-family: sans-serif; font-size: 13px; fill: #333; }
+</style>
+<rect width="240" height="190" fill="#ffffff"/>
+<path d="M 113.9 37.3 A 58 58 0 0 0 67.0 118.6" class="blue"/>
+<path d="M 73.1 129.1 A 58 58 0 0 0 166.9 129.1" class="blue"/>
+<path d="M 173.0 118.6 A 58 58 0 0 0 126.1 37.3" class="blue"/>
+<line x1="124.9" y1="48.3" x2="127.2" y2="26.4" class="blue" stroke-width="2"/>
+<line x1="115.1" y1="48.3" x2="112.8" y2="26.4" class="blue" stroke-width="2"/>
+<line x1="77.1" y1="114.1" x2="57.0" y2="123.1" class="blue" stroke-width="2"/>
+<line x1="82.0" y1="122.6" x2="64.2" y2="135.6" class="blue" stroke-width="2"/>
+<line x1="158.0" y1="122.6" x2="175.8" y2="135.6" class="blue" stroke-width="2"/>
+<line x1="162.9" y1="114.1" x2="183.0" y2="123.1" class="blue" stroke-width="2"/>
+<text x="62" y="55" class="lbl">P</text>
+<text x="172" y="59" class="lbl">S</text>
+<text x="116" y="170" class="lbl">R</text>
+<text x="104" y="23" class="lbl">A</text>
+<text x="128" y="23" class="lbl">B</text>
+<text x="44" y="127" class="lbl">G</text>
+<text x="66" y="155" class="lbl">H</text>
+<text x="178" y="127" class="lbl">F</text>
+<text x="160" y="157" class="lbl">D</text>
+<text x="105" y="53" font-size="13">+</text>
+<text x="126" y="53" font-size="13">−</text>
+<text x="72" y="117" font-size="13">+</text>
+<text x="84" y="139" font-size="13">−</text>
+<text x="150" y="139" font-size="13">+</text>
+<text x="162" y="117" font-size="13">−</text>
+</svg>

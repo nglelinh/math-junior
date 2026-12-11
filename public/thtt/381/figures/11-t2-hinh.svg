@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+<style>
+  .line { stroke: #1a2a4a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #4a6080; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #4a6080; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1f618d; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2a4a; }
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2a4a; }
+  .lbl { font-style: italic; font-size: 15px; }
+  .sub { font-size: 10px; }
+  .cap { font-family: sans-serif; font-size: 13px; fill: #333; }
+</style>
+<rect width="260" height="225" fill="#ffffff"/>
+<line x1="45.0" y1="195.0" x2="45.0" y2="40.0" class="line"/>
+<line x1="45.0" y1="195.0" x2="200.0" y2="195.0" class="line"/>
+<line x1="45.0" y1="40.0" x2="200.0" y2="195.0" class="line"/>
+<line x1="45.0" y1="195.0" x2="104.7" y2="68.1" class="blue"/>
+<line x1="45.0" y1="40.0" x2="231.6" y2="127.8" class="blue"/>
+<line x1="200.0" y1="195.0" x2="231.6" y2="127.8" class="blue"/>
+<line x1="200.0" y1="195.0" x2="73.1" y2="135.3" class="thin"/>
+<line x1="45.0" y1="195.0" x2="231.6" y2="127.8" class="accent"/>
+<line x1="45.0" y1="40.0" x2="132.8" y2="163.4" class="accent"/>
+<circle cx="45.0" cy="195.0" r="2.2" class="pt"/>
+<text x="31.0" y="209.0" class="lbl">A</text>
+<circle cx="45.0" cy="40.0" r="2.2" class="pt"/>
+<text x="33.0" y="34.0" class="lbl">B</text>
+<circle cx="200.0" cy="195.0" r="2.2" class="pt"/>
+<text x="206.0" y="207.0" class="lbl">C</text>
+<circle cx="94.6" cy="89.6" r="2.2" class="pt"/>
+<text x="100.6" y="85.6" class="lbl">M</text>
+<circle cx="104.7" cy="68.1" r="2.2" class="pt"/>
+<text x="106.7" y="58.1" class="lbl">H</text>
+<circle cx="73.1" cy="135.3" r="2.2" class="pt"/>
+<text x="57.1" y="139.3" class="lbl">K</text>
+<circle cx="231.6" cy="127.8" r="2.2" class="pt"/>
+<text x="238.6" y="131.8" class="lbl">N</text>
+<circle cx="132.8" cy="163.4" r="2.2" class="pt"/>
+<text x="129.8" y="178.4" class="lbl">P</text>
+<circle cx="88.9" cy="101.7" r="2.2" class="pt"/>
+<text x="74.9" y="99.7" class="lbl">I</text>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 220" width="275" height="220">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .pt-blue { fill: #1d4ed8; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2332; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+  </style>
+
+
+  <line class="thin" x1="25" y1="165" x2="255" y2="165"/>
+  <line class="thin" x1="135" y1="205" x2="135" y2="20"/>
+  <line class="dash" x1="25" y1="181.7" x2="250" y2="181.7"/>
+  <path class="accent" d="M 50.0,56.6 L 54.2,67.2 L 58.5,77.2 L 62.8,86.7 L 67.0,95.6 L 71.2,104.0 L 75.5,111.9 L 79.8,119.2 L 84.0,126.0 L 88.2,132.2 L 92.5,137.9 L 96.8,143.1 L 101.0,147.7 L 105.2,151.7 L 109.5,155.2 L 113.8,158.2 L 118.0,160.7 L 122.2,162.6 L 126.5,163.9 L 130.8,164.7 L 135.0,165.0 L 139.2,164.7 L 143.5,163.9 L 147.8,162.6 L 152.0,160.7 L 156.2,158.2 L 160.5,155.2 L 164.8,151.7 L 169.0,147.7 L 173.2,143.1 L 177.5,137.9 L 181.8,132.2 L 186.0,126.0 L 190.2,119.2 L 194.5,111.9 L 198.8,104.0 L 203.0,95.6 L 207.2,86.7 L 211.5,77.2 L 215.8,67.2 L 220.0,56.6"/>
+  <line class="red" x1="135" y1="148.3" x2="203.0" y2="95.6"/>
+  <line class="red" x1="203.0" y1="95.6" x2="203.0" y2="181.7"/>
+  <line class="thin" x1="135" y1="95.6" x2="203.0" y2="95.6"/>
+  <circle class="pt" cx="135" cy="148.3" r="2.3"/>
+  <circle class="pt" cx="203.0" cy="95.6" r="2.3"/>
+  <text class="it" x="139" y="25">y</text>
+  <text class="it" x="252" y="161">x</text>
+  <text class="it" x="121" y="179">O</text>
+  <text class="it" x="140" y="144.3">T</text>
+  <text class="it" x="121" y="99.6">K</text>
+  <text class="it" x="208.0" y="97.6">M(x, y)</text>
+  <text class="it" x="207.0" y="162">I</text>
+  <text class="it" x="199.0" y="195.7">H</text>
+  <text class="sm" x="22" y="195.7">(d): y = -1/(4a)</text>
+
+</svg>

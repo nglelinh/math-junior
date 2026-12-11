@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 150" width="270" height="150">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .right { stroke: #334155; stroke-width: 1.1; fill: none; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+</style>
+<rect width="270" height="150" fill="#ffffff"/>
+
+  <polyline class="line" points="45,28 45,115 110,115"/>
+  <polyline class="line" points="225,28 225,115 155,115"/>
+  <!-- Top branch E1, r1 -->
+  <line class="line" x1="45" y1="28" x2="128" y2="28"/>
+  <line class="line" x1="128" y1="18" x2="128" y2="38"/>
+  <line stroke="#1e293b" stroke-width="3" x1="136" y1="22" x2="136" y2="34"/>
+  <line class="line" x1="136" y1="28" x2="225" y2="28"/>
+  <text class="lbl" x="142" y="20">E₁, r₁</text>
+  <!-- Middle branch E2, r2 -->
+  <line class="line" x1="45" y1="72" x2="128" y2="72"/>
+  <line stroke="#1e293b" stroke-width="3" x1="128" y1="66" x2="128" y2="78"/>
+  <line class="line" x1="136" y1="62" x2="136" y2="82"/>
+  <line class="line" x1="136" y1="72" x2="225" y2="72"/>
+  <text class="lbl" x="142" y="64">E₂, r₂</text>
+  <!-- Bottom branch variable resistor R -->
+  <rect x="110" y="108" width="45" height="14" class="line" fill="#ffffff"/>
+  <line class="accent" x1="102" y1="128" x2="162" y2="100"/>
+  <text class="lbl" x="124" y="102">R</text>
+  <text class="lbl" x="28" y="76">B</text>
+  <text class="lbl" x="232" y="76">A</text>
+
+</svg>

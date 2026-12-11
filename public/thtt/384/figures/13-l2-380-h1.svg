@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+    .num { font-family: "Times New Roman", serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <!-- Ball 2 at (85,80), r=38; Ball 1 at (142,135), r=38 (touching) -->
+  <circle cx="85" cy="80" r="38" class="line"/>
+  <circle cx="142" cy="135" r="38" class="line"/>
+  <!-- Vertical velocity v0 through center of ball 1 -->
+  <line x1="142" y1="195" x2="142" y2="75" class="line"/>
+  <polygon points="142,72 138,80 146,80" fill="#1e293b"/>
+  <!-- Line of centers (direction of v2) -->
+  <line x1="190" y1="181" x2="36" y2="33" class="line"/>
+  <polygon points="34,31 38,40 43,34" fill="#1e293b"/>
+  <!-- Perpendicular direction (v1) -->
+  <line x1="142" y1="135" x2="210" y2="65" class="line"/>
+  <polygon points="212,63 203,66 209,72" fill="#1e293b"/>
+  <!-- Vertical line through center of ball 2 -->
+  <line x1="85" y1="22" x2="85" y2="145" class="dash"/>
+  <text x="58" y="85" class="num">2</text>
+  <text x="155" y="146" class="num">1</text>
+  <text x="148" y="88" class="lbl">v₀</text>
+  <text x="190" y="96" class="lbl">v₁</text>
+  <text x="38" y="55" class="lbl">v₂</text>
+  <text x="89" y="108" class="lbl">α</text>
+  <text x="150" y="114" class="lbl">β</text>
+</svg>

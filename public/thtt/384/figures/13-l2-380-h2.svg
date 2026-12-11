@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .path { stroke: #b91c1c; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <!-- 6 billiard balls showing closed 4-bounce path + final head-on stop with ball 6 -->
+  <!-- Ball 1 start(70,130), bounces off 2(62,48), 3(145,42), 4(182,112), 5(132,148), hits 6(42,130) -->
+  <circle cx="70" cy="130" r="12" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="44" cy="130" r="12" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="62" cy="48" r="12" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="145" cy="42" r="12" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="182" cy="112" r="12" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="132" cy="152" r="12" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.4"/>
+  <polyline points="70,130 68,68 134,54 166,105 130,132 70,130" class="path"/>
+  <text x="72" y="114" class="lbl">1</text>
+  <text x="77" y="42" class="lbl">2</text>
+  <text x="160" y="38" class="lbl">3</text>
+  <text x="197" y="118" class="lbl">4</text>
+  <text x="148" y="162" class="lbl">5</text>
+  <text x="20" y="128" class="lbl">6</text>
+</svg>

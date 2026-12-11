@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 225" width="420" height="225" font-family="Georgia, 'Times New Roman', serif" font-size="15">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <rect x="20" y="190" width="380" height="14" rx="4" fill="#334155"/>
+  <!-- 4 pegs -->
+  <rect x="82" y="45" width="6" height="145" rx="3" fill="#64748b"/>
+  <rect x="172" y="45" width="6" height="145" rx="3" fill="#64748b"/>
+  <rect x="262" y="45" width="6" height="145" rx="3" fill="#64748b"/>
+  <rect x="352" y="45" width="6" height="145" rx="3" fill="#64748b"/>
+  <rect x="37.0" y="178" width="96" height="11" rx="4" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+  <rect x="41.5" y="164" width="87" height="11" rx="4" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+  <rect x="46.0" y="150" width="78" height="11" rx="4" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+  <rect x="50.5" y="136" width="69" height="11" rx="4" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+  <rect x="55.0" y="122" width="60" height="11" rx="4" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+  <rect x="59.5" y="108" width="51" height="11" rx="4" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+  <rect x="64.0" y="94" width="42" height="11" rx="4" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+  <rect x="68.5" y="80" width="33" height="11" rx="4" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.2"/>
+
+  <text x="72" y="218" font-size="13" fill="#1e293b">Cọc 1</text>
+  <text x="162" y="218" font-size="13" fill="#1e293b">Cọc 2</text>
+  <text x="252" y="218" font-size="13" fill="#1e293b">Cọc 3</text>
+  <text x="342" y="218" font-size="13" fill="#1e293b">Cọc 4</text>
+
+</svg>

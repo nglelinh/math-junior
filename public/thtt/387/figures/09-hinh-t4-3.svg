@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 215" width="275" height="215">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .fill-soft { fill: rgba(14, 165, 233, 0.14); stroke: #0284c7; stroke-width: 1.5; }
+  .right { stroke: #334155; stroke-width: 1.1; fill: none; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+</style>
+<rect width="275" height="215" fill="#ffffff"/>
+
+  <polygon class="line" points="115,145 35,100 125,100 205,145"/>
+  <line class="line" x1="125" y1="100" x2="245" y2="100"/>
+  <line class="line" x1="245" y1="42" x2="245" y2="100"/>
+  <line class="line" x1="205" y1="145" x2="256" y2="22"/>
+  <line class="line" x1="125" y1="100" x2="245" y2="42"/>
+  <polygon class="accent" points="35,100 165,195 245,42"/>
+  <line class="accent" x1="165" y1="195" x2="245" y2="100"/>
+  <text class="lbl" x="102" y="160">A</text>
+  <text class="lbl" x="20" y="106">B</text>
+  <text class="lbl" x="115" y="93">C</text>
+  <text class="lbl" x="208" y="158">D</text>
+  <text class="lbl" x="232" y="38">E</text>
+  <text class="lbl" x="250" y="106">H</text>
+  <text class="lbl" x="162" y="210">F</text>
+  <text class="lbl" x="258" y="25">x</text>
+
+</svg>

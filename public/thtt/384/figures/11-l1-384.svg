@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 175" width="320" height="175">
+  <style>
+    .w { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .sub { font-size: 10px; font-style: normal; }
+  </style>
+  <!-- Left vertical bus B at x=55, right vertical bus A at x=265 -->
+  <line x1="55" y1="35" x2="55" y2="140" class="w"/>
+  <line x1="265" y1="35" x2="265" y2="140" class="w"/>
+  <circle cx="55" cy="87" r="3" fill="#1e293b"/>
+  <circle cx="265" cy="87" r="3" fill="#1e293b"/>
+  <!-- Top branch: E1, r1 -->
+  <line x1="55" y1="35" x2="152" y2="35" class="w"/>
+  <line x1="152" y1="22" x2="152" y2="48" class="w"/>
+  <line x1="162" y1="28" x2="162" y2="42" stroke="#1e293b" stroke-width="2.6"/>
+  <line x1="162" y1="35" x2="265" y2="35" class="w"/>
+  <!-- Middle branch: E2, r2 -->
+  <line x1="55" y1="87" x2="152" y2="87" class="w"/>
+  <line x1="152" y1="74" x2="152" y2="100" class="w"/>
+  <line x1="162" y1="80" x2="162" y2="94" stroke="#1e293b" stroke-width="2.6"/>
+  <line x1="162" y1="87" x2="265" y2="87" class="w"/>
+  <!-- Bottom branch: variable resistor R -->
+  <line x1="55" y1="140" x2="132" y2="140" class="w"/>
+  <rect x="132" y="131" width="56" height="18" class="w"/>
+  <line x1="188" y1="140" x2="265" y2="140" class="w"/>
+  <line x1="140" y1="158" x2="180" y2="122" class="w"/>
+  <polygon points="182,120 174,123 179,128" fill="#1e293b"/>
+  <text x="170" y="27" class="lbl">E<tspan dy="3" class="sub">1</tspan><tspan dy="-3">, r</tspan><tspan dy="3" class="sub">1</tspan></text>
+  <text x="170" y="79" class="lbl">E<tspan dy="3" class="sub">2</tspan><tspan dy="-3">, r</tspan><tspan dy="3" class="sub">2</tspan></text>
+  <text x="155" y="123" class="lbl">R</text>
+  <text x="36" y="92" class="lbl">B</text>
+  <text x="274" y="92" class="lbl">A</text>
+</svg>

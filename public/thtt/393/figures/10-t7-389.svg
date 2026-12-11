@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 230" width="275" height="230">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .pt-blue { fill: #1d4ed8; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bd { font-weight: bold; }
+  </style>
+
+<circle class="thin" cx="135" cy="125" r="58"/>
+  <polygon class="ln" points="107.5,53.3 186.3,82.0 198.9,153.5 124.5,200.0 64.7,133.6"/>
+  <polygon class="accent" points="154.8,70.5 192.1,114.9 165.7,174.2 91.9,163.8 83.8,97.8"/>
+  <line class="thin" x1="135" y1="125" x2="107.5" y2="53.3"/>
+  <line class="thin" x1="135" y1="125" x2="186.3" y2="82.0"/>
+  <line class="thin" x1="135" y1="125" x2="198.9" y2="153.5"/>
+  <line class="thin" x1="135" y1="125" x2="64.7" y2="133.6"/>
+  <line class="red" x1="165" y1="118" x2="107.5" y2="53.3"/>
+  <line class="red" x1="165" y1="118" x2="186.3" y2="82.0"/>
+  <circle class="pt" cx="135" cy="125" r="2.3"/>
+  <circle class="pt" cx="165" cy="118" r="2.3"/>
+  <text class="it" x="131" y="141">J</text>
+  <text class="it" x="170" y="122">M</text>
+  <text class="it sm" x="97.5" y="45.3">A₁</text>
+  <text class="it sm" x="192.3" y="78.0">A₂</text>
+  <text class="it sm" x="204.9" y="165.5">A₃</text>
+  <text class="it sm" x="96.5" y="212.0">Aₙ₋₁</text>
+  <text class="it sm" x="42.7" y="129.6">Aₙ</text>
+  <text class="it sm" x="156.8" y="62.5">B₁</text>
+  <text class="it sm" x="200.1" y="118.9">B₂</text>
+  <text class="it sm" x="167.7" y="188.2">B₃</text>
+  <text class="it sm" x="67.9" y="173.8">Bₙ₋₁</text>
+  <text class="it sm" x="63.8" y="91.8">Bₙ</text>
+</svg>

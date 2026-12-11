@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 300" width="330" height="300">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.6; fill: none; }
+    .axis { stroke: #37474f; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #111; }
+  </style>
+
+  <circle cx="170" cy="175" r="72" class="line"/>
+  <circle cx="152.0" cy="105.3" r="108.0" class="thin"/>
+  <polygon points="152.0,105.3 236.6,202.5 113.6,219.7" class="line"/>
+  <line x1="152.0" y1="105.3" x2="167.0" y2="212.2" class="line"/>
+  <line x1="152.0" y1="105.3" x2="175.1" y2="211.1" class="thin"/>
+  <line x1="170" y1="175" x2="175.1" y2="211.1" class="thin"/>
+  <line x1="152.0" y1="105.3" x2="170" y2="175" class="thin"/>
+  <polyline points="165.9,204.3 158.0,205.4 159.1,213.3" class="thin"/>
+  <circle cx="170.0" cy="175.0" r="2.6" class="pt"/>
+  <circle cx="152.0" cy="105.3" r="2.6" class="pt"/>
+  <circle cx="236.6" cy="202.5" r="2.6" class="pt"/>
+  <circle cx="113.6" cy="219.7" r="2.6" class="pt"/>
+  <circle cx="167.0" cy="212.2" r="2.6" class="pt"/>
+  <circle cx="175.1" cy="211.1" r="2.6" class="pt"/>
+  <text x="138.0" y="97.3" class="lbl">A</text>
+  <text x="218.6" y="216.5" class="lbl">B</text>
+  <text x="121.6" y="231.7" class="lbl">C</text>
+  <text x="161.0" y="230.2" class="lbl">H</text>
+  <text x="179.1" y="229.1" class="lbl">K</text>
+  <text x="178" y="173" class="lbl">O</text>
+
+</svg>

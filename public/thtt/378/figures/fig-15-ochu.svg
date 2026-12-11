@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 314 358" width="314" height="358">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .aux { stroke: #0277bd; stroke-width: 1.25; fill: none; stroke-linecap: round; }
+    .red { stroke: #c62828; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+  <rect x="102" y="14" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="14" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="14" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="14" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="14" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="212" y="14" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="30" class="txt" font-weight="bold">P</text>
+  <rect x="58" y="36" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="80" y="36" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="102" y="36" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="36" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="36" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="36" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="36" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="212" y="36" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="52" class="txt" font-weight="bold">H</text>
+  <rect x="80" y="58" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="102" y="58" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="58" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="58" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="58" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="58" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="212" y="58" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="74" class="txt" font-weight="bold">É</text>
+  <rect x="58" y="80" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="80" y="80" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="102" y="80" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="80" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="80" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="80" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="80" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="212" y="80" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="96" class="txt" font-weight="bold">P</text>
+  <rect x="80" y="102" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="102" y="102" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="102" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="102" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="102" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="102" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="212" y="102" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="118" class="txt" font-weight="bold">Đ</text>
+  <rect x="102" y="124" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="124" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="124" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="124" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="124" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="140" class="txt" font-weight="bold">Ố</text>
+  <rect x="102" y="146" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="146" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="146" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="146" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="162" class="txt" font-weight="bold">I</text>
+  <rect x="80" y="168" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="102" y="168" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="168" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="168" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="168" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="168" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="184" class="txt" font-weight="bold">X</text>
+  <rect x="102" y="190" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="190" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="190" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="190" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="206" class="txt" font-weight="bold">Ứ</text>
+  <rect x="80" y="212" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="102" y="212" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="212" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="212" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="212" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="212" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="228" class="txt" font-weight="bold">N</text>
+  <rect x="36" y="234" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="58" y="234" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="80" y="234" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="102" y="234" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="234" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="234" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="234" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="234" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="212" y="234" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="234" y="234" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="250" class="txt" font-weight="bold">G</text>
+  <rect x="80" y="256" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="102" y="256" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="256" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="256" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="256" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="256" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="272" class="txt" font-weight="bold">T</text>
+  <rect x="36" y="278" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="58" y="278" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="80" y="278" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="102" y="278" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="278" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="278" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="278" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="278" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="212" y="278" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="234" y="278" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="256" y="278" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="294" class="txt" font-weight="bold">R</text>
+  <rect x="36" y="300" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="58" y="300" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="80" y="300" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="102" y="300" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="300" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="300" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="300" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="300" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="212" y="300" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="234" y="300" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="256" y="300" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="316" class="txt" font-weight="bold">Ụ</text>
+  <rect x="14" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="36" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="58" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="80" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="102" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="124" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="146" y="322" width="22" height="22" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="168" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="190" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="212" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="234" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="256" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <rect x="278" y="322" width="22" height="22" fill="#ffffff" stroke="#0277bd" stroke-width="1.2"/>
+  <text x="152" y="338" class="txt" font-weight="bold">C</text>
+</svg>

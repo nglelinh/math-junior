@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 255" width="275" height="255">
+<style>
+  .line { stroke: #1a2a4a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #4a6080; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #4a6080; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1f618d; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2a4a; }
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2a4a; }
+  .lbl { font-style: italic; font-size: 15px; }
+  .sub { font-size: 10px; }
+  .cap { font-family: sans-serif; font-size: 13px; fill: #333; }
+</style>
+<rect width="275" height="255" fill="#ffffff"/>
+<circle cx="105" cy="110" r="60" class="blue"/>
+<line x1="200.9" y1="69.7" x2="110.8" y2="213.9" class="line"/>
+<line x1="105.0" y1="170.0" x2="190.0" y2="170.0" class="line"/>
+<line x1="200.9" y1="69.7" x2="190.0" y2="170.0" class="line"/>
+<line x1="105.0" y1="170.0" x2="195.5" y2="119.9" class="accent"/>
+<line x1="190.0" y1="170.0" x2="110.8" y2="213.9" class="thin"/>
+<circle cx="105.0" cy="110.0" r="2.2" class="pt"/>
+<text x="99.0" y="104.0" class="lbl">O</text>
+<circle cx="155.9" cy="141.8" r="2.2" class="pt"/>
+<text x="139.9" y="137.8" class="lbl">M</text>
+<circle cx="105.0" cy="170.0" r="2.2" class="pt"/>
+<text x="93.0" y="186.0" class="lbl">N</text>
+<circle cx="138.3" cy="170.0" r="2.2" class="pt"/>
+<text x="136.3" y="186.0" class="lbl">C</text>
+<circle cx="200.9" cy="69.7" r="2.2" class="pt"/>
+<text x="206.9" y="65.7" class="lbl">A</text>
+<circle cx="190.0" cy="170.0" r="2.2" class="pt"/>
+<text x="196.0" y="185.0" class="lbl">B</text>
+<circle cx="110.8" cy="213.9" r="2.2" class="pt"/>
+<text x="100.8" y="229.9" class="lbl">D</text>
+<circle cx="195.5" cy="119.9" r="2.2" class="pt"/>
+<text x="201.5" y="123.9" class="lbl">K</text>
+</svg>

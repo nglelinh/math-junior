@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+    .num { font-family: "Times New Roman", serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+  </style>
+  <rect x="26" y="28" width="208" height="140" class="line"/>
+  <line x1="26" y1="98" x2="234" y2="98" class="line"/>
+  <line x1="78" y1="28" x2="78" y2="168" class="line"/>
+  <line x1="130" y1="28" x2="130" y2="168" class="line"/>
+  <line x1="182" y1="28" x2="182" y2="168" class="line"/>
+  <text x="20" y="22" class="lbl">D</text>
+  <text x="125" y="22" class="lbl">E</text>
+  <text x="234" y="22" class="lbl">C</text>
+  <text x="10" y="102" class="lbl">G</text>
+  <text x="20" y="185" class="lbl">A</text>
+  <text x="74" y="185" class="lbl">K</text>
+  <text x="126" y="185" class="lbl">F</text>
+  <text x="234" y="185" class="lbl">B</text>
+  <text x="84" y="92" class="lbl">H</text>
+  <text x="136" y="92" class="lbl">Q</text>
+  <!-- Top row letters d, h, g, c and inverted numbers 7, 10, 11, 6 -->
+  <text x="52" y="47" class="num" transform="rotate(180 52 43)">7</text>
+  <text x="104" y="47" class="num" transform="rotate(180 104 43)">10</text>
+  <text x="156" y="47" class="num" transform="rotate(180 156 43)">11</text>
+  <text x="208" y="47" class="num" transform="rotate(180 208 43)">6</text>
+  <text x="48" y="76" class="lbl">d</text>
+  <text x="100" y="76" class="lbl">h</text>
+  <text x="152" y="76" class="lbl">g</text>
+  <text x="204" y="76" class="lbl">c</text>
+  <!-- Bottom row letters a, e, f, b and numbers 2, 15, 14, 3 -->
+  <text x="48" y="128" class="lbl">a</text>
+  <text x="100" y="128" class="lbl">e</text>
+  <text x="152" y="128" class="lbl">f</text>
+  <text x="204" y="128" class="lbl">b</text>
+  <text x="52" y="156" class="num">2</text>
+  <text x="104" y="156" class="num">15</text>
+  <text x="156" y="156" class="num">14</text>
+  <text x="208" y="156" class="num">3</text>
+</svg>

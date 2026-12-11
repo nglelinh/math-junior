@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" width="340" height="210">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+  </style>
+  <!-- A(135, 35), B(35, 175), C(250, 175) -->
+  <!-- M on AC: M(196, 110) -->
+  <!-- Line BM extended to K and L -->
+  <polygon points="135,35 35,175 250,175" class="line"/>
+  <line x1="35" y1="175" x2="300" y2="68" class="line"/>
+  <!-- H foot of A on BM: approx (158, 125) -->
+  <line x1="135" y1="35" x2="158" y2="125" class="thin"/>
+  <!-- K foot of C on BM: approx (226, 98) -->
+  <line x1="250" y1="175" x2="226" y2="98" class="thin"/>
+  <!-- L on ray KH beyond K: (294, 70) -->
+  <line x1="135" y1="35" x2="294" y2="70" class="thin"/>
+  <line x1="250" y1="175" x2="294" y2="70" class="thin"/>
+  <text x="128" y="25" class="lbl">A</text>
+  <text x="20" y="186" class="lbl">B</text>
+  <text x="254" y="186" class="lbl">C</text>
+  <text x="150" y="146" class="lbl">H</text>
+  <text x="187" y="131" class="lbl">M</text>
+  <text x="220" y="87" class="lbl">K</text>
+  <text x="301" y="72" class="lbl">L</text>
+</svg>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 195" width="220" height="195">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .pt-blue { fill: #1d4ed8; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2332; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+  </style>
+
+<line class="dash" x1="90.0" y1="140.0" x2="53.1" y2="171.2"/>
+  <line class="dash" x1="90.0" y1="140.0" x2="172.0" y2="140.0"/>
+  <line class="dash" x1="90.0" y1="140.0" x2="90.0" y2="58.0"/>
+  <line class="ln" x1="53.1" y1="171.2" x2="135.1" y2="171.2"/>
+  <line class="ln" x1="135.1" y1="171.2" x2="172.0" y2="140.0"/>
+  <line class="ln" x1="53.1" y1="171.2" x2="53.1" y2="89.2"/>
+  <line class="ln" x1="135.1" y1="171.2" x2="135.1" y2="89.2"/>
+  <line class="ln" x1="172.0" y1="140.0" x2="172.0" y2="58.0"/>
+  <line class="ln" x1="90.0" y1="58.0" x2="53.1" y2="89.2"/>
+  <line class="ln" x1="53.1" y1="89.2" x2="135.1" y2="89.2"/>
+  <line class="ln" x1="135.1" y1="89.2" x2="172.0" y2="58.0"/>
+  <line class="ln" x1="172.0" y1="58.0" x2="90.0" y2="58.0"/>
+  <line class="red" x1="135.1" y1="150.7" x2="153.6" y2="73.6"/>
+  <line class="red" x1="153.6" y1="73.6" x2="118.7" y2="58.0"/>
+  <circle class="pt" cx="135.1" cy="150.7" r="2.2"/>
+  <circle class="pt" cx="153.6" cy="73.6" r="2.2"/>
+  <circle class="pt" cx="118.7" cy="58.0" r="2.2"/>
+  <text class="it sm" x="41.1" y="87.2">A</text>
+  <text class="it sm" x="140.1" y="91.2">B</text>
+  <text class="it sm" x="177.0" y="54.0">C</text>
+  <text class="it sm" x="78.0" y="54.0">D</text>
+  <text class="it sm" x="37.1" y="181.2">A₁</text>
+  <text class="it sm" x="139.1" y="183.2">B₁</text>
+  <text class="it sm" x="178.0" y="148.0">C₁</text>
+  <text class="it sm" x="76.0" y="150.0">D₁</text>
+  <text class="it sm" x="123.1" y="156.7">E</text>
+  <text class="it sm" x="159.6" y="77.6">F</text>
+  <text class="it sm" x="114.7" y="51.0">G</text>
+</svg>

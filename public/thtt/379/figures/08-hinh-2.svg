@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.6; fill: none; }
+    .axis { stroke: #37474f; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #111; }
+  </style>
+
+  <circle cx="180.0" cy="180.0" r="130.0" class="line"/>
+  <line x1="25" y1="180.0" x2="345" y2="180.0" class="axis"/>
+  <line x1="180.0" y1="340" x2="180.0" y2="20" class="axis"/>
+  <polygon points="345,180.0 337,176.0 337,184.0" fill="#37474f"/>
+  <polygon points="180.0,20 176.0,28 184.0,28" fill="#37474f"/>
+  <text x="342" y="196.0" class="lbl-sm">x</text>
+  <text x="188.0" y="28" class="lbl-sm">y</text>
+  <text x="185.0" y="194.0" class="lbl-sm">O</text>
+  <polygon points="271.9,88.1 88.1,88.1 88.1,271.9 271.9,271.9" class="line"/>
+  <line x1="271.9" y1="88.1" x2="146.4" y2="305.6" class="thin"/>
+  <line x1="271.9" y1="88.1" x2="54.4" y2="213.6" class="thin"/>
+  <text x="144.4" y="294.5" class="lbl-sm">a₁</text>
+  <text x="63.5" y="213.6" class="lbl-sm">a₂</text>
+  <line x1="88.1" y1="88.1" x2="305.6" y2="213.6" class="thin"/>
+  <line x1="88.1" y1="88.1" x2="213.6" y2="305.6" class="thin"/>
+  <text x="284.5" y="213.6" class="lbl-sm">b₁</text>
+  <text x="203.6" y="294.5" class="lbl-sm">b₂</text>
+  <line x1="88.1" y1="271.9" x2="213.6" y2="54.4" class="thin"/>
+  <line x1="88.1" y1="271.9" x2="305.6" y2="146.4" class="thin"/>
+  <text x="203.6" y="73.5" class="lbl-sm">c₁</text>
+  <text x="284.5" y="154.4" class="lbl-sm">c₂</text>
+  <line x1="271.9" y1="271.9" x2="54.4" y2="146.4" class="thin"/>
+  <line x1="271.9" y1="271.9" x2="146.4" y2="54.4" class="thin"/>
+  <text x="63.5" y="154.4" class="lbl-sm">d₁</text>
+  <text x="144.4" y="73.5" class="lbl-sm">d₂</text>
+  <polygon points="204.6,155.4 155.4,155.4 155.4,204.6 204.6,204.6" class="accent"/>
+  <polygon points="247.3,180.0 180.0,112.7 112.7,180.0 180.0,247.3" class="accent"/>
+  <circle cx="271.9" cy="88.1" r="2.6" class="pt"/>
+  <text x="281.9" y="82.1" class="lbl">A</text>
+  <circle cx="88.1" cy="88.1" r="2.6" class="pt"/>
+  <text x="70.1" y="82.1" class="lbl">B</text>
+  <circle cx="88.1" cy="271.9" r="2.6" class="pt"/>
+  <text x="70.1" y="287.9" class="lbl">C</text>
+  <circle cx="271.9" cy="271.9" r="2.6" class="pt"/>
+  <text x="281.9" y="287.9" class="lbl">D</text>
+
+</svg>

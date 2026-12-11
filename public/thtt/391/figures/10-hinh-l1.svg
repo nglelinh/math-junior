@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" width="340" height="200" font-family="Georgia, 'Times New Roman', serif" font-size="15">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#dc2626"/>
+    </marker>
+    <marker id="arr2" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#475569"/>
+    </marker>
+  </defs>
+  <!-- Water surface -->
+  <line x1="20" y1="145" x2="250" y2="145" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <!-- Bank -->
+  <rect x="250" y="45" width="70" height="115" fill="#e2e8f0" stroke="#334155" stroke-width="1.6"/>
+  <!-- Raft -->
+  <rect x="60" y="130" width="75" height="15" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+  <!-- Pulley C -->
+  <circle cx="250" cy="45" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Rope -->
+  <line x1="135" y1="130" x2="245" y2="49" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="250" y1="38" x2="312" y2="38" stroke="#dc2626" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- Dimension a -->
+  <line x1="135" y1="168" x2="250" y2="168" stroke="#475569" stroke-width="1.2" marker-end="url(#arr2)"/>
+  <line x1="250" y1="168" x2="135" y2="168" stroke="#475569" stroke-width="1.2" marker-end="url(#arr2)"/>
+  <line x1="135" y1="145" x2="135" y2="174" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <!-- Dimension h -->
+  <line x1="272" y1="45" x2="272" y2="145" stroke="#475569" stroke-width="1.2"/>
+  <text x="245" y="28" font-style="italic">C</text>
+  <text x="295" y="60" font-style="italic" fill="#dc2626" font-weight="bold">F</text>
+  <text x="278" y="102" font-style="italic">h</text>
+  <text x="188" y="184" font-style="italic">a</text>
+
+</svg>

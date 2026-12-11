@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 205" width="220" height="205">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .pt-blue { fill: #1d4ed8; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bd { font-weight: bold; }
+  </style>
+
+<line class="thin" x1="30" y1="175" x2="182.8" y2="175"/>
+  <line class="thin" x1="40" y1="185" x2="40" y2="32.19999999999999"/>
+  <text class="it" x="186.8" y="179">x</text>
+  <text class="it" x="46" y="36.19999999999999">y</text>
+  <text class="it" x="24" y="189">O</text>
+  <circle class="pt-blue" cx="40" cy="175" r="3.5"/>
+  <circle class="pt-blue" cx="40" cy="175" r="3.5"/>
+  <polyline class="accent" points="74,175 74,141 40,141"/>
+  <circle class="pt-blue" cx="74" cy="175" r="3.5"/>
+  <circle class="pt-blue" cx="40" cy="141" r="3.5"/>
+  <circle class="pt-blue" cx="74" cy="141" r="3.5"/>
+  <circle class="pt-blue" cx="74" cy="141" r="3.5"/>
+  <polyline class="accent" points="108,175 108,107 40,107"/>
+  <circle class="pt-blue" cx="108" cy="175" r="3.5"/>
+  <circle class="pt-blue" cx="40" cy="107" r="3.5"/>
+  <circle class="pt-blue" cx="108" cy="141" r="3.5"/>
+  <circle class="pt-blue" cx="74" cy="107" r="3.5"/>
+  <circle class="pt-blue" cx="108" cy="107" r="3.5"/>
+  <circle class="pt-blue" cx="108" cy="107" r="3.5"/>
+  <polyline class="accent" points="142,175 142,73 40,73"/>
+  <circle class="pt-blue" cx="142" cy="175" r="3.5"/>
+  <circle class="pt-blue" cx="40" cy="73" r="3.5"/>
+  <circle class="pt-blue" cx="142" cy="141" r="3.5"/>
+  <circle class="pt-blue" cx="74" cy="73" r="3.5"/>
+  <circle class="pt-blue" cx="142" cy="107" r="3.5"/>
+  <circle class="pt-blue" cx="108" cy="73" r="3.5"/>
+  <circle class="pt-blue" cx="142" cy="73" r="3.5"/>
+  <circle class="pt-blue" cx="142" cy="73" r="3.5"/>
+</svg>
