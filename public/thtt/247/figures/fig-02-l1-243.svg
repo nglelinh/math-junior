@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 275">
+<style>
+  .bg { fill: #ffffff; }
+  .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+  .accent2 { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+  .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+  .fill-red { fill: #fee2e2; fill-opacity: 0.45; }
+  .pt { fill: #0f172a; }
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 12.5px; }
+</style>
+<rect width="240" height="275" class="bg"/>
+<!-- Mass m -->
+<rect x="92" y="32" width="36" height="24" class="line fill-soft"/>
+<text x="104.0" y="49.0">m</text>
+<!-- Height h indicator -->
+<line x1="128" y1="56" x2="185" y2="56" class="dash"/>
+<line x1="145" y1="150" x2="185" y2="150" class="dash"/>
+<line x1="172" y1="56" x2="172" y2="150" class="thin"/>
+<polyline points="168,64 172,56 176,64" class="thin"/>
+<polyline points="168,142 172,150 176,142" class="thin"/>
+<text x="180.0" y="108.0">h</text>
+<!-- Pan -->
+<line x1="75" y1="150" x2="145" y2="150" class="line" style="stroke-width:3;"/>
+<!-- Spring -->
+<polyline points="110,155 98,158.0 122,164.1 98,170.2 122,176.2 98,182.3 122,188.4 98,194.5 122,200.5 98,206.6 122,212.7 98,218.8 122,224.8 98,230.9 122,237.0 110,240" class="accent"/>
+<text x="130.0" y="202.0">k</text>
+<!-- Ground -->
+<line x1="60" y1="240" x2="160" y2="240" class="line"/>
+<line x1="70" y1="240" x2="62" y2="250" class="thin"/>
+<line x1="85" y1="240" x2="77" y2="250" class="thin"/>
+<line x1="100" y1="240" x2="92" y2="250" class="thin"/>
+<line x1="115" y1="240" x2="107" y2="250" class="thin"/>
+<line x1="130" y1="240" x2="122" y2="250" class="thin"/>
+<line x1="145" y1="240" x2="137" y2="250" class="thin"/>
+
+</svg>

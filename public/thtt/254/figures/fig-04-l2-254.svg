@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220">
+  <rect width="460" height="220" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer loop top wire -->
+    <line x1="40" y1="45" x2="95" y2="45"/>
+    <!-- Lamp (circle with X) -->
+    <circle cx="110" cy="45" r="14" fill="#ffffff"/>
+    <line x1="100" y1="35" x2="120" y2="55"/>
+    <line x1="120" y1="35" x2="100" y2="55"/>
+    <line x1="124" y1="45" x2="196" y2="45"/>
+    <!-- Ammeter A -->
+    <circle cx="210" cy="45" r="14" fill="#ffffff"/>
+    <line x1="224" y1="45" x2="295" y2="45"/>
+    <!-- Capacitor C -->
+    <line x1="295" y1="32" x2="295" y2="58" stroke-width="2"/>
+    <line x1="304" y1="32" x2="304" y2="58" stroke-width="2"/>
+    <line x1="304" y1="45" x2="420" y2="45"/>
+    <!-- Right vertical wire -->
+    <line x1="420" y1="45" x2="420" y2="175"/>
+    <!-- Left vertical wire -->
+    <line x1="40" y1="45" x2="40" y2="175"/>
+    <!-- Bottom wire with AC source -->
+    <line x1="40" y1="175" x2="140" y2="175"/>
+    <line x1="320" y1="175" x2="420" y2="175"/>
+    <!-- Middle branch: from left wire x=40, y=105 to M(145,105) -->
+    <line x1="40" y1="105" x2="145" y2="105"/>
+    <!-- Voltmeter branch from node (165, 45) down through V to K -->
+    <line x1="165" y1="45" x2="165" y2="66"/>
+    <circle cx="165" cy="80" r="14" fill="#ffffff"/>
+    <line x1="165" y1="94" x2="165" y2="115"/>
+    <!-- Switch K pivoted at (165, 130) going to M(145,105) or N(185,105) -->
+    <line x1="165" y1="115" x2="152" y2="107" stroke="#2563eb" stroke-width="1.8"/>
+    <!-- Wire from N(185,105) to right branch N_prime/N -->
+    <line x1="185" y1="105" x2="265" y2="105"/>
+    <!-- Switch K' pivoted at (285, 45) going down to (285, 105) or (315, 105) -->
+    <line x1="285" y1="45" x2="285" y2="95"/>
+    <line x1="285" y1="95" x2="270" y2="104" stroke="#2563eb" stroke-width="1.8"/>
+    <!-- Inductor L, r=3 Ohm from (315, 105) to (420, 105) -->
+    <line x1="315" y1="105" x2="335" y2="105"/>
+    <path d="M 335 105 C 335 92, 349 92, 349 105 C 349 92, 363 92, 363 105 C 363 92, 377 92, 377 105 C 377 92, 391 92, 391 105"/>
+    <line x1="391" y1="105" x2="420" y2="105"/>
+  </g>
+  <!-- Junction & switch contact dots -->
+  <g fill="#1e293b">
+    <circle cx="40" cy="105" r="2.8"/>
+    <circle cx="165" cy="45" r="2.8"/>
+    <circle cx="285" cy="45" r="2.8"/>
+    <circle cx="420" cy="105" r="2.8"/>
+    <circle cx="145" cy="105" r="2.8" fill="#2563eb"/>
+    <circle cx="185" cy="105" r="2.8" fill="#2563eb"/>
+    <circle cx="265" cy="105" r="2.8" fill="#2563eb"/>
+    <circle cx="315" cy="105" r="2.8" fill="#2563eb"/>
+  </g>
+  <g font-family="serif" font-size="14" fill="#0f172a" text-anchor="middle">
+    <text x="110" y="25" font-style="italic">R</text>
+    <text x="210" y="50" font-weight="bold">A</text>
+    <text x="228" y="26" font-style="italic">R<tspan dy="3" font-size="10" font-style="normal">A</tspan></text>
+    <text x="165" y="85" font-weight="bold">V</text>
+    <text x="190" y="84" font-style="italic">R<tspan dy="3" font-size="10" font-style="normal">V</tspan></text>
+    <text x="300" y="25" font-style="italic">C</text>
+    <text x="145" y="124" font-style="italic">M</text>
+    <text x="185" y="124" font-style="italic">N</text>
+    <text x="165" y="136" font-style="italic" fill="#2563eb">K</text>
+    <text x="265" y="124" font-style="italic">N</text>
+    <text x="315" y="124" font-style="italic">N'</text>
+    <text x="298" y="82" font-style="italic" fill="#2563eb">K'</text>
+    <text x="363" y="126" font-style="italic">L, r = 3 &#x2126;</text>
+    <text x="230" y="180" font-style="italic">u = U&#x221A;2 sin 100&#x03C0;t (V)</text>
+  </g>
+</svg>

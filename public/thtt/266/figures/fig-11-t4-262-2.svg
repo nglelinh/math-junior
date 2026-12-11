@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="340" height="250">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .lbl-rm { font-style: normal; }
+  .sub { font-size: 10px; }
+  .line-main { stroke: #1a2b4c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .line-aux { stroke: #4a6fa5; stroke-width: 1.2; fill: none; }
+  .line-red { stroke: #b83227; stroke-width: 1.5; fill: none; }
+  .line-dash { stroke: #555; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .pt { fill: #1a2b4c; }
+</style>
+<polygon points="155.0,25.0 40.0,224.2 270.0,224.2" class="line-main"/>
+<polygon points="184.9,76.8 87.4,142.5 182.6,224.2" class="line-red"/>
+<!-- AMN equilateral -->
+<polygon points="155.0,25.0 141.2,152.5 258.5,100.7" class="line-aux"/>
+<line x1="258.5" y1="100.7" x2="270.0" y2="224.2" class="line-aux"/>
+<!-- DFK equilateral -->
+<polygon points="184.9,76.8 182.6,224.2 319.4,148.5" class="line-aux"/>
+<!-- EK and MB, MC -->
+<line x1="87.4" y1="142.5" x2="319.4" y2="148.5" class="line-main"/>
+<line x1="141.2" y1="152.5" x2="40.0" y2="224.2" class="line-dash"/>
+<line x1="141.2" y1="152.5" x2="270.0" y2="224.2" class="line-dash"/>
+<circle cx="155.0" cy="25.0" r="2.2" class="pt"/><circle cx="40.0" cy="224.2" r="2.2" class="pt"/><circle cx="270.0" cy="224.2" r="2.2" class="pt"/><circle cx="184.9" cy="76.8" r="2.2" class="pt"/><circle cx="87.4" cy="142.5" r="2.2" class="pt"/><circle cx="182.6" cy="224.2" r="2.2" class="pt"/><circle cx="141.2" cy="152.5" r="2.2" class="pt"/><circle cx="258.5" cy="100.7" r="2.2" class="pt"/><circle cx="319.4" cy="148.5" r="2.2" class="pt"/><circle cx="142.1" cy="143.9" r="2.2" class="pt"/><circle cx="125.0" cy="143.5" r="2.2" class="pt"/>
+<text x="150" y="18" class="lbl">A</text>
+<text x="25.0" y="237.18584287042088" class="lbl">B</text>
+<text x="276.0" y="237.18584287042088" class="lbl">C</text>
+<text x="190.9" y="71.78831914630943" class="lbl">D</text>
+<text x="71.4" y="145.47893943706936" class="lbl">E</text>
+<text x="178.6" y="240.18584287042088" class="lbl">F</text>
+<text x="127.19999999999999" y="166.47893943706936" class="lbl">M</text>
+<text x="264.5" y="98.69062029075995" class="lbl">N</text>
+<text x="325.4" y="152.4789394370694" class="lbl">K</text>
+<text x="130.1293087857434" y="138.89435259532135" class="lbl">P</text>
+<text x="127.98389391104084" y="137.4509366933894" class="lbl">Q</text>
+</svg>

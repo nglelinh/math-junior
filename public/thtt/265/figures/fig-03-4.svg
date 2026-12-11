@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 290" width="330" height="290">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+      .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+      .dot { fill: #0f172a; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="330" height="290" fill="#ffffff"/>
+
+  <rect x="65" y="25" width="224" height="208" class="line"/>
+  <rect x="81" y="41" width="192" height="176" class="dash"/>
+  <!-- Tilted square side 2 (32px) and expanded side 4 (64px) centered at (165, 115) -->
+  <g transform="translate(165,115) rotate(16)">
+    <rect x="-16" y="-16" width="32" height="32" class="line"/>
+    <rect x="-32" y="-32" width="64" height="64" class="dash"/>
+  </g>
+  <circle cx="215" cy="165" r="2.5" class="dot"/>
+  <text x="222" y="171" class="lbl">Q</text>
+  <!-- Left dims 13 and 11 -->
+  <line x1="35" y1="25" x2="35" y2="233" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <rect x="24" y="118" width="22" height="18" fill="#fff"/>
+  <text x="27" y="132" class="txt">13</text>
+  <line x1="96" y1="41" x2="96" y2="217" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <rect x="86" y="118" width="20" height="18" fill="#fff"/>
+  <text x="89" y="132" class="txt">11</text>
+  <!-- Bottom dims 12 and 14 -->
+  <line x1="81" y1="204" x2="273" y2="204" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <rect x="166" y="194" width="22" height="16" fill="#fff"/>
+  <text x="169" y="207" class="txt">12</text>
+  <line x1="65" y1="255" x2="289" y2="255" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <rect x="166" y="245" width="22" height="16" fill="#fff"/>
+  <text x="169" y="258" class="txt">14</text>
+
+</svg>

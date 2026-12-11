@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 150" width="380" height="150">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 1.4; }
+    .pt { fill: #0f172a; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .num { font-family: system-ui, sans-serif; font-size: 12px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Terminal A -->
+  <circle cx="30" cy="75" r="3" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="24" y="62" class="lbl">A</text>
+  <line x1="33" y1="75" x2="65" y2="75" class="line"/>
+  <!-- Inductor L (5 loops) -->
+  <path d="M 65,75 C 65,60 79,60 79,75 C 79,60 93,60 93,75 C 93,60 107,60 107,75 C 107,60 121,60 121,75 C 121,60 135,60 135,75" class="accent"/>
+  <text x="95" y="54" class="lbl">L</text>
+  <text x="83" y="98" class="lbl">R₀ = 0</text>
+  <!-- Wire to branch -->
+  <line x1="135" y1="75" x2="180" y2="75" class="line"/>
+  <circle cx="180" cy="75" r="2.5" class="pt"/>
+  <text x="155" y="65" class="lbl">I</text>
+  <!-- Upper branch: Resistor R -->
+  <polyline points="180,75 180,38 220,38" class="line"/>
+  <rect x="220" y="30" width="54" height="16" fill="#fff" stroke="#0284c7" stroke-width="1.6"/>
+  <polyline points="274,38 310,38 310,75" class="line"/>
+  <text x="242" y="23" class="lbl">R</text>
+  <!-- Lower branch: Capacitor C -->
+  <polyline points="180,75 180,112 242,112" class="line"/>
+  <line x1="242" y1="98" x2="242" y2="126" class="accent"/>
+  <line x1="252" y1="98" x2="252" y2="126" class="accent"/>
+  <polyline points="252,112 310,112 310,75" class="line"/>
+  <text x="242" y="140" class="lbl">C</text>
+  <!-- Terminal B -->
+  <circle cx="310" cy="75" r="2.5" class="pt"/>
+  <line x1="310" y1="75" x2="350" y2="75" class="line"/>
+  <circle cx="353" cy="75" r="3" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="348" y="62" class="lbl">B</text>
+
+</svg>

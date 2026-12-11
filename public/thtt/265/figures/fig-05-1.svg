@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+      .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+      .dot { fill: #0f172a; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="220" height="150" fill="#ffffff"/>
+
+  <rect x="35" y="75" width="50" height="50" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="85" y="75" width="50" height="50" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="135" y="75" width="50" height="50" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="85" y="25" width="50" height="50" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+
+</svg>

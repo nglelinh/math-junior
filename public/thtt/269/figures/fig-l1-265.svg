@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 285" width="280" height="285">
+  <defs>
+    <marker id="arr7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="280" height="285" fill="#fff"/>
+  <!-- Falling block m -->
+  <rect x="96" y="28" width="28" height="22" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text x="132" y="44" font-family="serif" font-style="italic" font-size="15">m</text>
+  <!-- Height h -->
+  <line x1="110" y1="50" x2="110" y2="118" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="116" y="88" font-family="serif" font-style="italic" font-size="14">h</text>
+  <!-- Pan M -->
+  <path d="M 80 112 Q 110 132 140 112" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <text x="148" y="122" font-family="serif" font-style="italic" font-size="15">M</text>
+  <!-- Spring K -->
+  <polyline points="110,122 98,132 122,140 98,148 122,156 98,164 122,172 98,180 122,188 98,196 122,204 98,212 122,220 110,228" fill="none" stroke="#1e293b" stroke-width="1.7"/>
+  <text x="132" y="180" font-family="serif" font-style="italic" font-size="15">K</text>
+  <!-- Base block M' -->
+  <rect x="70" y="228" width="80" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="158" y="248" font-family="serif" font-style="italic" font-size="15">M'</text>
+  <!-- Table -->
+  <line x1="30" y1="258" x2="205" y2="258" stroke="#1e293b" stroke-width="2"/>
+  <line x1="40" y1="258" x2="30" y2="270" stroke="#475569" stroke-width="1"/><line x1="52" y1="258" x2="42" y2="270" stroke="#475569" stroke-width="1"/><line x1="64" y1="258" x2="54" y2="270" stroke="#475569" stroke-width="1"/><line x1="76" y1="258" x2="66" y2="270" stroke="#475569" stroke-width="1"/><line x1="88" y1="258" x2="78" y2="270" stroke="#475569" stroke-width="1"/><line x1="100" y1="258" x2="90" y2="270" stroke="#475569" stroke-width="1"/><line x1="112" y1="258" x2="102" y2="270" stroke="#475569" stroke-width="1"/><line x1="124" y1="258" x2="114" y2="270" stroke="#475569" stroke-width="1"/><line x1="136" y1="258" x2="126" y2="270" stroke="#475569" stroke-width="1"/><line x1="148" y1="258" x2="138" y2="270" stroke="#475569" stroke-width="1"/><line x1="160" y1="258" x2="150" y2="270" stroke="#475569" stroke-width="1"/><line x1="172" y1="258" x2="162" y2="270" stroke="#475569" stroke-width="1"/><line x1="184" y1="258" x2="174" y2="270" stroke="#475569" stroke-width="1"/><line x1="196" y1="258" x2="186" y2="270" stroke="#475569" stroke-width="1"/>
+  <!-- Coordinate axis x'Ox pointing down -->
+  <line x1="225" y1="35" x2="225" y2="265" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr7)"/>
+  <text x="232" y="44" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">x'</text>
+  <text x="232" y="268" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">x</text>
+  <!-- Marks O, x0, L -->
+  <line x1="145" y1="122" x2="232" y2="122" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="225" cy="146" r="3" fill="#1d4ed8"/>
+  <text x="206" y="151" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">O</text>
+  <text x="234" y="138" font-family="serif" font-style="italic" font-size="13" fill="#1d4ed8">x₀</text>
+  <line x1="175" y1="243" x2="232" y2="243" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="235" y="198" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">L</text>
+</svg>

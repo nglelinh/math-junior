@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 444" width="392" height="444">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs></defs>
+  
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <rect x="66" y="14" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="79.0" y="32.0" text-anchor="middle" class="txt">Đ</text>
+  <rect x="92" y="14" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="105.0" y="32.0" text-anchor="middle" class="txt">Ư</text>
+  <rect x="118" y="14" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="131.0" y="32.0" text-anchor="middle" class="txt">Ờ</text>
+  <rect x="144" y="14" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="157.0" y="32.0" text-anchor="middle" class="txt">N</text>
+  <rect x="170" y="14" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="32.0" text-anchor="middle" class="txt">G</text>
+  <rect x="196" y="14" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="32.0" text-anchor="middle" class="txt-b">T</text>
+  <rect x="222" y="14" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="32.0" text-anchor="middle" class="txt">H</text>
+  <rect x="248" y="14" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="32.0" text-anchor="middle" class="txt">Ẳ</text>
+  <rect x="274" y="14" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="287.0" y="32.0" text-anchor="middle" class="txt">N</text>
+  <rect x="300" y="14" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="313.0" y="32.0" text-anchor="middle" class="txt">G</text>
+  <rect x="170" y="40" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="58.0" text-anchor="middle" class="txt">D</text>
+  <rect x="196" y="40" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="58.0" text-anchor="middle" class="txt-b">O</text>
+  <rect x="222" y="40" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="58.0" text-anchor="middle" class="txt">Đ</text>
+  <rect x="248" y="40" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="58.0" text-anchor="middle" class="txt">Ó</text>
+  <rect x="170" y="66" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="84.0" text-anchor="middle" class="txt">B</text>
+  <rect x="196" y="66" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="84.0" text-anchor="middle" class="txt-b">Á</text>
+  <rect x="222" y="66" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="84.0" text-anchor="middle" class="txt">N</text>
+  <rect x="248" y="66" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="84.0" text-anchor="middle" class="txt">K</text>
+  <rect x="274" y="66" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="287.0" y="84.0" text-anchor="middle" class="txt">Í</text>
+  <rect x="300" y="66" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="313.0" y="84.0" text-anchor="middle" class="txt">N</text>
+  <rect x="326" y="66" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="339.0" y="84.0" text-anchor="middle" class="txt">H</text>
+  <rect x="144" y="92" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="157.0" y="110.0" text-anchor="middle" class="txt">Đ</text>
+  <rect x="170" y="92" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="110.0" text-anchor="middle" class="txt">Ồ</text>
+  <rect x="196" y="92" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="110.0" text-anchor="middle" class="txt-b">N</text>
+  <rect x="222" y="92" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="110.0" text-anchor="middle" class="txt">G</text>
+  <rect x="248" y="92" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="110.0" text-anchor="middle" class="txt">D</text>
+  <rect x="274" y="92" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="287.0" y="110.0" text-anchor="middle" class="txt">Ạ</text>
+  <rect x="300" y="92" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="313.0" y="110.0" text-anchor="middle" class="txt">N</text>
+  <rect x="326" y="92" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="339.0" y="110.0" text-anchor="middle" class="txt">G</text>
+  <rect x="196" y="118" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="136.0" text-anchor="middle" class="txt-b">H</text>
+  <rect x="222" y="118" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="136.0" text-anchor="middle" class="txt">À</text>
+  <rect x="248" y="118" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="136.0" text-anchor="middle" class="txt">M</text>
+  <rect x="274" y="118" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="287.0" y="136.0" text-anchor="middle" class="txt">S</text>
+  <rect x="300" y="118" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="313.0" y="136.0" text-anchor="middle" class="txt">Ố</text>
+  <rect x="144" y="144" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="157.0" y="162.0" text-anchor="middle" class="txt">T</text>
+  <rect x="170" y="144" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="162.0" text-anchor="middle" class="txt">R</text>
+  <rect x="196" y="144" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="162.0" text-anchor="middle" class="txt-b">Ọ</text>
+  <rect x="222" y="144" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="162.0" text-anchor="middle" class="txt">N</text>
+  <rect x="248" y="144" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="162.0" text-anchor="middle" class="txt">G</text>
+  <rect x="274" y="144" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="287.0" y="162.0" text-anchor="middle" class="txt">T</text>
+  <rect x="300" y="144" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="313.0" y="162.0" text-anchor="middle" class="txt">Â</text>
+  <rect x="326" y="144" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="339.0" y="162.0" text-anchor="middle" class="txt">M</text>
+  <rect x="118" y="170" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="131.0" y="188.0" text-anchor="middle" class="txt">T</text>
+  <rect x="144" y="170" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="157.0" y="188.0" text-anchor="middle" class="txt">R</text>
+  <rect x="170" y="170" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="188.0" text-anchor="middle" class="txt">Ự</text>
+  <rect x="196" y="170" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="188.0" text-anchor="middle" class="txt-b">C</text>
+  <rect x="222" y="170" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="188.0" text-anchor="middle" class="txt">T</text>
+  <rect x="248" y="170" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="188.0" text-anchor="middle" class="txt">Â</text>
+  <rect x="274" y="170" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="287.0" y="188.0" text-anchor="middle" class="txt">M</text>
+  <rect x="92" y="196" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="105.0" y="214.0" text-anchor="middle" class="txt">H</text>
+  <rect x="118" y="196" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="131.0" y="214.0" text-anchor="middle" class="txt">Ì</text>
+  <rect x="144" y="196" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="157.0" y="214.0" text-anchor="middle" class="txt">N</text>
+  <rect x="170" y="196" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="214.0" text-anchor="middle" class="txt">H</text>
+  <rect x="196" y="196" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="214.0" text-anchor="middle" class="txt-b">V</text>
+  <rect x="222" y="196" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="214.0" text-anchor="middle" class="txt">Ẽ</text>
+  <rect x="92" y="222" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="105.0" y="240.0" text-anchor="middle" class="txt">B</text>
+  <rect x="118" y="222" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="131.0" y="240.0" text-anchor="middle" class="txt">À</text>
+  <rect x="144" y="222" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="157.0" y="240.0" text-anchor="middle" class="txt">I</text>
+  <rect x="170" y="222" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="240.0" text-anchor="middle" class="txt">L</text>
+  <rect x="196" y="222" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="240.0" text-anchor="middle" class="txt-b">À</text>
+  <rect x="222" y="222" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="240.0" text-anchor="middle" class="txt">M</text>
+  <rect x="118" y="248" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="131.0" y="266.0" text-anchor="middle" class="txt">G</text>
+  <rect x="144" y="248" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="157.0" y="266.0" text-anchor="middle" class="txt">I</text>
+  <rect x="170" y="248" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="266.0" text-anchor="middle" class="txt">Ả</text>
+  <rect x="196" y="248" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="266.0" text-anchor="middle" class="txt-b">T</text>
+  <rect x="222" y="248" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="266.0" text-anchor="middle" class="txt">H</text>
+  <rect x="248" y="248" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="266.0" text-anchor="middle" class="txt">I</text>
+  <rect x="274" y="248" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="287.0" y="266.0" text-anchor="middle" class="txt">Ế</text>
+  <rect x="300" y="248" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="313.0" y="266.0" text-anchor="middle" class="txt">T</text>
+  <rect x="170" y="274" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="292.0" text-anchor="middle" class="txt">C</text>
+  <rect x="196" y="274" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="292.0" text-anchor="middle" class="txt-b">U</text>
+  <rect x="222" y="274" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="292.0" text-anchor="middle" class="txt">N</text>
+  <rect x="248" y="274" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="292.0" text-anchor="middle" class="txt">G</text>
+  <rect x="274" y="274" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="287.0" y="292.0" text-anchor="middle" class="txt">T</text>
+  <rect x="300" y="274" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="313.0" y="292.0" text-anchor="middle" class="txt">R</text>
+  <rect x="326" y="274" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="339.0" y="292.0" text-anchor="middle" class="txt">Ò</text>
+  <rect x="352" y="274" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="365.0" y="292.0" text-anchor="middle" class="txt">N</text>
+  <rect x="170" y="300" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="318.0" text-anchor="middle" class="txt">B</text>
+  <rect x="196" y="300" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="318.0" text-anchor="middle" class="txt-b">Ổ</text>
+  <rect x="222" y="300" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="318.0" text-anchor="middle" class="txt">Đ</text>
+  <rect x="248" y="300" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="318.0" text-anchor="middle" class="txt">Ề</text>
+  <rect x="170" y="326" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="344.0" text-anchor="middle" class="txt">L</text>
+  <rect x="196" y="326" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="344.0" text-anchor="middle" class="txt-b">I</text>
+  <rect x="222" y="326" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="344.0" text-anchor="middle" class="txt">M</text>
+  <rect x="196" y="352" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="370.0" text-anchor="middle" class="txt-b">T</text>
+  <rect x="222" y="352" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="370.0" text-anchor="middle" class="txt">I</text>
+  <rect x="248" y="352" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="370.0" text-anchor="middle" class="txt">N</text>
+  <rect x="274" y="352" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="287.0" y="370.0" text-anchor="middle" class="txt">H</text>
+  <rect x="300" y="352" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="313.0" y="370.0" text-anchor="middle" class="txt">Ọ</text>
+  <rect x="326" y="352" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="339.0" y="370.0" text-anchor="middle" class="txt">C</text>
+  <rect x="118" y="378" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="131.0" y="396.0" text-anchor="middle" class="txt">R</text>
+  <rect x="144" y="378" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="157.0" y="396.0" text-anchor="middle" class="txt">Ắ</text>
+  <rect x="170" y="378" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="396.0" text-anchor="middle" class="txt">C</text>
+  <rect x="196" y="378" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="396.0" text-anchor="middle" class="txt-b">R</text>
+  <rect x="222" y="378" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="235.0" y="396.0" text-anchor="middle" class="txt">Ố</text>
+  <rect x="248" y="378" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="261.0" y="396.0" text-anchor="middle" class="txt">I</text>
+  <rect x="14" y="404" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="27.0" y="422.0" text-anchor="middle" class="txt">N</text>
+  <rect x="40" y="404" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="53.0" y="422.0" text-anchor="middle" class="txt">G</text>
+  <rect x="66" y="404" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="79.0" y="422.0" text-anchor="middle" class="txt">U</text>
+  <rect x="92" y="404" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="105.0" y="422.0" text-anchor="middle" class="txt">Y</text>
+  <rect x="118" y="404" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="131.0" y="422.0" text-anchor="middle" class="txt">Ê</text>
+  <rect x="144" y="404" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="157.0" y="422.0" text-anchor="middle" class="txt">N</text>
+  <rect x="170" y="404" width="26" height="26" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+  <text x="183.0" y="422.0" text-anchor="middle" class="txt">L</text>
+  <rect x="196" y="404" width="26" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="209.0" y="422.0" text-anchor="middle" class="txt-b">Ẻ</text>
+</svg>

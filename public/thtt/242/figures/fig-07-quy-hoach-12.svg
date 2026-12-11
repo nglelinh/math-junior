@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+<rect width="460" height="190" fill="#ffffff"/>
+
+  <!-- H.1: supporting line l touches a vertex -->
+  <g transform="translate(0,0)">
+    <polygon points="75,55 155,48 185,95 160,145 85,140 55,95" class="fill-soft"/>
+    <line x1="35" y1="62" x2="195" y2="30" class="accent"/>
+    <circle cx="155" cy="48" r="3" class="pt"/>
+    <text x="115" y="105" class="lbl">Q</text>
+    <text x="48" y="50" class="lbl">l</text>
+    <text x="108" y="175" class="txt">H. 1</text>
+  </g>
+  <!-- H.2: supporting line l contains an edge -->
+  <g transform="translate(230,0)">
+    <polygon points="65,65 155,45 185,95 160,145 85,140 50,105" class="fill-soft"/>
+    <line x1="25" y1="74" x2="200" y2="35" class="accent"/>
+    <circle cx="65" cy="65" r="2.8" class="pt"/>
+    <circle cx="155" cy="45" r="2.8" class="pt"/>
+    <text x="115" y="105" class="lbl">Q</text>
+    <text x="178" y="34" class="lbl">l</text>
+    <text x="108" y="175" class="txt">H. 2</text>
+  </g>
+
+</svg>

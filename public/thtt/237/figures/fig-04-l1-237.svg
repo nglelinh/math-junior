@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 245" width="360" height="245">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #dbeafe; fill-opacity: 0.45; }
+    .fill-warm { fill: #fee2e2; fill-opacity: 0.5; }
+    .dot { fill: #1e3a5f; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+
+
+  <!-- Ground -->
+  <line x1="25" y1="220" x2="335" y2="220" class="accent"/>
+  <line x1="30" y1="220" x2="22" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="42" y1="220" x2="34" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="54" y1="220" x2="46" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="66" y1="220" x2="58" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="78" y1="220" x2="70" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="90" y1="220" x2="82" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="102" y1="220" x2="94" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="114" y1="220" x2="106" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="126" y1="220" x2="118" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="138" y1="220" x2="130" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="150" y1="220" x2="142" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="162" y1="220" x2="154" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="174" y1="220" x2="166" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="186" y1="220" x2="178" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="198" y1="220" x2="190" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="210" y1="220" x2="202" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="222" y1="220" x2="214" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="234" y1="220" x2="226" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="246" y1="220" x2="238" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="258" y1="220" x2="250" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="270" y1="220" x2="262" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="282" y1="220" x2="274" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="294" y1="220" x2="286" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="306" y1="220" x2="298" y2="232" stroke="#b91c1c" stroke-width="1.2"/><line x1="318" y1="220" x2="310" y2="232" stroke="#b91c1c" stroke-width="1.2"/>
+  <!-- Inclined plane -->
+  <polygon points="55,220 275,220 275,60" fill="#fee2e2" fill-opacity="0.35" stroke="#b91c1c" stroke-width="1.8"/>
+  <!-- Angle alpha -->
+  <path d="M 95,220 A 40,40 0 0,0 87,197" class="accent"/>
+  <text x="100" y="213" class="lbl">α</text>
+  <!-- Pulley B -->
+  <line x1="275" y1="60" x2="287" y2="48" class="accent"/>
+  <circle cx="287" cy="48" r="10" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8"/>
+  <circle cx="287" cy="48" r="2.2" fill="#b91c1c"/>
+  <text x="299" y="45" class="lbl">B</text>
+  <!-- Block m2 on incline -->
+  <g transform="translate(152,149) rotate(-36)">
+    <rect x="-22" y="-22" width="44" height="22" fill="#fecaca" stroke="#b91c1c" stroke-width="1.6"/>
+  </g>
+  <text x="112" y="138" class="lbl">m<tspan dy="4" font-size="11">2</tspan></text>
+  <!-- String -->
+  <line x1="164" y1="127" x2="281" y2="40" class="line"/>
+  <line x1="297" y1="48" x2="297" y2="132" class="line"/>
+  <!-- Hanging mass m1 -->
+  <rect x="285" y="132" width="24" height="30" fill="#fecaca" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="314" y="152" class="lbl">m<tspan dy="4" font-size="11">1</tspan></text>
+  <!-- Height h -->
+  <line x1="297" y1="162" x2="297" y2="220" class="dash"/>
+  <text x="306" y="196" class="lbl">h</text>
+
+</svg>

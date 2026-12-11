@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274 274" width="274" height="274">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111827; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bold { font-weight: bold; }
+    .line { stroke: #1f2937; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .dash { stroke: #6b7280; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1f2937; }
+    .grid { stroke: #374151; stroke-width: 1.4; fill: none; }
+    .shade { fill: #e5e7eb; }
+  </style>
+
+  <line x1="18" y1="18" x2="256" y2="18" class="grid"/>
+  <line x1="18" y1="52" x2="256" y2="52" class="grid"/>
+  <line x1="18" y1="86" x2="256" y2="86" class="grid"/>
+  <line x1="18" y1="120" x2="256" y2="120" class="grid"/>
+  <line x1="18" y1="154" x2="256" y2="154" class="grid"/>
+  <line x1="18" y1="188" x2="256" y2="188" class="grid"/>
+  <line x1="18" y1="222" x2="256" y2="222" class="grid"/>
+  <line x1="18" y1="256" x2="256" y2="256" class="grid"/>
+  <line x1="18" y1="18" x2="18" y2="256" class="grid"/>
+  <line x1="52" y1="18" x2="52" y2="256" class="grid"/>
+  <line x1="86" y1="18" x2="86" y2="256" class="grid"/>
+  <line x1="120" y1="18" x2="120" y2="256" class="grid"/>
+  <line x1="154" y1="18" x2="154" y2="256" class="grid"/>
+  <line x1="188" y1="18" x2="188" y2="256" class="grid"/>
+  <line x1="222" y1="18" x2="222" y2="256" class="grid"/>
+  <line x1="256" y1="18" x2="256" y2="256" class="grid"/>
+  <text x="35.0" y="40.0" text-anchor="middle" class="bold">T</text>
+  <text x="69.0" y="40.0" text-anchor="middle" class="bold">O</text>
+  <text x="103.0" y="40.0" text-anchor="middle" class="bold">A</text>
+  <text x="137.0" y="40.0" text-anchor="middle" class="bold">N</text>
+  <text x="171.0" y="40.0" text-anchor="middle" class="bold">V</text>
+  <text x="205.0" y="40.0" text-anchor="middle" class="bold">U</text>
+  <text x="239.0" y="40.0" text-anchor="middle" class="bold">I</text>
+  <text x="137.0" y="108.0" text-anchor="middle" class="bold">A</text>
+  <text x="171.0" y="108.0" text-anchor="middle" class="bold">N</text>
+  <text x="205.0" y="108.0" text-anchor="middle" class="bold">I</text>
+  <text x="137.0" y="176.0" text-anchor="middle" class="bold">V</text>
+  <text x="171.0" y="176.0" text-anchor="middle" class="bold">U</text>
+  <text x="205.0" y="176.0" text-anchor="middle" class="bold">N</text>
+  <text x="171.0" y="244.0" text-anchor="middle" class="bold">T</text>
+  <text x="205.0" y="244.0" text-anchor="middle" class="bold">O</text>
+  <text x="239.0" y="244.0" text-anchor="middle" class="bold">A</text>
+</svg>

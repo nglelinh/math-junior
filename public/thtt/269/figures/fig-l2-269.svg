@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" width="420" height="110">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect width="420" height="110" fill="#fff"/>
+  <!-- Terminal A -->
+  <circle cx="30" cy="50" r="4" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="25" y="74" font-family="serif" font-style="italic" font-size="15">A</text>
+  <!-- Wire to R -->
+  <line x1="34" y1="50" x2="70" y2="50" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Variable Resistor R -->
+  <rect x="70" y="40" width="56" height="20" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="78" y1="68" x2="118" y2="30" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <text x="92" y="82" font-family="serif" font-style="italic" font-size="15">R</text>
+  <!-- Wire R to C -->
+  <line x1="126" y1="50" x2="178" y2="50" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Capacitor C -->
+  <line x1="178" y1="34" x2="178" y2="66" stroke="#1e293b" stroke-width="2"/>
+  <line x1="190" y1="34" x2="190" y2="66" stroke="#1e293b" stroke-width="2"/>
+  <text x="178" y="84" font-family="serif" font-style="italic" font-size="15">C</text>
+  <!-- Wire C to M to Coil -->
+  <line x1="190" y1="50" x2="265" y2="50" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="228" cy="50" r="3" fill="#1e293b"/>
+  <text x="222" y="72" font-family="serif" font-style="italic" font-size="15">M</text>
+  <!-- Coil L, r -->
+  <path d="M 265 50 C 265 35, 279 35, 279 50 C 279 35, 293 35, 293 50 C 293 35, 307 35, 307 50 C 307 35, 321 35, 321 50 C 321 35, 335 35, 335 50" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="288" y="74" font-family="serif" font-style="italic" font-size="15">L, r</text>
+  <!-- Wire to B -->
+  <line x1="335" y1="50" x2="380" y2="50" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="384" cy="50" r="4" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="379" y="74" font-family="serif" font-style="italic" font-size="15">B</text>
+</svg>

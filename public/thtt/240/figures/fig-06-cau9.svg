@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 205" width="275" height="205">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="275" height="205" fill="#ffffff"/>
+
+  <polygon points="42.0,178.0 96.0,48.0 192.0,28.0 236.0,174.0" class="line"/>
+  <line x1="42.0" y1="178.0" x2="144.0" y2="38.0" class="accent"/>
+  <line x1="42.0" y1="178.0" x2="214.0" y2="101.0" class="accent"/>
+  <line x1="144.0" y1="38.0" x2="214.0" y2="101.0" class="accent"/>
+  <line x1="96.0" y1="48.0" x2="236.0" y2="174.0" class="thin"/>
+  <line x1="120.6" y1="70.1" x2="214.0" y2="101.0" class="dash"/>
+  <circle cx="42.0" cy="178.0" r="2.4" class="pt"/>
+  <circle cx="96.0" cy="48.0" r="2.4" class="pt"/>
+  <circle cx="192.0" cy="28.0" r="2.4" class="pt"/>
+  <circle cx="236.0" cy="174.0" r="2.4" class="pt"/>
+  <circle cx="144.0" cy="38.0" r="2.5" class="pt-accent"/>
+  <circle cx="214.0" cy="101.0" r="2.5" class="pt-accent"/>
+  <circle cx="120.6" cy="70.1" r="2.5" class="pt-red"/>
+  <text x="31.0" y="183.0" class="lbl" text-anchor="end">A</text>
+  <text x="86.0" y="45.0" class="lbl" text-anchor="end">B</text>
+  <text x="200.0" y="26.0" class="lbl" text-anchor="start">C</text>
+  <text x="246.0" y="179.0" class="lbl" text-anchor="start">D</text>
+  <text x="144.0" y="28.0" class="lbl" text-anchor="middle">M</text>
+  <text x="225.0" y="104.0" class="lbl" text-anchor="start">N</text>
+  <text x="112.6" y="65.1" class="lbl" text-anchor="end">I</text>
+
+</svg>

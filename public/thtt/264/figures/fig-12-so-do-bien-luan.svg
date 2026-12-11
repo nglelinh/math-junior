@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270">
+  <defs>
+    <marker id="fa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.5; rx: 4; }
+    .leaf { fill: #ffffff; stroke: #0284c7; stroke-width: 1.5; rx: 4; }
+    .edge { stroke: #0f766e; stroke-width: 1.4; fill: none; marker-end: url(#fa); }
+    .txt { font-family: "Times New Roman", serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    .tag { font-family: sans-serif; font-size: 12px; font-weight: bold; fill: #0f766e; }
+  </style>
+  <!-- Root -->
+  <rect x="245" y="12" width="150" height="32" class="box"/>
+  <text x="320" y="33" class="txt">a₁² + a₂² + b₁² + b₂² = 0</text>
+  <!-- Left branch Đ -->
+  <path d="M 245,28 L 155,60" class="edge"/>
+  <text x="195" y="36" class="tag">Đ</text>
+  <rect x="100" y="60" width="110" height="30" class="box"/>
+  <text x="155" y="80" class="txt">c₁² + c₂² = 0</text>
+  <!-- Left-left Đ -->
+  <path d="M 110,90 L 65,135" class="edge"/>
+  <text x="72" y="112" class="tag">Đ</text>
+  <rect x="12" y="136" width="108" height="62" class="leaf"/>
+  <text x="66" y="156" class="txt">Hệ thỏa mãn</text>
+  <text x="66" y="173" class="txt">với mọi</text>
+  <text x="66" y="190" class="txt">x, y ∈ R</text>
+  <!-- Left-right S -->
+  <path d="M 180,90 L 195,120" class="edge"/>
+  <text x="198" y="108" class="tag">S</text>
+  <rect x="145" y="122" width="102" height="30" class="leaf"/>
+  <text x="196" y="142" class="txt">Hệ vô nghiệm</text>
+
+  <!-- Right branch S -->
+  <path d="M 395,28 L 475,58" class="edge"/>
+  <text x="442" y="36" class="tag">S</text>
+  <rect x="435" y="60" width="80" height="30" class="box"/>
+  <text x="475" y="80" class="txt">D = 0</text>
+  <!-- Right-left Đ -->
+  <path d="M 455,90 L 425,122" class="edge"/>
+  <text x="424" y="108" class="tag">Đ</text>
+  <rect x="372" y="124" width="106" height="30" class="box"/>
+  <text x="425" y="144" class="txt">Dₓ² + Dᵧ² = 0</text>
+  <!-- Right-left-left Đ -->
+  <path d="M 372,148 L 348,168" class="edge"/>
+  <text x="348" y="148" class="tag">Đ</text>
+  <rect x="262" y="168" width="108" height="72" class="leaf"/>
+  <text x="316" y="188" class="txt">Hệ vô số</text>
+  <text x="316" y="204" class="txt">nghiệm phụ</text>
+  <text x="316" y="220" class="txt">thuộc một</text>
+  <text x="316" y="236" class="txt">phương trình</text>
+  <!-- Right-left-right S -->
+  <path d="M 425,154 L 425,192" class="edge"/>
+  <text x="432" y="178" class="tag">S</text>
+  <rect x="380" y="194" width="96" height="30" class="leaf"/>
+  <text x="428" y="214" class="txt">Hệ vô nghiệm</text>
+
+  <!-- Right-right S -->
+  <path d="M 505,90 L 555,126" class="edge"/>
+  <text x="542" y="106" class="tag">S</text>
+  <rect x="502" y="128" width="120" height="84" class="leaf"/>
+  <text x="562" y="156" class="txt">x = Dₓ / D</text>
+  <text x="562" y="188" class="txt">y = Dᵧ / D</text>
+  <text x="520" y="177" font-size="38" fill="#0f172a" font-family="serif">{</text>
+</svg>

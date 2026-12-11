@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 95">
+<style>
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2433; }
+  .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2433; }
+  .cap { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; font-weight: bold; fill: #0d5c75; }
+  .main { stroke: #0d5c75; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #0d5c75; stroke-width: 1.2; fill: none; stroke-dasharray: 5 3; }
+  .red { stroke: #b8324a; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .red-dash { stroke: #b8324a; stroke-width: 1.2; fill: none; stroke-dasharray: 5 3; }
+  .axis { stroke: #2c5282; stroke-width: 1.3; fill: none; }
+  .dot { fill: #0d5c75; }
+  .rdot { fill: #b8324a; }
+</style>
+<circle cx="30" cy="45" r="4" class="main"/>
+<line x1="34" y1="45" x2="72" y2="45" class="main"/>
+<rect x="72" y="35" width="56" height="20" class="main"/>
+<line x1="78" y1="64" x2="122" y2="24" class="main"/>
+<polyline points="114,25 122,24 120,32" class="main"/>
+<line x1="128" y1="45" x2="178" y2="45" class="main"/>
+<line x1="178" y1="27" x2="178" y2="63" stroke="#0d5c75" stroke-width="2.2"/>
+<line x1="190" y1="27" x2="190" y2="63" stroke="#0d5c75" stroke-width="2.2"/>
+<line x1="190" y1="45" x2="245" y2="45" class="main"/>
+<circle cx="218" cy="45" r="3" class="dot"/>
+<path d="M 245,45 C 245,28 258,28 258,45 C 258,28 271,28 271,45 C 271,28 284,28 284,45 C 284,28 297,28 297,45 C 297,28 310,28 310,45" class="main"/>
+<line x1="310" y1="45" x2="346" y2="45" class="main"/>
+<circle cx="350" cy="45" r="4" class="main"/>
+<text x="25" y="68" class="lbl">A</text>
+<text x="95" y="75" class="lbl">R</text>
+<text x="179" y="80" class="lbl">C</text>
+<text x="212" y="68" class="lbl">M</text>
+<text x="266" y="72" class="lbl">L, r</text>
+<text x="345" y="68" class="lbl">B</text>
+</svg>

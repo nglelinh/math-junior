@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 260" width="270" height="260">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-rose { fill: #fecdd3; fill-opacity: 0.35; }
+    .pt { fill: #1e3a5f; }
+    .pt-red { fill: #b91c1c; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 13px; }
+    .lbl { font-family: sans-serif; font-size: 13px; fill: #334155; }
+  </style>
+
+
+  <circle cx="135" cy="130" r="95" class="line"/>
+  <polygon points="126.7,35.4 57.2,184.5 212.8,184.5" class="line"/>
+  <line x1="57.2" y1="184.5" x2="217.3" y2="82.5" class="thin"/>
+  <line x1="212.8" y1="184.5" x2="48.9" y2="89.9" class="thin"/>
+  <line x1="48.9" y1="89.9" x2="57.2" y2="184.5" class="accent"/>
+  <line x1="217.3" y1="82.5" x2="212.8" y2="184.5" class="accent"/>
+  <line x1="171.0" y1="112.0" x2="213.9" y2="159.0" class="dash"/>
+  <circle cx="213.9" cy="159.0" r="2.6" class="pt-red"/>
+  <text x="120.72020443897247" y="25.361503681284177" class="it">A</text>
+  <text x="41.180555792545775" y="194.4897614533494" class="it">B</text>
+  <text x="218.81944420745418" y="194.48976145334942" class="it">C</text>
+  <text x="224.2724133595217" y="80.5" class="it">M</text>
+  <text x="30.900760231518262" y="87.85126513463355" class="it">N</text>
+  <text x="176.96725330096476" y="107.99964039523755" class="it">E</text>
+  <text x="76.19410053794536" y="107.69198627628806" class="it">F</text>
+  <text x="219.93268649547105" y="164.99232109001207" class="it">D</text>
+
+</svg>

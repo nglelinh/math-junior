@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250">
+  <style>
+    .c { fill: none; stroke: #0284c7; stroke-width: 1.8; }
+  </style>
+  <!-- Large top circle, inner circle tangent/inside, and 2 lower circles -->
+  <circle cx="130" cy="108" r="88" class="c"/>
+  <circle cx="130" cy="132" r="64" class="c"/>
+  <circle cx="88" cy="162" r="56" class="c"/>
+  <circle cx="172" cy="162" r="56" class="c"/>
+</svg>

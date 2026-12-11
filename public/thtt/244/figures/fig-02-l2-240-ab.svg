@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 180" width="225" height="180">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #16a34a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <rect width="225" height="180" fill="#ffffff"/>
+  <!-- A=(65, 25), N=(65, 95), B=(185, 155) -->
+  <line x1="65" y1="25" x2="65" y2="95" class="accent" marker-end="url(#arr-blue)"/>
+  <line x1="65" y1="95" x2="185" y2="155" class="accent" marker-end="url(#arr-blue)"/>
+  <line x1="65" y1="25" x2="185" y2="155" class="red" marker-end="url(#arr-red)"/>
+  <line x1="65" y1="95" x2="65" y2="145" class="dash"/>
+  <path d="M 65,50 A 25,25 0 0,0 82,43" class="thin"/>
+  <path d="M 65,118 A 23,23 0 0,0 85,105" class="thin"/>
+  <path d="M 162,143 A 25,25 0 0,1 168,136" class="thin"/>
+  <text x="50" y="25" class="lbl">A</text>
+  <text x="46" y="100" class="lbl">N</text>
+  <text x="190" y="162" class="lbl">B</text>
+  <text x="34" y="65" class="lbl-sm">U<tspan dy="3" font-size="10">AN</tspan></text>
+  <text x="102" y="138" class="lbl-sm">U<tspan dy="3" font-size="10">NB</tspan></text>
+  <text x="135" y="84" class="lbl-sm">U<tspan dy="3" font-size="10">AB</tspan></text>
+  <text x="77" y="55" class="lbl-sm">&#960;/3</text>
+  <text x="74" y="128" class="lbl-sm">&#947;</text>
+  <text x="145" y="136" class="lbl-sm">&#945;</text>
+</svg>

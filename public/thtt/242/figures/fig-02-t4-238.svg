@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="280" height="230">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+<rect width="280" height="230" fill="#ffffff"/>
+
+  <polygon points="120,30 45,115 120,195 235,115" class="line" fill="#f8fafc"/>
+  <line x1="120" y1="30" x2="120" y2="195" class="blue"/>
+  <line x1="45" y1="115" x2="235" y2="115" class="blue"/>
+  <polyline points="120,104 131,104 131,115" class="thin"/>
+  <circle cx="120" cy="30" r="2.8" class="pt"/>
+  <circle cx="45" cy="115" r="2.8" class="pt"/>
+  <circle cx="120" cy="195" r="2.8" class="pt"/>
+  <circle cx="235" cy="115" r="2.8" class="pt"/>
+  <circle cx="120" cy="115" r="2.8" class="pt"/>
+  <text x="115" y="22" class="lbl">C</text>
+  <text x="28" y="120" class="lbl">B</text>
+  <text x="115" y="214" class="lbl">A</text>
+  <text x="242" y="120" class="lbl">D</text>
+  <text x="103" y="131" class="lbl">O</text>
+
+</svg>

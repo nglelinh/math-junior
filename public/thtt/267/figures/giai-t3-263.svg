@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 230">
+  <g stroke="#be123c" stroke-width="1.4" fill="none">
+    <rect x="40" y="35" width="160" height="160"/>
+    <line x1="40" y1="35" x2="200" y2="195"/>
+    <line x1="200" y1="35" x2="40" y2="195"/>
+    <line x1="120" y1="35" x2="120" y2="195"/>
+    <line x1="40" y1="35" x2="150" y2="195"/>
+    <line x1="120" y1="35" x2="230" y2="195"/>
+    <line x1="200" y1="195" x2="230" y2="195"/>
+    <line x1="230" y1="195" x2="230" y2="165"/>
+    <line x1="120" y1="115" x2="230" y2="165"/>
+    <line x1="120" y1="115" x2="150" y2="195"/>
+    <line x1="150" y1="195" x2="230" y2="165"/>
+  </g>
+  <g font-family="Georgia,serif" font-size="14" font-style="italic" fill="#1e293b">
+    <text x="27" y="32">A</text>
+    <text x="204" y="32">B</text>
+    <text x="197" y="213">C</text>
+    <text x="27" y="213">D</text>
+    <text x="115" y="27">M</text>
+    <text x="115" y="213">N</text>
+    <text x="106" y="119">E</text>
+    <text x="205" y="148">G</text>
+    <text x="147" y="213">H</text>
+    <text x="232" y="213">K</text>
+    <text x="235" y="165">F</text>
+  </g>
+</svg>

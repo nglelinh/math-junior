@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 205">
+
+  <style>
+    .line { stroke: #1a4b6e; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .thin { stroke: #3b7ea1; stroke-width: 1.2; fill: none; }
+    .accent { stroke: #c0392b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #555; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #1a2a3a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 11px; fill: #1a2a3a; }
+    .lbl-n { font-family: 'Times New Roman', serif; font-size: 13px; fill: #1a2a3a; }
+    .pt { fill: #1a4b6e; }
+  </style>
+
+  <polygon class="line" points="135.0,28.0 40.0,175.0 210.0,175.0"/>
+  <line class="thin" x1="122.0" y1="122.0" x2="135.0" y2="28.0"/>
+  <line class="thin" x1="122.0" y1="122.0" x2="40.0" y2="175.0"/>
+  <line class="thin" x1="122.0" y1="122.0" x2="210.0" y2="175.0"/>
+  <line class="accent" x1="122.0" y1="122.0" x2="122.0" y2="175.0"/>
+  <line class="accent" x1="122.0" y1="122.0" x2="170.4" y2="97.3"/>
+  <line class="accent" x1="122.0" y1="122.0" x2="88.3" y2="100.2"/>
+  <circle class="pt" cx="122.0" cy="122.0" r="2.2"/>
+  <text class="lbl" x="131.0" y="21.0">A</text>
+  <text class="lbl" x="26.0" y="183.0">B</text>
+  <text class="lbl" x="215.0" y="183.0">C</text>
+  <text class="lbl" x="129.0" y="128.0">M</text>
+  <text class="lbl" x="116.0" y="191.0">A<tspan dy="3" font-size="10">1</tspan></text>
+  <text class="lbl" x="176.4" y="95.3">B<tspan dy="3" font-size="10">1</tspan></text>
+  <text class="lbl" x="69.3" y="97.2">C<tspan dy="3" font-size="10">1</tspan></text>
+</svg>

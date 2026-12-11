@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" width="280" height="240">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #15803d; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+    .lbl-blue { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0369a1; font-style: italic; }
+  </style>
+
+  
+  <rect width="280" height="240" fill="#ffffff" rx="4"/>
+
+  <rect class="line" x="60" y="40" width="160" height="160"/>
+  <polygon class="accent" points="115,40 220,105 165,200 60,90"/>
+  <circle class="pt" cx="60" cy="40" r="2.5"/><circle class="pt" cx="220" cy="40" r="2.5"/><circle class="pt" cx="220" cy="200" r="2.5"/><circle class="pt" cx="60" cy="200" r="2.5"/><circle class="pt" cx="115" cy="40" r="2.5"/><circle class="pt" cx="220" cy="105" r="2.5"/><circle class="pt" cx="165" cy="200" r="2.5"/><circle class="pt" cx="60" cy="90" r="2.5"/>
+  <text class="lbl" x="45" y="38">A</text>
+  <text class="lbl" x="226" y="38">B</text>
+  <text class="lbl" x="226" y="212">C</text>
+  <text class="lbl" x="45" y="212">D</text>
+  <text class="lbl-red" x="109" y="30">M</text>
+  <text class="lbl-red" x="228" y="110">N</text>
+  <text class="lbl-red" x="161" y="218">P</text>
+  <text class="lbl-red" x="43" y="95">Q</text>
+
+</svg>

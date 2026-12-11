@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355 250" width="355" height="250">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+      .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+      .dot { fill: #0f172a; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="355" height="250" fill="#ffffff"/>
+
+  <!-- Rays AB and AC extended -->
+  <line x1="32.0" y1="215.0" x2="330" y2="215" class="line"/>
+  <line x1="32.0" y1="215.0" x2="171.1" y2="21.9" class="thin"/>
+  <!-- Triangle ABC -->
+  <polygon points="32.0,215.0 155.0,215.0 135.0,72.0" class="line"/>
+  <!-- Incircle (I) and Excircle (J) -->
+  <circle cx="109.4" cy="175.4" r="39.6" class="blue"/>
+  <circle cx="253.8" cy="101.4" r="113.6" class="thin"/>
+  <!-- Line AIJ, IC, IB, CJ, BJ -->
+  <line x1="32.0" y1="215.0" x2="253.8" y2="101.4" class="thin"/>
+  <line x1="135.0" y1="72.0" x2="109.4" y2="175.4" class="thin"/>
+  <line x1="155.0" y1="215.0" x2="109.4" y2="175.4" class="thin"/>
+  <line x1="135.0" y1="72.0" x2="253.8" y2="101.4" class="thin"/>
+  <line x1="155.0" y1="215.0" x2="253.8" y2="101.4" class="thin"/>
+  <!-- Radii IP and JT -->
+  <line x1="109.4" y1="175.4" x2="109.4" y2="215.0" class="dash"/>
+  <line x1="253.8" y1="101.4" x2="253.8" y2="215.0" class="dash"/>
+  <!-- MN perp IC -->
+  <line x1="68.0" y1="165.1" x2="150.9" y2="185.6" class="accent"/>
+  <!-- Dots -->
+  <circle cx="109.4" cy="175.4" r="2.2" class="dot"/>
+  <circle cx="253.8" cy="101.4" r="2.2" class="dot"/>
+  <!-- Labels -->
+  <text x="20.0" y="231.0" class="lbl">A</text>
+  <text x="151.0" y="231.0" class="lbl">B</text>
+  <text x="123.0" y="66.0" class="lbl">C</text>
+  <text x="98.4" y="187.4" class="lbl">I</text>
+  <text x="259.8" y="97.4" class="lbl">J</text>
+  <text x="104.4" y="231.0" class="lbl">P</text>
+  <text x="249.8" y="231.0" class="lbl">T</text>
+  <text x="52.0" y="167.1" class="lbl">M</text>
+  <text x="156.9" y="189.6" class="lbl">N</text>
+
+</svg>

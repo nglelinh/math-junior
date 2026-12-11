@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 225" width="290" height="225">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red-dash { stroke: #dc2626; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-red { fill: #fee2e2; fill-opacity: 0.45; stroke: #dc2626; stroke-width: 1.4; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-red { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 14px; fill: #dc2626; }
+  </style>
+  <rect width="290" height="225" fill="#ffffff"/>
+  <polygon points="105,30 35,195 255,195" class="line"/>
+  <line x1="105" y1="30" x2="105" y2="195" class="thin"/>
+  <line x1="152" y1="128" x2="152" y2="195" class="accent"/>
+  <line x1="105" y1="30" x2="152" y2="128" class="red"/>
+  <polyline points="105,185 115,185 115,195" class="thin"/>
+  <polyline points="152,185 162,185 162,195" class="thin"/>
+  <circle cx="152" cy="128" r="2.5" class="pt-red"/>
+  <circle cx="105" cy="195" r="2.2" class="pt"/>
+  <circle cx="152" cy="195" r="2.2" class="pt-accent"/>
+  <text x="100" y="22" class="lbl">A</text>
+  <text x="19" y="201" class="lbl">B</text>
+  <text x="261" y="201" class="lbl">C</text>
+  <text x="159" y="130" class="lbl">M</text>
+  <text x="100" y="213" class="lbl-sm">H</text>
+  <text x="146" y="213" class="lbl-sm">A<tspan dy="3" font-size="10">1</tspan></text>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 210" width="260" height="210">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs></defs>
+  
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  
+  <polygon points="105,30 40,170 220,170" class="accent"/>
+  <line x1="105" y1="30" x2="105" y2="170" class="accent"/>
+  <!-- Right angle mark at H -->
+  <polyline points="105,158 117,158 117,170" class="thin"/>
+  <circle cx="105" cy="30" r="2.6" class="pt"/>
+  <circle cx="40" cy="170" r="2.6" class="pt"/>
+  <circle cx="220" cy="170" r="2.6" class="pt"/>
+  <circle cx="105" cy="170" r="2.6" class="pt"/>
+  <text x="100" y="22" class="lbl">A</text>
+  <text x="26" y="186" class="lbl">B</text>
+  <text x="99" y="190" class="lbl">H</text>
+  <text x="224" y="186" class="lbl">C</text>
+
+</svg>

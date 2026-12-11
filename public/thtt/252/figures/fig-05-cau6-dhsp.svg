@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 195">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.15; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.35; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; font-style: italic; }
+    .rm { font-style: normal; font-size: 13px; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Left: y = |x+3| - 1 -->
+  <line x1="15" y1="125" x2="185" y2="125" class="line" marker-end="url(#arr2)"/>
+  <line x1="135" y1="170" x2="135" y2="20" class="line" marker-end="url(#arr2)"/>
+  <text x="180" y="140">x</text>
+  <text x="142" y="28">y</text>
+  <text x="140" y="139" class="rm">O</text>
+  <!-- 1 unit = 18px: x=-3 -> 135-54=81, y=-1 -> 125+18=143 -->
+  <polyline points="27,89 81,143 171,53" class="red"/>
+  <line x1="81" y1="125" x2="81" y2="143" class="dash"/>
+  <line x1="81" y1="143" x2="135" y2="143" class="dash"/>
+  <text x="54" y="119" class="rm">-4</text>
+  <text x="95" y="119" class="rm">-2</text>
+  <text x="140" y="149" class="rm">-1</text>
+  <text x="141" y="92" class="rm">2</text>
+  <text x="45" y="182" class="rm">y = |x + 3| − 1</text>
+
+  <!-- Right: y = |2x - a| -->
+  <line x1="215" y1="125" x2="385" y2="125" class="line" marker-end="url(#arr2)"/>
+  <line x1="265" y1="170" x2="265" y2="20" class="line" marker-end="url(#arr2)"/>
+  <text x="380" y="140">x</text>
+  <text x="272" y="28">y</text>
+  <text x="250" y="139" class="rm">O</text>
+  <!-- vertex at (315, 125) -->
+  <polyline points="265,25 315,125 365,25" class="accent"/>
+  <text x="307" y="144">a/2</text>
+  <text x="275" y="182" class="rm">y = |2x − a|</text>
+
+</svg>

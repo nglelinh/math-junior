@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 235" width="430" height="235">
+  <rect width="430" height="235" fill="#ffffff"/>
+  <!-- Left: Tetrahedron ABCD -->
+  <g stroke="#1e293b" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <polygon points="105,30 45,140 105,205 215,125"/>
+    <line x1="105" y1="30" x2="105" y2="205"/>
+    <line x1="45" y1="140" x2="215" y2="125" stroke-dasharray="5,3"/>
+    <!-- CM, DN, EF -->
+    <line x1="105" y1="205" x2="60" y2="112" stroke="#2563eb" stroke-width="1.4"/>
+    <line x1="215" y1="125" x2="90" y2="57" stroke="#2563eb" stroke-width="1.4"/>
+    <line x1="160" y1="165" x2="75" y2="85" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,2"/>
+  </g>
+  <g fill="#1e293b">
+    <circle cx="105" cy="30" r="2.8"/><circle cx="45" cy="140" r="2.8"/>
+    <circle cx="105" cy="205" r="2.8"/><circle cx="215" cy="125" r="2.8"/>
+    <circle cx="90" cy="57" r="2.5" fill="#2563eb"/>
+    <circle cx="75" cy="85" r="2.5" fill="#dc2626"/>
+    <circle cx="60" cy="112" r="2.5" fill="#2563eb"/>
+    <circle cx="160" cy="165" r="2.8" fill="#dc2626"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="15" fill="#0f172a">
+    <text x="100" y="22">A</text>
+    <text x="29" y="145">B</text>
+    <text x="100" y="223">C</text>
+    <text x="222" y="130">D</text>
+    <text x="72" y="57" fill="#2563eb">N</text>
+    <text x="58" y="85" fill="#dc2626">F</text>
+    <text x="41" y="114" fill="#2563eb">M</text>
+    <text x="166" y="177" fill="#dc2626">E</text>
+  </g>
+  <!-- Right: Projection triangle OC'D' -->
+  <g stroke="#1e293b" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <polygon points="340,35 280,195 400,195"/>
+    <line x1="340" y1="35" x2="340" y2="195" stroke="#dc2626" stroke-width="1.5"/>
+    <polyline points="340,185 350,185 350,195" stroke="#dc2626" stroke-width="1.2"/>
+  </g>
+  <g fill="#1e293b">
+    <circle cx="340" cy="35" r="2.8"/><circle cx="280" cy="195" r="2.8"/>
+    <circle cx="400" cy="195" r="2.8"/><circle cx="340" cy="195" r="2.8" fill="#dc2626"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="15" fill="#0f172a">
+    <text x="334" y="25">O</text>
+    <text x="270" y="214">C'</text>
+    <text x="394" y="214">D'</text>
+    <text x="334" y="214" fill="#dc2626">E'</text>
+  </g>
+</svg>

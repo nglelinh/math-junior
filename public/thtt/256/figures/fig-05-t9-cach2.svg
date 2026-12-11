@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111827; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bold { font-weight: bold; }
+    .line { stroke: #1f2937; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .dash { stroke: #6b7280; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1f2937; }
+    .grid { stroke: #374151; stroke-width: 1.4; fill: none; }
+    .shade { fill: #e5e7eb; }
+  </style>
+
+
+  <polygon points="105,30 35,165 245,165" class="line"/>
+  <line x1="105" y1="30" x2="105" y2="165" class="aux"/>
+  <line x1="105" y1="30" x2="123" y2="165" class="accent"/>
+  <line x1="105" y1="30" x2="140" y2="165" class="aux"/>
+  <polyline points="105,155 115,155 115,165" class="line"/>
+  <circle cx="105" cy="30" r="2.5" class="pt"/>
+  <circle cx="35" cy="165" r="2.5" class="pt"/>
+  <circle cx="245" cy="165" r="2.5" class="pt"/>
+  <circle cx="105" cy="165" r="2.5" class="pt"/>
+  <circle cx="123" cy="165" r="2.5" class="pt"/>
+  <circle cx="140" cy="165" r="2.5" class="pt"/>
+  <text x="98" y="22" class="it">A<tspan dy="3" class="sm">1</tspan></text>
+  <text x="20" y="176" class="it">A<tspan dy="3" class="sm">2</tspan></text>
+  <text x="249" y="176" class="it">A<tspan dy="3" class="sm">3</tspan></text>
+  <text x="96" y="182" class="sm it">H<tspan dy="3">1</tspan></text>
+  <text x="117" y="182" class="sm it">D<tspan dy="3">1</tspan></text>
+  <text x="138" y="182" class="sm it">M<tspan dy="3">1</tspan></text>
+
+</svg>

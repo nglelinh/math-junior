@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 195">
+
+  <style>
+    .line { stroke: #1a4b6e; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .thin { stroke: #3b7ea1; stroke-width: 1.2; fill: none; }
+    .accent { stroke: #c0392b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #555; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #1a2a3a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 11px; fill: #1a2a3a; }
+    .lbl-n { font-family: 'Times New Roman', serif; font-size: 13px; fill: #1a2a3a; }
+    .pt { fill: #1a4b6e; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a4b6e"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <!-- Inclined plane A(50,65) to C(315,165) -->
+  <polygon class="line" points="50,65 50,165 315,165"/>
+  <!-- x axis along incline -->
+  <line class="thin" x1="50" y1="65" x2="340" y2="174" marker-end="url(#arr)"/>
+  <!-- y axis perpendicular at A -->
+  <line class="thin" x1="50" y1="65" x2="68" y2="17" marker-end="url(#arr)"/>
+  <!-- Block centered near (150, 93) tilted by atan2(100,265)=20.67 deg -->
+  <g transform="translate(150,94) rotate(20.67)">
+    <rect x="-18" y="-12" width="36" height="22" fill="#e6f2f8" stroke="#1a4b6e" stroke-width="1.5"/>
+  </g>
+  <!-- Force vectors from block center (150,94) -->
+  <!-- P straight down -->
+  <line class="accent" x1="150" y1="94" x2="150" y2="156" marker-end="url(#arrR)"/>
+  <!-- N perpendicular up-right -->
+  <line class="accent" x1="150" y1="94" x2="170" y2="41" marker-end="url(#arrR)"/>
+  <!-- F_ms up along incline -->
+  <line class="accent" x1="150" y1="94" x2="108" y2="78" marker-end="url(#arrR)"/>
+  <!-- ma down along incline -->
+  <line class="thin" x1="150" y1="94" x2="200" y2="113" marker-end="url(#arr)"/>
+  <!-- Point B -->
+  <circle class="pt" cx="240" cy="136.7" r="2.5"/>
+  <!-- Angle alpha arc at C -->
+  <path class="thin" d="M 272,165 A 43,43 0 0,1 275,150"/>
+  <text class="lbl" x="34" y="64">O</text>
+  <text class="lbl" x="35" y="79">A</text>
+  <text class="lbl" x="72" y="24">y</text>
+  <text class="lbl" x="335" y="165">x</text>
+  <text class="lbl" x="315" y="182">C</text>
+  <text class="lbl" x="242" y="128">B</text>
+  <text class="lbl" x="260" y="160">α</text>
+  <text class="lbl" x="155" y="156">P</text>
+  <text class="lbl" x="174" y="42">N</text>
+  <text class="lbl" x="98" y="71">F<tspan dy="3" font-size="10">ms</tspan></text>
+  <text class="lbl" x="195" y="106">ma</text>
+</svg>

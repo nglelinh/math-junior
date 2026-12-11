@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .line-accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; }
+    .line-blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sub { font-size: 10px; }
+  </style>
+
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <rect width="320" height="260" fill="#ffffff"/>
+  <line x1="25" y1="200.0" x2="305" y2="200.0" class="axis" marker-end="url(#arr)"/>
+  <line x1="110.0" y1="250" x2="110.0" y2="20" class="axis" marker-end="url(#arr)"/>
+  <!-- Parabolas -->
+  <polyline points="110.0,245.0 114.5,227.4 119.0,210.8 123.5,195.0 128.0,180.2 132.5,166.2 137.0,153.2 141.5,141.1 146.0,129.8 150.5,119.5 155.0,110.0 159.5,101.4 164.0,93.8 168.5,87.1 173.0,81.2 177.5,76.2 182.0,72.2 186.5,69.0 191.0,66.8 195.5,65.4 200.0,65.0 204.5,65.4 209.0,66.8 213.5,69.0 218.0,72.2 222.5,76.2 227.0,81.2 231.5,87.1 236.0,93.8 240.5,101.5 245.0,110.0 249.5,119.5 254.0,129.8 258.5,141.1 263.0,153.2 267.5,166.2 272.0,180.2 276.5,195.1 281.0,210.8 285.5,227.5 290.0,245.0" class="line-accent"/>
+  <polyline points="38.0,39.8 42.5,53.8 47.0,66.8 51.5,78.9 56.0,90.2 60.5,100.5 65.0,110.0 69.5,118.5 74.0,126.2 78.5,132.9 83.0,138.8 87.5,143.8 92.0,147.8 96.5,150.9 101.0,153.2 105.5,154.6 110.0,155.0 114.5,154.6 119.0,153.2 123.5,150.9 128.0,147.8 132.5,143.8 137.0,138.8 141.5,132.9 146.0,126.2 150.5,118.5 155.0,110.0 159.5,100.5 164.0,90.2 168.5,78.9 173.0,66.8 177.5,53.8 182.0,39.8" class="line-blue"/>
+  <!-- Guides -->
+  <line x1="155.0" y1="200.0" x2="155.0" y2="110.0" class="dashed"/>
+  <line x1="110.0" y1="110.0" x2="155.0" y2="110.0" class="dashed"/>
+  <line x1="200.0" y1="200.0" x2="200.0" y2="65.0" class="dashed"/>
+  <line x1="110.0" y1="65.0" x2="200.0" y2="65.0" class="dashed"/>
+  <circle cx="110.0" cy="155.0" r="3" class="pt"/><circle cx="155.0" cy="110.0" r="3" class="pt"/><circle cx="200.0" cy="65.0" r="3" class="pt"/>
+  <text x="298" y="216.0" class="lbl">x</text>
+  <text x="118.0" y="28" class="lbl">y</text>
+  <text x="95.0" y="216.0" class="lbl">O</text>
+  <text x="95.0" y="160.0" class="lbl-rm">1</text>
+  <text x="95.0" y="115.0" class="lbl-rm">2</text>
+  <text x="95.0" y="70.0" class="lbl-rm">3</text>
+  <text x="151.0" y="216.0" class="lbl-rm">1</text>
+  <text x="196.0" y="216.0" class="lbl-rm">2</text>
+  <text x="92.0" y="248.0" class="lbl-rm">-1</text>
+  <text x="28" y="60" class="lbl" fill="#1d4ed8">y = x² + 1</text>
+  <text x="205" y="55" class="lbl" fill="#b91c1c">y = -x² + 4x - 1</text>
+</svg>

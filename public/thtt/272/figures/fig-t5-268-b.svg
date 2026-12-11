@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2332; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2332; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #1a2332; }
+  </style>
+
+  <rect x="45" y="35" width="150" height="150" class="line"/>
+  <line x1="45" y1="155" x2="195" y2="155" class="line"/>
+  <line x1="120" y1="35" x2="120" y2="155" class="line"/>
+  <text x="30" y="38" class="lbl">A</text>
+  <text x="202" y="38" class="lbl">B</text>
+  <text x="202" y="190" class="lbl">C</text>
+  <text x="30" y="190" class="lbl">D</text>
+  <text x="116" y="28" class="lbl">P</text>
+  <text x="115" y="172" class="lbl">Q</text>
+  <text x="26" y="160" class="lbl">M</text>
+  <text x="202" y="160" class="lbl">N</text>
+</svg>

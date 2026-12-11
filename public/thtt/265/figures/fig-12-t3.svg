@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 260" width="350" height="260">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+      .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+      .dot { fill: #0f172a; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="350" height="260" fill="#ffffff"/>
+
+  <!-- Trapezoid ABCD -->
+  <polygon points="145.0,225.0 195.0,45.0 285.0,45.0 310.0,225.0" class="line"/>
+  <!-- Extensions KB and JA -->
+  <line x1="-45.0" y1="45.0" x2="195.0" y2="45.0" class="thin"/>
+  <line x1="130.0" y1="225.0" x2="145.0" y2="225.0" class="thin"/>
+  <!-- AM, BM -->
+  <line x1="145.0" y1="225.0" x2="297.5" y2="135.0" class="thin"/>
+  <line x1="195.0" y1="45.0" x2="297.5" y2="135.0" class="thin"/>
+  <!-- DK and CJ -->
+  <line x1="310.0" y1="225.0" x2="-45.0" y2="45.0" class="blue"/>
+  <line x1="285.0" y1="45.0" x2="130.0" y2="225.0" class="accent"/>
+  <!-- Line MF parallel to AD -->
+  <line x1="132.5" y1="135.0" x2="297.5" y2="135.0" class="thin"/>
+  <!-- Points -->
+  <circle cx="184.7" cy="161.5" r="2.5" class="dot"/>
+  <circle cx="221.2" cy="180.0" r="2" class="dot"/>
+  <circle cx="246.2" cy="90.0" r="2" class="dot"/>
+  <circle cx="297.5" cy="135.0" r="2" class="dot"/>
+  <!-- Labels -->
+  <text x="140.0" y="243.0" class="lbl">A</text>
+  <text x="189.0" y="37.0" class="lbl">B</text>
+  <text x="281.0" y="37.0" class="lbl">C</text>
+  <text x="306.0" y="243.0" class="lbl">D</text>
+  <text x="-51.0" y="63.0" class="lbl">K</text>
+  <text x="122.0" y="243.0" class="lbl">J</text>
+  <text x="304.5" y="140.0" class="lbl">M</text>
+  <text x="223.2" y="196.0" class="lbl">P</text>
+  <text x="251.2" y="86.0" class="lbl">Q</text>
+  <text x="122.5" y="129.0" class="lbl">F</text>
+  <text x="203.5" y="129.0" class="lbl">E</text>
+  <text x="151.4" y="165.7" class="lbl">H</text>
+  <text x="140.1" y="209.3" class="lbl">I</text>
+  <text x="181.7" y="179.5" class="lbl">N</text>
+
+</svg>

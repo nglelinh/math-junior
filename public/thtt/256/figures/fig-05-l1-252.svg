@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 210" width="260" height="210">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111827; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bold { font-weight: bold; }
+    .line { stroke: #1f2937; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .dash { stroke: #6b7280; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1f2937; }
+    .grid { stroke: #374151; stroke-width: 1.4; fill: none; }
+    .shade { fill: #e5e7eb; }
+  </style>
+
+
+  <!-- Support at B(130,30) -->
+  <line x1="115" y1="30" x2="145" y2="30" class="line"/>
+  <line x1="120" y1="30" x2="124" y2="24" class="line"/>
+  <line x1="128" y1="30" x2="132" y2="24" class="line"/>
+  <line x1="136" y1="30" x2="140" y2="24" class="line"/>
+  <!-- Rod OB -->
+  <line x1="130" y1="30" x2="130" y2="145" class="line"/>
+  <!-- Horizontal disc A (ellipse centered at O(130,145)) -->
+  <ellipse cx="130" cy="145" rx="90" ry="38" class="aux"/>
+  <!-- Reference radius dashed -->
+  <line x1="130" y1="145" x2="220" y2="145" class="dash"/>
+  <!-- Rotated radius OA -->
+  <line x1="130" y1="145" x2="195" y2="118" class="accent"/>
+  <!-- Angle arc phi_0 -->
+  <path d="M 168,145 A 38,16 0 0,0 160,132" class="accent"/>
+  <circle cx="130" cy="145" r="2.5" class="pt"/>
+  <text x="100" y="34" class="it">B</text>
+  <text x="116" y="158" class="it">O</text>
+  <text x="198" y="114" class="it">A</text>
+  <text x="172" y="140" class="sm it">&#966;<tspan dy="3">0</tspan></text>
+  <text x="178" y="160" class="sm it">R</text>
+
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .accent { stroke: #0f766e; stroke-width: 1.5; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  </style>
+  <!-- Circle diameter BC: O=(200, 95), r=55 -> B=(145, 95), C=(255, 95) -->
+  <!-- A on upper semicircle: angle 125 deg -> A=(200 + 55*cos(-55), 95 + 55*sin(-55)) approx (232, 50) -->
+  <!-- Wait: right angle at A, B=(145,95), C=(255,95), A=(230,49) -> AB=96.5, AC=52.3, BC=110 -->
+  <!-- E on ray AB beyond B: BE = BC = 110 -> dir(A->B) = (-85,46)/96.6 = (-0.880, 0.476) -> E=(145-97, 95+52)=(48, 147) -->
+  <!-- F on ray AC beyond C: CF = BC = 110 -> dir(A->C) = (25,46)/52.3 = (0.478, 0.879) -> F=(255+53, 95+97)=(308, 192) -->
+  <!-- M on lower arc BC: angle 105 deg -> M=(200-14, 95+53)=(186, 148) -->
+  <circle cx="200" cy="95" r="55" class="accent"/>
+  <line x1="145" y1="95" x2="255" y2="95" class="line"/>
+  <line x1="230" y1="49" x2="48" y2="147" class="line"/>
+  <line x1="230" y1="49" x2="308" y2="192" class="line"/>
+  <line x1="48" y1="147" x2="308" y2="192" class="accent"/>
+  <line x1="145" y1="95" x2="186" y2="148" class="dashed"/>
+  <line x1="255" y1="95" x2="186" y2="148" class="dashed"/>
+  <!-- Tick marks on BE and CF -->
+  <line x1="93" y1="116" x2="100" y2="126" class="line"/>
+  <line x1="277" y1="146" x2="287" y2="140" class="line"/>
+  <circle cx="230" cy="49" r="2.5" class="pt"/>
+  <circle cx="145" cy="95" r="2.5" class="pt"/>
+  <circle cx="255" cy="95" r="2.5" class="pt"/>
+  <circle cx="200" cy="95" r="2.5" class="pt"/>
+  <circle cx="48" cy="147" r="2.5" class="pt"/>
+  <circle cx="308" cy="192" r="2.5" class="pt"/>
+  <circle cx="186" cy="148" r="2.5" class="pt"/>
+  <text x="234" y="42" class="lbl">A</text>
+  <text x="130" y="92" class="lbl">B</text>
+  <text x="261" y="96" class="lbl">C</text>
+  <text x="196" y="88" class="lbl">O</text>
+  <text x="36" y="160" class="lbl">E</text>
+  <text x="312" y="202" class="lbl">F</text>
+  <text x="180" y="165" class="lbl">M</text>
+</svg>

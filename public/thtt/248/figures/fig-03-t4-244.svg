@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" width="380" height="250">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 1.4; }
+    .pt { fill: #0f172a; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .num { font-family: system-ui, sans-serif; font-size: 12px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Triangle ABC -->
+  <polygon points="175,30 85,200 325,200" class="line"/>
+  <!-- DE with D on AB, E on AC -->
+  <!-- D at t=0.65 on AB: (116.5, 140.5), E at t=0.52 on AC: (253, 118.4) -->
+  <line x1="116.5" y1="140.5" x2="253" y2="118.4" class="accent"/>
+  <!-- M, N trisect DE: M=(162,133.1), N=(207.5,125.8) -->
+  <!-- Rays AM, AN to BC (y=200): -->
+  <!-- P: x = 175 + (162-175)*(200-30)/(133.1-30) = 153.6 -->
+  <!-- Q: x = 175 + (207.5-175)*(200-30)/(125.8-30) = 232.7 -->
+  <line x1="175" y1="30" x2="153.6" y2="200" class="thin"/>
+  <line x1="175" y1="30" x2="232.7" y2="200" class="thin"/>
+  <!-- Line through P parallel to DE (slope = -22.1/136.5 = -0.1619) -->
+  <!-- F on AB extended: AB: x=175 - 90t, y=30+170t. Intersect y-200 = -0.1619(x-153.6) -->
+  <!-- F approx (73.5, 221.7)? Let's place F slightly below B on AB extended -->
+  <line x1="85" y1="200" x2="72" y2="224" class="line"/>
+  <line x1="72" y1="213.2" x2="294" y2="177.2" class="accent"/>
+  <!-- G on AQ: approx (226, 188.3), H on AC: approx (294, 177.2) -->
+  <!-- FI // AQ (slope of AQ = 170/57.7 = 2.946), HK // AQ -->
+  <line x1="72" y1="213.2" x2="67.5" y2="200" class="dash"/>
+  <line x1="67.5" y1="200" x2="85" y2="200" class="dash"/>
+  <line x1="294" y1="177.2" x2="301.7" y2="200" class="dash"/>
+  <!-- Points -->
+  <circle cx="175" cy="30" r="2.3" class="pt"/>
+  <circle cx="85" cy="200" r="2.3" class="pt"/>
+  <circle cx="325" cy="200" r="2.3" class="pt"/>
+  <circle cx="116.5" cy="140.5" r="2.3" class="pt"/>
+  <circle cx="253" cy="118.4" r="2.3" class="pt"/>
+  <circle cx="162" cy="133.1" r="2.3" class="pt"/>
+  <circle cx="207.5" cy="125.8" r="2.3" class="pt"/>
+  <circle cx="153.6" cy="200" r="2.3" class="pt"/>
+  <circle cx="232.7" cy="200" r="2.3" class="pt"/>
+  <circle cx="72" cy="213.2" r="2.3" class="pt"/>
+  <circle cx="226" cy="188.3" r="2.3" class="pt"/>
+  <circle cx="294" cy="177.2" r="2.3" class="pt"/>
+  <circle cx="67.5" cy="200" r="2.3" class="pt"/>
+  <circle cx="301.7" cy="200" r="2.3" class="pt"/>
+  <!-- Labels -->
+  <text x="171" y="21" class="lbl">A</text>
+  <text x="88" y="193" class="lbl">B</text>
+  <text x="330" y="206" class="lbl">C</text>
+  <text x="99" y="140" class="lbl">D</text>
+  <text x="260" y="117" class="lbl">E</text>
+  <text x="148" y="127" class="lbl">M</text>
+  <text x="210" y="119" class="lbl">N</text>
+  <text x="148" y="217" class="lbl">P</text>
+  <text x="228" y="217" class="lbl">Q</text>
+  <text x="64" y="232" class="lbl">F</text>
+  <text x="231" y="182" class="lbl">G</text>
+  <text x="299" y="175" class="lbl">H</text>
+  <text x="53" y="199" class="lbl">I</text>
+  <text x="298" y="217" class="lbl">K</text>
+
+</svg>

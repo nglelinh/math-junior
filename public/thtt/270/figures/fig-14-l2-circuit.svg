@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 95">
+
+  <style>
+    .line { stroke: #1a4b6e; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .thin { stroke: #3b7ea1; stroke-width: 1.2; fill: none; }
+    .accent { stroke: #c0392b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #555; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #1a2a3a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 11px; fill: #1a2a3a; }
+    .lbl-n { font-family: 'Times New Roman', serif; font-size: 13px; fill: #1a2a3a; }
+    .pt { fill: #1a4b6e; }
+  </style>
+
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a4b6e"/>
+    </marker>
+  </defs>
+  <!-- Terminal A -->
+  <circle class="line" cx="22" cy="45" r="4"/>
+  <line class="line" x1="26" y1="45" x2="65" y2="45"/>
+  <!-- Variable resistor R -->
+  <rect class="line" x="65" y="36" width="52" height="18"/>
+  <line class="thin" x1="60" y1="62" x2="122" y2="26" marker-end="url(#arr2)"/>
+  <line class="line" x1="117" y1="45" x2="158" y2="45"/>
+  <!-- Capacitor C -->
+  <line class="line" x1="158" y1="27" x2="158" y2="63"/>
+  <line class="line" x1="168" y1="27" x2="168" y2="63"/>
+  <line class="line" x1="168" y1="45" x2="225" y2="45"/>
+  <!-- Point M -->
+  <circle class="pt" cx="196" cy="45" r="2.5"/>
+  <!-- Inductor L, r (5 loops) -->
+  <path class="line" d="M 225,45 C 225,30 241,30 241,45 C 241,30 257,30 257,45 C 257,30 273,30 273,45 C 273,30 289,30 289,45 C 289,30 305,30 305,45"/>
+  <line class="line" x1="305" y1="45" x2="350" y2="45"/>
+  <!-- Terminal B -->
+  <circle class="line" cx="354" cy="45" r="4"/>
+  <text class="lbl" x="18" y="68">A</text>
+  <text class="lbl" x="86" y="74">R</text>
+  <text class="lbl" x="158" y="82">C</text>
+  <text class="lbl" x="190" y="68">M</text>
+  <text class="lbl" x="253" y="68">L, r</text>
+  <text class="lbl" x="350" y="68">B</text>
+</svg>

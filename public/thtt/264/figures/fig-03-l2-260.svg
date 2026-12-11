@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <style>
+    .axis { stroke: #1e293b; stroke-width: 1.4; marker-end: url(#arr2); }
+    .table { fill: #e2e8f0; stroke: #1e293b; stroke-width: 1.5; }
+    .traj { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .vec { stroke: #dc2626; stroke-width: 1.6; marker-end: url(#arr2); }
+    .hatch { stroke: #64748b; stroke-width: 1; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+  </style>
+  <!-- Axes -->
+  <line x1="40" y1="185" x2="340" y2="185" class="axis"/>
+  <line x1="65" y1="185" x2="65" y2="20" class="axis"/>
+  <!-- Floor hatch -->
+  <path d="M50,192 L58,185 M65,192 L73,185 M80,192 L88,185 M95,192 L103,185 M110,192 L118,185 M125,192 L133,185 M140,192 L148,185 M155,192 L163,185 M170,192 L178,185 M185,192 L193,185 M200,192 L208,185 M215,192 L223,185 M230,192 L238,185 M245,192 L253,185 M260,192 L268,185 M275,192 L283,185 M290,192 L298,185 M305,192 L313,185" class="hatch"/>
+  <!-- Table -->
+  <path d="M 135,185 L 135,95 L 320,95 L 320,112 L 155,112 L 155,185 Z" class="table"/>
+  <!-- Parabolic trajectory from B(65,185) through A(135,95) to C(280,95) -->
+  <!-- y = 185 - (1.732*x - 0.005*x^2) scaled: -->
+  <path d="M 65,185 Q 135,95 135,95" fill="none"/>
+  <path d="M 65,185 C 100,120 120,103 135,95 C 185,68 235,68 280,95" class="traj"/>
+  <!-- Vectors v0 and v -->
+  <line x1="65" y1="185" x2="98" y2="128" class="vec"/>
+  <line x1="135" y1="95" x2="178" y2="55" class="vec"/>
+  <!-- Angle arcs -->
+  <path d="M 85,185 A 20,20 0 0,0 75,168" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <path d="M 157,95 A 22,22 0 0,0 151,80" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <text x="50" y="25" class="lbl">y</text>
+  <text x="335" y="202" class="lbl">x</text>
+  <text x="46" y="202" class="lbl">O</text>
+  <text x="64" y="202" class="lbl">B</text>
+  <text x="132" y="202" class="lbl">H</text>
+  <text x="120" y="92" class="lbl">A</text>
+  <text x="278" y="88" class="lbl">C</text>
+  <text x="72" y="142" class="lbl">v₀</text>
+  <text x="160" y="52" class="lbl">v</text>
+  <text x="84" y="178" class="lbl">α₀</text>
+  <text x="159" y="88" class="lbl">α</text>
+</svg>

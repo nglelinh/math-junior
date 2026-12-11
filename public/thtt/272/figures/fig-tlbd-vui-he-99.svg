@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" width="380" height="170">
+
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2332; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2332; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #1a2332; }
+  </style>
+
+  
+  <g transform="translate(95,85)">
+    <circle cx="0" cy="-2" r="68" class="line"/>
+    <circle cx="0" cy="2" r="46" class="line"/>
+    <circle cx="-24" cy="20" r="46" class="line"/>
+    <circle cx="24" cy="20" r="46" class="line"/>
+    <text x="0" y="-51" text-anchor="middle" class="lbl-rm">8</text>
+    <text x="0" y="-26" text-anchor="middle" class="lbl-rm">3</text>
+    <text x="-27" y="-2" text-anchor="middle" class="lbl-rm">6</text>
+    <text x="0" y="14" text-anchor="middle" class="lbl-rm">7</text>
+    <text x="27" y="-2" text-anchor="middle" class="lbl-rm">4</text>
+    <text x="-28" y="34" text-anchor="middle" class="lbl-rm">1</text>
+    <text x="0" y="42" text-anchor="middle" class="lbl-rm">5</text>
+    <text x="28" y="34" text-anchor="middle" class="lbl-rm">2</text>
+    <text x="-53" y="47" text-anchor="middle" class="lbl-rm">9</text>
+    <text x="53" y="47" text-anchor="middle" class="lbl-rm">10</text>
+  </g>
+  
+  <g transform="translate(285,85)">
+    <circle cx="0" cy="-2" r="68" class="line"/>
+    <circle cx="0" cy="2" r="46" class="line"/>
+    <circle cx="-24" cy="20" r="46" class="line"/>
+    <circle cx="24" cy="20" r="46" class="line"/>
+    <text x="0" y="-51" text-anchor="middle" class="lbl-rm">10</text>
+    <text x="0" y="-26" text-anchor="middle" class="lbl-rm">1</text>
+    <text x="-27" y="-2" text-anchor="middle" class="lbl-rm">6</text>
+    <text x="0" y="14" text-anchor="middle" class="lbl-rm">7</text>
+    <text x="27" y="-2" text-anchor="middle" class="lbl-rm">4</text>
+    <text x="-28" y="34" text-anchor="middle" class="lbl-rm">2</text>
+    <text x="0" y="42" text-anchor="middle" class="lbl-rm">5</text>
+    <text x="28" y="34" text-anchor="middle" class="lbl-rm">3</text>
+    <text x="-53" y="47" text-anchor="middle" class="lbl-rm">8</text>
+    <text x="53" y="47" text-anchor="middle" class="lbl-rm">9</text>
+  </g>
+</svg>

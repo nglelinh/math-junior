@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 175">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.15; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.35; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; font-style: italic; }
+    .rm { font-style: normal; font-size: 13px; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Terminal A -->
+  <circle cx="30" cy="90" r="3" class="line"/>
+  <text x="25" y="75">A</text>
+  <line x1="33" y1="90" x2="65" y2="90" class="line"/>
+  <!-- Inductor L -->
+  <path d="M65 90 Q72 72 79 90 Q86 72 93 90 Q100 72 107 90 Q114 72 121 90" class="line"/>
+  <text x="89" y="70">L</text>
+  <text x="74" y="112" class="rm">R₀ = 0</text>
+  <!-- Wire to node O -->
+  <line x1="121" y1="90" x2="165" y2="90" class="line"/>
+  <circle cx="165" cy="90" r="3" class="pt"/>
+  <text x="150" y="108">O</text>
+  <text x="135" y="82">I</text>
+  <!-- Parallel branch -->
+  <line x1="165" y1="55" x2="165" y2="125" class="line"/>
+  <line x1="295" y1="55" x2="295" y2="125" class="line"/>
+  <!-- Top branch: variable resistor R -->
+  <line x1="165" y1="55" x2="205" y2="55" class="line"/>
+  <rect x="205" y="45" width="50" height="20" class="line" fill="#ffffff"/>
+  <line x1="255" y1="55" x2="295" y2="55" class="line"/>
+  <line x1="205" y1="70" x2="255" y2="40" class="red"/>
+  <polygon points="255,40 247,42 251,47" fill="#dc2626"/>
+  <text x="225" y="36">R</text>
+  <!-- Bottom branch: capacitor C -->
+  <line x1="165" y1="125" x2="225" y2="125" class="line"/>
+  <line x1="225" y1="112" x2="225" y2="138" class="line"/>
+  <line x1="235" y1="112" x2="235" y2="138" class="line"/>
+  <line x1="235" y1="125" x2="295" y2="125" class="line"/>
+  <text x="225" y="155">C</text>
+  <!-- Terminal B -->
+  <line x1="295" y1="90" x2="340" y2="90" class="line"/>
+  <circle cx="343" cy="90" r="3" class="line"/>
+  <text x="338" y="75">B</text>
+
+</svg>

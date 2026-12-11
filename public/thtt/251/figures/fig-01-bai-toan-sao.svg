@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-red { fill: #fee2e2; fill-opacity: 0.45; stroke: #dc2626; stroke-width: 1.4; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <rect width="320" height="230" fill="#ffffff"/>
+  <polygon points="196.0,67.0 208.0,131.0 124.0,163.0 112.0,99.0" class="fill-soft"/>
+  <polygon points="100.0,35.0 280.0,35.0 220.0,195.0 40.0,195.0" class="line"/>
+  <line x1="100.0" y1="35.0" x2="130.0" y2="195.0" class="accent"/>
+  <line x1="280.0" y1="35.0" x2="70.0" y2="115.0" class="accent"/>
+  <line x1="220.0" y1="195.0" x2="190.0" y2="35.0" class="accent"/>
+  <line x1="40.0" y1="195.0" x2="250.0" y2="115.0" class="accent"/>
+  <line x1="196.0" y1="67.0" x2="124.0" y2="163.0" class="dash"/>
+  <circle cx="100.0" cy="35.0" r="2.6" class="pt"/>
+  <circle cx="280.0" cy="35.0" r="2.6" class="pt"/>
+  <circle cx="220.0" cy="195.0" r="2.6" class="pt"/>
+  <circle cx="40.0" cy="195.0" r="2.6" class="pt"/>
+  <circle cx="130.0" cy="195.0" r="2.6" class="pt"/>
+  <circle cx="70.0" cy="115.0" r="2.6" class="pt"/>
+  <circle cx="190.0" cy="35.0" r="2.6" class="pt"/>
+  <circle cx="250.0" cy="115.0" r="2.6" class="pt"/>
+  <circle cx="196.0" cy="67.0" r="2.6" class="pt-accent"/>
+  <circle cx="208.0" cy="131.0" r="2.6" class="pt-accent"/>
+  <circle cx="124.0" cy="163.0" r="2.6" class="pt-accent"/>
+  <circle cx="112.0" cy="99.0" r="2.6" class="pt-accent"/>
+  <text x="86.0" y="29.0" class="lbl">A</text>
+  <text x="286.0" y="29.0" class="lbl">B</text>
+  <text x="226.0" y="209.0" class="lbl">C</text>
+  <text x="24.0" y="209.0" class="lbl">D</text>
+  <text x="185.0" y="27.0" class="lbl">R</text>
+  <text x="258.0" y="120.0" class="lbl">S</text>
+  <text x="126.0" y="213.0" class="lbl">P</text>
+  <text x="52.0" y="119.0" class="lbl">Q</text>
+  <text x="201.0" y="62.0" class="lbl-sm">E</text>
+  <text x="214.0" y="143.0" class="lbl-sm">F</text>
+  <text x="110.0" y="176.0" class="lbl-sm">G</text>
+  <text x="97.0" y="96.0" class="lbl-sm">H</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 135" width="360" height="135">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .lbl-rm { font-style: normal; }
+  .sub { font-size: 10px; }
+  .line-main { stroke: #1a2b4c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .line-aux { stroke: #4a6fa5; stroke-width: 1.2; fill: none; }
+  .line-red { stroke: #b83227; stroke-width: 1.5; fill: none; }
+  .line-dash { stroke: #555; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .pt { fill: #1a2b4c; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a2b4c"/>
+  </marker>
+</defs>
+<line x1="10" y1="35" x2="350" y2="35" class="line-main"/>
+<line x1="10" y1="68" x2="350" y2="68" class="line-main"/>
+<line x1="65" y1="8" x2="65" y2="128" class="line-main"/>
+<text x="32" y="25" class="lbl">x</text>
+<text x="22" y="56" class="lbl">f&#8242;(x)</text>
+<text x="24" y="102" class="lbl">f(x)</text>
+<text x="80" y="25" class="lbl-rm">1</text>
+<text x="195" y="25" class="lbl">M/N</text>
+<text x="312" y="25" class="lbl-rm">1964</text>
+<text x="140" y="56" class="lbl-rm">&#8722;</text>
+<text x="206" y="56" class="lbl-rm">0</text>
+<text x="268" y="56" class="lbl-rm">+</text>
+<line x1="92" y1="78" x2="198" y2="118" class="line-main" marker-end="url(#arr)"/>
+<line x1="220" y1="118" x2="322" y2="78" class="line-main" marker-end="url(#arr)"/>
+</svg>

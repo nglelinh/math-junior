@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 215" width="340" height="215">
+  <rect width="340" height="215" fill="#fff"/>
+  <!-- Plane (Q) -->
+  <polygon points="20,185 80,105 320,105 260,185" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+  <text x="42" y="176" font-family="serif" font-style="italic" font-size="14" fill="#475569">Q</text>
+  <!-- Projected square B(95,140), A'(160,118), D'(265,140), C'(200,168) -->
+  <polygon points="95,140 160,118 265,140 200,168" fill="#e0f2fe" fill-opacity="0.6" stroke="#1d4ed8" stroke-width="1.6"/>
+  <!-- Parallelogram ABCD: B(95,140), A(160,48), D(265,30), C(200,122) -->
+  <polygon points="95,140 160,48 265,30 200,122" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="160" y1="48" x2="200" y2="122" stroke="#1e293b" stroke-width="1.3"/>
+  <!-- Vertical projection lines -->
+  <line x1="160" y1="48" x2="160" y2="118" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="200" y1="122" x2="200" y2="168" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="265" y1="30" x2="265" y2="140" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <!-- Labels -->
+  <text x="155" y="40" font-family="serif" font-style="italic" font-size="14">A</text>
+  <text x="80" y="144" font-family="serif" font-style="italic" font-size="14">B</text>
+  <text x="206" y="120" font-family="serif" font-style="italic" font-size="14">C</text>
+  <text x="270" y="34" font-family="serif" font-style="italic" font-size="14">D</text>
+  <text x="163" y="114" font-family="serif" font-style="italic" font-size="13" fill="#1d4ed8">A'</text>
+  <text x="205" y="180" font-family="serif" font-style="italic" font-size="13" fill="#1d4ed8">C'</text>
+  <text x="271" y="146" font-family="serif" font-style="italic" font-size="13" fill="#1d4ed8">D'</text>
+  <text x="115" y="88" font-family="serif" font-style="italic" font-size="13">c</text>
+  <text x="182" y="82" font-family="serif" font-style="italic" font-size="13">b</text>
+  <text x="148" y="138" font-family="serif" font-style="italic" font-size="13">a</text>
+  <text x="135" y="164" font-family="serif" font-style="italic" font-size="13" fill="#1d4ed8">x</text>
+</svg>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" width="400" height="190">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #047857; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: #fca5a5; fill-opacity: 0.38; stroke: none; }
+    .shade-b { fill: #93c5fd; fill-opacity: 0.35; stroke: none; }
+    .pt { fill: #1e293b; }
+    .pt-r { fill: #b91c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-s { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-r { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #334155; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-weight: bold; font-size: 14px; fill: #0f172a; }
+  </style>
+  <line x1="45" y1="45" x2="105" y2="45" class="line"/>
+  <!-- Lamp/Resistor R (circled X) -->
+  <circle cx="117" cy="45" r="12" class="line"/>
+  <line x1="109" y1="37" x2="125" y2="53" class="thin"/>
+  <line x1="125" y1="37" x2="109" y2="53" class="thin"/>
+  <line x1="129" y1="45" x2="215" y2="45" class="line"/>
+  <!-- Ammeter RA -->
+  <circle cx="228" cy="45" r="13" class="line"/>
+  <line x1="241" y1="45" x2="315" y2="45" class="line"/>
+  <!-- Capacitor C -->
+  <line x1="315" y1="33" x2="315" y2="57" class="line"/>
+  <line x1="325" y1="33" x2="325" y2="57" class="line"/>
+  <line x1="325" y1="45" x2="370" y2="45" class="line"/>
+  <line x1="370" y1="45" x2="370" y2="115" class="line"/>
+  <!-- Coil L, r=3 Ohm -->
+  <line x1="370" y1="115" x2="345" y2="115" class="line"/>
+  <path d="M 305 115 Q 310 103 315 115 Q 320 103 325 115 Q 330 103 335 115 Q 340 103 345 115" class="line"/>
+  <line x1="305" y1="115" x2="290" y2="115" class="line"/>
+  <!-- Middle voltmeter RV -->
+  <line x1="175" y1="45" x2="175" y2="70" class="line"/>
+  <circle cx="175" cy="83" r="13" class="line"/>
+  <line x1="175" y1="96" x2="175" y2="115" class="line"/>
+  <!-- Switch K at M-N and N-N' -->
+  <line x1="45" y1="45" x2="45" y2="165" class="line"/>
+  <line x1="45" y1="115" x2="155" y2="115" class="line"/>
+  <circle cx="155" cy="115" r="2.8" class="pt"/>
+  <circle cx="195" cy="115" r="2.8" class="pt"/>
+  <line x1="155" y1="115" x2="188" y2="128" class="accent"/>
+  <line x1="195" y1="115" x2="265" y2="115" class="line"/>
+  <circle cx="265" cy="115" r="2.8" class="pt"/>
+  <circle cx="290" cy="115" r="2.8" class="pt"/>
+  <line x1="265" y1="115" x2="265" y2="45" class="line"/>
+  <line x1="265" y1="115" x2="285" y2="96" class="accent"/>
+  <!-- Bottom source u -->
+  <line x1="45" y1="165" x2="110" y2="165" class="line"/>
+  <line x1="265" y1="115" x2="265" y2="165" class="line"/>
+  <line x1="230" y1="165" x2="265" y2="165" class="line"/>
+  <text x="115" y="28" class="lbl">R</text>
+  <text x="170" y="88" class="lbl-b">V</text>
+  <text x="192" y="88" class="lbl-s">R<tspan dy="3" font-size="10">V</tspan></text>
+  <text x="223" y="50" class="lbl-b">A</text>
+  <text x="242" y="33" class="lbl-s">R<tspan dy="3" font-size="10">A</tspan></text>
+  <text x="315" y="28" class="lbl">C</text>
+  <text x="297" y="97" class="lbl-s">L, r = 3Ω</text>
+  <text x="148" y="135" class="lbl-s">M</text>
+  <text x="190" y="135" class="lbl-s">N</text>
+  <text x="170" y="148" class="lbl-s">K</text>
+  <text x="253" y="135" class="lbl-s">N</text>
+  <text x="288" y="135" class="lbl-s">N'</text>
+  <text x="275" y="92" class="lbl-s">K'</text>
+  <text x="114" y="170" class="lbl-r">u = U√2 sin100πt (V)</text>
+</svg>

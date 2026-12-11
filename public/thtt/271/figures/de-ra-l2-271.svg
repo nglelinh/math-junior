@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 160" width="440" height="160">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs></defs>
+  
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  
+  <!-- Terminal A -->
+  <circle cx="35" cy="80" r="3.5" fill="#fff" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="16" y="85" class="lbl">A</text>
+  <line x1="38.5" y1="80" x2="80" y2="80" class="accent"/>
+  <!-- Parallel split -->
+  <line x1="80" y1="40" x2="80" y2="120" class="accent"/>
+  <!-- Upper branch: R, point M, L -->
+  <line x1="80" y1="40" x2="115" y2="40" class="accent"/>
+  <rect x="115" y="30" width="52" height="20" fill="#fff" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="135" y="24" class="lbl">R</text>
+  <line x1="167" y1="40" x2="205" y2="40" class="accent"/>
+  <circle cx="186" cy="40" r="3" fill="#b91c1c"/>
+  <text x="180" y="60" class="lbl">M</text>
+  <!-- Upper inductor L (5 loops) -->
+  <path d="M 205,40 C 205,26 219,26 219,40 C 219,26 233,26 233,40 C 233,26 247,26 247,40 C 247,26 261,26 261,40 C 261,26 275,26 275,40" class="accent"/>
+  <text x="236" y="22" class="lbl">L</text>
+  <line x1="275" y1="40" x2="305" y2="40" class="accent"/>
+  <!-- Lower branch: L -->
+  <line x1="80" y1="120" x2="155" y2="120" class="accent"/>
+  <path d="M 155,120 C 155,106 169,106 169,120 C 169,106 183,106 183,120 C 183,106 197,106 197,120 C 197,106 211,106 211,120 C 211,106 225,106 225,120" class="accent"/>
+  <text x="186" y="102" class="lbl">L</text>
+  <line x1="225" y1="120" x2="305" y2="120" class="accent"/>
+  <!-- Join at N -->
+  <line x1="305" y1="40" x2="305" y2="120" class="accent"/>
+  <circle cx="305" cy="80" r="3" fill="#b91c1c"/>
+  <text x="311" y="98" class="lbl">N</text>
+  <!-- Series R to B -->
+  <line x1="305" y1="80" x2="332" y2="80" class="accent"/>
+  <rect x="332" y="70" width="52" height="20" fill="#fff" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="352" y="64" class="lbl">R</text>
+  <line x1="384" y1="80" x2="412" y2="80" class="accent"/>
+  <circle cx="415.5" cy="80" r="3.5" fill="#fff" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="424" y="85" class="lbl">B</text>
+
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 245" width="310" height="245">
+  <rect width="310" height="245" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <polygon points="130.0,35.0 45.0,210.0 265.0,210.0"/>
+    <line x1="45.0" y1="210.0" x2="197.5" y2="122.5" stroke="#2563eb" stroke-width="1.6"/>
+    <line x1="130.0" y1="35.0" x2="146.7" y2="151.7" stroke="#dc2626" stroke-width="1.6"/>
+  </g>
+  <g fill="#1e293b">
+    <circle cx="130.0" cy="35.0" r="3"/>
+    <circle cx="45.0" cy="210.0" r="3"/>
+    <circle cx="265.0" cy="210.0" r="3"/>
+    <circle cx="197.5" cy="122.5" r="3" fill="#2563eb"/>
+    <circle cx="146.7" cy="151.7" r="3.2" fill="#dc2626"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="16" fill="#0f172a">
+    <text x="125.0" y="25.0">A</text>
+    <text x="29.0" y="226.0">B</text>
+    <text x="271.0" y="226.0">C</text>
+    <text x="205.5" y="120.5" fill="#2563eb">N</text>
+    <text x="130.7" y="145.7" fill="#dc2626">G</text>
+  </g>
+</svg>

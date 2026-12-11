@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #16a34a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+
+  <rect width="200" height="200" fill="#ffffff"/>
+  <circle cx="100.0" cy="100.0" r="78.0" class="line"/>
+  <line x1="178.0" y1="100.0" x2="22.0" y2="100.0" class="line"/>
+  <line x1="139.0" y1="167.5" x2="61.0" y2="32.5" class="line"/>
+  <line x1="61.0" y1="167.5" x2="139.0" y2="32.5" class="line"/>
+  <circle cx="137.8" cy="121.8" r="7.5" class="pt"/>
+  <circle cx="100.0" cy="143.7" r="7.5" class="pt"/>
+  <circle cx="62.2" cy="121.8" r="7.5" class="pt"/>
+  <circle cx="62.2" cy="78.2" r="7.5" class="pt"/>
+  <circle cx="100.0" cy="56.3" r="7.5" class="pt"/>
+  <circle cx="137.8" cy="78.2" r="7.5" class="pt"/>
+</svg>

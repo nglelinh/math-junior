@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 220" width="250" height="220">
+  <style>
+    .lbl { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  </style>
+  <!-- Rays Ox, Oy and extension of Ox -->
+  <line x1="102.5" y1="165.0" x2="130" y2="88" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="130" y1="88" x2="155" y2="18" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="130" y1="88" x2="225" y2="185" stroke="#1e293b" stroke-width="1.7"/>
+  <!-- MX, MY, XY -->
+  <line x1="210" y1="140" x2="35.2" y2="77.6" stroke="#0f766e" stroke-width="1.2"/>
+  <line x1="210" y1="140" x2="180.3" y2="169.1" stroke="#0f766e" stroke-width="1.2"/>
+  <line x1="35.2" y1="77.6" x2="180.3" y2="169.1" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Triangle MNP and XN, YP -->
+  <polygon points="210,140 144.5,47.4 175.6,134.6" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="35.2" y1="77.6" x2="144.5" y2="47.4" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="180.3" y1="169.1" x2="175.6" y2="134.6" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <circle cx="210" cy="140" r="2.8" fill="#0f172a"/>
+  <circle cx="35.2" cy="77.6" r="2.6" fill="#b91c1c"/>
+  <circle cx="180.3" cy="169.1" r="2.6" fill="#b91c1c"/>
+  <text x="115" y="86" class="lbl">O</text>
+  <text x="159" y="24" class="lbl">x</text>
+  <text x="229" y="189" class="lbl">y</text>
+  <text x="216" y="146" class="lbl">M</text>
+  <text x="19.2" y="81.6" class="lbl" fill="#b91c1c">X</text>
+  <text x="175.3" y="185.1" class="lbl" fill="#b91c1c">Y</text>
+  <text x="107.6" y="104.8" class="lbl">H</text>
+  <text x="193.2" y="170.5" class="lbl">K</text>
+  <text x="129.5" y="49.4" class="lbl">N</text>
+  <text x="161.6" y="146.6" class="lbl">P</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210">
+  <style>
+    .wire { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .res { fill: #ffffff; stroke: #1e293b; stroke-width: 1.6; }
+    .node { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .sym { font-family: "Times New Roman", serif; font-size: 14px; font-weight: bold; fill: #0f172a; }
+  </style>
+  <!-- Top wire from x=40 to x=275 at y=30 -->
+  <line x1="40" y1="30" x2="275" y2="30" class="wire"/>
+  <!-- Bottom wire from x=40 to x=275 at y=180 -->
+  <line x1="40" y1="180" x2="115" y2="180" class="wire"/>
+  <line x1="135" y1="180" x2="275" y2="180" class="wire"/>
+  <!-- Voltage source U at bottom: positive long bar at x=115, negative short thick bar at x=135 -->
+  <line x1="115" y1="168" x2="115" y2="192" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="135" y1="173" x2="135" y2="187" stroke="#1e293b" stroke-width="3.2"/>
+  <text x="103" y="196" class="sym">+</text>
+  <text x="139" y="196" class="sym">–</text>
+  <text x="120" y="164" class="lbl">U</text>
+  <!-- Left vertical wire with r -->
+  <line x1="40" y1="30" x2="40" y2="180" class="wire"/>
+  <rect x="33" y="118" width="14" height="36" class="res"/>
+  <text x="52" y="142" class="lbl">r</text>
+  <!-- R1 on top wire -->
+  <rect x="115" y="23" width="42" height="14" class="res"/>
+  <text x="128" y="54" class="lbl">R₁</text>
+  <!-- Middle vertical branch x=220 with R2 and R4 -->
+  <line x1="220" y1="30" x2="220" y2="180" class="wire"/>
+  <rect x="213" y="48" width="14" height="36" class="res"/>
+  <text x="192" y="72" class="lbl">R₂</text>
+  <rect x="213" y="122" width="14" height="36" class="res"/>
+  <text x="192" y="146" class="lbl">R₄</text>
+  <!-- Right vertical branch x=275 with R3 -->
+  <line x1="275" y1="30" x2="275" y2="180" class="wire"/>
+  <rect x="268" y="88" width="14" height="38" class="res"/>
+  <text x="288" y="112" class="lbl">R₃</text>
+  <!-- Horizontal middle wire from (40,102) to (220,102) with Ammeter A -->
+  <line x1="40" y1="102" x2="220" y2="102" class="wire"/>
+  <circle cx="118" cy="102" r="13" class="res"/>
+  <text x="113" y="107" class="sym">A</text>
+  <!-- Switch K branch from (168,102) to (168,180) -->
+  <line x1="168" y1="102" x2="168" y2="128" class="wire"/>
+  <line x1="168" y1="146" x2="168" y2="180" class="wire"/>
+  <line x1="168" y1="146" x2="155" y2="130" class="wire"/>
+  <circle cx="168" cy="128" r="2.2" class="node"/>
+  <circle cx="168" cy="146" r="2.2" class="node"/>
+  <text x="142" y="142" class="lbl">K</text>
+  <!-- Junction dots -->
+  <circle cx="40" cy="102" r="2.8" class="node"/>
+  <circle cx="220" cy="30" r="2.8" class="node"/>
+  <circle cx="220" cy="102" r="2.8" class="node"/>
+  <circle cx="220" cy="180" r="2.8" class="node"/>
+  <circle cx="168" cy="102" r="2.8" class="node"/>
+  <circle cx="168" cy="180" r="2.8" class="node"/>
+</svg>

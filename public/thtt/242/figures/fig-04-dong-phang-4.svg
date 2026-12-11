@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 250" width="290" height="250">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+<rect width="290" height="250" fill="#ffffff"/>
+
+  <!-- S=(135,28), A=(55,175), B=(180,210), C=(245,145) -->
+  <!-- G centroid = (160, 176.7) -->
+  <line x1="55" y1="175" x2="245" y2="145" class="dash"/>
+  <line x1="55" y1="175" x2="180" y2="210" class="line"/>
+  <line x1="180" y1="210" x2="245" y2="145" class="line"/>
+  <line x1="135" y1="28" x2="55" y2="175" class="line"/>
+  <line x1="135" y1="28" x2="180" y2="210" class="line"/>
+  <line x1="135" y1="28" x2="245" y2="145" class="line"/>
+  <!-- SG -->
+  <line x1="135" y1="28" x2="160" y2="176.7" class="dash"/>
+  <!-- Plane A'B'C' cutting SA at A'(95,101.5), SB at B'(162,137), SC at C'(190,86.5), SG at G'(148,108) -->
+  <polygon points="95,101.5 162,137 190,86.5" class="accent" fill="#fee2e2" fill-opacity="0.3"/>
+  <circle cx="160" cy="176.7" r="2.5" class="pt"/>
+  <circle cx="148" cy="108" r="2.5" class="pt"/>
+  <text x="130" y="20" class="lbl">S</text>
+  <text x="38" y="182" class="lbl">A</text>
+  <text x="182" y="226" class="lbl">B</text>
+  <text x="252" y="150" class="lbl">C</text>
+  <text x="164" y="182" class="lbl">G</text>
+  <text x="74" y="100" class="lbl">A'</text>
+  <text x="166" y="146" class="lbl">B'</text>
+  <text x="195" y="84" class="lbl">C'</text>
+  <text x="130" y="106" class="lbl">G'</text>
+  <text x="130" y="242" class="txt">H. 4</text>
+
+</svg>

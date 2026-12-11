@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs></defs>
+  
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+    .txt-b { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  
+  <!-- Main horizontal line y=85 -->
+  <circle cx="30" cy="85" r="3.5" fill="#fff" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="12" y="90" class="lbl">A</text>
+  <line x1="33.5" y1="85" x2="60" y2="85" class="accent"/>
+  <!-- Ammeter A -->
+  <circle cx="74" cy="85" r="14" fill="#fff" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="68" y="90" class="txt-b">A</text>
+  <line x1="88" y1="85" x2="128" y2="85" class="accent"/>
+  <!-- Point D -->
+  <circle cx="115" cy="85" r="2.8" fill="#b91c1c"/>
+  <text x="112" y="72" class="lbl">D</text>
+  <!-- Inductor L -->
+  <path d="M 128,85 C 128,71 142,71 142,85 C 142,71 156,71 156,85 C 156,71 170,71 170,85 C 170,71 184,71 184,85 C 184,71 198,71 198,85" class="accent"/>
+  <text x="158" y="65" class="lbl">L</text>
+  <line x1="198" y1="85" x2="238" y2="85" class="accent"/>
+  <!-- Point E -->
+  <circle cx="215" cy="85" r="2.8" fill="#b91c1c"/>
+  <text x="210" y="106" class="lbl">E</text>
+  <!-- Resistor R -->
+  <rect x="238" y="75" width="54" height="20" fill="#fff" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="260" y="68" class="lbl">R</text>
+  <line x1="292" y1="85" x2="345" y2="85" class="accent"/>
+  <!-- Node between R and C -->
+  <circle cx="318" cy="85" r="2.8" fill="#b91c1c"/>
+  <!-- Capacitor C -->
+  <line x1="345" y1="70" x2="345" y2="100" class="accent"/>
+  <line x1="355" y1="70" x2="355" y2="100" class="accent"/>
+  <text x="344" y="62" class="lbl">C</text>
+  <line x1="355" y1="85" x2="418" y2="85" class="accent"/>
+  <circle cx="395" cy="85" r="2.8" fill="#b91c1c"/>
+  <circle cx="421.5" cy="85" r="3.5" fill="#fff" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="430" y="90" class="lbl">B</text>
+
+  <!-- Voltmeter V1 below across D (115) and node after R (318) -->
+  <polyline points="115,85 135,140 202,140" class="accent"/>
+  <circle cx="216" cy="140" r="14" fill="#fff" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="208" y="145" class="txt-b">V₁</text>
+  <polyline points="230,140 298,140 318,85" class="accent"/>
+
+  <!-- Voltmeter V2 above across E (215) and node after C (395) -->
+  <polyline points="215,85 238,30 291,30" class="accent"/>
+  <circle cx="305" cy="30" r="14" fill="#fff" stroke="#b91c1c" stroke-width="1.8"/>
+  <text x="297" y="35" class="txt-b">V₂</text>
+  <polyline points="319,30 372,30 395,85" class="accent"/>
+
+</svg>

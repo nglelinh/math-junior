@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 170" width="340" height="170">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 1.4; }
+    .pt { fill: #0f172a; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .num { font-family: system-ui, sans-serif; font-size: 12px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Main outer rectangle -->
+  <polyline points="150,28 30,28 30,78 305,78 305,28 185,28" class="line"/>
+  <!-- Source terminals U -->
+  <circle cx="150" cy="28" r="2.5" class="pt"/>
+  <circle cx="185" cy="28" r="2.5" class="pt"/>
+  <text x="163" y="21" class="lbl">U</text>
+  <!-- Parallel lower branch across R2 -->
+  <polyline points="30,78 30,130 65,130" class="line"/>
+  <line x1="65" y1="130" x2="92" y2="117" class="line"/>
+  <polyline points="94,130 225,130 225,78" class="line"/>
+  <circle cx="30" cy="78" r="2.5" class="pt"/>
+  <circle cx="225" cy="78" r="2.5" class="pt"/>
+  <circle cx="95" cy="78" r="11" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><line x1="87.2" y1="70.2" x2="102.8" y2="85.8" stroke="#dc2626" stroke-width="1.3"/><line x1="87.2" y1="85.8" x2="102.8" y2="70.2" stroke="#dc2626" stroke-width="1.3"/>
+  <circle cx="265" cy="78" r="11" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><line x1="257.2" y1="70.2" x2="272.8" y2="85.8" stroke="#dc2626" stroke-width="1.3"/><line x1="257.2" y1="85.8" x2="272.8" y2="70.2" stroke="#dc2626" stroke-width="1.3"/>
+  <circle cx="125" cy="130" r="11" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><line x1="117.2" y1="122.2" x2="132.8" y2="137.8" stroke="#dc2626" stroke-width="1.3"/><line x1="117.2" y1="137.8" x2="132.8" y2="122.2" stroke="#dc2626" stroke-width="1.3"/>
+  <circle cx="162" cy="130" r="11" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><line x1="154.2" y1="122.2" x2="169.8" y2="137.8" stroke="#dc2626" stroke-width="1.3"/><line x1="154.2" y1="137.8" x2="169.8" y2="122.2" stroke="#dc2626" stroke-width="1.3"/>
+  <circle cx="198" cy="130" r="11" fill="#fff" stroke="#dc2626" stroke-width="1.5"/><line x1="190.2" y1="122.2" x2="205.8" y2="137.8" stroke="#dc2626" stroke-width="1.3"/><line x1="190.2" y1="137.8" x2="205.8" y2="122.2" stroke="#dc2626" stroke-width="1.3"/>
+  <text x="88" y="61" class="lbl">R₂</text>
+  <text x="258" y="61" class="lbl">R₁</text>
+  <text x="68" y="118" class="lbl">K</text>
+  <text x="118" y="156" class="lbl">R₃</text>
+  <text x="155" y="156" class="lbl">R₄</text>
+  <text x="191" y="156" class="lbl">R₅</text>
+
+</svg>

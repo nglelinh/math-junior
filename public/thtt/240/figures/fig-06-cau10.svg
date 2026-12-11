@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 152" width="450" height="152">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="450" height="152" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <!-- Hình 1 -->
+  <circle cx="75" cy="74" r="44" class="thin"/>
+    <path d="M 43.9,42.9 A 44,44 0 0 1 75.0,30.0" class="accent" marker-end="url(#arr-g)"/>
+    <path d="M 106.1,42.9 A 44,44 0 0 1 119.0,74.0" class="accent" marker-end="url(#arr-g)"/>
+    <path d="M 106.1,105.1 A 44,44 0 0 1 75.0,118.0" class="accent" marker-end="url(#arr-g)"/>
+    <path d="M 43.9,105.1 A 44,44 0 0 1 31.0,74.0" class="accent" marker-end="url(#arr-g)"/>
+    <circle cx="43.9" cy="44.9" r="2.6" class="pt"/>
+  <circle cx="75.0" cy="32.0" r="2.6" class="pt"/>
+  <circle cx="106.1" cy="44.9" r="2.6" class="pt"/>
+  <circle cx="119.0" cy="76.0" r="2.6" class="pt"/>
+  <circle cx="106.1" cy="107.1" r="2.6" class="pt"/>
+  <circle cx="75.0" cy="120.0" r="2.6" class="pt"/>
+  <circle cx="43.9" cy="107.1" r="2.6" class="pt"/>
+  <circle cx="31.0" cy="76.0" r="2.6" class="pt"/>
+  <text x="33.9" y="40.9" class="lbl-sm" text-anchor="end">A</text>
+  <text x="75.0" y="24.0" class="lbl-sm" text-anchor="middle">A'</text>
+  <text x="116.1" y="113.1" class="lbl-sm" text-anchor="start">B</text>
+  <text x="75.0" y="135.0" class="lbl-sm" text-anchor="middle">B'</text>
+  <text x="75" y="144" class="lbl-rm" text-anchor="middle">Hình 1</text>
+
+  <!-- Hình 2 -->
+  <circle cx="225" cy="74" r="44" class="thin"/>
+    <path d="M 193.9,42.9 A 44,44 0 0 1 225.0,30.0" class="accent" marker-end="url(#arr-g)"/>
+    <path d="M 256.1,42.9 A 44,44 0 0 1 269.0,74.0" class="accent" marker-end="url(#arr-g)"/>
+    <path d="M 256.1,105.1 A 44,44 0 0 1 225.0,118.0" class="accent" marker-end="url(#arr-g)"/>
+    <path d="M 193.9,105.1 A 44,44 0 0 1 181.0,74.0" class="accent" marker-end="url(#arr-g)"/>
+    <circle cx="193.9" cy="44.9" r="2.6" class="pt"/>
+  <circle cx="225.0" cy="32.0" r="2.6" class="pt"/>
+  <circle cx="256.1" cy="44.9" r="2.6" class="pt"/>
+  <circle cx="269.0" cy="76.0" r="2.6" class="pt"/>
+  <circle cx="256.1" cy="107.1" r="2.6" class="pt"/>
+  <circle cx="225.0" cy="120.0" r="2.6" class="pt"/>
+  <circle cx="193.9" cy="107.1" r="2.6" class="pt"/>
+  <circle cx="181.0" cy="76.0" r="2.6" class="pt"/>
+  <text x="183.9" y="40.9" class="lbl-sm" text-anchor="end">A</text>
+  <text x="225.0" y="24.0" class="lbl-sm" text-anchor="middle">A'</text>
+  <text x="264.1" y="40.9" class="lbl-sm" text-anchor="start">B&#x2081;</text>
+  <text x="279.0" y="80.0" class="lbl-sm" text-anchor="start">B</text>
+  <text x="266.1" y="117.1" class="lbl-sm" text-anchor="start">B'</text>
+  <text x="225" y="144" class="lbl-rm" text-anchor="middle">Hình 2</text>
+
+  <!-- Hình 3 -->
+  <circle cx="375" cy="74" r="44" class="thin"/>
+    <path d="M 343.9,42.9 A 44,44 0 0 1 375.0,30.0" class="accent" marker-end="url(#arr-g)"/>
+    <path d="M 406.1,42.9 A 44,44 0 0 1 419.0,74.0" class="accent" marker-end="url(#arr-g)"/>
+    <path d="M 406.1,105.1 A 44,44 0 0 1 375.0,118.0" class="accent" marker-end="url(#arr-g)"/>
+    <path d="M 343.9,105.1 A 44,44 0 0 1 331.0,74.0" class="accent" marker-end="url(#arr-g)"/>
+    <circle cx="343.9" cy="44.9" r="2.6" class="pt"/>
+  <circle cx="375.0" cy="32.0" r="2.6" class="pt"/>
+  <circle cx="406.1" cy="44.9" r="2.6" class="pt"/>
+  <circle cx="419.0" cy="76.0" r="2.6" class="pt"/>
+  <circle cx="406.1" cy="107.1" r="2.6" class="pt"/>
+  <circle cx="375.0" cy="120.0" r="2.6" class="pt"/>
+  <circle cx="343.9" cy="107.1" r="2.6" class="pt"/>
+  <circle cx="331.0" cy="76.0" r="2.6" class="pt"/>
+  <text x="335.9" y="39.9" class="lbl-sm" text-anchor="end">A</text>
+  <text x="321.0" y="80.0" class="lbl-sm" text-anchor="end">A&#x2081;</text>
+  <text x="429.0" y="80.0" class="lbl-sm" text-anchor="start">B&#x2081;</text>
+  <text x="416.1" y="117.1" class="lbl-sm" text-anchor="start">B</text>
+  <text x="375" y="144" class="lbl-rm" text-anchor="middle">Hình 3</text>
+
+</svg>

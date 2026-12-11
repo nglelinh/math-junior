@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 230" width="250" height="230">
+
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2332; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2332; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #1a2332; }
+  </style>
+
+  <rect x="45" y="35" width="160" height="160" class="line"/>
+  <line x1="125" y1="35" x2="125" y2="195" class="line"/>
+  <line x1="45" y1="115" x2="125" y2="115" class="line"/>
+  <line x1="45" y1="195" x2="125" y2="35" class="accent"/>
+  <line x1="45" y1="195" x2="205" y2="35" class="accent"/>
+  <line x1="45" y1="195" x2="205" y2="115" class="accent"/>
+  <circle cx="45" cy="35" r="2.6" class="pt"/><circle cx="125" cy="35" r="2.6" class="pt"/><circle cx="205" cy="35" r="2.6" class="pt"/><circle cx="45" cy="115" r="2.6" class="pt"/><circle cx="85" cy="115" r="2.6" class="pt"/><circle cx="125" cy="115" r="2.6" class="pt"/><circle cx="205" cy="115" r="2.6" class="pt"/><circle cx="125" cy="155" r="2.6" class="pt"/><circle cx="45" cy="195" r="2.6" class="pt"/><circle cx="125" cy="195" r="2.6" class="pt"/><circle cx="205" cy="195" r="2.6" class="pt"/>
+  <text x="32" y="34" class="lbl">e</text>
+  <text x="121" y="27" class="lbl">n</text>
+  <text x="210" y="34" class="lbl">g</text>
+  <text x="30" y="119" class="lbl">d</text>
+  <text x="72" y="109" class="lbl">m</text>
+  <text x="130" y="111" class="lbl">f</text>
+  <text x="211" y="119" class="lbl">s</text>
+  <text x="130" y="162" class="lbl">r</text>
+  <text x="32" y="213" class="lbl">a = 6</text>
+  <text x="121" y="213" class="lbl">b</text>
+  <text x="208" y="213" class="lbl">c</text>
+</svg>

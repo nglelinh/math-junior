@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 210" width="270" height="210">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+      .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+      .dot { fill: #0f172a; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="270" height="210" fill="#ffffff"/>
+
+  <polygon points="165.0,32.0 48.0,175.0 232.0,175.0" class="line"/>
+  <line x1="165.0" y1="32.0" x2="165.0" y2="175.0" class="blue"/>
+  <line x1="48.0" y1="175.0" x2="198.9" y2="104.3" class="blue"/>
+  <line x1="232.0" y1="175.0" x2="121.8" y2="84.8" class="blue"/>
+  <!-- Right angle mark at A' -->
+  <polyline points="165.0,166.0 174.0,166.0 174.0,175.0" class="thin"/>
+  <text x="160.0" y="24.0" class="lbl">A</text>
+  <text x="34.0" y="189.0" class="lbl">B</text>
+  <text x="237.0" y="189.0" class="lbl">C</text>
+  <text x="161.0" y="191.0" class="lbl">A'</text>
+  <text x="204.9" y="102.3" class="lbl">B'</text>
+  <text x="103.8" y="80.8" class="lbl">C'</text>
+
+</svg>

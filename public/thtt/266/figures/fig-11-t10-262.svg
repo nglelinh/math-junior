@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .lbl-rm { font-style: normal; }
+  .sub { font-size: 10px; }
+  .line-main { stroke: #1a2b4c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .line-aux { stroke: #4a6fa5; stroke-width: 1.2; fill: none; }
+  .line-red { stroke: #b83227; stroke-width: 1.5; fill: none; }
+  .line-dash { stroke: #555; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .pt { fill: #1a2b4c; }
+</style>
+<!-- Visible edges -->
+<line x1="140" y1="25" x2="40" y2="175" class="line-main"/>
+<line x1="140" y1="25" x2="165" y2="225" class="line-main"/>
+<line x1="140" y1="25" x2="245" y2="175" class="line-main"/>
+<line x1="40" y1="175" x2="165" y2="225" class="line-main"/>
+<line x1="165" y1="225" x2="245" y2="175" class="line-main"/>
+<!-- Hidden edge BD -->
+<line x1="40" y1="175" x2="245" y2="175" class="line-dash"/>
+<!-- G to X, Y, Z, T -->
+<line x1="142" y1="148" x2="148" y2="192" class="line-red"/>
+<line x1="142" y1="148" x2="182" y2="140" class="line-red"/>
+<line x1="142" y1="148" x2="128" y2="108" class="line-red"/>
+<line x1="142" y1="148" x2="106" y2="146" class="line-red"/>
+<circle cx="140" cy="25" r="2.4" class="pt"/><circle cx="40" cy="175" r="2.4" class="pt"/><circle cx="165" cy="225" r="2.4" class="pt"/><circle cx="245" cy="175" r="2.4" class="pt"/><circle cx="142" cy="148" r="2.4" class="pt"/><circle cx="148" cy="192" r="2.4" class="pt"/><circle cx="182" cy="140" r="2.4" class="pt"/><circle cx="128" cy="108" r="2.4" class="pt"/><circle cx="106" cy="146" r="2.4" class="pt"/>
+<text x="135" y="18" class="lbl">A</text>
+<text x="25" y="181" class="lbl">B</text>
+<text x="161" y="241" class="lbl">C</text>
+<text x="252" y="180" class="lbl">D</text>
+<text x="146" y="162" class="lbl">G</text>
+<text x="144" y="207" class="lbl">X</text>
+<text x="188" y="144" class="lbl">Y</text>
+<text x="123" y="101" class="lbl">Z</text>
+<text x="92" y="150" class="lbl">T</text>
+</svg>

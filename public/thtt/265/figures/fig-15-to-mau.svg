@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 120" width="380" height="120">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+      .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+      .dot { fill: #0f172a; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="380" height="120" fill="#ffffff"/>
+  <circle cx="22.0" cy="41.2" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="46.0" cy="22.0" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="46.0" cy="46.0" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="46.0" cy="70.0" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="46.0" cy="94.0" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="119.0" cy="22.0" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="95.0" cy="36.4" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="143.0" cy="36.4" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="95.0" cy="60.4" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="143.0" cy="60.4" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="119.0" cy="70.0" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="143.0" cy="84.4" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="119.0" cy="98.8" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="219.0" cy="22.0" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="195.0" cy="36.4" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="195.0" cy="60.4" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="219.0" cy="60.4" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="243.0" cy="74.8" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="195.0" cy="84.4" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="219.0" cy="98.8" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="243.0" cy="96.4" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="325.6" cy="22.0" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="308.8" cy="43.6" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="335.2" cy="43.6" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="292.0" cy="65.2" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="316.0" cy="65.2" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="340.0" cy="65.2" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+  <circle cx="340.0" cy="89.2" r="12" fill="none" stroke="#be185d" stroke-width="1.6"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 245">
+
+  <style>
+    .line { stroke: #1a4b6e; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .thin { stroke: #3b7ea1; stroke-width: 1.2; fill: none; }
+    .accent { stroke: #c0392b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #555; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #1a2a3a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 11px; fill: #1a2a3a; }
+    .lbl-n { font-family: 'Times New Roman', serif; font-size: 13px; fill: #1a2a3a; }
+    .pt { fill: #1a4b6e; }
+  </style>
+
+  <polygon class="line" points="201.6,25.0 35.0,188.9 270.5,210.0"/>
+  <polygon class="line" points="164.5,200.5 241.6,132.3 121.6,103.7"/>
+  <polygon class="thin" points="187.6,119.4 146.5,159.9 204.6,165.0"/>
+  <text class="lbl" x="193.6" y="19.0">A<tspan dy="3" font-size="10">2</tspan></text>
+  <text class="lbl" x="17.0" y="202.9">B<tspan dy="3" font-size="10">2</tspan></text>
+  <text class="lbl" x="275.5" y="224.0">C<tspan dy="3" font-size="10">2</tspan></text>
+  <text class="lbl" x="160.5" y="216.5">A</text>
+  <text class="lbl" x="248.6" y="135.3">B</text>
+  <text class="lbl" x="105.6" y="105.7">C</text>
+  <text class="lbl" x="189.6" y="113.4">A<tspan dy="3" font-size="10">1</tspan></text>
+  <text class="lbl" x="128.5" y="165.9">B<tspan dy="3" font-size="10">1</tspan></text>
+  <text class="lbl" x="208.6" y="177.0">C<tspan dy="3" font-size="10">1</tspan></text>
+</svg>

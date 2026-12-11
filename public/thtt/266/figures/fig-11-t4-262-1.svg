@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 250" width="310" height="250">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .lbl-rm { font-style: normal; }
+  .sub { font-size: 10px; }
+  .line-main { stroke: #1a2b4c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .line-aux { stroke: #4a6fa5; stroke-width: 1.2; fill: none; }
+  .line-red { stroke: #b83227; stroke-width: 1.5; fill: none; }
+  .line-dash { stroke: #555; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .pt { fill: #1a2b4c; }
+</style>
+<polygon points="155.0,25.0 40.0,224.2 270.0,224.2" class="line-main"/>
+<!-- Three parallels through M -->
+<line x1="81.4" y1="152.5" x2="228.6" y2="152.5" class="line-aux"/>
+<line x1="184.9" y1="76.8" x2="99.8" y2="224.2" class="line-aux"/>
+<line x1="182.6" y1="224.2" x2="111.3" y2="100.7" class="line-aux"/>
+<!-- Triangles DEF and D'E'F' -->
+<polygon points="184.9,76.8 81.4,152.5 182.6,224.2" class="line-red"/>
+<polygon points="228.6,152.5 111.3,100.7 99.8,224.2" class="line-dash"/>
+<!-- MA, MB, MC -->
+<line x1="141.2" y1="152.5" x2="155.0" y2="25.0" class="line-aux"/>
+<line x1="141.2" y1="152.5" x2="40.0" y2="224.2" class="line-aux"/>
+<line x1="141.2" y1="152.5" x2="270.0" y2="224.2" class="line-aux"/>
+<circle cx="155.0" cy="25.0" r="2.3" class="pt"/><circle cx="40.0" cy="224.2" r="2.3" class="pt"/><circle cx="270.0" cy="224.2" r="2.3" class="pt"/><circle cx="141.2" cy="152.5" r="2.3" class="pt"/><circle cx="184.9" cy="76.8" r="2.3" class="pt"/><circle cx="81.4" cy="152.5" r="2.3" class="pt"/><circle cx="182.6" cy="224.2" r="2.3" class="pt"/><circle cx="228.6" cy="152.5" r="2.3" class="pt"/><circle cx="111.3" cy="100.7" r="2.3" class="pt"/><circle cx="99.8" cy="224.2" r="2.3" class="pt"/>
+<text x="150" y="18" class="lbl">A</text>
+<text x="25.0" y="237.18584287042088" class="lbl">B</text>
+<text x="276.0" y="237.18584287042088" class="lbl">C</text>
+<text x="147.2" y="148.47893943706936" class="lbl">M</text>
+<text x="191.9" y="74.78831914630943" class="lbl">D</text>
+<text x="235.60000000000002" y="156.47893943706936" class="lbl">D&#8242;</text>
+<text x="93.3" y="98.69062029075994" class="lbl">E&#8242;</text>
+<text x="65.4" y="156.47893943706936" class="lbl">E</text>
+<text x="91.80000000000001" y="240.1858428704209" class="lbl">F&#8242;</text>
+<text x="178.6" y="240.18584287042088" class="lbl">F</text>
+</svg>
