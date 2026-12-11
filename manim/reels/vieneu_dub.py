@@ -47,35 +47,43 @@ def clean_norm(wav, sr):
 
 def dub_reel(raw_mp4, slug, cues):
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    raw_mp4 = Path(raw_mp4).resolve()
+    out_mp4 = (OUT_DIR / f"{slug}.mp4").resolve()
+    out_vtt = (OUT_DIR / f"{slug}.vtt").resolve()
+    tmp_mp4 = (REELS_DIR / f"_tmp_out_{slug}.mp4").resolve()
+
     vid_dur = ffprobe_dur(raw_mp4)
     tts = Vieneu(mode="v3turbo")
     sr = int(getattr(tts, "sample_rate", 48000))
     voice = tts.get_preset_voice("Hải Đăng")
 
-    buf = np.zeros(int(round(vid_dur * sr)) + sr, dtype=np.float64)
-    vtt_cues = []
+    placed = []
     prev_end = 0.0
-
     for idx, (t_start, text) in enumerate(cues, 1):
         pcm = clean_norm(tts.infer(text=text, voice=voice), sr)
         dur = len(pcm) / sr
         eff_start = t_start if idx == 1 else max(t_start, prev_end + 0.35)
-        if eff_start + dur > vid_dur - 0.25:
-            eff_start = max(prev_end + 0.22, vid_dur - dur - 0.25)
+        eff_end = eff_start + dur
+        placed.append((eff_start, eff_end, text, pcm))
+        prev_end = eff_end
+
+    # Ensure full voiceover finishes with >= 1.4s tail breathing room
+    final_dur = max(vid_dur, prev_end + 1.4)
+    pad_dur = max(0.0, final_dur - vid_dur)
+
+    buf = np.zeros(int(round(final_dur * sr)) + sr, dtype=np.float64)
+    vtt_cues = []
+    for eff_start, eff_end, text, pcm in placed:
         i0 = int(round(eff_start * sr))
         i1 = min(len(buf), i0 + len(pcm))
         buf[i0:i1] = pcm[:i1 - i0]
-        eff_end = eff_start + dur
         vtt_cues.append((eff_start, eff_end, text))
-        prev_end = eff_end
 
     vo_m = REELS_DIR / f"_vo_m_{slug}.wav"
     vo_s = REELS_DIR / f"_vo_s_{slug}.wav"
     amb = REELS_DIR / f"_amb_{slug}.wav"
-    out_mp4 = OUT_DIR / f"{slug}.mp4"
-    out_vtt = OUT_DIR / f"{slug}.vtt"
 
-    pcm16 = np.clip(buf[:int(round(vid_dur * sr))] * 32767.0, -32767, 32767).astype(np.int16)
+    pcm16 = np.clip(buf[:int(round(final_dur * sr))] * 32767.0, -32767, 32767).astype(np.int16)
     with wave.open(str(vo_m), "wb") as wf:
         wf.setnchannels(1)
         wf.setsampwidth(2)
@@ -83,22 +91,31 @@ def dub_reel(raw_mp4, slug, cues):
         wf.writeframes(pcm16.tobytes())
 
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(vo_m), "-ar", "44100", "-ac", "2", str(vo_s)], check=True)
-    ambient_bg.make_ambient_wav(str(amb), vid_dur, sr=44100)
+    ambient_bg.make_ambient_wav(str(amb), final_dur, sr=44100)
 
-    fade_out_st = max(0.5, vid_dur - 2.2)
+    fade_out_st = max(0.5, final_dur - 2.0)
+    if pad_dur > 0.05:
+        v_fc = f"[0:v]tpad=stop_mode=clone:stop_duration={pad_dur:.3f}[vout];"
+        v_map = "[vout]"
+    else:
+        v_fc = ""
+        v_map = "0:v:0"
+
     fc = (
+        f"{v_fc}"
         "[1:a]volume=1.0[vo];"
-        f"[2:a]volume=-22dB,afade=t=in:st=0:d=1.8,afade=t=out:st={fade_out_st:.2f}:d=2.2[bg];"
+        f"[2:a]volume=-22dB,afade=t=in:st=0:d=1.8,afade=t=out:st={fade_out_st:.2f}:d=2.0[bg];"
         "[vo][bg]amix=inputs=2:duration=first:normalize=0[aout]"
     )
     subprocess.run([
         "ffmpeg", "-y", "-v", "error",
         "-i", str(raw_mp4), "-i", str(vo_s), "-i", str(amb),
-        "-filter_complex", fc, "-map", "0:v:0", "-map", "[aout]",
+        "-filter_complex", fc, "-map", v_map, "-map", "[aout]",
         "-c:v", "libx264", "-crf", "23", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "256k", "-ar", "44100", "-ac", "2",
-        "-movflags", "+faststart", "-shortest", str(out_mp4),
+        "-movflags", "+faststart", "-t", f"{final_dur:.3f}", str(tmp_mp4),
     ], check=True)
+    tmp_mp4.replace(out_mp4)
 
     for p in (vo_m, vo_s, amb):
         if p.exists():
@@ -115,7 +132,7 @@ def dub_reel(raw_mp4, slug, cues):
     proc = subprocess.run(["ffmpeg", "-i", str(out_mp4), "-af", "volumedetect", "-f", "null", "/dev/null"], capture_output=True, text=True, check=True)
     m_max = re.search(r"max_volume:\s*([-\d.]+)\s*dB", proc.stderr)
     m_mean = re.search(r"mean_volume:\s*([-\d.]+)\s*dB", proc.stderr)
-    print(f"OK {slug}: dur={vid_dur:.2f}s, cues={len(vtt_cues)}, cps={cps:.1f}, mean={m_mean.group(1)}dB, max={m_max.group(1)}dB", flush=True)
+    print(f"OK {slug}: dur={final_dur:.2f}s (pad={pad_dur:.2f}s), cues={len(vtt_cues)}, cps={cps:.1f}, mean={m_mean.group(1)}dB, max={m_max.group(1)}dB", flush=True)
 
 
 if __name__ == "__main__":

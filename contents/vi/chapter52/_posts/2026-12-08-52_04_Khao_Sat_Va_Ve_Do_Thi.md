@@ -35,6 +35,18 @@ Mỗi họ hàm số đều có một "dấu vân tay" hình học riêng giúp 
 - **Hàm phân thức $\dfrac{ax + b}{cx + d}$ ($ad - bc \neq 0$):** Đạo hàm luôn mang một dấu cố định (không bao giờ có cực trị!), gồm hai nhánh đối xứng nhau qua **giao điểm của TCĐ và TCN**.
 - **Hàm phân thức $\dfrac{ax^2 + bx + c}{mx + n}$ (không chia hết):** Có một TCĐ và một TCX cắt nhau tại **tâm đối xứng**. Đồ thị hoặc có hai cực trị (một nhánh hướng lên tạo cực tiểu, một nhánh hướng xuống tạo cực đại), hoặc đơn điệu trên từng khoảng khi phương trình $y' = 0$ vô nghiệm.
 
+
+### Video ngắn: Dấu vân tay hình học và tâm đối xứng của ba họ đồ thị
+
+Nhận diện nhanh dấu hệ số $a$, điểm uốn của hàm bậc ba và giao điểm tiệm cận làm tâm đối xứng của hàm phân thức.
+
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5204-curve-sketching.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5204-curve-sketching.vtt" default>
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-statement" markdown="1">
