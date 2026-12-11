@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 185" width="320" height="185">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #059669; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-num { font-family: 'Times New Roman', Georgia, serif; font-weight: bold; font-size: 15px; fill: #0f172a; }
+  </style>
+  <rect width="320" height="185" fill="#ffffff"/>
+  <!-- Horizontal table -->
+  <line x1="25" y1="155" x2="295" y2="155" class="line"/>
+  <!-- Rod initial position AB -->
+  <line x1="65" y1="80" x2="235" y2="35" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/>
+  <!-- Rod impact position A'B' -->
+  <line x1="65" y1="155" x2="235" y2="110" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+  <!-- Vertical drop lines -->
+  <line x1="65" y1="80" x2="65" y2="155" class="dash"/>
+  <line x1="235" y1="35" x2="235" y2="110" class="dash"/>
+  <!-- Angle phi arc -->
+  <path d="M 118,155 A 53,53 0 0,0 116,141" class="thin"/>
+  <!-- Labels -->
+  <text x="50" y="82" class="lbl" text-anchor="middle">A</text>
+  <text x="250" y="38" class="lbl" text-anchor="middle">B</text>
+  <text x="52" y="172" class="lbl" text-anchor="middle">A'</text>
+  <text x="250" y="114" class="lbl" text-anchor="middle">B'</text>
+  <text x="77" y="122" class="lbl" text-anchor="middle">h</text>
+  <text x="132" y="149" class="lbl" text-anchor="middle">φ</text>
+</svg>

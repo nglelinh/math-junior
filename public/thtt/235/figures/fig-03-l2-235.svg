@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355 300" width="355" height="300">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12.5px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+  </style>
+  <rect width="355" height="300" fill="#ffffff"/>
+  <text x="22.0" y="24.0" class="lbl-rm" text-anchor="start">a)</text>
+  <line x1="59.0" y1="42.0" x2="89.0" y2="42.0" class="line"/>
+  <line x1="101.0" y1="42.0" x2="131.0" y2="42.0" class="line"/>
+  <line x1="89.0" y1="30.0" x2="89.0" y2="54.0" class="accent"/>
+  <line x1="101.0" y1="30.0" x2="101.0" y2="54.0" class="accent"/>
+  <text x="79.0" y="29.0" class="lbl-sm" text-anchor="middle">A</text>
+  <text x="111.0" y="29.0" class="lbl-sm" text-anchor="middle">B</text>
+  <text x="79.0" y="56.0" class="lbl-sm" text-anchor="middle">+</text>
+  <text x="111.0" y="56.0" class="lbl-sm" text-anchor="middle">&#x2212;</text>
+  <text x="192.0" y="24.0" class="lbl-rm" text-anchor="start">b)</text>
+  <line x1="229.0" y1="42.0" x2="259.0" y2="42.0" class="line"/>
+  <line x1="271.0" y1="42.0" x2="301.0" y2="42.0" class="line"/>
+  <line x1="259.0" y1="30.0" x2="259.0" y2="54.0" class="accent"/>
+  <line x1="271.0" y1="30.0" x2="271.0" y2="54.0" class="accent"/>
+  <text x="249.0" y="29.0" class="lbl-sm" text-anchor="middle">D</text>
+  <text x="281.0" y="29.0" class="lbl-sm" text-anchor="middle">E</text>
+  <text x="249.0" y="56.0" class="lbl-sm" text-anchor="middle">+</text>
+  <text x="281.0" y="56.0" class="lbl-sm" text-anchor="middle">&#x2212;</text>
+  <text x="22.0" y="92.0" class="lbl-rm" text-anchor="start">c)</text>
+  <line x1="59.0" y1="108.0" x2="89.0" y2="108.0" class="line"/>
+  <line x1="101.0" y1="108.0" x2="131.0" y2="108.0" class="line"/>
+  <line x1="89.0" y1="96.0" x2="89.0" y2="120.0" class="accent"/>
+  <line x1="101.0" y1="96.0" x2="101.0" y2="120.0" class="accent"/>
+  <text x="79.0" y="95.0" class="lbl-sm" text-anchor="middle">A</text>
+  <text x="111.0" y="95.0" class="lbl-sm" text-anchor="middle">B</text>
+  <line x1="59.0" y1="152.0" x2="89.0" y2="152.0" class="line"/>
+  <line x1="101.0" y1="152.0" x2="131.0" y2="152.0" class="line"/>
+  <line x1="89.0" y1="140.0" x2="89.0" y2="164.0" class="accent"/>
+  <line x1="101.0" y1="140.0" x2="101.0" y2="164.0" class="accent"/>
+  <text x="79.0" y="139.0" class="lbl-sm" text-anchor="middle">D</text>
+  <text x="111.0" y="139.0" class="lbl-sm" text-anchor="middle">E</text>
+  <line x1="131.0" y1="108.0" x2="59.0" y2="152.0" class="red"/>
+  <text x="192.0" y="92.0" class="lbl-rm" text-anchor="start">d)</text>
+  <line x1="229.0" y1="108.0" x2="259.0" y2="108.0" class="line"/>
+  <line x1="271.0" y1="108.0" x2="301.0" y2="108.0" class="line"/>
+  <line x1="259.0" y1="96.0" x2="259.0" y2="120.0" class="accent"/>
+  <line x1="271.0" y1="96.0" x2="271.0" y2="120.0" class="accent"/>
+  <text x="249.0" y="95.0" class="lbl-sm" text-anchor="middle">A</text>
+  <text x="281.0" y="95.0" class="lbl-sm" text-anchor="middle">B</text>
+  <line x1="229.0" y1="152.0" x2="259.0" y2="152.0" class="line"/>
+  <line x1="271.0" y1="152.0" x2="301.0" y2="152.0" class="line"/>
+  <line x1="259.0" y1="140.0" x2="259.0" y2="164.0" class="accent"/>
+  <line x1="271.0" y1="140.0" x2="271.0" y2="164.0" class="accent"/>
+  <text x="249.0" y="139.0" class="lbl-sm" text-anchor="middle">D</text>
+  <text x="281.0" y="139.0" class="lbl-sm" text-anchor="middle">E</text>
+  <path d="M 301,108 C 318,108 318,152 301,152" class="red"/>
+  <text x="22.0" y="198.0" class="lbl-rm" text-anchor="start">e)</text>
+  <line x1="59.0" y1="214.0" x2="89.0" y2="214.0" class="line"/>
+  <line x1="101.0" y1="214.0" x2="131.0" y2="214.0" class="line"/>
+  <line x1="89.0" y1="202.0" x2="89.0" y2="226.0" class="accent"/>
+  <line x1="101.0" y1="202.0" x2="101.0" y2="226.0" class="accent"/>
+  <text x="79.0" y="201.0" class="lbl-sm" text-anchor="middle">A</text>
+  <text x="111.0" y="201.0" class="lbl-sm" text-anchor="middle">B</text>
+  <line x1="59.0" y1="266.0" x2="89.0" y2="266.0" class="line"/>
+  <line x1="101.0" y1="266.0" x2="131.0" y2="266.0" class="line"/>
+  <line x1="89.0" y1="254.0" x2="89.0" y2="278.0" class="accent"/>
+  <line x1="101.0" y1="254.0" x2="101.0" y2="278.0" class="accent"/>
+  <text x="79.0" y="253.0" class="lbl-sm" text-anchor="middle">D</text>
+  <text x="111.0" y="253.0" class="lbl-sm" text-anchor="middle">E</text>
+  <path d="M 59,214 C 40,214 40,266 59,266" class="red"/>
+  <path d="M 131,214 C 150,214 150,266 131,266" class="red"/>
+  <text x="192.0" y="198.0" class="lbl-rm" text-anchor="start">f)</text>
+  <line x1="229.0" y1="214.0" x2="259.0" y2="214.0" class="line"/>
+  <line x1="271.0" y1="214.0" x2="301.0" y2="214.0" class="line"/>
+  <line x1="259.0" y1="202.0" x2="259.0" y2="226.0" class="accent"/>
+  <line x1="271.0" y1="202.0" x2="271.0" y2="226.0" class="accent"/>
+  <text x="249.0" y="201.0" class="lbl-sm" text-anchor="middle">A</text>
+  <text x="281.0" y="201.0" class="lbl-sm" text-anchor="middle">B</text>
+  <line x1="229.0" y1="266.0" x2="259.0" y2="266.0" class="line"/>
+  <line x1="271.0" y1="266.0" x2="301.0" y2="266.0" class="line"/>
+  <line x1="259.0" y1="254.0" x2="259.0" y2="278.0" class="accent"/>
+  <line x1="271.0" y1="254.0" x2="271.0" y2="278.0" class="accent"/>
+  <text x="249.0" y="253.0" class="lbl-sm" text-anchor="middle">E</text>
+  <text x="281.0" y="253.0" class="lbl-sm" text-anchor="middle">D</text>
+  <path d="M 229,214 C 210,214 210,266 229,266" class="red"/>
+  <path d="M 301,214 C 320,214 320,266 301,266" class="red"/>
+</svg>

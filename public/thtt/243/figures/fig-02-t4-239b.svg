@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 248" width="225" height="248">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .grid { stroke: #94a3b8; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-red { fill: #fee2e2; fill-opacity: 0.45; stroke: #dc2626; stroke-width: 1.4; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <rect width="225" height="248" fill="#ffffff"/>
+  <polygon points="110,22 60,220 160,220" class="line"/>
+  <line x1="60" y1="220" x2="150.0" y2="180.4" class="accent"/>
+  <line x1="150.0" y1="180.4" x2="74.8" y2="161.4" class="red"/>
+  <circle cx="150.0" cy="180.4" r="2.2" class="pt"/>
+  <circle cx="74.8" cy="161.4" r="2.2" class="pt"/>
+  <text x="110" y="16" class="lbl" text-anchor="middle">A</text>
+  <text x="46" y="226" class="lbl">B</text>
+  <text x="166" y="226" class="lbl">C</text>
+  <text x="158.0" y="184.4" class="lbl">D</text>
+  <text x="58.79570305006715" y="165.40901592173412" class="lbl">E</text>
+  <text x="72" y="115" class="lbl-sm">b</text>
+  <text x="108" y="236" class="lbl-sm">a</text>
+  <text x="78" y="200" class="lbl-sm-rm">60°</text>
+</svg>

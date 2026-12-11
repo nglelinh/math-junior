@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 225" width="315" height="225">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #15803d; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+    .lbl-blue { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0369a1; font-style: italic; }
+  </style>
+
+  
+  <defs>
+    <marker id="ax" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <polygon points="0 0, 7 3.5, 0 7" fill="#1e293b"/>
+    </marker>
+  </defs>
+
+  <rect width="315" height="225" fill="#ffffff" rx="4"/>
+
+  <line class="line" x1="30" y1="185" x2="285" y2="185" marker-end="url(#ax)"/>
+  <line class="line" x1="50" y1="205" x2="50" y2="25" marker-end="url(#ax)"/>
+  <polyline class="blue" stroke-width="2" points="50.0,185.0 55.0,171.3 60.0,158.4 65.1,146.2 70.1,134.6 75.1,123.8 80.2,113.6 85.2,104.2 90.2,95.4 95.2,87.3 100.2,80.0 105.3,73.4 110.3,67.4 115.3,62.1 120.3,57.6 125.4,53.8 130.4,50.6 135.4,48.2 140.4,46.4 145.5,45.3 150.5,45.0 155.5,45.3 160.6,46.4 165.6,48.2 170.6,50.6 175.6,53.8 180.7,57.6 185.7,62.2 190.7,67.4 195.7,73.4 200.8,80.0 205.8,87.3 210.8,95.4 215.8,104.1 220.8,113.6 225.9,123.8 230.9,134.6 235.9,146.2 240.9,158.4 246.0,171.3 251.0,185.0"/>
+  <line class="dash" x1="150.5" y1="45" x2="150.5" y2="185"/>
+  <circle class="pt" cx="150.5" cy="45" r="2.8"/>
+  <circle class="pt" cx="50" cy="185" r="2.3"/>
+  <circle class="pt" cx="251" cy="185" r="2.3"/>
+  <text class="lbl" x="280" y="200">x</text>
+  <text class="lbl" x="34" y="34">y</text>
+  <text class="lbl-sm" x="36" y="200">O</text>
+  <text class="lbl-rm" x="242" y="202">201</text>
+  <text class="lbl-rm" x="139" y="202">201/2</text>
+
+</svg>

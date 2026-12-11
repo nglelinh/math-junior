@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 270" width="300" height="270">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #15803d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.5; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="300" height="270" fill="#ffffff"/>
+  <circle cx="150.0" cy="135.0" r="95.0" class="line"/>
+  <polygon points="82.8,67.8 217.2,67.8 217.2,202.2 82.8,202.2" class="line"/>
+  <line x1="82.8" y1="67.8" x2="217.2" y2="202.2" class="thin"/>
+  <line x1="217.2" y1="67.8" x2="82.8" y2="202.2" class="thin"/>
+  <line x1="60.7" y1="102.5" x2="82.8" y2="67.8" class="accent"/>
+  <line x1="60.7" y1="102.5" x2="217.2" y2="67.8" class="accent"/>
+  <line x1="60.7" y1="102.5" x2="217.2" y2="202.2" class="accent"/>
+  <line x1="60.7" y1="102.5" x2="82.8" y2="202.2" class="accent"/>
+  <line x1="60.7" y1="102.5" x2="89.1" y2="74.1" class="red"/>
+  <line x1="60.7" y1="102.5" x2="121.6" y2="163.4" class="red"/>
+  <polyline points="84.2,79.1 89.1,84.0 94.1,79.1" class="thin"/>
+  <polyline points="116.7,158.4 111.7,163.4 116.7,168.3" class="thin"/>
+  <circle cx="150.0" cy="135.0" r="2.4" class="pt"/>
+  <circle cx="82.8" cy="67.8" r="2.4" class="pt"/>
+  <circle cx="217.2" cy="67.8" r="2.4" class="pt"/>
+  <circle cx="217.2" cy="202.2" r="2.4" class="pt"/>
+  <circle cx="82.8" cy="202.2" r="2.4" class="pt"/>
+  <circle cx="60.7" cy="102.5" r="2.4" class="pt-red"/>
+  <circle cx="89.1" cy="74.1" r="2.4" class="pt"/>
+  <circle cx="121.6" cy="163.4" r="2.4" class="pt"/>
+  <text x="162.0" y="139.0" class="lbl" text-anchor="middle">O</text>
+  <text x="70.8" y="61.8" class="lbl" text-anchor="middle">A</text>
+  <text x="229.2" y="61.8" class="lbl" text-anchor="middle">B</text>
+  <text x="229.2" y="216.2" class="lbl" text-anchor="middle">C</text>
+  <text x="70.8" y="216.2" class="lbl" text-anchor="middle">D</text>
+  <text x="46.7" y="102.5" class="lbl" text-anchor="middle">M</text>
+  <text x="101.1" y="68.1" class="lbl" text-anchor="middle">E</text>
+  <text x="109.6" y="175.4" class="lbl" text-anchor="middle">F</text>
+</svg>

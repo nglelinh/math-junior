@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 180" width="100%" height="100%">
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+    .lbl { font-size: 15px; font-style: italic; }
+    .lbl-sm { font-size: 13px; font-style: italic; }
+    .lbl-reg { font-size: 13px; font-style: normal; }
+    .solid { stroke: #1a1a1a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #444; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #555; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .axis { stroke: #1a1a1a; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Ground and incline -->
+  <line x1="25" y1="145" x2="355" y2="145" class="solid"/>
+  <line x1="170" y1="145" x2="340" y2="35" class="solid"/>
+  <!-- Ground hatching -->
+  <g stroke="#888" stroke-width="1">
+    <line x1="35" y1="145" x2="28" y2="154"/><line x1="55" y1="145" x2="48" y2="154"/>
+    <line x1="75" y1="145" x2="68" y2="154"/><line x1="95" y1="145" x2="88" y2="154"/>
+    <line x1="115" y1="145" x2="108" y2="154"/><line x1="135" y1="145" x2="128" y2="154"/>
+    <line x1="155" y1="145" x2="148" y2="154"/><line x1="175" y1="145" x2="168" y2="154"/>
+    <line x1="195" y1="145" x2="188" y2="154"/><line x1="215" y1="145" x2="208" y2="154"/>
+    <line x1="235" y1="145" x2="228" y2="154"/><line x1="255" y1="145" x2="248" y2="154"/>
+    <line x1="275" y1="145" x2="268" y2="154"/><line x1="295" y1="145" x2="288" y2="154"/>
+    <line x1="315" y1="145" x2="308" y2="154"/><line x1="335" y1="145" x2="328" y2="154"/>
+  </g>
+  <!-- Horizontal train cars (3 cars) -->
+  <g class="accent" fill="#fef2f2">
+    <rect x="45" y="122" width="36" height="18" rx="2"/>
+    <rect x="86" y="122" width="36" height="18" rx="2"/>
+    <rect x="127" y="122" width="36" height="18" rx="2"/>
+  </g>
+  <line x1="81" y1="132" x2="86" y2="132" class="solid"/>
+  <line x1="122" y1="132" x2="127" y2="132" class="solid"/>
+  <!-- Wheels horizontal -->
+  <g fill="#1a1a1a">
+    <circle cx="54" cy="142" r="3"/><circle cx="72" cy="142" r="3"/>
+    <circle cx="95" cy="142" r="3"/><circle cx="113" cy="142" r="3"/>
+    <circle cx="136" cy="142" r="3"/><circle cx="154" cy="142" r="3"/>
+  </g>
+  <!-- Inclined train cars (rotated -32.9 deg around (170,145)) -->
+  <g transform="translate(170,145) rotate(-32.9)">
+    <g class="accent" fill="#fef2f2">
+      <rect x="8" y="-23" width="36" height="18" rx="2"/>
+      <rect x="49" y="-23" width="36" height="18" rx="2"/>
+      <rect x="90" y="-23" width="36" height="18" rx="2"/>
+    </g>
+    <line x1="44" y1="-13" x2="49" y2="-13" class="solid"/>
+    <line x1="85" y1="-13" x2="90" y2="-13" class="solid"/>
+    <g fill="#1a1a1a">
+      <circle cx="17" cy="-3" r="3"/><circle cx="35" cy="-3" r="3"/>
+      <circle cx="58" cy="-3" r="3"/><circle cx="76" cy="-3" r="3"/>
+      <circle cx="99" cy="-3" r="3"/><circle cx="117" cy="-3" r="3"/>
+    </g>
+    <!-- Ox axis arrow -->
+    <line x1="135" y1="-12" x2="178" y2="-12" class="axis" marker-end="url(#arr)"/>
+    <text x="165" y="-20" class="lbl">x</text>
+  </g>
+  <!-- Angle alpha arc -->
+  <path d="M 215 145 A 45 45 0 0 0 208 120" class="thin"/>
+  <text x="220" y="136" class="lbl">α</text>
+  <text x="164" y="165" class="lbl">O</text>
+
+</svg>

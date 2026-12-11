@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #15803d; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+    .lbl-blue { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0369a1; font-style: italic; }
+  </style>
+
+  
+  <rect width="260" height="260" fill="#ffffff" rx="4"/>
+<path d="M 130,130 L 130.0,25.0 A 105,105 0 0,1 175.6,35.4 Z" fill="#cbd5e1" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="145.2" cy="63.5" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 175.6,35.4 A 105,105 0 0,1 212.1,64.5 Z" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="172.6" cy="76.6" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 212.1,64.5 A 105,105 0 0,1 232.4,106.6 Z" fill="#cbd5e1" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="191.5" cy="100.4" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 232.4,106.6 A 105,105 0 0,1 232.4,153.4 Z" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="198.2" cy="130.0" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 232.4,153.4 A 105,105 0 0,1 212.1,195.5 Z" fill="#cbd5e1" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="191.5" cy="159.6" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 212.1,195.5 A 105,105 0 0,1 175.6,224.6 Z" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="172.6" cy="183.4" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 175.6,224.6 A 105,105 0 0,1 130.0,235.0 Z" fill="#cbd5e1" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="145.2" cy="196.5" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 130.0,235.0 A 105,105 0 0,1 84.4,224.6 Z" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="114.8" cy="196.5" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 84.4,224.6 A 105,105 0 0,1 47.9,195.5 Z" fill="#cbd5e1" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="87.4" cy="183.4" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 47.9,195.5 A 105,105 0 0,1 27.6,153.4 Z" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="68.5" cy="159.6" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 27.6,153.4 A 105,105 0 0,1 27.6,106.6 Z" fill="#cbd5e1" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="61.8" cy="130.0" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 27.6,106.6 A 105,105 0 0,1 47.9,64.5 Z" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="68.5" cy="100.4" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 47.9,64.5 A 105,105 0 0,1 84.4,35.4 Z" fill="#cbd5e1" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="87.4" cy="76.6" r="3.5" fill="#be123c"/>
+  <path d="M 130,130 L 84.4,35.4 A 105,105 0 0,1 130.0,25.0 Z" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+  <circle cx="114.8" cy="63.5" r="3.5" fill="#be123c"/>
+  <circle class="blue" cx="130" cy="130" r="105"/>
+</svg>

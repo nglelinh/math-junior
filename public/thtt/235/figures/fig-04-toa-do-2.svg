@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 260" width="315" height="260">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12.5px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+  </style>
+  <rect width="315" height="260" fill="#ffffff"/>
+  <line x1="30.0" y1="130.0" x2="285.0" y2="130.0" class="line"/>
+  <line x1="155.0" y1="245.0" x2="155.0" y2="18.0" class="line"/>
+  <polygon points="285,130 277,126 277,134" class="pt"/>
+  <polygon points="155,18 151,26 159,26" class="pt"/>
+  <circle cx="155.0" cy="130.0" r="88.0" class="line"/>
+  <polygon points="67.0,130.0 213.9,64.6 243.0,130.0 104.5,202.1" class="accent"/>
+  <line x1="197.0" y1="130.0" x2="213.9" y2="64.6" class="red"/>
+  <line x1="197.0" y1="130.0" x2="104.5" y2="202.1" class="red"/>
+  <circle cx="155.0" cy="130.0" r="2.4" class="pt"/>
+  <circle cx="67.0" cy="130.0" r="2.4" class="pt"/>
+  <circle cx="243.0" cy="130.0" r="2.4" class="pt"/>
+  <circle cx="213.9" cy="64.6" r="2.4" class="pt"/>
+  <circle cx="104.5" cy="202.1" r="2.4" class="pt"/>
+  <circle cx="197.0" cy="130.0" r="2.4" class="pt"/>
+  <text x="145.0" y="123.0" class="lbl" text-anchor="middle">O</text>
+  <text x="280.0" y="121.0" class="lbl" text-anchor="middle">x</text>
+  <text x="165.0" y="27.0" class="lbl" text-anchor="middle">y</text>
+  <text x="43.0" y="146.0" class="lbl-sm" text-anchor="middle">I(&#x2212;1, 0)</text>
+  <text x="265.0" y="146.0" class="lbl-sm" text-anchor="middle">J(1, 0)</text>
+  <text x="251.9" y="58.6" class="lbl-sm" text-anchor="middle">A(cos a, sin a)</text>
+  <text x="62.5" y="216.1" class="lbl-sm" text-anchor="middle">B(cos b, sin b)</text>
+  <text x="201.0" y="122.0" class="lbl" text-anchor="middle">M</text>
+</svg>

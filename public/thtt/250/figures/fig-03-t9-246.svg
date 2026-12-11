@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 190" width="230" height="190">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.42; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-water { fill: #bae6fd; fill-opacity: 0.45; stroke: none; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12.5px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 11.5px; fill: #0f172a; }
+  </style>
+
+  <rect width="230" height="190" fill="#ffffff"/>
+  <circle cx="115.0" cy="95.0" r="72.0" class="accent"/>
+  <polygon points="48.2,68.0 105.0,23.7 182.7,119.6 47.3,119.6" class="line"/>
+  <line x1="48.2" y1="68.0" x2="182.7" y2="119.6" class="accent"/>
+  <line x1="105.0" y1="23.7" x2="47.3" y2="119.6" class="accent"/>
+  <circle cx="115.0" cy="95.0" r="2.2" class="pt"/>
+  <circle cx="48.2" cy="68.0" r="2.2" class="pt"/>
+  <circle cx="105.0" cy="23.7" r="2.2" class="pt"/>
+  <circle cx="182.7" cy="119.6" r="2.2" class="pt"/>
+  <circle cx="47.3" cy="119.6" r="2.2" class="pt"/>
+  <circle cx="72.7" cy="77.4" r="2.4" class="pt-red"/>
+  <text x="33.2" y="70.0" class="lbl">A</text>
+  <text x="101.0" y="15.7" class="lbl">B</text>
+  <text x="188.7" y="125.6" class="lbl">C</text>
+  <text x="31.3" y="131.6" class="lbl">D</text>
+  <text x="79.7" y="73.4" class="lbl">I</text>
+  <text x="101.0" y="109.0" class="lbl-sm">O</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 165" width="260" height="165">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 1.4; }
+    .pt { fill: #0f172a; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .num { font-family: system-ui, sans-serif; font-size: 12px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Lobachevsky angle xOy with hyperbolic line D asymptotic to Ox and Oy -->
+  <line x1="35" y1="82" x2="225" y2="28" class="line"/>
+  <line x1="35" y1="82" x2="225" y2="136" class="line"/>
+  <path d="M 218,32 Q 175,82 218,132" class="red"/>
+  <circle cx="35" cy="82" r="2.3" class="pt"/>
+  <text x="20" y="88" class="lbl">O</text>
+  <text x="228" y="28" class="lbl">y</text>
+  <text x="228" y="146" class="lbl">x</text>
+  <text x="204" y="86" class="lbl">D</text>
+
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #15803d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.5; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="260" height="200" fill="#ffffff"/>
+  <rect x="105" y="25" width="50" height="50" class="fill-soft"/>
+  <rect x="55" y="75" width="50" height="50" class="fill-soft"/>
+  <rect x="105" y="75" width="50" height="50" class="fill-soft"/>
+  <rect x="155" y="75" width="50" height="50" class="fill-soft"/>
+  <rect x="105" y="125" width="50" height="50" class="fill-soft"/>
+  <polygon points="105.0,25.0 155.0,25.0 155.0,75.0 205.0,75.0 205.0,125.0 155.0,125.0 155.0,175.0 105.0,175.0 105.0,125.0 55.0,125.0 55.0,75.0 105.0,75.0" class="line"/>
+</svg>

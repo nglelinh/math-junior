@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 1.4; }
+    .pt { fill: #0f172a; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .num { font-family: system-ui, sans-serif; font-size: 12px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Lines D1, D2 -->
+  <line x1="25" y1="68" x2="115" y2="35" class="line"/>
+  <line x1="25" y1="50" x2="110" y2="75" class="line"/>
+  <text x="85" y="34" class="lbl">D₁</text>
+  <text x="80" y="62" class="lbl">D₂</text>
+  <!-- Ellipse (Gamma) tilted -->
+  <ellipse cx="195" cy="128" rx="68" ry="38" transform="rotate(-18 195 128)" class="accent"/>
+  <!-- Angle MUV with M=(75,142), MU // D1, MV // D2 -->
+  <line x1="75" y1="142" x2="290" y2="63" class="red"/>
+  <line x1="75" y1="142" x2="270" y2="188" class="red"/>
+  <circle cx="75" cy="142" r="2.3" class="pt"/>
+  <text x="58" y="148" class="lbl">M</text>
+  <text x="285" y="56" class="lbl">U</text>
+  <text x="272" y="182" class="lbl">V</text>
+  <text x="135" y="109" class="lbl">A</text>
+  <text x="242" y="74" class="lbl">B</text>
+  <text x="133" y="169" class="lbl">C</text>
+  <text x="203" y="188" class="lbl">D</text>
+  <text x="160" y="188" class="lbl">(Γ)</text>
+
+</svg>

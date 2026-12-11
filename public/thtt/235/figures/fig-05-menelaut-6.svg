@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 215" width="315" height="215">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12.5px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+  </style>
+  <rect width="315" height="215" fill="#ffffff"/>
+  <line x1="65.0" y1="25.0" x2="65.0" y2="200.0" class="line"/>
+  <line x1="165.0" y1="25.0" x2="115.0" y2="200.0" class="line"/>
+  <line x1="195.0" y1="25.0" x2="240.0" y2="200.0" class="line"/>
+  <line x1="40.0" y1="48.0" x2="275.0" y2="48.0" class="accent"/>
+  <line x1="40.0" y1="82.0" x2="275.0" y2="148.0" class="red"/>
+  <line x1="40.0" y1="182.0" x2="275.0" y2="182.0" class="accent"/>
+  <circle cx="65.0" cy="48.0" r="2.4" class="pt"/>
+  <circle cx="158.4" cy="48.0" r="2.4" class="pt"/>
+  <circle cx="200.9" cy="48.0" r="2.4" class="pt"/>
+  <circle cx="65.0" cy="89.0" r="2.4" class="pt"/>
+  <circle cx="140.6" cy="110.3" r="2.4" class="pt"/>
+  <circle cx="222.9" cy="133.4" r="2.4" class="pt"/>
+  <circle cx="65.0" cy="182.0" r="2.4" class="pt"/>
+  <circle cx="120.1" cy="182.0" r="2.4" class="pt"/>
+  <circle cx="235.4" cy="182.0" r="2.4" class="pt"/>
+  <text x="79.0" y="33.0" class="lbl-sm" text-anchor="middle">(a)</text>
+  <text x="179.0" y="33.0" class="lbl-sm" text-anchor="middle">(b)</text>
+  <text x="211.0" y="33.0" class="lbl-sm" text-anchor="middle">(c)</text>
+  <text x="287.0" y="52.0" class="lbl-sm" text-anchor="middle">(d)</text>
+  <text x="289.0" y="152.0" class="lbl-sm" text-anchor="middle">(d')</text>
+  <text x="291.0" y="186.0" class="lbl-sm" text-anchor="middle">(d'')</text>
+  <text x="53.0" y="44.0" class="lbl-sm" text-anchor="middle">M</text>
+  <text x="146.4" y="44.0" class="lbl-sm" text-anchor="middle">N</text>
+  <text x="188.9" y="62.0" class="lbl-sm" text-anchor="middle">P</text>
+  <text x="52.0" y="103.0" class="lbl-sm" text-anchor="middle">M'</text>
+  <text x="127.6" y="106.3" class="lbl-sm" text-anchor="middle">N'</text>
+  <text x="210.9" y="147.4" class="lbl-sm" text-anchor="middle">P'</text>
+  <text x="51.0" y="176.0" class="lbl-sm" text-anchor="middle">M''</text>
+  <text x="106.1" y="176.0" class="lbl-sm" text-anchor="middle">N''</text>
+  <text x="223.4" y="197.0" class="lbl-sm" text-anchor="middle">P''</text>
+</svg>

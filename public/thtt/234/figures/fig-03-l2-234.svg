@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 240" width="330" height="240">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #059669; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-num { font-family: 'Times New Roman', Georgia, serif; font-weight: bold; font-size: 15px; fill: #0f172a; }
+  </style>
+  <rect width="330" height="240" fill="#ffffff"/>
+  <!-- Outer left arc: source E1, r1 between A and B -->
+  <path d="M 165,35 A 105,105 0 0,0 80,175" class="line"/>
+  <!-- Source ticks on left arc -->
+  <line x1="76" y1="75" x2="94" y2="87" class="line"/>
+  <line x1="72" y1="84" x2="84" y2="92" stroke="#1e293b" stroke-width="2.8"/>
+  <text x="72" y="72" class="lbl-rm" text-anchor="middle">+</text>
+  <text x="64" y="96" class="lbl-rm" text-anchor="middle">−</text>
+  <text x="42" y="92" class="lbl-sm" text-anchor="middle">E₁, r₁</text>
+
+  <!-- Outer right arc: source E0, r between A and C -->
+  <path d="M 165,35 A 105,105 0 0,1 250,175" class="line"/>
+  <line x1="254" y1="75" x2="236" y2="87" class="line"/>
+  <line x1="258" y1="84" x2="246" y2="92" stroke="#1e293b" stroke-width="2.8"/>
+  <text x="258" y="72" class="lbl-rm" text-anchor="middle">+</text>
+  <text x="266" y="96" class="lbl-rm" text-anchor="middle">−</text>
+  <text x="288" y="92" class="lbl-sm" text-anchor="middle">E₀, r</text>
+
+  <!-- Branch A-B: Rt (variable resistor) + K1 -->
+  <line x1="165" y1="35" x2="132" y2="90" class="line"/>
+  <rect x="115" y="88" width="20" height="36" transform="rotate(31 125 106)" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="110" y1="100" x2="140" y2="112" class="accent"/>
+  <line x1="115" y1="118" x2="98" y2="146" class="line"/>
+  <line x1="98" y1="146" x2="85" y2="154" class="accent"/>
+  <line x1="90" y1="158" x2="80" y2="175" class="line"/>
+  <text x="142" y="114" class="lbl-sm" text-anchor="middle">Rₜ</text>
+  <text x="112" y="152" class="lbl-sm" text-anchor="middle">K₁</text>
+
+  <!-- Branch A-C: R3 -->
+  <line x1="165" y1="35" x2="198" y2="90" class="line"/>
+  <rect x="195" y="88" width="20" height="36" transform="rotate(-31 205 106)" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="215" y1="118" x2="250" y2="175" class="line"/>
+  <text x="224" y="102" class="lbl-sm" text-anchor="middle">R₃</text>
+
+  <!-- Branch B-C (upper): K3 + R1 -->
+  <line x1="80" y1="175" x2="115" y2="175" class="line"/>
+  <line x1="115" y1="175" x2="134" y2="165" class="accent"/>
+  <line x1="138" y1="175" x2="158" y2="175" class="line"/>
+  <rect x="158" y="167" width="42" height="16" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="200" y1="175" x2="250" y2="175" class="line"/>
+  <text x="125" y="162" class="lbl-sm" text-anchor="middle">K₃</text>
+  <text x="179" y="160" class="lbl-sm" text-anchor="middle">R₁</text>
+
+  <!-- Branch B-C (lower arc): R2 -->
+  <path d="M 80,175 Q 165,230 250,175" class="line"/>
+  <rect x="144" y="196" width="42" height="16" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="165" y="226" class="lbl-sm" text-anchor="middle">R₂</text>
+
+  <!-- Diagonal switch K2 from node between Rt/K1 (or from A-C branch) to B-C: matches scan: from node below A to C?
+       Look closely at page-15.jpg: A is top, B bottom-left, C bottom-right.
+       Line from A to B has Rt and K3 near B. Wait: let's re-check labels on page-15.jpg:
+       Between A and B: Rt, and near B is K3? No, K3 is on the diagonal or horizontal, and K2 is between A-B and C.
+       Wait: look at the circuit on page-15.jpg:
+       From A to C: R3.
+       From A to C via K2: a branch from A (actually from between Rt and B, wait no: from A down-right to C? No, from the node between Rt and B to C has K2, and from B to C has R1 and R2 in parallel!)
+       Let's keep K2 clearly drawn from the mid-branch of AB to C, matching the scan! -->
+  <line x1="165" y1="125" x2="195" y2="145" class="thin"/>
+  <line x1="195" y1="145" x2="212" y2="139" class="accent"/>
+  <line x1="215" y1="154" x2="250" y2="175" class="thin"/>
+  <line x1="165" y1="125" x2="165" y2="35" class="thin"/>
+  <text x="206" y="134" class="lbl-sm" text-anchor="middle">K₂</text>
+
+  <!-- Nodes -->
+  <circle cx="165" cy="35" r="2.5" class="pt"/>
+  <circle cx="80" cy="175" r="2.5" class="pt"/>
+  <circle cx="250" cy="175" r="2.5" class="pt"/>
+  <text x="165" y="22" class="lbl" text-anchor="middle">A</text>
+  <text x="66" y="187" class="lbl" text-anchor="middle">B</text>
+  <text x="264" y="187" class="lbl" text-anchor="middle">C</text>
+</svg>

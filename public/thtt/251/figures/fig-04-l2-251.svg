@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 195" width="340" height="195">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-red { fill: #fee2e2; fill-opacity: 0.45; stroke: #dc2626; stroke-width: 1.4; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <rect width="340" height="195" fill="#ffffff"/>
+  <line x1="25" y1="100" x2="65" y2="100" class="line"/>
+  <line x1="275" y1="100" x2="315" y2="100" class="line"/>
+  <circle cx="25" cy="100" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <circle cx="315" cy="100" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="65" y1="45" x2="65" y2="155" class="line"/>
+  <line x1="275" y1="45" x2="275" y2="155" class="line"/>
+  <line x1="65" y1="45" x2="205" y2="45" class="line"/>
+  <line x1="215" y1="45" x2="275" y2="45" class="line"/>
+  <line x1="205" y1="33" x2="205" y2="57" stroke="#1e293b" stroke-width="2"/>
+  <line x1="215" y1="33" x2="215" y2="57" stroke="#1e293b" stroke-width="2"/>
+  <line x1="65" y1="155" x2="88" y2="155" class="line"/>
+  <path d="M 88,155 C 88,143 100,143 100,155 C 100,143 112,143 112,155 C 112,143 124,143 124,155 C 124,143 136,143 136,155" class="line"/>
+  <line x1="136" y1="155" x2="275" y2="155" class="line"/>
+  <line x1="170" y1="45" x2="170" y2="155" class="line"/>
+  <circle cx="170" cy="100" r="14" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="165" y="105" class="lbl-rm" fill="#0284c7">A</text>
+  <rect x="90" y="38.0" width="46" height="14" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="107.0" y="33" class="lbl-sm">R₁</text>
+  <rect x="194" y="148.0" width="46" height="14" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="211.0" y="143" class="lbl-sm">R₂</text>
+  <text x="205" y="27" class="lbl-sm">C</text>
+  <text x="108" y="176" class="lbl-sm">L</text>
+  <text x="18" y="90" class="lbl">A</text>
+  <text x="310" y="90" class="lbl">B</text>
+  <circle cx="65" cy="100" r="2.8" class="pt"/>
+  <circle cx="275" cy="100" r="2.8" class="pt"/>
+  <circle cx="170" cy="45" r="2.8" class="pt"/>
+  <circle cx="170" cy="155" r="2.8" class="pt"/>
+</svg>

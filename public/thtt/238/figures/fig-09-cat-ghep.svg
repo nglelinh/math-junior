@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="320" height="280">
+  <defs>
+    <pattern id="hatchPink" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#db2777" stroke-width="1.2" opacity="0.45"/>
+    </pattern>
+    <pattern id="hatchBlue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0284c7" stroke-width="1.2" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <style>
+    .orig { stroke: #9d174d; stroke-width: 1.7; fill: none; }
+    .cut { stroke: #1e293b; stroke-width: 2; fill: none; }
+    .sq { stroke: #0369a1; stroke-width: 2; stroke-dasharray: 6,3; fill: none; }
+    text { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+  </style>
+  <rect width="320" height="280" fill="#ffffff"/>
+  <!-- Original T-like / cross-like shape or 5-unit shape cut along AB and CD and reassembled into tilted square -->
+  <!-- Base grid unit = 45px, center around (160, 140) -->
+  <!-- Two adjacent squares forming L/domino-like piece + reassembled tilted square -->
+  <!-- Reassembled square with vertices A(160, 35), D(265, 140), bottom(160, 245), B(55, 140) — wait: let's match exact diagram on page 20 -->
+  <!-- On page 20: horizontal grid of two squares top-left & bottom-right? Specifically:
+       A is at top midpoint (160, 38)
+       C is at upper-left (115, 98)
+       B is at middle-left (70, 158)
+       D is at middle-right (265, 158)
+       The tilted square has side AB (angle) and perpendicular CD passing through C to D! -->
+  <!-- Tilted square (light blue fill) -->
+  <polygon points="160,38 262,158 142,248 40,128" fill="url(#hatchBlue)" opacity="0.35"/>
+  <!-- Horizontal & vertical original rectangle/L-shape outline -->
+  <rect x="40" y="98" width="222" height="60" fill="url(#hatchPink)" stroke="#9d174d" stroke-width="1.5"/>
+  <rect x="115" y="38" width="90" height="120" fill="url(#hatchPink)" stroke="#9d174d" stroke-width="1.5"/>
+  <!-- Reassembled square outline -->
+  <polygon points="160,38 262,158 142,248 40,128" class="sq"/>
+  <!-- Two cuts AB and CD -->
+  <line x1="160" y1="38" x2="70" y2="158" class="cut"/>
+  <line x1="115" y1="98" x2="262" y2="158" class="cut"/>
+  <!-- Key points -->
+  <circle cx="160" cy="38" r="3" fill="#1e293b"/>
+  <circle cx="70" cy="158" r="3" fill="#1e293b"/>
+  <circle cx="115" cy="98" r="3" fill="#1e293b"/>
+  <circle cx="262" cy="158" r="3" fill="#1e293b"/>
+  <!-- Labels -->
+  <text x="155" y="28">A</text>
+  <text x="54" y="176">B</text>
+  <text x="98" y="92">C</text>
+  <text x="270" y="164">D</text>
+</svg>

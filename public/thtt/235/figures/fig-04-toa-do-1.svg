@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" width="300" height="250">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12.5px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+  </style>
+  <rect width="300" height="250" fill="#ffffff"/>
+  <line x1="40.0" y1="215.0" x2="275.0" y2="215.0" class="line"/>
+  <line x1="55.0" y1="230.0" x2="55.0" y2="25.0" class="line"/>
+  <polygon points="275,215 267,211 267,219" class="pt"/>
+  <polygon points="55,25 51,33 59,33" class="pt"/>
+  <polygon points="55.0,215.0 205.0,215.0 205.0,105.0 55.0,105.0" class="line"/>
+  <line x1="205.0" y1="215.0" x2="55.0" y2="105.0" class="accent"/>
+  <line x1="251.2" y1="42.0" x2="106.0" y2="240.0" class="red"/>
+  <circle cx="55.0" cy="215.0" r="2.4" class="pt"/>
+  <circle cx="205.0" cy="215.0" r="2.4" class="pt"/>
+  <circle cx="205.0" cy="105.0" r="2.4" class="pt"/>
+  <circle cx="55.0" cy="105.0" r="2.4" class="pt"/>
+  <circle cx="152.5" cy="176.5" r="2.4" class="pt"/>
+  <text x="43.0" y="229.0" class="lbl" text-anchor="middle">O</text>
+  <text x="272.0" y="206.0" class="lbl" text-anchor="middle">x</text>
+  <text x="66.0" y="34.0" class="lbl" text-anchor="middle">y</text>
+  <text x="209.0" y="232.0" class="lbl-sm" text-anchor="middle">A(a, 0)</text>
+  <text x="29.0" y="109.0" class="lbl-sm" text-anchor="middle">C(0, c)</text>
+  <text x="233.0" y="109.0" class="lbl-sm" text-anchor="middle">B(a, c)</text>
+  <text x="261.2" y="46.0" class="lbl" text-anchor="middle">&#x394;</text>
+</svg>

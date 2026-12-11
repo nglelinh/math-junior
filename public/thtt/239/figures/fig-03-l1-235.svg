@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 305" width="340" height="305">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #15803d; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+    .lbl-blue { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0369a1; font-style: italic; }
+  </style>
+
+  
+  <defs>
+    <marker id="arr-r" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <polygon points="0 0, 7 3.5, 0 7" fill="#be123c"/>
+    </marker>
+    <marker id="arr-b" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <polygon points="0 0, 7 3.5, 0 7" fill="#1e293b"/>
+    </marker>
+  </defs>
+
+  <rect width="340" height="305" fill="#ffffff" rx="4"/>
+
+  <line class="line" x1="85" y1="25" x2="255" y2="25"/>
+  <line class="thin" x1="90" y1="25" x2="98" y2="15"/><line class="thin" x1="104" y1="25" x2="112" y2="15"/><line class="thin" x1="118" y1="25" x2="126" y2="15"/><line class="thin" x1="132" y1="25" x2="140" y2="15"/><line class="thin" x1="146" y1="25" x2="154" y2="15"/><line class="thin" x1="160" y1="25" x2="168" y2="15"/><line class="thin" x1="174" y1="25" x2="182" y2="15"/><line class="thin" x1="188" y1="25" x2="196" y2="15"/><line class="thin" x1="202" y1="25" x2="210" y2="15"/><line class="thin" x1="216" y1="25" x2="224" y2="15"/><line class="thin" x1="230" y1="25" x2="238" y2="15"/><line class="thin" x1="244" y1="25" x2="252" y2="15"/>
+  <line class="line" x1="170" y1="25" x2="170" y2="55"/>
+  <polygon class="line" points="170,55 90,125 170,195 250,125"/>
+  <line class="dash" x1="170" y1="55" x2="170" y2="195"/>
+  <polyline class="blue" points="108,125 118,125 122,115 137,135 152,115 167,135 182,115 197,135 212,115 224,125 232,125"/>
+  <line class="accent" x1="90" y1="125" x2="55" y2="125" marker-end="url(#arr-r)"/>
+  <line class="accent" x1="250" y1="125" x2="285" y2="125" marker-end="url(#arr-r)"/>
+  <line class="accent" x1="130" y1="90" x2="150" y2="72" marker-end="url(#arr-r)"/>
+  <line class="accent" x1="210" y1="90" x2="190" y2="72" marker-end="url(#arr-r)"/>
+  <line class="accent" x1="130" y1="160" x2="150" y2="177" marker-end="url(#arr-r)"/>
+  <line class="accent" x1="210" y1="160" x2="190" y2="177" marker-end="url(#arr-r)"/>
+  <line class="line" x1="170" y1="195" x2="170" y2="215"/>
+  <rect x="155" y="215" width="30" height="26" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.6"/>
+  <line class="accent" x1="170" y1="241" x2="170" y2="282" marker-end="url(#arr-r)"/>
+  <line class="thin" x1="225" y1="215" x2="225" y2="285" marker-end="url(#arr-b)"/>
+  <line class="dash" x1="185" y1="228" x2="225" y2="228"/>
+  <circle class="pt" cx="225" cy="228" r="2.2"/>
+  <circle class="pt" cx="170" cy="55" r="2.8"/>
+  <circle class="pt" cx="90" cy="125" r="2.8"/>
+  <circle class="pt" cx="250" cy="125" r="2.8"/>
+  <circle class="pt" cx="170" cy="195" r="2.8"/>
+  <path class="thin" d="M 150,72 A 25,25 0 0,0 170,80"/>
+  <text class="lbl" x="176" y="54">A</text>
+  <text class="lbl" x="84" y="143">B</text>
+  <text class="lbl" x="246" y="143">D</text>
+  <text class="lbl" x="177" y="203">C</text>
+  <text class="lbl-sm" x="155" y="92">α</text>
+  <text class="lbl-red" x="52" y="117">F<tspan dy="3" font-size="10">đh</tspan></text>
+  <text class="lbl-red" x="268" y="117">F<tspan dy="3" font-size="10">đh</tspan></text>
+  <text class="lbl-red" x="122" y="76">T</text>
+  <text class="lbl-red" x="206" y="76">T</text>
+  <text class="lbl-red" x="120" y="176">T</text>
+  <text class="lbl-red" x="208" y="176">T</text>
+  <text class="lbl-red" x="176" y="276">P</text>
+  <text class="lbl" x="232" y="232">O</text>
+  <text class="lbl" x="232" y="286">x</text>
+
+</svg>

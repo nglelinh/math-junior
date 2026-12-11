@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+<rect width="320" height="230" fill="#ffffff"/>
+
+  <!-- Parabola y = 185 - 0.011*(x-160)^2 (opening up: y = 190 - ... wait opening up means vertex at bottom (160, 185)) -->
+  <path d="M 55 30 Q 160 335 265 30" class="line"/>
+  <!-- Chord MN tilted -->
+  <line x1="78" y1="110" x2="242" y2="78" class="accent"/>
+  <!-- Midpoint I=(160, 94) -->
+  <!-- Diameter Delta vertical through I -->
+  <line x1="160" y1="22" x2="160" y2="195" class="dash"/>
+  <!-- Two chords through I=(160,94): A(90,130) to B(225,58) and C(222,126) to D(108,68) -->
+  <line x1="70" y1="58" x2="205" y2="162" class="blue"/>
+  <line x1="250" y1="58" x2="115" y2="162" class="blue"/>
+  <!-- AD and BC -->
+  <line x1="70" y1="58" x2="115" y2="162" class="line"/>
+  <line x1="250" y1="58" x2="205" y2="162" class="line"/>
+  <circle cx="160" cy="94" r="2.8" class="pt"/>
+  <text x="164" y="34" class="lbl">(Δ)</text>
+  <text x="60" y="116" class="lbl">M</text>
+  <text x="247" y="82" class="lbl">N</text>
+  <text x="155" y="84" class="lbl">I</text>
+  <text x="55" y="54" class="lbl">A</text>
+  <text x="208" y="176" class="lbl">B</text>
+  <text x="253" y="54" class="lbl">C</text>
+  <text x="102" y="176" class="lbl">D</text>
+  <text x="92" y="100" class="lbl">P</text>
+  <text x="218" y="96" class="lbl">Q</text>
+  <text x="145" y="218" class="txt">H. 5</text>
+
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" width="280" height="240">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+<rect width="280" height="240" fill="#ffffff"/>
+
+  <circle cx="140" cy="115" r="85" class="line"/>
+  <!-- Horizontal chord MN at y=85, dx=sqrt(85^2-30^2)=79.5 -->
+  <line x1="60.5" y1="85" x2="219.5" y2="85" class="accent"/>
+  <!-- Midpoint I=(140,85) -->
+  <!-- Chord AB through I: A=(170,35.5), B=(100,190) approx -->
+  <!-- Exact circle points:
+       A: angle -65 deg -> (140+85*cos(-65), 115+85*sin(-65)) = (175.9, 38.0)
+       Line AI meets circle again at B: t -> let's compute exact in SVG coords -->
+  <line x1="175.9" y1="38.0" x2="88.5" y2="182.6" class="blue"/>
+  <!-- Chord CD through I: C=(85,50), D=(210,162) approx exact -->
+  <line x1="90.0" y1="46.2" x2="205.1" y2="169.7" class="blue"/>
+  <!-- AD and BC -->
+  <line x1="175.9" y1="38.0" x2="205.1" y2="169.7" class="line"/>
+  <line x1="88.5" y1="182.6" x2="90.0" y2="46.2" class="line"/>
+  <circle cx="140" cy="85" r="2.8" class="pt"/>
+  <circle cx="186.3" cy="85" r="2.8" class="pt"/>
+  <circle cx="89.6" cy="85" r="2.8" class="pt"/>
+  <text x="42" y="88" class="lbl">M</text>
+  <text x="224" y="88" class="lbl">N</text>
+  <text x="136" y="104" class="lbl">I</text>
+  <text x="176" y="30" class="lbl">A</text>
+  <text x="72" y="196" class="lbl">B</text>
+  <text x="74" y="44" class="lbl">C</text>
+  <text x="210" y="178" class="lbl">D</text>
+  <text x="190" y="80" class="lbl">P</text>
+  <text x="74" y="80" class="lbl">Q</text>
+  <text x="125" y="226" class="txt">H. 1</text>
+
+</svg>
