@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 195" width="240" height="195">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.05; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #00838f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f7fa; stroke: #00838f; stroke-width: 1.3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 12px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+    .prime { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-weight: bold; fill: #c62828; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- S.ABCD trapezoid AB // CD, line Delta // AB through S, SH perp AB, SK perp CD -->
+  <line x1="25" y1="30" x2="215" y2="30" class="accent"/>
+  <polygon points="88,30 34,165 128,165 206,120" class="line"/>
+  <line x1="88" y1="30" x2="128" y2="165" class="line"/>
+  <line x1="88" y1="30" x2="62" y2="120" class="dash"/>
+  <line x1="34" y1="165" x2="62" y2="120" class="dash"/>
+  <line x1="62" y1="120" x2="206" y2="120" class="dash"/>
+  <!-- SH perp AB -> H=(88,165); SK perp CD -> K=(125,120) -->
+  <line x1="88" y1="30" x2="88" y2="165" class="teal"/>
+  <line x1="88" y1="30" x2="125" y2="120" class="dash"/>
+  <line x1="88" y1="165" x2="125" y2="120" class="dash"/>
+  <text x="84" y="23" class="lbl">S</text>
+  <text x="195" y="23" class="lbl">&#916;</text>
+  <text x="24" y="180" class="lbl">A</text>
+  <text x="84" y="182" class="lbl">H</text>
+  <text x="128" y="182" class="lbl">B</text>
+  <text x="210" y="124" class="lbl">C</text>
+  <text x="48" y="124" class="lbl">D</text>
+  <text x="128" y="114" class="lbl-sm">K</text>
+
+</svg>

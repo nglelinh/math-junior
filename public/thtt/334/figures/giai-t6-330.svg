@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 475 182" width="475" height="182">
+  <style>
+    text { font-family: 'Times New Roman', serif; font-size: 12.5px; font-style: italic; fill: #0369a1; }
+    .l { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .t { stroke: #0284c7; stroke-width: 1.0; fill: none; }
+  </style>
+  <polygon points="110.0,22.0 40.0,152.0 180.0,152.0" class="l"/>
+  <line x1="110.0" y1="22.0" x2="110.0" y2="152.0" class="t"/>
+  <line x1="85.0" y1="152.0" x2="50.1" y2="133.2" class="t"/>
+  <line x1="85.0" y1="152.0" x2="158.6" y2="112.3" class="t"/>
+  <polygon points="110.0,152.0 50.1,133.2 158.6,112.3" class="t"/>
+  <text x="106.0" y="17.0">A</text><text x="28.0" y="164.0">B</text><text x="184.0" y="164.0">C</text>
+  <text x="106.0" y="166.0">H</text><text x="79.0" y="166.0">M</text>
+  <text x="37.1" y="135.2">P</text><text x="163.6" y="114.3">Q</text>
+  <text x="110" y="177" text-anchor="middle">Hình 1</text>
+
+  <polygon points="340.0,78.0 230.0,152.0 450.0,152.0" class="l"/>
+  <line x1="450.0" y1="152.0" x2="322.6" y2="66.3" class="l"/>
+  <line x1="340.0" y1="78.0" x2="340.0" y2="152.0" class="t"/>
+  <line x1="265.0" y1="152.0" x2="254.1" y2="135.8" class="t"/>
+  <line x1="265.0" y1="152.0" x2="322.6" y2="66.3" class="t"/>
+  <polygon points="340.0,152.0 254.1,135.8 322.6,66.3" class="t"/>
+  <text x="345.0" y="74.0">A</text><text x="220.0" y="164.0">B</text><text x="454.0" y="164.0">C</text>
+  <text x="336.0" y="166.0">H</text><text x="259.0" y="166.0">M</text>
+  <text x="242.1" y="131.8">P</text><text x="318.6" y="61.3">Q</text>
+  <text x="340" y="177" text-anchor="middle">Hình 2</text>
+</svg>

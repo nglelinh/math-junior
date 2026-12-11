@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 155">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c62828; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .fill-light { fill: #e3f2fd; stroke: #0277bd; stroke-width: 1.5; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- Left pyramid: S low, base ABCD visible? Wait S above, showing SAB? No, SDC, SBC visible + base -->
+  <polygon points="30,125 125,125 160,75 65,75" class="dash"/>
+  <line x1="30" y1="125" x2="125" y2="125" class="line"/>
+  <line x1="125" y1="125" x2="160" y2="75" class="line"/>
+  <line x1="115" y1="50" x2="30" y2="125" class="line"/>
+  <line x1="115" y1="50" x2="125" y2="125" class="line"/>
+  <line x1="115" y1="50" x2="160" y2="75" class="line"/>
+  <line x1="115" y1="50" x2="65" y2="75" class="dash"/>
+  <text x="112" y="42" class="lbl">S</text>
+  <text x="50" y="75" class="lbl">A</text>
+  <text x="165" y="78" class="lbl">B</text>
+  <text x="126" y="142" class="lbl">C</text>
+  <text x="18" y="140" class="lbl">D</text>
+  <!-- Right pyramid: S high, A inside, showing 3 faces? Wait: S=(260,25), D=(220,115), C=(295,135), B=(350,95), A=(275,75) -->
+  <polygon points="220,115 295,135 350,95" class="line"/>
+  <line x1="220" y1="115" x2="275" y2="75" class="dash"/>
+  <line x1="275" y1="75" x2="350" y2="95" class="dash"/>
+  <line x1="260" y1="25" x2="220" y2="115" class="line"/>
+  <line x1="260" y1="25" x2="295" y2="135" class="line"/>
+  <line x1="260" y1="25" x2="350" y2="95" class="line"/>
+  <line x1="260" y1="25" x2="275" y2="75" class="dash"/>
+  <text x="255" y="19" class="lbl">S</text>
+  <text x="280" y="74" class="lbl">A</text>
+  <text x="355" y="98" class="lbl">B</text>
+  <text x="292" y="150" class="lbl">C</text>
+  <text x="206" y="122" class="lbl">D</text>
+</svg>

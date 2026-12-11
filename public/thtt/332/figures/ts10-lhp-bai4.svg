@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" width="220" height="210">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.05; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #00838f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f7fa; stroke: #00838f; stroke-width: 1.3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 12px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+    .prime { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-weight: bold; fill: #c62828; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- O=(110,105), R=78; A=(110,27), B=(42.5,144), C=(177.5,144), D=(82,178) -->
+  <circle cx="110" cy="105" r="78" class="line"/>
+  <polygon points="110,27 42.5,144 177.5,144" class="line"/>
+  <line x1="110" y1="27" x2="82" y2="178" class="thin"/>
+  <line x1="42.5" y1="144" x2="82" y2="178" class="thin"/>
+  <line x1="177.5" y1="144" x2="82" y2="178" class="thin"/>
+  <!-- E on AD with DE = BD (~52): E=(91.5,127) -->
+  <line x1="42.5" y1="144" x2="91.5" y2="127" class="accent"/>
+  <text x="106" y="20" class="lbl">A</text>
+  <text x="26" y="152" class="lbl">B</text>
+  <text x="182" y="152" class="lbl">C</text>
+  <text x="72" y="195" class="lbl">D</text>
+  <text x="95" y="131" class="lbl">E</text>
+
+</svg>

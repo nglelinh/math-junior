@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 165" width="450" height="165">
+  <style>
+    text { font-family: 'Times New Roman', serif; font-size: 12.5px; font-style: italic; fill: #0369a1; }
+    .l { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .t { stroke: #0284c7; stroke-width: 1.0; fill: none; }
+  </style>
+  <!-- L1/334 -->
+  <polyline points="20,42 40,42 40,56 54,56 54,70 68,70 68,84 82,84 82,98 96,98 96,112 110,112 110,126 124,126 124,140" class="l"/>
+  <circle cx="105" cy="54" r="40" class="l"/>
+  <line x1="105" y1="54" x2="145" y2="54" class="t"/>
+  <text x="121" y="49">R</text>
+  <text x="85" y="158" text-anchor="middle">Bài L1/334</text>
+
+  <!-- L2/334 -->
+  <rect x="275" y="25" width="76" height="36" rx="2" class="l"/>
+  <text x="313" y="41" text-anchor="middle" font-style="normal">Bộ x</text>
+  <text x="313" y="55" text-anchor="middle" font-style="normal">nguồn</text>
+  <rect x="275" y="95" width="76" height="36" rx="2" class="l"/>
+  <text x="313" y="111" text-anchor="middle" font-style="normal">Bộ y</text>
+  <text x="313" y="125" text-anchor="middle" font-style="normal">đèn</text>
+  <polyline points="275,43 245,43 245,113 275,113" class="l"/>
+  <polyline points="351,43 381,43 381,113 351,113" class="l"/>
+  <text x="255" y="39" font-style="normal">+</text>
+  <text x="313" y="18" text-anchor="middle">n</text>
+  <text x="313" y="88" text-anchor="middle">q</text>
+  <text x="392" y="47">m</text>
+  <text x="392" y="117">p</text>
+  <text x="313" y="158" text-anchor="middle">Bài L2/334</text>
+</svg>

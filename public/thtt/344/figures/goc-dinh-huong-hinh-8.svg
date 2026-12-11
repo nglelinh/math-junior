@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255 210" width="255" height="210">
+<style>
+  .ln { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln2 { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln-thin { stroke: #334155; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+  .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .pt { fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txtr { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="135,30 40,120 150,185 220,120" class="ln"/>
+<line x1="135.0" y1="30.0" x2="150.0" y2="185.0" class="ln-thin"/>
+<line x1="40.0" y1="120.0" x2="220.0" y2="120.0" class="ln-thin"/>
+<line x1="87.5" y1="75.0" x2="185.0" y2="152.5" class="ln2"/>
+<line x1="177.5" y1="75.0" x2="95.0" y2="152.5" class="ln2"/>
+<line x1="142.5" y1="107.5" x2="130.0" y2="120.0" class="dash"/>
+<circle cx="135.0" cy="30.0" r="2.6" class="pt"/>
+<circle cx="40.0" cy="120.0" r="2.6" class="pt"/>
+<circle cx="150.0" cy="185.0" r="2.6" class="pt"/>
+<circle cx="220.0" cy="120.0" r="2.6" class="pt"/>
+<circle cx="87.5" cy="75.0" r="2.6" class="pt"/>
+<circle cx="185.0" cy="152.5" r="2.6" class="pt"/>
+<circle cx="142.5" cy="107.5" r="2.6" class="pt"/>
+<circle cx="130.0" cy="120.0" r="2.6" class="pt"/>
+<circle cx="177.5" cy="75.0" r="2.6" class="pt"/>
+<circle cx="95.0" cy="152.5" r="2.6" class="pt"/>
+<circle cx="136.2" cy="113.8" r="2.6" class="pt"/>
+<text x="131.0" y="22.0" class="txt">A</text>
+<text x="26.0" y="126.0" class="txt">B</text>
+<text x="146.0" y="201.0" class="txt">C</text>
+<text x="226.0" y="126.0" class="txt">D</text>
+<text x="73.5" y="71.0" class="txt">X</text>
+<text x="191.0" y="162.5" class="txt">Y</text>
+<text x="147.5" y="103.5" class="txt">Z</text>
+<text x="118.0" y="132.0" class="txt">T</text>
+<text x="183.5" y="71.0" class="txt">U</text>
+<text x="81.0" y="164.5" class="txt">V</text>
+<text x="124.2" y="108.8" class="txt">O</text>
+</svg>

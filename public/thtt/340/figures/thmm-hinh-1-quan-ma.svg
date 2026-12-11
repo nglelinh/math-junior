@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 224">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c62828; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .fill-light { fill: #e3f2fd; stroke: #0277bd; stroke-width: 1.5; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <rect x="80" y="16" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="112" y="16" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="80" y="48" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="112" y="48" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="16" y="80" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="48" y="80" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="80" y="80" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="112" y="80" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="144" y="80" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="176" y="80" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="16" y="112" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="48" y="112" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="80" y="112" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="112" y="112" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="144" y="112" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="176" y="112" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="80" y="144" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="112" y="144" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="80" y="176" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <rect x="112" y="176" width="32" height="32" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <polyline points="32.0,96.0 96.0,128.0 160.0,96.0 128.0,128.0 192.0,96.0 160.0,128.0" class="red"/>
+  <text x="32.0" y="101.0" text-anchor="middle" class="txt" font-weight="bold">♞</text>
+</svg>

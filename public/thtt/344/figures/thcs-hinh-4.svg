@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 200" width="290" height="200">
+<style>
+  .ln { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln2 { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln-thin { stroke: #334155; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+  .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .pt { fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txtr { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M 40 165 A 105 105 0 0 1 250 165" class="ln"/>
+<line x1="40.0" y1="165.0" x2="250.0" y2="165.0" class="ln"/>
+<line x1="89.4" y1="76.0" x2="89.4" y2="165.0" class="ln"/>
+<line x1="89.4" y1="76.0" x2="145.0" y2="165.0" class="ln"/>
+<line x1="40.0" y1="165.0" x2="109.2" y2="145.2" class="ln-thin"/>
+<line x1="89.4" y1="76.0" x2="109.2" y2="145.2" class="ln-thin"/>
+<line x1="145.0" y1="165.0" x2="109.2" y2="145.2" class="ln-thin"/>
+<path d="M 40 165 A 74.2 74.2 0 0 1 145 165" class="ln2"/>
+<path d="M 145 165 A 74.2 74.2 0 0 1 250 165" class="ln2"/>
+<rect x="89.4" y="157" width="8" height="8" class="ln-thin"/>
+<circle cx="40.0" cy="165.0" r="2.6" class="pt"/>
+<circle cx="250.0" cy="165.0" r="2.6" class="pt"/>
+<circle cx="145.0" cy="165.0" r="2.6" class="pt"/>
+<circle cx="89.4" cy="76.0" r="2.6" class="pt"/>
+<circle cx="89.4" cy="165.0" r="2.6" class="pt"/>
+<circle cx="109.2" cy="145.2" r="2.6" class="pt"/>
+<circle cx="145.0" cy="60.0" r="2.6" class="pt"/>
+<text x="34.0" y="181.0" class="txt">A</text>
+<text x="248.0" y="181.0" class="txt">B</text>
+<text x="141.0" y="181.0" class="txt">O</text>
+<text x="85.4" y="181.0" class="txt">H</text>
+<text x="77.4" y="70.0" class="txt">C</text>
+<text x="139.0" y="52.0" class="txt">M</text>
+<text x="114.2" y="141.2" class="txt">I</text>
+</svg>

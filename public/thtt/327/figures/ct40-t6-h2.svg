@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 195" width="250" height="195" font-family="serif" font-size="14">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.2; fill: none; }
+    .curve { stroke: #1d4ed8; stroke-width: 2; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+    .green { stroke: #047857; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { fill: #0f172a; font-style: italic; font-size: 14px; }
+    .txt { fill: #0f172a; font-size: 13px; }
+  </style>
+  <rect width="250" height="195" fill="#ffffff"/>
+
+  <polygon points="125,22 35,168 215,168" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <polygon points="125,64 82,140 168,140" fill="rgba(14,165,233,0.1)" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="125" y1="22" x2="125" y2="112" class="line"/>
+  <line x1="35" y1="168" x2="125" y2="112" class="line"/>
+  <line x1="215" y1="168" x2="125" y2="112" class="line"/>
+  <circle cx="125" cy="112" r="2.5" class="pt"/>
+  <text x="122" y="16" class="lbl">B₁</text>
+  <text x="20" y="178" class="lbl">B₂</text>
+  <text x="218" y="178" class="lbl">B₃</text>
+  <text x="130" y="66" class="lbl">A₁</text>
+  <text x="72" y="154" class="lbl">A₂</text>
+  <text x="165" y="154" class="lbl">A₃</text>
+  <text x="110" y="110" class="lbl">M</text>
+
+</svg>

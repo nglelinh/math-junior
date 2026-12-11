@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .fill-light { fill: #e3f2fd; stroke: #0277bd; stroke-width: 1.6; }
+    .fill-accent { fill: #b3e5fc; stroke: #01579b; stroke-width: 1.6; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, sans-serif; font-size: 14px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <rect x="24" y="24" width="96" height="96" class="fill-light"/>
+  <rect x="120" y="24" width="96" height="96" class="fill-light"/>
+  <rect x="24" y="120" width="96" height="96" class="fill-light"/>
+  <polygon points="120,120 216.0,120.0 203.1,168.0 168.0,203.1 120.0,216.0" class="fill-accent"/>
+  <polygon points="216.0,120.0 203.1,168.0 168.0,203.1 120.0,216.0 72.0,203.1 36.9,168.0 24.0,120.0 36.9,72.0 72.0,36.9 120.0,24.0 168.0,36.9 203.1,72.0" class="line"/>
+  <line x1="24" y1="120" x2="216" y2="120" class="thin"/>
+  <line x1="120" y1="24" x2="120" y2="216" class="thin"/>
+  <line x1="72.0" y1="203.1" x2="72.0" y2="120" class="thin"/>
+<line x1="36.9" y1="168.0" x2="120" y2="168.0" class="thin"/>
+<line x1="120" y1="120" x2="72.0" y2="203.1" class="thin"/>
+<line x1="203.1" y1="168.0" x2="203.1" y2="120" class="thin"/>
+<line x1="168.0" y1="203.1" x2="120" y2="203.1" class="thin"/>
+
+</svg>

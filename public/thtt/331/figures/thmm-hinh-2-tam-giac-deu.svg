@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" width="220" height="165">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8f0fe; stroke: #1a237e; stroke-width: 1.5; }
+    .fill-red { fill: #ef9a9a; stroke: #c62828; stroke-width: 1.5; }
+    .fill-water { fill: #b3e5fc; stroke: #0277bd; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111; }
+    .txt-b { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- Up triangle 1: (60,125)-(110,38)-(160,125) shifted left; let's match page 33 Hình 2:
+       Left up-triangle (1): A=(35,120), B=(95,120), C=(65,68)
+       Adjacent down-triangle (2): (65,68)-(125,68)-(95,120) plus top-right up-triangle (95,120)...
+       Actually page 33 Hình 2 shows two overlapping/adjacent equilateral triangles forming a 4-piece star-like shape:
+       Horizontal line y=80 from x=40 to x=165;
+       Up triangle 1: (30,130)-(70,60)-(110,130);
+       Down triangle 2: (70,60)-(150,60)-(110,130) -> wait: on page 33 Hình 2, left is up-triangle labeled 1, right is down-triangle labeled 2, with top vertex above and right vertex extending -->
+  <polygon points="32,124 72,54 112,124" class="fill-soft"/>
+  <polygon points="72,54 152,54 112,124" class="fill-soft"/>
+  <polygon points="52,89 92,20 132,89" class="line"/>
+  <text x="67" y="108" class="txt">1</text>
+  <text x="108" y="88" class="txt">2</text>
+
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 195 245" width="195" height="245">
+<style>
+  .ln { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln2 { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln-thin { stroke: #334155; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+  .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .ax { stroke: #334155; stroke-width: 1.3; fill: none; }
+  .pt { fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txtr { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="35.0" y1="25.0" x2="165.0" y2="25.0" class="ln"/>
+<line x1="40.0" y1="25.0" x2="48.0" y2="16.0" class="ln-thin"/><line x1="52.0" y1="25.0" x2="60.0" y2="16.0" class="ln-thin"/><line x1="64.0" y1="25.0" x2="72.0" y2="16.0" class="ln-thin"/><line x1="76.0" y1="25.0" x2="84.0" y2="16.0" class="ln-thin"/><line x1="88.0" y1="25.0" x2="96.0" y2="16.0" class="ln-thin"/><line x1="100.0" y1="25.0" x2="108.0" y2="16.0" class="ln-thin"/><line x1="112.0" y1="25.0" x2="120.0" y2="16.0" class="ln-thin"/><line x1="124.0" y1="25.0" x2="132.0" y2="16.0" class="ln-thin"/><line x1="136.0" y1="25.0" x2="144.0" y2="16.0" class="ln-thin"/><line x1="148.0" y1="25.0" x2="156.0" y2="16.0" class="ln-thin"/>
+<polyline points="75,25 75,30.7 67,33.6 83,39.3 67,45.0 83,50.7 67,56.4 83,62.1 67,67.9 83,73.6 67,79.3 83,85.0 67,90.7 83,96.4 75,99.3 75,105" class="ln2"/>
+<polyline points="125,25 125,30.7 117,33.6 133,39.3 117,45.0 133,50.7 117,56.4 133,62.1 117,67.9 133,73.6 117,79.3 133,85.0 117,90.7 133,96.4 125,99.3 125,105" class="ln2"/>
+<line x1="75.0" y1="105.0" x2="75.0" y2="165.0" class="ln"/>
+<line x1="125.0" y1="105.0" x2="125.0" y2="165.0" class="ln"/>
+<circle cx="100" cy="165" r="25" fill="#f8fafc" stroke="#1d4ed8" stroke-width="1.7"/>
+<circle cx="100.0" cy="165.0" r="3" class="pt"/>
+<line x1="100.0" y1="165.0" x2="100.0" y2="205.0" class="ln"/>
+<rect x="82" y="205" width="36" height="24" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="44.0" y="70.0" class="txt">L₁</text>
+<text x="140.0" y="70.0" class="txt">L₂</text>
+<text x="55.0" y="138.0" class="txt">A</text>
+<text x="134.0" y="138.0" class="txt">B</text>
+<text x="132.0" y="175.0" class="txt">R</text>
+<text x="94.0" y="221.0" class="txt">m</text>
+</svg>

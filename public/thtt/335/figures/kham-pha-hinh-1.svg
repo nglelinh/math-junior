@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 230" width="260" height="230">
+  <style>
+    .line { stroke: #0b7285; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-r { stroke: #c2255c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0b7285; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .dash-r { stroke: #c2255c; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .aux { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-r { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #c2255c; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-weight: bold; fill: #0f172a; }
+    .pt { fill: #0b7285; }
+    .pt-r { fill: #c2255c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <circle cx="130" cy="115" r="85" class="line"/>
+  <!-- A(72,53), B(215,115), C(162,194), Q(45,115), O(130,115), P(140,95) -->
+  <polygon points="72,53 215,115 162,194" class="line"/>
+  <line x1="45" y1="115" x2="215" y2="115" class="line"/>
+  <line x1="72" y1="53" x2="45" y2="115" class="line"/>
+  <line x1="72" y1="53" x2="130" y2="115" class="line"/>
+  <line x1="72" y1="53" x2="140" y2="103" class="line"/>
+  <line x1="130" y1="115" x2="215" y2="115" class="line"/>
+  <circle cx="130" cy="115" r="2.5" class="pt"/>
+  <circle cx="140" cy="103" r="2.5" class="pt"/>
+  <text x="56" y="49" class="lbl">A</text>
+  <text x="220" y="120" class="lbl">B</text>
+  <text x="164" y="210" class="lbl">C</text>
+  <text x="28" y="120" class="lbl">Q</text>
+  <text x="122" y="133" class="lbl">O</text>
+  <text x="138" y="96" class="lbl">P</text>
+
+</svg>

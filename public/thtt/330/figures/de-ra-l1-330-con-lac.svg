@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 185 210" width="185" height="210">
+  <style>
+    .s { fill: none; stroke: #be123c; stroke-width: 1.5; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect width="185" height="210" fill="#ffffff"/>
+  <!-- Elevator cabin -->
+  <rect class="s" x="20" y="18" width="145" height="175"/>
+  <!-- Simple pendulum on left -->
+  <line class="s" x1="55" y1="18" x2="55" y2="120"/>
+  <circle cx="55" cy="120" r="6" fill="#be123c"/>
+  <text x="40" y="74" class="lbl">l</text>
+  <!-- Spring pendulum in middle -->
+  <polyline class="s" points="105,18 105,30 98,35 112,41 98,47 112,53 98,59 112,65 98,71 112,77 98,83 112,89 105,94 105,104"/>
+  <circle cx="105" cy="112" r="8" fill="#be123c"/>
+  <text x="86" y="64" class="lbl">k</text>
+  <!-- Vertical axis x' - O - x -->
+  <line class="s" x1="142" y1="30" x2="142" y2="178"/>
+  <polygon points="142,182 138,174 146,174" fill="#be123c"/>
+  <line class="s" x1="138" y1="112" x2="146" y2="112"/>
+  <text x="148" y="38" class="lbl">x'</text>
+  <text x="149" y="116" class="lbl">O</text>
+  <text x="149" y="182" class="lbl">x</text>
+</svg>

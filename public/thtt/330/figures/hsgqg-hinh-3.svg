@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <style>
+    .s { fill: none; stroke: #0284c7; stroke-width: 1.5; }
+    .l { fill: none; stroke: #0284c7; stroke-width: 1.1; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect width="280" height="260" fill="#ffffff"/>
+  <!-- Outer circle (S) center S=(115,130), R_S=98 -->
+  <!-- Inner circle (O) passing S, D, C, M, N: O=(145,155), R_O=sqrt(30^2+25^2)=39.05 -->
+  <!-- D opposite S on (O): D=(175,180) -->
+  <circle class="s" cx="115" cy="130" r="98"/>
+  <circle class="s" cx="145" cy="155" r="39.1"/>
+  <!-- Line BC passing M, P, C, B -->
+  <line class="s" x1="130" y1="33" x2="235" y2="185"/>
+  <!-- Line CA passing Q, C, A, N -->
+  <line class="s" x1="196" y1="74" x2="142" y2="224"/>
+  <!-- Segment AB -->
+  <line class="l" x1="158" y1="179" x2="235" y2="185"/>
+  <!-- Segments SD, SM, SN, DM, DN, SS1, OO1, DD1 -->
+  <line class="l" x1="115" y1="130" x2="175" y2="180"/>
+  <line class="l" x1="115" y1="130" x2="184" y2="111"/>
+  <line class="l" x1="115" y1="130" x2="142" y2="224"/>
+  <line class="l" x1="175" y1="180" x2="184" y2="111"/>
+  <line class="l" x1="175" y1="180" x2="142" y2="224"/>
+  <line class="l" x1="115" y1="130" x2="162" y2="79"/>
+  <line class="l" x1="145" y1="155" x2="186" y2="114"/>
+  <line class="l" x1="175" y1="180" x2="208" y2="146"/>
+  <circle cx="115" cy="130" r="2.2" fill="#0f172a"/>
+  <circle cx="145" cy="155" r="2.2" fill="#0f172a"/>
+  <text x="102" y="132" class="lbl">S</text>
+  <text x="132" y="164" class="lbl">O</text>
+  <text x="132" y="28" class="lbl">P</text>
+  <text x="198" y="72" class="lbl">Q</text>
+  <text x="166" y="75" class="lbl">S<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="192" y="110" class="lbl">O<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="212" y="148" class="lbl">D<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="172" y="114" class="lbl">C</text>
+  <text x="188" y="128" class="lbl">M</text>
+  <text x="174" y="196" class="lbl">D</text>
+  <text x="148" y="186" class="lbl">A</text>
+  <text x="238" y="190" class="lbl">B</text>
+  <text x="144" y="238" class="lbl">N</text>
+</svg>

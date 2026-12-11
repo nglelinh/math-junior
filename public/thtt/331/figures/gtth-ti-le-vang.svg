@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 215" width="270" height="215">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8f0fe; stroke: #1a237e; stroke-width: 1.5; }
+    .fill-red { fill: #ef9a9a; stroke: #c62828; stroke-width: 1.5; }
+    .fill-water { fill: #b3e5fc; stroke: #0277bd; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111; }
+    .txt-b { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- Square ABQS: A=(36,184), B=(36,34), S=(186,34), Q=(186,184), side=150 -->
+  <!-- Full sheet ABCD: C=(225,34), D=(225,184) -->
+  <!-- M midpoint of SQ=(186,109); AM len = 150*sqrt(5)/2 = 167.7 -->
+  <!-- E on BS: BE/AB = (sqrt(5)-1)/2 = 0.618 -> BE = 92.7 -> E=(128.7, 34), F=(128.7, 184) -->
+  <!-- H on AM: AH = 167.7 - 75 = 92.7 -> H=(36 + 92.7*150/167.7, 184 - 92.7*75/167.7) = (118.9, 142.5) -->
+  <!-- K on AQ with HK perp AM: K=(118.9 + (184-142.5)*0.5, 184) = (139.6, 184) -->
+  <!-- P midpoint/intersection -->
+  <rect x="36" y="34" width="189" height="150" class="line"/>
+  <line x1="186" y1="34" x2="186" y2="184" class="thin"/>
+  <line x1="128.7" y1="34" x2="128.7" y2="184" class="accent"/>
+  <line x1="36" y1="184" x2="186" y2="109" class="line"/>
+  <line x1="36" y1="184" x2="128.7" y2="34" class="thin"/>
+  <line x1="128.7" y1="34" x2="186" y2="109" class="thin"/>
+  <line x1="118.9" y1="142.5" x2="139.6" y2="184" class="thin"/>
+  <line x1="163" y1="121" x2="139.6" y2="184" class="thin"/>
+  <text x="26" y="200" class="lbl">A</text>
+  <text x="26" y="27" class="lbl">B</text>
+  <text x="124" y="27" class="lbl">E</text>
+  <text x="182" y="27" class="lbl">S</text>
+  <text x="223" y="27" class="lbl">C</text>
+  <text x="123" y="202" class="lbl">F</text>
+  <text x="139" y="202" class="lbl">K</text>
+  <text x="181" y="202" class="lbl">Q</text>
+  <text x="222" y="202" class="lbl">D</text>
+  <text x="191" y="113" class="lbl">M</text>
+  <text x="108" y="138" class="lbl-sm">H</text>
+  <text x="163" y="109" class="lbl-sm">P</text>
+
+</svg>

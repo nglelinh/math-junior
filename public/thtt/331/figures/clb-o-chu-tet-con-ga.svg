@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 356" width="440" height="356">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8f0fe; stroke: #1a237e; stroke-width: 1.5; }
+    .fill-red { fill: #ef9a9a; stroke: #c62828; stroke-width: 1.5; }
+    .fill-water { fill: #b3e5fc; stroke: #0277bd; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111; }
+    .txt-b { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+  <rect x="10" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="38" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">G</text>
+  <rect x="66" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">B</text>
+  <rect x="94" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="122" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="150" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">X</text>
+  <rect x="178" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="206" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="234" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="262" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="290" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="318" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="346" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">X</text>
+  <rect x="374" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">E</text>
+  <rect x="402" y="10" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="29" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="10" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="38" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">I</text>
+  <rect x="66" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="94" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">B</text>
+  <rect x="122" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="150" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="178" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">D</text>
+  <rect x="206" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="234" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="262" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">C</text>
+  <rect x="290" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="318" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="346" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">D</text>
+  <rect x="374" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="402" y="38" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="57" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">I</text>
+  <rect x="10" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">B</text>
+  <rect x="38" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="66" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="94" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="122" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">C</text>
+  <rect x="150" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="178" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="206" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="234" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">G</text>
+  <rect x="262" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="290" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">Q</text>
+  <rect x="318" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="346" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="374" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="402" y="66" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="85" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="10" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="38" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="66" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">P</text>
+  <rect x="94" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">V</text>
+  <rect x="122" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="150" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="178" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="206" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">M</text>
+  <rect x="234" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="262" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="290" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">G</text>
+  <rect x="318" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="346" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="374" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="402" y="94" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="113" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">I</text>
+  <rect x="10" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="38" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="66" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="94" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="122" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="150" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">D</text>
+  <rect x="178" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="206" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="234" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">I</text>
+  <rect x="262" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">G</text>
+  <rect x="290" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="318" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">Đ</text>
+  <rect x="346" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">Đ</text>
+  <rect x="374" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="402" y="122" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="141" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="10" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">M</text>
+  <rect x="38" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="66" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="94" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">I</text>
+  <rect x="122" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="150" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="178" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="206" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">M</text>
+  <rect x="234" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="262" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="290" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">G</text>
+  <rect x="318" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="346" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="374" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">G</text>
+  <rect x="402" y="150" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="169" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="10" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="38" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="66" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="94" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">V</text>
+  <rect x="122" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">Đ</text>
+  <rect x="150" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="178" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="206" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">M</text>
+  <rect x="234" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="262" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="290" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">M</text>
+  <rect x="318" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="346" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="374" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">I</text>
+  <rect x="402" y="178" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="197" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="10" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">I</text>
+  <rect x="38" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="66" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="94" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">E</text>
+  <rect x="122" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="150" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="178" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="206" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="234" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="262" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="290" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">E</text>
+  <rect x="318" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="346" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="374" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="402" y="206" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="225" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">C</text>
+  <rect x="10" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">C</text>
+  <rect x="38" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="66" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="94" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="122" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="150" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="178" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">G</text>
+  <rect x="206" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">Đ</text>
+  <rect x="234" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="262" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="290" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="318" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">C</text>
+  <rect x="346" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="374" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="402" y="234" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="253" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">M</text>
+  <rect x="10" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="38" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="66" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="94" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="122" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="150" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="178" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="206" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="234" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="262" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">I</text>
+  <rect x="290" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">L</text>
+  <rect x="318" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="346" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">C</text>
+  <rect x="374" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+  <rect x="402" y="262" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="281" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="10" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">X</text>
+  <rect x="38" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="66" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="94" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">G</text>
+  <rect x="122" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="150" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">H</text>
+  <rect x="178" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="206" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="234" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="262" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">E</text>
+  <rect x="290" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">M</text>
+  <rect x="318" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">C</text>
+  <rect x="346" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="374" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="402" y="290" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="309" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">I</text>
+  <rect x="10" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="24.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="38" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="52.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">S</text>
+  <rect x="66" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="80.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="94" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="108.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">M</text>
+  <rect x="122" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="136.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="150" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="164.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="178" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="192.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">Q</text>
+  <rect x="206" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="220.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">U</text>
+  <rect x="234" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="248.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">A</text>
+  <rect x="262" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="276.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">N</text>
+  <rect x="290" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="304.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">M</text>
+  <rect x="318" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="332.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="346" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="360.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">I</text>
+  <rect x="374" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="388.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">O</text>
+  <rect x="402" y="318" width="28" height="28" fill="#fff" stroke="#c62828" stroke-width="1"/>
+  <text x="416.0" y="337" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" fill="#111">T</text>
+</svg>

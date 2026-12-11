@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180">
+  <style>
+    .s { fill: none; stroke: #be123c; stroke-width: 1.5; stroke-linejoin: round; }
+    .l { fill: none; stroke: #be123c; stroke-width: 1.1; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect width="280" height="180" fill="#ffffff"/>
+  <!-- Circle O=(85,90), R=62; P=(255,90) -->
+  <!-- Tangent points A, B: cos(t) = 62/170 = 0.3647 => x = 85 + 62*0.3647 = 107.6, y = 90 -/+ 62*0.9311 = 32.3, 147.7 -->
+  <!-- M mid AP = (181.3, 61.15); N mid OP = (170, 90) -->
+  <!-- Line BM meets circle at K: B=(107.6,147.7), M=(181.3,61.15), dir=(73.7,-86.55) -->
+  <!-- (x-85)^2+(y-90)^2=62^2, B is on circle: f=(22.6, 57.7), t = -2*(22.6*73.7 - 57.7*86.55)/(73.7^2+86.55^2) = 6656.6/12922.6 = 0.515 => K=(145.6, 103.1) -->
+  <circle class="s" cx="85" cy="90" r="62"/>
+  <line class="s" x1="107.6" y1="32.3" x2="255" y2="90"/>
+  <line class="s" x1="107.6" y1="147.7" x2="255" y2="90"/>
+  <line class="s" x1="85" y1="90" x2="255" y2="90"/>
+  <line class="l" x1="85" y1="90" x2="107.6" y2="32.3"/>
+  <line class="l" x1="85" y1="90" x2="107.6" y2="147.7"/>
+  <line class="l" x1="107.6" y1="147.7" x2="181.3" y2="61.2"/>
+  <line class="l" x1="107.6" y1="32.3" x2="145.6" y2="103.1"/>
+  <line class="l" x1="107.6" y1="32.3" x2="170" y2="90"/>
+  <line class="l" x1="181.3" y1="61.2" x2="170" y2="90"/>
+  <line class="l" x1="145.6" y1="103.1" x2="170" y2="90"/>
+  <text x="72" y="96" class="lbl">O</text>
+  <text x="30" y="88" class="lbl">m</text>
+  <text x="104" y="24" class="lbl">A</text>
+  <text x="104" y="164" class="lbl">B</text>
+  <text x="260" y="94" class="lbl">P</text>
+  <text x="182" y="54" class="lbl">M</text>
+  <text x="174" y="104" class="lbl">N</text>
+  <text x="144" y="117" class="lbl">K</text>
+</svg>

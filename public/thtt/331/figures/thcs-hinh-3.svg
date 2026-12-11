@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" width="300" height="190">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8f0fe; stroke: #1a237e; stroke-width: 1.5; }
+    .fill-red { fill: #ef9a9a; stroke: #c62828; stroke-width: 1.5; }
+    .fill-water { fill: #b3e5fc; stroke: #0277bd; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111; }
+    .txt-b { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- A=(100,32), B=(36,158), C=(264,158) -> let's make exact right angle:
+       B=(36,158), C=(264,158), midpoint M=(150,158), R=114.
+       Choose A at angle 125 deg on semicircle: A = (150 + 114*cos(125), 158 - 114*sin(125)) = (84.6, 64.6) -->
+  <polygon points="84.6,64.6 36,158 264,158" class="line"/>
+  <!-- Midpoints: M=(150,158), N=(174.3,111.3), P=(60.3,111.3) -->
+  <line x1="84.6" y1="64.6" x2="150" y2="158" class="accent"/>
+  <line x1="36" y1="158" x2="174.3" y2="111.3" class="thin"/>
+  <line x1="264" y1="158" x2="60.3" y2="111.3" class="thin"/>
+  <!-- Right angle symbol at A -->
+  <polyline points="79.2,74.9 89.5,80.3 94.9,70.0" class="thin"/>
+  <text x="79" y="54" class="lbl">A</text>
+  <text x="20" y="172" class="lbl">B</text>
+  <text x="144" y="177" class="lbl">M</text>
+  <text x="266" y="172" class="lbl">C</text>
+  <text x="179" y="107" class="lbl">N</text>
+  <text x="44" y="112" class="lbl">P</text>
+
+</svg>

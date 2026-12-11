@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 145" font-family="serif" font-size="15">
+  <!-- Main wires -->
+  <line x1="30" y1="75" x2="75" y2="75" stroke="#a31f34" stroke-width="1.8"/>
+  <line x1="245" y1="75" x2="290" y2="75" stroke="#a31f34" stroke-width="1.8"/>
+  <circle cx="30" cy="75" r="3" fill="#fff" stroke="#a31f34" stroke-width="1.8"/>
+  <circle cx="290" cy="75" r="3" fill="#fff" stroke="#a31f34" stroke-width="1.8"/>
+  <!-- Split branches -->
+  <polyline points="75,75 75,38 152,38" fill="none" stroke="#a31f34" stroke-width="1.8"/>
+  <polyline points="164,38 245,38 245,75" fill="none" stroke="#a31f34" stroke-width="1.8"/>
+  <!-- Capacitor C -->
+  <line x1="152" y1="24" x2="152" y2="52" stroke="#a31f34" stroke-width="2.2"/>
+  <line x1="164" y1="24" x2="164" y2="52" stroke="#a31f34" stroke-width="2.2"/>
+  <!-- Lower branch: R and L -->
+  <polyline points="75,75 75,110 95,110" fill="none" stroke="#a31f34" stroke-width="1.8"/>
+  <rect x="95" y="102" width="42" height="16" fill="#fff" stroke="#a31f34" stroke-width="1.8"/>
+  <line x1="137" y1="110" x2="155" y2="110" stroke="#a31f34" stroke-width="1.8"/>
+  <path d="M 155 110 C 157 96, 165 96, 167 110 C 169 96, 177 96, 179 110 C 181 96, 189 96, 191 110 C 193 96, 201 96, 203 110 C 205 96, 213 96, 215 110 C 217 96, 225 96, 227 110 " fill="none" stroke="#a31f34" stroke-width="1.8"/>
+  <polyline points="227,110 245,110 245,75" fill="none" stroke="#a31f34" stroke-width="1.8"/>
+  <!-- Nodes -->
+  <circle cx="75" cy="75" r="2.8" fill="#a31f34"/>
+  <circle cx="245" cy="75" r="2.8" fill="#a31f34"/>
+  <!-- Labels -->
+  <text x="24" y="65" font-style="italic" fill="#a31f34">A</text>
+  <text x="284" y="65" font-style="italic" fill="#a31f34">B</text>
+  <text x="152" y="18" font-style="italic" fill="#a31f34">C</text>
+  <text x="111" y="136" font-style="italic" fill="#a31f34">R</text>
+  <text x="186" y="136" font-style="italic" fill="#a31f34">L</text>
+</svg>

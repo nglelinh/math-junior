@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 10 275 215">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8eaf6; fill-opacity: 0.45; }
+    .fill-red { fill: #ffebee; fill-opacity: 0.5; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <circle cx="145" cy="110" r="82" class="line"/>
+  <circle cx="145" cy="110" r="72" class="thin"/>
+  <line x1="82.2" y1="57.3" x2="165" y2="138" class="line"/>
+  <line x1="175.7" y1="34.0" x2="138" y2="108" class="line"/>
+  <line x1="214.5" y1="66.5" x2="165" y2="138" class="line"/>
+  <line x1="159.2" y1="190.8" x2="165" y2="138" class="line"/>
+  <line x1="138" y1="108" x2="165" y2="138" class="line"/>
+  <circle cx="82.2" cy="57.3" r="3.5" class="pt"/>
+  <circle cx="175.7" cy="34.0" r="3.5" class="pt"/>
+  <circle cx="214.5" cy="66.5" r="3.5" class="pt"/>
+  <circle cx="159.2" cy="190.8" r="3.5" class="pt"/>
+  <circle cx="165" cy="138" r="3.5" class="pt"/>
+  <circle cx="138" cy="108" r="3.5" class="pt"/>
+  <text x="24.2" y="45.3" class="lbl-rm">Ga Năng Tĩnh</text>
+  <text x="180.7" y="26.0" class="lbl-rm">Chợ Rồng</text>
+  <text x="224.5" y="70.5" class="lbl-rm">Khu Tám</text>
+  <text x="141.2" y="208.8" class="lbl-rm">Bến Thóc</text>
+  <text x="102" y="98" class="lbl-rm">Cửa Đông</text>
+  <text x="173" y="142" class="lbl-rm">Nhà máy xay</text>
+</svg>

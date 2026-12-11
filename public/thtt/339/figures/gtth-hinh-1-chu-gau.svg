@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 280">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .fill-light { fill: #e3f2fd; stroke: #0277bd; stroke-width: 1.6; }
+    .fill-accent { fill: #b3e5fc; stroke: #01579b; stroke-width: 1.6; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, sans-serif; font-size: 14px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- Tilted square diamond centered at (130, 120), half-diagonal 95 -->
+  <polygon points="130,25 225,120 130,215 35,120" fill="none" stroke="#1a237e" stroke-width="1.6"/>
+  <!-- Bear silhouette inside/extended -->
+  <path d="M 102,53 A 55,55 0 0 1 158,53 L 178,73 A 50,50 0 0 1 168,145 L 195,172 A 60,60 0 0 0 190,235 L 175,250 A 55,55 0 0 0 130,235 A 55,55 0 0 0 85,250 L 70,235 A 60,60 0 0 0 65,172 L 92,145 A 50,50 0 0 1 82,73 Z" class="fill-accent"/>
+  <polygon points="130,25 225,120 130,215 35,120" fill="none" stroke="#01579b" stroke-width="1.5"/>
+  <line x1="102" y1="53" x2="158" y2="53" class="dash"/>
+  <line x1="130" y1="215" x2="108" y2="237" class="thin"/>
+  <line x1="130" y1="215" x2="152" y2="237" class="thin"/>
+  <text x="126" y="45" class="lbl">a</text>
+  <text x="188" y="126" class="lbl">b</text>
+  <text x="64" y="126" class="lbl">c</text>
+  <text x="92" y="210" class="lbl">b'</text>
+  <text x="158" y="210" class="lbl">c'</text>
+  <text x="124" y="232" class="lbl">a'</text>
+</svg>

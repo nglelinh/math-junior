@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 250" width="290" height="250">
+<style>
+  .ln { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln2 { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln-thin { stroke: #334155; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+  .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .ax { stroke: #334155; stroke-width: 1.3; fill: none; }
+  .pt { fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txtr { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="30.0" y1="145.0" x2="275.0" y2="145.0" class="ax"/>
+<line x1="125.0" y1="20.0" x2="125.0" y2="235.0" class="ax"/>
+<line x1="93.0" y1="25.0" x2="93.0" y2="225.0" class="ln-thin"/>
+<polyline points="195.5,240.0 188.3,235.0 181.4,230.0 175.0,225.0 168.9,220.0 163.3,215.0 158.0,210.0 153.1,205.0 148.6,200.0 144.5,195.0 140.8,190.0 137.5,185.0 134.6,180.0 132.0,175.0 129.9,170.0 128.1,165.0 126.8,160.0 125.8,155.0 125.2,150.0 125.0,145.0 125.2,140.0 125.8,135.0 126.8,130.0 128.1,125.0 129.9,120.0 132.0,115.0 134.6,110.0 137.5,105.0 140.8,100.0 144.5,95.0 148.6,90.0 153.1,85.0 158.0,80.0 163.3,75.0 168.9,70.0 175.0,65.0 181.4,60.0 188.3,55.0 195.5,50.0" class="ln"/>
+<circle cx="157.0" cy="120.4" r="24.6" class="ln2"/>
+<line x1="96.3" y1="176.2" x2="157.7" y2="69.9" class="ln2"/>
+<line x1="93.0" y1="108.0" x2="135.7" y2="108.0" class="ln-thin"/>
+<line x1="93.0" y1="108.0" x2="157.0" y2="145.0" class="ln-thin"/>
+<line x1="157.0" y1="145.0" x2="135.7" y2="108.0" class="ln"/>
+<line x1="157.0" y1="120.4" x2="157.0" y2="145.0" class="ln-thin"/>
+<line x1="157.0" y1="120.4" x2="135.7" y2="108.0" class="ln-thin"/>
+<circle cx="157.0" cy="145.0" r="2.6" class="pt"/>
+<circle cx="135.7" cy="108.0" r="2.6" class="pt"/>
+<circle cx="157.0" cy="120.4" r="2.6" class="pt"/>
+<circle cx="114.3" cy="145.0" r="2.6" class="pt"/>
+<circle cx="125.0" cy="126.5" r="2.6" class="pt"/>
+<circle cx="93.0" cy="108.0" r="2.6" class="pt"/>
+<circle cx="93.0" cy="145.0" r="2.6" class="pt"/>
+<circle cx="125.0" cy="145.0" r="2.6" class="pt"/>
+<text x="268.0" y="160.0" class="txt">x</text>
+<text x="30.0" y="160.0" class="txt">x'</text>
+<text x="130.0" y="28.0" class="txt">y</text>
+<text x="111.0" y="160.0" class="txt">O</text>
+<text x="153.0" y="161.0" class="txt">F</text>
+<text x="78.0" y="160.0" class="txt">D</text>
+<text x="129.7" y="98.0" class="txt">M</text>
+<text x="163.0" y="124.4" class="txt">O₁</text>
+<text x="99.3" y="141.0" class="txt">N</text>
+<text x="111.0" y="122.5" class="txt">K</text>
+<text x="78.0" y="112.0" class="txt">H</text>
+<text x="102.3" y="180.0" class="txt">(t)</text>
+</svg>

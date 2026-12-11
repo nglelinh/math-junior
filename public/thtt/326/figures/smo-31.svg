@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 190">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8eaf6; fill-opacity: 0.45; }
+    .fill-red { fill: #ffebee; fill-opacity: 0.5; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <line x1="15" y1="15" x2="175" y2="15" class="line"/>
+  <line x1="15" y1="15" x2="15" y2="175" class="line"/>
+  <line x1="15" y1="35" x2="175" y2="35" class="line"/>
+  <line x1="35" y1="15" x2="35" y2="175" class="line"/>
+  <line x1="15" y1="55" x2="175" y2="55" class="line"/>
+  <line x1="55" y1="15" x2="55" y2="175" class="line"/>
+  <line x1="15" y1="75" x2="175" y2="75" class="line"/>
+  <line x1="75" y1="15" x2="75" y2="175" class="line"/>
+  <line x1="15" y1="95" x2="175" y2="95" class="line"/>
+  <line x1="95" y1="15" x2="95" y2="175" class="line"/>
+  <line x1="15" y1="115" x2="175" y2="115" class="line"/>
+  <line x1="115" y1="15" x2="115" y2="175" class="line"/>
+  <line x1="15" y1="135" x2="175" y2="135" class="line"/>
+  <line x1="135" y1="15" x2="135" y2="175" class="line"/>
+  <line x1="15" y1="155" x2="175" y2="155" class="line"/>
+  <line x1="155" y1="15" x2="155" y2="175" class="line"/>
+  <line x1="15" y1="175" x2="175" y2="175" class="line"/>
+  <line x1="175" y1="15" x2="175" y2="175" class="line"/>
+</svg>

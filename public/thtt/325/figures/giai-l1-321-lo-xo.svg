@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 128">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8eaf6; fill-opacity: 0.45; }
+    .fill-red { fill: #ffebee; fill-opacity: 0.5; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; }
+  </style>
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a237e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c62828"/>
+    </marker>
+  </defs>
+  <!-- Wall -->
+  <line x1="35" y1="30" x2="35" y2="80" class="line"/>
+  <line x1="25" y1="36" x2="35" y2="46" class="thin"/>
+  <line x1="25" y1="48" x2="35" y2="58" class="thin"/>
+  <line x1="25" y1="60" x2="35" y2="70" class="thin"/>
+  <!-- Surface & Ox axis -->
+  <line x1="35" y1="80" x2="320" y2="80" class="line" marker-end="url(#arr2)"/>
+  <!-- Spring -->
+  <polyline points="35,65 45,56 55,74 65,56 75,74 85,56 95,74 105,56 115,74 125,56 135,74 145,56 155,65" class="line"/>
+  <!-- Block m1 -->
+  <rect x="155" y="52" width="26" height="28" class="fill-soft" stroke="#1a237e" stroke-width="1.6"/>
+  <!-- Velocity vector v0 -->
+  <line x1="181" y1="62" x2="212" y2="62" class="accent" marker-end="url(#arr-red)"/>
+  <!-- Block m2 -->
+  <rect x="230" y="52" width="28" height="28" class="fill-red" stroke="#c62828" stroke-width="1.6"/>
+  <!-- Dimension lines -->
+  <line x1="35" y1="98" x2="168" y2="98" class="thin" marker-start="url(#arr2)" marker-end="url(#arr2)"/>
+  <line x1="168" y1="80" x2="168" y2="104" class="dash"/>
+  <line x1="168" y1="98" x2="244" y2="98" class="thin" marker-start="url(#arr2)" marker-end="url(#arr2)"/>
+  <line x1="244" y1="80" x2="244" y2="104" class="dash"/>
+  <text x="20" y="92" class="lbl">O</text>
+  <text x="90" y="46" class="lbl">k</text>
+  <text x="158" y="44" class="lbl">m<tspan dy="3" font-size="11">1</tspan></text>
+  <text x="192" y="54" class="lbl" fill="#c62828">v<tspan dy="3" font-size="11">0</tspan></text>
+  <text x="234" y="44" class="lbl">m<tspan dy="3" font-size="11">2</tspan></text>
+  <text x="316" y="74" class="lbl">x</text>
+  <text x="95" y="116" class="lbl">l<tspan dy="3" font-size="11">0</tspan></text>
+  <text x="202" y="114" class="lbl">a</text>
+</svg>

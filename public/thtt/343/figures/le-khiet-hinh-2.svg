@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 235" width="270" height="235">
+<style>
+  .ln { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln2 { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln-thin { stroke: #334155; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+  .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .ax { stroke: #334155; stroke-width: 1.3; fill: none; }
+  .pt { fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txtr { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="55,200 55,45 225,200" class="ln"/>
+<line x1="55.0" y1="200.0" x2="136.1" y2="118.9" class="ln"/>
+<line x1="136.1" y1="118.9" x2="136.1" y2="200.0" class="ln"/>
+<rect x="136.0769230769231" y="190" width="10" height="10" class="ln-thin"/>
+<path d="M 55 180 A 20 20 0 0 1 69.1 185.9" class="ln-thin"/>
+<path d="M 72 183 A 24 24 0 0 1 79 200" class="ln-thin"/>
+<circle cx="55.0" cy="200.0" r="2.6" class="pt"/>
+<circle cx="55.0" cy="45.0" r="2.6" class="pt"/>
+<circle cx="225.0" cy="200.0" r="2.6" class="pt"/>
+<circle cx="136.1" cy="118.9" r="2.6" class="pt"/>
+<circle cx="136.1" cy="200.0" r="2.6" class="pt"/>
+<text x="45.0" y="216.0" class="txt">A</text>
+<text x="43.0" y="41.0" class="txt">B</text>
+<text x="229.0" y="216.0" class="txt">C</text>
+<text x="142.1" y="113.9" class="txt">D</text>
+<text x="131.1" y="216.0" class="txt">E</text>
+</svg>

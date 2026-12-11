@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <style>
+    .line { stroke: #0b7285; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-r { stroke: #c2255c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0b7285; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .dash-r { stroke: #c2255c; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .aux { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-r { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #c2255c; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-weight: bold; fill: #0f172a; }
+    .pt { fill: #0b7285; }
+    .pt-r { fill: #c2255c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Front face: (30,80)-(140,80)-(140,190)-(30,190), Top shift: (+56,-46) -->
+  <!-- Right face shaded cyan -->
+  <polygon points="140,80 196,34 196,144 140,190" fill="#22b8cf" stroke="#0b7285" stroke-width="1.5"/>
+  <!-- Front face shaded light cyan -->
+  <polygon points="30,80 140,80 140,190 30,190" fill="#99e9f2" stroke="#0b7285" stroke-width="1.5"/>
+  <!-- Top face white -->
+  <polygon points="30,80 86,34 196,34 140,80" fill="#ffffff" stroke="#0b7285" stroke-width="1.5"/>
+  <!-- Subdivisions Front -->
+  <line x1="85" y1="80" x2="85" y2="190" class="line"/>
+  <line x1="30" y1="135" x2="140" y2="135" class="line"/>
+  <!-- Subdivisions Top -->
+  <line x1="85" y1="80" x2="141" y2="34" class="line"/>
+  <line x1="58" y1="57" x2="168" y2="57" class="line"/>
+  <!-- Subdivisions Right -->
+  <line x1="168" y1="57" x2="168" y2="167" class="line"/>
+  <line x1="140" y1="135" x2="196" y2="89" class="line"/>
+  <!-- Labels on top face -->
+  <text x="95" y="51" class="lbl-b" fill="#c2255c">Đỏ</text>
+  <text x="142" y="51" class="lbl-b" fill="#0b7285">Xanh</text>
+  <text x="64" y="73" class="lbl-b" fill="#7048e8">Tím</text>
+  <text x="118" y="73" class="lbl-b" fill="#c2255c">Đỏ</text>
+
+</svg>
