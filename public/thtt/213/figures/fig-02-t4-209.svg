@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 275" width="340" height="275" font-family="serif" font-size="14">
+  <rect width="340" height="275" fill="#fffdf8" rx="6"/>
+  <!-- Triangle ABC -->
+  <polygon points="115.0,38.0 37.5,172.2 301.2,145.5" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Incircle (I) -->
+  <circle cx="134.2" cy="109.7" r="52.5" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <!-- Altitude AH -->
+  <line x1="115.0" y1="38.0" x2="127.7" y2="163.1" stroke="#1f2937" stroke-width="1.3"/>
+  <!-- Ray AIN -->
+  <line x1="115.0" y1="38.0" x2="154.3" y2="184.8" stroke="#6b7280" stroke-width="1.2"/>
+  <!-- Line EF through I -->
+  <line x1="63.7" y1="126.8" x2="208.1" y2="91.8" stroke="#1f2937" stroke-width="1.3"/>
+  <!-- Line PQN through M -->
+  <line x1="88.8" y1="83.4" x2="154.3" y2="184.8" stroke="#b91c1c" stroke-width="1.5"/>
+  <!-- FN and NC -->
+  <line x1="208.1" y1="91.8" x2="154.3" y2="184.8" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="154.3" y1="184.8" x2="301.2" y2="145.5" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Radii IP, IQ, IS -->
+  <line x1="134.2" y1="109.7" x2="88.8" y2="83.4" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <line x1="134.2" y1="109.7" x2="139.5" y2="161.9" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <line x1="134.2" y1="109.7" x2="160.4" y2="64.2" stroke="#1d4ed8" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <!-- Key points -->
+  <circle cx="134.2" cy="109.7" r="2.5" fill="#1d4ed8"/>
+  <circle cx="88.8" cy="83.4" r="2.3" fill="#b91c1c"/>
+  <circle cx="139.5" cy="161.9" r="2.3" fill="#b91c1c"/>
+  <circle cx="160.4" cy="64.2" r="2.2" fill="#1d4ed8"/>
+  <circle cx="125.3" cy="140.0" r="2.5" fill="#b91c1c"/>
+  <circle cx="63.7" cy="126.8" r="2.3" fill="#1f2937"/>
+  <circle cx="208.1" cy="91.8" r="2.3" fill="#1f2937"/>
+  <circle cx="127.7" cy="163.1" r="2.2" fill="#1f2937"/>
+  <circle cx="154.3" cy="184.8" r="2.5" fill="#1f2937"/>
+  <circle cx="169.3" cy="158.9" r="2.2" fill="#6b7280"/>
+  <!-- Labels -->
+  <text x="111.0" y="28.0" fill="#1f2937" font-style="italic" font-weight="bold">A</text>
+  <text x="21.5" y="184.2" fill="#1f2937" font-style="italic" font-weight="bold">B</text>
+  <text x="308.2" y="150.5" fill="#1f2937" font-style="italic" font-weight="bold">C</text>
+  <text x="140.2" y="112.7" fill="#1d4ed8" font-style="italic" font-weight="bold">I</text>
+  <text x="73.8" y="81.4" fill="#b91c1c" font-style="italic">P</text>
+  <text x="133.5" y="177.9" fill="#b91c1c" font-style="italic">Q</text>
+  <text x="164.4" y="57.2" fill="#1d4ed8" font-style="italic">S</text>
+  <text x="214.1" y="85.8" fill="#1f2937" font-style="italic">F</text>
+  <text x="47.7" y="130.8" fill="#1f2937" font-style="italic">E</text>
+  <text x="109.3" y="144.0" fill="#b91c1c" font-style="italic" font-weight="bold">M</text>
+  <text x="115.7" y="179.1" fill="#1f2937" font-style="italic">H</text>
+  <text x="159.3" y="198.8" fill="#1f2937" font-style="italic">N</text>
+  <text x="176.3" y="172.9" fill="#6b7280" font-style="italic">R</text>
+</svg>

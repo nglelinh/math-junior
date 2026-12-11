@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+  <rect width="280" height="260" fill="#ffffff"/>
+  <line x1="55.0" y1="130.0" x2="219.5" y2="35.0" class="thin"/>
+  <line x1="55.0" y1="130.0" x2="219.5" y2="225.0" class="thin"/>
+  <line x1="55.0" y1="130.0" x2="95.0" y2="60.7" class="dash"/>
+  <line x1="55.0" y1="130.0" x2="95.0" y2="199.3" class="dash"/>
+  <path d="M 95.0,60.7 A 80,80 0 0,1 95.0,199.3" class="red" stroke-width="2.4"/>
+  <line x1="135.0" y1="130.0" x2="215.0" y2="130.0" class="red"/>
+  <line x1="55.0" y1="130.0" x2="135.0" y2="130.0" class="dash"/>
+  <circle cx="55.0" cy="130.0" r="2.5" class="pt"/>
+  <circle cx="95.0" cy="60.7" r="2.5" class="pt-red"/>
+  <circle cx="95.0" cy="199.3" r="2.5" class="pt-red"/>
+  <circle cx="135.0" cy="130.0" r="2.5" class="pt-red"/>
+  <circle cx="215.0" cy="130.0" r="2.5" class="pt-red"/>
+  <text x="42.0" y="135.0" class="lbl" text-anchor="middle">O</text>
+  <text x="227.5" y="35.0" class="lbl" text-anchor="middle">x</text>
+  <text x="227.5" y="229.0" class="lbl" text-anchor="middle">y</text>
+  <text x="101.0" y="52.7" class="lbl" text-anchor="middle">M'</text>
+  <text x="103.0" y="213.3" class="lbl" text-anchor="middle">M''</text>
+  <text x="141.0" y="120.0" class="lbl" text-anchor="middle">M₁</text>
+  <text x="221.0" y="120.0" class="lbl" text-anchor="middle">M₂</text>
+</svg>

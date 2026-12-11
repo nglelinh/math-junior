@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 178" width="100%" height="auto">
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #eff6ff; fill-opacity: 0.65; }
+    .fill-red { fill: #fef2f2; fill-opacity: 0.55; }
+    .pt { fill: #1e293b; }
+    .pt-red { fill: #b91c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #334155; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-weight: bold; fill: #0f172a; }
+  </style>
+  <rect x="15" y="15" width="72" height="58" class="line"/>
+  <line x1="51" y1="15" x2="51" y2="73" class="thin"/>
+  <line x1="15" y1="44" x2="87" y2="44" class="thin"/>
+  <text x="33" y="35" text-anchor="middle" class="lbl-rm">7</text>
+  <text x="69" y="35" text-anchor="middle" class="lbl-rm">9</text>
+  <text x="33" y="64" text-anchor="middle" class="lbl-rm">1</text>
+  <text x="69" y="64" text-anchor="middle" class="lbl-rm">3</text>
+  <rect x="111" y="15" width="72" height="58" class="line"/>
+  <line x1="147" y1="15" x2="147" y2="73" class="thin"/>
+  <line x1="111" y1="44" x2="183" y2="44" class="thin"/>
+  <text x="129" y="35" text-anchor="middle" class="lbl-rm">7</text>
+  <text x="165" y="35" text-anchor="middle" class="lbl-rm">8</text>
+  <text x="129" y="64" text-anchor="middle" class="lbl-rm">4</text>
+  <text x="165" y="64" text-anchor="middle" class="lbl-rm">5</text>
+  <rect x="207" y="15" width="72" height="58" class="line"/>
+  <line x1="243" y1="15" x2="243" y2="73" class="thin"/>
+  <line x1="207" y1="44" x2="279" y2="44" class="thin"/>
+  <text x="225" y="35" text-anchor="middle" class="lbl-rm">8</text>
+  <text x="261" y="35" text-anchor="middle" class="lbl-rm">9</text>
+  <text x="225" y="64" text-anchor="middle" class="lbl-rm">5</text>
+  <text x="261" y="64" text-anchor="middle" class="lbl-rm">6</text>
+  <rect x="303" y="15" width="72" height="58" class="line"/>
+  <line x1="339" y1="15" x2="339" y2="73" class="thin"/>
+  <line x1="303" y1="44" x2="375" y2="44" class="thin"/>
+  <text x="321" y="35" text-anchor="middle" class="lbl-rm">4</text>
+  <text x="357" y="35" text-anchor="middle" class="lbl-rm">5</text>
+  <text x="321" y="64" text-anchor="middle" class="lbl-rm">1</text>
+  <text x="357" y="64" text-anchor="middle" class="lbl-rm">2</text>
+  <rect x="399" y="15" width="72" height="58" class="line"/>
+  <line x1="435" y1="15" x2="435" y2="73" class="thin"/>
+  <line x1="399" y1="44" x2="471" y2="44" class="thin"/>
+  <text x="417" y="35" text-anchor="middle" class="lbl-rm">5</text>
+  <text x="453" y="35" text-anchor="middle" class="lbl-rm">6</text>
+  <text x="417" y="64" text-anchor="middle" class="lbl-rm">2</text>
+  <text x="453" y="64" text-anchor="middle" class="lbl-rm">3</text>
+  <rect x="15" y="99" width="72" height="58" class="line"/>
+  <line x1="51" y1="99" x2="51" y2="157" class="thin"/>
+  <line x1="15" y1="128" x2="87" y2="128" class="thin"/>
+  <text x="33" y="119" text-anchor="middle" class="lbl-rm">7</text>
+  <text x="69" y="119" text-anchor="middle" class="lbl-rm">8</text>
+  <text x="33" y="148" text-anchor="middle" class="lbl-rm">1</text>
+  <text x="69" y="148" text-anchor="middle" class="lbl-rm">2</text>
+  <rect x="111" y="99" width="72" height="58" class="line"/>
+  <line x1="147" y1="99" x2="147" y2="157" class="thin"/>
+  <line x1="111" y1="128" x2="183" y2="128" class="thin"/>
+  <text x="129" y="119" text-anchor="middle" class="lbl-rm">8</text>
+  <text x="165" y="119" text-anchor="middle" class="lbl-rm">9</text>
+  <text x="129" y="148" text-anchor="middle" class="lbl-rm">2</text>
+  <text x="165" y="148" text-anchor="middle" class="lbl-rm">3</text>
+  <rect x="207" y="99" width="72" height="58" class="line"/>
+  <line x1="243" y1="99" x2="243" y2="157" class="thin"/>
+  <line x1="207" y1="128" x2="279" y2="128" class="thin"/>
+  <text x="225" y="119" text-anchor="middle" class="lbl-rm">7</text>
+  <text x="261" y="119" text-anchor="middle" class="lbl-rm">9</text>
+  <text x="225" y="148" text-anchor="middle" class="lbl-rm">4</text>
+  <text x="261" y="148" text-anchor="middle" class="lbl-rm">6</text>
+  <rect x="303" y="99" width="72" height="58" class="line"/>
+  <line x1="339" y1="99" x2="339" y2="157" class="thin"/>
+  <line x1="303" y1="128" x2="375" y2="128" class="thin"/>
+  <text x="321" y="119" text-anchor="middle" class="lbl-rm">4</text>
+  <text x="357" y="119" text-anchor="middle" class="lbl-rm">6</text>
+  <text x="321" y="148" text-anchor="middle" class="lbl-rm">1</text>
+  <text x="357" y="148" text-anchor="middle" class="lbl-rm">3</text>
+  <polygon points="435,94 469,128 435,162 401,128" class="line"/>
+  <line x1="418.0" y1="111.0" x2="452.0" y2="145.0" class="thin"/>
+  <line x1="452.0" y1="111.0" x2="418.0" y2="145.0" class="thin"/>
+  <text x="435" y="114" text-anchor="middle" class="lbl-rm">8</text>
+  <text x="419" y="133" text-anchor="middle" class="lbl-rm">4</text>
+  <text x="451" y="133" text-anchor="middle" class="lbl-rm">6</text>
+  <text x="435" y="151" text-anchor="middle" class="lbl-rm">2</text>
+</svg>

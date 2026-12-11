@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 145" width="320" height="145" font-family="serif" font-size="14">
+  <rect width="320" height="145" fill="#fffdf8" rx="6"/>
+
+  <defs>
+    <marker id="arrL" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <!-- Optical axis -->
+  <line x1="20" y1="75" x2="295" y2="75" stroke="#1f2937" stroke-width="1.4"/>
+  <!-- Source S -->
+  <circle cx="52" cy="75" r="3.5" fill="#b91c1c"/>
+  <text x="46" y="62" font-style="italic" font-weight="bold" fill="#b91c1c">S</text>
+  <!-- Converging Lens L at x=165 -->
+  <line x1="165" y1="25" x2="165" y2="125" stroke="#b91c1c" stroke-width="2" marker-start="url(#arrL)" marker-end="url(#arrL)"/>
+  <text x="172" y="68" font-style="italic">O&#x2081;</text>
+  <text x="148" y="122" font-style="italic" fill="#b91c1c">L</text>
+  <!-- Concave mirror G at x=268 -->
+  <path d="M 255 24 Q 276 75 255 126" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+  <!-- Hatching behind mirror -->
+  <line x1="262" y1="32" x2="270" y2="27" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="266" y1="48" x2="274" y2="43" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="268" y1="65" x2="276" y2="60" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="268" y1="84" x2="276" y2="79" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="265" y1="102" x2="273" y2="97" stroke="#6b7280" stroke-width="1.1"/>
+  <line x1="260" y1="118" x2="268" y2="113" stroke="#6b7280" stroke-width="1.1"/>
+  <text x="278" y="68" font-style="italic">O&#x2082;</text>
+  <text x="276" y="122" font-style="italic" fill="#1d4ed8">G</text>
+
+</svg>

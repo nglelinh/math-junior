@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 145" width="100%" height="auto">
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #eff6ff; fill-opacity: 0.65; }
+    .fill-red { fill: #fef2f2; fill-opacity: 0.55; }
+    .pt { fill: #1e293b; }
+    .pt-red { fill: #b91c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #334155; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-weight: bold; fill: #0f172a; }
+  </style>
+  <rect x="30" y="15" width="48" height="38" class="line"/>
+  <text x="54.0" y="39" text-anchor="middle" class="lbl-b">7</text>
+  <rect x="78" y="15" width="48" height="38" class="line"/>
+  <text x="102.0" y="39" text-anchor="middle" class="lbl-b">8</text>
+  <rect x="126" y="15" width="48" height="38" class="line"/>
+  <text x="150.0" y="39" text-anchor="middle" class="lbl-b">9</text>
+  <rect x="30" y="53" width="48" height="38" class="line"/>
+  <text x="54.0" y="77" text-anchor="middle" class="lbl-b">4</text>
+  <rect x="78" y="53" width="48" height="38" class="line"/>
+  <text x="102.0" y="77" text-anchor="middle" class="lbl-b">5</text>
+  <rect x="126" y="53" width="48" height="38" class="line"/>
+  <text x="150.0" y="77" text-anchor="middle" class="lbl-b">6</text>
+  <rect x="30" y="91" width="48" height="38" class="line"/>
+  <text x="54.0" y="115" text-anchor="middle" class="lbl-b">1</text>
+  <rect x="78" y="91" width="48" height="38" class="line"/>
+  <text x="102.0" y="115" text-anchor="middle" class="lbl-b">2</text>
+  <rect x="126" y="91" width="48" height="38" class="line"/>
+  <text x="150.0" y="115" text-anchor="middle" class="lbl-b">3</text>
+  <line x1="42" y1="25" x2="162" y2="119" class="accent" stroke-opacity="0.5"/>
+  <line x1="162" y1="25" x2="42" y2="119" class="blue" stroke-opacity="0.5"/>
+</svg>

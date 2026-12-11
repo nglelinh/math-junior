@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220" font-family="serif" font-size="14">
+  <rect width="300" height="220" fill="#fffdf8" rx="6"/>
+  <!-- Axes -->
+  <line x1="35" y1="185" x2="280" y2="185" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="55" y1="205" x2="55" y2="25" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="280,185 272,181 272,189" fill="#1f2937"/>
+  <polygon points="55,25 51,33 59,33" fill="#1f2937"/>
+  <!-- Dashed projections -->
+  <line x1="95" y1="125" x2="95" y2="185" stroke="#6b7280" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="55" y1="125" x2="95" y2="125" stroke="#6b7280" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="170" y1="125" x2="170" y2="185" stroke="#6b7280" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="245" y1="65" x2="245" y2="185" stroke="#6b7280" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="55" y1="65" x2="245" y2="65" stroke="#6b7280" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <!-- Curve A=(95,125) to B=(245,65) with control (170,155): P(0.5)=(170, 125) -->
+  <path d="M 95,125 Q 170,155 245,65" fill="none" stroke="#1d4ed8" stroke-width="2.0"/>
+  <!-- Secant AB -->
+  <line x1="95" y1="125" x2="245" y2="65" stroke="#1f2937" stroke-width="1.4"/>
+  <!-- Tangent at M0=(170, 125) parallel to AB (slope dy/dx = -60/150 = -0.4) -->
+  <line x1="108" y1="149.8" x2="262" y2="88.2" stroke="#b91c1c" stroke-width="1.5"/>
+  <!-- Points -->
+  <circle cx="95" cy="125" r="2.8" fill="#1d4ed8"/>
+  <circle cx="245" cy="65" r="2.8" fill="#1d4ed8"/>
+  <circle cx="170" cy="125" r="3.0" fill="#b91c1c"/>
+  <!-- Labels -->
+  <text x="38" y="201" font-style="italic" fill="#1f2937">O</text>
+  <text x="272" y="202" font-style="italic" fill="#1f2937">x</text>
+  <text x="64" y="34" font-style="italic" fill="#1f2937">y</text>
+  <text x="91" y="202" font-style="italic" fill="#1f2937">a</text>
+  <text x="166" y="202" font-style="italic" fill="#b91c1c">c</text>
+  <text x="241" y="202" font-style="italic" fill="#1f2937">b</text>
+  <text x="22" y="130" font-style="italic" fill="#1f2937" font-size="13">f(a)</text>
+  <text x="22" y="70" font-style="italic" fill="#1f2937" font-size="13">f(b)</text>
+  <text x="86" y="114" font-style="italic" fill="#1d4ed8">A</text>
+  <text x="247" y="57" font-style="italic" fill="#1d4ed8">B</text>
+  <text x="163" y="115" font-style="italic" fill="#b91c1c">M&#x2080;</text>
+</svg>

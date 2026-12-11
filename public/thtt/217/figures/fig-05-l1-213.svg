@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="280" height="230" font-family="serif" font-size="14">
+  <rect width="280" height="230" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="arr-b" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0,0 8,3 0,6" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-r" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0,0 8,3 0,6" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-k" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0,0 8,3 0,6" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <!-- Horizontal base & inclined plane -->
+  <line x1="65" y1="205" x2="175" y2="205" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="78" y1="205" x2="210" y2="55" stroke="#6b7280" stroke-width="1.2"/>
+  <!-- Origin O = (190, 78) -->
+  <!-- g downward from (190, 78) to (190, 198) -->
+  <line x1="190" y1="78" x2="190" y2="195" stroke="#1f2937" stroke-width="1.7" marker-end="url(#arr-k)"/>
+  <!-- t upward-left from (190, 195) to (115, 163)? Wait: a = t + g!
+       From O=(190, 78): g goes down to G=(190, 195).
+       From G=(190, 195): t goes up-left at angle beta=30 deg from vertical to A=(128, 148) on the slope!
+       Let's check: slope from (190,78) down-left at alpha=48 deg from horizontal -> vector a goes from (190,78) to (128,148).
+       Then O->G is g (down), G->A is t (up-left), O->A is a (down-left along slope). -->
+  <line x1="190" y1="78" x2="128" y2="148" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr-r)"/>
+  <line x1="190" y1="195" x2="128" y2="148" stroke="#1d4ed8" stroke-width="1.7" marker-end="url(#arr-b)"/>
+  <!-- Vertical dashed line at A=(128,148) and horizontal at O=(190,78) -->
+  <line x1="128" y1="42" x2="128" y2="165" stroke="#6b7280" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <line x1="85" y1="78" x2="225" y2="78" stroke="#6b7280" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <!-- Angle arcs -->
+  <path d="M 103,205 A 25,25 0 0,0 95,186" fill="none" stroke="#1f2937" stroke-width="1.1"/>
+  <path d="M 190,104 A 26,26 0 0,1 172,98" fill="none" stroke="#1f2937" stroke-width="1.1"/>
+  <path d="M 190,168 A 27,27 0 0,0 169,179" fill="none" stroke="#1d4ed8" stroke-width="1.1"/>
+  <!-- Labels -->
+  <text x="108" y="201" font-style="italic" fill="#1f2937" font-size="13">&#x03B1;</text>
+  <text x="172" y="114" font-style="italic" fill="#1f2937" font-size="13">&#x03B1;&#x2032;</text>
+  <text x="173" y="167" font-style="italic" fill="#1d4ed8" font-size="13">&#x03B2;</text>
+  <text x="198" y="145" font-style="italic" font-weight="bold" fill="#1f2937">g</text>
+  <text x="142" y="106" font-style="italic" font-weight="bold" fill="#b91c1c">a</text>
+  <text x="143" y="184" font-style="italic" font-weight="bold" fill="#1d4ed8">t</text>
+</svg>

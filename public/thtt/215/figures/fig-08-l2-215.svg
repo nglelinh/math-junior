@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 270" width="430" height="270" font-family="serif" font-size="13">
+  <rect width="430" height="270" fill="#fffdf8" rx="6"/>
+  <!-- Top wire with R4 -->
+  <line x1="60" y1="35" x2="185" y2="35" stroke="#1f2937" stroke-width="1.6"/>
+  <rect x="185" y="27" width="46" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="231" y1="35" x2="365" y2="35" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Left vertical bus & Right vertical bus -->
+  <line x1="60" y1="35" x2="60" y2="245" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="365" y1="35" x2="365" y2="185" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Middle vertical bus between left block and right block -->
+  <line x1="215" y1="95" x2="215" y2="245" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Branch E1 (y=95): left=60 to mid=215 -->
+  <line x1="60" y1="95" x2="132" y2="95" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="132" y1="81" x2="132" y2="109" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="142" y1="88" x2="142" y2="102" stroke="#b91c1c" stroke-width="3.0"/>
+  <line x1="142" y1="95" x2="215" y2="95" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Switch K between mid=215 and right loop (x=275) at y=95 -->
+  <line x1="215" y1="95" x2="240" y2="95" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="240" y1="95" x2="266" y2="82" stroke="#1d4ed8" stroke-width="1.8"/>
+  <circle cx="240" cy="95" r="2.5" fill="#1f2937"/>
+  <circle cx="268" cy="95" r="2.5" fill="#1f2937"/>
+  <line x1="268" y1="95" x2="315" y2="95" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Branch E2 at y=95 from 315 to 365 -->
+  <line x1="315" y1="81" x2="315" y2="109" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="325" y1="88" x2="325" y2="102" stroke="#b91c1c" stroke-width="3.0"/>
+  <line x1="325" y1="95" x2="365" y2="95" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Galvanometer G loop below E2 -->
+  <line x1="280" y1="95" x2="280" y2="185" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="280" y1="185" x2="310" y2="185" stroke="#1f2937" stroke-width="1.6"/>
+  <circle cx="323" cy="185" r="13" fill="#fffdf8" stroke="#047857" stroke-width="1.7"/>
+  <line x1="336" y1="185" x2="365" y2="185" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- R1 at y=145 -->
+  <line x1="60" y1="145" x2="115" y2="145" stroke="#1f2937" stroke-width="1.6"/>
+  <rect x="115" y="137" width="46" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="161" y1="145" x2="215" y2="145" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- R2 at y=195 -->
+  <line x1="60" y1="195" x2="115" y2="195" stroke="#1f2937" stroke-width="1.6"/>
+  <rect x="115" y="187" width="46" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="161" y1="195" x2="215" y2="195" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- R3 at y=245 -->
+  <line x1="60" y1="245" x2="115" y2="245" stroke="#1f2937" stroke-width="1.6"/>
+  <rect x="115" y="237" width="46" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="161" y1="245" x2="215" y2="245" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Junction dots -->
+  <circle cx="60" cy="95" r="2.6" fill="#1f2937"/>
+  <circle cx="60" cy="145" r="2.6" fill="#1f2937"/>
+  <circle cx="60" cy="195" r="2.6" fill="#1f2937"/>
+  <circle cx="215" cy="95" r="2.6" fill="#1f2937"/>
+  <circle cx="215" cy="145" r="2.6" fill="#1f2937"/>
+  <circle cx="215" cy="195" r="2.6" fill="#1f2937"/>
+  <circle cx="280" cy="95" r="2.6" fill="#1f2937"/>
+  <circle cx="365" cy="95" r="2.6" fill="#1f2937"/>
+  <!-- Labels -->
+  <text x="176" y="19" fill="#1f2937">R&#x2084; = 6&#x2126;</text>
+  <text x="84" y="74" fill="#b91c1c">E&#x2081; = 60V, r&#x2081; = 30&#x2126;</text>
+  <text x="272" y="74" fill="#b91c1c">E&#x2082; = 20V, r&#x2082; = 10&#x2126;</text>
+  <text x="247" y="114" fill="#1d4ed8" font-style="italic" font-weight="bold">K</text>
+  <text x="318" y="190" fill="#047857" font-weight="bold">G</text>
+  <text x="300" y="216" fill="#047857">g = 10&#x2126;</text>
+  <text x="110" y="131" fill="#1f2937">R&#x2081; = 18&#x2126;</text>
+  <text x="110" y="181" fill="#1f2937">R&#x2082; = 45&#x2126;</text>
+  <text x="110" y="231" fill="#1f2937">R&#x2083; = 90&#x2126;</text>
+</svg>

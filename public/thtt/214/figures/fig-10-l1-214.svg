@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="100%" height="auto">
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #eff6ff; fill-opacity: 0.65; }
+    .fill-red { fill: #fef2f2; fill-opacity: 0.55; }
+    .pt { fill: #1e293b; }
+    .pt-red { fill: #b91c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #334155; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-weight: bold; fill: #0f172a; }
+  </style>
+  <!-- Table surface -->
+  <line x1="25" y1="90" x2="315" y2="90" class="line"/>
+  <line x1="35" y1="90" x2="35" y2="175" class="thin"/>
+  <line x1="305" y1="90" x2="305" y2="175" class="thin"/>
+  <!-- Block m2 on left with pulley -->
+  <rect x="65" y="64" width="44" height="26" class="line fill-soft"/>
+  <text x="87" y="81" text-anchor="middle" class="lbl-sm">m<tspan dy="3" font-size="9">2</tspan></text>
+  <!-- Pulley at top-left edge of m2 -->
+  <circle cx="65" cy="64" r="7" class="line" style="fill:#fff;"/>
+  <!-- Block m3 on right -->
+  <rect x="235" y="64" width="44" height="26" class="line fill-soft"/>
+  <text x="257" y="81" text-anchor="middle" class="lbl-sm">m<tspan dy="3" font-size="9">3</tspan></text>
+  <!-- Horizontal string from pulley to m3 -->
+  <line x1="65" y1="57" x2="235" y2="74" class="accent"/>
+  <!-- Vertical dashed reference -->
+  <line x1="58" y1="64" x2="58" y2="160" class="dash"/>
+  <!-- Hanging string deflected 30 deg to the right (or left) -->
+  <line x1="58" y1="64" x2="96" y2="152" class="accent"/>
+  <circle cx="96" cy="152" r="7" class="line fill-red"/>
+  <text x="108" y="156" class="lbl-sm">m<tspan dy="3" font-size="9">1</tspan></text>
+  <path d="M 58 106 A 42 42 0 0 0 76 102" class="thin"/>
+  <text x="64" y="122" class="lbl-sm">30°</text>
+</svg>

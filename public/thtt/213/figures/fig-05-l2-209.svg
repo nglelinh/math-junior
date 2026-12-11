@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" font-family="serif" font-size="14">
+  <rect width="320" height="220" fill="#fffdf8" rx="6"/>
+  <!-- Main outer wires -->
+  <!-- Top wire from left (x=45,y=45) to + terminal (100,45), gap to - terminal (125,45), to r (155..205,45), to M (255,45) -->
+  <line x1="45" y1="45" x2="100" y2="45" stroke="#1f2937" stroke-width="1.7"/>
+  <line x1="125" y1="45" x2="155" y2="45" stroke="#1f2937" stroke-width="1.7"/>
+  <line x1="205" y1="45" x2="255" y2="45" stroke="#1f2937" stroke-width="1.7"/>
+  <!-- Left vertical wire x=45 from y=45 to y=175 -->
+  <line x1="45" y1="45" x2="45" y2="175" stroke="#1f2937" stroke-width="1.7"/>
+  <!-- Bottom wire y=175 from x=45 to R2 (95..145) to N (255,175) -->
+  <line x1="45" y1="175" x2="95" y2="175" stroke="#1f2937" stroke-width="1.7"/>
+  <line x1="145" y1="175" x2="255" y2="175" stroke="#1f2937" stroke-width="1.7"/>
+  <!-- Right vertical wire from M(255,45) to N(255,175) with resistor bar MN -->
+  <line x1="255" y1="45" x2="255" y2="62" stroke="#1f2937" stroke-width="1.7"/>
+  <rect x="249" y="62" width="12" height="96" fill="#fef3c7" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="255" y1="158" x2="255" y2="175" stroke="#1f2937" stroke-width="1.7"/>
+  <!-- Lamp branch from (100,45) down to (100,120) -->
+  <line x1="100" y1="45" x2="100" y2="68" stroke="#1f2937" stroke-width="1.7"/>
+  <circle cx="100" cy="82" r="14" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.6"/>
+  <line x1="90" y1="72" x2="110" y2="92" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="110" y1="72" x2="90" y2="92" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="100" y1="96" x2="100" y2="120" stroke="#1f2937" stroke-width="1.7"/>
+  <!-- Middle branch y=120 from left wire (45,120) through R1 (95..145), Ammeter (172,120), to slider C (249,120) -->
+  <line x1="45" y1="120" x2="95" y2="120" stroke="#1f2937" stroke-width="1.7"/>
+  <rect x="95" y="112" width="50" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="145" y1="120" x2="158" y2="120" stroke="#1f2937" stroke-width="1.7"/>
+  <circle cx="172" cy="120" r="14" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text x="167" y="125" fill="#1d4ed8" font-weight="bold" font-size="14">A</text>
+  <line x1="186" y1="120" x2="244" y2="120" stroke="#1f2937" stroke-width="1.7"/>
+  <!-- Slider arrow pointing to MN -->
+  <polygon points="249,120 241,115 241,125" fill="#1f2937"/>
+  <!-- Resistors r and R2 -->
+  <rect x="155" y="37" width="50" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <rect x="95" y="167" width="50" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Source terminals U -->
+  <circle cx="100" cy="45" r="3.5" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <circle cx="125" cy="45" r="3.5" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Junction dots -->
+  <circle cx="45" cy="120" r="2.8" fill="#1f2937"/>
+  <circle cx="100" cy="120" r="2.8" fill="#1f2937"/>
+  <!-- Labels -->
+  <text x="107" y="30" fill="#1f2937" font-style="italic" font-weight="bold">U</text>
+  <text x="86" y="61" fill="#1f2937" font-size="13">+</text>
+  <text x="128" y="61" fill="#1f2937" font-size="14">&#x2212;</text>
+  <text x="176" y="30" fill="#1f2937" font-style="italic">r</text>
+  <text x="112" y="106" fill="#1f2937" font-style="italic">R&#x2081;</text>
+  <text x="193" y="113" fill="#1d4ed8" font-style="italic">I&#x2090;</text>
+  <text x="112" y="161" fill="#1f2937" font-style="italic">R&#x2082;</text>
+  <text x="266" y="68" fill="#1f2937" font-style="italic" font-weight="bold">M</text>
+  <text x="266" y="124" fill="#b91c1c" font-style="italic" font-weight="bold">C</text>
+  <text x="266" y="172" fill="#1f2937" font-style="italic" font-weight="bold">N</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150" width="320" height="150" font-family="serif" font-size="14">
+  <rect width="320" height="150" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <!-- Horizontal reference line -->
+  <line x1="40" y1="125" x2="180" y2="125" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Conveyor belt rotated -14 deg around (65, 110) -->
+  <g transform="translate(65,110) rotate(-14)">
+    <rect x="-15" y="-14" width="210" height="28" rx="14" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+    <circle cx="0" cy="0" r="8" fill="#fff" stroke="#1d4ed8" stroke-width="1.4"/>
+    <circle cx="180" cy="0" r="8" fill="#fff" stroke="#1d4ed8" stroke-width="1.4"/>
+    <!-- Brick on top -->
+    <rect x="120" y="-32" width="36" height="18" fill="#fef3c7" stroke="#1f2937" stroke-width="1.6"/>
+    <!-- String tied to top post -->
+    <line x1="156" y1="-23" x2="195" y2="-23" stroke="#b91c1c" stroke-width="1.4"/>
+    <line x1="195" y1="-34" x2="195" y2="-14" stroke="#1f2937" stroke-width="2"/>
+    <!-- Velocity arrow -->
+    <line x1="105" y1="-3" x2="55" y2="-3" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr-b)"/>
+    <text x="72" y="10" fill="#1d4ed8" font-style="italic" font-size="13">v&#x2080;</text>
+    <text x="132" y="-37" fill="#1f2937" font-style="italic" font-size="13">m</text>
+    <text x="133" y="-19" fill="#b91c1c" font-style="italic" font-size="12">&#x03BC;</text>
+  </g>
+  <!-- Angle alpha arc -->
+  <path d="M 115 125 A 50 50 0 0 0 113 112" fill="none" stroke="#1f2937" stroke-width="1.2"/>
+  <text x="122" y="120" fill="#1f2937" font-style="italic">&#x03B1;</text>
+</svg>

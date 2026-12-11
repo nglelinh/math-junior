@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+  <rect width="300" height="260" fill="#ffffff"/>
+  <line x1="39.0" y1="225.0" x2="263.0" y2="225.0" class="line"/>
+  <line x1="55.0" y1="241.0" x2="55.0" y2="17.0" class="line"/>
+  <circle cx="151.0" cy="97.0" r="64" class="line"/>
+  <line x1="55.0" y1="225.0" x2="240.6" y2="39.4" class="dash"/>
+  <line x1="55.0" y1="193.0" x2="221.4" y2="26.6" class="accent"/>
+  <line x1="55.0" y1="91.5" x2="188.5" y2="225.0" class="red"/>
+  <line x1="55.0" y1="97.0" x2="151.0" y2="97.0" class="thin"/>
+  <line x1="151.0" y1="225.0" x2="151.0" y2="97.0" class="thin"/>
+  <circle cx="151.0" cy="97.0" r="2.5" class="pt"/>
+  <circle cx="105.7" cy="142.3" r="2.5" class="pt-red"/>
+  <circle cx="60.5" cy="97.0" r="2.5" class="pt"/>
+  <circle cx="151.0" cy="187.5" r="2.5" class="pt"/>
+  <text x="43.0" y="241.0" class="lbl" text-anchor="middle">O</text>
+  <text x="266.2" y="229.0" class="lbl" text-anchor="middle">x</text>
+  <text x="45.0" y="17.8" class="lbl" text-anchor="middle">y</text>
+  <text x="161.0" y="89.0" class="lbl" text-anchor="middle">C</text>
+  <text x="91.7" y="156.3" class="lbl" text-anchor="middle">M</text>
+  <text x="54.5" y="87.0" class="lbl" text-anchor="middle">E</text>
+  <text x="161.0" y="197.5" class="lbl" text-anchor="middle">F</text>
+  <text x="227.8" y="61.8" class="lbl-sm" text-anchor="middle">y = x</text>
+  <text x="199.0" y="29.8" class="lbl-sm" text-anchor="middle">y = x + 1</text>
+  <text x="211.8" y="202.6" class="lbl-sm" text-anchor="middle">y = −x + 7 − 2√2</text>
+</svg>

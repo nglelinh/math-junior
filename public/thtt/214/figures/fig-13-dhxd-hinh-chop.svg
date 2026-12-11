@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 265" width="100%" height="auto">
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #eff6ff; fill-opacity: 0.65; }
+    .fill-red { fill: #fef2f2; fill-opacity: 0.55; }
+    .pt { fill: #1e293b; }
+    .pt-red { fill: #b91c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #334155; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-weight: bold; fill: #0f172a; }
+  </style>
+  <!-- Base edges -->
+  <line x1="75" y1="195" x2="155" y2="238" class="line"/>
+  <line x1="155" y1="238" x2="245" y2="178" class="line"/>
+  <line x1="245" y1="178" x2="145" y2="148" class="dash"/>
+  <line x1="145" y1="148" x2="75" y2="195" class="dash"/>
+  <!-- Lateral edges -->
+  <line x1="75" y1="25" x2="75" y2="195" class="line"/>
+  <line x1="75" y1="25" x2="155" y2="238" class="line"/>
+  <line x1="75" y1="25" x2="245" y2="178" class="line"/>
+  <line x1="75" y1="25" x2="145" y2="148" class="dash"/>
+  <!-- Section AB'C'D' -->
+  <polygon points="75,195 124.6,157.1 163.4,104.6 114.2,93.9" class="blue fill-soft"/>
+  <line x1="75" y1="195" x2="163.4" y2="104.6" class="dash"/>
+  <line x1="124.6" y1="157.1" x2="114.2" y2="93.9" class="dash"/>
+    <circle cx="124.6" cy="157.1" r="2.6" class="pt-red"/>   <circle cx="163.4" cy="104.6" r="2.6" class="pt-red"/>   <circle cx="114.2" cy="93.9" r="2.6" class="pt-red"/>
+  <text x="61" y="31" class="lbl">S</text>
+  <text x="59" y="201" class="lbl">A</text>
+  <text x="151" y="254" class="lbl">B</text>
+  <text x="251" y="184" class="lbl">C</text>
+  <text x="151" y="144" class="lbl">D</text>
+  <text x="130.6" y="165.1" class="lbl">B'</text>
+  <text x="170.4" y="100.6" class="lbl">C'</text>
+  <text x="96.2" y="89.9" class="lbl">D'</text>
+</svg>

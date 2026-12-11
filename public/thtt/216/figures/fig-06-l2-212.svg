@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260" font-family="serif" font-size="13">
+  <rect width="280" height="260" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="arr-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <!-- Left & right vertical rails -->
+  <line x1="65" y1="35" x2="65" y2="215" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="230" y1="35" x2="230" y2="215" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Top source branch (E, r) -->
+  <line x1="65" y1="35" x2="140" y2="35" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="140" y1="22" x2="140" y2="48" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="148" y1="28" x2="148" y2="42" stroke="#1f2937" stroke-width="3.2"/>
+  <line x1="148" y1="35" x2="230" y2="35" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="132" y="18" fill="#1f2937" font-style="italic">E, r</text>
+  <!-- Voltmeter branch -->
+  <line x1="65" y1="80" x2="132" y2="80" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="147" cy="80" r="15" fill="#fff" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text x="142" y="85" fill="#1d4ed8" font-weight="bold">V</text>
+  <line x1="162" y1="80" x2="230" y2="80" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- K1 + R1 branch -->
+  <line x1="65" y1="125" x2="122" y2="125" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- Switch K1 on left rail between 80 and 125 -->
+  <circle cx="65" cy="96" r="2.5" fill="#1f2937"/>
+  <circle cx="65" cy="112" r="2.5" fill="#1f2937"/>
+  <line x1="65" y1="96" x2="54" y2="110" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="34" y="108" fill="#b91c1c" font-style="italic">K<tspan dy="3" font-size="10">1</tspan></text>
+  <rect x="122" y="116" width="52" height="18" fill="#fff" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="140" y="112" fill="#1f2937" font-style="italic">R<tspan dy="3" font-size="10">1</tspan></text>
+  <line x1="174" y1="125" x2="230" y2="125" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- K2 + R2 branch -->
+  <circle cx="65" cy="142" r="2.5" fill="#1f2937"/>
+  <circle cx="65" cy="158" r="2.5" fill="#1f2937"/>
+  <line x1="65" y1="142" x2="54" y2="156" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="34" y="154" fill="#b91c1c" font-style="italic">K<tspan dy="3" font-size="10">2</tspan></text>
+  <line x1="65" y1="170" x2="122" y2="170" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="122" y="161" width="52" height="18" fill="#fff" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="140" y="157" fill="#1f2937" font-style="italic">R<tspan dy="3" font-size="10">2</tspan></text>
+  <line x1="174" y1="170" x2="230" y2="170" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- K3 + Rheostat R3 branch -->
+  <circle cx="65" cy="186" r="2.5" fill="#1f2937"/>
+  <circle cx="65" cy="202" r="2.5" fill="#1f2937"/>
+  <line x1="65" y1="186" x2="54" y2="200" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="34" y="198" fill="#b91c1c" font-style="italic">K<tspan dy="3" font-size="10">3</tspan></text>
+  <line x1="65" y1="215" x2="122" y2="215" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="122" y="206" width="52" height="18" fill="#fff" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="174" y1="215" x2="230" y2="215" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- Slider C -->
+  <line x1="150" y1="193" x2="150" y2="205" stroke="#1f2937" stroke-width="1.5" marker-end="url(#arr-k)"/>
+  <line x1="150" y1="193" x2="230" y2="193" stroke="#1f2937" stroke-width="1.4"/>
+  <text x="155" y="190" fill="#1f2937" font-style="italic">C</text>
+  <text x="140" y="242" fill="#1f2937" font-style="italic">R<tspan dy="3" font-size="10">3</tspan></text>
+  <!-- Junction dots -->
+  <circle cx="65" cy="80" r="2.5" fill="#1f2937"/>
+  <circle cx="230" cy="80" r="2.5" fill="#1f2937"/>
+  <circle cx="230" cy="125" r="2.5" fill="#1f2937"/>
+  <circle cx="230" cy="170" r="2.5" fill="#1f2937"/>
+  <circle cx="230" cy="193" r="2.5" fill="#1f2937"/>
+</svg>

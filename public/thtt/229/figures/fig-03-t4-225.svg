@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="100%">
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #eff6ff; fill-opacity: 0.45; }
+    .fill-sec { fill: #fee2e2; fill-opacity: 0.45; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .sub { font-size: 11px; baseline-shift: sub; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Lines -->
+  <line x1="40" y1="125" x2="265" y2="125" class="thin"/>
+  <polygon points="150,125 60,220 265,220" class="fill-soft"/>
+  <line x1="60" y1="220" x2="265" y2="220" class="line"/>
+  <line x1="60" y1="220" x2="150" y2="125" class="line"/>
+  <line x1="150" y1="125" x2="265" y2="220" class="line"/>
+  <!-- D symmetric to B across Ax -->
+  <line x1="60" y1="30" x2="60" y2="220" class="blue"/>
+  <line x1="60" y1="30" x2="150" y2="125" class="blue"/>
+  <line x1="60" y1="30" x2="265" y2="220" class="accent"/>
+  <!-- Right angle mark at B -->
+  <polyline points="60,208 72,208 72,220" class="thin"/>
+  <!-- Right angle mark at intersection of BD and Ax -->
+  <polyline points="60,115 70,115 70,125" class="thin"/>
+  <!-- Points -->
+  <circle cx="150" cy="125" r="2.8" class="pt"/>
+  <circle cx="60" cy="220" r="2.8" class="pt"/>
+  <circle cx="265" cy="220" r="2.8" class="pt"/>
+  <circle cx="60" cy="30" r="2.8" class="pt"/>
+  <!-- Labels -->
+  <text x="52" y="24" class="lbl">D</text>
+  <text x="155" y="118" class="lbl">A</text>
+  <text x="255" y="118" class="lbl">x</text>
+  <text x="45" y="234" class="lbl">B</text>
+  <text x="272" y="234" class="lbl">C</text>
+
+</svg>

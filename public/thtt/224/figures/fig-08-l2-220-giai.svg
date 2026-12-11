@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 330" width="420" height="330" font-family="serif" font-size="12.5">
+  <rect width="420" height="330" fill="#fffdf8" rx="6"/>
+  <!-- Case 1: Series E2 = 1V, V = 7V -->
+  <g transform="translate(0, 0)">
+    <text x="12" y="55" font-weight="bold" fill="#475569">TH1</text>
+    <line x1="65" y1="24" x2="128" y2="24" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="152" y1="24" x2="310" y2="24" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="65" y1="90" x2="310" y2="90" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="65" y1="24" x2="65" y2="52" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="65" y1="62" x2="65" y2="90" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="53" y1="52" x2="77" y2="52" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="59" y1="60" x2="71" y2="60" stroke="#1f2937" stroke-width="2.8"/>
+    <circle cx="140" cy="24" r="12" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.5"/>
+    <text x="135" y="28" font-weight="bold" fill="#b91c1c">A</text>
+    <line x1="190" y1="24" x2="190" y2="45" stroke="#1f2937" stroke-width="1.4"/>
+    <line x1="190" y1="69" x2="190" y2="90" stroke="#1f2937" stroke-width="1.4"/>
+    <circle cx="190" cy="57" r="12" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="185" y="61" font-weight="bold" fill="#1d4ed8">V</text>
+    <!-- R and E2 in series -->
+    <line x1="310" y1="24" x2="310" y2="34" stroke="#1f2937" stroke-width="1.5"/>
+    <rect x="303" y="34" width="14" height="24" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="310" y1="58" x2="310" y2="70" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="298" y1="70" x2="322" y2="70" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="304" y1="78" x2="316" y2="78" stroke="#1f2937" stroke-width="2.8"/>
+    <line x1="310" y1="78" x2="310" y2="90" stroke="#1f2937" stroke-width="1.5"/>
+    <text x="78" y="64" font-style="italic" fill="#1f2937">E<tspan dy="2" font-size="9">1</tspan><tspan dy="-2">, r</tspan><tspan dy="2" font-size="9">1</tspan></text>
+    <text x="157" y="18" fill="#b91c1c">2A →</text>
+    <text x="206" y="61" fill="#1d4ed8">7V</text>
+    <text x="323" y="50" font-style="italic" fill="#1f2937">R</text>
+    <text x="328" y="80" font-style="italic" fill="#0f766e">E<tspan dy="2" font-size="9">2</tspan><tspan dy="-2"> = 1V</tspan></text>
+  </g>
+  <!-- Case 2: Series reversed E2 = 31V, V = 23V -->
+  <g transform="translate(0, 108)">
+    <text x="12" y="55" font-weight="bold" fill="#475569">TH2</text>
+    <line x1="65" y1="24" x2="128" y2="24" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="152" y1="24" x2="310" y2="24" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="65" y1="90" x2="310" y2="90" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="65" y1="24" x2="65" y2="52" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="65" y1="62" x2="65" y2="90" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="53" y1="52" x2="77" y2="52" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="59" y1="60" x2="71" y2="60" stroke="#1f2937" stroke-width="2.8"/>
+    <circle cx="140" cy="24" r="12" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.5"/>
+    <text x="135" y="28" font-weight="bold" fill="#b91c1c">A</text>
+    <line x1="190" y1="24" x2="190" y2="45" stroke="#1f2937" stroke-width="1.4"/>
+    <line x1="190" y1="69" x2="190" y2="90" stroke="#1f2937" stroke-width="1.4"/>
+    <circle cx="190" cy="57" r="12" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="185" y="61" font-weight="bold" fill="#1d4ed8">V</text>
+    <line x1="310" y1="24" x2="310" y2="34" stroke="#1f2937" stroke-width="1.5"/>
+    <rect x="303" y="34" width="14" height="24" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="310" y1="58" x2="310" y2="70" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="298" y1="70" x2="322" y2="70" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="304" y1="78" x2="316" y2="78" stroke="#1f2937" stroke-width="2.8"/>
+    <line x1="310" y1="78" x2="310" y2="90" stroke="#1f2937" stroke-width="1.5"/>
+    <text x="78" y="64" font-style="italic" fill="#1f2937">E<tspan dy="2" font-size="9">1</tspan><tspan dy="-2">, r</tspan><tspan dy="2" font-size="9">1</tspan></text>
+    <text x="80" y="18" fill="#b91c1c">← 2A</text>
+    <text x="206" y="61" fill="#1d4ed8">23V</text>
+    <text x="323" y="50" font-style="italic" fill="#1f2937">R</text>
+    <text x="328" y="80" font-style="italic" fill="#0f766e">E<tspan dy="2" font-size="9">2</tspan><tspan dy="-2"> = 31V</tspan></text>
+  </g>
+  <!-- Case 3: Parallel R and E2 = 22V, V = 7V -->
+  <g transform="translate(0, 216)">
+    <text x="12" y="55" font-weight="bold" fill="#475569">TH3</text>
+    <line x1="65" y1="24" x2="128" y2="24" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="152" y1="24" x2="310" y2="24" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="65" y1="90" x2="310" y2="90" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="65" y1="24" x2="65" y2="52" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="65" y1="62" x2="65" y2="90" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="53" y1="52" x2="77" y2="52" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="59" y1="60" x2="71" y2="60" stroke="#1f2937" stroke-width="2.8"/>
+    <circle cx="140" cy="24" r="12" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.5"/>
+    <text x="135" y="28" font-weight="bold" fill="#b91c1c">A</text>
+    <line x1="190" y1="24" x2="190" y2="45" stroke="#1f2937" stroke-width="1.4"/>
+    <line x1="190" y1="69" x2="190" y2="90" stroke="#1f2937" stroke-width="1.4"/>
+    <circle cx="190" cy="57" r="12" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="185" y="61" font-weight="bold" fill="#1d4ed8">V</text>
+    <!-- Parallel branch 1: R -->
+    <line x1="255" y1="24" x2="255" y2="42" stroke="#1f2937" stroke-width="1.5"/>
+    <rect x="248" y="42" width="14" height="28" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="255" y1="70" x2="255" y2="90" stroke="#1f2937" stroke-width="1.5"/>
+    <!-- Parallel branch 2: E2 -->
+    <line x1="310" y1="24" x2="310" y2="52" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="298" y1="52" x2="322" y2="52" stroke="#1f2937" stroke-width="1.5"/>
+    <line x1="304" y1="60" x2="316" y2="60" stroke="#1f2937" stroke-width="2.8"/>
+    <line x1="310" y1="60" x2="310" y2="90" stroke="#1f2937" stroke-width="1.5"/>
+    <text x="157" y="18" fill="#b91c1c">2A →</text>
+    <text x="271" y="18" fill="#b91c1c">← 5A</text>
+    <text x="266" y="40" fill="#b91c1c">↓7A</text>
+    <text x="206" y="61" fill="#1d4ed8">7V</text>
+    <text x="234" y="61" font-style="italic" fill="#1f2937">R</text>
+    <text x="326" y="61" font-style="italic" fill="#0f766e">E<tspan dy="2" font-size="9">2</tspan><tspan dy="-2"> = 22V</tspan></text>
+  </g>
+</svg>

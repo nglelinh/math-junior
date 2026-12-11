@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 205" width="380" height="205" font-family="serif" font-size="14">
+  <rect width="380" height="205" fill="#fffdf8" rx="6"/>
+  <line x1="45.0" y1="50.0" x2="85.0" y2="50.0" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="85" y="40" width="54" height="20" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="139.0" y1="50.0" x2="190.0" y2="50.0" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="45.0" y1="120.0" x2="108.0" y2="120.0" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="108.0" y1="106.0" x2="108.0" y2="134.0" stroke="#0f766e" stroke-width="2.2"/>
+  <line x1="118.0" y1="106.0" x2="118.0" y2="134.0" stroke="#0f766e" stroke-width="2.2"/>
+  <line x1="118.0" y1="120.0" x2="190.0" y2="120.0" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="45.0" y1="50.0" x2="45.0" y2="170.0" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="190.0" y1="50.0" x2="190.0" y2="120.0" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="190.0" y1="50.0" x2="228.0" y2="50.0" stroke="#1f2937" stroke-width="1.5"/>
+  <path d="M 228,50 A 7,7 0 0,1 242,50 A 7,7 0 0,1 256,50 A 7,7 0 0,1 270,50 A 7,7 0 0,1 284,50" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+  <line x1="284.0" y1="50.0" x2="335.0" y2="50.0" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="190.0" y1="120.0" x2="235.0" y2="120.0" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="235" y="110" width="54" height="20" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="289.0" y1="120.0" x2="335.0" y2="120.0" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="335.0" y1="50.0" x2="335.0" y2="170.0" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="45.0" y1="170.0" x2="175.0" y2="170.0" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="205.0" y1="170.0" x2="335.0" y2="170.0" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="190" cy="170" r="15" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="184.0" y="175.0" fill="#1f2937" font-size="18">~</text>
+  <circle cx="45.0" cy="85.0" r="3.0" fill="#1f2937"/>
+  <circle cx="190.0" cy="50.0" r="3.0" fill="#1f2937"/>
+  <circle cx="190.0" cy="120.0" r="3.0" fill="#1f2937"/>
+  <circle cx="335.0" cy="85.0" r="3.0" fill="#1f2937"/>
+  <text x="24.0" y="90.0" fill="#1f2937" font-size="14" font-style="italic" font-weight="bold">A</text>
+  <text x="184.0" y="38.0" fill="#1f2937" font-size="14" font-style="italic" font-weight="bold">M</text>
+  <text x="344.0" y="90.0" fill="#1f2937" font-size="14" font-style="italic" font-weight="bold">B</text>
+  <text x="104.0" y="33.0" fill="#1f2937" font-size="14" font-style="italic">R<tspan dy='3' font-size='10'>1</tspan></text>
+  <text x="70.0" y="68.0" fill="#b91c1c" font-size="12" font-style="italic">I<tspan dy='3' font-size='10'>1</tspan></text>
+  <text x="108.0" y="100.0" fill="#0f766e" font-size="14" font-style="italic">C</text>
+  <text x="70.0" y="138.0" fill="#b91c1c" font-size="12" font-style="italic">I<tspan dy='3' font-size='10'>C</tspan></text>
+  <text x="250.0" y="34.0" fill="#1d4ed8" font-size="14" font-style="italic">L</text>
+  <text x="296.0" y="68.0" fill="#b91c1c" font-size="12" font-style="italic">I<tspan dy='3' font-size='10'>L</tspan></text>
+  <text x="254.0" y="104.0" fill="#1f2937" font-size="14" font-style="italic">R<tspan dy='3' font-size='10'>2</tspan></text>
+  <text x="296.0" y="138.0" fill="#b91c1c" font-size="12" font-style="italic">I<tspan dy='3' font-size='10'>2</tspan></text>
+  <text x="177.0" y="150.0" fill="#1f2937" font-size="14" font-style="italic">U<tspan dy='3' font-size='10'>AB</tspan></text>
+  <text x="104.0" y="186.0" fill="#b91c1c" font-size="13" font-style="italic">I</text>
+</svg>

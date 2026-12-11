@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" width="340" height="220" font-family="serif" font-size="14">
+  <rect width="340" height="220" fill="#fffdf8" rx="6"/>
+
+  <circle cx="105" cy="125" r="68" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+  <circle cx="255" cy="130" r="48" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Radii -->
+  <line x1="105" y1="125" x2="160.7" y2="86.0" stroke="#6b7280" stroke-width="1.3"/>
+  <line x1="105" y1="125" x2="76.3" y2="63.4" stroke="#1d4ed8" stroke-width="1.4"/>
+  <line x1="255" y1="130" x2="207.7" y2="138.3" stroke="#6b7280" stroke-width="1.3"/>
+  <line x1="255" y1="130" x2="255.0" y2="178.0" stroke="#1d4ed8" stroke-width="1.4"/>
+  <!-- Lines from P -->
+  <line x1="215" y1="48" x2="105" y2="125" stroke="#047857" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="215" y1="48" x2="255" y2="130" stroke="#047857" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="215" y1="48" x2="76.3" y2="63.4" stroke="#b91c1c" stroke-width="1.5"/>
+  <line x1="215" y1="48" x2="255.0" y2="178.0" stroke="#b91c1c" stroke-width="1.5"/>
+  <!-- Angle arcs wt -->
+  <path d="M 123.0 112.4 A 22 22 0 0 0 95.7 105.1" fill="none" stroke="#1d4ed8" stroke-width="1.2"/>
+  <path d="M 235.3 133.5 A 20 20 0 0 0 255.0 150.0" fill="none" stroke="#1d4ed8" stroke-width="1.2"/>
+  <!-- Points -->
+  <circle cx="105" cy="125" r="2.6" fill="#1f2937"/>
+  <circle cx="255" cy="130" r="2.6" fill="#1f2937"/>
+  <circle cx="215" cy="48" r="3" fill="#b91c1c"/>
+  <circle cx="160.7" cy="86.0" r="2.5" fill="#6b7280"/>
+  <circle cx="76.3" cy="63.4" r="2.8" fill="#1d4ed8"/>
+  <circle cx="207.7" cy="138.3" r="2.5" fill="#6b7280"/>
+  <circle cx="255.0" cy="178.0" r="2.8" fill="#1d4ed8"/>
+  <!-- Labels -->
+  <text x="93" y="143" font-style="italic">O&#x2081;</text>
+  <text x="261" y="136" font-style="italic">O&#x2082;</text>
+  <text x="221" y="44" font-style="italic" font-weight="bold" fill="#b91c1c">P</text>
+  <text x="164.7" y="82.0" font-style="italic">A&#x2081;</text>
+  <text x="60.3" y="57.4" font-style="italic" fill="#1d4ed8">M&#x2081;</text>
+  <text x="189.7" y="136.3" font-style="italic">A&#x2082;</text>
+  <text x="249.0" y="194.0" font-style="italic" fill="#1d4ed8">M&#x2082;</text>
+  <text x="103" y="99" font-style="italic" font-size="13" fill="#1d4ed8">&#x03c9;t</text>
+  <text x="227" y="156" font-style="italic" font-size="13" fill="#1d4ed8">&#x03c9;t</text>
+
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" width="420" height="340" font-family="serif" font-size="13">
+  <rect width="420" height="340" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <!-- Panel 1: AM (top-left) -->
+  <text x="25" y="24" fill="#1f2937" font-weight="bold">Đoạn mạch AM</text>
+  <line x1="40" y1="115" x2="175" y2="115" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arB)"/>
+  <line x1="40" y1="115" x2="120" y2="115" stroke="#0f766e" stroke-width="2.0" marker-end="url(#arT)"/>
+  <line x1="40" y1="115" x2="40" y2="50" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arT)"/>
+  <line x1="40" y1="50" x2="120" y2="50" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <line x1="120" y1="115" x2="120" y2="50" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <line x1="40" y1="115" x2="120" y2="50" stroke="#b91c1c" stroke-width="2.0" marker-end="url(#arR)"/>
+  <path d="M 72 115 A 32 32 0 0 0 65 95" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+  <text x="74" y="106" fill="#b91c1c" font-style="italic">&#x03B1;</text>
+  <text x="16" y="65" fill="#0f766e" font-style="italic">I<tspan dy="3" font-size="10">C</tspan></text>
+  <text x="126" y="48" fill="#b91c1c" font-style="italic" font-weight="bold">I</text>
+  <text x="108" y="133" fill="#0f766e" font-style="italic">I<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="165" y="133" fill="#1d4ed8" font-style="italic">U<tspan dy="3" font-size="10">AM</tspan></text>
+
+  <!-- Panel 2: MB (top-right) -->
+  <text x="230" y="24" fill="#1f2937" font-weight="bold">Đoạn mạch MB</text>
+  <line x1="240" y1="65" x2="380" y2="65" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arB)"/>
+  <line x1="240" y1="65" x2="325" y2="65" stroke="#0f766e" stroke-width="2.0" marker-end="url(#arT)"/>
+  <line x1="240" y1="65" x2="240" y2="128" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arT)"/>
+  <line x1="240" y1="128" x2="325" y2="128" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <line x1="325" y1="65" x2="325" y2="128" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <line x1="240" y1="65" x2="325" y2="128" stroke="#b91c1c" stroke-width="2.0" marker-end="url(#arR)"/>
+  <path d="M 272 65 A 32 32 0 0 1 266 84" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+  <text x="275" y="81" fill="#b91c1c" font-style="italic">&#x03B2;</text>
+  <text x="218" y="122" fill="#0f766e" font-style="italic">I<tspan dy="3" font-size="10">L</tspan></text>
+  <text x="331" y="132" fill="#b91c1c" font-style="italic" font-weight="bold">I</text>
+  <text x="312" y="56" fill="#0f766e" font-style="italic">I<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="366" y="56" fill="#1d4ed8" font-style="italic">U<tspan dy="3" font-size="10">MB</tspan></text>
+
+  <!-- Panel 3: Combined (bottom) -->
+  <text x="130" y="176" fill="#1f2937" font-weight="bold">Giản đồ ghép toàn mạch AB</text>
+  <!-- I horizontal -->
+  <line x1="80" y1="255" x2="225" y2="255" stroke="#b91c1c" stroke-width="2.0" marker-end="url(#arR)"/>
+  <line x1="80" y1="255" x2="345" y2="255" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arB)"/>
+  <!-- U_MB above at angle beta -->
+  <line x1="80" y1="255" x2="210" y2="195" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arT)"/>
+  <!-- U_AM below at angle alpha -->
+  <line x1="80" y1="255" x2="215" y2="315" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arT)"/>
+  <!-- Parallelogram completion -->
+  <line x1="210" y1="195" x2="345" y2="255" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="215" y1="315" x2="345" y2="255" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <path d="M 116 255 A 36 36 0 0 0 113 240" fill="none" stroke="#0f766e" stroke-width="1.2"/>
+  <path d="M 116 255 A 36 36 0 0 1 113 270" fill="none" stroke="#0f766e" stroke-width="1.2"/>
+  <text x="122" y="246" fill="#0f766e" font-style="italic">&#x03B2;</text>
+  <text x="122" y="272" fill="#0f766e" font-style="italic">&#x03B1;</text>
+  <text x="195" y="191" fill="#0f766e" font-style="italic">U<tspan dy="3" font-size="10">MB</tspan></text>
+  <text x="200" y="330" fill="#0f766e" font-style="italic">U<tspan dy="3" font-size="10">AM</tspan></text>
+  <text x="220" y="247" fill="#b91c1c" font-style="italic" font-weight="bold">I</text>
+  <text x="348" y="259" fill="#1d4ed8" font-style="italic" font-weight="bold">U<tspan dy="3" font-size="10">AB</tspan></text>
+</svg>

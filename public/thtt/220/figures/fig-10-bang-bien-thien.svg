@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 165" width="440" height="165" font-family="serif" font-size="15">
+  <rect width="440" height="165" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <!-- Outer frame and grid -->
+  <rect x="15" y="15" width="410" height="135" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+  <line x1="15" y1="48" x2="425" y2="48" stroke="#1f2937" stroke-width="1.2"/>
+  <line x1="15" y1="80" x2="425" y2="80" stroke="#1f2937" stroke-width="1.2"/>
+  <line x1="65" y1="15" x2="65" y2="150" stroke="#1f2937" stroke-width="1.2"/>
+  <!-- Double vertical bar at x = 0 -->
+  <line x1="242" y1="48" x2="242" y2="150" stroke="#1f2937" stroke-width="1.2"/>
+  <line x1="247" y1="48" x2="247" y2="150" stroke="#1f2937" stroke-width="1.2"/>
+
+  <!-- Row headers -->
+  <text x="36" y="36" fill="#1f2937" font-style="italic" font-weight="bold">x</text>
+  <text x="34" y="69" fill="#1f2937" font-style="italic" font-weight="bold">y&#x2032;</text>
+  <text x="36" y="120" fill="#1f2937" font-style="italic" font-weight="bold">y</text>
+
+  <!-- x values -->
+  <text x="74" y="36" fill="#1f2937">&#x2212;&#x221e;</text>
+  <text x="142" y="36" fill="#1f2937">&#x2212;&#x221a;<tspan font-style="italic">m</tspan></text>
+  <text x="240" y="36" fill="#1f2937">0</text>
+  <text x="318" y="36" fill="#1f2937">+&#x221a;<tspan font-style="italic">m</tspan></text>
+  <text x="398" y="36" fill="#1f2937">+&#x221e;</text>
+
+  <!-- y' signs -->
+  <text x="112" y="69" fill="#1f2937">+</text>
+  <text x="155" y="69" fill="#1f2937">0</text>
+  <text x="198" y="69" fill="#1f2937">&#x2212;</text>
+  <text x="285" y="69" fill="#1f2937">&#x2212;</text>
+  <text x="331" y="69" fill="#1f2937">0</text>
+  <text x="372" y="69" fill="#1f2937">+</text>
+
+  <!-- y arrows and labels -->
+  <line x1="88" y1="138" x2="144" y2="100" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="148" y="99" fill="#b91c1c" font-size="13" font-weight="bold">CĐ</text>
+  <line x1="176" y1="100" x2="232" y2="138" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <line x1="258" y1="96" x2="320" y2="134" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="323" y="141" fill="#b91c1c" font-size="13" font-weight="bold">CT</text>
+  <line x1="350" y1="134" x2="405" y2="96" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arr)"/>
+</svg>

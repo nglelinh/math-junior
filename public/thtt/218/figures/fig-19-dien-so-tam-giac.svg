@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 225" width="270" height="225" font-family="serif" font-size="14">
+  <rect width="270" height="225" fill="#fffdf8" rx="6"/>
+
+  <polygon points="135.0,20.0 30.0,201.9 240.0,201.9" fill="#eff6ff" fill-opacity="0.45" stroke="#1d4ed8" stroke-width="1.8"/>
+  <!-- Horizontal dividers -->
+  <line x1="100.0" y1="80.6" x2="170.0" y2="80.6" stroke="#1d4ed8" stroke-width="1.4"/>
+  <line x1="65.0" y1="141.2" x2="205.0" y2="141.2" stroke="#1d4ed8" stroke-width="1.4"/>
+  <!-- Slanted dividers -->
+  <line x1="100.0" y1="80.6" x2="170.0" y2="201.9" stroke="#1d4ed8" stroke-width="1.4"/>
+  <line x1="65.0" y1="141.2" x2="100.0" y2="201.9" stroke="#1d4ed8" stroke-width="1.4"/>
+  <line x1="170.0" y1="80.6" x2="100.0" y2="201.9" stroke="#1d4ed8" stroke-width="1.4"/>
+  <line x1="205.0" y1="141.2" x2="170.0" y2="201.9" stroke="#1d4ed8" stroke-width="1.4"/>
+  <!-- Roman numerals I..IX -->
+  <text x="135" y="65" text-anchor="middle" font-weight="bold" fill="#1f2937">I</text>
+  <text x="100" y="126" text-anchor="middle" font-weight="bold" fill="#1f2937">II</text>
+  <text x="135" y="106" text-anchor="middle" font-weight="bold" fill="#1f2937">III</text>
+  <text x="170" y="126" text-anchor="middle" font-weight="bold" fill="#1f2937">IV</text>
+  <text x="65" y="186" text-anchor="middle" font-weight="bold" fill="#1f2937">V</text>
+  <text x="100" y="166" text-anchor="middle" font-weight="bold" fill="#1f2937">VI</text>
+  <text x="135" y="186" text-anchor="middle" font-weight="bold" fill="#1f2937">VII</text>
+  <text x="170" y="166" text-anchor="middle" font-weight="bold" fill="#1f2937">VIII</text>
+  <text x="205" y="186" text-anchor="middle" font-weight="bold" fill="#1f2937">IX</text>
+
+</svg>

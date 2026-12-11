@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+  <rect width="280" height="210" fill="#ffffff"/>
+  <polygon points="55,175 235,175 115,50" class="line"/>
+  <line x1="220.0" y1="90.0" x2="55.0" y2="175.0" class="accent"/>
+  <line x1="220.0" y1="90.0" x2="235.0" y2="175.0" class="accent"/>
+  <line x1="220.0" y1="90.0" x2="115.0" y2="50.0" class="accent"/>
+  <circle cx="55.0" cy="175.0" r="2.5" class="pt"/>
+  <circle cx="235.0" cy="175.0" r="2.5" class="pt"/>
+  <circle cx="115.0" cy="50.0" r="2.5" class="pt"/>
+  <circle cx="220.0" cy="90.0" r="2.5" class="pt-accent"/>
+  <text x="44.0" y="184.0" class="lbl" text-anchor="middle">O</text>
+  <text x="246.0" y="184.0" class="lbl" text-anchor="middle">A</text>
+  <text x="112.0" y="38.0" class="lbl" text-anchor="middle">B</text>
+  <text x="232.0" y="88.0" class="lbl" text-anchor="middle">M</text>
+</svg>
