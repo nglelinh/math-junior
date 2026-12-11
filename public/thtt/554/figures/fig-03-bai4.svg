@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 190" width="370" height="190">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .ttl { font-style: normal; font-weight: 600; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.05; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.75; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="370" height="190" fill="#ffffff"/>
+<polygon points="129.0,90.0 117.0,110.8 93.0,110.8 81.0,90.0 93.0,69.2 117.0,69.2" class="line" fill="#ffffff"/>
+<polygon points="129.0,48.4 117.0,69.2 93.0,69.2 81.0,48.4 93.0,27.6 117.0,27.6" class="line" fill="#1e293b"/>
+<polygon points="165.0,69.2 153.0,90.0 129.0,90.0 117.0,69.2 129.0,48.4 153.0,48.4" class="line" fill="#ffffff"/>
+<polygon points="165.0,110.8 153.0,131.6 129.0,131.6 117.0,110.8 129.0,90.0 153.0,90.0" class="line" fill="#1e293b"/>
+<polygon points="129.0,131.6 117.0,152.4 93.0,152.4 81.0,131.6 93.0,110.8 117.0,110.8" class="line" fill="#ffffff"/>
+<polygon points="93.0,110.8 81.0,131.6 57.0,131.6 45.0,110.8 57.0,90.0 81.0,90.0" class="line" fill="#1e293b"/>
+<polygon points="93.0,69.2 81.0,90.0 57.0,90.0 45.0,69.2 57.0,48.4 81.0,48.4" class="line" fill="#ffffff"/>
+<text x="105.0" y="175.0" class="ttl" text-anchor="middle">Hình 1</text>
+<polygon points="289.0,90.0 277.0,110.8 253.0,110.8 241.0,90.0 253.0,69.2 277.0,69.2" class="line" fill="#ffffff"/>
+<polygon points="289.0,48.4 277.0,69.2 253.0,69.2 241.0,48.4 253.0,27.6 277.0,27.6" class="line" fill="#ffffff"/>
+<polygon points="325.0,69.2 313.0,90.0 289.0,90.0 277.0,69.2 289.0,48.4 313.0,48.4" class="line" fill="#ffffff"/>
+<polygon points="325.0,110.8 313.0,131.6 289.0,131.6 277.0,110.8 289.0,90.0 313.0,90.0" class="line" fill="#ffffff"/>
+<polygon points="289.0,131.6 277.0,152.4 253.0,152.4 241.0,131.6 253.0,110.8 277.0,110.8" class="line" fill="#1e293b"/>
+<polygon points="253.0,110.8 241.0,131.6 217.0,131.6 205.0,110.8 217.0,90.0 241.0,90.0" class="line" fill="#ffffff"/>
+<polygon points="253.0,69.2 241.0,90.0 217.0,90.0 205.0,69.2 217.0,48.4 241.0,48.4" class="line" fill="#1e293b"/>
+<text x="265.0" y="175.0" class="ttl" text-anchor="middle">Hình 2</text>
+</svg>

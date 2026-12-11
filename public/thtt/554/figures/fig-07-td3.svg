@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .ttl { font-style: normal; font-weight: 600; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.05; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.75; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="260" height="220" fill="#ffffff"/>
+<polygon points="55.0,40.0 205.0,40.0 205.0,190.0 55.0,190.0" class="line" fill="none"/>
+<polygon points="92.5,40.0 205.0,77.5 167.5,190.0 55.0,152.5" class="accent" fill="none"/>
+<text x="73.8" y="32.0" class="lbl" text-anchor="middle">x</text>
+<text x="148.8" y="32.0" class="lbl" text-anchor="middle">a − x</text>
+<circle cx="55.0" cy="40.0" r="2.2" class="pt"/>
+<text x="43.0" y="36.0" class="lbl" text-anchor="middle">A</text>
+<circle cx="205.0" cy="40.0" r="2.2" class="pt"/>
+<text x="217.0" y="36.0" class="lbl" text-anchor="middle">B</text>
+<circle cx="205.0" cy="190.0" r="2.2" class="pt"/>
+<text x="217.0" y="198.0" class="lbl" text-anchor="middle">C</text>
+<circle cx="55.0" cy="190.0" r="2.2" class="pt"/>
+<text x="43.0" y="198.0" class="lbl" text-anchor="middle">D</text>
+<circle cx="92.5" cy="40.0" r="2.2" class="pt"/>
+<text x="92.5" y="30.0" class="lbl" text-anchor="middle">M</text>
+<circle cx="205.0" cy="77.5" r="2.2" class="pt"/>
+<text x="217.0" y="81.5" class="lbl" text-anchor="middle">N</text>
+<circle cx="167.5" cy="190.0" r="2.2" class="pt"/>
+<text x="167.5" y="204.0" class="lbl" text-anchor="middle">P</text>
+<circle cx="55.0" cy="152.5" r="2.2" class="pt"/>
+<text x="43.0" y="156.5" class="lbl" text-anchor="middle">Q</text>
+</svg>

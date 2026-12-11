@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 290" width="350" height="290" role="img" aria-label="Hình 2: Mạng điện 7 điện trở minh họa định luật Kirchhoff">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <pattern id="hatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#be123c" stroke-width="1.2" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.7; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.6; fill: rgba(190, 18, 60, 0.07); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-b { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; }
+  </style>
+  <rect class="bg" x="0" y="0" width="350" height="290"/>
+  <line class="accent" x1="175.0" y1="15.0" x2="175.0" y2="45.0" marker-end="url(#arr-red)"/>
+  <line class="accent" x1="175.0" y1="245.0" x2="175.0" y2="278.0" marker-end="url(#arr-red)"/>
+  <path class="main" d="M 175.0 45.0 L 152.2 65.4 L 146.1 63.5 L 148.5 76.1 L 136.2 72.4 L 138.6 85.0 L 126.3 81.2 L 128.7 93.8 L 116.4 90.0 L 118.8 102.6 L 106.5 98.9 L 108.9 111.5 L 102.8 109.6 L 80.0 130.0"/>
+  <path class="main" d="M 175.0 45.0 L 197.8 65.4 L 196.6 71.7 L 208.9 67.9 L 206.5 80.5 L 218.8 76.8 L 216.4 89.4 L 228.6 85.6 L 226.2 98.2 L 238.5 94.5 L 236.1 107.1 L 248.4 103.3 L 247.2 109.6 L 270.0 130.0"/>
+  <path class="main" d="M 80.0 130.0 L 102.8 133.6 L 104.4 139.4 L 111.1 129.3 L 114.3 141.0 L 120.9 130.9 L 124.2 142.5 L 130.8 132.5 L 134.1 144.1 L 140.7 134.0 L 143.9 145.7 L 150.6 135.6 L 152.2 141.4 L 175.0 145.0"/>
+  <path class="main" d="M 270.0 130.0 L 247.2 133.6 L 243.9 128.6 L 240.6 140.2 L 234.0 130.1 L 230.8 141.8 L 224.1 131.7 L 220.9 143.3 L 214.2 133.2 L 211.0 144.9 L 204.4 134.8 L 201.1 146.4 L 197.8 141.4 L 175.0 145.0"/>
+  <path class="main" d="M 80.0 130.0 L 102.8 157.6 L 101.0 164.1 L 114.5 163.1 L 110.9 176.1 L 124.3 175.0 L 120.8 188.0 L 134.2 187.0 L 130.7 200.0 L 144.1 198.9 L 140.5 211.9 L 154.0 210.9 L 152.2 217.4 L 175.0 245.0"/>
+  <path class="main" d="M 175.0 145.0 L 175.0 169.0 L 169.5 171.6 L 180.5 176.8 L 169.5 182.0 L 180.5 187.2 L 169.5 192.4 L 180.5 197.6 L 169.5 202.8 L 180.5 208.0 L 169.5 213.2 L 180.5 218.4 L 175.0 221.0 L 175.0 245.0"/>
+  <path class="main" d="M 270.0 130.0 L 247.2 157.6 L 240.5 157.1 L 244.0 170.1 L 230.6 169.0 L 234.2 182.0 L 220.7 181.0 L 224.3 194.0 L 210.8 193.0 L 214.4 206.0 L 201.0 204.9 L 204.5 217.9 L 197.8 217.4 L 175.0 245.0"/>
+  <circle class="pt" cx="175.0" cy="45.0" r="3.2"/>
+  <circle class="pt" cx="80.0" cy="130.0" r="3.2"/>
+  <circle class="pt" cx="175.0" cy="145.0" r="3.2"/>
+  <circle class="pt" cx="270.0" cy="130.0" r="3.2"/>
+  <circle class="pt" cx="175.0" cy="245.0" r="3.2"/>
+  <text class="lbl" x="192.0" y="42.0" text-anchor="middle">A</text>
+  <text class="lbl" x="192.0" y="252.0" text-anchor="middle">B</text>
+  <text class="lbl" x="64.0" y="134.0" text-anchor="middle">a</text>
+  <text class="lbl" x="188.0" y="138.0" text-anchor="middle">b</text>
+  <text class="lbl" x="286.0" y="134.0" text-anchor="middle">c</text>
+  <text class="lbl-teal" x="112.0" y="78.0" text-anchor="middle">i<tspan dy='4' font-size='11'>1</tspan></text>
+  <text class="lbl-teal" x="238.0" y="78.0" text-anchor="middle">i<tspan dy='4' font-size='11'>2</tspan></text>
+  <text class="lbl-teal" x="128.0" y="126.0" text-anchor="middle">i<tspan dy='4' font-size='11'>3</tspan></text>
+  <text class="lbl-teal" x="222.0" y="126.0" text-anchor="middle">i<tspan dy='4' font-size='11'>5</tspan></text>
+  <text class="lbl-teal" x="108.0" y="198.0" text-anchor="middle">i<tspan dy='4' font-size='11'>4</tspan></text>
+  <text class="lbl-teal" x="192.0" y="198.0" text-anchor="middle">i<tspan dy='4' font-size='11'>7</tspan></text>
+  <text class="lbl-teal" x="242.0" y="198.0" text-anchor="middle">i<tspan dy='4' font-size='11'>6</tspan></text>
+</svg>
