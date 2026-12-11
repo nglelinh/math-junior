@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 140">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <!-- A: equilateral triangle subdivided into 4 -->
+  <polygon points="75,16 20,108 130,108" class="line"/>
+  <polygon points="47.5,62 102.5,62 75,108" class="line"/>
+  <text x="75" y="130" text-anchor="middle" class="lbl-b">A</text>
+  <!-- B: rectangle with diagonals -->
+  <rect x="160" y="54" width="120" height="54" class="line"/>
+  <line x1="160" y1="54" x2="280" y2="108" class="line"/>
+  <line x1="280" y1="54" x2="160" y2="108" class="line"/>
+  <text x="220" y="130" text-anchor="middle" class="lbl-b">B</text>
+  <!-- C: square with inscribed diamond -->
+  <rect x="315" y="24" width="84" height="84" class="line"/>
+  <polygon points="357,24 399,66 357,108 315,66" class="line"/>
+  <text x="357" y="130" text-anchor="middle" class="lbl-b">C</text>
+  <!-- D: envelope / house with diagonals -->
+  <rect x="435" y="54" width="125" height="54" class="line"/>
+  <polyline points="435,54 497.5,24 560,54" class="line"/>
+  <line x1="435" y1="54" x2="560" y2="108" class="line"/>
+  <line x1="560" y1="54" x2="435" y2="108" class="line"/>
+  <text x="497.5" y="130" text-anchor="middle" class="lbl-b">D</text>
+</svg>

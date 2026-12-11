@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 305" width="345" height="305" font-family="serif" font-size="14.5">
+  <rect width="345" height="305" fill="#fffdf8" rx="6"/>
+  <!-- Hidden edge BD -->
+  <line x1="64" y1="206" x2="296" y2="174" stroke="#6b7280" stroke-width="1.35" stroke-dasharray="5,4"/>
+  <!-- Visible edges -->
+  <g stroke="#1f2937" stroke-width="1.9">
+    <line x1="165" y1="34" x2="64" y2="206"/>
+    <line x1="165" y1="34" x2="176" y2="272"/>
+    <line x1="165" y1="34" x2="296" y2="174"/>
+    <line x1="64" y1="206" x2="176" y2="272"/>
+    <line x1="176" y1="272" x2="296" y2="174"/>
+  </g>
+  <!-- Quadrilateral section on plane [P] -->
+  <polygon points="122.6,106.2 129.0,244.3 226.4,230.8 220.0,92.8" fill="#1d4ed8" fill-opacity="0.12" stroke="#1d4ed8" stroke-width="1.7" stroke-linejoin="round"/>
+  <!-- Segment MN passing through G -->
+  <line x1="170.5" y1="153.0" x2="180.0" y2="190.0" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Points -->
+  <g fill="#1f2937">
+    <circle cx="165" cy="34" r="3"/>
+    <circle cx="64" cy="206" r="3"/>
+    <circle cx="176" cy="272" r="3"/>
+    <circle cx="296" cy="174" r="3"/>
+  </g>
+  <g fill="#b91c1c">
+    <circle cx="170.5" cy="153.0" r="3"/>
+    <circle cx="180.0" cy="190.0" r="3"/>
+    <circle cx="175.2" cy="171.5" r="3.2"/>
+  </g>
+  <!-- Labels -->
+  <text x="149" y="36" font-style="italic" font-weight="bold" fill="#1f2937">A</text>
+  <text x="46" y="211" font-style="italic" font-weight="bold" fill="#1f2937">B</text>
+  <text x="181" y="288" font-style="italic" font-weight="bold" fill="#1f2937">C</text>
+  <text x="304" y="178" font-style="italic" font-weight="bold" fill="#1f2937">D</text>
+  <text x="151.5" y="157.0" font-style="italic" font-weight="bold" fill="#b91c1c">M</text>
+  <text x="187.0" y="204.0" font-style="italic" font-weight="bold" fill="#b91c1c">N</text>
+  <text x="182.2" y="165.5" font-style="italic" font-weight="bold" fill="#b91c1c">G</text>
+  <text x="198.0" y="116.8" font-style="italic" font-weight="bold" fill="#1d4ed8">[P]</text>
+</svg>

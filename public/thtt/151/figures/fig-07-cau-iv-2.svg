@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 270" width="330" height="270" font-family="serif" font-size="14">
+  <rect width="330" height="270" fill="#fffdf8" rx="6"/>
+  <!-- Hidden AB -->
+  <line x1="90.0" y1="170.0" x2="290.0" y2="125.0" stroke="#4b5563" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <!-- Visible tetrahedron edges -->
+  <line x1="105.0" y1="35.0" x2="90.0" y2="170.0" stroke="#1f2937" stroke-width="2"/>
+  <line x1="105.0" y1="35.0" x2="290.0" y2="125.0" stroke="#1f2937" stroke-width="2"/>
+  <line x1="105.0" y1="35.0" x2="225.0" y2="235.0" stroke="#1f2937" stroke-width="2"/>
+  <line x1="90.0" y1="170.0" x2="225.0" y2="235.0" stroke="#1f2937" stroke-width="2"/>
+  <line x1="290.0" y1="125.0" x2="225.0" y2="235.0" stroke="#1f2937" stroke-width="2"/>
+  <!-- Auxiliary medians SE, EB, AF, CF -->
+  <line x1="105.0" y1="35.0" x2="157.5" y2="202.5" stroke="#6b7280" stroke-width="1.3"/>
+  <line x1="157.5" y1="202.5" x2="290.0" y2="125.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="90.0" y1="170.0" x2="197.5" y2="80.0" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="225.0" y1="235.0" x2="197.5" y2="80.0" stroke="#1d4ed8" stroke-width="1.4"/>
+  <!-- Common perpendicular EF -->
+  <line x1="157.5" y1="202.5" x2="197.5" y2="80.0" stroke="#b91c1c" stroke-width="2"/>
+  <!-- Points -->
+  <g fill="#1f2937">
+    <circle cx="105.0" cy="35.0" r="3"/>
+    <circle cx="90.0" cy="170.0" r="3"/>
+    <circle cx="290.0" cy="125.0" r="3"/>
+    <circle cx="225.0" cy="235.0" r="3"/>
+    <circle cx="157.5" cy="202.5" r="2.8" fill="#b91c1c"/>
+    <circle cx="197.5" cy="80.0" r="2.8" fill="#b91c1c"/>
+  </g>
+  <!-- Labels -->
+  <text x="91.0" y="31.0" font-style="italic" font-weight="bold">S</text>
+  <text x="72.0" y="176.0" font-style="italic" font-weight="bold">A</text>
+  <text x="298.0" y="130.0" font-style="italic" font-weight="bold">B</text>
+  <text x="231.0" y="249.0" font-style="italic" font-weight="bold">C</text>
+  <text x="145.5" y="220.5" font-style="italic" font-weight="bold" fill="#b91c1c">E</text>
+  <text x="200.5" y="71.0" font-style="italic" font-weight="bold" fill="#b91c1c">F</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" width="340" height="260" font-family="serif" font-size="15">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arr2b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr2r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="340" height="260" fill="#fffdf8" rx="6"/>
+  <!-- Axes -->
+  <line x1="36" y1="212" x2="310" y2="212" stroke="#1f2937" stroke-width="1.4" marker-end="url(#arr2)"/>
+  <line x1="68" y1="238" x2="68" y2="24" stroke="#1f2937" stroke-width="1.4" marker-end="url(#arr2)"/>
+  <!-- First bisector -->
+  <line x1="68" y1="212" x2="258" y2="22" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <!-- Parallelogram: m = (110, -40) -> (178, 172), em = (40, -110) -> (108, 102), m+em = (150, -150) -> (218, 62) -->
+  <line x1="178" y1="172" x2="218" y2="62" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="108" y1="102" x2="218" y2="62" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Segment joining m and em (perpendicular to bisector, midpoint at (143, 137)) -->
+  <line x1="108" y1="102" x2="178" y2="172" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <!-- Vectors -->
+  <line x1="68" y1="212" x2="178" y2="172" stroke="#1d4ed8" stroke-width="2.1" marker-end="url(#arr2b)"/>
+  <line x1="68" y1="212" x2="108" y2="102" stroke="#1d4ed8" stroke-width="2.1" marker-end="url(#arr2b)"/>
+  <line x1="68" y1="212" x2="218" y2="62" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arr2r)"/>
+  <!-- Midpoint projection dot -->
+  <circle cx="143" cy="137" r="3.2" fill="#b91c1c"/>
+  <circle cx="68" cy="212" r="2.8" fill="#1f2937"/>
+  <!-- Labels -->
+  <text x="50" y="230" font-style="italic" fill="#1f2937">O</text>
+  <text x="184" y="182" font-style="italic" font-weight="bold" fill="#1d4ed8">m</text>
+  <text x="86" y="96" font-style="italic" font-weight="bold" fill="#1d4ed8">em</text>
+  <text x="224" y="62" font-style="italic" font-weight="bold" fill="#b91c1c">m + em</text>
+</svg>

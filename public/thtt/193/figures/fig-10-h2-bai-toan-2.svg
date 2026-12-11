@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 198" width="540" height="198">
+  <rect width="540" height="198" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+    <style>
+      .axis { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .main { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+      .lbl { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+      .lbl-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+      .lbl-sm { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .lbl-sm-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+
+  <line x1="14" y1="95" x2="168" y2="95" class="axis" marker-end="url(#arr)"/>
+  <line x1="90" y1="167" x2="90" y2="23" class="axis" marker-end="url(#arr)"/>
+  <circle cx="90" cy="95" r="54" class="main"/>
+  <line x1="156.0" y1="29" x2="156.0" y2="161" class="line"/>
+  <line x1="22.0" y1="64.4" x2="158.0" y2="125.6" class="line"/>
+  <text x="162" y="109" class="lbl-sm">x</text>
+  <text x="78" y="31" class="lbl-sm">y</text>
+  <text x="95" y="54" class="lbl-sm-r">3</text>
+  <text x="90" y="185" text-anchor="middle" class="lbl-sm-r">a &gt; √3 (2 nghiệm)</text>
+  <line x1="194" y1="95" x2="348" y2="95" class="axis" marker-end="url(#arr)"/>
+  <line x1="270" y1="167" x2="270" y2="23" class="axis" marker-end="url(#arr)"/>
+  <circle cx="270" cy="95" r="54" class="main"/>
+  <line x1="314.1" y1="29" x2="314.1" y2="161" class="line"/>
+  <line x1="202.0" y1="46.9" x2="338.0" y2="143.1" class="line"/>
+  <text x="342" y="109" class="lbl-sm">x</text>
+  <text x="258" y="31" class="lbl-sm">y</text>
+  <text x="275" y="54" class="lbl-sm-r">3</text>
+  <text x="270" y="185" text-anchor="middle" class="lbl-sm-r">a = √2 (3 nghiệm)</text>
+  <line x1="374" y1="95" x2="528" y2="95" class="axis" marker-end="url(#arr)"/>
+  <line x1="450" y1="167" x2="450" y2="23" class="axis" marker-end="url(#arr)"/>
+  <circle cx="450" cy="95" r="54" class="main"/>
+  <line x1="480.0" y1="29" x2="480.0" y2="161" class="line"/>
+  <line x1="393.6" y1="33.0" x2="506.4" y2="157.0" class="line"/>
+  <text x="522" y="109" class="lbl-sm">x</text>
+  <text x="438" y="31" class="lbl-sm">y</text>
+  <text x="455" y="54" class="lbl-sm-r">3</text>
+  <text x="450" y="185" text-anchor="middle" class="lbl-sm-r">0 &lt; a &lt; √3, a ≠ √2 (4 nghiệm)</text>
+</svg>

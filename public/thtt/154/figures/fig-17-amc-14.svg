@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 232">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <line x1="16" y1="16" x2="16" y2="216" class="grid"/><line x1="16" y1="16" x2="216" y2="16" class="grid"/><line x1="36" y1="16" x2="36" y2="216" class="grid"/><line x1="16" y1="36" x2="216" y2="36" class="grid"/><line x1="56" y1="16" x2="56" y2="216" class="grid"/><line x1="16" y1="56" x2="216" y2="56" class="grid"/><line x1="76" y1="16" x2="76" y2="216" class="grid"/><line x1="16" y1="76" x2="216" y2="76" class="grid"/><line x1="96" y1="16" x2="96" y2="216" class="grid"/><line x1="16" y1="96" x2="216" y2="96" class="grid"/><line x1="116" y1="16" x2="116" y2="216" class="grid"/><line x1="16" y1="116" x2="216" y2="116" class="grid"/><line x1="136" y1="16" x2="136" y2="216" class="grid"/><line x1="16" y1="136" x2="216" y2="136" class="grid"/><line x1="156" y1="16" x2="156" y2="216" class="grid"/><line x1="16" y1="156" x2="216" y2="156" class="grid"/><line x1="176" y1="16" x2="176" y2="216" class="grid"/><line x1="16" y1="176" x2="216" y2="176" class="grid"/><line x1="196" y1="16" x2="196" y2="216" class="grid"/><line x1="16" y1="196" x2="216" y2="196" class="grid"/><line x1="216" y1="16" x2="216" y2="216" class="grid"/><line x1="16" y1="216" x2="216" y2="216" class="grid"/>
+  <polyline points="116,116 136,116 136,136 96,136 96,96 156,96 156,156 76,156 76,76 176,76 176,176 56,176 56,56" class="dark"/>
+  <text x="114" y="112" text-anchor="middle" class="lbl-sm">A</text>
+</svg>

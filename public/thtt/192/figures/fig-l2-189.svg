@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 220" width="430" height="220" font-family="serif" font-size="14">
+  <rect width="430" height="220" fill="#fffdf8" rx="6"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/></marker></defs>
+  <line x1="25.0" y1="110.0" x2="110.0" y2="110.0" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="110.0" y1="45.0" x2="110.0" y2="175.0" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="110.0" y1="45.0" x2="265.0" y2="45.0" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="305.0" y1="45.0" x2="385.0" y2="45.0" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="110.0" y1="175.0" x2="385.0" y2="175.0" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="215.0" y1="45.0" x2="215.0" y2="175.0" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="385.0" y1="45.0" x2="385.0" y2="175.0" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="385.0" y1="110.0" x2="412.0" y2="110.0" stroke="#1f2937" stroke-width="1.8"/>
+  <rect x="265" y="36" width="40" height="18" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="285.0" y="29.0" text-anchor="middle" font-size="14" font-style="italic" font-weight="bold" fill="#1f2937">R</text>
+  <circle cx="68" cy="110" r="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="68" y="115" text-anchor="middle" font-style="italic" font-weight="bold" fill="#1f2937">A</text>
+  <circle cx="158" cy="45" r="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="158" y="50" text-anchor="middle" font-style="italic" font-weight="bold" fill="#1f2937">A<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+  <circle cx="158" cy="175" r="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="158" y="180" text-anchor="middle" font-style="italic" font-weight="bold" fill="#1f2937">A<tspan dy="3" font-size="10" font-style="normal">2</tspan></text>
+  <circle cx="345" cy="45" r="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="345" y="50" text-anchor="middle" font-style="italic" font-weight="bold" fill="#1f2937">A<tspan dy="3" font-size="10" font-style="normal">3</tspan></text>
+  <circle cx="325" cy="175" r="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="325" y="180" text-anchor="middle" font-style="italic" font-weight="bold" fill="#1f2937">A<tspan dy="3" font-size="10" font-style="normal">4</tspan></text>
+  <circle cx="215" cy="110" r="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="215" y="115" text-anchor="middle" font-style="italic" font-weight="bold" fill="#1f2937">A<tspan dy="3" font-size="10" font-style="normal">5</tspan></text>
+  <circle cx="25.0" cy="110.0" r="3.2" fill="#1f2937"/>
+  <circle cx="110.0" cy="110.0" r="3.2" fill="#1f2937"/>
+  <circle cx="215.0" cy="45.0" r="3.2" fill="#1f2937"/>
+  <circle cx="215.0" cy="175.0" r="3.2" fill="#1f2937"/>
+  <circle cx="412.0" cy="110.0" r="3.2" fill="#1f2937"/>
+  <text x="22.0" y="130.0" text-anchor="middle" font-size="14" font-style="italic" font-weight="bold" fill="#1f2937">A</text>
+  <text x="100.0" y="126.0" text-anchor="middle" font-size="14" font-style="italic" font-weight="bold" fill="#1f2937">E</text>
+  <text x="215.0" y="31.0" text-anchor="middle" font-size="14" font-style="italic" font-weight="bold" fill="#1f2937">C</text>
+  <text x="215.0" y="198.0" text-anchor="middle" font-size="14" font-style="italic" font-weight="bold" fill="#1f2937">D</text>
+  <text x="412.0" y="130.0" text-anchor="middle" font-size="14" font-style="italic" font-weight="bold" fill="#1f2937">B</text>
+  <line x1="32" y1="96" x2="52" y2="96" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="42" y="88" text-anchor="middle" font-style="italic" font-size="13" font-weight="bold" fill="#b91c1c">I</text>
+  <line x1="180" y1="31" x2="202" y2="31" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="191" y="23" text-anchor="middle" font-style="italic" font-size="13" font-weight="bold" fill="#b91c1c">I<tspan dy="3" font-size="9" font-style="normal">1</tspan></text>
+  <line x1="180" y1="192" x2="202" y2="192" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="191" y="208" text-anchor="middle" font-style="italic" font-size="13" font-weight="bold" fill="#b91c1c">I<tspan dy="3" font-size="9" font-style="normal">2</tspan></text>
+  <line x1="308" y1="31" x2="328" y2="31" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="318" y="23" text-anchor="middle" font-style="italic" font-size="13" font-weight="bold" fill="#b91c1c">I<tspan dy="3" font-size="9" font-style="normal">3</tspan></text>
+  <line x1="350" y1="192" x2="372" y2="192" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="361" y="208" text-anchor="middle" font-style="italic" font-size="13" font-weight="bold" fill="#b91c1c">I<tspan dy="3" font-size="9" font-style="normal">4</tspan></text>
+  <line x1="238" y1="72" x2="238" y2="94" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="252" y="86" text-anchor="middle" font-style="italic" font-size="13" font-weight="bold" fill="#b91c1c">I<tspan dy="3" font-size="9" font-style="normal">5</tspan></text>
+</svg>

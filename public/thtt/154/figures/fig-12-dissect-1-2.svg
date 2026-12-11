@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 275">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <!-- Hinh 1a -->
+  <rect x="20" y="34" width="140" height="70" class="line"/>
+  <line x1="90" y1="34" x2="90" y2="104" class="line"/>
+  <line x1="20" y1="34" x2="90" y2="104" class="line"/>
+  <line x1="160" y1="34" x2="90" y2="104" class="line"/>
+  <text x="42" y="88" class="lbl">1</text>
+  <text x="68" y="58" class="lbl">2</text>
+  <text x="106" y="58" class="lbl">3</text>
+  <text x="130" y="88" class="lbl">4</text>
+  <text x="90" y="124" text-anchor="middle" class="lbl-sm" font-style="italic">Hình 1a</text>
+  <path d="M 90,28 Q 160,-2 225,22" class="line" marker-end="url(#arr)"/>
+  <!-- Hinh 1b -->
+  <polygon points="295,12 365,62 295,112 225,62" class="line"/>
+  <line x1="295" y1="12" x2="295" y2="112" class="line"/>
+  <line x1="225" y1="62" x2="365" y2="62" class="line"/>
+  <text x="276" y="54" class="lbl">4</text>
+  <text x="308" y="54" class="lbl">1</text>
+  <text x="276" y="82" class="lbl">2</text>
+  <text x="308" y="82" class="lbl">3</text>
+  <text x="295" y="128" text-anchor="middle" class="lbl-sm" font-style="italic">Hình 1b</text>
+
+  <!-- Hinh 2a -->
+  <rect x="20" y="176" width="140" height="70" class="line"/>
+  <line x1="20" y1="176" x2="90" y2="246" class="line"/>
+  <line x1="160" y1="176" x2="90" y2="246" class="line"/>
+  <text x="38" y="232" class="lbl">1</text>
+  <text x="90" y="206" text-anchor="middle" class="lbl">3</text>
+  <text x="132" y="232" class="lbl">2</text>
+  <text x="90" y="266" text-anchor="middle" class="lbl-sm" font-style="italic">Hình 2a</text>
+  <path d="M 90,170 Q 160,140 225,164" class="line" marker-end="url(#arr)"/>
+  <!-- Hinh 2b -->
+  <polygon points="295,152 365,202 295,252 225,202" class="line"/>
+  <line x1="295" y1="152" x2="295" y2="202" class="line"/>
+  <line x1="225" y1="202" x2="365" y2="202" class="line"/>
+  <text x="276" y="192" class="lbl">2</text>
+  <text x="308" y="192" class="lbl">1</text>
+  <text x="295" y="228" text-anchor="middle" class="lbl">3</text>
+  <text x="295" y="268" text-anchor="middle" class="lbl-sm" font-style="italic">Hình 2b</text>
+</svg>

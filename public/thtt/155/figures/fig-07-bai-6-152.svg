@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 305" width="350" height="305" font-family="serif" font-size="15">
+  <rect width="350" height="305" fill="#fffdf8" rx="6"/>
+  <circle cx="175" cy="155" r="115" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="175.0,40.0 75.4,212.5 274.6,212.5" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="76.8" y1="95.2" x2="273.2" y2="95.2" stroke="#b91c1c" stroke-width="1.9"/>
+  <g fill="#1f2937">
+    <circle cx="175.0" cy="40.0" r="3"/>
+    <circle cx="75.4" cy="212.5" r="3"/>
+    <circle cx="274.6" cy="212.5" r="3"/>
+    <circle cx="76.8" cy="95.2" r="3" fill="#b91c1c"/>
+    <circle cx="143.1" cy="95.2" r="3" fill="#b91c1c"/>
+    <circle cx="273.2" cy="95.2" r="3" fill="#b91c1c"/>
+  </g>
+  <text x="169.0" y="30.0" font-style="italic" font-weight="bold" fill="#1f2937">A</text>
+  <text x="57.4" y="220.5" font-style="italic" font-weight="bold" fill="#1f2937">B</text>
+  <text x="282.6" y="220.5" font-style="italic" font-weight="bold" fill="#1f2937">C</text>
+  <text x="58.8" y="99.2" font-style="italic" font-weight="bold" fill="#b91c1c">D</text>
+  <text x="137.1" y="113.2" font-style="italic" font-weight="bold" fill="#b91c1c">E</text>
+  <text x="281.2" y="99.2" font-style="italic" font-weight="bold" fill="#b91c1c">F</text>
+  <!-- Segment labels -->
+  <text x="141.1" y="67.6" font-style="italic" fill="#1d4ed8">x</text>
+  <text x="71.3" y="153.8" font-style="italic" fill="#1d4ed8">86&#x2212;x</text>
+  <text x="106.0" y="112.2" font-style="italic" fill="#b91c1c">y</text>
+  <text x="192.2" y="112.2" font-style="italic" fill="#b91c1c">x + y</text>
+</svg>

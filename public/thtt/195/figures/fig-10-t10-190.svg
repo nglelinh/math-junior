@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 270" width="330" height="270" font-family="serif" font-size="15">
+  <rect width="330" height="270" fill="#fffdf8" rx="6"/>
+  <!-- Hidden edge AB -->
+  <line x1="55.0" y1="190.0" x2="285.0" y2="145.0" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <!-- Visible tetrahedron edges -->
+  <polygon points="150.0,35.0 55.0,190.0 210.0,235.0 285.0,145.0" fill="none" stroke="#1f2937" stroke-width="1.9" stroke-linejoin="round"/>
+  <line x1="150.0" y1="35.0" x2="210.0" y2="235.0" stroke="#1f2937" stroke-width="1.9"/>
+  <!-- Parallelogram MNPQ -->
+  <polygon points="132.5,212.5 247.5,190.0 217.5,90.0 102.5,112.5" fill="rgba(29,78,216,0.06)" stroke="#1d4ed8" stroke-width="1.7" stroke-linejoin="round"/>
+  <!-- Segments OM, ON, OP, OQ -->
+  <line x1="180.0" y1="135.0" x2="132.5" y2="212.5" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <line x1="180.0" y1="135.0" x2="247.5" y2="190.0" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <line x1="180.0" y1="135.0" x2="217.5" y2="90.0" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <line x1="180.0" y1="135.0" x2="102.5" y2="112.5" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <g fill="#1f2937">
+    <circle cx="150.0" cy="35.0" r="3"/>
+    <circle cx="55.0" cy="190.0" r="3"/>
+    <circle cx="285.0" cy="145.0" r="3"/>
+    <circle cx="210.0" cy="235.0" r="3"/>
+    <circle cx="180.0" cy="135.0" r="3" fill="#b91c1c"/>
+    <circle cx="132.5" cy="212.5" r="2.8" fill="#1d4ed8"/>
+    <circle cx="247.5" cy="190.0" r="2.8" fill="#1d4ed8"/>
+    <circle cx="217.5" cy="90.0" r="2.8" fill="#1d4ed8"/>
+    <circle cx="102.5" cy="112.5" r="2.8" fill="#1d4ed8"/>
+  </g>
+  <text x="145.0" y="25.0" font-style="italic" font-weight="bold">D</text>
+  <text x="37.0" y="195.0" font-style="italic" font-weight="bold">A</text>
+  <text x="293.0" y="150.0" font-style="italic" font-weight="bold">B</text>
+  <text x="206.0" y="255.0" font-style="italic" font-weight="bold">C</text>
+  <text x="162.0" y="139.0" font-style="italic" font-weight="bold" fill="#b91c1c">O</text>
+  <text x="120.5" y="230.5" font-style="italic" font-weight="bold" fill="#1d4ed8">M</text>
+  <text x="255.5" y="202.0" font-style="italic" font-weight="bold" fill="#1d4ed8">N</text>
+  <text x="225.5" y="86.0" font-style="italic" font-weight="bold" fill="#1d4ed8">P</text>
+  <text x="84.5" y="110.5" font-style="italic" font-weight="bold" fill="#1d4ed8">Q</text>
+</svg>

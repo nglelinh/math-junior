@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 142">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+<polygon points="75,18 20,112 130,112" class="line"/><text x="34" y="66" text-anchor="end" class="lbl">8</text><text x="116" y="66" text-anchor="start" class="lbl">4</text><text x="75" y="130" text-anchor="middle" class="lbl">3</text><text x="75" y="86" text-anchor="middle" class="lbl">6</text><polygon points="220,18 165,112 275,112" class="line"/><text x="179" y="66" text-anchor="end" class="lbl">9</text><text x="261" y="66" text-anchor="start" class="lbl">1</text><text x="220" y="130" text-anchor="middle" class="lbl">2</text><text x="220" y="86" text-anchor="middle" class="lbl">5</text><polygon points="365,18 310,112 420,112" class="line"/><text x="324" y="66" text-anchor="end" class="lbl">7</text><text x="406" y="66" text-anchor="start" class="lbl">7</text><text x="365" y="130" text-anchor="middle" class="lbl">10</text><text x="365" y="86" text-anchor="middle" class="lbl">9</text><polygon points="510,18 455,112 565,112" class="line"/><text x="469" y="66" text-anchor="end" class="lbl">9</text><text x="551" y="66" text-anchor="start" class="lbl">10</text><text x="510" y="130" text-anchor="middle" class="lbl">8</text><text x="510" y="86" text-anchor="middle" class="lbl-b" font-size="22">?</text>
+</svg>

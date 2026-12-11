@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 290" width="340" height="290" font-family="serif" font-size="16">
+  <rect width="340" height="290" fill="#fffdf8" rx="6"/>
+  <!-- 4 lines of the complete quadrilateral -->
+  <line x1="170.0" y1="38.0" x2="48.0" y2="252.0" stroke="#1f2937" stroke-width="1.9"/>
+  <line x1="170.0" y1="38.0" x2="296.0" y2="252.0" stroke="#1f2937" stroke-width="1.9"/>
+  <line x1="48.0" y1="252.0" x2="296.0" y2="252.0" stroke="#1f2937" stroke-width="1.9"/>
+  <line x1="126.1" y1="115.0" x2="296.0" y2="252.0" stroke="#1f2937" stroke-width="1.9"/>
+  <line x1="48.0" y1="252.0" x2="240.6" y2="157.8" stroke="#1f2937" stroke-width="1.9"/>
+  <!-- Diagonals AD, BE (dashed) -->
+  <line x1="170.0" y1="38.0" x2="202.4" y2="176.5" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="240.6" y1="157.8" x2="126.1" y2="115.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Gauss-Newton line P-Q-R -->
+  <line x1="189.0" y1="78.3" x2="170.3" y2="269.4" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Vertices -->
+  <g fill="#1f2937">
+    <circle cx="170.0" cy="38.0" r="3"/>
+    <circle cx="240.6" cy="157.8" r="3"/>
+    <circle cx="48.0" cy="252.0" r="3"/>
+    <circle cx="202.4" cy="176.5" r="3"/>
+    <circle cx="126.1" cy="115.0" r="3"/>
+    <circle cx="296.0" cy="252.0" r="3"/>
+  </g>
+  <g fill="#b91c1c">
+    <circle cx="186.2" cy="107.3" r="3"/>
+    <circle cx="183.3" cy="136.4" r="3"/>
+    <circle cx="172.0" cy="252.0" r="3"/>
+  </g>
+  <!-- Labels -->
+  <text x="176.0" y="32.0" font-style="italic" font-weight="bold" fill="#1f2937">A</text>
+  <text x="250.6" y="159.8" font-style="italic" font-weight="bold" fill="#1f2937">B</text>
+  <text x="30.0" y="266.0" font-style="italic" font-weight="bold" fill="#1f2937">C</text>
+  <text x="206.4" y="195.5" font-style="italic" font-weight="bold" fill="#1f2937">D</text>
+  <text x="108.1" y="113.0" font-style="italic" font-weight="bold" fill="#1f2937">E</text>
+  <text x="304.0" y="258.0" font-style="italic" font-weight="bold" fill="#1f2937">F</text>
+  <text x="194.2" y="105.3" font-style="italic" font-weight="bold" fill="#b91c1c">P</text>
+  <text x="167.3" y="150.4" font-style="italic" font-weight="bold" fill="#b91c1c">Q</text>
+  <text x="166.0" y="272.0" font-style="italic" font-weight="bold" fill="#b91c1c">R</text>
+</svg>

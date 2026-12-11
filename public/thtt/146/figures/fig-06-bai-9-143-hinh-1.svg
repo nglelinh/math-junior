@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 265" width="330" height="265" font-family="serif" font-size="15">
+  <rect width="330" height="265" fill="#fffdf8" rx="6"/>
+  <line x1="165.0" y1="32.0" x2="117.5" y2="125.1" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="165.0" y1="32.0" x2="214.4" y2="125.1" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="165.0" y1="32.0" x2="173.2" y2="100.2" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="173.2" y1="100.2" x2="182.0" y2="174.0" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="66.0" y1="226.0" x2="182.0" y2="174.0" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="268.0" y1="226.0" x2="182.0" y2="174.0" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <polygon points="173.2,100.2 117.5,125.1 214.4,125.1" fill="#1d4ed8" fill-opacity="0.06" stroke="#1f2937" stroke-width="1.9" stroke-linejoin="round"/>
+  <line x1="117.5" y1="125.1" x2="66.0" y2="226.0" stroke="#1f2937" stroke-width="1.9"/>
+  <line x1="214.4" y1="125.1" x2="268.0" y2="226.0" stroke="#1f2937" stroke-width="1.9"/>
+  <line x1="66.0" y1="226.0" x2="268.0" y2="226.0" stroke="#1f2937" stroke-width="1.9"/>
+  <line x1="156.0" y1="122.0" x2="156.0" y2="206.0" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polyline points="156.0,197.0 165.0,197.0 165.0,206.0" fill="none" stroke="#b91c1c" stroke-width="1.1"/>
+  <g fill="#1f2937">
+    <circle cx="173.2" cy="100.2" r="2.6"/>
+    <circle cx="117.5" cy="125.1" r="2.6"/>
+    <circle cx="214.4" cy="125.1" r="2.6"/>
+    <circle cx="182.0" cy="174.0" r="2.6"/>
+    <circle cx="66.0" cy="226.0" r="2.6"/>
+    <circle cx="268.0" cy="226.0" r="2.6"/>
+  </g>
+  <text x="179.2" y="95.2" font-style="italic" font-weight="bold" fill="#1f2937">A</text>
+  <text x="99.5" y="129.1" font-style="italic" font-weight="bold" fill="#1f2937">B</text>
+  <text x="223.4" y="129.1" font-style="italic" font-weight="bold" fill="#1f2937">C</text>
+  <text x="188.0" y="190.0" font-style="italic" font-weight="bold" fill="#1f2937">A&#x2032;</text>
+  <text x="46.0" y="238.0" font-style="italic" font-weight="bold" fill="#1f2937">B&#x2032;</text>
+  <text x="276.0" y="238.0" font-style="italic" font-weight="bold" fill="#1f2937">C&#x2032;</text>
+  <text x="140.0" y="168.0" font-style="italic" font-weight="bold" fill="#b91c1c">h</text>
+</svg>

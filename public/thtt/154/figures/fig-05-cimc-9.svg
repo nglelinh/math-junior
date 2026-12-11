@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 214">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+<rect x="16" y="14" width="46" height="46" class="line"/><text x="39.0" y="42.0" text-anchor="middle" class="lbl">1</text><rect x="16" y="60" width="46" height="46" class="line"/><text x="39.0" y="88.0" text-anchor="middle" class="lbl">2</text><rect x="62" y="60" width="46" height="46" class="line"/><text x="85.0" y="88.0" text-anchor="middle" class="lbl">8</text><rect x="62" y="106" width="46" height="46" class="line"/><text x="85.0" y="134.0" text-anchor="middle" class="lbl">3</text><rect x="108" y="106" width="46" height="46" class="line"/><text x="131.0" y="134.0" text-anchor="middle" class="lbl">9</text><rect x="108" y="152" width="46" height="46" class="line"/><text x="131.0" y="180.0" text-anchor="middle" class="lbl">4</text><rect x="154" y="60" width="46" height="46" class="line"/><text x="177.0" y="88.0" text-anchor="middle" class="lbl">6</text><rect x="154" y="106" width="46" height="46" class="line"/><text x="177.0" y="134.0" text-anchor="middle" class="lbl">7</text><rect x="200" y="106" width="46" height="46" class="line"/><text x="223.0" y="134.0" text-anchor="middle" class="lbl">5</text>
+</svg>

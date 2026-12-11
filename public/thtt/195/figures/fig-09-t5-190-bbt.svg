@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190" font-family="serif" font-size="15">
+  <rect width="460" height="190" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <!-- Grid lines -->
+  <line x1="15" y1="45" x2="445" y2="45" stroke="#1f2937" stroke-width="1.3"/>
+  <line x1="15" y1="85" x2="445" y2="85" stroke="#1f2937" stroke-width="1.3"/>
+  <line x1="70" y1="12" x2="70" y2="178" stroke="#1f2937" stroke-width="1.3"/>
+  <!-- Row headers -->
+  <text x="42" y="34" text-anchor="middle" font-style="italic">x</text>
+  <text x="42" y="70" text-anchor="middle" font-style="italic">g&#x2032;(x)</text>
+  <text x="42" y="138" text-anchor="middle" font-style="italic">g(x)</text>
+  <!-- x values -->
+  <text x="95" y="34" text-anchor="middle">&#x2212;&#x221E;</text>
+  <text x="200" y="34" text-anchor="middle">&#x2212;1/&#x221A;3</text>
+  <text x="315" y="34" text-anchor="middle">1/&#x221A;3</text>
+  <text x="425" y="34" text-anchor="middle">+&#x221E;</text>
+  <!-- g'(x) row -->
+  <text x="148" y="70" text-anchor="middle">+</text>
+  <text x="200" y="70" text-anchor="middle">0</text>
+  <text x="258" y="70" text-anchor="middle">&#x2212;</text>
+  <text x="315" y="70" text-anchor="middle">0</text>
+  <text x="370" y="70" text-anchor="middle">+</text>
+  <!-- g(x) values -->
+  <text x="95" y="168" text-anchor="middle">&#x2212;&#x221E;</text>
+  <text x="200" y="106" text-anchor="middle" font-size="14">2 / (3&#x221A;3)</text>
+  <text x="315" y="168" text-anchor="middle" font-size="14">&#x2212;2 / (3&#x221A;3)</text>
+  <text x="425" y="108" text-anchor="middle">+&#x221E;</text>
+  <!-- Arrows -->
+  <line x1="115" y1="158" x2="175" y2="115" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="225" y1="115" x2="285" y2="155" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="345" y1="155" x2="405" y2="114" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" width="400" height="170" font-family="serif" font-size="15">
+  <defs>
+    <marker id="arr10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <pattern id="hatch10" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#9ca3af" stroke-width="1.3"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="170" fill="#fffdf8" rx="6"/>
+  <rect x="14" y="14" width="372" height="142" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+  <!-- Excluded region T < 0 -->
+  <rect x="60" y="48" width="142" height="108" fill="url(#hatch10)"/>
+  <line x1="60" y1="14" x2="60" y2="156" stroke="#1f2937" stroke-width="1.3"/>
+  <line x1="202" y1="48" x2="202" y2="156" stroke="#1f2937" stroke-width="1.2"/>
+  <line x1="14" y1="48" x2="386" y2="48" stroke="#1f2937" stroke-width="1.2"/>
+  <line x1="14" y1="80" x2="386" y2="80" stroke="#1f2937" stroke-width="1.2"/>
+  <!-- Row headers -->
+  <text x="32" y="36" font-style="italic" font-weight="bold" fill="#1f2937">T</text>
+  <text x="30" y="69" font-style="italic" font-weight="bold" fill="#1f2937">y&#x2032;</text>
+  <text x="32" y="122" font-style="italic" font-weight="bold" fill="#1f2937">y</text>
+  <!-- T values -->
+  <text x="116" y="36" fill="#6b7280">&#x2212;3/4</text>
+  <text x="198" y="36" fill="#1f2937">0</text>
+  <text x="352" y="36" fill="#1f2937">9/4</text>
+  <!-- y' signs -->
+  <text x="128" y="69" fill="#6b7280">0</text>
+  <text x="290" y="69" font-weight="bold" fill="#b91c1c">+</text>
+  <!-- y values and arrow -->
+  <text x="214" y="144" fill="#1f2937">1/8</text>
+  <line x1="248" y1="138" x2="345" y2="100" stroke="#1d4ed8" stroke-width="1.7" marker-end="url(#arr10)"/>
+  <text x="354" y="102" fill="#1f2937">17</text>
+</svg>

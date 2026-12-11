@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 195" width="380" height="195" font-family="serif" font-size="14">
+  <rect width="380" height="195" fill="#fffdf8" rx="6"/>
+  <!-- Axis MN -->
+  <line x1="20" y1="48.0" x2="360" y2="48.0" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Semicircle on SS1 (below axis) -->
+  <path d="M 45.0,48.0 A 125.0,125.0 0 0,0 295.0,48.0" fill="none" stroke="#1d4ed8" stroke-width="1.6"/>
+  <!-- Semicircle (F, FI) intersecting MN at O1, O2 -->
+  <path d="M 98.4,48.0 A 116.6,116.6 0 0,0 331.6,48.0" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <!-- Perpendicular FI -->
+  <line x1="215.0" y1="48.0" x2="215.0" y2="164.6" stroke="#b91c1c" stroke-width="1.6"/>
+  <polyline points="225.0,48.0 225.0,58.0 215.0,58.0" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+  <g fill="#1f2937">
+    <circle cx="45.0" cy="48.0" r="3"/>
+    <circle cx="98.4" cy="48.0" r="3" fill="#15803d"/>
+    <circle cx="135.0" cy="48.0" r="3"/>
+    <circle cx="215.0" cy="48.0" r="3" fill="#b91c1c"/>
+    <circle cx="295.0" cy="48.0" r="3" fill="#1d4ed8"/>
+    <circle cx="331.6" cy="48.0" r="3" fill="#15803d"/>
+    <circle cx="215.0" cy="164.6" r="3" fill="#b91c1c"/>
+  </g>
+  <text x="22" y="66.0" font-style="italic">M</text>
+  <text x="346" y="66.0" font-style="italic">N</text>
+  <text x="41.0" y="38.0" font-style="italic" font-weight="bold">S</text>
+  <text x="90.4" y="38.0" font-style="italic" font-weight="bold" fill="#15803d">O<tspan dy="3" font-size="11">1</tspan></text>
+  <text x="130.0" y="38.0" font-style="italic" font-weight="bold">S&#x2032;</text>
+  <text x="211.0" y="38.0" font-style="italic" font-weight="bold" fill="#b91c1c">F</text>
+  <text x="289.0" y="38.0" font-style="italic" fill="#1d4ed8">S<tspan dy="3" font-size="11">1</tspan></text>
+  <text x="323.6" y="38.0" font-style="italic" font-weight="bold" fill="#15803d">O<tspan dy="3" font-size="11">2</tspan></text>
+  <text x="221.0" y="178.6" font-style="italic" font-weight="bold" fill="#b91c1c">I</text>
+</svg>

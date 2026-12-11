@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 222" width="280" height="222">
+  <rect width="280" height="222" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+    <style>
+      .axis { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .main { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+      .lbl { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+      .lbl-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+      .lbl-sm { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .lbl-sm-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+
+  <polygon points="140.0,25.0 40.0,198.2 240.0,198.2" fill="#fef2f2" fill-opacity="0.5" stroke="#b91c1c" stroke-width="1.8"/>
+  <!-- Parallel lines through M -->
+  <line x1="35" y1="138.0" x2="245" y2="138.0" class="thin"/>
+  <line x1="80.0" y1="48.0" x2="178.0" y2="218.0" class="thin"/>
+  <!-- Perpendiculars -->
+  <line x1="132.0" y1="138.0" x2="132.0" y2="198.2" class="line"/>
+  <line x1="132.0" y1="138.0" x2="186.9" y2="106.3" class="line"/>
+  <line x1="132.0" y1="138.0" x2="89.1" y2="113.2" class="line"/>
+  <circle cx="132.0" cy="138.0" r="3" class="pt"/>
+  <!-- Labels -->
+  <text x="135.0" y="18.0" class="lbl">A</text>
+  <text x="24.0" y="206.2" class="lbl">B</text>
+  <text x="246.0" y="206.2" class="lbl">C</text>
+  <text x="137.0" y="133.0" class="lbl">M</text>
+  <text x="138.0" y="172.1" class="lbl-sm">√a</text>
+  <text x="157.5" y="116.1" class="lbl-sm">√b</text>
+  <text x="96.5" y="119.6" class="lbl-sm">√c</text>
+</svg>

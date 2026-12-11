@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 235">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <!-- Left: Polar coordinates -->
+  <line x1="28" y1="168" x2="215" y2="168" class="line"/>
+  <line x1="28" y1="168" x2="122" y2="108" class="line"/>
+  <path d="M 76,168 A 48,48 0 0 0 68,143" class="line" marker-end="url(#arr3)"/>
+  <text x="28" y="186" text-anchor="middle" class="lbl">O</text>
+  <text x="215" y="186" text-anchor="middle" class="lbl">x</text>
+  <text x="126" y="102" class="lbl">P</text>
+  <text x="72" y="130" class="lbl">r</text>
+  <text x="86" y="158" class="lbl-sm">θ</text>
+
+  <!-- Right: 8-point compass azimuth -->
+  <g transform="translate(385,120)">
+    <line x1="0" y1="80" x2="0" y2="-80" class="line" marker-end="url(#arr3)"/>
+    <line x1="-80" y1="0" x2="80" y2="0" class="line"/>
+    <line x1="-58" y1="-58" x2="58" y2="58" class="line"/>
+    <line x1="-58" y1="58" x2="58" y2="-58" class="line"/>
+    <path d="M 0,-34 A 34,34 0 0 1 24,-24" class="line" marker-end="url(#arr3)"/>
+    <circle cx="38" cy="-38" r="2.8" class="pt"/>
+    <text x="32" y="-44" text-anchor="end" class="lbl">P</text>
+    <text x="-10" y="-10" text-anchor="end" class="lbl">O</text>
+    <text x="0" y="-88" text-anchor="middle" class="lbl-sm">B (000°)</text>
+    <text x="64" y="-62" class="lbl-sm">ĐB (045°)</text>
+    <text x="86" y="4" class="lbl-sm">Đ (090°)</text>
+    <text x="64" y="72" class="lbl-sm">ĐN (135°)</text>
+    <text x="0" y="96" text-anchor="middle" class="lbl-sm">N (180°)</text>
+    <text x="-64" y="72" text-anchor="end" class="lbl-sm">TN (225°)</text>
+    <text x="-86" y="4" text-anchor="end" class="lbl-sm">T (270°)</text>
+    <text x="-64" y="-62" text-anchor="end" class="lbl-sm">TB (315°)</text>
+  </g>
+</svg>

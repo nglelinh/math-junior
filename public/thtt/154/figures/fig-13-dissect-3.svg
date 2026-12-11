@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 205">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <!-- Semicircle on FB -->
+  <path d="M 30,175 A 115,115 0 0 1 260,175" class="line"/>
+  <line x1="30" y1="175" x2="260" y2="175" class="line"/>
+  <!-- Outer box AEGB and ABCD -->
+  <rect x="95" y="71.4" width="165" height="103.6" class="line"/>
+  <line x1="95" y1="110" x2="260" y2="110" class="line"/>
+  <line x1="156.4" y1="71.4" x2="156.4" y2="175" class="line"/>
+  <line x1="198.6" y1="71.4" x2="198.6" y2="175" class="line"/>
+  <!-- Diagonals FE, EB, AG -->
+  <line x1="30" y1="175" x2="95" y2="71.4" class="line"/>
+  <line x1="95" y1="71.4" x2="260" y2="175" class="line"/>
+  <line x1="95" y1="175" x2="260" y2="71.4" class="line"/>
+  <text x="30" y="193" text-anchor="middle" class="lbl">F</text>
+  <text x="95" y="193" text-anchor="middle" class="lbl">A</text>
+  <text x="156.4" y="193" text-anchor="middle" class="lbl">P</text>
+  <text x="198.6" y="193" text-anchor="middle" class="lbl">H</text>
+  <text x="260" y="193" text-anchor="middle" class="lbl">B</text>
+  <text x="95" y="63" text-anchor="middle" class="lbl">E</text>
+  <text x="156.4" y="63" text-anchor="middle" class="lbl">Q</text>
+  <text x="198.6" y="63" text-anchor="middle" class="lbl">K</text>
+  <text x="260" y="63" text-anchor="middle" class="lbl">G</text>
+  <text x="86" y="114" text-anchor="end" class="lbl">D</text>
+  <text x="268" y="114" class="lbl">C</text>
+  <text x="162" y="104" class="lbl-sm">N</text>
+  <text x="192" y="125" text-anchor="end" class="lbl-sm">J</text>
+  <text x="163" y="146" class="lbl-sm">T</text>
+  <text x="204" y="144" class="lbl-sm">M</text>
+</svg>

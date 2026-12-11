@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <rect x="38" y="25" width="230" height="215" class="line"/>
+  <rect x="78" y="92" width="130" height="92" class="shade"/>
+  <line x1="78" y1="25" x2="78" y2="92" class="line"/>
+  <line x1="208" y1="92" x2="268" y2="92" class="line"/>
+  <line x1="208" y1="184" x2="208" y2="240" class="line"/>
+  <line x1="38" y1="184" x2="78" y2="184" class="line"/>
+  <text x="78" y="18" text-anchor="middle" class="lbl">H</text>
+  <text x="64" y="96" text-anchor="end" class="lbl">A</text>
+  <text x="208" y="84" text-anchor="middle" class="lbl">B</text>
+  <text x="275" y="96" class="lbl">E</text>
+  <text x="216" y="190" class="lbl">C</text>
+  <text x="208" y="258" text-anchor="middle" class="lbl">F</text>
+  <text x="78" y="202" text-anchor="middle" class="lbl">D</text>
+  <text x="28" y="188" text-anchor="end" class="lbl">G</text>
+  <text x="86" y="64" class="lbl-sm">90</text>
+  <text x="236" y="110" text-anchor="middle" class="lbl-sm">80</text>
+  <text x="198" y="218" text-anchor="end" class="lbl-sm">70</text>
+  <text x="58" y="176" text-anchor="middle" class="lbl-sm">50</text>
+</svg>

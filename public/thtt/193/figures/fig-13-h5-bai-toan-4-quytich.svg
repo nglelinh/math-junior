@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 255" width="310" height="255">
+  <rect width="310" height="255" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+    <style>
+      .axis { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .main { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+      .lbl { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+      .lbl-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+      .lbl-sm { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .lbl-sm-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+
+  <line x1="20" y1="175" x2="295" y2="175" class="axis" marker-end="url(#arr)"/>
+  <line x1="125" y1="245" x2="125" y2="15" class="axis" marker-end="url(#arr)"/>
+  <!-- Locus line y = x/2 -->
+  <line x1="20.0" y1="227.5" x2="260.0" y2="107.5" class="dash"/>
+  <!-- Cones -->
+  <polyline points="-58.8,32.5 35.0,220.0 128.8,32.5" class="thin"/>
+  <polyline points="53.8,32.5 125.0,175.0 196.2,32.5" class="thin"/>
+  <polyline points="122.0,34.0 179.0,148.0 236.0,34.0" class="line"/>
+  <polyline points="150.5,46.0 197.0,139.0 243.5,46.0" class="thin"/>
+  <!-- Segment AB -->
+  <line x1="125.0" y1="40.0" x2="170.0" y2="85.0" stroke="#b91c1c" stroke-width="2.4"/>
+  <circle cx="125.0" cy="40.0" r="3.2" fill="#b91c1c"/>
+  <circle cx="170.0" cy="85.0" r="3.2" fill="#b91c1c"/>
+  <line x1="170.0" y1="175" x2="170.0" y2="85.0" class="dash"/>
+  <line x1="125" y1="85.0" x2="170.0" y2="85.0" class="dash"/>
+  <!-- Labels -->
+  <text x="288" y="191" class="lbl">x</text>
+  <text x="110" y="24" class="lbl">y</text>
+  <text x="111" y="191" class="lbl">O</text>
+  <text x="112" y="44.0" class="lbl-sm-r">9</text>
+  <text x="131" y="38.0" class="lbl">A</text>
+  <text x="112" y="89.0" class="lbl-sm-r">6</text>
+  <text x="176.0" y="82.0" class="lbl">B</text>
+  <text x="166.0" y="191" class="lbl-sm-r">3</text>
+  <text x="27.0" y="236.0" class="lbl-sm">Ω₉</text>
+  <text x="171.0" y="166.0" class="lbl-sm">Ω₋₂₇/₅</text>
+  <text x="203.0" y="153.0" class="lbl-sm">Ω₋₃₆/₅</text>
+  <text x="250" y="102" class="lbl-sm">y = x/2</text>
+</svg>

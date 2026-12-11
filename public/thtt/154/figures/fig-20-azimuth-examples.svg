@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 205">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <defs>
+    <marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Left: 3D Pole TQ -->
+  <line x1="88" y1="24" x2="88" y2="122" class="dark"/>
+  <line x1="88" y1="24" x2="34" y2="178" class="dark"/>
+  <line x1="88" y1="122" x2="34" y2="178" class="dark"/>
+  <line x1="88" y1="122" x2="146" y2="168" class="dark"/>
+  <text x="88" y="16" text-anchor="middle" class="lbl">T</text>
+  <text x="96" y="76" class="lbl-sm">16</text>
+  <text x="96" y="122" class="lbl">Q</text>
+  <text x="30" y="194" text-anchor="middle" class="lbl">P</text>
+  <text x="68" y="162" class="lbl-sm">10</text>
+  <text x="108" y="160" class="lbl-sm">10</text>
+  <text x="152" y="182" class="lbl">R</text>
+
+  <!-- Middle: Azimuth of R from P -->
+  <line x1="200" y1="172" x2="200" y2="48" class="dark"/>
+  <polygon points="200,172 316,172 258,114" class="dark"/>
+  <polyline points="251,121 258,128 265,121" class="thin"/>
+  <path d="M 200,148 A 24,24 0 0 1 224,172" class="thin"/>
+  <text x="192" y="54" text-anchor="end" class="lbl-sm">Bắc</text>
+  <text x="206" y="88" class="lbl">B</text>
+  <text x="258" y="106" text-anchor="middle" class="lbl">Q</text>
+  <text x="200" y="190" text-anchor="middle" class="lbl">P</text>
+  <text x="316" y="190" text-anchor="middle" class="lbl">R</text>
+
+  <!-- Right: Bai 1 towns P, Q, R -->
+  <line x1="422" y1="108" x2="422" y2="30" class="dark" marker-end="url(#arr4)"/>
+  <polygon points="422,108 504,122 368,172" class="dark"/>
+  <path d="M 422,86 A 22,22 0 0 1 444,112" class="thin"/>
+  <path d="M 422,95 A 13,13 0 1 1 413,118" class="thin"/>
+  <text x="430" y="42" class="lbl-sm">Bắc</text>
+  <text x="412" y="106" text-anchor="end" class="lbl">R</text>
+  <text x="436" y="88" class="lbl-sm">100°</text>
+  <text x="416" y="138" class="lbl-sm">220°</text>
+  <text x="512" y="126" class="lbl">P</text>
+  <text x="358" y="182" text-anchor="end" class="lbl">Q</text>
+</svg>
