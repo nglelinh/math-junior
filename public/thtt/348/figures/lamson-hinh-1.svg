@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.4; fill: none; }
+  </style>
+  <!-- A(85,22), B(30,175), C(225,175), incenter O(98,125), r=50 -->
+  <polygon points="85,22 30,175 225,175" class="solid"/>
+  <circle cx="98" cy="125" r="50" class="solid"/>
+  <!-- Tangency points M on AB (51,112), N on BC (98,175), P on AC (135,92) -->
+  <polygon points="51,112 98,175 135,92" class="solid"/>
+  <line x1="98" y1="125" x2="51" y2="112" class="solid"/>
+  <line x1="98" y1="125" x2="98" y2="175" class="solid"/>
+  <line x1="98" y1="125" x2="135" y2="92" class="solid"/>
+  <!-- AD through O extended to D(110,198), DC, MD, PD -->
+  <line x1="85" y1="22" x2="110" y2="198" class="solid"/>
+  <line x1="110" y1="198" x2="225" y2="175" class="solid"/>
+  <line x1="51" y1="112" x2="110" y2="198" class="solid"/>
+  <line x1="135" y1="92" x2="110" y2="198" class="solid"/>
+  <text x="80" y="16" class="lbl">A</text>
+  <text x="16" y="186" class="lbl">B</text>
+  <text x="230" y="186" class="lbl">C</text>
+  <text x="34" y="112" class="lbl">M</text>
+  <text x="88" y="190" class="lbl">N</text>
+  <text x="142" y="88" class="lbl">P</text>
+  <text x="86" y="134" class="lbl">O</text>
+  <text x="112" y="212" class="lbl">D</text>
+</svg>

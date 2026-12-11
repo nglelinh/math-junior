@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 175">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #0284c7; stroke-width: 1.9; fill: none; }
+  .accent2 { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+  .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+</style>
+<!-- Axes -->
+<line class="line" x1="35" y1="145" x2="240" y2="145"/>
+<polyline class="line" points="233,141 240,145 233,149"/>
+<line class="line" x1="35" y1="145" x2="35" y2="18"/>
+<polyline class="line" points="31,25 35,18 39,25"/>
+<text class="lbl" x="235" y="162">x</text>
+<text class="lbl" x="42" y="24">y</text>
+<text class="lbl" x="20" y="160">O</text>
+<!-- Vector v = (100, 0), u = (50, -86.6), v0 = (150, -86.6) -->
+<line class="accent" x1="35" y1="145" x2="135" y2="145"/>
+<polyline class="accent" points="127,141 135,145 127,149"/>
+<line class="accent" x1="35" y1="145" x2="85" y2="58"/>
+<polyline class="accent" points="77,63 85,58 84,67"/>
+<line class="accent2" x1="35" y1="145" x2="185" y2="58"/>
+<polyline class="accent2" points="176,58 185,58 181,66"/>
+<!-- Parallelogram dashed sides -->
+<line class="dash" x1="85" y1="58" x2="185" y2="58"/>
+<line class="dash" x1="135" y1="145" x2="185" y2="58"/>
+<text class="lbl" x="112" y="162">v</text>
+<text class="lbl" x="64" y="52">u</text>
+<text class="lbl" x="190" y="54">v<tspan dy="3" font-size="11">0</tspan></text>
+<text class="lbl" x="82" y="138">α</text>
+<text class="lbl" x="56" y="122">β</text>
+</svg>

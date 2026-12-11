@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 105" width="260" height="105">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 13px; fill: #007799; }
+    .sub { font-family: "Times New Roman", serif; font-size: 9px; fill: #007799; }
+    .solid { stroke: #007799; stroke-width: 1.4; fill: none; }
+  </style>
+  <circle cx="18" cy="52" r="3" class="solid"/>
+  <circle cx="242" cy="52" r="3" class="solid"/>
+  <line x1="21" y1="52" x2="36" y2="52" class="solid"/>
+  <line x1="36" y1="25" x2="36" y2="78" class="solid"/>
+  <!-- Top: R1 -->
+  <line x1="36" y1="25" x2="92" y2="25" class="solid"/>
+  <rect x="92" y="19" width="32" height="12" class="solid"/>
+  <polyline points="124,25 182,25 182,78" class="solid"/>
+  <!-- Bottom: R3 - N - R5 - A -->
+  <line x1="36" y1="78" x2="54" y2="78" class="solid"/>
+  <rect x="54" y="72" width="30" height="12" class="solid"/>
+  <line x1="84" y1="78" x2="106" y2="78" class="solid"/>
+  <rect x="106" y="72" width="30" height="12" class="solid"/>
+  <line x1="136" y1="78" x2="148" y2="78" class="solid"/>
+  <circle cx="158" cy="78" r="10" class="solid"/>
+  <line x1="168" y1="78" x2="182" y2="78" class="solid"/>
+  <!-- M(182,52) -> R2 -> Q(242,52) -->
+  <line x1="182" y1="52" x2="196" y2="52" class="solid"/>
+  <rect x="196" y="46" width="30" height="12" class="solid"/>
+  <line x1="226" y1="52" x2="239" y2="52" class="solid"/>
+  <text x="10" y="44" class="lbl">P</text>
+  <text x="235" y="44" class="lbl">Q</text>
+  <text x="166" y="50" class="lbl">M</text>
+  <text x="90" y="96" class="lbl">N</text>
+  <text x="100" y="15" class="lbl">R<tspan dy="3" class="sub">1</tspan></text>
+  <text x="204" y="42" class="lbl">R<tspan dy="3" class="sub">2</tspan></text>
+  <text x="62" y="68" class="lbl">R<tspan dy="3" class="sub">3</tspan></text>
+  <text x="114" y="68" class="lbl">R<tspan dy="3" class="sub">5</tspan></text>
+  <text x="153" y="82" font-family="Times New Roman, serif" font-size="12" fill="#007799">A</text>
+</svg>

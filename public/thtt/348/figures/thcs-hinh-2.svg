@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 245" width="340" height="245">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 13px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.3; fill: none; }
+  </style>
+  <!-- O'(88,125) r=22; O(242,125) R=68; N(14,125) -->
+  <!-- sin alpha = (68-22)/(242-88) = 46/154 = 0.2987 -> alpha=17.4 deg -->
+  <!-- C'(81.4, 104), B'(81.4, 146); C(221.7, 60.1), B(221.7, 189.9) -->
+  <!-- Midpoints E(151.5, 82), D(151.5, 168), I(151.5, 125) -->
+  <!-- M(151.5, 22), F(264, 61), G(72, 110) -->
+  <circle cx="88" cy="125" r="22" class="solid"/>
+  <circle cx="242" cy="125" r="68" class="solid"/>
+  <line x1="14" y1="125" x2="242" y2="125" class="solid"/>
+  <!-- External common tangents -->
+  <line x1="14" y1="125" x2="221.7" y2="60.1" class="solid"/>
+  <line x1="14" y1="125" x2="221.7" y2="189.9" class="solid"/>
+  <!-- Chords BC, B'C' -->
+  <line x1="221.7" y1="60.1" x2="221.7" y2="189.9" class="solid"/>
+  <line x1="81.4" y1="104" x2="81.4" y2="146" class="solid"/>
+  <!-- Line DE -->
+  <line x1="151.5" y1="12" x2="151.5" y2="210" class="solid"/>
+  <!-- Tangents MF, MG and MO, MO' -->
+  <line x1="151.5" y1="22" x2="264" y2="61" class="solid"/>
+  <line x1="151.5" y1="22" x2="72" y2="110" class="solid"/>
+  <line x1="151.5" y1="22" x2="242" y2="125" class="solid"/>
+  <line x1="151.5" y1="22" x2="88" y2="125" class="solid"/>
+  <line x1="242" y1="125" x2="264" y2="61" class="solid"/>
+  <line x1="88" y1="125" x2="72" y2="110" class="solid"/>
+  <!-- Rectangle VTPQ -->
+  <rect x="115" y="125" width="56" height="50" class="solid"/>
+  <text x="6" y="140" class="lbl">N</text>
+  <text x="72" y="100" class="lbl">C'</text>
+  <text x="68" y="156" class="lbl">B'</text>
+  <text x="90" y="138" class="lbl">O'</text>
+  <text x="66" y="122" class="lbl">G</text>
+  <text x="72" y="138" class="lbl">K</text>
+  <text x="115" y="120" class="lbl">V</text>
+  <text x="142" y="120" class="lbl">I</text>
+  <text x="172" y="120" class="lbl">T</text>
+  <text x="112" y="188" class="lbl">Q</text>
+  <text x="168" y="188" class="lbl">P</text>
+  <text x="155" y="165" class="lbl">D</text>
+  <text x="155" y="95" class="lbl">E</text>
+  <text x="155" y="20" class="lbl">M</text>
+  <text x="210" y="56" class="lbl">C</text>
+  <text x="218" y="205" class="lbl">B</text>
+  <text x="268" y="56" class="lbl">F</text>
+  <text x="225" y="138" class="lbl">H</text>
+  <text x="246" y="138" class="lbl">O</text>
+</svg>

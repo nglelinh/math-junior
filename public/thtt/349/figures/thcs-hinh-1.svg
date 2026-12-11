@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <!-- Rectangle MNPQ -->
+  <rect x="40" y="35" width="260" height="170" class="aux"/>
+  <!-- Octagon ABCDEFGH -->
+  <polygon points="85,35 225,35 300,110 300,155 250,205 110,205 40,135 40,80" class="main"/>
+  <!-- Labels for rectangle corners -->
+  <text x="24" y="30" class="it">M</text>
+  <text x="302" y="30" class="it">N</text>
+  <text x="302" y="218" class="it">P</text>
+  <text x="24" y="218" class="it">Q</text>
+  <!-- Labels for octagon vertices -->
+  <text x="80" y="28" class="it">A</text>
+  <text x="220" y="28" class="it">B</text>
+  <text x="307" y="114" class="it">C</text>
+  <text x="307" y="160" class="it">D</text>
+  <text x="248" y="222" class="it">E</text>
+  <text x="106" y="222" class="it">F</text>
+  <text x="22" y="140" class="it">G</text>
+  <text x="22" y="84" class="it">H</text>
+  <!-- Side labels -->
+  <text x="150" y="30" class="it sm">a</text>
+  <text x="268" y="68" class="it sm">b</text>
+  <text x="286" y="137" class="it sm">c</text>
+  <text x="268" y="176" class="it sm">d</text>
+  <text x="176" y="198" class="it sm">e</text>
+  <text x="77" y="166" class="it sm">f</text>
+  <text x="46" y="112" class="it sm">g</text>
+  <text x="65" y="68" class="it sm">h</text>
+</svg>

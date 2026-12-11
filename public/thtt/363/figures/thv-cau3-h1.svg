@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 245" width="270" height="245">
+<style>
+  .line { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #3b82f6; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+  .fill-soft { fill: #dbeafe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .pt { fill: #1d4ed8; }
+</style>
+<rect width="270" height="245" fill="#ffffff"/>
+<polygon points="135.0,33.0 222.5,96.6 189.1,199.4 80.9,199.4 47.5,96.6" class="line"/>
+<line x1="135.0" y1="33.0" x2="189.1" y2="199.4" class="line"/>
+<line x1="222.5" y1="96.6" x2="80.9" y2="199.4" class="line"/>
+<line x1="189.1" y1="199.4" x2="47.5" y2="96.6" class="line"/>
+<line x1="80.9" y1="199.4" x2="135.0" y2="33.0" class="line"/>
+<line x1="47.5" y1="96.6" x2="222.5" y2="96.6" class="line"/>
+<text x="135.0" y="23.0" class="lbl" text-anchor="middle">A</text>
+<text x="236.5" y="98.6" class="lbl" text-anchor="middle">E</text>
+<text x="201.1" y="211.4" class="lbl" text-anchor="middle">D</text>
+<text x="68.9" y="211.4" class="lbl" text-anchor="middle">C</text>
+<text x="33.5" y="98.6" class="lbl" text-anchor="middle">B</text>
+<text x="135.0" y="130.0" class="txt" text-anchor="middle">10+8</text>
+<text x="135.0" y="77.6" class="txt" text-anchor="middle">a</text>
+<text x="184.9" y="113.8" class="txt" text-anchor="middle">e</text>
+<text x="165.8" y="172.4" class="txt" text-anchor="middle">d</text>
+<text x="104.2" y="172.4" class="txt" text-anchor="middle">c</text>
+<text x="85.1" y="113.8" class="txt" text-anchor="middle">b</text>
+<text x="170.7" y="80.9" class="txt" text-anchor="middle">i</text>
+<text x="192.7" y="148.8" class="txt" text-anchor="middle">h</text>
+<text x="135.0" y="190.7" class="txt" text-anchor="middle">g</text>
+<text x="77.3" y="148.8" class="txt" text-anchor="middle">f</text>
+<text x="99.3" y="80.9" class="txt" text-anchor="middle">k</text>
+</svg>

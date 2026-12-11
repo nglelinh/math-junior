@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255 225" width="255" height="225">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .grid { stroke: #cbd5e1; stroke-width: 1.0; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #dc2626; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #2563eb; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #0d9488; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+<line x1="45.0" y1="195.0" x2="45.0" y2="91.0" class="grid"/>
+<line x1="71.0" y1="195.0" x2="71.0" y2="91.0" class="grid"/>
+<line x1="97.0" y1="195.0" x2="97.0" y2="91.0" class="grid"/>
+<line x1="123.0" y1="195.0" x2="123.0" y2="91.0" class="grid"/>
+<line x1="149.0" y1="195.0" x2="149.0" y2="91.0" class="grid"/>
+<line x1="175.0" y1="195.0" x2="175.0" y2="91.0" class="grid"/>
+<line x1="201.0" y1="195.0" x2="201.0" y2="91.0" class="grid"/>
+<line x1="45.0" y1="195.0" x2="201.0" y2="195.0" class="grid"/>
+<line x1="45.0" y1="169.0" x2="201.0" y2="169.0" class="grid"/>
+<line x1="45.0" y1="143.0" x2="201.0" y2="143.0" class="grid"/>
+<line x1="45.0" y1="117.0" x2="201.0" y2="117.0" class="grid"/>
+<line x1="45.0" y1="91.0" x2="201.0" y2="91.0" class="grid"/>
+<line x1="27.0" y1="195.0" x2="229.0" y2="195.0" class="line"/>
+<line x1="45.0" y1="213.0" x2="45.0" y2="67.0" class="line"/>
+<text x="227.0" y="211.0" class="lbl-sm" text-anchor="middle">x</text>
+<text x="31.0" y="75.0" class="lbl-sm" text-anchor="middle">y</text>
+<text x="33.0" y="210.0" class="lbl-sm" text-anchor="middle">O</text>
+<polyline points="45,195 71,195 71,143 123,143 123,117 175,117 175,91 201,91" class="blue"/>
+<polyline points="45,195 97,195 97,169 149,169 149,143 201,143 201,117 201,91" class="teal"/>
+<text x="211.0" y="87.0" class="lbl-sm" text-anchor="middle">A</text>
+<text x="215.0" y="121.0" class="lbl-sm" text-anchor="middle">A₁</text>
+<text x="169.0" y="81.0" class="lbl-sm" text-anchor="middle">A₂</text>
+<text x="201.0" y="212.0" class="lbl-sm" text-anchor="middle">k</text>
+<text x="175.0" y="212.0" class="lbl-sm" text-anchor="middle">k−1</text>
+<text x="24.0" y="95.0" class="lbl-sm" text-anchor="middle">n−k</text>
+<text x="20.0" y="121.0" class="lbl-sm" text-anchor="middle">n−k−1</text>
+</svg>

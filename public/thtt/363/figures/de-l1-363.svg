@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 215" width="210" height="215">
+<style>
+  .line { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #3b82f6; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+  .fill-soft { fill: #dbeafe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .pt { fill: #1d4ed8; }
+</style>
+<rect width="210" height="215" fill="#ffffff"/>
+<line x1="125.0" y1="22.0" x2="125.0" y2="200.0" class="dash"/>
+<path d="M 110 34 A 24 8 0 1 1 140 34" class="thin"/>
+<polygon points="140,34 134,30 135,38" fill="#3b82f6"/>
+<polygon points="122,38 128,38 66,188 58,184" class="fill-soft"/>
+<circle cx="125.0" cy="38.0" r="3" class="pt"/>
+<line x1="82.0" y1="140.0" x2="90.0" y2="144.0" class="red"/>
+<line x1="76.0" y1="154.0" x2="84.0" y2="158.0" class="red"/>
+<path d="M 125 82 A 44 44 0 0 1 106 78" class="thin"/>
+<text x="138.0" y="42.0" class="lbl" text-anchor="middle">O</text>
+<text x="115.0" y="95.0" class="lbl" text-anchor="middle">θ</text>
+<text x="88.0" y="102.0" class="lbl" text-anchor="middle">x</text>
+<text x="58.0" y="152.0" class="lbl" text-anchor="middle">dx</text>
+<text x="146.0" y="30.0" class="lbl" text-anchor="middle">ω</text>
+</svg>

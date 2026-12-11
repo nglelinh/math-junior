@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 175" width="370" height="175">
+
+  <style>
+    .ink { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #0f766e; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #1e3a5f; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="15.0" y1="40.0" x2="355.0" y2="40.0" class="teal"/>
+  <line x1="15.0" y1="68.0" x2="355.0" y2="68.0" class="teal"/>
+  <line x1="55.0" y1="15.0" x2="55.0" y2="165.0" class="teal"/>
+  <line x1="185.0" y1="15.0" x2="185.0" y2="165.0" class="teal"/>
+  <line x1="265.0" y1="15.0" x2="265.0" y2="165.0" class="teal"/>
+  <text x="35.0" y="32.0" text-anchor="middle" class="lbl">t</text>
+  <text x="75.0" y="32.0" text-anchor="middle" class="txt">-∞</text>
+  <text x="115.0" y="32.0" text-anchor="middle" class="txt">1</text>
+  <text x="185.0" y="32.0" text-anchor="middle" class="txt">3</text>
+  <text x="265.0" y="32.0" text-anchor="middle" class="txt">3√2</text>
+  <text x="335.0" y="32.0" text-anchor="middle" class="txt">+∞</text>
+  <text x="35.0" y="58.0" text-anchor="middle" class="lbl">y'</text>
+  <text x="95.0" y="58.0" text-anchor="middle" class="txt">+</text>
+  <text x="115.0" y="58.0" text-anchor="middle" class="txt">0</text>
+  <text x="148.0" y="58.0" text-anchor="middle" class="txt">-</text>
+  <text x="225.0" y="58.0" text-anchor="middle" class="txt">-</text>
+  <text x="305.0" y="58.0" text-anchor="middle" class="txt">-</text>
+  <text x="35.0" y="118.0" text-anchor="middle" class="lbl">y</text>
+  <text x="185.0" y="86.0" text-anchor="middle" class="txt">3</text>
+  <line x1="195.0" y1="92.0" x2="242.0" y2="132.0" class="teal"/>
+  <line x1="242.0" y1="132.0" x2="233.0" y2="130.0" class="teal"/>
+  <line x1="242.0" y1="132.0" x2="239.0" y2="123.0" class="teal"/>
+  <text x="265.0" y="146.0" text-anchor="middle" class="txt">(6√2 - 9)/2</text>
+</svg>

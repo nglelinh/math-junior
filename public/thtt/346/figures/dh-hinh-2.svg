@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 225" width="275" height="225">
+
+  <style>
+    .ink { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #0f766e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #1e3a5f; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="30.0" y1="195.0" x2="255.0" y2="195.0" class="teal"/>
+  <line x1="115.0" y1="20.0" x2="115.0" y2="215.0" class="teal"/>
+  <polyline points="26.6,80.1 30.0,88.8 33.4,97.1 36.8,105.1 40.2,112.7 43.6,120.0 47.0,127.0 50.4,133.6 53.8,139.9 57.2,145.9 60.6,151.5 64.0,156.8 67.4,161.7 70.8,166.3 74.2,170.5 77.6,174.4 81.0,178.0 84.4,181.2 87.8,184.1 91.2,186.7 94.6,188.9 98.0,190.8 101.4,192.3 104.8,193.5 108.2,194.3 111.6,194.8 115.0,195.0 118.4,194.8 121.8,194.3 125.2,193.5 128.6,192.3 132.0,190.8 135.4,188.9 138.8,186.7 142.2,184.1 145.6,181.2 149.0,178.0 152.4,174.4 155.8,170.5 159.2,166.3 162.6,161.7 166.0,156.8 169.4,151.5 172.8,145.9 176.2,139.9 179.6,133.6 183.0,127.0 186.4,120.0 189.8,112.7 193.2,105.1 196.6,97.1 200.0,88.8 203.4,80.1 206.8,71.1 210.2,61.7 213.6,52.0 217.0,42.0 220.4,31.6 223.8,20.9" class="teal"/>
+  <line x1="81.0" y1="178.0" x2="217.0" y2="42.0" class="teal"/>
+  <line x1="81.0" y1="178.0" x2="172.8" y2="145.9" class="teal"/>
+  <line x1="217.0" y1="42.0" x2="172.8" y2="145.9" class="teal"/>
+  <line x1="81.0" y1="178.0" x2="81.0" y2="195.0" class="dash"/>
+  <line x1="172.8" y1="145.9" x2="172.8" y2="195.0" class="dash"/>
+  <line x1="217.0" y1="42.0" x2="217.0" y2="195.0" class="dash"/>
+  <line x1="81.0" y1="178.0" x2="115.0" y2="178.0" class="dash"/>
+  <line x1="217.0" y1="42.0" x2="115.0" y2="42.0" class="dash"/>
+  <circle cx="81.0" cy="178.0" r="2.2" class="pt"/>
+  <circle cx="217.0" cy="42.0" r="2.2" class="pt"/>
+  <circle cx="172.8" cy="145.9" r="2.2" class="pt"/>
+  <text x="250.0" y="187.0" text-anchor="middle" class="lbl">x</text>
+  <text x="125.0" y="28.0" text-anchor="middle" class="lbl">y</text>
+  <text x="125.0" y="209.0" text-anchor="middle" class="lbl">O</text>
+  <text x="79.0" y="168.0" text-anchor="middle" class="lbl">A</text>
+  <text x="229.0" y="46.0" text-anchor="middle" class="lbl">B</text>
+  <text x="162.8" y="137.9" text-anchor="middle" class="lbl">M</text>
+  <text x="69.0" y="191.0" text-anchor="middle" class="lbl-sm">A&#x2081;</text>
+  <text x="184.8" y="191.0" text-anchor="middle" class="lbl-sm">M&#x2081;</text>
+  <text x="229.0" y="191.0" text-anchor="middle" class="lbl-sm">B&#x2081;</text>
+  <text x="81.0" y="209.0" text-anchor="middle" class="txt">-1</text>
+  <text x="172.8" y="209.0" text-anchor="middle" class="lbl">m</text>
+  <text x="217.0" y="209.0" text-anchor="middle" class="txt">3</text>
+  <text x="123.0" y="182.0" text-anchor="middle" class="txt">1</text>
+  <text x="105.0" y="46.0" text-anchor="middle" class="txt">9</text>
+  <text x="48.0" y="52.0" text-anchor="middle" class="lbl">(P)</text>
+</svg>

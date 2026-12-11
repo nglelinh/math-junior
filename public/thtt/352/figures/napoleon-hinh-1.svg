@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .lbl { font-style: italic; }
+    .sub { font-size: 10px; font-style: normal; }
+    .num { font-family: Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    line, circle, polygon, polyline, path, rect { stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <!-- Outer equilateral triangles -->
+  <polygon points="185.0,145.0 122.0,75.0 214.1,55.4" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <polygon points="122.0,75.0 95.0,145.0 47.9,86.6" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <polygon points="95.0,145.0 185.0,145.0 140.0,222.9" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <!-- Original triangle ABC -->
+  <polygon points="95.0,145.0 185.0,145.0 122.0,75.0" fill="none" stroke="#1e293b" stroke-width="1.7"/>
+  <!-- Napoleon triangle QRS -->
+  <polygon points="173.7,91.8 88.3,102.2 140.0,171.0" fill="#e0f2fe" fill-opacity="0.5" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Spokes to centers -->
+  <line x1="185.0" y1="145.0" x2="173.7" y2="91.8" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="122.0" y1="75.0" x2="173.7" y2="91.8" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="122.0" y1="75.0" x2="88.3" y2="102.2" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="95.0" y1="145.0" x2="88.3" y2="102.2" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="95.0" y1="145.0" x2="140.0" y2="171.0" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="185.0" y1="145.0" x2="140.0" y2="171.0" stroke="#64748b" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <circle cx="173.7" cy="91.8" r="2.5" fill="#b91c1c"/>
+  <circle cx="88.3" cy="102.2" r="2.5" fill="#b91c1c"/>
+  <circle cx="140.0" cy="171.0" r="2.5" fill="#b91c1c"/>
+  <text x="80.0" y="151.0" class="lbl">A</text>
+  <text x="191.0" y="151.0" class="lbl">B</text>
+  <text x="118.0" y="67.0" class="lbl">C</text>
+  <text x="219.1" y="53.4" class="lbl">M</text>
+  <text x="31.9" y="88.6" class="lbl">N</text>
+  <text x="136.0" y="238.9" class="lbl">P</text>
+  <text x="178.7" y="89.8" class="lbl">Q</text>
+  <text x="72.3" y="104.2" class="lbl">R</text>
+  <text x="136.0" y="187.0" class="lbl">S</text>
+
+</svg>

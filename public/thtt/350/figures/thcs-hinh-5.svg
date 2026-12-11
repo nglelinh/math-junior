@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <polygon points="80.5,168.5 92.0,67.0 188.5,52.6 219.5,168.5" class="main"/>
+  <line x1="80.5" y1="168.5" x2="188.5" y2="52.6" class="aux"/>
+  <line x1="92.0" y1="67.0" x2="219.5" y2="168.5" class="aux"/>
+  <line x1="92.0" y1="67.0" x2="121.5" y2="124.4" class="accent"/>
+  <circle cx="121.5" cy="124.4" r="2.3" class="pt"/>
+  <text x="65.5" y="176.5" class="it">A</text>
+  <text x="77.0" y="64.0" class="it">B</text>
+  <text x="192.5" y="47.6" class="it">C</text>
+  <text x="225.5" y="176.5" class="it">D</text>
+  <text x="125.5" y="140.4" class="it">K</text>
+</svg>

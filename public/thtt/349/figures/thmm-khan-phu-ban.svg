@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <!-- Rectangle ABCD: A(40,190), B(40,80), C(280,80), D(280,190) -> width 240, height 110, center Q(160,135) -->
+  <!-- Fold EF perpendicular bisector of AC: slope AC = -110/240 = -11/24, so slope EF = 24/11 -->
+  <!-- Line EF through (160,135): y - 135 = (24/11)(x - 160) -->
+  <!-- At y=80 (BC): x_E = 160 + (-55)*11/24 = 160 - 25.2 = 134.8 -->
+  <!-- At y=190 (AD): x_F = 160 + (55)*11/24 = 160 + 25.2 = 185.2 -->
+  <!-- Reflect B(40,80) across EF: B' is at (198.0, 26.0) approx; exact: -->
+  <!-- Vector AB = (0,-110), reflected across EF (same as CB' perp to C-C? Wait: angle CB'E = 90 deg, EB'=EB=94.8, CB'=AB=110) -->
+  <!-- Exact reflection of B(40,80) across line 24(x-160) - 11(y-135) = 0 -->
+  <rect x="40" y="80" width="240" height="110" class="aux"/>
+  <!-- Dashed original top-right part EC -->
+  <line x1="134.8" y1="80" x2="280" y2="80" class="dash"/>
+  <!-- Folded pentagon/region E B' C D F -->
+  <polygon points="134.8,80 202.9,22.9 280,80 280,190 185.2,190" class="main"/>
+  <line x1="134.8" y1="80" x2="185.2" y2="190" class="accent"/>
+  <!-- Circle inside folded napkin centered around (216,125) r=52 -->
+  <circle cx="218" cy="123" r="52" class="accent"/>
+  <circle cx="160" cy="135" r="2.5" class="pt"/>
+  <text x="34" y="206" class="it">A</text>
+  <text x="34" y="74" class="it">B</text>
+  <text x="198" y="16" class="it">B'</text>
+  <text x="284" y="78" class="it">C</text>
+  <text x="284" y="206" class="it">D</text>
+  <text x="124" y="74" class="it">E</text>
+  <text x="180" y="206" class="it">F</text>
+  <text x="145" y="146" class="it">Q</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .lbl { font-style: italic; }
+    .sub { font-size: 10px; font-style: normal; }
+    .cap { font-family: Arial, sans-serif; font-size: 12px; fill: #334155; }
+    line, circle, polygon, polyline, path, rect { stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <polygon points="110,25 45,170 175,170" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="45" y1="170" x2="145" y2="103" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="175" y1="170" x2="75" y2="103" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="110" cy="126.5" r="2.5" fill="#1e293b"/>
+  <text x="105" y="18" class="lbl">A</text>
+  <text x="32" y="178" class="lbl">B</text>
+  <text x="180" y="178" class="lbl">C</text>
+  <text x="150" y="102" class="lbl">E</text>
+  <text x="61" y="102" class="lbl">F</text>
+  <text x="106" y="144" class="lbl">O</text>
+
+</svg>

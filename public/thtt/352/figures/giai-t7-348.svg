@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .lbl { font-style: italic; }
+    .sub { font-size: 10px; font-style: normal; }
+    .num { font-family: Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    line, circle, polygon, polyline, path, rect { stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <!-- Circle (A, a=85), A=(120, 120). B=(72, 190), C=(168, 190) -> AB=AC=84.9 -->
+  <circle cx="120" cy="120" r="85" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Small circle (A, R=38) -->
+  <circle cx="120" cy="120" r="38" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <!-- Circumcircle of ABC: passes through A(120,120), B(72,190), C(168,190). Center on x=120: -->
+  <!-- (y-120)^2 = 48^2 + (y-190)^2 => -240y+14400 = 2304 - 380y + 36100 => 140y = 24004 => y = 171.5, r_circ = 51.5 -->
+  <circle cx="120" cy="171.5" r="51.5" fill="none" stroke="#1e40af" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <!-- Triangle ABC and altitude AH -->
+  <polygon points="120,120 72,190 168,190" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="120" y1="120" x2="120" y2="190" stroke="#64748b" stroke-width="1.1"/>
+  <!-- I on circumcircle of ABC, say I=(162, 142) -->
+  <!-- Line BI extends to P on circle (A, 85), line AI extends to E and F -->
+  <line x1="72" y1="190" x2="205" y2="120" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="168" y1="190" x2="159" y2="115" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="50" y1="72" x2="190" y2="168" stroke="#1e40af" stroke-width="1.2"/>
+  <line x1="120" y1="120" x2="205" y2="120" stroke="#64748b" stroke-width="1.0"/>
+  <line x1="205" y1="120" x2="190" y2="168" stroke="#64748b" stroke-width="1.0"/>
+  <circle cx="120" cy="120" r="2.4" fill="#1e293b"/>
+  <circle cx="163" cy="142" r="2.4" fill="#b91c1c"/>
+  <text x="115" y="112" class="lbl">A</text>
+  <text x="58" y="198" class="lbl">B</text>
+  <text x="172" y="198" class="lbl">C</text>
+  <text x="123" y="186" class="lbl">H</text>
+  <text x="168" y="140" class="lbl">I</text>
+  <text x="208" y="118" class="lbl">P</text>
+  <text x="194" y="175" class="lbl">E</text>
+  <text x="36" y="72" class="lbl">F</text>
+  <text x="148" y="158" class="lbl">M</text>
+  <text x="165" y="118" class="lbl">N</text>
+
+</svg>

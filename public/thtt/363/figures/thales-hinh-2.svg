@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 235" width="260" height="235">
+<style>
+  .line { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #3b82f6; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+  .fill-soft { fill: #dbeafe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .pt { fill: #1d4ed8; }
+</style>
+<rect width="260" height="235" fill="#ffffff"/>
+<line x1="175.0" y1="20.0" x2="95.0" y2="220.0" class="line"/>
+<line x1="55.0" y1="60.0" x2="215.0" y2="180.0" class="line"/>
+<line x1="55.0" y1="60.0" x2="165.0" y2="45.0" class="line"/>
+<line x1="215.0" y1="180.0" x2="105.0" y2="195.0" class="line"/>
+<circle cx="55.0" cy="60.0" r="2.3" class="pt"/>
+<text x="43.0" y="58.0" class="lbl" text-anchor="middle">A</text>
+<circle cx="135.0" cy="120.0" r="2.3" class="pt"/>
+<text x="147.0" y="122.0" class="lbl" text-anchor="middle">B</text>
+<circle cx="215.0" cy="180.0" r="2.3" class="pt"/>
+<text x="227.0" y="184.0" class="lbl" text-anchor="middle">C</text>
+<circle cx="165.0" cy="45.0" r="2.3" class="pt"/>
+<text x="177.0" y="47.0" class="lbl" text-anchor="middle">M</text>
+<circle cx="105.0" cy="195.0" r="2.3" class="pt"/>
+<text x="93.0" y="203.0" class="lbl" text-anchor="middle">N</text>
+<text x="183.0" y="26.0" class="lbl" text-anchor="middle">a</text>
+</svg>

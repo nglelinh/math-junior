@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" width="340" height="210">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .lbl { font-style: italic; }
+    .sub { font-size: 10px; font-style: normal; }
+    .cap { font-family: Arial, sans-serif; font-size: 12px; fill: #334155; }
+    line, circle, polygon, polyline, path, rect { stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <!-- Right triangle ABC with A=(215, 35), B=(40, 175), C=(305, 175) -->
+  <!-- Wait: make angle A = 90 deg: (40-215)*(305-215) + (175-35)^2 = -175*90 + 19600 != 0. -->
+  <!-- Exact right angle at A: B=(40, 175), C=(300, 175), midpoint=(170,175), R=130. -->
+  <!-- Pick A at angle 55 deg from +x: Ax = 170 + 130*cos(55)=244.6, Ay = 175 - 130*sin(55)=68.5 -->
+  <polygon points="244.6,68.5 40,175 300,175" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <!-- Angle B = 27.5 deg, trisector BE at angle 18.33 deg from BC, angle C = 62.5 deg, trisector CF at 41.67 deg -->
+  <!-- Let's compute exact O, E, F, I, D -->
+  <line x1="40" y1="175" x2="269" y2="115" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="300" y1="175" x2="188" y2="98" stroke="#0284c7" stroke-width="1.3"/>
+  <!-- O is intersection of BE and CF -->
+  <!-- I is incenter of OBC, D on OB with OD=OC -->
+  <line x1="40" y1="175" x2="220" y2="148" stroke="#1e40af" stroke-width="1.1"/>
+  <line x1="300" y1="175" x2="220" y2="148" stroke="#1e40af" stroke-width="1.1"/>
+  <line x1="227" y1="126" x2="220" y2="148" stroke="#1e40af" stroke-width="1.1"/>
+  <line x1="138" y1="150" x2="220" y2="148" stroke="#1e40af" stroke-width="1.1"/>
+  <line x1="138" y1="150" x2="188" y2="98" stroke="#b91c1c" stroke-width="1.2"/>
+  <circle cx="227" cy="126" r="2.3" fill="#1e293b"/>
+  <circle cx="220" cy="148" r="2.3" fill="#1e293b"/>
+  <circle cx="138" cy="150" r="2.3" fill="#b91c1c"/>
+  <text x="242" y="60" class="lbl">A</text>
+  <text x="26" y="182" class="lbl">B</text>
+  <text x="306" y="182" class="lbl">C</text>
+  <text x="274" y="114" class="lbl">E</text>
+  <text x="176" y="92" class="lbl">F</text>
+  <text x="232" y="124" class="lbl">O</text>
+  <text x="218" y="164" class="lbl">I</text>
+  <text x="128" y="166" class="lbl">D</text>
+
+</svg>

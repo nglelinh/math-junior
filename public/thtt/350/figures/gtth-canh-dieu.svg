@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 205">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <polygon points="35.0,175.0 78.3,41.9 218.3,41.9 175.0,175.0" class="main"/>
+  <line x1="35.0" y1="175.0" x2="218.3" y2="41.9" class="aux"/>
+  <line x1="78.3" y1="41.9" x2="105.0" y2="124.1" class="accent"/>
+  <line x1="175.0" y1="175.0" x2="105.0" y2="124.1" class="accent"/>
+  <line x1="218.3" y1="41.9" x2="91.6" y2="83.0" class="dash"/>
+  <line x1="105.0" y1="124.1" x2="105.0" y2="41.9" class="dash"/>
+  <line x1="78.3" y1="41.9" x2="78.3" y2="175.0" class="dash"/>
+  <circle cx="105.0" cy="124.1" r="2.3" class="pt"/>
+  <text x="20.0" y="181.0" class="it">A</text>
+  <text x="72.3" y="33.9" class="it">B</text>
+  <text x="223.3" y="37.9" class="it">C</text>
+  <text x="180.0" y="181.0" class="it">D</text>
+  <text x="111.0" y="134.1" class="it">P</text>
+  <text x="76.6" y="87.0" class="it sm">H</text>
+  <text x="101.0" y="33.9" class="it sm">Q</text>
+  <text x="72.3" y="191.0" class="it sm">B'</text>
+</svg>

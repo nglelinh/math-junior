@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 240" width="290" height="240">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="290" height="240" fill="#ffffff"/>
+
+  <circle cx="126.8" cy="114.0" r="87.5" class="red"/>
+  <line x1="40" y1="125" x2="259.3" y2="27.4" class="ln"/>
+  <line x1="40" y1="125" x2="259.3" y2="222.6" class="ln"/>
+  <line x1="40" y1="125" x2="265" y2="125" class="accent"/>
+  <line x1="213.6" y1="47.7" x2="213.6" y2="202.3" class="thin"/>
+  <line x1="40" y1="125" x2="213.6" y2="103.0" class="thin"/>
+  <line x1="213.6" y1="103.0" x2="193.0" y2="56.9" class="thin"/>
+  <line x1="213.6" y1="103.0" x2="176.7" y2="185.9" class="thin"/>
+  <line x1="213.6" y1="47.7" x2="156.1" y2="176.7" class="dash"/>
+  <text x="25" y="130" class="lbl">O</text>
+  <text x="257.4" y="24.2" class="lbl">x</text>
+  <text x="257.4" y="233.8" class="lbl">y</text>
+  <text x="268" y="129" class="lbl">z</text>
+  <text x="217.6" y="41.7" class="lbl">A</text>
+  <text x="217.6" y="216.3" class="lbl">B</text>
+  <text x="218.6" y="139.0" class="lbl">C</text>
+  <text x="219.6" y="101.0" class="lbl">M</text>
+  <text x="183.0" y="48.9" class="lbl">H</text>
+  <text x="172.7" y="201.9" class="lbl">K</text>
+  <text x="144.1" y="191.7" class="lbl">I</text>
+
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 15 235 245">
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; }
+    .blue { stroke: #2b6cb0; stroke-width: 1.5; fill: none; }
+    .green { stroke: #2f855a; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a365d; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 15px; font-style: italic; fill: #1a202c; }
+    .lbl-rm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #1a202c; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #1a202c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <line x1="81.4" y1="33.8" x2="50" y2="235" class="thin"/>
+  <polygon points="75,75 185,50 225,235 50,235" class="line"/>
+  <line x1="75" y1="75" x2="205.0" y2="142.5" class="blue"/>
+  <line x1="185" y1="50" x2="62.5" y2="155.0" class="blue"/>
+  <line x1="225" y1="235" x2="62.5" y2="155.0" class="accent"/>
+  <line x1="50" y1="235" x2="205.0" y2="142.5" class="accent"/>
+  <line x1="185" y1="50" x2="81.4" y2="33.8" class="dash"/>
+  <line x1="205.0" y1="142.5" x2="67.8" y2="121.1" class="dash"/>
+  <line x1="225" y1="235" x2="54.2" y2="208.3" class="dash"/>
+  <text x="59" y="77" class="lbl">A</text>
+  <text x="190" y="46" class="lbl">B</text>
+  <text x="230" y="245" class="lbl">C</text>
+  <text x="38" y="251" class="lbl">D</text>
+  <text x="44.5" y="159.0" class="lbl">E</text>
+  <text x="213.0" y="146.5" class="lbl">F</text>
+  <text x="121.3" y="93.1" class="lbl">M</text>
+  <text x="125.1" y="179.8" class="lbl">N</text>
+  <text x="59.4" y="37.8" class="lbl-sm">B₁</text>
+  <text x="45.8" y="125.1" class="lbl-sm">F₁</text>
+  <text x="32.2" y="212.3" class="lbl-sm">C₁</text>
+
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150" width="320" height="150">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="320" height="150" fill="#ffffff"/>
+
+  <line x1="25" y1="80" x2="295" y2="80" class="ln"/>
+  <circle cx="80" cy="80" r="3" class="pt"/>
+  <text x="76" y="100" class="lbl">S</text>
+  <!-- L1 converging -->
+  <line x1="185" y1="22" x2="185" y2="138" class="red"/>
+  <polyline points="180,30 185,22 190,30" class="red"/>
+  <polyline points="180,130 185,138 190,130" class="red"/>
+  <text x="165" y="140" class="lbl">L₁</text>
+  <!-- L2 diverging -->
+  <line x1="198" y1="22" x2="198" y2="138" class="accent"/>
+  <polyline points="193,22 198,30 203,22" class="accent"/>
+  <polyline points="193,138 198,130 203,138" class="accent"/>
+  <text x="206" y="140" class="lbl">L₂</text>
+  <!-- velocity arrows -->
+  <line x1="185" y1="50" x2="152" y2="50" class="red"/>
+  <polyline points="159,46 152,50 159,54" class="red"/>
+  <text x="162" y="42" class="lbl">v</text>
+  <line x1="198" y1="50" x2="231" y2="50" class="accent"/>
+  <polyline points="224,46 231,50 224,54" class="accent"/>
+  <text x="214" y="42" class="lbl">v</text>
+
+</svg>

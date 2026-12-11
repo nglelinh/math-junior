@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <!-- A(85,25), B(35,190), C(245,190) -->
+  <!-- E on AB (t=0.4 from A): (65, 91), D on AC (t=0.6 from A): (181, 124) -->
+  <!-- Intersection M of BD and CE -->
+  <polygon points="85,25 35,190 245,190" class="main"/>
+  <line x1="35" y1="190" x2="181" y2="124" class="aux"/>
+  <line x1="245" y1="190" x2="65" y2="91" class="aux"/>
+  <!-- M=(141.6, 141.8), line AM meets BC(y=190) at F(165.0, 190) -->
+  <line x1="85" y1="25" x2="165" y2="190" class="aux"/>
+  <circle cx="141.6" cy="141.8" r="2.5" class="pt"/>
+  <text x="81" y="18" class="it">A</text>
+  <text x="20" y="198" class="it">B</text>
+  <text x="250" y="198" class="it">C</text>
+  <text x="48" y="92" class="it">E</text>
+  <text x="186" y="122" class="it">D</text>
+  <text x="132" y="160" class="it">M</text>
+  <text x="160" y="207" class="it">F</text>
+</svg>

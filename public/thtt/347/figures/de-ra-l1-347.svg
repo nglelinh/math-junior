@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.6; fill: none; }
+    .dash { stroke: #b02040; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <!-- Cone vertex at (120, 165) -->
+  <line x1="40" y1="165" x2="200" y2="165" class="solid"/>
+  <line x1="60" y1="25" x2="120" y2="165" class="solid"/>
+  <line x1="180" y1="25" x2="120" y2="165" class="solid"/>
+  <line x1="120" y1="18" x2="120" y2="165" class="dash"/>
+  <!-- Two charges at height h (y=85): x=86 and x=154 -->
+  <line x1="86" y1="85" x2="154" y2="85" class="solid"/>
+  <circle cx="86" cy="85" r="3.5" fill="#b02040"/>
+  <circle cx="154" cy="85" r="3.5" fill="#b02040"/>
+  <!-- Height H (left) -->
+  <line x1="42" y1="25" x2="60" y2="25" class="dash"/>
+  <line x1="48" y1="25" x2="48" y2="165" class="solid" stroke-width="1.1"/>
+  <text x="28" y="100" class="lbl">H</text>
+  <!-- Height h (right) -->
+  <line x1="154" y1="85" x2="188" y2="85" class="dash"/>
+  <line x1="182" y1="85" x2="182" y2="165" class="solid" stroke-width="1.1"/>
+  <text x="190" y="130" class="lbl">h</text>
+  <!-- Labels q and alpha -->
+  <text x="86" y="74" class="lbl">q</text>
+  <text x="148" y="74" class="lbl">q</text>
+  <text x="106" y="134" class="lbl">α</text>
+  <text x="125" y="134" class="lbl">α</text>
+</svg>

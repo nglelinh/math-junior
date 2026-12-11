@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 165">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <!-- O(30,135), A(120,135), D(265,135), B(118,75), C(200,25) -->
+  <line x1="30" y1="135" x2="265" y2="135" class="main"/>
+  <line x1="30" y1="135" x2="200" y2="25" class="main"/>
+  <line x1="120" y1="135" x2="118" y2="78" class="main"/>
+  <line x1="200" y1="25" x2="265" y2="135" class="main"/>
+  <line x1="120" y1="135" x2="200" y2="25" class="aux"/>
+  <line x1="118" y1="78" x2="265" y2="135" class="aux"/>
+  <text x="18" y="150" class="it">O</text>
+  <text x="114" y="152" class="it">A</text>
+  <text x="108" y="70" class="it">B</text>
+  <text x="198" y="18" class="it">C</text>
+  <text x="268" y="148" class="it">D</text>
+</svg>

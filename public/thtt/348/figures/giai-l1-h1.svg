@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 110" width="220" height="110">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.5; fill: none; }
+  </style>
+  <!-- Wall and ceiling -->
+  <line x1="30" y1="22" x2="195" y2="22" class="solid"/>
+  <line x1="30" y1="22" x2="30" y2="95" class="solid"/>
+  <!-- Rod AB at y=80 from x=30 to 190 -->
+  <line x1="30" y1="80" x2="190" y2="80" class="solid" stroke-width="2"/>
+  <circle cx="190" cy="80" r="3.5" fill="#b02040"/>
+  <!-- String CD at x=110 -->
+  <line x1="110" y1="22" x2="110" y2="80" class="solid"/>
+  <text x="14" y="28" class="lbl">E</text>
+  <text x="106" y="16" class="lbl">C</text>
+  <text x="14" y="84" class="lbl">A</text>
+  <text x="106" y="96" class="lbl">D</text>
+  <text x="186" y="96" class="lbl">B</text>
+  <text x="186" y="70" class="lbl">m</text>
+  <text x="116" y="54" class="lbl">l</text>
+</svg>
