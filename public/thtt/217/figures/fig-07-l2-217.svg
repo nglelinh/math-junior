@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="340" height="190" font-family="serif" font-size="13">
+  <rect width="340" height="190" fill="#fffdf8" rx="6"/>
+  <!-- Left vertical with battery -->
+  <line x1="45" y1="36" x2="45" y2="88" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="31" y1="88" x2="59" y2="88" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="38" y1="98" x2="52" y2="98" stroke="#1f2937" stroke-width="2.6"/>
+  <line x1="45" y1="98" x2="45" y2="152" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="24" y="84" font-weight="bold" fill="#b91c1c">+</text>
+  <text x="25" y="112" font-weight="bold" fill="#1d4ed8">&#x2212;</text>
+
+  <!-- Top wire with two R0 -->
+  <line x1="45" y1="36" x2="88" y2="36" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="88" y="29" width="42" height="14" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="130" y1="36" x2="205" y2="36" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="205" y="29" width="42" height="14" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="247" y1="36" x2="288" y2="36" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Middle vertical with A2 -->
+  <line x1="168" y1="36" x2="168" y2="80" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="168" cy="95" r="15" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="160" y="100" fill="#b91c1c" font-size="13">A&#x2082;</text>
+  <line x1="168" y1="110" x2="168" y2="152" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Right vertical with R0 and A1 -->
+  <line x1="288" y1="36" x2="288" y2="52" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="281" y="52" width="14" height="36" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="288" y1="88" x2="288" y2="100" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="288" cy="115" r="15" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="280" y="120" fill="#b91c1c" font-size="13">A&#x2081;</text>
+  <line x1="288" y1="130" x2="288" y2="152" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Bottom wire with A and R0 -->
+  <line x1="45" y1="152" x2="90" y2="152" stroke="#1f2937" stroke-width="1.5"/>
+  <circle cx="105" cy="152" r="15" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="100" y="157" fill="#b91c1c" font-size="13">A</text>
+  <line x1="120" y1="152" x2="205" y2="152" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="205" y="145" width="42" height="14" fill="#fffdf8" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="247" y1="152" x2="288" y2="152" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Junction dots -->
+  <circle cx="168" cy="36" r="2.6" fill="#1f2937"/>
+  <circle cx="168" cy="152" r="2.6" fill="#1f2937"/>
+
+  <!-- Resistor labels -->
+  <text x="102" y="23" font-style="italic" fill="#374151">R&#x2080;</text>
+  <text x="219" y="23" font-style="italic" fill="#374151">R&#x2080;</text>
+  <text x="301" y="75" font-style="italic" fill="#374151">R&#x2080;</text>
+  <text x="219" y="174" font-style="italic" fill="#374151">R&#x2080;</text>
+</svg>

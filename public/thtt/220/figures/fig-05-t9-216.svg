@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 275" width="300" height="275" font-family="serif" font-size="15">
+  <rect width="300" height="275" fill="#fffdf8" rx="6"/>
+  <!-- Base ABC -->
+  <line x1="45" y1="185" x2="265" y2="185" stroke="#1f2937" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="45" y1="185" x2="125" y2="245" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="125" y1="245" x2="265" y2="185" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Lateral edges -->
+  <line x1="150" y1="32" x2="45" y2="185" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="150" y1="32" x2="125" y2="245" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="150" y1="32" x2="265" y2="185" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Altitude DH -->
+  <line x1="150" y1="32" x2="150" y2="205" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <!-- Point M and perpendiculars -->
+  <line x1="168" y1="158" x2="200" y2="168" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="168" y1="158" x2="185" y2="130" stroke="#1d4ed8" stroke-width="1.4"/>
+  <line x1="168" y1="158" x2="125" y2="148" stroke="#0f766e" stroke-width="1.4"/>
+  <line x1="168" y1="158" x2="168" y2="205" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <circle cx="168" cy="158" r="2.8" fill="#b91c1c"/>
+  <circle cx="150" cy="205" r="2.2" fill="#6b7280"/>
+  <circle cx="168" cy="205" r="2.2" fill="#b91c1c"/>
+  <text x="145" y="24" fill="#1f2937" font-style="italic" font-weight="bold">D</text>
+  <text x="28" y="190" fill="#1f2937" font-style="italic" font-weight="bold">A</text>
+  <text x="120" y="263" fill="#1f2937" font-style="italic" font-weight="bold">B</text>
+  <text x="270" y="190" fill="#1f2937" font-style="italic" font-weight="bold">C</text>
+  <text x="145" y="220" fill="#6b7280" font-style="italic">H</text>
+  <text x="152" y="153" fill="#b91c1c" font-style="italic" font-weight="bold">M</text>
+  <text x="203" y="173" fill="#b91c1c" font-size="13" font-style="italic">M&#x2081;</text>
+  <text x="187" y="128" fill="#1d4ed8" font-size="13" font-style="italic">M&#x2082;</text>
+  <text x="103" y="149" fill="#0f766e" font-size="13" font-style="italic">M&#x2083;</text>
+  <text x="171" y="216" fill="#b91c1c" font-size="13" font-style="italic">M&#x2084;</text>
+  <text x="72" y="225" fill="#1f2937" font-size="13" font-style="italic">c</text>
+  <text x="200" y="226" fill="#1f2937" font-size="13" font-style="italic">a</text>
+</svg>

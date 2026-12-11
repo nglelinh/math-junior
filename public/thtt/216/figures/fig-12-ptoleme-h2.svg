@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="280" height="230" font-family="serif" font-size="13">
+  <rect width="280" height="230" fill="#fffdf8" rx="6"/>
+  <defs>
+    <marker id="arr-e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <polygon points="195,175 218,88 138,38 62,78 92,175" fill="#eff6ff" fill-opacity="0.45" stroke="#1d4ed8" stroke-width="1.8"/>
+  <line x1="206.5" y1="131.5" x2="239.4" y2="140.2" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr-e)"/>
+  <line x1="77.0" y1="126.5" x2="44.5" y2="136.5" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr-e)"/>
+  <line x1="143.5" y1="175.0" x2="143.5" y2="209.0" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr-e)"/>
+  <text x="200" y="188" fill="#1f2937" font-style="italic">A<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="223" y="88" fill="#1f2937" font-style="italic">A<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="32" y="74" fill="#1f2937" font-style="italic">A<tspan dy="3" font-size="10">n&#x2212;1</tspan></text>
+  <text x="72" y="192" fill="#1f2937" font-style="italic">A<tspan dy="3" font-size="10">n</tspan></text>
+  <text x="244.4" y="144.2" fill="#b91c1c" font-style="italic" font-weight="bold">e<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="18.5" y="140.5" fill="#b91c1c" font-style="italic" font-weight="bold">e<tspan dy="3" font-size="10">n&#x2212;1</tspan></text>
+  <text x="149.5" y="215.0" fill="#b91c1c" font-style="italic" font-weight="bold">e<tspan dy="3" font-size="10">n</tspan></text>
+</svg>

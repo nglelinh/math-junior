@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 245" width="350" height="245" font-family="serif" font-size="14">
+  <rect width="350" height="245" fill="#fffdf8" rx="6"/>
+  <!-- Triangle ABC -->
+  <polygon points="165,65 75,185 275,185" fill="#eff6ff" fill-opacity="0.35" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Line through A parallel to BC -->
+  <line x1="35" y1="65" x2="315" y2="65" stroke="#b91c1c" stroke-width="1.8"/>
+  <!-- Extended median AE -->
+  <line x1="160.5" y1="11.0" x2="178.8" y2="230.6" stroke="#b91c1c" stroke-width="1.8"/>
+  <!-- Equal segment tick marks on BE and EC -->
+  <line x1="122" y1="180" x2="128" y2="190" stroke="#1f2937" stroke-width="1.4"/>
+  <line x1="222" y1="180" x2="228" y2="190" stroke="#1f2937" stroke-width="1.4"/>
+  <!-- Open circle at A (excluded from locus) -->
+  <circle cx="165" cy="65" r="3.4" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.8"/>
+  <circle cx="175.0" cy="185.0" r="2.5" fill="#1f2937"/>
+  <!-- Labels -->
+  <text x="149" y="57" fill="#1f2937" font-style="italic" font-weight="bold">A</text>
+  <text x="59" y="191" fill="#1f2937" font-style="italic" font-weight="bold">B</text>
+  <text x="283" y="191" fill="#1f2937" font-style="italic" font-weight="bold">C</text>
+  <text x="181.0" y="201.0" fill="#1f2937" font-style="italic" font-weight="bold">E</text>
+</svg>

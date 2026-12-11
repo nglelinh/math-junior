@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="100%" height="auto">
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #eff6ff; fill-opacity: 0.65; }
+    .fill-red { fill: #fef2f2; fill-opacity: 0.55; }
+    .pt { fill: #1e293b; }
+    .pt-red { fill: #b91c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #334155; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-weight: bold; fill: #0f172a; }
+  </style>
+  <polygon points="70.0,215.0 300.0,215.0 155.0,45.0" class="line"/>
+  <circle cx="168.3" cy="154.2" r="60.8" class="blue"/>
+  <line x1="168.3" y1="154.2" x2="168.3" y2="215.0" class="dash"/>
+  <line x1="168.3" y1="154.2" x2="214.5" y2="114.8" class="dash"/>
+  <line x1="168.3" y1="154.2" x2="114.0" y2="127.1" class="dash"/>
+    <circle cx="70.0" cy="215.0" r="2.6" class="pt"/>   <circle cx="300.0" cy="215.0" r="2.6" class="pt"/>   <circle cx="155.0" cy="45.0" r="2.6" class="pt"/>
+    <circle cx="168.3" cy="154.2" r="2.6" class="pt"/>   <circle cx="168.3" cy="215.0" r="2.6" class="pt-red"/>   <circle cx="214.5" cy="114.8" r="2.6" class="pt-red"/>   <circle cx="114.0" cy="127.1" r="2.6" class="pt-red"/>
+  <text x="54.0" y="221.0" class="lbl">A</text>
+  <text x="308.0" y="221.0" class="lbl">B</text>
+  <text x="151.0" y="35.0" class="lbl">C</text>
+  <text x="174.3" y="150.2" class="lbl">O</text>
+  <text x="164.3" y="233.0" class="lbl">D</text>
+  <text x="223.5" y="112.8" class="lbl">E</text>
+  <text x="97.0" y="125.1" class="lbl">F</text>
+</svg>

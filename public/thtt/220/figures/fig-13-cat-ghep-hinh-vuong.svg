@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250" font-family="serif" font-size="15">
+  <rect width="280" height="250" fill="#fffdf8" rx="6"/>
+  <rect x="50" y="35" width="180" height="180" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Dashed grid construction lines -->
+  <line x1="50" y1="35" x2="230" y2="95.0" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="50" y1="95.0" x2="230" y2="155.0" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="50" y1="155.0" x2="230" y2="215" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="50" y1="215" x2="110.0" y2="35" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="110.0" y1="215" x2="170.0" y2="35" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="170.0" y1="215" x2="230" y2="35" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,3"/>
+
+  <!-- Two cut polylines: AEFIKLB and CMNIPQD -->
+  <polyline points="50.0,35.0 104.0,53.0 86.0,107.0 140.0,125.0 158.0,71.0 212.0,89.0 230.0,35.0" fill="none" stroke="#1d4ed8" stroke-width="2.1"/>
+  <polyline points="230.0,215.0 176.0,197.0 194.0,143.0 140.0,125.0 122.0,179.0 68.0,161.0 50.0,215.0" fill="none" stroke="#b91c1c" stroke-width="2.1"/>
+
+  <!-- Labels of square corners & trisection points -->
+  <text x="35" y="31" fill="#1f2937" font-style="italic" font-weight="bold">A</text>
+  <text x="236" y="31" fill="#1f2937" font-style="italic" font-weight="bold">B</text>
+  <text x="236" y="225" fill="#1f2937" font-style="italic" font-weight="bold">C</text>
+  <text x="34" y="225" fill="#1f2937" font-style="italic" font-weight="bold">D</text>
+  <text x="106.0" y="29.0" fill="#1f2937" font-size="13">1</text>
+  <text x="166.0" y="29.0" fill="#1f2937" font-size="13">2</text>
+  <text x="237.0" y="100.0" fill="#1f2937" font-size="13">3</text>
+  <text x="237.0" y="160.0" fill="#1f2937" font-size="13">4</text>
+  <text x="166.0" y="231.0" fill="#1f2937" font-size="13">5</text>
+  <text x="106.0" y="231.0" fill="#1f2937" font-size="13">6</text>
+  <text x="36.0" y="160.0" fill="#1f2937" font-size="13">7</text>
+  <text x="36.0" y="100.0" fill="#1f2937" font-size="13">8</text>
+
+  <!-- Interior intersection labels -->
+  <text x="109.0" y="49.0" fill="#1d4ed8" font-size="13" font-style="italic">E</text>
+  <text x="163.0" y="67.0" fill="#1d4ed8" font-size="13" font-style="italic">K</text>
+  <text x="198.0" y="85.0" fill="#1d4ed8" font-size="13" font-style="italic">L</text>
+  <text x="72.0" y="111.0" fill="#1d4ed8" font-size="13" font-style="italic">F</text>
+  <text x="146.0" y="121.0" fill="#1f2937" font-size="13" font-style="italic" font-weight="bold">I</text>
+  <text x="199.0" y="140.0" fill="#b91c1c" font-size="13" font-style="italic">N</text>
+  <text x="54.0" y="157.0" fill="#b91c1c" font-size="13" font-style="italic">Q</text>
+  <text x="128.0" y="176.0" fill="#b91c1c" font-size="13" font-style="italic">P</text>
+  <text x="181.0" y="193.0" fill="#b91c1c" font-size="13" font-style="italic">M</text>
+</svg>

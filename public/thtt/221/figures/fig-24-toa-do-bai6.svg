@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 228" width="280" height="228" font-family="serif" font-size="14">
+  <rect width="280" height="228" fill="#fffdf8" rx="6"/>
+  <line x1="30.0" y1="195.0" x2="260.0" y2="195.0" stroke="#6b7280" stroke-width="1.3"/>
+  <polygon points="260.0,195.0 252.0,198.5 252.0,191.5" fill="#6b7280" stroke="none" stroke-width="1.7"/>
+  <line x1="95.0" y1="218.0" x2="95.0" y2="22.0" stroke="#6b7280" stroke-width="1.3"/>
+  <polygon points="95.0,22.0 98.5,30.0 91.5,30.0" fill="#6b7280" stroke="none" stroke-width="1.7"/>
+  <polygon points="95.0,195.0 53.0,122.3 95.0,49.5 179.0,49.5 221.0,122.3 179.0,195.0" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="95.0" y1="195.0" x2="95.0" y2="49.5" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="95.0" y1="49.5" x2="221.0" y2="122.3" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="53.0" y1="122.3" x2="167.7" y2="91.5" stroke="#b91c1c" stroke-width="1.7"/>
+  <circle cx="95.0" cy="195.0" r="2.6" fill="#1f2937"/>
+  <circle cx="53.0" cy="122.3" r="2.6" fill="#1f2937"/>
+  <circle cx="95.0" cy="49.5" r="2.6" fill="#1f2937"/>
+  <circle cx="179.0" cy="49.5" r="2.6" fill="#1f2937"/>
+  <circle cx="221.0" cy="122.3" r="2.6" fill="#1f2937"/>
+  <circle cx="179.0" cy="195.0" r="2.6" fill="#1f2937"/>
+  <circle cx="95.0" cy="111.0" r="2.6" fill="#b91c1c"/>
+  <circle cx="167.7" cy="91.5" r="2.6" fill="#b91c1c"/>
+  <text x="81.0" y="211.0" fill="#1f2937" font-style="italic" font-weight="bold">A</text>
+  <text x="37.0" y="126.3" fill="#1f2937" font-style="italic" font-weight="bold">B</text>
+  <text x="79.0" y="45.5" fill="#1f2937" font-style="italic" font-weight="bold">C</text>
+  <text x="183.0" y="45.5" fill="#1f2937" font-style="italic" font-weight="bold">D</text>
+  <text x="228.0" y="126.3" fill="#1f2937" font-style="italic" font-weight="bold">E</text>
+  <text x="175.0" y="211.0" fill="#1f2937" font-style="italic" font-weight="bold">F</text>
+  <text x="79.0" y="115.0" fill="#b91c1c" font-style="italic" font-weight="bold">M</text>
+  <text x="173.7" y="86.5" fill="#b91c1c" font-style="italic" font-weight="bold">N</text>
+  <text x="252.0" y="210.0" fill="#1f2937" font-style="italic">x</text>
+  <text x="102.0" y="30.0" fill="#1f2937" font-style="italic">y</text>
+</svg>

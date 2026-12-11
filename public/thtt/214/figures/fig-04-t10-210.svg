@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 305" width="100%" height="auto">
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #eff6ff; fill-opacity: 0.65; }
+    .fill-red { fill: #fef2f2; fill-opacity: 0.55; }
+    .pt { fill: #1e293b; }
+    .pt-red { fill: #b91c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #334155; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-b { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-weight: bold; fill: #0f172a; }
+  </style>
+  <!-- Top base -->
+  <polygon points="105,55 185,82 275,52 195,28" class="line"/>
+  <!-- Bottom base -->
+  <line x1="70" y1="250" x2="150" y2="277" class="line"/>
+  <line x1="150" y1="277" x2="240" y2="247" class="line"/>
+  <line x1="240" y1="247" x2="160" y2="223" class="dash"/>
+  <line x1="160" y1="223" x2="70" y2="250" class="dash"/>
+  <!-- Lateral edges -->
+  <line x1="105" y1="55" x2="70" y2="250" class="line"/>
+  <line x1="185" y1="82" x2="150" y2="277" class="line"/>
+  <line x1="275" y1="52" x2="240" y2="247" class="line"/>
+  <line x1="195" y1="28" x2="160" y2="223" class="dash"/>
+  <!-- Face diagonals -->
+  <line x1="105" y1="55" x2="150" y2="277" class="thin"/>
+  <line x1="185" y1="82" x2="240" y2="247" class="thin"/>
+  <line x1="275" y1="52" x2="160" y2="223" class="dash"/>
+  <line x1="195" y1="28" x2="70" y2="250" class="dash"/>
+  <!-- Section A'B'C'D' -->
+  <polygon points="89.2,142.8 169.2,169.8 259.2,139.8 179.2,115.8" class="blue" stroke-dasharray="4,3"/>
+  <!-- MNPQ -->
+  <polygon points="125.2,154.9 209.8,156.2 223.2,128.9 138.8,127.9" class="accent fill-red"/>
+    <circle cx="125.2" cy="154.9" r="2.6" class="pt-red"/>   <circle cx="209.8" cy="156.2" r="2.6" class="pt-red"/>   <circle cx="223.2" cy="128.9" r="2.6" class="pt-red"/>   <circle cx="138.8" cy="127.9" r="2.6" class="pt-red"/>
+  <text x="90" y="57" class="lbl">A</text>
+  <text x="179" y="98" class="lbl">B</text>
+  <text x="281" y="56" class="lbl">C</text>
+  <text x="191" y="20" class="lbl">D</text>
+  <text x="52" y="260" class="lbl">A<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="146" y="295" class="lbl">B<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="246" y="257" class="lbl">C<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="166" y="219" class="lbl">D<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="69.2" y="146.8" class="lbl-sm">A'</text>
+  <text x="153.2" y="183.8" class="lbl-sm">B'</text>
+  <text x="266.2" y="143.8" class="lbl-sm">C'</text>
+  <text x="161.2" y="111.8" class="lbl-sm">D'</text>
+  <text x="111.2" y="168.9" class="lbl">M</text>
+  <text x="215.8" y="168.2" class="lbl">N</text>
+  <text x="227.2" y="123.9" class="lbl">P</text>
+  <text x="123.8" y="123.9" class="lbl">Q</text>
+</svg>

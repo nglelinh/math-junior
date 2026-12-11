@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 260" width="290" height="260" font-family="serif" font-size="14">
+  <rect width="290" height="260" fill="#fffdf8" rx="6"/>
+
+  <defs>
+    <marker id="arr1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <!-- Axes Ox, Oy -->
+  <line x1="55" y1="220" x2="55" y2="30" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arr1)"/>
+  <line x1="55" y1="220" x2="260" y2="220" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arr1)"/>
+  <!-- Perpendiculars Nt and Mz -->
+  <line x1="55" y1="140" x2="235" y2="140" stroke="#1d4ed8" stroke-width="1.4"/>
+  <line x1="135" y1="220" x2="135" y2="55" stroke="#1d4ed8" stroke-width="1.4"/>
+  <!-- Segment AB and SA, SB -->
+  <line x1="55" y1="95" x2="90" y2="220" stroke="#b91c1c" stroke-width="1.6"/>
+  <line x1="135" y1="140" x2="55" y2="95" stroke="#047857" stroke-width="1.5"/>
+  <line x1="135" y1="140" x2="90" y2="220" stroke="#047857" stroke-width="1.5"/>
+  <!-- Right angle at O -->
+  <polyline points="55,208 67,208 67,220" fill="none" stroke="#1f2937" stroke-width="1.1"/>
+  <!-- Points -->
+  <circle cx="55" cy="220" r="2.6" fill="#1f2937"/>
+  <circle cx="55" cy="60" r="2.6" fill="#1f2937"/>
+  <circle cx="55" cy="95" r="2.6" fill="#b91c1c"/>
+  <circle cx="55" cy="140" r="2.6" fill="#1d4ed8"/>
+  <circle cx="90" cy="220" r="2.6" fill="#b91c1c"/>
+  <circle cx="135" cy="220" r="2.6" fill="#1d4ed8"/>
+  <circle cx="215" cy="220" r="2.6" fill="#1f2937"/>
+  <circle cx="135" cy="140" r="3" fill="#047857"/>
+  <!-- Labels -->
+  <text x="38" y="38" font-style="italic">x</text>
+  <text x="252" y="238" font-style="italic">y</text>
+  <text x="36" y="236" font-style="italic" font-weight="bold">O</text>
+  <text x="30" y="65" font-style="italic">A&#x2080;</text>
+  <text x="36" y="99" font-style="italic" fill="#b91c1c">A</text>
+  <text x="35" y="145" font-style="italic" fill="#1d4ed8">N</text>
+  <text x="84" y="239" font-style="italic" fill="#b91c1c">B</text>
+  <text x="128" y="239" font-style="italic" fill="#1d4ed8">M</text>
+  <text x="208" y="239" font-style="italic">B&#x2080;</text>
+  <text x="142" y="133" font-style="italic" font-weight="bold" fill="#047857">S</text>
+  <text x="224" y="133" font-style="italic" fill="#1d4ed8">t</text>
+  <text x="141" y="64" font-style="italic" fill="#1d4ed8">z</text>
+
+</svg>

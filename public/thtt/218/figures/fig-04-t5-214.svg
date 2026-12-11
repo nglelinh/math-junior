@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 270" width="290" height="270" font-family="serif" font-size="14">
+  <rect width="290" height="270" fill="#fffdf8" rx="6"/>
+
+  <circle cx="145.0" cy="135.0" r="90.0" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Triangle ABC -->
+  <polygon points="217.5,188.3 179.1,51.7 57.5,156.0" fill="none" stroke="#1f2937" stroke-width="1.7"/>
+  <!-- Equilateral A'B'C' -->
+  <polygon points="81.4,71.4 121.7,221.9 231.9,111.7" fill="#fef2f2" fill-opacity="0.45" stroke="#b91c1c" stroke-width="1.5"/>
+  <!-- Chords AA', BB', CC' -->
+  <line x1="217.5" y1="188.3" x2="81.4" y2="71.4" stroke="#1d4ed8" stroke-width="1.3"/>
+  <line x1="179.1" y1="51.7" x2="121.7" y2="221.9" stroke="#1d4ed8" stroke-width="1.3"/>
+  <line x1="57.5" y1="156.0" x2="231.9" y2="111.7" stroke="#1d4ed8" stroke-width="1.3"/>
+  <!-- Points -->
+  <circle cx="145.0" cy="135.0" r="2.3" fill="#6b7280"/>
+  <circle cx="152.0" cy="132.0" r="3" fill="#b91c1c"/>
+  <circle cx="217.5" cy="188.3" r="2.6" fill="#1f2937"/>
+  <circle cx="179.1" cy="51.7" r="2.6" fill="#1f2937"/>
+  <circle cx="57.5" cy="156.0" r="2.6" fill="#1f2937"/>
+  <circle cx="81.4" cy="71.4" r="2.6" fill="#b91c1c"/>
+  <circle cx="121.7" cy="221.9" r="2.6" fill="#b91c1c"/>
+  <circle cx="231.9" cy="111.7" r="2.6" fill="#b91c1c"/>
+  <!-- Labels -->
+  <text x="223.5" y="202.3" font-style="italic" font-weight="bold">A</text>
+  <text x="175.1" y="43.7" font-style="italic" font-weight="bold">B</text>
+  <text x="41.5" y="162.0" font-style="italic" font-weight="bold">C</text>
+  <text x="63.4" y="65.4" font-style="italic" fill="#b91c1c">A&#x2032;</text>
+  <text x="107.7" y="237.9" font-style="italic" fill="#b91c1c">B&#x2032;</text>
+  <text x="238.9" y="115.7" font-style="italic" fill="#b91c1c">C&#x2032;</text>
+  <text x="158.0" y="126.0" font-style="italic" font-weight="bold" fill="#b91c1c">M</text>
+  <text x="131.0" y="149.0" font-style="italic" fill="#6b7280">O</text>
+
+</svg>

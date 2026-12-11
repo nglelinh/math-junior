@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 280" width="350" height="280" font-family="serif" font-size="13.5">
+  <rect width="350" height="280" fill="#fffdf8" rx="6"/>
+  <!-- Main circle v(O, R) -->
+  <circle cx="175.0" cy="175.0" r="75.0" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Locus arc M1 K M2 (minor arc of larger circle centered at O' radius R+d) -->
+  <path d="M 78.2,97.3 A 107.0,107.0 0 0,1 271.8,97.3" fill="none" stroke="#b91c1c" stroke-width="2.0"/>
+  <!-- Diameter IJ extended to K and chord BC -->
+  <line x1="175.0" y1="250.0" x2="175.0" y2="36.0" stroke="#6b7280" stroke-width="1.2"/>
+  <line x1="107.2" y1="143.0" x2="242.8" y2="143.0" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Triangle ABC -->
+  <line x1="139.8" y1="108.8" x2="107.2" y2="143.0" stroke="#1f2937" stroke-width="1.4"/>
+  <line x1="139.8" y1="108.8" x2="242.8" y2="143.0" stroke="#1f2937" stroke-width="1.4"/>
+  <!-- Angle bisector IM (through A), AH, HK, rays IM1, IM2 -->
+  <line x1="175.0" y1="250.0" x2="124.8" y2="48.5" stroke="#1d4ed8" stroke-width="1.4"/>
+  <line x1="139.8" y1="108.8" x2="139.8" y2="44.8" stroke="#047857" stroke-width="1.3"/>
+  <line x1="139.8" y1="44.8" x2="175.0" y2="36.0" stroke="#047857" stroke-width="1.3"/>
+  <line x1="175.0" y1="250.0" x2="78.2" y2="97.3" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <line x1="175.0" y1="250.0" x2="271.8" y2="97.3" stroke="#9ca3af" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <!-- Points -->
+  <circle cx="175.0" cy="175.0" r="2.2" fill="#1f2937"/>
+  <circle cx="175.0" cy="143.0" r="2.4" fill="#b91c1c"/>
+  <circle cx="139.8" cy="44.8" r="2.5" fill="#047857"/>
+  <circle cx="175.0" cy="36.0" r="2.6" fill="#b91c1c"/>
+  <circle cx="124.8" cy="48.5" r="2.8" fill="#b91c1c"/>
+  <circle cx="78.2" cy="97.3" r="2.8" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.5"/>
+  <circle cx="271.8" cy="97.3" r="2.8" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="124.8" y="112.8" fill="#1f2937" font-style="italic" font-weight="bold">A</text>
+  <text x="92.2" y="148.0" fill="#1f2937" font-style="italic" font-weight="bold">B</text>
+  <text x="248.8" y="148.0" fill="#1f2937" font-style="italic" font-weight="bold">C</text>
+  <text x="180.0" y="96.0" fill="#1f2937" font-style="italic" font-weight="bold">J</text>
+  <text x="172.0" y="266.0" fill="#1f2937" font-style="italic" font-weight="bold">I</text>
+  <text x="180.0" y="179.0" fill="#1f2937" font-style="italic">O</text>
+  <text x="180.0" y="157.0" fill="#b91c1c" font-style="italic">O&#x2032;</text>
+  <text x="144.8" y="39.8" fill="#047857" font-style="italic" font-weight="bold">H</text>
+  <text x="181.0" y="32.0" fill="#b91c1c" font-style="italic" font-weight="bold">K</text>
+  <text x="107.8" y="44.5" fill="#b91c1c" font-style="italic" font-weight="bold">M</text>
+  <text x="56.2" y="101.3" fill="#b91c1c" font-style="italic">M&#x2081;</text>
+  <text x="277.8" y="101.3" fill="#b91c1c" font-style="italic">M&#x2082;</text>
+</svg>

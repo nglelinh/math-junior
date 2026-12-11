@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 250" width="310" height="250" font-family="serif" font-size="15">
+  <rect width="310" height="250" fill="#fffdf8" rx="6"/>
+  <polygon points="145,32 38,222 272,222" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <polygon points="138.0,222.0 198.3,111.7 92.0,126.1" fill="#eff6ff" fill-opacity="0.5" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="138" y1="152" x2="145" y2="32" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="138" y1="152" x2="38" y2="222" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="138" y1="152" x2="272" y2="222" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="138" y1="152" x2="138.0" y2="222.0" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="138" y1="152" x2="198.3" y2="111.7" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="138" y1="152" x2="92.0" y2="126.1" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="151.7" y1="158.7" x2="151.7" y2="222.0" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="151.7" y1="158.7" x2="205.6" y2="122.6" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <circle cx="138" cy="152" r="2.8" fill="#b91c1c"/>
+  <circle cx="151.7" cy="158.7" r="2.5" fill="#0f766e"/>
+  <text x="140" y="24" fill="#1f2937" font-style="italic" font-weight="bold">A</text>
+  <text x="22" y="230" fill="#1f2937" font-style="italic" font-weight="bold">B</text>
+  <text x="278" y="230" fill="#1f2937" font-style="italic" font-weight="bold">C</text>
+  <text x="133.0" y="240.0" fill="#1d4ed8" font-style="italic">A&#x2032;</text>
+  <text x="206.3" y="107.7" fill="#1d4ed8" font-style="italic">B&#x2032;</text>
+  <text x="73.0" y="124.1" fill="#1d4ed8" font-style="italic">C&#x2032;</text>
+  <text x="123" y="155" fill="#b91c1c" font-style="italic" font-weight="bold">P</text>
+  <text x="156.7" y="162.7" fill="#0f766e" font-style="italic" font-weight="bold">G</text>
+  <text x="124" y="96" fill="#6b7280" font-size="13" font-style="italic">R&#x2081;</text>
+  <text x="72" y="185" fill="#6b7280" font-size="13" font-style="italic">R&#x2082;</text>
+  <text x="206" y="183" fill="#6b7280" font-size="13" font-style="italic">R&#x2083;</text>
+  <text x="123" y="195" fill="#b91c1c" font-size="13" font-style="italic">r&#x2081;</text>
+  <text x="158" y="130" fill="#b91c1c" font-size="13" font-style="italic">r&#x2082;</text>
+  <text x="108" y="132" fill="#b91c1c" font-size="13" font-style="italic">r&#x2083;</text>
+  <text x="155" y="205" fill="#0f766e" font-size="13" font-style="italic">d&#x2081;</text>
+  <text x="182" y="150" fill="#0f766e" font-size="13" font-style="italic">d&#x2082;</text>
+</svg>

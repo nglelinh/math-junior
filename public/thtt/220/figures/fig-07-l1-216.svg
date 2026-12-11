@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 212" width="320" height="212" font-family="serif" font-size="15">
+  <rect width="320" height="212" fill="#fffdf8" rx="6"/>
+  <!-- Outer frame wires -->
+  <!-- Top branch with battery e1, r1 -->
+  <line x1="40" y1="42" x2="152" y2="42" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="168" y1="42" x2="280" y2="42" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="152" y1="28" x2="152" y2="56" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="168" y1="35" x2="168" y2="49" stroke="#1f2937" stroke-width="3.2"/>
+  <text x="145" y="22" fill="#1f2937" font-size="13" font-style="italic">e&#x2081;, r&#x2081;</text>
+
+  <!-- Left vertical wire -->
+  <line x1="40" y1="42" x2="40" y2="178" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Right vertical wire -->
+  <line x1="280" y1="42" x2="280" y2="105" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Right vertical resistor R -->
+  <rect x="272" y="105" width="16" height="42" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="280" y1="147" x2="280" y2="178" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="292" y="131" fill="#1f2937" font-style="italic">R</text>
+
+  <!-- Middle horizontal branch: A1 and switch K -->
+  <line x1="40" y1="88" x2="96" y2="88" stroke="#1f2937" stroke-width="1.6"/>
+  <circle cx="112" cy="88" r="16" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.7"/>
+  <text x="103" y="93" fill="#1d4ed8" font-size="14" font-weight="bold">A&#x2081;</text>
+  <line x1="128" y1="88" x2="215" y2="88" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Switch K -->
+  <circle cx="215" cy="88" r="2.5" fill="#1f2937"/>
+  <line x1="215" y1="88" x2="242" y2="70" stroke="#b91c1c" stroke-width="1.8"/>
+  <circle cx="246" cy="88" r="2.5" fill="#1f2937"/>
+  <line x1="246" y1="88" x2="280" y2="88" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="225" y="68" fill="#b91c1c" font-style="italic" font-weight="bold">K</text>
+
+  <!-- Middle vertical branch with resistor R -->
+  <line x1="190" y1="88" x2="190" y2="105" stroke="#1f2937" stroke-width="1.6"/>
+  <rect x="182" y="105" width="16" height="42" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="190" y1="147" x2="190" y2="178" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="203" y="131" fill="#1f2937" font-style="italic">R</text>
+
+  <!-- Bottom branch: e2, r2, R, A2 -->
+  <line x1="40" y1="178" x2="68" y2="178" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="68" y1="164" x2="68" y2="192" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="80" y1="171" x2="80" y2="185" stroke="#1f2937" stroke-width="3.2"/>
+  <text x="58" y="156" fill="#1f2937" font-size="13" font-style="italic">e&#x2082;, r&#x2082;</text>
+  <line x1="80" y1="178" x2="105" y2="178" stroke="#1f2937" stroke-width="1.6"/>
+  <rect x="105" y="170" width="44" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="122" y="164" fill="#1f2937" font-style="italic">R</text>
+  <line x1="149" y1="178" x2="218" y2="178" stroke="#1f2937" stroke-width="1.6"/>
+  <circle cx="234" cy="178" r="16" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.7"/>
+  <text x="225" y="183" fill="#1d4ed8" font-size="14" font-weight="bold">A&#x2082;</text>
+  <line x1="250" y1="178" x2="280" y2="178" stroke="#1f2937" stroke-width="1.6"/>
+
+  <!-- Junction dots -->
+  <circle cx="40" cy="88" r="2.8" fill="#1f2937"/>
+  <circle cx="190" cy="88" r="2.8" fill="#1f2937"/>
+  <circle cx="280" cy="88" r="2.8" fill="#1f2937"/>
+  <circle cx="190" cy="178" r="2.8" fill="#1f2937"/>
+</svg>

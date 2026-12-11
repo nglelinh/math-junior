@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 185" width="380" height="185" font-family="serif" font-size="13">
+  <rect width="380" height="185" fill="#fffdf8" rx="6"/>
+  <!-- Bottom rail y=145 from A(35) to B(345) -->
+  <line x1="35" y1="145" x2="80" y2="145" stroke="#1f2937" stroke-width="1.7"/>
+  <rect x="80" y="137" width="46" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="126" y1="145" x2="165" y2="145" stroke="#1f2937" stroke-width="1.7"/>
+  <rect x="165" y="137" width="46" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="211" y1="145" x2="250" y2="145" stroke="#1f2937" stroke-width="1.7"/>
+  <rect x="250" y="137" width="46" height="16" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="296" y1="145" x2="345" y2="145" stroke="#1f2937" stroke-width="1.7"/>
+
+  <!-- Left vertical branch x=62 from bottom to top y=45 through R4 -->
+  <line x1="62" y1="145" x2="62" y2="115" stroke="#1f2937" stroke-width="1.7"/>
+  <rect x="54" y="72" width="16" height="43" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="62" y1="72" x2="62" y2="45" stroke="#1f2937" stroke-width="1.7"/>
+
+  <!-- Middle-left vertical branch at M (x=145) through R5 to P(145,45) -->
+  <line x1="145" y1="145" x2="145" y2="115" stroke="#1f2937" stroke-width="1.7"/>
+  <rect x="137" y="72" width="16" height="43" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="145" y1="72" x2="145" y2="45" stroke="#1f2937" stroke-width="1.7"/>
+
+  <!-- Middle-right vertical branch at N (x=230) through R6 to Q(230,45) -->
+  <line x1="230" y1="145" x2="230" y2="115" stroke="#1f2937" stroke-width="1.7"/>
+  <rect x="222" y="72" width="16" height="43" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="230" y1="72" x2="230" y2="45" stroke="#1f2937" stroke-width="1.7"/>
+
+  <!-- Right vertical wire at x=318 from top y=45 to bottom y=145 -->
+  <line x1="318" y1="45" x2="318" y2="145" stroke="#1f2937" stroke-width="1.7"/>
+
+  <!-- Top rail y=45: (62,45) -> A1(103,45) -> P(145,45) -> A2(175,45) -> K(205..220,45) -> Q(230,45) -> A3(274,45) -> (318,45) -->
+  <line x1="62" y1="45" x2="90" y2="45" stroke="#1f2937" stroke-width="1.7"/>
+  <circle cx="103" cy="45" r="13" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text x="95" y="50" fill="#1d4ed8" font-weight="bold" font-size="13">A&#x2081;</text>
+  <line x1="116" y1="45" x2="162" y2="45" stroke="#1f2937" stroke-width="1.7"/>
+  <circle cx="175" cy="45" r="13" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text x="167" y="50" fill="#1d4ed8" font-weight="bold" font-size="13">A&#x2082;</text>
+  <line x1="188" y1="45" x2="200" y2="45" stroke="#1f2937" stroke-width="1.7"/>
+  <!-- Switch K -->
+  <circle cx="200" cy="45" r="2.3" fill="#1f2937"/>
+  <line x1="200" y1="45" x2="216" y2="33" stroke="#b91c1c" stroke-width="1.8"/>
+  <circle cx="218" cy="45" r="2.3" fill="#1f2937"/>
+  <line x1="218" y1="45" x2="261" y2="45" stroke="#1f2937" stroke-width="1.7"/>
+  <circle cx="274" cy="45" r="13" fill="#fffdf8" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text x="266" y="50" fill="#1d4ed8" font-weight="bold" font-size="13">A&#x2083;</text>
+  <line x1="287" y1="45" x2="318" y2="45" stroke="#1f2937" stroke-width="1.7"/>
+
+  <!-- Terminals A and B -->
+  <circle cx="35" cy="145" r="3.5" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <circle cx="345" cy="145" r="3.5" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Junction dots -->
+  <circle cx="62" cy="145" r="2.6" fill="#1f2937"/>
+  <circle cx="145" cy="145" r="2.6" fill="#1f2937"/>
+  <circle cx="230" cy="145" r="2.6" fill="#1f2937"/>
+  <circle cx="318" cy="145" r="2.6" fill="#1f2937"/>
+  <circle cx="145" cy="45" r="2.6" fill="#1f2937"/>
+  <circle cx="230" cy="45" r="2.6" fill="#1f2937"/>
+
+  <!-- Labels -->
+  <text x="24" y="164" fill="#1f2937" font-style="italic" font-weight="bold">A</text>
+  <text x="342" y="164" fill="#1f2937" font-style="italic" font-weight="bold">B</text>
+  <text x="95" y="170" fill="#1f2937" font-style="italic">R&#x2081;</text>
+  <text x="180" y="170" fill="#1f2937" font-style="italic">R&#x2082;</text>
+  <text x="265" y="170" fill="#1f2937" font-style="italic">R&#x2083;</text>
+  <text x="74" y="98" fill="#1f2937" font-style="italic">R&#x2084;</text>
+  <text x="157" y="98" fill="#1f2937" font-style="italic">R&#x2085;</text>
+  <text x="242" y="98" fill="#1f2937" font-style="italic">R&#x2086;</text>
+  <text x="139" y="164" fill="#1f2937" font-style="italic" font-weight="bold">M</text>
+  <text x="224" y="164" fill="#1f2937" font-style="italic" font-weight="bold">N</text>
+  <text x="140" y="34" fill="#1f2937" font-style="italic" font-weight="bold">P</text>
+  <text x="228" y="34" fill="#1f2937" font-style="italic" font-weight="bold">Q</text>
+  <text x="205" y="62" fill="#b91c1c" font-style="italic" font-weight="bold">K</text>
+</svg>

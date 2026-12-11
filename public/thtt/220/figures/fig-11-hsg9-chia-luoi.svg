@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 228" width="260" height="228" font-family="serif" font-size="15">
+  <rect width="260" height="228" fill="#fffdf8" rx="6"/>
+  <rect x="45" y="32" width="168" height="168" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+  <line x1="87" y1="32" x2="87" y2="200" stroke="#1d4ed8" stroke-width="1.2"/>
+  <line x1="45" y1="74" x2="213" y2="74" stroke="#1d4ed8" stroke-width="1.2"/>
+  <line x1="129" y1="32" x2="129" y2="200" stroke="#1d4ed8" stroke-width="1.2"/>
+  <line x1="45" y1="116" x2="213" y2="116" stroke="#1d4ed8" stroke-width="1.2"/>
+  <line x1="171" y1="32" x2="171" y2="200" stroke="#1d4ed8" stroke-width="1.2"/>
+  <line x1="45" y1="158" x2="213" y2="158" stroke="#1d4ed8" stroke-width="1.2"/>
+  <rect x="129" y="74" width="42" height="42" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.4"/>
+  <circle cx="140" cy="86" r="2.6" fill="#b91c1c"/>
+  <circle cx="158" cy="89" r="2.6" fill="#b91c1c"/>
+  <circle cx="147" cy="105" r="2.6" fill="#b91c1c"/>
+  <text x="29" y="36" fill="#1f2937" font-style="italic" font-weight="bold">A</text>
+  <text x="220" y="36" fill="#1f2937" font-style="italic" font-weight="bold">B</text>
+  <text x="220" y="206" fill="#1f2937" font-style="italic" font-weight="bold">C</text>
+  <text x="28" y="206" fill="#1f2937" font-style="italic" font-weight="bold">D</text>
+</svg>

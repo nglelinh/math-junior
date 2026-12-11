@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 210" width="260" height="210" font-family="serif" font-size="14">
+  <rect width="260" height="210" fill="#fffdf8" rx="6"/>
+  <circle cx="128" cy="100" r="76" fill="none" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Chord A_{2n} A_0 -->
+  <line x1="65" y1="142" x2="200" y2="142" stroke="#1f2937" stroke-width="1.6"/>
+  <!-- Segment M A_i -->
+  <line x1="112" y1="174" x2="184" y2="48" stroke="#1d4ed8" stroke-width="1.6"/>
+  <!-- O center -->
+  <circle cx="128" cy="100" r="2.8" fill="#1f2937"/>
+  <circle cx="65" cy="142" r="2.6" fill="#1f2937"/>
+  <circle cx="200" cy="142" r="2.6" fill="#1f2937"/>
+  <circle cx="112" cy="174" r="2.8" fill="#b91c1c"/>
+  <circle cx="184" cy="48" r="2.6" fill="#1d4ed8"/>
+  <text x="114" y="96" fill="#1f2937" font-style="italic" font-weight="bold">O</text>
+  <text x="36" y="154" fill="#1f2937" font-style="italic">A<tspan dy="3" font-size="10">2n</tspan></text>
+  <text x="206" y="146" fill="#1f2937" font-style="italic">A<tspan dy="3" font-size="10">0</tspan></text>
+  <text x="190" y="45" fill="#1d4ed8" font-style="italic">A<tspan dy="3" font-size="10">i</tspan></text>
+  <text x="118" y="186" fill="#b91c1c" font-style="italic" font-weight="bold">M</text>
+</svg>
