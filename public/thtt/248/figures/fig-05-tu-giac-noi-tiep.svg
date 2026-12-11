@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 220" width="330" height="220">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 1.4; }
+    .pt { fill: #0f172a; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .num { font-family: system-ui, sans-serif; font-size: 12px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <defs>
+    <marker id="a10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <line x1="30" y1="115" x2="305" y2="115" class="line" marker-end="url(#a10)"/>
+  <line x1="65" y1="205" x2="65" y2="18" class="line" marker-end="url(#a10)"/>
+  <path d="M 275,30 Q 65,65 65,115 Q 65,165 275,200" class="accent"/>
+  <!-- M=(145, 35) -->
+  <!-- Delta1 through M cutting parabola at A, B -->
+  <line x1="154" y1="15" x2="105" y2="195" class="red"/>
+  <!-- Delta2 through M cutting parabola at C, D -->
+  <line x1="138" y1="15" x2="232" y2="205" class="red"/>
+  <circle cx="65" cy="115" r="2.3" class="pt"/>
+  <circle cx="105" cy="115" r="2.3" class="pt"/>
+  <circle cx="146" cy="35" r="2.3" class="pt"/>
+  <text x="72" y="26" class="lbl">y</text>
+  <text x="296" y="132" class="lbl">x</text>
+  <text x="50" y="131" class="lbl">O</text>
+  <text x="99" y="132" class="lbl">F</text>
+  <text x="153" y="38" class="lbl">M</text>
+  <text x="128" y="64" class="lbl">A</text>
+  <text x="103" y="156" class="lbl">B</text>
+  <text x="169" y="72" class="lbl">C</text>
+  <text x="229" y="184" class="lbl">D</text>
+  <text x="132" y="110" class="lbl">α₁</text>
+  <text x="193" y="110" class="lbl">α₂</text>
+  <text x="112" y="196" class="lbl">Δ₁</text>
+  <text x="235" y="200" class="lbl">Δ₂</text>
+
+</svg>

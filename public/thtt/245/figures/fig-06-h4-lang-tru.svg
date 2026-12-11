@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 280" width="100%" height="100%">
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+    .lbl { font-size: 15px; font-style: italic; }
+    .lbl-sm { font-size: 13px; font-style: italic; }
+    .lbl-reg { font-size: 13px; font-style: normal; }
+    .solid { stroke: #1a1a1a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #444; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #555; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .axis { stroke: #1a1a1a; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Axes from A -->
+  <line x1="95" y1="190" x2="48" y2="250" class="axis" marker-end="url(#arr)"/>
+  <line x1="95" y1="190" x2="280" y2="190" class="axis" marker-end="url(#arr)"/>
+  <line x1="95" y1="190" x2="95" y2="20" class="axis" marker-end="url(#arr)"/>
+  <text x="40" y="264" class="lbl">x</text>
+  <text x="284" y="195" class="lbl">y</text>
+  <text x="80" y="26" class="lbl">z</text>
+  <!-- Hidden base AC -->
+  <line x1="95" y1="190" x2="235" y2="190" class="dash"/>
+  <!-- Visible edges -->
+  <line x1="95" y1="190" x2="130" y2="245" class="solid"/>
+  <line x1="130" y1="245" x2="235" y2="190" class="solid"/>
+  <line x1="95" y1="55" x2="130" y2="110" class="solid"/>
+  <line x1="130" y1="110" x2="235" y2="55" class="solid"/>
+  <line x1="235" y1="55" x2="95" y2="55" class="solid"/>
+  <line x1="95" y1="55" x2="95" y2="190" class="solid"/>
+  <line x1="130" y1="110" x2="130" y2="245" class="solid"/>
+  <line x1="235" y1="55" x2="235" y2="190" class="solid"/>
+  <!-- Diagonals AB1, A1C, BC1 -->
+  <line x1="95" y1="190" x2="130" y2="110" class="accent"/>
+  <line x1="95" y1="55" x2="235" y2="190" class="thin" stroke-dasharray="4,3"/>
+  <line x1="130" y1="245" x2="235" y2="55" class="blue"/>
+  <!-- Points -->
+  <circle cx="95" cy="190" r="2.6" class="pt"/>
+  <circle cx="130" cy="245" r="2.6" class="pt"/>
+  <circle cx="235" cy="190" r="2.6" class="pt"/>
+  <circle cx="95" cy="55" r="2.6" class="pt"/>
+  <circle cx="130" cy="110" r="2.6" class="pt"/>
+  <circle cx="235" cy="55" r="2.6" class="pt"/>
+  <circle cx="114" cy="146" r="3" fill="#b91c1c"/>
+  <circle cx="235" cy="100" r="3" fill="#b91c1c"/>
+  <!-- Labels -->
+  <text x="76" y="192" class="lbl">A</text>
+  <text x="128" y="264" class="lbl">B</text>
+  <text x="240" y="207" class="lbl">C</text>
+  <text x="72" y="58" class="lbl">A<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="136" y="114" class="lbl">B<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="240" y="54" class="lbl">C<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="100" y="142" class="lbl">M</text>
+  <text x="244" y="104" class="lbl">I</text>
+
+</svg>

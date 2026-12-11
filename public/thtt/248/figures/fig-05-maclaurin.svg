@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" width="300" height="190">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 1.4; }
+    .pt { fill: #0f172a; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .num { font-family: system-ui, sans-serif; font-size: 12px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Two branches of hyperbola -->
+  <path d="M 65,25 Q 130,95 65,165" class="accent"/>
+  <path d="M 235,25 Q 170,95 235,165" class="accent"/>
+  <!-- Parallel lines Delta1, Delta2 -->
+  <line x1="25" y1="115" x2="275" y2="45" class="red"/>
+  <line x1="25" y1="150" x2="275" y2="80" class="red"/>
+  <circle cx="52" cy="107.5" r="2.3" class="pt"/>
+  <circle cx="52" cy="142.5" r="2.3" class="pt"/>
+  <text x="38" y="100" class="lbl">A₁</text>
+  <text x="38" y="136" class="lbl">A₂</text>
+  <text x="95" y="84" class="lbl">B₁</text>
+  <text x="103" y="146" class="lbl">B₂</text>
+  <text x="195" y="56" class="lbl">C₁</text>
+  <text x="215" y="114" class="lbl">C₂</text>
+
+</svg>

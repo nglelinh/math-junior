@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" width="380" height="250">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 1.4; }
+    .pt { fill: #0f172a; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .num { font-family: system-ui, sans-serif; font-size: 12px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Triangle ABC: A=(150,25), B=(70,210), C=(330,210) -->
+  <!-- Midpoints: A1=(200,210), B1=(240,117.5), C1=(110,117.5) -->
+  <!-- M on AB1: (195,71.2), N on CA1: (255,210)? Wait: M between A, B1; N between C, A1; P between B, C1 -->
+  <!-- Let's place M=(200,77), N=(232,210), P=(92,159) -->
+  <!-- Hexagon DEFHKL inside A1B1C1 and MNP -->
+  <polygon points="150,25 70,210 330,210" class="line"/>
+  <polygon points="200,210 240,117.5 110,117.5" class="accent"/>
+  <polygon points="200,77 232,210 92,159" class="red"/>
+  <!-- Auxiliary line C1B1 and CI? I on BC extended left: I=(30,210) -->
+  <line x1="70" y1="210" x2="35" y2="210" class="thin"/>
+  <line x1="200" y1="77" x2="35" y2="210" class="dash"/>
+  <!-- Labels -->
+  <text x="146" y="18" class="lbl">A</text>
+  <text x="62" y="226" class="lbl">B</text>
+  <text x="334" y="216" class="lbl">C</text>
+  <text x="195" y="228" class="lbl">A₁</text>
+  <text x="247" y="116" class="lbl">B₁</text>
+  <text x="90" y="116" class="lbl">C₁</text>
+  <text x="205" y="72" class="lbl">M</text>
+  <text x="234" y="227" class="lbl">N</text>
+  <text x="77" y="160" class="lbl">P</text>
+  <text x="26" y="205" class="lbl">I</text>
+  <text x="145" y="112" class="lbl">D</text>
+  <text x="215" y="113" class="lbl">E</text>
+  <text x="223" y="140" class="lbl">F</text>
+  <text x="210" y="196" class="lbl">H</text>
+  <text x="163" y="196" class="lbl">K</text>
+  <text x="122" y="144" class="lbl">L</text>
+
+</svg>

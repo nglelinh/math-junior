@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 170" width="385" height="170">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #16a34a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+
+  <rect width="385" height="170" fill="#ffffff"/>
+  <!-- Main branch A to N with C -->
+  <circle cx="25" cy="95" r="3" class="pt"/>
+  <line x1="25" y1="95" x2="55" y2="95" class="line"/>
+  <line x1="55" y1="83" x2="55" y2="107" class="line"/>
+  <line x1="63" y1="83" x2="63" y2="107" class="line"/>
+  <line x1="63" y1="95" x2="90" y2="95" class="line"/>
+  <circle cx="90" cy="95" r="3" class="pt"/>
+  <!-- Upper branch N to B -->
+  <polyline points="90,95 90,50 112,50" class="line"/>
+  <!-- R1 -->
+  <rect x="112" y="43" width="32" height="14" class="line"/>
+  <line x1="144" y1="50" x2="162" y2="50" class="line"/>
+  <!-- C1 -->
+  <line x1="162" y1="38" x2="162" y2="62" class="line"/>
+  <line x1="170" y1="38" x2="170" y2="62" class="line"/>
+  <line x1="170" y1="50" x2="188" y2="50" class="line"/>
+  <!-- L (inductor loops) -->
+  <path d="M 188,50 C 188,36 200,36 200,50 C 200,36 212,36 212,50 C 212,36 224,36 224,50 C 224,36 236,36 236,50" class="line"/>
+  <line x1="236" y1="50" x2="255" y2="50" class="line"/>
+  <!-- Parallel R2, R3 -->
+  <polyline points="255,50 255,32 270,32" class="line"/>
+  <rect x="270" y="25" width="32" height="14" class="line"/>
+  <polyline points="302,32 318,32 318,50" class="line"/>
+  <polyline points="255,50 255,68 270,68" class="line"/>
+  <rect x="270" y="61" width="32" height="14" class="line"/>
+  <polyline points="302,68 318,68 318,50" class="line"/>
+  <polyline points="318,50 335,50 335,95 360,95" class="line"/>
+  <circle cx="335" cy="95" r="3" class="pt"/>
+  <circle cx="360" cy="95" r="3" class="pt"/>
+  <!-- Lower branch N to B: Ammeter + C2 -->
+  <polyline points="90,95 90,140 135,140" class="line"/>
+  <circle cx="148" cy="140" r="13" class="line"/>
+  <text x="143" y="145" class="lbl-rm">A</text>
+  <line x1="161" y1="140" x2="215" y2="140" class="line"/>
+  <line x1="215" y1="128" x2="215" y2="152" class="line"/>
+  <line x1="223" y1="128" x2="223" y2="152" class="line"/>
+  <polyline points="223,140 335,140 335,95" class="line"/>
+  <!-- Labels -->
+  <text x="16" y="114" class="lbl">A</text>
+  <text x="76" y="112" class="lbl-sm">N</text>
+  <text x="357" y="86" class="lbl">B</text>
+  <text x="54" y="77" class="lbl-sm">C</text>
+  <text x="120" y="36" class="lbl-sm">R<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="160" y="32" class="lbl-sm">C<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="208" y="32" class="lbl-sm">L</text>
+  <text x="280" y="19" class="lbl-sm">R<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="280" y="90" class="lbl-sm">R<tspan dy="3" font-size="10">3</tspan></text>
+  <text x="212" y="122" class="lbl-sm">C<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="68" y="112" class="lbl-sm" fill="#dc2626">i</text>
+  <text x="97" y="42" class="lbl-sm" fill="#dc2626">i<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="100" y="156" class="lbl-sm" fill="#dc2626">i<tspan dy="3" font-size="10">2</tspan></text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 338 102" width="338" height="102">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.42; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-water { fill: #bae6fd; fill-opacity: 0.45; stroke: none; }
+    .pt { fill: #1e293b; }
+    .pt-accent { fill: #0284c7; }
+    .pt-red { fill: #dc2626; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 12.5px; fill: #0f172a; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .lbl-sm-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 11.5px; fill: #0f172a; }
+  </style>
+
+  <rect width="338" height="102" fill="#ffffff"/>
+  <circle cx="24" cy="58" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="27" y1="58" x2="55" y2="58" class="line"/>
+  <path d="M 55 58 A 6 8 0 1 1 67 58 A 6 8 0 1 1 79 58 A 6 8 0 1 1 91 58 A 6 8 0 1 1 103 58 A 6 8 0 1 1 115 58 " class="accent"/>
+  <line x1="115" y1="58" x2="145" y2="58" class="line"/>
+  <line x1="145" y1="44" x2="145" y2="72" class="accent"/>
+  <line x1="154" y1="44" x2="154" y2="72" class="accent"/>
+  <line x1="154" y1="58" x2="215" y2="58" class="line"/>
+  <circle cx="184" cy="58" r="2.6" class="pt"/>
+  <rect x="215" y="42" width="64" height="32" class="fill-soft"/>
+  <line x1="279" y1="58" x2="310" y2="58" class="line"/>
+  <circle cx="313" cy="58" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="20" y="78" class="lbl">A</text>
+  <text x="78" y="42" class="lbl">L<tspan dy="3" font-size="11">1</tspan></text>
+  <text x="142" y="38" class="lbl">C<tspan dy="3" font-size="11">1</tspan></text>
+  <text x="179" y="78" class="lbl">M</text>
+  <text x="247" y="63" class="lbl" text-anchor="middle">X</text>
+  <text x="309" y="78" class="lbl">B</text>
+</svg>

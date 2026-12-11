@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 265" width="100%" height="100%">
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+    .lbl { font-size: 15px; font-style: italic; }
+    .lbl-sm { font-size: 13px; font-style: italic; }
+    .lbl-reg { font-size: 13px; font-style: normal; }
+    .solid { stroke: #1a1a1a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #444; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #555; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .axis { stroke: #1a1a1a; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Diameter AB and semicircle -->
+  <line x1="60" y1="220" x2="300" y2="220" class="solid"/>
+  <path d="M 60 220 A 120 120 0 0 1 300 220" class="solid"/>
+  <!-- Tangents Ax, By -->
+  <line x1="60" y1="220" x2="60" y2="10" class="solid"/>
+  <line x1="300" y1="220" x2="300" y2="90" class="solid"/>
+  <!-- Line EF perp to CM at M -->
+  <line x1="60" y1="18" x2="300" y2="155" class="accent"/>
+  <!-- Segments MC, EC, FC, M0C -->
+  <line x1="145" y1="220" x2="211" y2="104" class="solid"/>
+  <line x1="60" y1="18" x2="145" y2="220" class="thin"/>
+  <line x1="300" y1="155" x2="145" y2="220" class="thin"/>
+  <line x1="145" y1="220" x2="145" y2="105" class="dash"/>
+  <!-- Right angle marks at A, B, M -->
+  <path d="M 60 208 L 72 208 L 72 220" class="thin"/>
+  <path d="M 300 208 L 288 208 L 288 220" class="thin"/>
+  <path d="M 205 114 L 215 120 L 221 110" class="thin"/>
+  <!-- Points -->
+  <circle cx="60" cy="220" r="2.8" class="pt"/>
+  <circle cx="300" cy="220" r="2.8" class="pt"/>
+  <circle cx="180" cy="220" r="2.8" class="pt"/>
+  <circle cx="145" cy="220" r="2.8" class="pt"/>
+  <circle cx="145" cy="105" r="2.8" class="pt"/>
+  <circle cx="211" cy="104" r="2.8" class="pt"/>
+  <circle cx="60" cy="18" r="2.8" class="pt"/>
+  <circle cx="300" cy="155" r="2.8" class="pt"/>
+  <!-- Labels -->
+  <text x="44" y="236" class="lbl">A</text>
+  <text x="306" y="236" class="lbl">B</text>
+  <text x="176" y="240" class="lbl">O</text>
+  <text x="139" y="240" class="lbl">C</text>
+  <text x="130" y="96" class="lbl">M<tspan dy="3" font-size="10">0</tspan></text>
+  <text x="216" y="96" class="lbl">M</text>
+  <text x="42" y="24" class="lbl">E</text>
+  <text x="308" y="160" class="lbl">F</text>
+  <text x="45" y="14" class="lbl">x</text>
+  <text x="306" y="96" class="lbl">y</text>
+  <text x="68" y="65" class="lbl-sm">1</text>
+  <text x="178" y="212" class="lbl-sm">1</text>
+  <text x="195" y="114" class="lbl-sm">1</text>
+  <text x="223" y="122" class="lbl-sm">2</text>
+
+</svg>
