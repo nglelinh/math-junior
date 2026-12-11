@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 270" width="290" height="270" role="img" aria-label="Hình 2: Đường tròn thiết diện (PAB) với tứ giác nội tiếp ABA'B', trung điểm M của AB và hình chiếu M' trên A'B'">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.7; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.6; fill: rgba(190, 18, 60, 0.07); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .dashed-teal { stroke: #0f766e; stroke-width: 1.3; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-b { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; }
+  </style>
+  <rect class="bg" x="0" y="0" width="290" height="270"/>
+  <circle class="main-fill" cx="145.0" cy="135.0" r="98.0"/>
+  <polygon class="aux" points="234.9,96.0 124.0,39.3 55.1,96.0 124.0,230.7"/>
+  <line class="main" x1="55.1" y1="96.0" x2="234.9" y2="96.0"/>
+  <line class="main" x1="124.0" y1="39.3" x2="124.0" y2="230.7"/>
+  <line class="accent" x1="179.5" y1="163.4" x2="96.2" y2="62.2"/>
+  <circle class="pt" cx="145.0" cy="135.0" r="2.8"/>
+  <circle class="pt-red" cx="124.0" cy="96.0" r="3"/>
+  <circle class="pt-teal" cx="234.9" cy="96.0" r="3"/>
+  <circle class="pt-teal" cx="55.1" cy="96.0" r="3"/>
+  <circle class="pt-teal" cx="124.0" cy="230.7" r="3"/>
+  <circle class="pt-teal" cx="124.0" cy="39.3" r="3"/>
+  <circle class="pt-red" cx="179.5" cy="163.4" r="3"/>
+  <circle class="pt-red" cx="96.2" cy="62.2" r="3"/>
+  <text class="lbl" x="240.9" y="100.0">A</text>
+  <text class="lbl" x="35.1" y="100.0">A′</text>
+  <text class="lbl" x="120.0" y="248.7">B</text>
+  <text class="lbl" x="120.0" y="31.3">B′</text>
+  <text class="lbl-red" x="130.0" y="90.0">P</text>
+  <text class="lbl-red" x="187.5" y="175.4">M</text>
+  <text class="lbl-red" x="72.2" y="56.2">M′</text>
+  <text class="lbl" x="151.0" y="140.0">O<tspan dy="4" font-size="11">c</tspan></text>
+</svg>

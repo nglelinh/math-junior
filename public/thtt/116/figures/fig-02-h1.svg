@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+      .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+      .accent-dash { stroke: #b91c1c; stroke-width: 1.3; fill: none; stroke-dasharray: 6,4; }
+      .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+  <!-- Đường tròn (O, R): O=(180,170), R=120 -->
+  <circle cx="180" cy="170" r="120" class="line"/>
+  <!-- Tọa độ:
+       J = (180, 290) (trung điểm cung nhỏ BC)
+       B = (180 - 120*sin(55°), 170 + 120*cos(55°)) = (81.7, 238.8)
+       C = (180 + 120*sin(55°), 170 + 120*cos(55°)) = (278.3, 238.8)
+       r' = JB = sqrt(98.3^2 + 51.2^2) = 110.84
+       Đường thẳng Delta // BC cách BC một đoạn r = 46 => y_Delta = 238.8 - 46 = 192.8
+       Giao I của Delta với (J, r'): (x - 180)^2 + (192.8 - 290)^2 = 110.84^2
+       (x - 180)^2 = 12285.5 - 9447.8 = 2837.7 => x - 180 = -53.3 => I = (126.7, 192.8)
+       Tia JI cắt (O) tại A: vector JI = (-53.3, -97.2), unit = (-0.4808, -0.8768)
+       Tham số t: (180 - 0.4808t - 180)^2 + (290 - 0.8768t - 170)^2 = 120^2
+       t^2 - 240*0.8768*t = 0 => t = 210.43
+       A = (180 - 101.2, 290 - 184.5) = (78.8, 105.5) -> kiểm tra lại: (78.8-180)^2 + (105.5-170)^2 = 10241 + 4160 = 14401 = 120^2! Chuẩn!
+  -->
+  <!-- Cung tròn (v) tâm J bán kính JB qua B, I, C -->
+  <path d="M 76 252 A 110.84 110.84 0 0 1 284 252" class="accent-dash"/>
+
+  <!-- Đường thẳng Delta // BC -->
+  <line x1="48" y1="192.8" x2="318" y2="192.8" class="accent"/>
+  <text x="322" y="197" class="lbl">Δ</text>
+
+  <!-- Tam giác ABC -->
+  <polygon points="78.8,105.5 81.7,238.8 278.3,238.8" class="line"/>
+
+  <!-- Đường kính/bán kính OJ vuông góc BC -->
+  <line x1="180" y1="170" x2="180" y2="290" class="dash"/>
+  <!-- Ký hiệu vuông góc tại giao OJ và BC (180, 238.8) -->
+  <polyline points="180,230.8 188,230.8 188,238.8" class="thin"/>
+
+  <!-- Các đoạn AJ (đi qua I), JB, JC, IB, IC -->
+  <line x1="78.8" y1="105.5" x2="180" y2="290" class="line"/>
+  <line x1="180" y1="290" x2="81.7" y2="238.8" class="thin"/>
+  <line x1="180" y1="290" x2="278.3" y2="238.8" class="thin"/>
+  <line x1="126.7" y1="192.8" x2="81.7" y2="238.8" class="thin"/>
+  <line x1="126.7" y1="192.8" x2="278.3" y2="238.8" class="thin"/>
+
+  <!-- Các điểm -->
+  <circle cx="180" cy="170" r="2.6" class="pt"/>
+  <circle cx="78.8" cy="105.5" r="2.6" class="pt"/>
+  <circle cx="81.7" cy="238.8" r="2.6" class="pt"/>
+  <circle cx="278.3" cy="238.8" r="2.6" class="pt"/>
+  <circle cx="180" cy="290" r="2.6" class="pt"/>
+  <circle cx="126.7" cy="192.8" r="2.8" fill="#b91c1c"/>
+
+  <!-- Nhãn -->
+  <text x="187" y="166" class="lbl">O</text>
+  <text x="64" y="102" class="lbl">A</text>
+  <text x="64" y="250" class="lbl">B</text>
+  <text x="285" y="250" class="lbl">C</text>
+  <text x="176" y="310" class="lbl">J</text>
+  <text x="115" y="184" class="lbl">I</text>
+  <text x="235" y="190" class="lbl" fill="#b91c1c">(v)</text>
+</svg>

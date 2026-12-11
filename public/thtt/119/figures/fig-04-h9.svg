@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 300" width="330" height="300">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 11px; font-style: normal; }
+  </style>
+  <circle class="line" cx="165.0" cy="195.0" r="68.0"/>
+  <circle class="thin" cx="150.1" cy="125.0" r="98.7"/>
+  <circle class="accent" cx="126.9" cy="104.0" r="71.5"/>
+  <line class="line" x1="98.5" y1="209.1" x2="231.5" y2="180.9"/>
+  <line class="thin" x1="112.0" y1="34.0" x2="98.5" y2="209.1"/>
+  <line class="thin" x1="112.0" y1="34.0" x2="231.5" y2="180.9"/>
+  <line class="thin" x1="112.0" y1="34.0" x2="173.5" y2="220.9"/>
+  <line class="accent" x1="101.4" y1="170.8" x2="192.4" y2="132.7"/>
+  <line class="thin" x1="98.5" y1="209.1" x2="173.5" y2="220.9"/>
+  <line class="thin" x1="231.5" y1="180.9" x2="173.5" y2="220.9"/>
+  <circle class="dot" cx="165.0" cy="195.0" r="2.4"/>
+  <circle class="dot" cx="112.0" cy="34.0" r="2.4"/>
+  <circle class="dot" cx="98.5" cy="209.1" r="2.4"/>
+  <circle class="dot" cx="231.5" cy="180.9" r="2.4"/>
+  <circle class="dot" cx="101.4" cy="170.8" r="2.4"/>
+  <circle class="dot" cx="192.4" cy="132.7" r="2.4"/>
+  <circle class="dot" cx="150.3" cy="150.4" r="2.4"/>
+  <circle class="dot" cx="156.5" cy="169.1" r="2.4"/>
+  <circle class="dot" cx="173.5" cy="220.9" r="2.4"/>
+  <text class="lbl" x="102.0" y="26.0" text-anchor="middle">P</text>
+  <text class="lbl" x="85.5" y="215.1" text-anchor="middle">A</text>
+  <text class="lbl" x="244.5" y="186.9" text-anchor="middle">B</text>
+  <text class="lbl" x="87.4" y="166.8" text-anchor="middle">A'</text>
+  <text class="lbl" x="206.4" y="126.7" text-anchor="middle">B'</text>
+  <text class="lbl" x="177.0" y="199.0" text-anchor="middle">O</text>
+  <text class="lbl" x="138.3" y="143.4" text-anchor="middle">H</text>
+  <text class="lbl" x="144.5" y="179.1" text-anchor="middle">J</text>
+  <text class="lbl" x="179.5" y="237.9" text-anchor="middle">Q</text>
+</svg>

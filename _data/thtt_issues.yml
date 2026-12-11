@@ -268,6 +268,55 @@ issues:
     title: Giải đáp bài «Xây nhà máy ở đâu?»
     pages: Tr. 16
     url: /thtt/106/06-giai-tri-toan-hoc/
+- issue: 107
+  volume: 16
+  month: 3–4
+  year: 1979
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 107 (3–4/1979)
+  url: /thtt/107/
+  cover: /public/thtt/107/photos/cover.webp
+  articles:
+  - slug: 01-suy-nghi-ve-qua-trinh-tim-toi-loi-giai-cua-mot-bai-toan
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Suy nghĩ về quá trình tìm tòi lời giải của một bài toán
+    pages: ''
+    url: /thtt/107/01-suy-nghi-ve-qua-trinh-tim-toi-loi-giai-cua-mot-bai-toan/
+  - slug: 02-ren-luyen-phong-cach-hoc-toan
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Rèn luyện phong cách học toán
+    pages: ''
+    url: /thtt/107/02-ren-luyen-phong-cach-hoc-toan/
+  - slug: 03-de-thi-chon-hoc-sinh-gioi-toan-1978-1979
+    section: Đề thi học sinh giỏi
+    title: Đề thi chọn học sinh giỏi toán năm học 1978 – 1979
+    pages: ''
+    url: /thtt/107/03-de-thi-chon-hoc-sinh-gioi-toan-1978-1979/
+  - slug: 04-van-de-tim-du-cua-phep-chia-da-thuc-cho-da-thuc
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Vấn đề tìm dư của phép chia đa thức cho đa thức
+    pages: ''
+    url: /thtt/107/04-van-de-tim-du-cua-phep-chia-da-thuc-cho-da-thuc/
+  - slug: 05-giai-bai-ky-truoc-104
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 1/104 – Bài 10/104)
+    pages: ''
+    url: /thtt/107/05-giai-bai-ky-truoc-104/
+  - slug: 06-de-ra-ky-nay-107
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài 1/107 – Bài 10/107) & Học sinh tìm tòi
+    pages: ''
+    url: /thtt/107/06-de-ra-ky-nay-107/
+  - slug: 07-giai-phuong-trinh-bac-ba
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Giải phương trình bậc ba
+    pages: ''
+    url: /thtt/107/07-giai-phuong-trinh-bac-ba/
+  - slug: 08-mot-phuong-phap-giai-phuong-trinh
+    section: Bạn đọc tìm tòi
+    title: Một phương pháp giải phương trình
+    pages: ''
+    url: /thtt/107/08-mot-phuong-phap-giai-phuong-trinh/
 - issue: 108
   volume: 16
   month: 5–6
@@ -400,6 +449,372 @@ issues:
     title: Một số bài toán thi Vô địch Quốc tế lần thứ 21 (IMO 1979)
     pages: Tr. 15–16
     url: /thtt/110/06-thi-vo-dich-quoc-te-lan-thu-21/
+- issue: 111
+  volume: 16
+  month: 11–12
+  year: 1979
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 111 (11–12/1979)
+  url: /thtt/111/
+  cover: /public/thtt/111/photos/cover.webp
+  articles:
+  - slug: 01-so-phuc-vecto-va-cac-phep-bien-hinh-tiep
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Số phức, véctơ và các phép biến hình (Tiếp theo kỳ trước)
+    pages: ''
+    url: /thtt/111/01-so-phuc-vecto-va-cac-phep-bien-hinh-tiep/
+  - slug: 02-nhung-bai-toan-thi-vo-dich-quoc-te-lan-thu-21-tiep
+    section: Toán học quốc tế
+    title: Những bài toán thi vô địch quốc tế lần thứ 21 (Tiếp theo kỳ trước)
+    pages: ''
+    url: /thtt/111/02-nhung-bai-toan-thi-vo-dich-quoc-te-lan-thu-21-tiep/
+  - slug: 03-giai-bai-ky-truoc-108
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 1/108 – Bài 10/108)
+    pages: ''
+    url: /thtt/111/03-giai-bai-ky-truoc-108/
+  - slug: 04-de-ra-ky-nay-111
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài 1/111 – Bài 10/111) & Học sinh tìm tòi
+    pages: ''
+    url: /thtt/111/04-de-ra-ky-nay-111/
+  - slug: 05-so-luoc-ly-thuyet-chia-het-doi-voi-cac-da-thuc
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Sơ lược lý thuyết chia hết đối với các đa thức
+    pages: ''
+    url: /thtt/111/05-so-luoc-ly-thuyet-chia-het-doi-voi-cac-da-thuc/
+  - slug: 06-giai-phuong-trinh-bac-bon
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Giải phương trình bậc bốn x⁴ + ax³ + bx² + cx + d = 0
+    pages: ''
+    url: /thtt/111/06-giai-phuong-trinh-bac-bon/
+  - slug: 07-mot-cach-giai-hay-hon
+    section: Bạn đọc tìm tòi
+    title: Một cách giải hay hơn
+    pages: ''
+    url: /thtt/111/07-mot-cach-giai-hay-hon/
+  - slug: 08-the-gioi-cua-1979-bang-1964
+    section: Giải trí toán học
+    title: Thế giới của «1979 = 1964»
+    pages: ''
+    url: /thtt/111/08-the-gioi-cua-1979-bang-1964/
+- issue: 112
+  volume: 17
+  month: 1–2
+  year: 1980
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 112 (1–2/1980)
+  url: /thtt/112/
+  cover: /public/thtt/112/photos/cover.webp
+  articles:
+  - slug: 01-ve-phuong-phap-xuong-thang
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Về phương pháp xuống thang
+    pages: ''
+    url: /thtt/112/01-ve-phuong-phap-xuong-thang/
+  - slug: 02-giai-mot-so-bai-toan-hinh-hoc-bang-phuong-phap-qui-tich-va-bien-doi-dong-dang
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Giải một số bài toán hình học bằng phương pháp quĩ tích và biến đổi đồng dạng
+    pages: ''
+    url: /thtt/112/02-giai-mot-so-bai-toan-hinh-hoc-bang-phuong-phap-qui-tich-va-bien-doi-dong-dang/
+  - slug: 03-giai-bai-ky-truoc-109
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 1/109 – Bài 10/109)
+    pages: ''
+    url: /thtt/112/03-giai-bai-ky-truoc-109/
+  - slug: 04-de-ra-ky-nay-112
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài 1/112 – Bài 10/112) & Học sinh tìm tòi
+    pages: ''
+    url: /thtt/112/04-de-ra-ky-nay-112/
+  - slug: 05-phuong-phap-he-phuong-trinh
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: «Phương pháp hệ phương trình»
+    pages: ''
+    url: /thtt/112/05-phuong-phap-he-phuong-trinh/
+  - slug: 06-hay-ban-them-ve-bat-dang-thuc
+    section: Bạn đọc trao đổi ý kiến
+    title: Hãy bàn thêm về bất đẳng thức
+    pages: ''
+    url: /thtt/112/06-hay-ban-them-ve-bat-dang-thuc/
+  - slug: 07-thong-bao-ve-cuoc-thi-giai-toan
+    section: Thông báo
+    title: Thông báo về cuộc thi giải toán
+    pages: ''
+    url: /thtt/112/07-thong-bao-ve-cuoc-thi-giai-toan/
+- issue: 113
+  volume: 17
+  month: 3–4
+  year: 1980
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 113 (3–4/1980)
+  url: /thtt/113/
+  cover: /public/thtt/113/photos/cover.webp
+  articles:
+  - slug: 01-vai-mo-rong-ve-bai-toan-con-ech
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Vài mở rộng về «Bài toán con ếch» trong Kỳ thi Toán quốc tế lần thứ 21
+    pages: ''
+    url: /thtt/113/01-vai-mo-rong-ve-bai-toan-con-ech/
+  - slug: 02-the-le-du-cuoc-thi-giai-toan-nam-1980
+    section: Thông báo
+    title: Thể lệ dự cuộc thi giải toán năm 1980
+    pages: ''
+    url: /thtt/113/02-the-le-du-cuoc-thi-giai-toan-nam-1980/
+  - slug: 03-giai-bai-ky-truoc-110
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 1/110 – Bài 10/110)
+    pages: ''
+    url: /thtt/113/03-giai-bai-ky-truoc-110/
+  - slug: 04-de-ra-ky-nay-113
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này — Các đề toán của cuộc thi giải toán 1980 (Bài 1/113 – Bài 10/113)
+    pages: ''
+    url: /thtt/113/04-de-ra-ky-nay-113/
+  - slug: 05-ham-so-tuan-hoan
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Hàm số tuần hoàn
+    pages: ''
+    url: /thtt/113/05-ham-so-tuan-hoan/
+  - slug: 06-giai-cac-bai-toan-ve-gia-tri-be-nhat-lon-nhat
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Giải các bài toán về giá trị bé nhất, lớn nhất (trong đại số và lượng giác)
+    pages: ''
+    url: /thtt/113/06-giai-cac-bai-toan-ve-gia-tri-be-nhat-lon-nhat/
+  - slug: 07-ve-mot-bai-toan-thi-quoc-te
+    section: Bạn đọc tìm tòi
+    title: Về một bài toán thi quốc tế
+    pages: ''
+    url: /thtt/113/07-ve-mot-bai-toan-thi-quoc-te/
+- issue: 114
+  volume: 17
+  month: 5–6
+  year: 1980
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 114 (5–6/1980)
+  url: /thtt/114/
+  cover: /public/thtt/114/photos/cover.webp
+  articles:
+  - slug: 01-chuyen-la-ma-quen
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Chuyện lạ mà quen
+    pages: ''
+    url: /thtt/114/01-chuyen-la-ma-quen/
+  - slug: 02-vai-bai-toan-tren-cac-mang-luoi
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Vài bài toán trên các mạng lưới
+    pages: ''
+    url: /thtt/114/02-vai-bai-toan-tren-cac-mang-luoi/
+  - slug: 03-giai-bai-ky-truoc-111
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 1/111 – Bài 10/111)
+    pages: ''
+    url: /thtt/114/03-giai-bai-ky-truoc-111/
+  - slug: 04-de-ra-ky-nay-114
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này — Các đề toán của cuộc thi giải toán 1980 (Bài 1/114 – Bài 10/114)
+    pages: ''
+    url: /thtt/114/04-de-ra-ky-nay-114/
+  - slug: 05-tieu-chuan-chia-het-cho-7
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Tiêu chuẩn chia hết cho 7
+    pages: ''
+    url: /thtt/114/05-tieu-chuan-chia-het-cho-7/
+  - slug: 06-trinh-tu-nao-la-tot-nhat
+    section: Toán học và đời sống
+    title: Trình tự nào là tốt nhất
+    pages: ''
+    url: /thtt/114/06-trinh-tu-nao-la-tot-nhat/
+  - slug: 07-lam-bat-dang-thuc-co-si-chat-them
+    section: Bạn đọc tìm tòi
+    title: Làm bất đẳng thức Cô-si chặt thêm
+    pages: ''
+    url: /thtt/114/07-lam-bat-dang-thuc-co-si-chat-them/
+- issue: 115
+  volume: 17
+  month: '9'
+  year: 1980
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 115 (9/1980)
+  url: /thtt/115/
+  cover: /public/thtt/115/photos/cover.webp
+  articles:
+  - slug: 01-van-dung-phep-tuong-tu-de-tap-duot-sang-tao-toan-hoc
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Vận dụng phép tương tự để tập dượt sáng tạo toán học
+    pages: ''
+    url: /thtt/115/01-van-dung-phep-tuong-tu-de-tap-duot-sang-tao-toan-hoc/
+  - slug: 02-giai-bai-ky-truoc-112
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 1/112 – Bài 10/112)
+    pages: ''
+    url: /thtt/115/02-giai-bai-ky-truoc-112/
+  - slug: 03-de-ra-ky-nay-115
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài 1/115 – Bài 10/115)
+    pages: ''
+    url: /thtt/115/03-de-ra-ky-nay-115/
+  - slug: 04-vai-uoc-luong-hinh-hoc
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Vài ước lượng hình học
+    pages: ''
+    url: /thtt/115/04-vai-uoc-luong-hinh-hoc/
+  - slug: 05-su-dung-nguyen-tac-dirichcole
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Sử dụng nguyên tắc Đirichcơlê
+    pages: ''
+    url: /thtt/115/05-su-dung-nguyen-tac-dirichcole/
+  - slug: 06-trinh-tu-nao-la-tot-nhat
+    section: Toán học và đời sống
+    title: Trình tự nào là tốt nhất (Tiếp theo và hết)
+    pages: ''
+    url: /thtt/115/06-trinh-tu-nao-la-tot-nhat/
+  - slug: 07-thong-bao-toa-soan
+    section: Thông báo
+    title: Thông báo của Báo Toán học và Tuổi trẻ
+    pages: ''
+    url: /thtt/115/07-thong-bao-toa-soan/
+- issue: 116
+  volume: 17
+  month: '12'
+  year: 1980
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 116 (12/1980)
+  url: /thtt/116/
+  cover: /public/thtt/116/photos/cover.webp
+  articles:
+  - slug: 01-van-dung-phep-tuong-tu-de-tap-duot-sang-tao-toan-hoc
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Vận dụng phép tương tự để tập dượt sáng tạo toán học (Tiếp theo kỳ trước)
+    pages: ''
+    url: /thtt/116/01-van-dung-phep-tuong-tu-de-tap-duot-sang-tao-toan-hoc/
+  - slug: 02-giai-bai-ky-truoc-113
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 1/113 – Bài 6/113, Bài 8/113)
+    pages: ''
+    url: /thtt/116/02-giai-bai-ky-truoc-113/
+  - slug: 03-de-ra-ky-nay-116
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài 1/116 – Bài 10/116) & Học sinh tìm tòi
+    pages: ''
+    url: /thtt/116/03-de-ra-ky-nay-116/
+  - slug: 04-vai-uoc-luong-hinh-hoc
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Vài ước lượng hình học (Tiếp theo)
+    pages: ''
+    url: /thtt/116/04-vai-uoc-luong-hinh-hoc/
+  - slug: 05-tong-ket-cuoc-thi-giai-toan-nam-1980
+    section: Thi giải toán
+    title: Tổng kết cuộc thi giải toán năm 1980 & Lời cảm ơn
+    pages: ''
+    url: /thtt/116/05-tong-ket-cuoc-thi-giai-toan-nam-1980/
+- issue: 117
+  volume: 18
+  month: 1–2
+  year: 1981
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 117 (1–2/1981)
+  url: /thtt/117/
+  cover: /public/thtt/117/photos/cover.webp
+  articles:
+  - slug: 01-thi-chon-hoc-sinh-gioi-toan-toan-quoc-nam-1980
+    section: Thi học sinh giỏi toán
+    title: Thi chọn học sinh giỏi toán toàn quốc năm 1980
+    pages: ''
+    url: /thtt/117/01-thi-chon-hoc-sinh-gioi-toan-toan-quoc-nam-1980/
+  - slug: 02-mot-phuong-phap-de-chung-minh-va-sang-tao-bat-dang-thuc
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Một phương pháp để chứng minh và sáng tạo bất đẳng thức
+    pages: ''
+    url: /thtt/117/02-mot-phuong-phap-de-chung-minh-va-sang-tao-bat-dang-thuc/
+  - slug: 03-giai-bai-ky-truoc-113-114
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 7/113, 9/113, 10/113 & Bài 1/114 – 3/114)
+    pages: ''
+    url: /thtt/117/03-giai-bai-ky-truoc-113-114/
+  - slug: 04-de-ra-ky-nay-117
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài 1/117 – Bài 9/117)
+    pages: ''
+    url: /thtt/117/04-de-ra-ky-nay-117/
+  - slug: 05-vai-mau-chuyen-ve-so-nguyen-to
+    section: Đọc thêm
+    title: Vài mẩu chuyện về số nguyên tố
+    pages: ''
+    url: /thtt/117/05-vai-mau-chuyen-ve-so-nguyen-to/
+- issue: 118
+  volume: 18
+  month: 3–4
+  year: 1981
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 118 (3–4/1981)
+  url: /thtt/118/
+  cover: /public/thtt/118/photos/cover.webp
+  articles:
+  - slug: 01-cau-chuyen-sang-tac-mot-bai-toan
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Câu chuyện sáng tác một bài toán
+    pages: ''
+    url: /thtt/118/01-cau-chuyen-sang-tac-mot-bai-toan/
+  - slug: 02-tu-cac-dang-thuc-di-den-cac-bat-dang-thuc
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Từ các đẳng thức đi đến các bất đẳng thức
+    pages: ''
+    url: /thtt/118/02-tu-cac-dang-thuc-di-den-cac-bat-dang-thuc/
+  - slug: 03-giai-bai-ky-truoc-114-115
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 4/114 – 10/114 và Bài 1/115 – 3/115)
+    pages: ''
+    url: /thtt/118/03-giai-bai-ky-truoc-114-115/
+  - slug: 04-ky-thi-toan-toan-lien-xo-lan-thu-12
+    section: Các kỳ thi toán
+    title: Kỳ thi toán toàn Liên Xô lần thứ 12
+    pages: ''
+    url: /thtt/118/04-ky-thi-toan-toan-lien-xo-lan-thu-12/
+  - slug: 05-mo-rong-cong-thuc-cosin
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Mở rộng công thức côsin
+    pages: ''
+    url: /thtt/118/05-mo-rong-cong-thuc-cosin/
+- issue: 119
+  volume: 18
+  month: 5–6
+  year: 1981
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 119 (5–6/1981)
+  url: /thtt/119/
+  cover: /public/thtt/119/photos/cover.webp
+  articles:
+  - slug: 01-ve-chung-minh-gian-tiep-trong-viec-hoc-toan
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Về chứng minh gián tiếp trong việc học toán
+    pages: ''
+    url: /thtt/119/01-ve-chung-minh-gian-tiep-trong-viec-hoc-toan/
+  - slug: 02-giai-bai-ky-truoc-115
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 4/115 – Bài 10/115)
+    pages: ''
+    url: /thtt/119/02-giai-bai-ky-truoc-115/
+  - slug: 03-de-ra-ky-nay-119
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài 1/119 – Bài 10/119)
+    pages: ''
+    url: /thtt/119/03-de-ra-ky-nay-119/
+  - slug: 04-phep-nghich-dao
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Phép nghịch đảo
+    pages: ''
+    url: /thtt/119/04-phep-nghich-dao/
+  - slug: 05-dinh-ly-helly
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Định lý Helly
+    pages: ''
+    url: /thtt/119/05-dinh-ly-helly/
+  - slug: 06-ve-mot-mo-hinh-toan-hoc-cua-qua-trinh-tu-dao-tao
+    section: Toán học và đời sống
+    title: Về một mô hình toán học của quá trình tự đào tạo
+    pages: ''
+    url: /thtt/119/06-ve-mot-mo-hinh-toan-hoc-cua-qua-trinh-tu-dao-tao/
 - issue: 122
   volume: 18
   month: 11–12

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 330" width="420" height="330">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+      .pedal { stroke: #0f766e; stroke-width: 1.6; fill: none; }
+      .ray { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+      .arc { stroke: #b45309; stroke-width: 1.2; fill: none; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+      .num { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #b45309; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+  <rect width="420" height="330" fill="#ffffff"/>
+
+  <!-- Triangle ABC: A=(175,35), B=(60,285), C=(365,285) -->
+  <!-- D=(230,210) -->
+  <!-- Projections:
+       A' on BC (y=285): (230, 285)
+       AB vector = (-115, 250), length^2 = 75725
+       AD = (55, 175), t = (55*(-115)+175*250)/75725 = (-6325+43750)/75725 = 37425/75725 = 0.49422
+       C' = (175 - 56.84, 35 + 123.56) = (118.2, 158.6)
+       AC vector = (190, 250), length^2 = 98600
+       AD = (55, 175), t = (55*190+175*250)/98600 = (10450+43750)/98600 = 54200/98600 = 0.54970
+       B' = (175 + 104.44, 35 + 137.42) = (279.4, 172.4)
+  -->
+
+  <!-- Main triangle ABC -->
+  <polygon points="175,35 60,285 365,285" class="line"/>
+
+  <!-- Pedal triangle A'B'C' -->
+  <polygon points="230,285 279.4,172.4 118.2,158.6" class="pedal"/>
+
+  <!-- Perpendiculars from D to sides -->
+  <line x1="230" y1="210" x2="230" y2="285" class="thin"/>
+  <line x1="230" y1="210" x2="279.4" y2="172.4" class="thin"/>
+  <line x1="230" y1="210" x2="118.2" y2="158.6" class="thin"/>
+
+  <!-- Segments DA, DB, DC -->
+  <line x1="230" y1="210" x2="175" y2="35" class="ray"/>
+  <line x1="230" y1="210" x2="60" y2="285" class="thin"/>
+  <line x1="230" y1="210" x2="365" y2="285" class="thin"/>
+
+  <!-- Right angle marks -->
+  <!-- At A' (230,285) -->
+  <polyline points="230,275 240,275 240,285" class="thin"/>
+  <!-- At B' (279.4,172.4): unit along B'A=(-0.605,-0.796), unit along B'D=(-0.796,0.605) -->
+  <polyline points="273.4,164.4 265.4,170.5 271.5,178.5" class="thin"/>
+  <!-- At C' (118.2,158.6): unit along C'B=(-0.418,0.909), unit along C'D=(0.909,0.418) -->
+  <polyline points="114.0,167.7 123.1,171.9 127.3,162.8" class="thin"/>
+
+  <!-- Angle arcs & numbers -->
+  <!-- At A': A1 = B'A'D (between A'D up and A'B' up-right), A2 = DA'C' (between A'D up and A'C' up-left) -->
+  <path d="M 230,253 A 32,32 0 0 1 242.8,255.7" class="arc"/>
+  <text x="235" y="248" class="num">1</text>
+  <path d="M 207.2,262.6 A 32,32 0 0 1 230,253" class="arc"/>
+  <text x="213" y="253" class="num">2</text>
+
+  <!-- At B: B2 = C'BD (upper), B1 = DBA' (lower) -->
+  <path d="M 88,272.6 A 31,31 0 0 1 91,285" class="arc"/>
+  <text x="97" y="281" class="num">1</text>
+  <path d="M 73,256.8 A 31,31 0 0 1 88,272.6" class="arc"/>
+  <text x="84" y="261" class="num">2</text>
+
+  <!-- At C: C1 = B'CD (upper), C2 = DCA' (lower) -->
+  <path d="M 334,285 A 31,31 0 0 1 337.9,269.9" class="arc"/>
+  <text x="323" y="281" class="num">2</text>
+  <path d="M 337.9,269.9 A 31,31 0 0 1 346.2,260.3" class="arc"/>
+  <text x="331" y="261" class="num">1</text>
+
+  <!-- Points -->
+  <circle cx="175" cy="35" r="2.5" class="pt"/>
+  <circle cx="60" cy="285" r="2.5" class="pt"/>
+  <circle cx="365" cy="285" r="2.5" class="pt"/>
+  <circle cx="230" cy="210" r="2.5" class="pt"/>
+  <circle cx="230" cy="285" r="2.5" class="pt"/>
+  <circle cx="279.4" cy="172.4" r="2.5" class="pt"/>
+  <circle cx="118.2" cy="158.6" r="2.5" class="pt"/>
+
+  <!-- Labels -->
+  <text x="170" y="24" class="lbl">A</text>
+  <text x="42" y="294" class="lbl">B</text>
+  <text x="372" y="294" class="lbl">C</text>
+  <text x="235" y="203" class="lbl">D</text>
+  <text x="223" y="306" class="lbl">A'</text>
+  <text x="287" y="170" class="lbl">B'</text>
+  <text x="95" y="158" class="lbl">C'</text>
+</svg>

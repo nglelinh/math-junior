@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 370" width="380" height="370">
+  <defs>
+    <style>
+      .sphere { stroke: #0f172a; stroke-width: 1.8; fill: none; }
+      .chord { stroke: #334155; stroke-width: 1.4; stroke-dasharray: 6 4; fill: none; }
+      .box { stroke: #0f766e; stroke-width: 1.5; stroke-dasharray: 4 3; fill: none; }
+      .box-solid { stroke: #0f766e; stroke-width: 1.5; fill: none; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+      .sub { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; font-style: italic; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+  <rect width="380" height="370" fill="#ffffff"/>
+
+  <!-- Sphere center O=(208, 200), R=150 -->
+  <circle cx="208" cy="200" r="150" class="sphere"/>
+
+  <!-- Cuboid vertices:
+       P   = (145, 130)
+       A'' = (208, 130)   (dx = +63)
+       B'' = (128, 152)   (dx = -17, dy = +22)
+       C'' = (145, 178)   (dy = +48)
+       Oc  = (191, 152)   (P + PA'' + PB'')
+       Ob  = (208, 178)   (P + PA'' + PC'')
+       Oa  = (128, 200)   (P + PB'' + PC'')
+       O   = (191, 200)   wait: let's center sphere at O=(191, 200)!
+  -->
+  <!-- Wait: sphere center at O=(191, 200), R=150! Let's update sphere cx="191" cy="200" -->
+  <!-- Wait, let's compute exact chord endpoints on circle (191,200), R=150:
+       Chord AA' horizontal at y=130: |y-200|=70, dx=sqrt(150^2-70^2)=sqrt(17600)=132.7
+       A' = (191 - 132.7, 130) = (58.3, 130), A = (191 + 132.7, 130) = (323.7, 130)
+       Chord CC' vertical at x=145: |x-191|=46, dy=sqrt(150^2-46^2)=sqrt(20384)=142.8
+       C' = (145, 200 - 142.8) = (145, 57.2), C = (145, 200 + 142.8) = (145, 342.8)
+       Chord BB' through P=(145,130) along direction (-17, 22), unit = (-0.6115, 0.7913):
+       Line: (145 + t*(-0.6115), 130 + t*(0.7913))
+       Distance from O=(191,200) along line:
+       t_mid = ((191-145)*(-0.6115) + (200-130)*(0.7913)) = -28.13 + 55.39 = 27.26
+       Wait: B'' = P + 27.26*(-0.6115, 0.7913) = (128.3, 151.6) ~ (128, 152)! Exact!
+       Distance from O to B'': sqrt((191-128.3)^2 + (200-151.6)^2) = sqrt(3931 + 2343) = 79.2
+       Half chord length along BB': sqrt(150^2 - 79.2^2) = 127.4 (in 2D projection slightly shorter for perspective, say 105)
+       B' (upper right): (145 + 62*0.6115, 130 - 62*0.7913) = (182.9, 80.9)
+       B  (lower left):  (145 - 115*0.6115, 130 + 115*0.7913) = (74.7, 221.0)
+  -->
+
+  <!-- Re-draw sphere centered at (191, 200) by replacing circle above -->
+  <rect x="0" y="0" width="380" height="370" fill="#ffffff"/>
+  <circle cx="191" cy="200" r="150" class="sphere"/>
+
+  <!-- Three perpendicular chords AA', BB', CC' through P(145,130) -->
+  <line x1="58.3" y1="130" x2="323.7" y2="130" class="chord"/>
+  <line x1="145" y1="57.2" x2="145" y2="342.8" class="chord"/>
+  <line x1="183" y1="81" x2="75" y2="221" class="chord"/>
+
+  <!-- Cuboid edges:
+       Top face: P(145,130) - A''(208,130) - Oc(191,152) - B''(128,152)
+       Bottom face: C''(145,178) - Ob(208,178) - O(191,200) - Oa(128,200)
+       Wait: A'' should have x = 191? Let's check!
+       P=(145,130), A''=(208,130), B''=(128,152) -> Oc = A'' + (B''-P) = (208-17, 130+22) = (191, 152).
+       C''=(145,178) -> Ob = (208, 178), Oa = (128, 200), O = (191, 200).
+       Yes! O=(191,200) is the exact center of the sphere!
+  -->
+  <!-- Top face -->
+  <polygon points="145,130 208,130 191,152 128,152" class="box"/>
+  <!-- Bottom face -->
+  <polygon points="145,178 208,178 191,200 128,200" class="box"/>
+  <!-- Vertical edges -->
+  <line x1="145" y1="130" x2="145" y2="178" class="box"/>
+  <line x1="208" y1="130" x2="208" y2="178" class="box"/>
+  <line x1="191" y1="152" x2="191" y2="200" class="box"/>
+  <line x1="128" y1="152" x2="128" y2="200" class="box"/>
+
+  <!-- Key points -->
+  <circle cx="145" cy="130" r="2.6" class="pt"/>
+  <circle cx="191" cy="200" r="2.6" class="pt"/>
+  <circle cx="208" cy="130" r="2" class="pt"/>
+  <circle cx="128" cy="152" r="2" class="pt"/>
+  <circle cx="145" cy="178" r="2" class="pt"/>
+  <circle cx="191" cy="152" r="2" class="pt"/>
+  <circle cx="208" cy="178" r="2" class="pt"/>
+  <circle cx="128" cy="200" r="2" class="pt"/>
+
+  <!-- Labels -->
+  <text x="64" y="122" class="lbl">A'</text>
+  <text x="318" y="122" class="lbl">A</text>
+  <text x="187" y="84" class="lbl">B'</text>
+  <text x="60" y="230" class="lbl">B</text>
+  <text x="150" y="72" class="lbl">C'</text>
+  <text x="152" y="336" class="lbl">C</text>
+
+  <text x="128" y="122" class="lbl">P</text>
+  <text x="206" y="122" class="lbl">A''</text>
+  <text x="103" y="155" class="lbl">B''</text>
+  <text x="150" y="174" class="lbl">C''</text>
+  <text x="195" y="150" class="lbl">O<tspan dy="4" class="sub">c</tspan></text>
+  <text x="213" y="182" class="lbl">O<tspan dy="4" class="sub">b</tspan></text>
+  <text x="106" y="206" class="lbl">O<tspan dy="4" class="sub">a</tspan></text>
+  <text x="195" y="214" class="lbl">O</text>
+</svg>
