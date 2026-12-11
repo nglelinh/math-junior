@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 200">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <!-- Dashed original top-left corner -->
+  <polyline points="104,24 25,24 76,112" class="dash"/>
+  <!-- Remaining triangle + folded flap -->
+  <polygon points="104,24 205,24 115,180 76,112" class="line"/>
+  <polygon points="104,24 185,58 76,112" class="line"/>
+  <line x1="74" y1="60" x2="108" y2="70" class="line" marker-end="url(#arr2)"/>
+  <text x="148" y="39" text-anchor="middle" class="lbl-sm">40°</text>
+  <text x="90" y="122" text-anchor="middle" class="lbl-sm">x°</text>
+</svg>

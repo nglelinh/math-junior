@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" width="320" height="270" font-family="serif" font-size="14">
+  <rect width="320" height="270" fill="#fffdf8" rx="6"/>
+  <!-- Axes -->
+  <line x1="25" y1="140.0" x2="300" y2="140.0" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="300,140.0 292,136.0 292,144.0" fill="#1f2937"/>
+  <line x1="100.0" y1="255" x2="100.0" y2="20" stroke="#1f2937" stroke-width="1.5"/>
+  <polygon points="100.0,20 96.0,28 104.0,28" fill="#1f2937"/>
+  <!-- Line D1: x = 2 -->
+  <line x1="184.0" y1="25" x2="184.0" y2="250" stroke="#b91c1c" stroke-width="2"/>
+  <!-- Line D2: y = x - 2 -->
+  <line x1="74.8" y1="249.2" x2="280.6" y2="43.4" stroke="#1d4ed8" stroke-width="2"/>
+  <!-- Point K(2,0) -->
+  <circle cx="184.0" cy="140.0" r="3.5" fill="#1f2937"/>
+  <!-- Labels -->
+  <text x="292" y="158.0" font-style="italic" font-weight="bold">x</text>
+  <text x="84.0" y="28" font-style="italic" font-weight="bold">y</text>
+  <text x="84.0" y="156.0" font-style="italic">O</text>
+  <text x="190.0" y="156.0" font-style="italic" font-weight="bold">K(2, 0)</text>
+  <text x="190.0" y="246" font-style="italic" fill="#b91c1c">D<tspan dy="3" font-size="10">1</tspan><tspan dy="-3" font-style="normal" font-size="12">: x = 2</tspan></text>
+  <text x="32" y="238" font-style="italic" fill="#1d4ed8">D<tspan dy="3" font-size="10">2</tspan><tspan dy="-3" font-style="normal" font-size="12">: y = x &#x2212; 2</tspan></text>
+  <!-- Regions I, II, III, IV -->
+  <text x="242" y="122" font-weight="bold" fill="#374151">I</text>
+  <text x="200" y="65" font-weight="bold" fill="#374151">II</text>
+  <text x="132" y="88" font-weight="bold" fill="#374151">III</text>
+  <text x="135" y="218" font-weight="bold" fill="#374151">IV</text>
+</svg>

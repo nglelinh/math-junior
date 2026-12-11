@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="340" height="190" font-family="serif">
+  <rect width="340" height="190" fill="#fffdf8" rx="6"/>
+  <!-- Left cube (front=1, top=6) -->
+  <g stroke="#1f2937" stroke-width="2" stroke-linejoin="round">
+    <!-- Top face -->
+    <polygon points="48,68 92,34 176,34 132,68" fill="#fef3c7"/>
+    <!-- Front face -->
+    <polygon points="48,68 132,68 132,158 48,158" fill="#fffbeb"/>
+  </g>
+  <!-- Right cube (front=4, top=3, right=5) -->
+  <g stroke="#1f2937" stroke-width="2" stroke-linejoin="round">
+    <!-- Top face -->
+    <polygon points="132,68 176,34 260,34 216,68" fill="#dbeafe"/>
+    <!-- Front face -->
+    <polygon points="132,68 216,68 216,158 132,158" fill="#eff6ff"/>
+    <!-- Right face -->
+    <polygon points="216,68 260,34 260,124 216,158" fill="#bfdbfe"/>
+  </g>
+  <!-- Digits -->
+  <text x="112" y="57" text-anchor="middle" font-size="28" font-weight="bold" fill="#92400e" transform="skewX(-36) translate(40,0)">6</text>
+  <text x="90" y="130" text-anchor="middle" font-size="52" font-weight="bold" fill="#1f2937">1</text>
+  <text x="196" y="57" text-anchor="middle" font-size="28" font-weight="bold" fill="#1e40af" transform="skewX(-36) translate(40,0)">3</text>
+  <text x="174" y="130" text-anchor="middle" font-size="52" font-weight="bold" fill="#1d4ed8">4</text>
+  <text x="238" y="112" text-anchor="middle" font-size="40" font-weight="bold" fill="#1e3a8a" transform="skewY(-34) translate(0,158)">5</text>
+</svg>

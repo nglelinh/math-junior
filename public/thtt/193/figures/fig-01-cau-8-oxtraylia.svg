@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 174" width="244" height="174">
+  <rect width="244" height="174" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+    <style>
+      .axis { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .main { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+      .lbl { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+      .lbl-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+      .lbl-sm { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .lbl-sm-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+
+  <rect x="76" y="18" width="46" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="99.0" y="47.0" text-anchor="middle" class="lbl-r" style="font-size:17px;font-weight:bold;">1</text>
+  <rect x="30" y="64" width="46" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="53.0" y="93.0" text-anchor="middle" class="lbl-r" style="font-size:17px;font-weight:bold;">4</text>
+  <rect x="76" y="64" width="46" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="99.0" y="93.0" text-anchor="middle" class="lbl-r" style="font-size:17px;font-weight:bold;">2</text>
+  <rect x="122" y="64" width="46" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="145.0" y="93.0" text-anchor="middle" class="lbl-r" style="font-size:17px;font-weight:bold;">5</text>
+  <rect x="168" y="64" width="46" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="191.0" y="93.0" text-anchor="middle" class="lbl-r" style="font-size:17px;font-weight:bold;">6</text>
+  <rect x="76" y="110" width="46" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="99.0" y="139.0" text-anchor="middle" class="lbl-r" style="font-size:17px;font-weight:bold;">3</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 310" width="340" height="310" font-family="serif" font-size="14">
+  <rect width="340" height="310" fill="#fffdf8" rx="6"/>
+  <!-- Triangle ABC -->
+  <polygon points="160.0,95.0 105.0,170.0 205.0,165.0" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Square edges CD, CE -->
+  <line x1="205.0" y1="165.0" x2="210.0" y2="265.0" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="205.0" y1="165.0" x2="275.0" y2="120.0" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <!-- Segments AD and BE -->
+  <line x1="160.0" y1="95.0" x2="210.0" y2="265.0" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="105.0" y1="170.0" x2="275.0" y2="120.0" stroke="#1d4ed8" stroke-width="1.5"/>
+  <!-- Segments OA', OB', OC', AA', B'C' -->
+  <line x1="132.5" y1="132.5" x2="157.5" y2="217.5" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="132.5" y1="132.5" x2="217.5" y2="107.5" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="132.5" y1="132.5" x2="95.0" y2="105.0" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="160.0" y1="95.0" x2="157.5" y2="217.5" stroke="#b91c1c" stroke-width="1.6"/>
+  <line x1="217.5" y1="107.5" x2="95.0" y2="105.0" stroke="#b91c1c" stroke-width="1.6"/>
+  <g fill="#1f2937">
+    <circle cx="160.0" cy="95.0" r="2.8"/>
+    <circle cx="105.0" cy="170.0" r="2.8"/>
+    <circle cx="205.0" cy="165.0" r="2.8"/>
+    <circle cx="132.5" cy="132.5" r="2.6" fill="#15803d"/>
+    <circle cx="175.9" cy="149.1" r="2.6" fill="#1d4ed8"/>
+    <circle cx="210.0" cy="265.0" r="2.6"/>
+    <circle cx="275.0" cy="120.0" r="2.6"/>
+    <circle cx="157.5" cy="217.5" r="3" fill="#b91c1c"/>
+    <circle cx="217.5" cy="107.5" r="3" fill="#b91c1c"/>
+    <circle cx="95.0" cy="105.0" r="3" fill="#b91c1c"/>
+  </g>
+  <text x="156.0" y="86.0" font-style="italic" font-weight="bold">A</text>
+  <text x="89.0" y="182.0" font-style="italic" font-weight="bold">B</text>
+  <text x="212.0" y="175.0" font-style="italic" font-weight="bold">C</text>
+  <text x="115.5" y="134.5" font-style="italic" fill="#15803d">O</text>
+  <text x="180.9" y="164.1" font-style="italic" fill="#1d4ed8">I</text>
+  <text x="216.0" y="273.0" font-style="italic">D</text>
+  <text x="281.0" y="122.0" font-style="italic">E</text>
+  <text x="139.5" y="231.5" font-style="italic" font-weight="bold" fill="#b91c1c">A&#x2032;</text>
+  <text x="221.5" y="100.5" font-style="italic" font-weight="bold" fill="#b91c1c">B&#x2032;</text>
+  <text x="75.0" y="101.0" font-style="italic" font-weight="bold" fill="#b91c1c">C&#x2032;</text>
+</svg>

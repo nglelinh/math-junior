@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255 236">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <polygon points="35,28 125,28 95,88" class="shade"/>
+  <polygon points="143,136 215,88 215,148 170,163" class="shade"/>
+  <rect x="35" y="28" width="180" height="180" class="dark"/>
+  <line x1="35" y1="28" x2="215" y2="208" class="dark"/>
+  <line x1="35" y1="208" x2="125" y2="28" class="dark"/>
+  <line x1="35" y1="208" x2="215" y2="88" class="dark"/>
+  <line x1="35" y1="208" x2="215" y2="148" class="dark"/>
+  <text x="35" y="20" text-anchor="middle" class="lbl">A</text>
+  <text x="125" y="20" text-anchor="middle" class="lbl">E</text>
+  <text x="215" y="20" text-anchor="middle" class="lbl">B</text>
+  <text x="224" y="92" class="lbl">F</text>
+  <text x="224" y="152" class="lbl">G</text>
+  <text x="215" y="226" text-anchor="middle" class="lbl">C</text>
+  <text x="35" y="226" text-anchor="middle" class="lbl">D</text>
+</svg>

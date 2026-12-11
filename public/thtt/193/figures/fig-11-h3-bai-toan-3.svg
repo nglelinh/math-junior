@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 208" width="295" height="208">
+  <rect width="295" height="208" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+    <style>
+      .axis { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .main { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+      .lbl { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+      .lbl-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+      .lbl-sm { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .lbl-sm-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+
+  <line x1="15" y1="175" x2="280" y2="175" class="axis" marker-end="url(#arr)"/>
+  <line x1="120" y1="195" x2="120" y2="18" class="axis" marker-end="url(#arr)"/>
+  <text x="272" y="191" class="lbl">x</text>
+  <text x="104" y="26" class="lbl">y</text>
+  <text x="105" y="191" class="lbl">O</text>
+  <!-- Semicircle center (142,175), r=110 -->
+  <path d="M 32 175 A 110 110 0 0 1 252 175" class="main"/>
+  <!-- Parabola y = (x-1)^2 + 5 -->
+  <polyline points="109.0,15.5 111.2,21.9 113.4,27.8 115.6,33.3 117.8,38.4 120.0,43.0 122.2,47.2 124.4,50.9 126.6,54.2 128.8,57.1 131.0,59.5 133.2,61.5 135.4,63.0 137.6,64.1 139.8,64.8 142.0,65.0 144.2,64.8 146.4,64.1 148.6,63.0 150.8,61.5 153.0,59.5 155.2,57.1 157.4,54.2 159.6,50.9 161.8,47.2 164.0,43.0 166.2,38.4 168.4,33.3 170.6,27.8 172.8,21.9 175.0,15.5" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+  <!-- Dashed axis x=1 and y=5 -->
+  <line x1="142" y1="175" x2="142" y2="18" class="dash"/>
+  <line x1="120" y1="65" x2="142" y2="65" class="dash"/>
+  <circle cx="142" cy="65" r="3" class="pt"/>
+  <circle cx="142" cy="175" r="2.5" class="pt"/>
+  <text x="20" y="191" class="lbl-sm-r">-4</text>
+  <text x="145" y="191" class="lbl-sm-r">1</text>
+  <text x="147" y="168" class="lbl-sm">O₁</text>
+  <text x="248" y="191" class="lbl-sm-r">6</text>
+  <text x="106" y="70" class="lbl-sm-r">5</text>
+  <text x="148" y="58" class="lbl">M</text>
+  <text x="180" y="36" class="lbl-sm" style="fill:#1d4ed8;">y = x² - 2x + m</text>
+</svg>

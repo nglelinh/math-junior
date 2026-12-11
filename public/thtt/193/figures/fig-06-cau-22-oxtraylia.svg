@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210">
+  <rect width="240" height="210" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+    <style>
+      .axis { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .main { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+      .lbl { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+      .lbl-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+      .lbl-sm { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .lbl-sm-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+
+  <circle cx="120" cy="105" r="84.0" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8"/>
+  <polygon points="120,21.0 36.5,114.3 203.5,114.3" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="120" cy="151.7" r="37.3" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="116" y="14.0" class="lbl">P</text>
+  <text x="21.5" y="120.3" class="lbl">Q</text>
+  <text x="209.5" y="120.3" class="lbl">R</text>
+</svg>

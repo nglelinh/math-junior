@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <rect width="240" height="200" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+    <style>
+      .axis { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .main { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+      .lbl { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+      .lbl-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+      .lbl-sm { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .lbl-sm-r { font-family: 'Georgia', 'Times New Roman', serif; font-size: 12px; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+
+  <!-- Back hidden edges -->
+  <line x1="81" y1="29" x2="81" y2="149" class="dash"/>
+  <line x1="81" y1="149" x2="201" y2="149" class="dash"/>
+  <line x1="45" y1="175" x2="81" y2="149" class="dash"/>
+  <!-- Space diagonal PQ -->
+  <line x1="45" y1="55" x2="201" y2="149" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <!-- Visible edges -->
+  <polygon points="45,55 165,55 165,175 45,175" fill="none" stroke="#b91c1c" stroke-width="1.8"/>
+  <polyline points="45,55 81,29 201,29 201,149 165,175" fill="none" stroke="#b91c1c" stroke-width="1.8"/>
+  <line x1="165" y1="55" x2="201" y2="29" class="main"/>
+  <circle cx="45" cy="55" r="2.8" class="pt"/>
+  <circle cx="165" cy="55" r="2.8" class="pt"/>
+  <circle cx="201" cy="149" r="2.8" class="pt"/>
+  <text x="28" y="55" class="lbl">P</text>
+  <text x="152" y="46" class="lbl">M</text>
+  <text x="208" y="155" class="lbl">Q</text>
+</svg>

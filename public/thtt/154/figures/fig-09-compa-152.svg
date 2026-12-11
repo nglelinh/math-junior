@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 215">
+
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .grid { stroke: #93c5fd; stroke-width: 0.9; stroke-dasharray: 3,3; fill: none; }
+    .shade { fill: #bae6fd; fill-opacity: 0.72; stroke: #0284c7; stroke-width: 1.5; }
+    .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-b { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <polygon points="105.0,26.0 36.0,188.0 244.0,188.0" class="line"/>
+  <line x1="105" y1="26" x2="105" y2="188" class="line"/>
+  <line x1="105" y1="26" x2="156.3" y2="188.0" class="line"/>
+  <line x1="105" y1="188" x2="46.6" y2="163.1" class="line"/>
+  <line x1="105" y1="188" x2="185.1" y2="119.3" class="line"/>
+  <line x1="46.6" y1="163.1" x2="185.1" y2="119.3" class="line"/>
+  <line x1="156.3" y1="188.0" x2="54.5" y2="144.6" class="line"/>
+  <line x1="156.3" y1="188.0" x2="206.8" y2="144.6" class="line"/>
+  <line x1="54.5" y1="144.6" x2="206.8" y2="144.6" class="line"/>
+  <text x="105" y="18" text-anchor="middle" class="lbl">A</text>
+  <text x="36" y="206" text-anchor="middle" class="lbl">B</text>
+  <text x="105" y="206" text-anchor="middle" class="lbl">H</text>
+  <text x="156.3" y="206" text-anchor="middle" class="lbl">K</text>
+  <text x="244" y="206" text-anchor="middle" class="lbl">C</text>
+  <text x="36.6" y="167.1" text-anchor="end" class="lbl">E</text>
+  <text x="44.5" y="146.6" text-anchor="end" class="lbl">M</text>
+  <text x="193.1" y="115.3" class="lbl">F</text>
+  <text x="214.8" y="146.6" class="lbl">N</text>
+</svg>

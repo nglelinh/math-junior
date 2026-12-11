@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 315" width="340" height="315" font-family="serif" font-size="16">
+  <rect width="340" height="315" fill="#fffdf8" rx="6"/>
+  <!-- Hidden edges -->
+  <line x1="75" y1="228" x2="278" y2="212" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <!-- Visible pyramid edges -->
+  <line x1="75" y1="42" x2="75" y2="228" stroke="#1f2937" stroke-width="2"/>
+  <line x1="75" y1="42" x2="278" y2="212" stroke="#1f2937" stroke-width="2"/>
+  <line x1="75" y1="42" x2="165" y2="278" stroke="#1f2937" stroke-width="2"/>
+  <line x1="75" y1="228" x2="165" y2="278" stroke="#1f2937" stroke-width="2"/>
+  <line x1="278" y1="212" x2="165" y2="278" stroke="#1f2937" stroke-width="2"/>
+  <!-- Section AB'C' -->
+  <polygon points="75,228 176.5,127.0 135.0,199.3" fill="#1d4ed8" fill-opacity="0.10" stroke="#1d4ed8" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Right angle mark at A (SA perp AC) -->
+  <polyline points="75,214 87,221 87,235" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+  <!-- Right angle mark at B' -->
+  <polyline points="166.5,119.0 158.5,128.0 168.5,136.0" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+  <!-- Right angle mark at C' -->
+  <polyline points="129.0,187.3 120.0,192.3 125.0,202.3" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+  <!-- Vertices -->
+  <g fill="#1f2937">
+    <circle cx="75" cy="42" r="3"/>
+    <circle cx="75" cy="228" r="3"/>
+    <circle cx="278" cy="212" r="3"/>
+    <circle cx="165" cy="278" r="3"/>
+    <circle cx="176.5" cy="127.0" r="3" fill="#1d4ed8"/>
+    <circle cx="135.0" cy="199.3" r="3" fill="#1d4ed8"/>
+  </g>
+  <!-- Labels -->
+  <text x="64" y="34" font-style="italic" font-weight="bold" fill="#1f2937">S</text>
+  <text x="55" y="236" font-style="italic" font-weight="bold" fill="#1f2937">A</text>
+  <text x="285" y="217" font-style="italic" font-weight="bold" fill="#1f2937">B</text>
+  <text x="160" y="299" font-style="italic" font-weight="bold" fill="#1f2937">C</text>
+  <text x="184.5" y="121.0" font-style="italic" font-weight="bold" fill="#1d4ed8">B&#x2032;</text>
+  <text x="144.0" y="203.3" font-style="italic" font-weight="bold" fill="#1d4ed8">C&#x2032;</text>
+</svg>

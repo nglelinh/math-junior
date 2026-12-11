@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 310" width="380" height="310" font-family="serif" font-size="14">
+  <rect width="380" height="310" fill="#fffdf8" rx="6"/>
+  <!-- Outer equilateral triangle A'B'C' -->
+  <polygon points="60.0,50.0 320.0,50.0 190.0,275.2" fill="#fefce8" fill-opacity="0.4" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Inner triangle ABC -->
+  <polygon points="175.0,50.0 121.2,156.0 251.3,169.0" fill="#dbeafe" fill-opacity="0.35" stroke="#1d4ed8" stroke-width="2" stroke-linejoin="round"/>
+  <!-- OA, OB, OC -->
+  <line x1="175.0" y1="125.0" x2="175.0" y2="50.0" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="175.0" y1="125.0" x2="121.2" y2="156.0" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="175.0" y1="125.0" x2="251.3" y2="169.0" stroke="#1d4ed8" stroke-width="1.5"/>
+  <!-- HA, HB, HC (dashed) and HP, HQ, HR (red) -->
+  <line x1="125.0" y1="108.0" x2="175.0" y2="50.0" stroke="#6b7280" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="125.0" y1="108.0" x2="121.2" y2="156.0" stroke="#6b7280" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="125.0" y1="108.0" x2="251.3" y2="169.0" stroke="#6b7280" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="125.0" y1="108.0" x2="125.0" y2="50.0" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="125.0" y1="108.0" x2="101.4" y2="121.6" stroke="#b91c1c" stroke-width="1.4"/>
+  <line x1="125.0" y1="108.0" x2="246.1" y2="177.9" stroke="#b91c1c" stroke-width="1.4"/>
+  <!-- Right angle mark at P -->
+  <polyline points="125.0,58.0 133.0,58.0 133.0,50.0" fill="none" stroke="#b91c1c" stroke-width="1"/>
+  <!-- Points -->
+  <g fill="#1f2937">
+    <circle cx="190.0" cy="275.2" r="2.8"/>
+    <circle cx="320.0" cy="50.0" r="2.8"/>
+    <circle cx="60.0" cy="50.0" r="2.8"/>
+    <circle cx="175.0" cy="50.0" r="3" fill="#1d4ed8"/>
+    <circle cx="121.2" cy="156.0" r="3" fill="#1d4ed8"/>
+    <circle cx="251.3" cy="169.0" r="3" fill="#1d4ed8"/>
+    <circle cx="175.0" cy="125.0" r="3" fill="#1d4ed8"/>
+    <circle cx="125.0" cy="108.0" r="2.8" fill="#b91c1c"/>
+  </g>
+  <!-- Labels -->
+  <text x="42.0" y="45.0" font-style="italic" font-weight="bold">C&#x2032;</text>
+  <text x="326.0" y="45.0" font-style="italic" font-weight="bold">B&#x2032;</text>
+  <text x="184.0" y="294.2" font-style="italic" font-weight="bold">A&#x2032;</text>
+  <text x="171.0" y="40.0" font-style="italic" font-weight="bold" fill="#1d4ed8">A</text>
+  <text x="103.2" y="164.0" font-style="italic" font-weight="bold" fill="#1d4ed8">B</text>
+  <text x="259.3" y="177.0" font-style="italic" font-weight="bold" fill="#1d4ed8">C</text>
+  <text x="182.0" y="123.0" font-style="italic" font-weight="bold" fill="#1d4ed8">O</text>
+  <text x="110.0" y="103.0" font-style="italic" font-weight="bold" fill="#b91c1c">H</text>
+  <text x="120.0" y="40.0" font-style="italic" fill="#b91c1c" font-size="12">P</text>
+  <text x="85.4" y="125.6" font-style="italic" fill="#b91c1c" font-size="12">Q</text>
+  <text x="254.1" y="181.9" font-style="italic" fill="#b91c1c" font-size="12">R</text>
+  <!-- 60 degree labels -->
+  <text x="74.0" y="70.0" font-size="12" fill="#4b5563">60&#x00B0;</text>
+  <text x="282.0" y="70.0" font-size="12" fill="#4b5563">60&#x00B0;</text>
+  <text x="180.0" y="253.2" font-size="12" fill="#4b5563">60&#x00B0;</text>
+</svg>

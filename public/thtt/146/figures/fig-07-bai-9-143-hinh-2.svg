@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 300" width="350" height="300" font-family="serif" font-size="14">
+  <rect width="350" height="300" fill="#fffdf8" rx="6"/>
+  <line x1="46.0" y1="178.0" x2="312.0" y2="190.0" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <polygon points="182.0,28.0 46.0,178.0 146.0,272.0 312.0,190.0" fill="none" stroke="#1f2937" stroke-width="1.9" stroke-linejoin="round"/>
+  <line x1="182.0" y1="28.0" x2="146.0" y2="272.0" stroke="#1f2937" stroke-width="1.9"/>
+  <line x1="117.5" y1="163.7" x2="237.2" y2="169.1" stroke="#1d4ed8" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <polygon points="178.7,96.2 117.5,163.7 162.5,206.0 237.2,169.1" fill="#1d4ed8" fill-opacity="0.06" stroke="#1d4ed8" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="178.7" y1="96.2" x2="162.5" y2="206.0" stroke="#1d4ed8" stroke-width="1.6"/>
+  <line x1="117.5" y1="163.7" x2="206.0" y2="142.0" stroke="#b91c1c" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="162.5" y1="206.0" x2="192.0" y2="108.0" stroke="#b91c1c" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="237.2" y1="169.1" x2="128.0" y2="128.0" stroke="#b91c1c" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <line x1="178.7" y1="96.2" x2="186.0" y2="212.0" stroke="#b91c1c" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <g fill="#1f2937">
+    <circle cx="46.0" cy="178.0" r="2.8"/>
+    <circle cx="146.0" cy="272.0" r="2.8"/>
+    <circle cx="312.0" cy="190.0" r="2.8"/>
+    <circle cx="182.0" cy="28.0" r="2.8"/>
+    <circle cx="117.5" cy="163.7" r="2.5" fill="#1d4ed8"/>
+    <circle cx="162.5" cy="206.0" r="2.5" fill="#1d4ed8"/>
+    <circle cx="237.2" cy="169.1" r="2.5" fill="#1d4ed8"/>
+    <circle cx="178.7" cy="96.2" r="2.5" fill="#1d4ed8"/>
+    <circle cx="176.0" cy="152.0" r="2.8" fill="#b91c1c"/>
+    <circle cx="206.0" cy="142.0" r="2.3" fill="#b91c1c"/>
+    <circle cx="192.0" cy="108.0" r="2.3" fill="#b91c1c"/>
+    <circle cx="128.0" cy="128.0" r="2.3" fill="#b91c1c"/>
+    <circle cx="186.0" cy="212.0" r="2.3" fill="#b91c1c"/>
+  </g>
+  <text x="24.0" y="183.0" font-style="italic" font-weight="bold" fill="#1f2937">A&#x2032;</text>
+  <text x="140.0" y="290.0" font-style="italic" font-weight="bold" fill="#1f2937">B&#x2032;</text>
+  <text x="320.0" y="195.0" font-style="italic" font-weight="bold" fill="#1f2937">C&#x2032;</text>
+  <text x="190.0" y="30.0" font-style="italic" font-weight="bold" fill="#1f2937">D&#x2032;</text>
+  <text x="101.5" y="177.7" font-style="italic" fill="#1d4ed8">A</text>
+  <text x="146.5" y="218.0" font-style="italic" fill="#1d4ed8">B</text>
+  <text x="244.2" y="181.1" font-style="italic" fill="#1d4ed8">C</text>
+  <text x="185.7" y="92.2" font-style="italic" fill="#1d4ed8">D</text>
+  <text x="182.0" y="166.0" font-style="italic" font-weight="bold" fill="#b91c1c">O</text>
+  <text x="212.0" y="140.0" font-style="italic" fill="#b91c1c">A<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+  <text x="198.0" y="110.0" font-style="italic" fill="#b91c1c">B<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+  <text x="110.0" y="126.0" font-style="italic" fill="#b91c1c">C<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+  <text x="192.0" y="222.0" font-style="italic" fill="#b91c1c">D<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+</svg>

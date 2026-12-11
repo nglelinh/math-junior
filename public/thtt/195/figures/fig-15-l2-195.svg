@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" font-family="serif" font-size="15">
+  <rect width="320" height="220" fill="#fffdf8" rx="6"/>
+  <!-- Top wire from L branch to switch K -->
+  <line x1="65" y1="45" x2="250" y2="45" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Bottom wire from L branch to battery -->
+  <line x1="65" y1="175" x2="250" y2="175" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Left branch: Inductor L -->
+  <line x1="65" y1="45" x2="65" y2="75" stroke="#1f2937" stroke-width="1.8"/>
+  <path d="M 65,75 C 82,75 82,88 65,88 C 82,88 82,101 65,101 C 82,101 82,114 65,114 C 82,114 82,127 65,127 C 82,127 82,140 65,140" fill="none" stroke="#1d4ed8" stroke-width="1.9"/>
+  <line x1="65" y1="140" x2="65" y2="175" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="86" y="114" font-style="italic" font-weight="bold" fill="#1d4ed8">L</text>
+  <!-- Middle branch: Resistor R -->
+  <line x1="155" y1="45" x2="155" y2="82" stroke="#1f2937" stroke-width="1.8"/>
+  <rect x="144" y="82" width="22" height="56" fill="#fffdf8" stroke="#b91c1c" stroke-width="1.9"/>
+  <line x1="155" y1="138" x2="155" y2="175" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="124" y="115" font-style="italic" font-weight="bold" fill="#b91c1c">R</text>
+  <!-- Junction dots -->
+  <circle cx="155" cy="45" r="3" fill="#1f2937"/>
+  <circle cx="155" cy="175" r="3" fill="#1f2937"/>
+  <!-- Right branch: Switch K (open) and Battery E, r -->
+  <line x1="250" y1="45" x2="250" y2="62" stroke="#1f2937" stroke-width="1.8"/>
+  <circle cx="250" cy="62" r="2.6" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <line x1="250" y1="95" x2="268" y2="66" stroke="#1f2937" stroke-width="1.8"/>
+  <circle cx="250" cy="95" r="2.6" fill="#fffdf8" stroke="#1f2937" stroke-width="1.6"/>
+  <text x="225" y="80" font-style="italic" font-weight="bold">K</text>
+  <!-- Wire to battery -->
+  <line x1="250" y1="95" x2="250" y2="128" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Battery plates -->
+  <line x1="232" y1="128" x2="268" y2="128" stroke="#1f2937" stroke-width="2"/>
+  <line x1="241" y1="139" x2="259" y2="139" stroke="#1f2937" stroke-width="3.2"/>
+  <line x1="250" y1="139" x2="250" y2="175" stroke="#1f2937" stroke-width="1.8"/>
+  <text x="266" y="122" font-size="14" font-weight="bold">+</text>
+  <text x="266" y="152" font-size="14" font-weight="bold">&#x2212;</text>
+  <text x="276" y="139" font-style="italic" font-weight="bold">&#x2130;, r</text>
+</svg>
