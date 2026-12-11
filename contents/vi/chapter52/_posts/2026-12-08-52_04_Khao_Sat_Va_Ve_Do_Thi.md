@@ -43,7 +43,7 @@ Nhận diện nhanh dấu hệ số $a$, điểm uốn của hàm bậc ba và g
 <div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
   <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
     <source src="{{ site.baseurl }}/public/videos/reels/mj-5204-curve-sketching.mp4" type="video/mp4">
-    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5204-curve-sketching.vtt" default>
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5204-curve-sketching.vtt">
   </video>
 </div>
 

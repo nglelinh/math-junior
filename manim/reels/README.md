@@ -23,3 +23,11 @@ Vertical 9:16 (`1080×1920`, `30 fps`, H.264 + AAC 256k stereo, VieNeu-TTS v3tur
 | `52_03` | `mj_5203_asymptotes.py` | `mj-5203-asymptotes.mp4` + `.vtt` |
 | `52_04` | `mj_5204_curve_sketching.py` | `mj-5204-curve-sketching.mp4` + `.vtt` |
 | `52_05` | `mj_5205_optimization_realworld.py` | `mj-5205-optimization-realworld.mp4` + `.vtt` |
+
+### Chương 53 — Nguyên hàm và Tích phân (Lớp 12, 3/3 bài)
+
+| Bài | Script | Video & Phụ đề |
+| :--- | :--- | :--- |
+| `53_01` | `mj_5301_antiderivative.py` | `mj-5301-antiderivative.mp4` + `.vtt` |
+| `53_02` | `mj_5302_definite_integral.py` | `mj-5302-definite-integral.mp4` + `.vtt` |
+| `53_03` | `mj_5303_integral_geometry.py` | `mj-5303-integral-geometry.mp4` + `.vtt` |

@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:05.159
+Mọi công thức diện tích và thể tích bằng tích phân đều xuất phát từ một ý tưởng: cắt lát mỏng rồi cộng dồn.
+
+2
+00:00:07.600 --> 00:00:12.533
+Để tính diện tích giữa hai đường cong f x và g x, hãy dựng một dải dọc siêu mảnh rộng dx.
+
+3
+00:00:14.800 --> 00:00:21.278
+Chiều cao mỗi dải luôn là trị tuyệt đối f x trừ g x. Quét dải dọc từ a đến b, ta phủ kín trọn vẹn phần diện tích.
+
+4
+00:00:23.400 --> 00:00:28.984
+Sang không gian ba chiều: khi quay đồ thị quanh trục Ox, mỗi lát dọc biến thành một đĩa tròn bán kính f x.
+
+5
+00:00:32.000 --> 00:00:37.155
+Diện tích mỗi đĩa tròn là pi nhân f x bình phương, nhân độ dày dx cho ra thể tích một lát mỏng.
+
+6
+00:00:39.600 --> 00:00:45.205
+Xếp chồng vô số đĩa tròn liên tiếp từ a đến b, ta thu được công thức thể tích khối tròn xoay quen thuộc.
