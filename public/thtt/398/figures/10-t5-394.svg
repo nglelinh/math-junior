@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.8; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; }
+    .teal { stroke: #0f766e; stroke-width: 1.8; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.6; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #1e3a5f; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12.5px; }
+  </style>
+
+  <!-- Square A(45,40), B(185,40), C(185,180), D(45,180), O(115,110) -->
+  <!-- M on CD: (105,180), I mid AM: (75,110) -->
+  <!-- H proj of C onto AM: AM dir (60,140), t = ((185-45)*60 + (180-40)*140)/(3600+19600) = 28000/23200 = 1.207 -> H(117.4, 209) -->
+  <rect x="45" y="40" width="140" height="140" class="line"/>
+  <line x1="45" y1="40" x2="185" y2="180" class="thin"/>
+  <line x1="185" y1="40" x2="45" y2="180" class="thin"/>
+  <line x1="45" y1="40" x2="117.4" y2="209" class="accent"/>
+  <line x1="185" y1="180" x2="117.4" y2="209" class="accent"/>
+  <line x1="185" y1="40" x2="117.4" y2="209" class="teal"/>
+  <!-- K = BH cap AC: AC is y = x - 5, BH passes (185,40) and (117.4,209) -> K(143, 138) -->
+  <line x1="105" y1="180" x2="143" y2="138" class="dash"/>
+  <line x1="75" y1="110" x2="115" y2="110" class="dash"/>
+  <text x="32" y="34" class="it">A</text>
+  <text x="188" y="34" class="it">B</text>
+  <text x="190" y="194" class="it">C</text>
+  <text x="32" y="194" class="it">D</text>
+  <text x="92" y="196" class="it">M</text>
+  <text x="112" y="226" class="it">H</text>
+  <text x="150" y="142" class="it">K</text>
+  <text x="112" y="102" class="it">O</text>
+  <text x="64" y="114" class="it">I</text>
+</svg>

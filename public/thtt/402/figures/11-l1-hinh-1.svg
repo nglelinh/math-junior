@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 225" width="295" height="225">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1d3557; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1d3557; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #457b9d; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c1121f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-dash { stroke: #c1121f; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .teal { stroke: #0077b6; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal-dash { stroke: #0077b6; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12.5px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; fill: #111; }
+    .dot { fill: #1d3557; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0077b6"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c1121f"/>
+    </marker>
+  </defs>
+
+
+  <rect x="45" y="70" width="160" height="80" fill="#e0f7fa" opacity="0.45" stroke="#0077b6" stroke-width="1.3"/>
+  <!-- Axes x, y -->
+  <line x1="45" y1="70" x2="270" y2="70" class="teal" marker-end="url(#arr-teal)"/>
+  <line x1="115" y1="25" x2="115" y2="210" class="teal" marker-end="url(#arr-teal)"/>
+  <!-- Incident ray -->
+  <line x1="55" y1="18" x2="115" y2="70" class="teal" marker-end="url(#arr-teal)"/>
+  <!-- Unrefracted dashed continuation -->
+  <line x1="115" y1="70" x2="215" y2="157" class="teal-dash"/>
+  <!-- Refracted ray inside plate to I(145,150) -->
+  <line x1="115" y1="70" x2="145" y2="150" class="teal" marker-end="url(#arr-teal)"/>
+  <!-- Normal at I -->
+  <line x1="145" y1="115" x2="145" y2="195" class="teal-dash"/>
+  <!-- Emergent ray parallel to incident -->
+  <line x1="145" y1="150" x2="205" y2="202" class="teal" marker-end="url(#arr-teal)"/>
+  <!-- Perpendicular IH from I to unrefracted ray -->
+  <line x1="145" y1="150" x2="162" y2="111" class="thin"/>
+  <text x="262" y="64" class="lbl-sm">x</text>
+  <text x="102" y="208" class="lbl-sm">y</text>
+  <text x="120" y="64" class="lbl-sm">O</text>
+  <text x="102" y="48" class="lbl-sm">α</text>
+  <text x="119" y="106" class="lbl-sm">β</text>
+  <text x="100" y="164" class="lbl-sm">K</text>
+  <text x="134" y="164" class="lbl-sm">I</text>
+  <text x="150" y="176" class="lbl-sm">α'</text>
+  <text x="164" y="106" class="lbl-sm">H</text>
+
+</svg>

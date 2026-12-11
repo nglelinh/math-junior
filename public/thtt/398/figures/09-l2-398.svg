@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#be123c"/>
+    </marker>
+  </defs>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.8; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; }
+    .teal { stroke: #0f766e; stroke-width: 1.8; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.6; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #1e3a5f; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12.5px; }
+  </style>
+
+  <!-- Experiment 1 -->
+  <text x="12" y="68" class="sm">Thí nghiệm 1</text>
+  <line x1="110" y1="50" x2="345" y2="50" class="line"/>
+  <rect x="135" y="32" width="28" height="18" class="fill-soft"/>
+  <text x="145" y="46" class="sm">1</text>
+  <text x="138" y="25" class="it sm">m₁</text>
+  <line x1="163" y1="41" x2="200" y2="41" class="accent" marker-end="url(#ah)"/>
+  <text x="176" y="34" class="it sm">v₀</text>
+  <rect x="245" y="32" width="28" height="18" class="fill-soft"/>
+  <text x="255" y="46" class="sm">2</text>
+  <text x="248" y="25" class="it sm">m₂</text>
+  <text x="280" y="44" class="it sm">v₂ = 0</text>
+  <text x="195" y="66" class="sm">Trước va chạm</text>
+
+  <line x1="110" y1="108" x2="345" y2="108" class="line"/>
+  <rect x="135" y="90" width="28" height="18" class="fill-soft"/>
+  <text x="145" y="104" class="sm">1</text>
+  <text x="138" y="83" class="it sm">m₁</text>
+  <text x="168" y="103" class="it sm">v'₁ = 0</text>
+  <rect x="275" y="90" width="28" height="18" class="fill-soft"/>
+  <text x="285" y="104" class="sm">2</text>
+  <text x="278" y="83" class="it sm">m₂</text>
+  <line x1="303" y1="99" x2="338" y2="99" class="accent" marker-end="url(#ah)"/>
+  <text x="315" y="92" class="it sm">v'₂</text>
+  <text x="200" y="124" class="sm">Sau va chạm</text>
+
+  <!-- Experiment 2 -->
+  <text x="12" y="188" class="sm">Thí nghiệm 2</text>
+  <line x1="110" y1="170" x2="345" y2="170" class="line"/>
+  <rect x="135" y="152" width="28" height="18" class="fill-soft"/>
+  <text x="145" y="166" class="sm">2</text>
+  <text x="138" y="145" class="it sm">m₂</text>
+  <line x1="163" y1="161" x2="200" y2="161" class="accent" marker-end="url(#ah)"/>
+  <text x="176" y="154" class="it sm">v₀</text>
+  <rect x="275" y="152" width="28" height="18" class="fill-soft"/>
+  <text x="285" y="166" class="sm">1</text>
+  <text x="278" y="145" class="it sm">m₁</text>
+  <text x="308" y="164" class="it sm">v₁ = 0</text>
+  <text x="195" y="186" class="sm">Trước va chạm</text>
+
+  <line x1="110" y1="228" x2="345" y2="228" class="line"/>
+  <rect x="135" y="210" width="28" height="18" class="fill-soft"/>
+  <text x="145" y="224" class="sm">2</text>
+  <text x="138" y="203" class="it sm">m₂</text>
+  <line x1="163" y1="219" x2="195" y2="219" class="accent" marker-end="url(#ah)"/>
+  <text x="173" y="212" class="it sm">v''₂</text>
+  <rect x="275" y="210" width="28" height="18" class="fill-soft"/>
+  <text x="285" y="224" class="sm">1</text>
+  <text x="278" y="203" class="it sm">m₁</text>
+  <line x1="303" y1="219" x2="338" y2="219" class="accent" marker-end="url(#ah)"/>
+  <text x="315" y="212" class="it sm">v''₁</text>
+  <text x="200" y="244" class="sm">Sau va chạm</text>
+</svg>

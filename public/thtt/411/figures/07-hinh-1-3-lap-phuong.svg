@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190">
+  <style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .upright { font-style: normal; font-weight: 600; }
+  .small { font-size: 11px; }
+  .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .line-red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #1d4ed8; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .dash-red { stroke: #b91c1c; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a2332; }
+</style>
+  <!-- Hình 1: Net of cube (4 squares in middle row + 1 top + 1 bottom) -->
+  <g transform="translate(25, 18)">
+    <!-- Squares: size 46 -->
+    <rect x="0" y="0" width="46" height="46" class="line-red"/>
+    <circle cx="23" cy="23" r="11" class="line-red"/>
+    <rect x="0" y="46" width="46" height="46" class="line-red"/>
+    <line x1="0" y1="46" x2="46" y2="92" class="line-red"/>
+    <rect x="0" y="92" width="46" height="46" class="line-red"/>
+    <line x1="23" y1="92" x2="23" y2="138" class="line-red"/>
+    <rect x="46" y="46" width="46" height="46" class="line-red"/>
+    <circle cx="69" cy="69" r="11" fill="#dc2626"/>
+    <rect x="92" y="46" width="46" height="46" class="line-red"/>
+    <line x1="92" y1="69" x2="138" y2="69" class="line-red"/>
+    <rect x="138" y="46" width="46" height="46" class="line-red"/>
+    <line x1="138" y1="92" x2="184" y2="46" class="line-red"/>
+    <!-- Labels -->
+    <text x="-14" y="6" class="lbl small">Q</text>
+    <text x="50" y="6" class="lbl small">P</text>
+    <text x="-15" y="50" class="lbl small">M</text>
+    <text x="50" y="42" class="lbl small">N</text>
+    <text x="95" y="42" class="lbl small">P</text>
+    <text x="140" y="42" class="lbl small">Q</text>
+    <text x="186" y="42" class="lbl small">M</text>
+    <text x="-18" y="98" class="lbl small">M'</text>
+    <text x="50" y="106" class="lbl small">N'</text>
+    <text x="95" y="106" class="lbl small">P'</text>
+    <text x="140" y="106" class="lbl small">Q'</text>
+    <text x="186" y="106" class="lbl small">M'</text>
+    <text x="-14" y="148" class="lbl small">Q'</text>
+    <text x="50" y="148" class="lbl small">P'</text>
+    <text x="72" y="160" class="lbl">Hình 1</text>
+  </g>
+  <!-- Hình 3: Folded cube MNPQ.M'N'P'Q' -->
+  <g transform="translate(275, 22)">
+    <!-- Front face M=(0,35), N=(75,35), N'=(75,110), M'=(0,110) -->
+    <!-- Back shift (+28, -22): Q=(28,13), P=(103,13), P'=(103,88), Q'=(28,88) -->
+    <polygon points="0,35 75,35 75,110 0,110" class="line-red"/>
+    <polygon points="0,35 28,13 103,13 75,35" class="line-red"/>
+    <polygon points="75,35 103,13 103,88 75,110" class="line-red"/>
+    <line x1="28" y1="13" x2="28" y2="88" class="dash-red"/>
+    <line x1="0" y1="110" x2="28" y2="88" class="dash-red"/>
+    <line x1="28" y1="88" x2="103" y2="88" class="dash-red"/>
+    <!-- Markings on faces -->
+    <!-- Top face: oval -->
+    <ellipse cx="52" cy="24" rx="14" ry="5" class="line-red"/>
+    <!-- Front face: diagonal M to N' -->
+    <line x1="0" y1="35" x2="75" y2="110" class="line-red"/>
+    <!-- Right face: red dot -->
+    <ellipse cx="89" cy="61" rx="6" ry="11" fill="#dc2626"/>
+    <!-- Back/left hidden diagonals -->
+    <line x1="0" y1="35" x2="28" y2="88" class="dash-red"/>
+    <line x1="28" y1="50" x2="103" y2="50" class="dash-red"/>
+    <text x="-16" y="38" class="lbl small">M</text>
+    <text x="77" y="45" class="lbl small">N</text>
+    <text x="106" y="13" class="lbl small">P</text>
+    <text x="24" y="8" class="lbl small">Q</text>
+    <text x="-16" y="120" class="lbl small">M'</text>
+    <text x="72" y="126" class="lbl small">N'</text>
+    <text x="106" y="94" class="lbl small">P'</text>
+    <text x="32" y="84" class="lbl small">Q'</text>
+    <text x="32" y="156" class="lbl">Hình 3</text>
+  </g>
+</svg>

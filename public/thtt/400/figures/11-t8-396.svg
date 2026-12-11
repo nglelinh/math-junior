@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255 200" width="255" height="200">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .blue { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #be123c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  .ra { stroke: #334155; stroke-width: 1.1; fill: none; }
+</style>
+<rect width="255" height="200" fill="#ffffff"/>
+<line x1="35.0" y1="148.0" x2="140.0" y2="24.0" class="blue"/><line x1="35.0" y1="148.0" x2="198.0" y2="178.0" class="blue"/><line x1="198.0" y1="178.0" x2="225.0" y2="85.0" class="blue"/><line x1="140.0" y1="24.0" x2="198.0" y2="178.0" class="blue"/><line x1="140.0" y1="24.0" x2="225.0" y2="85.0" class="blue"/><line x1="35.0" y1="148.0" x2="225.0" y2="85.0" class="dash"/><line x1="140.0" y1="24.0" x2="135.0" y2="138.0" class="dash"/><line x1="140.0" y1="24.0" x2="118.0" y2="163.0" class="blue"/><line x1="118.0" y1="163.0" x2="172.0" y2="102.0" class="dash"/><line x1="140.0" y1="24.0" x2="172.0" y2="102.0" class="dash"/><circle cx="140.0" cy="24.0" r="2.2" class="pt"/><text x="136.0" y="16.0" class="lbl">A</text><circle cx="35.0" cy="148.0" r="2.2" class="pt"/><text x="21.0" y="156.0" class="lbl">S</text><circle cx="198.0" cy="178.0" r="2.2" class="pt"/><text x="203.0" y="190.0" class="lbl">B</text><circle cx="225.0" cy="85.0" r="2.2" class="pt"/><text x="231.0" y="89.0" class="lbl">C</text><circle cx="135.0" cy="138.0" r="2.2" class="pt"/><text x="140.0" y="144.0" class="lbl">H</text><circle cx="118.0" cy="163.0" r="2.2" class="pt"/><text x="112.0" y="179.0" class="lbl">M</text><circle cx="172.0" cy="102.0" r="2.2" class="pt"/><text x="178.0" y="106.0" class="lbl">N</text><text x="76" y="148" class="lbl">β</text><text x="68" y="126" class="lbl">γ</text><text x="98" y="138" class="lbl">α</text>
+</svg>

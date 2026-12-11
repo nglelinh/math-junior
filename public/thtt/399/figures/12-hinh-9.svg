@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .blue { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #be123c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .plane { fill: #f0f9ff; stroke: #0284c7; stroke-width: 1.4; fill-opacity: 0.7; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  .ra { stroke: #334155; stroke-width: 1.1; fill: none; }
+</style>
+<rect width="300" height="260" fill="#ffffff"/>
+<polygon points="40.0,52.0 240.0,12.0 212.0,68.0 150.0,55.0" class="plane"/>
+<polygon points="118.0,50.0 240.0,12.0 168.0,58.0" class="blue"/>
+<line x1="40.0" y1="52.0" x2="240.0" y2="12.0" class="blue"/>
+<line x1="118.0" y1="50.0" x2="150.0" y2="55.0" class="blue"/>
+<polygon points="70.0,115.0 90.0,104.0 112.0,145.0 105.0,155.0" class="plane"/>
+<polygon points="112.0,145.0 156.0,120.0 195.0,150.0 145.0,175.0" class="plane"/>
+<polygon points="105.0,155.0 145.0,175.0 132.0,245.0" class="plane"/>
+<polygon points="156.0,120.0 260.0,112.0 195.0,150.0" class="plane"/>
+<polygon points="195.0,150.0 235.0,175.0 182.0,188.0" class="plane"/>
+<line x1="112.0" y1="145.0" x2="145.0" y2="175.0" class="blue"/>
+<line x1="145.0" y1="175.0" x2="195.0" y2="150.0" class="blue"/>
+</svg>

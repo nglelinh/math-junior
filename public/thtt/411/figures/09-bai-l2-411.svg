@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 155">
+  <style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .upright { font-style: normal; font-weight: 600; }
+  .small { font-size: 11px; }
+  .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .line-red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #1d4ed8; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .dash-red { stroke: #b91c1c; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a2332; }
+</style>
+  <!-- Left terminal A and bottom rail through R to M -->
+  <circle cx="65" cy="35" r="3.5" fill="#fff" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="60" y="23" class="lbl">A</text>
+  <polyline points="65,35 20,35 20,120 65,120" class="line-red"/>
+  <!-- Resistor R -->
+  <rect x="65" y="112" width="44" height="16" class="line-red" fill="#fff"/>
+  <text x="82" y="144" class="lbl">R</text>
+  <line x1="109" y1="120" x2="290" y2="120" class="line-red"/>
+  <text x="148" y="142" class="lbl">M</text>
+  <!-- Terminal B -->
+  <circle cx="105" cy="35" r="3.5" fill="#fff" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="100" y="23" class="lbl">B</text>
+  <line x1="108.5" y1="35" x2="205" y2="35" class="line-red"/>
+  <!-- Voltmeter V between B-rail and M-rail -->
+  <line x1="145" y1="35" x2="145" y2="63" class="line-red"/>
+  <circle cx="145" cy="77" r="14" fill="#fff" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="145" y="82" text-anchor="middle" class="upright">V</text>
+  <line x1="145" y1="91" x2="145" y2="120" class="line-red"/>
+  <!-- Variable Capacitor C -->
+  <line x1="205" y1="22" x2="205" y2="48" class="line-red"/>
+  <line x1="215" y1="22" x2="215" y2="48" class="line-red"/>
+  <line x1="195" y1="48" x2="225" y2="20" class="line-red"/>
+  <polygon points="225,20 218,22 222,27" fill="#b91c1c"/>
+  <text x="206" y="16" class="lbl">C</text>
+  <line x1="215" y1="35" x2="290" y2="35" class="line-red"/>
+  <text x="292" y="25" class="lbl">N</text>
+  <!-- Switch K in parallel with C -->
+  <polyline points="145,35 190,72 218,72" class="line-red"/>
+  <line x1="218" y1="72" x2="245" y2="85" class="line-red"/>
+  <circle cx="218" cy="72" r="2.2" fill="#b91c1c"/>
+  <circle cx="248" cy="72" r="2.2" fill="#b91c1c"/>
+  <polyline points="248,72 268,72 290,35" class="line-red"/>
+  <text x="218" y="96" class="lbl">K</text>
+  <!-- Inductor L, R0 on right vertical branch N to M-rail -->
+  <line x1="290" y1="35" x2="290" y2="52" class="line-red"/>
+  <path d="M290,52 C302,52 302,62 290,62 C302,62 302,72 290,72 C302,72 302,82 290,82 C302,82 302,92 290,92 C302,92 302,102 290,102" class="line-red"/>
+  <line x1="290" y1="102" x2="290" y2="120" class="line-red"/>
+  <text x="308" y="82" class="lbl">L, R<tspan dy="4" class="small">0</tspan></text>
+</svg>

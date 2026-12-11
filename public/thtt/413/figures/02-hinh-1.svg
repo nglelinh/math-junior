@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 235" width="340" height="235">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #0f766e; stroke-width: 1.7; fill: none; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <line class="line" x1="45.0" y1="200.0" x2="192.2" y2="36.5"/>
+  <line class="line" x1="45.0" y1="200.0" x2="315.0" y2="200.0"/>
+  <line class="blue" x1="45.0" y1="200.0" x2="273.4" y2="98.3"/>
+  <line class="accent" x1="135.3" y1="99.7" x2="265.0" y2="200.0"/>
+  <line class="blue" x1="101.0" y1="137.8" x2="184.6" y2="137.8"/>
+  <circle class="dot" cx="45.0" cy="200.0" r="2.5"/>
+  <circle class="dot" cx="135.3" cy="99.7" r="2.5"/>
+  <circle class="dot" cx="265.0" cy="200.0" r="2.5"/>
+  <circle class="dot" cx="184.6" cy="137.8" r="2.5"/>
+  <circle class="dot" cx="101.0" cy="137.8" r="2.5"/>
+  <text class="lbl" x="29.0" y="218.0">O</text>
+  <text class="lbl" x="196.2" y="40.5">x</text>
+  <text class="lbl" x="321.0" y="205.0">y</text>
+  <text class="lbl" x="279.4" y="102.3">z</text>
+  <text class="lbl" x="117.3" y="95.7">A</text>
+  <text class="lbl" x="261.0" y="220.0">B</text>
+  <text class="lbl" x="188.6" y="129.8">K</text>
+  <text class="lbl" x="81.0" y="141.8">M</text>
+
+</svg>

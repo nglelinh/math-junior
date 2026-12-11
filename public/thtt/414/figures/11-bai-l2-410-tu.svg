@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 75" width="360" height="75">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #0f766e; stroke-width: 1.7; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <line class="line" x1="20" y1="35" x2="55" y2="35"/><line class="line" x1="55" y1="20" x2="55" y2="50"/><line class="line" x1="65" y1="20" x2="65" y2="50"/><line class="line" x1="65" y1="35" x2="100" y2="35"/>
+  <text class="lbl" x="40" y="18">A</text><text class="lbl" x="68" y="18">B</text><text class="txt" x="42" y="54">+</text>
+  <line class="line" x1="140" y1="35" x2="175" y2="35"/><line class="line" x1="175" y1="20" x2="175" y2="50"/><line class="line" x1="185" y1="20" x2="185" y2="50"/><line class="line" x1="185" y1="35" x2="220" y2="35"/>
+  <text class="lbl" x="160" y="18">D</text><text class="lbl" x="188" y="18">E</text><text class="txt" x="162" y="54">+</text>
+  <line class="line" x1="260" y1="35" x2="295" y2="35"/><line class="line" x1="295" y1="20" x2="295" y2="50"/><line class="line" x1="305" y1="20" x2="305" y2="50"/><line class="line" x1="305" y1="35" x2="340" y2="35"/>
+  <text class="lbl" x="280" y="18">F</text><text class="lbl" x="308" y="18">G</text><text class="txt" x="282" y="54">+</text>
+
+</svg>

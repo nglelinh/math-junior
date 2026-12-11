@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 205">
+  <style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .upright { font-style: normal; font-weight: 600; }
+  .small { font-size: 11px; }
+  .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .line-red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #1d4ed8; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .dash-red { stroke: #b91c1c; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a2332; }
+</style>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <polygon points="0,0 8,3.5 0,7" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <!-- Origin O=(165, 110); p1=(0,-75), p2=(100,0), -p3=(100,-75), p3=(-100,75) -->
+  <line x1="165" y1="110" x2="165" y2="32" class="line-red" marker-end="url(#arr)"/>
+  <line x1="165" y1="110" x2="275" y2="110" class="line-red" marker-end="url(#arr)"/>
+  <line x1="165" y1="110" x2="275" y2="32" class="line-red" marker-end="url(#arr)"/>
+  <line x1="165" y1="110" x2="55" y2="188" class="line-red" marker-end="url(#arr)"/>
+  <line x1="165" y1="32" x2="275" y2="32" class="dash-red"/>
+  <line x1="275" y1="32" x2="275" y2="110" class="dash-red"/>
+  <path d="M165,88 A22,22 0 0,1 183,97" class="line-red"/>
+  <text x="142" y="45" class="lbl">p&#x20D7;<tspan dy="4" class="small">1</tspan></text>
+  <text x="266" y="130" class="lbl">p&#x20D7;<tspan dy="4" class="small">2</tspan></text>
+  <text x="255" y="54" class="lbl">-p&#x20D7;<tspan dy="4" class="small">3</tspan></text>
+  <text x="58" y="166" class="lbl">p&#x20D7;<tspan dy="4" class="small">3</tspan></text>
+  <text x="172" y="88" class="lbl small">α</text>
+</svg>

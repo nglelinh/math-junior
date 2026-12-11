@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 10 195 155" width="100%">
+  <style>
+    .ln { stroke: #1a237e; stroke-width: 1.4; fill: none; }
+    .ln-thin { stroke: #1a237e; stroke-width: 0.9; fill: none; }
+    .ln-dash { stroke: #1a237e; stroke-width: 1.05; stroke-dasharray: 4 3; fill: none; }
+    .ln-red { stroke: #b71c1c; stroke-width: 1.4; fill: none; }
+    .ln-red-thin { stroke: #b71c1c; stroke-width: 0.95; fill: none; }
+    .pt { fill: #1a237e; }
+    .pt-red { fill: #b71c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; font-style: italic; fill: #111; }
+  </style>
+  <line x1="150" y1="22" x2="190" y2="22" class="ln"/>
+  <line x1="170" y1="22" x2="170" y2="122" class="ln"/>
+  <line x1="30" y1="114" x2="30" y2="146" class="ln"/>
+  <path d="M 30 132 L 36 132 L 40.6 127 L 45.2 137 L 49.8 127 L 54.4 137 L 59.0 127 L 63.6 137 L 68.2 127 L 72.8 137 L 77.4 127 L 82.0 137 L 86.6 127 L 91.2 137 L 95.8 127 L 100.4 137 L 105.0 127 L 109.6 137 L 114.2 127 L 118.8 137 L 123.4 127 L 128.0 137 L 128 132 L 134 132" class="ln"/>
+  <circle cx="144" cy="132" r="10" class="ln" fill="white"/>
+  <circle cx="170" cy="132" r="10" class="ln" fill="#d0e4f7"/>
+  <text x="156.0" y="36.0" class="lbl">Q</text>
+  <text x="177.0" y="76.0" class="lbl">l</text>
+  <text x="22.0" y="110.0" class="lbl">P</text>
+  <text x="72.0" y="120.0" class="lbl">k</text>
+  <text x="139.0" y="118.0" class="lbl">C</text>
+  <text x="175.0" y="118.0" class="lbl">D</text>
+  <text x="138.0" y="155.0" class="lbl">m</text>
+  <text x="164.0" y="155.0" class="lbl">m</text>
+</svg>

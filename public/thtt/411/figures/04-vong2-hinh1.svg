@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 330">
+  <style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .upright { font-style: normal; font-weight: 600; }
+  .small { font-size: 11px; }
+  .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .line-red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #1d4ed8; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .dash-red { stroke: #b91c1c; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a2332; }
+</style>
+  <circle cx="165.0" cy="195.0" r="95.0" class="line"/>
+  <circle cx="119.7" cy="91.6" r="42.8" class="line"/>
+  <circle cx="181.7" cy="64.5" r="40.8" class="line"/>
+  <polygon points="74.6,165.6 97.4,55.1 221.4,55.1 255.4,165.6" class="line"/>
+  <line x1="74.6" y1="165.6" x2="221.4" y2="55.1" class="line"/>
+  <line x1="97.4" y1="55.1" x2="255.4" y2="165.6" class="line"/>
+  <line x1="97.4" y1="55.1" x2="97.7" y2="262.0" class="line"/>
+  <line x1="221.4" y1="55.1" x2="97.7" y2="262.0" class="line"/>
+  <line x1="142.1" y1="55.1" x2="97.5" y2="128.1" class="line"/>
+  <line x1="142.1" y1="55.1" x2="192.2" y2="104.0" class="line"/>
+  <line x1="142.1" y1="55.1" x2="161.7" y2="100.1" class="line"/>
+  <line x1="74.6" y1="165.6" x2="97.5" y2="128.1" class="line"/>
+  <line x1="255.4" y1="165.6" x2="192.2" y2="104.0" class="line"/>
+  
+  <circle cx="165.0" cy="195.0" r="2.2" class="pt"/>
+  <text x="59.6" y="169.6" class="lbl">A</text>
+  <text x="83.4" y="51.1" class="lbl">B</text>
+  <text x="227.4" y="51.1" class="lbl">C</text>
+  <text x="261.4" y="169.6" class="lbl">D</text>
+  <text x="138.1" y="47.1" class="lbl">P</text>
+  <text x="158.7" y="116.1" class="lbl">I</text>
+  <text x="82.5" y="132.1" class="lbl">M</text>
+  <text x="199.2" y="108.0" class="lbl">N</text>
+  <text x="93.7" y="278.0" class="lbl">Q</text>
+  <text x="151.0" y="191.0" class="lbl">K</text>
+</svg>

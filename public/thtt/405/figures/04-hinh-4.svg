@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 215" width="240" height="215">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #1a237e; font-style: italic; }
+    .rm { font-style: normal; }
+    .lbl { font-size: 13px; }
+    .solid { stroke: #1565c0; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dash { stroke: #1565c0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .red-dash { stroke: #c2185b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .axis { stroke: #1565c0; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1565c0; }
+    .pt-red { fill: #c2185b; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2185b"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- S(120,24), A(36,118), B(204,118), D(66,184), C(158,184), H(120,118) -->
+  <line x1="120" y1="24" x2="36" y2="118" class="solid"/>
+  <line x1="120" y1="24" x2="204" y2="118" class="solid"/>
+  <line x1="120" y1="24" x2="66" y2="184" class="solid"/>
+  <line x1="120" y1="24" x2="158" y2="184" class="solid"/>
+  <line x1="36" y1="118" x2="66" y2="184" class="solid"/>
+  <line x1="66" y1="184" x2="158" y2="184" class="solid"/>
+  <line x1="158" y1="184" x2="204" y2="118" class="solid"/>
+  <line x1="36" y1="118" x2="204" y2="118" class="dash"/>
+  <line x1="120" y1="24" x2="120" y2="118" class="dash"/>
+  <line x1="120" y1="118" x2="66" y2="184" class="dash"/>
+  <line x1="120" y1="118" x2="158" y2="184" class="dash"/>
+  <!-- E midpoint of SA: (78,71), O on SH: (120,108) -->
+  <line x1="78" y1="71" x2="120" y2="108" class="dash"/>
+  <polyline points="120,108 130,108 130,118" class="solid" stroke-width="1"/>
+  <circle cx="120" cy="108" r="2.2" class="pt"/>
+  <text x="116" y="18">S</text>
+  <text x="20" y="123">A</text>
+  <text x="210" y="123">B</text>
+  <text x="58" y="199">D</text>
+  <text x="158" y="199">C</text>
+  <text x="115" y="135">H</text>
+  <text x="64" y="68">E</text>
+  <text x="125" y="104">O</text>
+  <text x="50" y="114" class="lbl">α</text>
+  <text x="180" y="114" class="lbl">α</text>
+
+</svg>

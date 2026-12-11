@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 185">
+  <style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .upright { font-style: normal; font-weight: 600; }
+  .small { font-size: 11px; }
+  .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .line-red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #1d4ed8; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .dash-red { stroke: #b91c1c; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a2332; }
+</style>
+  <!-- Hình 1 -->
+  <g transform="translate(10, 10)">
+    <polygon points="65,18 15,135 200,135" class="line-red"/>
+    <!-- M=(40,76.5), N=(132.5,76.5), H=(65,135), K=(65,76.5), E=(200,76.5) -->
+    <line x1="65" y1="18" x2="65" y2="135" class="line-red"/>
+    <line x1="40" y1="76.5" x2="132.5" y2="76.5" class="line-red"/>
+    <line x1="132.5" y1="76.5" x2="200" y2="76.5" class="dash-red"/>
+    <line x1="200" y1="76.5" x2="200" y2="135" class="dash-red"/>
+    <line x1="15" y1="135" x2="155" y2="91" class="line-red"/>
+    <line x1="155" y1="91" x2="200" y2="76.5" class="dash-red"/>
+    <line x1="65" y1="76.5" x2="114" y2="60" class="line-red"/>
+    <text x="61" y="13" class="lbl small">A</text>
+    <text x="4" y="148" class="lbl small">B</text>
+    <text x="60" y="148" class="lbl small">H</text>
+    <text x="202" y="148" class="lbl small">C</text>
+    <text x="22" y="79" class="lbl small">M</text>
+    <text x="68" y="90" class="lbl small">K</text>
+    <text x="115" y="55" class="lbl small">P</text>
+    <text x="135" y="72" class="lbl small">N</text>
+    <text x="202" y="73" class="lbl small">E</text>
+    <text x="150" y="106" class="lbl small">Q</text>
+    <text x="53" y="68" class="small">1</text>
+    <text x="76" y="62" class="small">2</text>
+    <text x="108" y="73" class="small">3</text>
+    <text x="130" y="124" class="small">4</text>
+    <text x="86" y="102" class="small">5</text>
+    <text x="88" y="168" class="lbl">Hình 1</text>
+  </g>
+  <!-- Hình 2 -->
+  <g transform="translate(235, 10)">
+    <!-- B=(15,135), F=(15,76.5), D=(15,18), E=(200,76.5), C=(200,135) -->
+    <polygon points="15,18 15,135 200,76.5" class="line-red"/>
+    <line x1="15" y1="76.5" x2="200" y2="76.5" class="line-red"/>
+    <line x1="15" y1="135" x2="200" y2="135" class="dash-red"/>
+    <line x1="200" y1="76.5" x2="200" y2="135" class="dash-red"/>
+    <line x1="15" y1="135" x2="40" y2="76.5" class="line-red"/>
+    <line x1="15" y1="76.5" x2="65" y2="34" class="line-red"/>
+    <line x1="132.5" y1="76.5" x2="155" y2="91" class="line-red"/>
+    <text x="4" y="18" class="lbl small">D</text>
+    <text x="2" y="80" class="lbl small">F</text>
+    <text x="4" y="148" class="lbl small">B</text>
+    <text x="67" y="30" class="lbl small">S</text>
+    <text x="42" y="72" class="lbl small">M</text>
+    <text x="128" y="72" class="lbl small">N</text>
+    <text x="202" y="75" class="lbl small">E</text>
+    <text x="155" y="105" class="lbl small">Q</text>
+    <text x="202" y="148" class="lbl small">C</text>
+    <text x="20" y="102" class="small">1</text>
+    <text x="28" y="54" class="small">2</text>
+    <text x="152" y="87" class="small">3</text>
+    <text x="75" y="65" class="small">4</text>
+    <text x="76" y="103" class="small">5</text>
+    <text x="88" y="168" class="lbl">Hình 2</text>
+  </g>
+</svg>

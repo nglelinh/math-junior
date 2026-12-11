@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 150" width="380" height="150">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #0f766e; stroke-width: 1.7; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <line class="line" x1="20" y1="100" x2="360" y2="100"/>
+  <circle fill="#0f766e" cx="45" cy="95" r="5"/>
+  <line class="blue" x1="52" y1="88" x2="90" y2="88" marker-end="url(#arr2)"/>
+  <line class="line" x1="120" y1="100" x2="185" y2="62"/>
+  <path class="thin" d="M 148,100 A 28,28 0 0,0 144,86"/>
+  <path class="dash" d="M 185,62 Q 245,25 320,100"/>
+  <line class="thin" x1="120" y1="104" x2="120" y2="126"/>
+  <line class="thin" x1="320" y1="104" x2="320" y2="126"/>
+  <line class="blue" x1="122" y1="118" x2="318" y2="118" marker-start="url(#arr2)" marker-end="url(#arr2)"/>
+  <text class="lbl" x="62" y="78">v⃗₀</text>
+  <text class="lbl" x="104" y="122">A</text>
+  <text class="lbl" x="155" y="95">α</text>
+  <text class="lbl" x="218" y="136">l</text>
+
+</svg>

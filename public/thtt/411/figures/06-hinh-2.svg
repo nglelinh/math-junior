@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 235">
+  <style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .upright { font-style: normal; font-weight: 600; }
+  .small { font-size: 11px; }
+  .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .line-red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #1d4ed8; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .dash-red { stroke: #b91c1c; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a2332; }
+</style>
+  <polygon points="35.0,205.0 245.0,45.0 265.0,205.0" class="line"/>
+  <line x1="35.0" y1="205.0" x2="255.7" y2="130.5" class="line"/>
+  <line x1="245.0" y1="45.0" x2="201.4" y2="148.8" class="line"/>
+  <line x1="265.0" y1="205.0" x2="201.4" y2="148.8" class="line"/>
+  <line x1="35.0" y1="205.0" x2="208.3" y2="119.2" class="line"/>
+  <line x1="245.0" y1="45.0" x2="208.3" y2="119.2" class="line"/>
+  <line x1="265.0" y1="205.0" x2="208.3" y2="119.2" class="line"/>
+  <circle cx="201.4" cy="148.8" r="2.2" class="pt"/>
+  <circle cx="208.3" cy="119.2" r="2.2" class="pt"/>
+  <text x="19.0" y="213.0" class="lbl">A</text>
+  <text x="241.0" y="37.0" class="lbl">B</text>
+  <text x="271.0" y="213.0" class="lbl">C</text>
+  <text x="262.7" y="134.5" class="lbl">D</text>
+  <text x="189.4" y="140.8" class="lbl">I</text>
+  <text x="214.3" y="123.2" class="lbl">B<tspan dy="4" class="small">1</tspan></text>
+</svg>

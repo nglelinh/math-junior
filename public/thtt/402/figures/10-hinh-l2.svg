@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 145" width="340" height="145">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1d3557; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1d3557; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #457b9d; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c1121f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-dash { stroke: #c1121f; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .teal { stroke: #0077b6; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal-dash { stroke: #0077b6; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12.5px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; fill: #111; }
+    .dot { fill: #1d3557; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0077b6"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c1121f"/>
+    </marker>
+  </defs>
+
+
+  <!-- Top wire with A, B terminals -->
+  <line x1="55" y1="30" x2="145" y2="30" class="teal"/>
+  <circle cx="145" cy="30" r="3.5" fill="#fff" stroke="#0077b6" stroke-width="1.6"/>
+  <text x="140" y="20" class="lbl-sm">A</text>
+  <text x="165" y="34" class="lbl-sm">u</text>
+  <circle cx="195" cy="30" r="3.5" fill="#fff" stroke="#0077b6" stroke-width="1.6"/>
+  <text x="190" y="20" class="lbl-sm">B</text>
+  <line x1="195" y1="30" x2="295" y2="30" class="teal"/>
+  <!-- Left resistor R vertical -->
+  <line x1="55" y1="30" x2="55" y2="55" class="teal"/>
+  <rect x="46" y="55" width="18" height="42" class="teal" fill="#fff"/>
+  <text x="70" y="80" class="lbl-sm">R</text>
+  <line x1="55" y1="97" x2="55" y2="115" class="teal"/>
+  <!-- Bottom wire with variable L and variable C -->
+  <line x1="55" y1="115" x2="110" y2="115" class="teal"/>
+  <path d="M 110 115 Q 116 98 122 115 Q 128 98 134 115 Q 140 98 146 115 Q 152 98 158 115 Q 164 98 170 115 Q 176 98 182 115" class="teal"/>
+  <line x1="125" y1="128" x2="175" y2="95" class="thin" marker-end="url(#arr)"/>
+  <text x="142" y="92" class="lbl-sm">L</text>
+  <line x1="182" y1="115" x2="225" y2="115" class="teal"/>
+  <line x1="225" y1="99" x2="225" y2="131" class="teal"/>
+  <line x1="235" y1="99" x2="235" y2="131" class="teal"/>
+  <line x1="212" y1="132" x2="248" y2="96" class="thin" marker-end="url(#arr)"/>
+  <text x="236" y="92" class="lbl-sm">C</text>
+  <line x1="235" y1="115" x2="295" y2="115" class="teal"/>
+  <line x1="295" y1="115" x2="295" y2="30" class="teal"/>
+
+</svg>

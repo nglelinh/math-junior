@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120" width="340" height="120">
+  <rect width="340" height="120" fill="#ffffff"/>
+  <polygon points="62,24 30,90 315,90" fill="none" stroke="#be123c" stroke-width="1.5"/>
+  <line x1="62" y1="24" x2="62" y2="90" stroke="#be123c" stroke-width="1.3"/>
+  <line x1="62" y1="24" x2="94" y2="90" stroke="#be123c" stroke-width="1.3"/>
+  <polyline points="62,82 70,82 70,90" fill="none" stroke="#be123c" stroke-width="1"/>
+  <text x="58" y="18" font-family="serif" font-style="italic" font-size="14" fill="#be123c">A</text>
+  <text x="22" y="106" font-family="serif" font-style="italic" font-size="14" fill="#be123c">B</text>
+  <text x="57" y="106" font-family="serif" font-style="italic" font-size="14" fill="#be123c">H</text>
+  <text x="90" y="106" font-family="serif" font-style="italic" font-size="14" fill="#be123c">D</text>
+  <text x="310" y="106" font-family="serif" font-style="italic" font-size="14" fill="#be123c">C</text>
+</svg>

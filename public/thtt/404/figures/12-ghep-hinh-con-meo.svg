@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 125" width="380" height="125">
+  <rect width="380" height="125" fill="#ffffff"/>
+  <!-- Hinh 1: Rectangle 24x40 -->
+  <rect x="20" y="24" width="115" height="69" fill="#cffafe" stroke="#0891b2" stroke-width="1.6"/>
+  <text x="58" y="112" font-family="serif" font-style="italic" font-size="13" fill="#0891b2">Hình 1</text>
+  <!-- Hinh 2: Cat silhouette -->
+  <polygon points="195,93 195,62 183,52 197,36 197,16 207,27 217,16 217,36 232,48 270,48 292,58 315,72 342,35 352,42 325,84 312,93 292,93 280,82 245,82 232,93" fill="#cffafe" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="248" y="112" font-family="serif" font-style="italic" font-size="13" fill="#0891b2">Hình 2</text>
+</svg>

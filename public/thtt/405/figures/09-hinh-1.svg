@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #1a237e; font-style: italic; }
+    .rm { font-style: normal; }
+    .lbl { font-size: 13px; }
+    .solid { stroke: #1565c0; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dash { stroke: #1565c0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .red-dash { stroke: #c2185b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .axis { stroke: #1565c0; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1565c0; }
+    .pt-red { fill: #c2185b; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2185b"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Grid: s=44, origin (30,25) -->
+  <!-- Top cell (0,0): circle -->
+  <rect x="30" y="25" width="44" height="44" class="solid"/>
+  <circle cx="52" cy="47" r="10" class="solid"/>
+  <!-- Middle row: (0,1) diag TL-BR, (1,1) blue dot, (2,1) horiz mid line, (3,1) diag BL-TR -->
+  <rect x="30" y="69" width="44" height="44" class="solid"/>
+  <line x1="30" y1="69" x2="74" y2="113" class="solid"/>
+  <rect x="74" y="69" width="44" height="44" class="solid"/>
+  <circle cx="96" cy="91" r="10" fill="#1565c0"/>
+  <rect x="118" y="69" width="44" height="44" class="solid"/>
+  <line x1="118" y1="91" x2="162" y2="91" class="solid"/>
+  <rect x="162" y="69" width="44" height="44" class="solid"/>
+  <line x1="162" y1="113" x2="206" y2="69" class="solid"/>
+  <!-- Bottom cell (0,2): vertical mid line -->
+  <rect x="30" y="113" width="44" height="44" class="solid"/>
+  <line x1="52" y1="113" x2="52" y2="157" class="solid"/>
+
+</svg>

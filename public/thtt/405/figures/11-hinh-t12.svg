@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 195" width="240" height="195">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #1a237e; font-style: italic; }
+    .rm { font-style: normal; }
+    .lbl { font-size: 13px; }
+    .solid { stroke: #1565c0; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dash { stroke: #1565c0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .red-dash { stroke: #c2185b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .axis { stroke: #1565c0; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1565c0; }
+    .pt-red { fill: #c2185b; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2185b"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="120.0,24.0 36.0,170.0 204.0,170.0" class="red"/>
+  <path d="M 71.5 108.4 A 97.3 97.3 0 0 0 168.5 108.4" class="red"/>
+  <line x1="120.0" y1="24.0" x2="120.0" y2="121.3" class="red"/>
+  <line x1="36.0" y1="170.0" x2="120.0" y2="121.3" class="red"/>
+  <line x1="204.0" y1="170.0" x2="120.0" y2="121.3" class="red"/>
+  <line x1="120.0" y1="24.0" x2="103.0" y2="100.0" class="red"/>
+  <line x1="36.0" y1="170.0" x2="103.0" y2="100.0" class="red"/>
+  <line x1="204.0" y1="170.0" x2="103.0" y2="100.0" class="red"/>
+  <circle cx="103.0" cy="100.0" r="2.2" class="pt-red"/>
+  <circle cx="120.0" cy="121.3" r="2.2" class="pt-red"/>
+  <text x="115" y="17" fill="#c2185b">A</text>
+  <text x="24" y="182" fill="#c2185b">B</text>
+  <text x="206" y="182" fill="#c2185b">C</text>
+  <text x="64" y="100" fill="#c2185b">M</text>
+  <text x="166" y="100" fill="#c2185b">N</text>
+  <text x="116" y="137" fill="#c2185b">O</text>
+  <text x="106" y="96" fill="#c2185b">P</text>
+  <text x="101" y="64" class="lbl" fill="#c2185b">α</text>
+
+</svg>

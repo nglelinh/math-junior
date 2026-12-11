@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1d3557; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1d3557; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #457b9d; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c1121f; stroke-width: 1.8; fill: none; }
+    .accent-thin { stroke: #c1121f; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #005f99; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #111; }
+    .dot { fill: #1d3557; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#005f99"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c1121f"/>
+    </marker>
+  </defs>
+
+
+  <polygon points="281.6,68.4 45,205 245,205" class="accent"/>
+  <line x1="281.6" y1="68.4" x2="145" y2="205" class="accent"/>
+  <line x1="145" y1="205" x2="120.0" y2="161.7" class="accent"/>
+  <line x1="245" y1="205" x2="195.0" y2="118.4" class="accent"/>
+  <polyline points="126.9,157.7 130.9,164.6 124.0,168.6" class="thin"/>
+  <polyline points="201.9,114.4 205.9,121.3 199.0,125.3" class="thin"/>
+  <text x="285.6025403784439" y="62.39745962155615" class="lbl">A</text>
+  <text x="31" y="221" class="lbl">B</text>
+  <text x="139" y="223" class="lbl">E</text>
+  <text x="251" y="221" class="lbl">C</text>
+  <text x="106.00000000000001" y="153.69872981077808" class="lbl">H</text>
+  <text x="181.00000000000003" y="110.39745962155614" class="lbl">D</text>
+  <text x="228.30127018922195" y="85.39745962155615" class="lbl-sm">x</text>
+  <text x="226.0" y="161.69872981077808" class="lbl-sm">x</text>
+
+</svg>

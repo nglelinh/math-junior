@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 225" width="275" height="225">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1d3557; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1d3557; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #457b9d; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c1121f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-dash { stroke: #c1121f; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .teal { stroke: #0077b6; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal-dash { stroke: #0077b6; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12.5px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; fill: #111; }
+    .dot { fill: #1d3557; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0077b6"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c1121f"/>
+    </marker>
+  </defs>
+
+
+  <line x1="45" y1="195" x2="105" y2="145" class="accent-dash"/>
+  <line x1="105" y1="145" x2="235" y2="145" class="accent-dash"/>
+  <line x1="105" y1="145" x2="105" y2="15" class="accent-dash"/>
+  <line x1="45" y1="195" x2="235" y2="145" class="accent-dash"/>
+  <line x1="105" y1="145" x2="175" y2="195" class="accent-dash"/>
+  <line x1="140.0" y1="170.0" x2="140.0" y2="40.0" class="accent-dash"/>
+  <line x1="105" y1="145" x2="175" y2="65" class="accent-dash"/>
+  <line x1="140.0" y1="170.0" x2="105" y2="15" class="accent-dash"/>
+  <line x1="205.0" y1="170.0" x2="170.0" y2="15.0" class="accent-dash"/>
+  <polygon points="45,65 175,65 235,15 105,15" class="accent"/>
+  <polyline points="45,65 45,195 175,195 235,145 235,15" class="accent"/>
+  <line x1="175" y1="65" x2="175" y2="195" class="accent"/>
+  <line x1="45" y1="65" x2="235" y2="15" class="accent"/>
+  <line x1="105" y1="15" x2="175" y2="65" class="accent"/>
+  <text x="33" y="209" class="lbl-sm">A</text>
+  <text x="179" y="209" class="lbl-sm">D</text>
+  <text x="241" y="149" class="lbl-sm">C</text>
+  <text x="91" y="149" class="lbl-sm">B</text>
+  <text x="27" y="69" class="lbl-sm">A₁</text>
+  <text x="181" y="69" class="lbl-sm">D₁</text>
+  <text x="241" y="19" class="lbl-sm">C₁</text>
+  <text x="91" y="17" class="lbl-sm">B₁</text>
+  <text x="136.0" y="186.0" class="lbl-sm">O</text>
+  <text x="134.0" y="34.0" class="lbl-sm">O₁</text>
+  <text x="211.0" y="182.0" class="lbl-sm">M</text>
+  <text x="168.0" y="9.0" class="lbl-sm">N</text>
+  <text x="67" y="191" class="lbl-sm">60°</text>
+
+</svg>

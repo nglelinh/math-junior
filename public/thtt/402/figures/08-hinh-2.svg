@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358 208" width="358" height="208">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1d3557; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1d3557; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #457b9d; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c1121f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-dash { stroke: #c1121f; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .teal { stroke: #0077b6; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal-dash { stroke: #0077b6; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12.5px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; fill: #111; }
+    .dot { fill: #1d3557; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0077b6"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c1121f"/>
+    </marker>
+  </defs>
+
+<line x1="35" y1="35" x2="323" y2="35" class="thin"/>
+  <line x1="35" y1="67" x2="323" y2="67" class="thin"/>
+  <line x1="35" y1="99" x2="323" y2="99" class="thin"/>
+  <line x1="35" y1="131" x2="323" y2="131" class="thin"/>
+  <line x1="35" y1="163" x2="323" y2="163" class="thin"/>
+  <line x1="35" y1="35" x2="35" y2="163" class="thin"/>
+  <line x1="71" y1="35" x2="71" y2="163" class="thin"/>
+  <line x1="107" y1="35" x2="107" y2="163" class="thin"/>
+  <line x1="143" y1="35" x2="143" y2="163" class="thin"/>
+  <line x1="179" y1="35" x2="179" y2="163" class="thin"/>
+  <line x1="215" y1="35" x2="215" y2="163" class="thin"/>
+  <line x1="251" y1="35" x2="251" y2="163" class="thin"/>
+  <line x1="287" y1="35" x2="287" y2="163" class="thin"/>
+  <line x1="323" y1="35" x2="323" y2="163" class="thin"/>
+  <polygon points="35.0,29.5 36.4,33.1 40.2,33.3 37.3,35.7 38.2,39.4 35.0,37.4 31.8,39.4 32.7,35.7 29.8,33.3 33.6,33.1" fill="#0096c7"/>
+  <circle cx="71" cy="35" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="107.0,29.5 108.4,33.1 112.2,33.3 109.3,35.7 110.2,39.4 107.0,37.4 103.8,39.4 104.7,35.7 101.8,33.3 105.6,33.1" fill="#0096c7"/>
+  <circle cx="143" cy="35" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="179.0,29.5 180.4,33.1 184.2,33.3 181.3,35.7 182.2,39.4 179.0,37.4 175.8,39.4 176.7,35.7 173.8,33.3 177.6,33.1" fill="#0096c7"/>
+  <circle cx="215" cy="35" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="251.0,29.5 252.4,33.1 256.2,33.3 253.3,35.7 254.2,39.4 251.0,37.4 247.8,39.4 248.7,35.7 245.8,33.3 249.6,33.1" fill="#0096c7"/>
+  <circle cx="287" cy="35" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="323.0,29.5 324.4,33.1 328.2,33.3 325.3,35.7 326.2,39.4 323.0,37.4 319.8,39.4 320.7,35.7 317.8,33.3 321.6,33.1" fill="#0096c7"/>
+  <circle cx="35" cy="67" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="71.0,61.5 72.4,65.1 76.2,65.3 73.3,67.7 74.2,71.4 71.0,69.4 67.8,71.4 68.7,67.7 65.8,65.3 69.6,65.1" fill="#0096c7"/>
+  <circle cx="107" cy="67" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="143.0,61.5 144.4,65.1 148.2,65.3 145.3,67.7 146.2,71.4 143.0,69.4 139.8,71.4 140.7,67.7 137.8,65.3 141.6,65.1" fill="#0096c7"/>
+  <circle cx="179" cy="67" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="215.0,61.5 216.4,65.1 220.2,65.3 217.3,67.7 218.2,71.4 215.0,69.4 211.8,71.4 212.7,67.7 209.8,65.3 213.6,65.1" fill="#0096c7"/>
+  <circle cx="251" cy="67" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="287.0,61.5 288.4,65.1 292.2,65.3 289.3,67.7 290.2,71.4 287.0,69.4 283.8,71.4 284.7,67.7 281.8,65.3 285.6,65.1" fill="#0096c7"/>
+  <circle cx="323" cy="67" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="35.0,93.5 36.4,97.1 40.2,97.3 37.3,99.7 38.2,103.4 35.0,101.4 31.8,103.4 32.7,99.7 29.8,97.3 33.6,97.1" fill="#0096c7"/>
+  <circle cx="71" cy="99" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="107.0,93.5 108.4,97.1 112.2,97.3 109.3,99.7 110.2,103.4 107.0,101.4 103.8,103.4 104.7,99.7 101.8,97.3 105.6,97.1" fill="#0096c7"/>
+  <circle cx="143" cy="99" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="179.0,93.5 180.4,97.1 184.2,97.3 181.3,99.7 182.2,103.4 179.0,101.4 175.8,103.4 176.7,99.7 173.8,97.3 177.6,97.1" fill="#0096c7"/>
+  <circle cx="215" cy="99" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="251.0,93.5 252.4,97.1 256.2,97.3 253.3,99.7 254.2,103.4 251.0,101.4 247.8,103.4 248.7,99.7 245.8,97.3 249.6,97.1" fill="#0096c7"/>
+  <circle cx="287" cy="99" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="323.0,93.5 324.4,97.1 328.2,97.3 325.3,99.7 326.2,103.4 323.0,101.4 319.8,103.4 320.7,99.7 317.8,97.3 321.6,97.1" fill="#0096c7"/>
+  <circle cx="35" cy="131" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="71.0,125.5 72.4,129.1 76.2,129.3 73.3,131.7 74.2,135.4 71.0,133.4 67.8,135.4 68.7,131.7 65.8,129.3 69.6,129.1" fill="#0096c7"/>
+  <circle cx="107" cy="131" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="143.0,125.5 144.4,129.1 148.2,129.3 145.3,131.7 146.2,135.4 143.0,133.4 139.8,135.4 140.7,131.7 137.8,129.3 141.6,129.1" fill="#0096c7"/>
+  <circle cx="179" cy="131" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="215.0,125.5 216.4,129.1 220.2,129.3 217.3,131.7 218.2,135.4 215.0,133.4 211.8,135.4 212.7,131.7 209.8,129.3 213.6,129.1" fill="#0096c7"/>
+  <circle cx="251" cy="131" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="287.0,125.5 288.4,129.1 292.2,129.3 289.3,131.7 290.2,135.4 287.0,133.4 283.8,135.4 284.7,131.7 281.8,129.3 285.6,129.1" fill="#0096c7"/>
+  <circle cx="323" cy="131" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="35.0,157.5 36.4,161.1 40.2,161.3 37.3,163.7 38.2,167.4 35.0,165.4 31.8,167.4 32.7,163.7 29.8,161.3 33.6,161.1" fill="#0096c7"/>
+  <circle cx="71" cy="163" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="107.0,157.5 108.4,161.1 112.2,161.3 109.3,163.7 110.2,167.4 107.0,165.4 103.8,167.4 104.7,163.7 101.8,161.3 105.6,161.1" fill="#0096c7"/>
+  <circle cx="143" cy="163" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="179.0,157.5 180.4,161.1 184.2,161.3 181.3,163.7 182.2,167.4 179.0,165.4 175.8,167.4 176.7,163.7 173.8,161.3 177.6,161.1" fill="#0096c7"/>
+  <circle cx="215" cy="163" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="251.0,157.5 252.4,161.1 256.2,161.3 253.3,163.7 254.2,167.4 251.0,165.4 247.8,167.4 248.7,163.7 245.8,161.3 249.6,161.1" fill="#0096c7"/>
+  <circle cx="287" cy="163" r="3.8" fill="#ffffff" stroke="#0077b6" stroke-width="1.5"/>
+  <polygon points="323.0,157.5 324.4,161.1 328.2,161.3 325.3,163.7 326.2,167.4 323.0,165.4 319.8,167.4 320.7,163.7 317.8,161.3 321.6,161.1" fill="#0096c7"/>
+  <text x="27" y="23" class="lbl">F</text>
+  <text x="319" y="23" class="lbl">E</text>
+  <text x="27" y="185" class="lbl">A</text>
+  <text x="173" y="185" class="lbl">M</text>
+  <text x="283" y="185" class="lbl">P</text>
+  <text x="319" y="185" class="lbl">B</text>
+</svg>

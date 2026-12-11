@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 190" width="230" height="190">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #1a237e; font-style: italic; }
+    .rm { font-style: normal; }
+    .lbl { font-size: 13px; }
+    .solid { stroke: #1565c0; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dash { stroke: #1565c0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .axis { stroke: #1565c0; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1565c0; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="81.0,36.1 149.0,36.1 183.0,95.0 149.0,153.9 81.0,153.9 47.0,95.0" class="solid"/>
+  <polyline points="171.7,75.4 103.7,36.1 69.7,55.7 81.0,153.9" class="solid"/>
+  <circle cx="171.7" cy="75.4" r="2.2" class="pt"/>
+  <circle cx="171.7" cy="114.6" r="2.2" class="pt"/>
+  <text x="69.0" y="30.1">A</text>
+  <text x="153.0" y="30.1">B</text>
+  <text x="178.7" y="77.4">C</text>
+  <text x="190.0" y="100.0">D</text>
+  <text x="178.7" y="120.6">M</text>
+  <text x="153.0" y="167.9">E</text>
+  <text x="69.0" y="167.9">F</text>
+  <text x="31.0" y="100.0">G</text>
+  <text x="99.7" y="29.1">H</text>
+  <text x="53.7" y="53.7">K</text>
+
+</svg>

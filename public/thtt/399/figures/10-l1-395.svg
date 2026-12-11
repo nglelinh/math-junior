@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 145" width="240" height="145">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .blue { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #be123c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .plane { fill: #f0f9ff; stroke: #0284c7; stroke-width: 1.4; fill-opacity: 0.7; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  .ra { stroke: #334155; stroke-width: 1.1; fill: none; }
+</style>
+<rect width="240" height="145" fill="#ffffff"/>
+<path d="M 38 125 A 82 82 0 0 1 202 125" class="blue"/>
+<path d="M 120 43 A 82 82 0 0 1 202 125" stroke="#be123c" stroke-width="3.2" fill="none"/>
+<line x1="120.0" y1="125.0" x2="202.0" y2="125.0" class="red"/>
+<line x1="120.0" y1="125.0" x2="192.4" y2="86.5" class="red"/>
+<path d="M 144 125 A 24 24 0 0 0 141.2 113.7" class="red"/>
+<text x="150" y="121" class="lbl">α</text>
+<circle cx="192.4" cy="86.5" r="2.3" class="pt"/><text x="200.4" y="88.5" class="lbl">A</text>
+</svg>

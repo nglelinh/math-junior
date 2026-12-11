@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195" width="260" height="195">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #1a237e; font-style: italic; }
+    .rm { font-style: normal; }
+    .lbl { font-size: 13px; }
+    .solid { stroke: #1565c0; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dash { stroke: #1565c0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .red-dash { stroke: #c2185b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .axis { stroke: #1565c0; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1565c0; }
+    .pt-red { fill: #c2185b; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2185b"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <line x1="48" y1="165" x2="242" y2="165" class="axis" marker-end="url(#arr)"/>
+  <line x1="48" y1="165" x2="48" y2="18" class="axis" marker-end="url(#arr)"/>
+  <line x1="48" y1="40.0" x2="228" y2="40.0" class="dash"/>
+  <line x1="48" y1="140.0" x2="106.3" y2="140.0" class="dash"/>
+  <line x1="106.3" y1="140.0" x2="106.3" y2="165" class="dash"/>
+  <path d="M 48.0,74.9 L 50.3,76.6 L 52.7,78.4 L 55.0,80.3 L 57.3,82.4 L 59.7,84.5 L 62.0,86.8 L 64.3,89.2 L 66.7,91.7 L 69.0,94.4 L 71.3,97.2 L 73.7,100.1 L 76.0,103.2 L 78.3,106.4 L 80.7,109.7 L 83.0,113.1 L 85.3,116.6 L 87.7,120.1 L 90.0,123.6 L 92.3,127.0 L 94.7,130.3 L 97.0,133.4 L 99.3,136.1 L 101.7,138.2 L 104.0,139.5 L 106.3,140.0 L 108.7,139.5 L 111.0,138.2 L 113.3,136.1 L 115.7,133.4 L 118.0,130.3 L 120.3,127.0 L 122.7,123.6 L 125.0,120.1 L 127.3,116.6 L 129.7,113.1 L 132.0,109.7 L 134.3,106.4 L 136.7,103.2 L 139.0,100.1 L 141.3,97.2 L 143.7,94.4 L 146.0,91.7 L 148.3,89.2 L 150.7,86.8 L 153.0,84.5 L 155.3,82.4 L 157.7,80.3 L 160.0,78.4 L 162.3,76.6 L 164.7,74.9 L 167.0,73.2 L 169.3,71.7 L 171.7,70.3 L 174.0,68.9 L 176.3,67.6 L 178.7,66.4 L 181.0,65.3 L 183.3,64.2 L 185.7,63.2 L 188.0,62.3 L 190.3,61.3 L 192.7,60.5 L 195.0,59.7 L 197.3,58.9 L 199.7,58.2 L 202.0,57.5 L 204.3,56.8 L 206.7,56.2 L 209.0,55.6 L 211.3,55.1 L 213.7,54.5 L 216.0,54.0 L 218.3,53.5 L 220.7,53.1 L 223.0,52.6 L 225.3,52.2 L 227.7,51.8" class="solid" stroke-width="1.8"/>
+  <text x="56" y="24">U<tspan dy="3" font-size="10">AM</tspan><tspan dy="-3" class="rm"> (V)</tspan></text>
+  <text x="200" y="184">Z<tspan dy="3" font-size="10">C</tspan><tspan dy="-3" class="rm"> (Ω)</tspan></text>
+  <text x="34" y="180">O</text>
+  <text x="98.3" y="182" class="rm">50</text>
+  <text x="26" y="45.0" class="rm">50</text>
+  <text x="26" y="70.0" class="rm">40</text>
+  <text x="26" y="95.0" class="rm">30</text>
+  <text x="26" y="120.0" class="rm">20</text>
+  <text x="26" y="145.0" class="rm">10</text>
+
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 155" width="240" height="155">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #1a237e; font-style: italic; }
+    .rm { font-style: normal; }
+    .lbl { font-size: 13px; }
+    .solid { stroke: #1565c0; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dash { stroke: #1565c0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .axis { stroke: #1565c0; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1565c0; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <line x1="125" y1="22" x2="28" y2="122" class="solid"/>
+  <line x1="184" y1="22" x2="198" y2="146" class="solid"/>
+  <!-- A1(98,50), A2(72,77), A3(44,106); B1(187,48), B2(191,85), B3(196,128) -->
+  <line x1="98" y1="50" x2="187" y2="48" class="solid"/>
+  <line x1="72" y1="77" x2="191" y2="85" class="solid"/>
+  <line x1="44" y1="106" x2="196" y2="128" class="solid"/>
+  <!-- Midpoints M1(142.5,49), M2(131.5,81), M3(120,117) -->
+  <line x1="142.5" y1="49" x2="120" y2="117" class="solid"/>
+  <text x="115" y="20">a</text>
+  <text x="188" y="20">b</text>
+  <text x="80" y="48">A₁</text>
+  <text x="54" y="75">A₂</text>
+  <text x="26" y="104">A₃</text>
+  <text x="193" y="52">B₁</text>
+  <text x="197" y="89">B₂</text>
+  <text x="202" y="132">B₃</text>
+  <text x="136" y="42">M₁</text>
+  <text x="136" y="78">M₂</text>
+  <text x="104" y="132">M₃</text>
+
+</svg>

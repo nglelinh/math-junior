@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 205">
+  <style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .upright { font-style: normal; font-weight: 600; }
+  .small { font-size: 11px; }
+  .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .line-red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #1d4ed8; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .dash-red { stroke: #b91c1c; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a2332; }
+</style>
+  <!-- Old brick wall face -->
+  <polygon points="35,145 145,95 145,25 35,75" fill="#fce7f3" stroke="#b91c1c" stroke-width="1.4"/>
+  <polygon points="35,75 145,25 133,20 23,70" fill="#fbcfe8" stroke="#b91c1c" stroke-width="1.2"/>
+  <polygon points="23,70 35,75 35,145 23,140" fill="#f9a8d4" stroke="#b91c1c" stroke-width="1.2"/>
+  <!-- Warehouse footprint parallelogram: from (35,145)-(145,95) extended to right-down -->
+  <polygon points="35,145 145,95 295,138 185,188" class="line-red"/>
+  <!-- Demolished part (12-x) along front left -->
+  <line x1="35" y1="145" x2="72" y2="156" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="22" y="164" class="lbl small">12 - x</text>
+  <text x="58" y="144" class="lbl small">12 - x</text>
+  <text x="95" y="130" class="lbl small">x</text>
+  <text x="200" y="114" class="lbl small">y</text>
+  <text x="115" y="168" class="lbl small">y - (12 - x)</text>
+  <text x="248" y="172" class="lbl small">x</text>
+</svg>

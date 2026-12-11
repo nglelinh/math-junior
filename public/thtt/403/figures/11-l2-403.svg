@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 230" width="180" height="230">
+  <rect width="180" height="230" fill="#ffffff"/>
+  <!-- Ceiling A -->
+  <line x1="65" y1="26" x2="115" y2="26" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="72" y1="26" x2="77" y2="18" stroke="#1d4ed8" stroke-width="1.2"/>
+  <line x1="82" y1="26" x2="87" y2="18" stroke="#1d4ed8" stroke-width="1.2"/>
+  <line x1="92" y1="26" x2="97" y2="18" stroke="#1d4ed8" stroke-width="1.2"/>
+  <line x1="102" y1="26" x2="107" y2="18" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="84" y="14" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">A</text>
+  <!-- Spring L1 -->
+  <path d="M 90 26 L 90 31.1 L 81 33.7 L 99 38.8 L 81 43.9 L 99 49.1 L 81 54.2 L 99 59.3 L 81 64.4 L 99 69.6 L 81 74.7 L 99 79.8 L 81 84.9 L 99 90.1 L 81 95.2 L 99 100.3 L 90 102.9 L 90 108" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="110" y="72" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">L<tspan dy="3" font-size="10">1</tspan></text>
+  <!-- Mass I -->
+  <circle cx="90" cy="116" r="8" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.4"/>
+  <text x="110" y="121" font-family="serif" font-size="14" fill="#1d4ed8">(I)</text>
+  <!-- Spring L2 -->
+  <path d="M 90 124 L 90 128.3 L 81 130.4 L 99 134.7 L 81 139.0 L 99 143.3 L 81 147.6 L 99 151.9 L 81 156.1 L 99 160.4 L 81 164.7 L 99 169.0 L 81 173.3 L 99 177.6 L 90 179.7 L 90 184" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="110" y="158" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">L<tspan dy="3" font-size="10">2</tspan></text>
+  <!-- Mass II -->
+  <circle cx="90" cy="192" r="8" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.4"/>
+  <text x="110" y="196" font-family="serif" font-size="14" fill="#1d4ed8">(II)</text>
+  <!-- Floor B -->
+  <line x1="35" y1="200" x2="145" y2="200" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="45" y1="200" x2="40" y2="208" stroke="#1d4ed8" stroke-width="1.1"/>
+  <line x1="60" y1="200" x2="55" y2="208" stroke="#1d4ed8" stroke-width="1.1"/>
+  <line x1="75" y1="200" x2="70" y2="208" stroke="#1d4ed8" stroke-width="1.1"/>
+  <line x1="90" y1="200" x2="85" y2="208" stroke="#1d4ed8" stroke-width="1.1"/>
+  <line x1="105" y1="200" x2="100" y2="208" stroke="#1d4ed8" stroke-width="1.1"/>
+  <line x1="120" y1="200" x2="115" y2="208" stroke="#1d4ed8" stroke-width="1.1"/>
+  <line x1="135" y1="200" x2="130" y2="208" stroke="#1d4ed8" stroke-width="1.1"/>
+  <text x="84" y="222" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">B</text>
+</svg>

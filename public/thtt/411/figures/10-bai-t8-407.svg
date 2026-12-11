@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 215">
+  <style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .upright { font-style: normal; font-weight: 600; }
+  .small { font-size: 11px; }
+  .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .line-red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #1d4ed8; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .dash-red { stroke: #b91c1c; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a2332; }
+</style>
+  <line x1="55.0" y1="26.0" x2="55.0" y2="148.0" class="line"/>
+  <line x1="55.0" y1="26.0" x2="128.0" y2="188.0" class="line"/>
+  <line x1="55.0" y1="26.0" x2="225.0" y2="138.0" class="line"/>
+  <line x1="55.0" y1="26.0" x2="176.5" y2="163.0" class="line"/>
+  <line x1="55.0" y1="148.0" x2="128.0" y2="188.0" class="line"/>
+  <line x1="128.0" y1="188.0" x2="225.0" y2="138.0" class="line"/>
+  <line x1="55.0" y1="148.0" x2="225.0" y2="138.0" class="dash"/>
+  <line x1="55.0" y1="148.0" x2="176.5" y2="163.0" class="dash"/>
+  <text x="50.0" y="19.0" class="lbl">S</text>
+  <text x="39.0" y="156.0" class="lbl">A</text>
+  <text x="124.0" y="204.0" class="lbl">B</text>
+  <text x="231.0" y="143.0" class="lbl">C</text>
+  <text x="183.5" y="175.0" class="lbl">D</text>
+  <text x="108" y="172" class="lbl small">α</text>
+  <text x="72" y="72" class="lbl small">β</text>
+</svg>
