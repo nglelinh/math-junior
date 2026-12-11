@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 230" width="290" height="230">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .ttl { font-style: normal; font-weight: 600; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.05; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.75; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="290" height="230" fill="#ffffff"/>
+<line x1="115.0" y1="35.0" x2="50.0" y2="200.0" class="line"/>
+<line x1="115.0" y1="35.0" x2="185.0" y2="200.0" class="line"/>
+<line x1="115.0" y1="35.0" x2="250.0" y2="155.0" class="line"/>
+<line x1="50.0" y1="200.0" x2="185.0" y2="200.0" class="line"/>
+<line x1="185.0" y1="200.0" x2="250.0" y2="155.0" class="line"/>
+<line x1="115.0" y1="35.0" x2="115.0" y2="155.0" class="dash"/>
+<line x1="115.0" y1="155.0" x2="50.0" y2="200.0" class="dash"/>
+<line x1="115.0" y1="155.0" x2="250.0" y2="155.0" class="dash"/>
+<line x1="115.0" y1="155.0" x2="166.3" y2="80.6" class="dash"/>
+<polyline points="162.9,85.5 158.4,81.6 161.8,76.6" class="thin"/>
+<text x="111.0" y="27.0" class="lbl">S</text>
+<text x="101.0" y="157.0" class="lbl">D</text>
+<text x="36.0" y="208.0" class="lbl">C</text>
+<text x="191.0" y="210.0" class="lbl">B</text>
+<text x="258.0" y="159.0" class="lbl">A</text>
+<text x="172.3" y="76.6" class="lbl">H</text>
+<circle cx="166.3" cy="80.6" r="2.2" class="pt"/>
+</svg>
