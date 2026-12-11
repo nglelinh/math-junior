@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <style>
+    .s { stroke: #1a5276; stroke-width: 1.5; fill: none; }
+    .d { stroke: #1a5276; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1a5276; }
+  </style>
+  <!-- Tetrahedron D(122,28), A(38,125), B(95,192), C(225,142) -->
+  <polygon points="122,28 38,125 95,192 225,142" class="s"/>
+  <line x1="122" y1="28" x2="95" y2="192" class="s"/>
+  <line x1="38" y1="125" x2="225" y2="142" class="d"/>
+  <!-- Altitude DD' to base ABC: D'(122,148) -->
+  <line x1="122" y1="28" x2="122" y2="148" class="d"/>
+  <!-- Foot M on BC: M(160, 167) -->
+  <line x1="122" y1="28" x2="160" y2="167" class="s"/>
+  <line x1="122" y1="148" x2="160" y2="167" class="d"/>
+  <line x1="122" y1="148" x2="38" y2="125" class="d"/>
+  <line x1="122" y1="148" x2="95" y2="192" class="d"/>
+  <line x1="122" y1="148" x2="225" y2="142" class="d"/>
+  <!-- Angle alpha arc at M -->
+  <path d="M 148,161 A 14,14 0 0,1 155,152" class="s" stroke-width="1"/>
+  <!-- Labels -->
+  <text x="108" y="20" class="txt">D(A<tspan dy="3" font-size="9">4</tspan><tspan dy="-3">)</tspan></text>
+  <text x="4" y="130" class="txt">(A<tspan dy="3" font-size="9">1</tspan><tspan dy="-3">)A</tspan></text>
+  <text x="80" y="210" class="txt">B(A<tspan dy="3" font-size="9">2</tspan><tspan dy="-3">)</tspan></text>
+  <text x="228" y="146" class="txt">C(A<tspan dy="3" font-size="9">3</tspan><tspan dy="-3">)</tspan></text>
+  <text x="106" y="160" class="txt">D'</text>
+  <text x="164" y="182" class="txt">M</text>
+  <text x="139" y="150" class="txt">α</text>
+</svg>

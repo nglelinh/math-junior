@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 175">
+  <rect width="220" height="175" fill="#fff"/>
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#c0392b" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <!-- Shaded region between two circles and line MN -->
+  <!-- K is tangent point: O + (16/20)*(I-O) = (90 + 0.8*64, 86 + 0.8*48) = (141.2, 124.4) -->
+  <path d="M 90 150 L 154 150 A 16 16 0 0 1 141.2 124.4 A 64 64 0 0 1 90 150 Z" fill="url(#hatch)" stroke="none"/>
+  <line x1="15" y1="150" x2="205" y2="150" stroke="#9b2c2c" stroke-width="1.5"/>
+  <circle cx="90" cy="86" r="64" fill="none" stroke="#9b2c2c" stroke-width="1.5"/>
+  <circle cx="154" cy="134" r="16" fill="none" stroke="#9b2c2c" stroke-width="1.5"/>
+  <line x1="90" y1="86" x2="90" y2="150" stroke="#9b2c2c" stroke-width="1.2"/>
+  <line x1="154" y1="134" x2="154" y2="150" stroke="#9b2c2c" stroke-width="1.2"/>
+  <circle cx="90" cy="86" r="2.2" fill="#9b2c2c"/>
+  <circle cx="154" cy="134" r="2.2" fill="#9b2c2c"/>
+  <text x="96" y="83" font-family="serif" font-style="italic" font-size="13" fill="#333">O</text>
+  <text x="72" y="122" font-family="serif" font-size="12" fill="#333">16</text>
+  <text x="159" y="131" font-family="serif" font-style="italic" font-size="13" fill="#333">I</text>
+  <text x="144" y="145" font-family="serif" font-size="11" fill="#333">4</text>
+  <text x="85" y="166" font-family="serif" font-style="italic" font-size="13" fill="#333">M</text>
+  <text x="150" y="166" font-family="serif" font-style="italic" font-size="13" fill="#333">N</text>
+</svg>

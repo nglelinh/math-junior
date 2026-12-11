@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <style>
+    .s { stroke: #0d7377; stroke-width: 1.4; fill: none; }
+    .a { stroke: #14919b; stroke-width: 1.05; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0d7377; }
+  </style>
+  <polygon points="95.0,25.0 30.0,175.0 210.0,175.0" class="s"/>
+  <circle cx="107.2" cy="124.3" r="50.7" class="s"/>
+  <polygon points="107.2,175.0 147.5,93.4 60.7,104.1" class="a"/>
+  <line x1="107.2" y1="124.3" x2="107.2" y2="175.0" class="a"/>
+  <line x1="107.2" y1="124.3" x2="147.5" y2="93.4" class="a"/>
+  <line x1="107.2" y1="124.3" x2="60.7" y2="104.1" class="a"/>
+  <line x1="107.2" y1="124.3" x2="95.0" y2="25.0" class="a"/>
+  <line x1="107.2" y1="124.3" x2="30.0" y2="175.0" class="a"/>
+  <line x1="107.2" y1="124.3" x2="210.0" y2="175.0" class="a"/>
+  <text x="91.0" y="18.0" class="txt">A</text>
+  <text x="17.0" y="188.0" class="txt">B</text>
+  <text x="214.0" y="188.0" class="txt">C</text>
+  <text x="103.2" y="191.0" class="txt">A'</text>
+  <text x="153.5" y="90.4" class="txt">B'</text>
+  <text x="42.7" y="106.1" class="txt">C'</text>
+  <text x="112.2" y="137.3" class="txt">I</text>
+</svg>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 290" width="370" height="290">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Parallelograms ABEF and ACPQ -->
+  <polygon points="185,145 130,245 50,135 105,35" class="ln-red" fill="#fee2e2" fill-opacity="0.15"/>
+  <polygon points="185,145 265,255 320,155 240,45" class="ln-red" fill="#fee2e2" fill-opacity="0.15"/>
+  <!-- Triangle ABC and FQ -->
+  <line x1="130" y1="245" x2="265" y2="255" class="ln-red"/>
+  <line x1="105" y1="35" x2="240" y2="45" class="ln-red"/>
+  <!-- BP, CE, KL, QM, FN -->
+  <line x1="130" y1="245" x2="320" y2="155" class="ln-thin"/>
+  <line x1="265" y1="255" x2="50" y2="135" class="ln-thin"/>
+  <line x1="172.5" y1="40.0" x2="197.5" y2="250.0" class="ln-blue"/>
+  <line x1="240" y1="45" x2="184.0" y2="249.0" class="ln-thin"/>
+  <line x1="105" y1="35" x2="211.0" y2="251.0" class="ln-thin"/>
+  <!-- Labels -->
+  <text x="191" y="141" class="txt-it">A</text>
+  <text x="118" y="261" class="txt-it">B</text>
+  <text x="271" y="271" class="txt-it">C</text>
+  <text x="95" y="27" class="txt-it">F</text>
+  <text x="244" y="37" class="txt-it">Q</text>
+  <text x="34" y="139" class="txt-it">E</text>
+  <text x="326" y="159" class="txt-it">P</text>
+  <text x="168.5" y="32.0" class="txt-it">K</text>
+  <text x="179.3" y="227.0" class="txt-it">D</text>
+  <text x="174.0" y="267.0" class="txt-it">M</text>
+  <text x="193.5" y="268.0" class="txt-it">L</text>
+  <text x="213.0" y="269.0" class="txt-it">N</text>
+  <text x="143.5" y="197.0" class="txt-it">T</text>
+  <text x="231.0" y="202.0" class="txt-it">S</text>
+
+</svg>

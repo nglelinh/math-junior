@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 230" width="250" height="230">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.3; fill: none; }
+    .d { stroke: #922b21; stroke-width: 1.0; stroke-dasharray: 4 2.5; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #922b21; }
+  </style>
+  <!-- S=(62,22), A=(62,145), B=(142,188), C=(212,142), D=(178,176) -->
+  <!-- Line Delta through A -->
+  <line x1="30" y1="205" x2="92" y2="90" class="s"/>
+  <!-- Base ABCD -->
+  <line x1="62" y1="145" x2="142" y2="188" class="s"/>
+  <line x1="142" y1="188" x2="212" y2="142" class="s"/>
+  <line x1="62" y1="145" x2="212" y2="142" class="d"/>
+  <line x1="62" y1="145" x2="178" y2="176" class="d"/>
+  <line x1="142" y1="188" x2="178" y2="176" class="s"/>
+  <!-- Lateral edges -->
+  <line x1="62" y1="22" x2="62" y2="145" class="s"/>
+  <line x1="62" y1="22" x2="142" y2="188" class="s"/>
+  <line x1="62" y1="22" x2="212" y2="142" class="s"/>
+  <line x1="62" y1="22" x2="178" y2="176" class="s"/>
+  <!-- M on SB (t=0.58), N on SC (t=0.45), K on SD (t=0.52) -->
+  <!-- M=(108.4, 118.3), N=(129.5, 76.0), K=(122.3, 102.1) -->
+  <line x1="62" y1="145" x2="108.4" y2="118.3" class="s"/>
+  <line x1="62" y1="145" x2="129.5" y2="76.0" class="d"/>
+  <line x1="108.4" y1="118.3" x2="129.5" y2="76.0" class="s"/>
+  <line x1="62" y1="145" x2="122.3" y2="102.1" class="d"/>
+  <text x="58" y="15" class="txt">S</text>
+  <text x="46" y="148" class="txt">A</text>
+  <text x="138" y="203" class="txt">B</text>
+  <text x="217" y="145" class="txt">C</text>
+  <text x="182" y="184" class="txt">D</text>
+  <text x="112" y="128" class="txt">M</text>
+  <text x="133" y="74" class="txt">N</text>
+  <text x="128" y="105" class="txt">K</text>
+  <text x="38" y="198" class="txt">&#916;</text>
+</svg>

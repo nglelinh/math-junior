@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 152" width="265" height="152">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.5; fill: none; }
+    .a { stroke: #c0392b; stroke-width: 1.1; fill: none; }
+    .d { stroke: #c0392b; stroke-width: 1.0; stroke-dasharray: 4 3; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #922b21; }
+    .sm { font-family: Georgia, serif; font-size: 10px; fill: #922b21; }
+  </style>
+  <polygon points="165.0,42.0 24.0,126.0 244.0,126.0" class="s"/>
+  <line x1="165.0" y1="42.0" x2="166.5" y2="43.6" class="d"/>
+  <line x1="98.0" y1="108.0" x2="165.0" y2="42.0" class="a"/>
+  <line x1="98.0" y1="108.0" x2="24.0" y2="126.0" class="a"/>
+  <line x1="98.0" y1="108.0" x2="244.0" y2="126.0" class="a"/>
+  <line x1="98.0" y1="108.0" x2="98.0" y2="126.0" class="a"/>
+  <line x1="98.0" y1="108.0" x2="166.5" y2="43.6" class="a"/>
+  <line x1="98.0" y1="108.0" x2="86.5" y2="88.7" class="a"/>
+  <text x="169.0" y="37.0" class="txt">A</text>
+  <text x="12.0" y="136.0" class="txt">B</text>
+  <text x="248.0" y="136.0" class="txt">C</text>
+  <text x="105.0" y="112.0" class="txt">M</text>
+  <text x="84.0" y="121.0" class="txt">d₁</text>
+  <text x="118.2" y="70.8" class="txt">d₂</text>
+  <text x="76.3" y="100.4" class="txt">d₃</text>
+  <text x="150" y="61" class="sm">1</text>
+  <text x="169" y="61" class="sm">2</text>
+  <text x="58" y="123" class="sm">1</text>
+  <text x="51" y="114" class="sm">2</text>
+  <text x="220" y="116" class="sm">1</text>
+  <text x="208" y="123" class="sm">2</text>
+</svg>

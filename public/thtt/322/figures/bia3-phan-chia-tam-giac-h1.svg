@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 235 152" width="235" height="152">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2b3c; }
+  .it { font-style: italic; }
+  .sm { font-size: 11px; }
+  .line { stroke: #1a4d7c; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #3a6d9c; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #5a7d9a; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83250; stroke-width: 1.5; fill: none; }
+  .red-thin { stroke: #b83250; stroke-width: 1.05; fill: none; }
+  .teal { stroke: #167a7a; stroke-width: 1.4; fill: none; }
+  .dot { fill: #1a4d7c; }
+  .dot-r { fill: #b83250; }
+</style>
+<rect width="235" height="152" fill="#ffffff"/>
+
+  <polygon points="35.0,28.0 62.0,125.0 210.0,125.0" class="line"/>
+  <line x1="35.0" y1="28.0" x2="108.0" y2="125.0" class="red"/>
+  <line x1="35.0" y1="28.0" x2="158.0" y2="125.0" class="red"/>
+  <text x="23.0" y="30.0" class="it">A</text>
+  <text x="50.0" y="139.0" class="it">B</text>
+  <text x="214.0" y="139.0" class="it">C</text>
+  <text x="102.0" y="140.0" class="it sm">D<tspan dy="3" font-size="8">1</tspan></text>
+  <text x="152.0" y="140.0" class="it sm">D<tspan dy="3" font-size="8">2</tspan></text>
+
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 195" width="250" height="195">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="85,30 40,135 205,135" class="ln-blue"/>
+  <!-- Medians d1 (from B), d2 (from C) -->
+  <line x1="40" y1="135" x2="155" y2="75" class="ln-thin"/>
+  <line x1="205" y1="135" x2="55" y2="78" class="ln-thin"/>
+  <!-- AGD -->
+  <line x1="85" y1="30" x2="135" y2="170" class="ln-dash"/>
+  <!-- d'1 through D parallel to d1 (passes through C) -->
+  <line x1="120" y1="178" x2="230" y2="122" class="ln-blue"/>
+  <text x="80" y="22" class="txt-it">A</text>
+  <text x="26" y="142" class="txt-it">B</text>
+  <text x="210" y="148" class="txt-it">C</text>
+  <text x="115" y="96" class="txt-it">G</text>
+  <text x="132" y="186" class="txt-it">D</text>
+  <text x="156" y="70" class="txt-it">d<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="40" y="74" class="txt-it">d<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="225" y="118" class="txt-it">d'<tspan dy="3" font-size="10">1</tspan></text>
+
+</svg>

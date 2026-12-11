@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" width="340" height="210">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <line x1="45" y1="175" x2="315" y2="175" class="ln" marker-end="url(#arr8)"/>
+  <line x1="45" y1="175" x2="45" y2="20" class="ln" marker-end="url(#arr8)"/>
+  <!-- Truck O-A(8,6)-B(20,6) -->
+  <polyline points="45,175 125,130 245,130" class="ln-red"/>
+  <!-- Taxi E(12,0)-D(20,24) -->
+  <line x1="165" y1="175" x2="245" y2="35" class="ln-blue"/>
+  <line x1="245" y1="35" x2="245" y2="175" class="ln-dash"/>
+  <line x1="45" y1="130" x2="125" y2="130" class="ln-dash"/>
+  <text x="35" y="190" class="txt-it">O</text>
+  <text x="120" y="192" class="txt-sm">8</text>
+  <text x="158" y="192" class="txt-sm">12</text>
+  <text x="238" y="192" class="txt-sm">20</text>
+  <text x="255" y="192" class="txt-sm">thời gian (s)</text>
+  <text x="30" y="134" class="txt-sm">6</text>
+  <text x="8" y="34" class="txt-sm">vận tốc</text>
+  <text x="10" y="48" class="txt-sm">(m/s)</text>
+  <text x="115" y="122" class="txt-it">A</text>
+  <text x="145" y="122" class="txt-sm">xe tải</text>
+  <text x="252" y="128" class="txt-it">B</text>
+  <text x="250" y="170" class="txt-it">C</text>
+  <text x="242" y="28" class="txt-it">D</text>
+  <text x="170" y="170" class="txt-it">E</text>
+  <text x="188" y="95" class="txt-sm" transform="rotate(-60 188,95)">taxi</text>
+
+</svg>

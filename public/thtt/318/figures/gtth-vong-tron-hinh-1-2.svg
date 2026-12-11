@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 205" width="380" height="205">
+  <style>
+    .s { stroke: #b03a2e; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; fill: #b03a2e; text-anchor: middle; }
+    .cap { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1a5276; text-anchor: middle; }
+  </style>
+  <circle cx="95" cy="90" r="78" class="s"/>
+  <circle cx="95" cy="90" r="50" class="s"/>
+  <text x="95.0" y="30.0" class="lbl">1</text>
+  <text x="127.0" y="38.6" class="lbl">7</text>
+  <text x="150.4" y="62.0" class="lbl">10</text>
+  <text x="159.0" y="94.0" class="lbl">5</text>
+  <text x="150.4" y="126.0" class="lbl">9</text>
+  <text x="127.0" y="149.4" class="lbl">11</text>
+  <text x="95.0" y="158.0" class="lbl">12</text>
+  <text x="63.0" y="149.4" class="lbl">6</text>
+  <text x="39.6" y="126.0" class="lbl">3</text>
+  <text x="31.0" y="94.0" class="lbl">8</text>
+  <text x="39.6" y="62.0" class="lbl">4</text>
+  <text x="63.0" y="38.6" class="lbl">2</text>
+  <circle cx="285" cy="90" r="78" class="s"/>
+  <circle cx="285" cy="90" r="50" class="s"/>
+  <text x="285.0" y="30.0" class="lbl">1</text>
+  <text x="317.0" y="38.6" class="lbl">11</text>
+  <text x="340.4" y="62.0" class="lbl">4</text>
+  <text x="349.0" y="94.0" class="lbl">5</text>
+  <text x="340.4" y="126.0" class="lbl">3</text>
+  <text x="317.0" y="149.4" class="lbl">7</text>
+  <text x="285.0" y="158.0" class="lbl">12</text>
+  <text x="253.0" y="149.4" class="lbl">2</text>
+  <text x="229.6" y="126.0" class="lbl">9</text>
+  <text x="221.0" y="94.0" class="lbl">8</text>
+  <text x="229.6" y="62.0" class="lbl">10</text>
+  <text x="253.0" y="38.6" class="lbl">6</text>
+  <text x="95" y="192" class="cap">Hình 1</text>
+  <text x="285" y="192" class="cap">Hình 2</text>
+</svg>

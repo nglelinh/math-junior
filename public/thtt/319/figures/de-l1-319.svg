@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 120">
+  <rect width="280" height="120" fill="#fff"/>
+  <!-- Wall -->
+  <line x1="30" y1="62" x2="30" y2="98" stroke="#9b2c2c" stroke-width="2"/>
+  <text x="16" y="83" font-family="serif" font-style="italic" font-size="14" fill="#333">J</text>
+  <!-- Horizontal smooth surface -->
+  <line x1="20" y1="98" x2="260" y2="98" stroke="#9b2c2c" stroke-width="1.8"/>
+  <line x1="20" y1="98" x2="14" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="30" y1="98" x2="24" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="40" y1="98" x2="34" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="50" y1="98" x2="44" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="60" y1="98" x2="54" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="70" y1="98" x2="64" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="80" y1="98" x2="74" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="90" y1="98" x2="84" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="100" y1="98" x2="94" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="110" y1="98" x2="104" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="120" y1="98" x2="114" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="130" y1="98" x2="124" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="140" y1="98" x2="134" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="150" y1="98" x2="144" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="160" y1="98" x2="154" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="170" y1="98" x2="164" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="180" y1="98" x2="174" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="190" y1="98" x2="184" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="200" y1="98" x2="194" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="210" y1="98" x2="204" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="220" y1="98" x2="214" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="230" y1="98" x2="224" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="240" y1="98" x2="234" y2="106" stroke="#9b2c2c" stroke-width="1"/><line x1="250" y1="98" x2="244" y2="106" stroke="#9b2c2c" stroke-width="1"/>
+  <!-- Spring -->
+  <path d="M 30 78 L 40 78 L 46 68 L 54 88 L 62 68 L 70 88 L 78 68 L 86 88 L 94 68 L 102 88 L 110 68 L 118 88 L 126 68 L 134 88 L 140 78 L 150 78" fill="none" stroke="#9b2c2c" stroke-width="1.6"/>
+  <!-- Block M -->
+  <rect x="150" y="60" width="60" height="38" fill="#fdf2f2" stroke="#9b2c2c" stroke-width="1.6"/>
+  <text x="180" y="84" text-anchor="middle" font-family="serif" font-style="italic" font-size="15" fill="#333">M</text>
+  <!-- Block m on top of M -->
+  <rect x="162" y="34" width="36" height="26" fill="#fae5e5" stroke="#9b2c2c" stroke-width="1.6"/>
+  <text x="180" y="52" text-anchor="middle" font-family="serif" font-style="italic" font-size="14" fill="#333">m</text>
+</svg>

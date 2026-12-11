@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 155" width="310" height="155">
+  <style>
+    .s { stroke: #9b2c2c; stroke-width: 1.4; fill: none; }
+    .a { stroke: #c53030; stroke-width: 1.05; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #9b2c2c; }
+  </style>
+  <!-- Left: 3D view -->
+  <ellipse cx="75" cy="115" rx="52" ry="18" class="s"/>
+  <line x1="75" y1="22" x2="75" y2="115" class="a"/>
+  <line x1="75" y1="22" x2="96" y2="115" class="s"/>
+  <line x1="20" y1="115" x2="140" y2="115" class="a" stroke-dasharray="3,2"/>
+  <path d="M 75 52 A 30 30 0 0 0 82 51" class="a"/>
+  <circle cx="96" cy="115" r="3" fill="#9b2c2c"/>
+  <text x="17" y="108" class="txt">Q</text>
+  <text x="68" y="129" class="txt">O</text>
+  <text x="94" y="129" class="txt">A</text>
+  <text x="84" y="111" class="txt">x</text>
+  <text x="79" y="64" class="txt">β</text>
+  <text x="100" y="108" class="txt">q</text>
+  <!-- Right: Top view -->
+  <circle cx="225" cy="85" r="52" class="s"/>
+  <line x1="162" y1="85" x2="295" y2="85" class="a"/>
+  <line x1="225" y1="25" x2="225" y2="145" class="a"/>
+  <!-- Point dQ at angle 60 deg -->
+  <line x1="225" y1="85" x2="251" y2="40" class="a"/>
+  <!-- Point A at (240, 85) -->
+  <line x1="240" y1="85" x2="251" y2="40" class="s"/>
+  <line x1="240" y1="85" x2="233" y2="114" class="s"/>
+  <circle cx="240" cy="85" r="2.5" fill="#9b2c2c"/>
+  <circle cx="251" cy="40" r="2.5" fill="#9b2c2c"/>
+  <text x="213" y="98" class="txt">O</text>
+  <text x="242" y="98" class="txt">A</text>
+  <text x="290" y="98" class="txt">x</text>
+  <text x="253" y="36" class="txt">dQ</text>
+  <text x="230" y="61" class="txt">R</text>
+  <text x="249" y="68" class="txt">r</text>
+  <text x="231" y="79" class="txt">α</text>
+  <text x="245" y="81" class="txt">φ</text>
+  <text x="215" y="118" class="txt">dF</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <style>
+    .s { stroke: #1a5276; stroke-width: 1.5; fill: none; }
+    .t { stroke: #1a5276; stroke-width: 1.1; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1a5276; }
+  </style>
+  <!-- Acute triangle ABC: A(128,24), B(28,170), C(208,170) -->
+  <polygon points="128,24 28,170 208,170" class="s"/>
+  <!-- Altitudes: D(128,170), E on AC approx (176,112), F on AB approx (76,100) -->
+  <line x1="128" y1="24" x2="128" y2="170" class="t"/>
+  <line x1="28" y1="170" x2="176" y2="112" class="t"/>
+  <line x1="208" y1="170" x2="76" y2="100" class="t"/>
+  <!-- Orthic triangle DEF -->
+  <polygon points="128,170 176,112 76,100" class="s"/>
+  <!-- Right angle mark at D -->
+  <polyline points="128,160 138,160 138,170" class="t"/>
+  <!-- Labels -->
+  <text x="124" y="17" class="txt">A</text>
+  <text x="15" y="182" class="txt">B</text>
+  <text x="210" y="182" class="txt">C</text>
+  <text x="124" y="186" class="txt">D</text>
+  <text x="181" y="114" class="txt">E</text>
+  <text x="61" y="98" class="txt">F</text>
+  <text x="132" y="128" class="txt">H</text>
+</svg>

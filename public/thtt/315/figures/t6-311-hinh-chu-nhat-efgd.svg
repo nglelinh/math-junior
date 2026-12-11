@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <style>
+    .s { stroke: #1a5276; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .a { stroke: #2980b9; stroke-width: 1.1; fill: none; }
+    .d { stroke: #2980b9; stroke-width: 1.1; fill: none; stroke-dasharray: 4,3; }
+    .r { stroke: #c0392b; stroke-width: 1.4; fill: none; }
+    .p { stroke: #8e44ad; stroke-width: 1.4; fill: none; }
+    .fill-soft { fill: #d6eaf8; fill-opacity: 0.45; stroke: #2980b9; stroke-width: 1.1; }
+    .fill-pink { fill: #f5b7b1; fill-opacity: 0.45; stroke: #c0392b; stroke-width: 1.2; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1a5276; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; fill: #1a5276; }
+    .sm { font-family: Georgia, serif; font-size: 10.5px; font-style: italic; fill: #1a5276; }
+    .dot { fill: #1a5276; }
+  </style>
+
+  <polygon points="99.0,60.2 30,175 290,175" class="s"/>
+  <polygon points="64.5,117.6 194.5,117.6 194.5,175.0 64.5,175.0" class="a"/>
+  <line x1="99.0" y1="60.2" x2="99.0" y2="175.0" class="d"/>
+  <circle cx="52.0" cy="162.5" r="12.5" class="r"/>
+  <circle cx="215.2" cy="154.3" r="20.7" class="r"/>
+  <circle cx="107.2" cy="93.4" r="24.2" class="r"/>
+  <text x="95.0" y="52.2" class="txt">A</text>
+  <text x="16" y="189" class="txt">B</text>
+  <text x="295" y="189" class="txt">C</text>
+  <text x="49.5" y="115.6" class="txt">D</text>
+  <text x="200.5" y="115.6" class="txt">G</text>
+  <text x="60.5" y="191.0" class="txt">E</text>
+  <text x="95.0" y="191.0" class="txt">H</text>
+  <text x="190.5" y="191.0" class="txt">F</text>
+  <text x="46.0" y="166.5" class="sm">R₁</text>
+  <text x="209.2" y="158.3" class="sm">R₂</text>
+  <text x="101.2" y="97.4" class="sm">R₃</text>
+
+</svg>

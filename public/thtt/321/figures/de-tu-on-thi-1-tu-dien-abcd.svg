@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="115,28 50,155 110,195 255,155" fill="#e0f2fe" fill-opacity="0.35" stroke="none"/>
+  <line x1="115" y1="28" x2="50" y2="155" class="ln-blue"/>
+  <line x1="115" y1="28" x2="110" y2="195" class="ln-blue"/>
+  <line x1="115" y1="28" x2="255" y2="155" class="ln-blue"/>
+  <line x1="50" y1="155" x2="110" y2="195" class="ln-blue"/>
+  <line x1="110" y1="195" x2="255" y2="155" class="ln-blue"/>
+  <line x1="50" y1="155" x2="255" y2="155" class="ln-dash"/>
+  <!-- Altitude ha -->
+  <line x1="115" y1="28" x2="115" y2="168" class="ln-dash"/>
+  <polyline points="115,158 125,158 125,168" class="ln-thin"/>
+  <!-- BK perp CD -->
+  <line x1="50" y1="155" x2="160" y2="181" class="ln-dash"/>
+  <text x="112" y="20" class="txt-it">A</text>
+  <text x="34" y="160" class="txt-it">B</text>
+  <text x="104" y="212" class="txt-it">C</text>
+  <text x="262" y="160" class="txt-it">D</text>
+  <text x="158" y="198" class="txt-it">K</text>
+  <text x="122" y="112" class="txt-it">h<tspan dy="4" font-size="10">a</tspan></text>
+
+</svg>

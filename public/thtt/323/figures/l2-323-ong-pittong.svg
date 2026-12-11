@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 165" width="130" height="165">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.6; fill: none; }
+    .gas { fill: #f5b7b1; stroke: none; }
+    .pis { fill: #d98880; stroke: #922b21; stroke-width: 1.2; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #922b21; }
+    .sub { font-family: Georgia, serif; font-size: 9px; fill: #922b21; }
+  </style>
+  <!-- Gas below piston -->
+  <rect x="28" y="88" width="74" height="60" class="gas"/>
+  <!-- Cylinder walls (open at top with two stops) -->
+  <polyline points="28,22 28,148 102,148 102,22" class="s"/>
+  <!-- Two stops at top -->
+  <line x1="28" y1="22" x2="38" y2="22" class="s"/>
+  <line x1="92" y1="22" x2="102" y2="22" class="s"/>
+  <!-- Light piston -->
+  <rect x="28" y="84" width="74" height="5" class="pis"/>
+  <!-- Labels -->
+  <text x="58" y="60" class="txt">P<tspan dy="3" class="sub">0</tspan></text>
+  <text x="58" y="124" class="txt">T<tspan dy="3" class="sub">0</tspan></text>
+</svg>

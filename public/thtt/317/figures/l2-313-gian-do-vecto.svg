@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 186" width="215" height="186">
+  <style>
+    .s { stroke: #1b6ca8; stroke-width: 1.5; fill: none; }
+    .a { stroke: #2e86c1; stroke-width: 1.1; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #1b6ca8; }
+    .sm { font-family: Georgia, serif; font-size: 11px; font-style: italic; fill: #1b6ca8; }
+  </style>
+  <polygon points="51,92 172,22 172,162" class="s"/>
+  <line x1="51" y1="92" x2="172" y2="92" class="a"/>
+  <line x1="132" y1="92" x2="172" y2="22" class="a"/>
+  <line x1="132" y1="92" x2="172" y2="162" class="a"/>
+  <polyline points="164,92 164,84 172,84" class="a"/>
+  <text x="37" y="96" class="txt">A</text>
+  <text x="170" y="16" class="txt">N</text>
+  <text x="170" y="177" class="txt">B</text>
+  <text x="177" y="96" class="txt">O</text>
+  <text x="126" y="108" class="txt">M</text>
+  <text x="90" y="54" class="sm">200</text>
+  <text x="86" y="86" class="sm">U<tspan dy="3" font-size="8">R</tspan></text>
+  <text x="145" y="86" class="sm">U<tspan dy="3" font-size="8">r</tspan></text>
+  <text x="176" y="60" class="sm">U<tspan dy="3" font-size="8">L</tspan></text>
+  <text x="176" y="132" class="sm">U<tspan dy="3" font-size="8">C</tspan></text>
+</svg>

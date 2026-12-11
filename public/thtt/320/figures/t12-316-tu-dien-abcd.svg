@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 185" width="240" height="185">
+  <style>
+    .s { stroke: #1a7a8a; stroke-width: 1.4; fill: none; }
+    .d { stroke: #1a7a8a; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+    .a { stroke: #2980b9; stroke-width: 1.0; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12.5px; font-style: italic; fill: #1a5276; }
+  </style>
+  <!-- Tetrahedron ABCD: D=(110,25), A=(45,112), B=(90,162), C=(212,126) -->
+  <line x1="110" y1="25" x2="45" y2="112" class="s"/>
+  <line x1="110" y1="25" x2="90" y2="162" class="s"/>
+  <line x1="110" y1="25" x2="212" y2="126" class="s"/>
+  <line x1="45" y1="112" x2="90" y2="162" class="s"/>
+  <line x1="90" y1="162" x2="212" y2="126" class="s"/>
+  <line x1="45" y1="112" x2="212" y2="126" class="d"/>
+  <!-- H inside ABC=(110,132), K on BC=(145,146) -->
+  <line x1="110" y1="25" x2="110" y2="132" class="d"/>
+  <line x1="110" y1="25" x2="145" y2="146" class="a"/>
+  <line x1="110" y1="132" x2="145" y2="146" class="d"/>
+  <!-- Right angle at H -->
+  <polyline points="110,124 118,127 118,135" class="a"/>
+  <!-- Angle alpha at K -->
+  <path d="M 134,142 A 14,14 0 0,1 141,134" class="a"/>
+  <!-- Labels -->
+  <text x="106" y="18" class="txt">D</text>
+  <text x="31" y="116" class="txt">A</text>
+  <text x="84" y="176" class="txt">B</text>
+  <text x="216" y="130" class="txt">C</text>
+  <text x="98" y="143" class="txt">H</text>
+  <text x="148" y="160" class="txt">K</text>
+  <text x="125" y="134" class="txt">α</text>
+</svg>

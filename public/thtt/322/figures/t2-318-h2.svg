@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 195" width="220" height="195">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2b3c; }
+  .it { font-style: italic; }
+  .sm { font-size: 11px; }
+  .line { stroke: #1a4d7c; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #3a6d9c; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #5a7d9a; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83250; stroke-width: 1.5; fill: none; }
+  .red-thin { stroke: #b83250; stroke-width: 1.05; fill: none; }
+  .teal { stroke: #167a7a; stroke-width: 1.4; fill: none; }
+  .dot { fill: #1a4d7c; }
+  .dot-r { fill: #b83250; }
+</style>
+<rect width="220" height="195" fill="#ffffff"/>
+
+  <polygon points="55.0,170.0 55.0,45.0 180.0,170.0" class="red-thin"/>
+  <line x1="55.0" y1="170.0" x2="97.2" y2="61.4" class="red-thin"/>
+  <line x1="55.0" y1="45.0" x2="130.4" y2="74.3" class="red-thin"/>
+  <line x1="55.0" y1="170.0" x2="117.5" y2="107.5" class="red-thin"/>
+  <line x1="97.2" y1="61.4" x2="117.5" y2="107.5" class="red"/>
+  <line x1="117.5" y1="107.5" x2="130.4" y2="74.3" class="thin"/>
+  <line x1="117.5" y1="107.5" x2="84.3" y2="94.6" class="thin"/>
+  <text x="41.0" y="47.0" class="it">B</text>
+  <text x="43.0" y="183.0" class="it">A</text>
+  <text x="185.0" y="175.0" class="it">C</text>
+  <text x="123.5" y="109.5" class="it">M</text>
+  <text x="76.0" y="83.0" class="it sm">D</text>
+  <text x="95.2" y="55.4" class="it">K</text>
+  <text x="134.4" y="71.3" class="it sm">H</text>
+  <text x="72.3" y="99.6" class="it sm">I</text>
+
+</svg>

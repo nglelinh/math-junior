@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 155" width="260" height="155">
+  <rect width="260" height="155" fill="#ffffff"/>
+  <polygon points="30,130 135,130 150,30" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="135" y1="130" x2="235" y2="130" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="150" y1="30" x2="235" y2="130" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- D on AC: t=0.45 from A(30,130) to C(150,30) -> (84, 85) -->
+  <line x1="135" y1="130" x2="84" y2="85" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="18" y="140" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">A</text>
+  <text x="131" y="146" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">B</text>
+  <text x="148" y="23" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">C</text>
+  <text x="71" y="81" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">D</text>
+  <text x="236" y="140" font-family="serif" font-style="italic" font-size="14" fill="#1e293b">E</text>
+</svg>

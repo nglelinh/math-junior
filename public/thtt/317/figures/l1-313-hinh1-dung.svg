@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 185" width="210" height="185">
+  <style>
+    .s { stroke: #1b6ca8; stroke-width: 1.5; fill: none; }
+    .a { stroke: #2e86c1; stroke-width: 1.05; fill: none; }
+    .d { stroke: #2e86c1; stroke-width: 1.0; stroke-dasharray: 4 3; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #1b6ca8; }
+  </style>
+  <!-- Horizontal plane -->
+  <line x1="20" y1="158" x2="190" y2="158" class="s"/>
+  <line x1="30" y1="158" x2="23" y2="166" class="a"/>
+  <line x1="50" y1="158" x2="43" y2="166" class="a"/>
+  <line x1="70" y1="158" x2="63" y2="166" class="a"/>
+  <line x1="90" y1="158" x2="83" y2="166" class="a"/>
+  <line x1="110" y1="158" x2="103" y2="166" class="a"/>
+  <line x1="130" y1="158" x2="123" y2="166" class="a"/>
+  <line x1="150" y1="158" x2="143" y2="166" class="a"/>
+  <line x1="170" y1="158" x2="163" y2="166" class="a"/>
+  <!-- Sphere center (105, 58), R = 48 (representing h) -->
+  <circle cx="105" cy="58" r="48" class="s"/>
+  <!-- Cone: apex S(105, 158), height h = 48 -> base at y=110, radius r=h/4=12 -->
+  <polygon points="105,158 93,106 117,106" class="s"/>
+  <ellipse cx="105" cy="106" rx="12" ry="3" class="a"/>
+  <!-- Vertical axis -->
+  <line x1="105" y1="10" x2="105" y2="158" class="d"/>
+  <circle cx="105" cy="58" r="2" fill="#1b6ca8"/>
+  <!-- Dimension arrows for h -->
+  <line x1="105" y1="58" x2="105" y2="106" class="a"/>
+  <line x1="138" y1="106" x2="138" y2="158" class="a"/>
+  <line x1="117" y1="106" x2="144" y2="106" class="d"/>
+  <text x="110" y="84" class="txt">h</text>
+  <text x="143" y="136" class="txt">h</text>
+  <text x="101" y="176" class="txt">S</text>
+</svg>
