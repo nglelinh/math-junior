@@ -1,4 +1,53 @@
 issues:
+- issue: 101
+  volume: 15
+  month: 3–4
+  year: 1978
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 101 (3–4/1978)
+  url: /thtt/101/
+  cover: /public/thtt/101/photos/cover.webp
+  articles:
+  - slug: 01-nhan-y-kien-thu-truong-nguyen-canh-toan-ban-ve-cac-phuong-phap-lam-toan
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Nhân ý kiến của Thứ trưởng Bộ Giáo dục Nguyễn Cảnh Toàn, hãy bàn về các phương pháp làm toán
+    pages: Tr. 1–3
+    url: /thtt/101/01-nhan-y-kien-thu-truong-nguyen-canh-toan-ban-ve-cac-phuong-phap-lam-toan/
+  - slug: 02-ap-dung-mot-tinh-chat-cua-ham-so-lien-tuc-de-giai-toan
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Áp dụng một tính chất của hàm số liên tục để giải toán
+    pages: Tr. 3–4
+    url: /thtt/101/02-ap-dung-mot-tinh-chat-cua-ham-so-lien-tuc-de-giai-toan/
+  - slug: 03-giai-bai-ky-truoc-98
+    section: Giải bài kỳ trước
+    title: Giải các bài toán kỳ trước (Bài 1/98 – Bài 10/98)
+    pages: Tr. 5–9
+    url: /thtt/101/03-giai-bai-ky-truoc-98/
+  - slug: 04-de-ra-ky-nay-101
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài 1/101 – Bài 10/101) & Học sinh tìm tòi
+    pages: Tr. 9–10
+    url: /thtt/101/04-de-ra-ky-nay-101/
+  - slug: 05-ung-dung-dao-ham-de-tinh-gia-tri-gan-dung
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Ứng dụng đạo hàm để tính giá trị gần đúng
+    pages: Tr. 10–11
+    url: /thtt/101/05-ung-dung-dao-ham-de-tinh-gia-tri-gan-dung/
+  - slug: 06-vai-bai-toan-tren-ban-co
+    section: Bạn đọc tìm tòi
+    title: Vài bài toán trên bàn cờ
+    pages: Tr. 12–14
+    url: /thtt/101/06-vai-bai-toan-tren-ban-co/
+  - slug: 07-ve-cac-duong-thang-dong-quy
+    section: Bạn đọc tìm tòi
+    title: Về các đường thẳng đồng quy
+    pages: Tr. 14–15
+    url: /thtt/101/07-ve-cac-duong-thang-dong-quy/
+  - slug: 08-giai-tri-toan-hoc
+    section: Giải trí toán học
+    title: 'Giải trí toán học: Giải đáp «Bài toán cuối năm» & Xây nhà máy ở đâu?'
+    pages: Tr. 15–16
+    url: /thtt/101/08-giai-tri-toan-hoc/
 - issue: 102
   volume: 15
   month: 5–6
@@ -136,6 +185,50 @@ issues:
     title: Kỳ thi Toán quốc tế lần thứ 20 (IMO 1978)
     pages: Tr. 16
     url: /thtt/104/08-imo-lan-thu-20/
+- issue: 105
+  volume: 15
+  month: 11–12
+  year: 1978
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 105 (11–12/1978)
+  url: /thtt/105/
+  cover: /public/thtt/105/photos/cover.webp
+  articles:
+  - slug: 01-vat-ly-hoc-giup-giai-toan-hinh-hoc
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Vật lý học giúp giải toán hình học
+    pages: Tr. 1–4
+    url: /thtt/105/01-vat-ly-hoc-giup-giai-toan-hinh-hoc/
+  - slug: 02-giai-thua-va-to-hop
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Giai thừa và tổ hợp
+    pages: Tr. 4–5
+    url: /thtt/105/02-giai-thua-va-to-hop/
+  - slug: 03-giai-bai-ky-truoc-102
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 1/102 – Bài 10/102)
+    pages: Tr. 5–9
+    url: /thtt/105/03-giai-bai-ky-truoc-102/
+  - slug: 04-de-ra-ky-nay-105
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài 1/105 – Bài 10/105) & Học sinh tìm tòi
+    pages: Tr. 9–10
+    url: /thtt/105/04-de-ra-ky-nay-105/
+  - slug: 05-dung-phuong-phap-so-cap-tim-gtln-gtnn
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Dùng phương pháp sơ cấp để tìm điều kiện cho hàm số có giá trị lớn nhất hay giá trị nhỏ nhất trên một đoạn
+    pages: Tr. 10–13
+    url: /thtt/105/05-dung-phuong-phap-so-cap-tim-gtln-gtnn/
+  - slug: 06-phep-quay-va-mot-ung-dung-cua-no
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Phép quay và một ứng dụng của nó
+    pages: Tr. 13–15
+    url: /thtt/105/06-phep-quay-va-mot-ung-dung-cua-no/
+  - slug: 07-phuong-trinh-tu-hoc
+    section: Toán học và đời sống
+    title: Phương trình tự học
+    pages: Tr. 15–16
+    url: /thtt/105/07-phuong-trinh-tu-hoc/
 - issue: 106
   volume: 16
   month: 1
@@ -2462,3 +2555,141 @@ issues:
     title: Sai lầm ở đâu? — Giải đáp số 543 & Đáp án nào?
     pages: Tr. 47
     url: /thtt/547/14-sai-lam-o-dau-dap-an-nao/
+- issue: 553
+  volume: 60
+  month: 7
+  year: 2023
+  pages: 49
+  title: Toán học và Tuổi trẻ — Số 553 (7/2023)
+  url: /thtt/553/
+  cover: /public/thtt/553/photos/cover.webp
+  articles:
+  - slug: 01-chung-minh-hai-duong-thang-vuong-goc
+    section: Dành cho Trung học cơ sở
+    title: Chứng minh hai đường thẳng vuông góc
+    pages: Tr. 1–3, 26
+    url: /thtt/553/01-chung-minh-hai-duong-thang-vuong-goc/
+  - slug: 02-huong-dan-giai-de-thi-hsg-lop-9-tinh-nam-dinh-2022-2023
+    section: Dành cho Trung học cơ sở
+    title: Hướng dẫn giải Đề thi chọn học sinh giỏi lớp 9 tỉnh Nam Định, năm học 2022–2023
+    pages: Tr. 4–8
+    url: /thtt/553/02-huong-dan-giai-de-thi-hsg-lop-9-tinh-nam-dinh-2022-2023/
+  - slug: 03-de-thi-chon-hsg-lop-9-tinh-bac-ninh-2022-2023
+    section: Dành cho Trung học cơ sở
+    title: Đề thi chọn học sinh giỏi lớp 9 tỉnh Bắc Ninh, năm học 2022–2023
+    pages: Tr. 9
+    url: /thtt/553/03-de-thi-chon-hsg-lop-9-tinh-bac-ninh-2022-2023/
+  - slug: 04-mot-ung-dung-cua-phep-tinh-tich-phan
+    section: Diễn đàn dạy học toán
+    title: Một ứng dụng của phép tính tích phân
+    pages: Tr. 10–15
+    url: /thtt/553/04-mot-ung-dung-cua-phep-tinh-tich-phan/
+  - slug: 05-toan-anh-don-anh-song-anh-voi-bai-toan-phuong-trinh-ham-chua-tham-so
+    section: Phương pháp giải toán
+    title: Toàn ánh, đơn ánh, song ánh với bài toán phương trình hàm chứa tham số
+    pages: Tr. 16–23
+    url: /thtt/553/05-toan-anh-don-anh-song-anh-voi-bai-toan-phuong-trinh-ham-chua-tham-so/
+  - slug: 06-de-ra-ky-nay-553
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài T1/553 – T12/553, L1/553 – L2/553) & Problems in This Issue
+    pages: Tr. 24–26
+    url: /thtt/553/06-de-ra-ky-nay-553/
+  - slug: 07-giai-bai-ky-truoc-549
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài T1/549 – T12/549, L1/549 – L2/549)
+    pages: Tr. 27–37
+    url: /thtt/553/07-giai-bai-ky-truoc-549/
+  - slug: 08-kalman-nguoi-tien-phong-trong-ly-thuyet-dieu-khien
+    section: Lịch sử toán học
+    title: Kalman — Người tiên phong trong lý thuyết điều khiển
+    pages: Tr. 38–41
+    url: /thtt/553/08-kalman-nguoi-tien-phong-trong-ly-thuyet-dieu-khien/
+  - slug: 09-tieng-anh-qua-cac-bai-toan-94
+    section: Tiếng Anh qua các bài toán
+    title: Tiếng Anh qua các bài toán — Bài số 94 & Bài dịch số 92
+    pages: Tr. 42
+    url: /thtt/553/09-tieng-anh-qua-cac-bai-toan-94/
+  - slug: 10-nhieu-cach-giai-cho-mot-bai-toan-73
+    section: Nhiều cách giải cho một bài toán
+    title: Nhiều cách giải cho một bài toán — Bài toán 73 & Bài toán 75
+    pages: Tr. 43–45
+    url: /thtt/553/10-nhieu-cach-giai-cho-mot-bai-toan-73/
+  - slug: 11-du-lich-the-gioi-qua-cac-bai-toan-hay-82
+    section: Du lịch thế giới qua các bài toán hay
+    title: Du lịch thế giới qua các bài toán hay — Bài toán 82 (IMO 1978) & Bài toán 84
+    pages: Tr. 46
+    url: /thtt/553/11-du-lich-the-gioi-qua-cac-bai-toan-hay-82/
+  - slug: 12-sai-lam-o-dau-dung-hay-sai
+    section: Sai lầm ở đâu?
+    title: Sai lầm ở đâu? — Giải đáp số 549 & Đúng hay sai?
+    pages: Tr. 47
+    url: /thtt/553/12-sai-lam-o-dau-dung-hay-sai/
+- issue: 554
+  volume: 60
+  month: 8
+  year: 2023
+  pages: 52
+  title: Toán học và Tuổi trẻ — Số 554 (8/2023)
+  url: /thtt/554/
+  cover: /public/thtt/554/photos/cover.webp
+  articles:
+  - slug: 01-mot-so-bai-toan-tim-so-nguyen-to
+    section: Dành cho Trung học cơ sở
+    title: Một số bài toán tìm số nguyên tố
+    pages: Tr. 1–7
+    url: /thtt/554/01-mot-so-bai-toan-tim-so-nguyen-to/
+  - slug: 02-huong-dan-giai-de-thi-hsg-lop-9-bac-ninh-2022-2023
+    section: Hướng dẫn giải đề thi
+    title: Hướng dẫn giải đề thi chọn học sinh giỏi lớp 9 tỉnh Bắc Ninh, năm học 2022–2023
+    pages: Tr. 8–10, 12
+    url: /thtt/554/02-huong-dan-giai-de-thi-hsg-lop-9-bac-ninh-2022-2023/
+  - slug: 03-de-thi-tuyen-sinh-vao-lop-10-chuyen-dhsp-ha-noi-2023-2024
+    section: Đề thi tuyển sinh
+    title: Đề thi tuyển sinh vào lớp 10 Trường THPT chuyên, Đại học Sư phạm Hà Nội, năm học 2023–2024
+    pages: Tr. 11–12
+    url: /thtt/554/03-de-thi-tuyen-sinh-vao-lop-10-chuyen-dhsp-ha-noi-2023-2024/
+  - slug: 04-mot-so-bien-phap-ren-luyen-tu-duy-he-phuong-trinh
+    section: Diễn đàn dạy học toán
+    title: Một số biện pháp rèn luyện tư duy cho học sinh khi giải bài tập hệ phương trình
+    pages: Tr. 13–19
+    url: /thtt/554/04-mot-so-bien-phap-ren-luyen-tu-duy-he-phuong-trinh/
+  - slug: 05-de-ra-ky-nay-554
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (T1/554 – T12/554, L1/554 – L2/554) & Problems in This Issue
+    pages: Tr. 20–21, 30
+    url: /thtt/554/05-de-ra-ky-nay-554/
+  - slug: 06-giai-bai-ky-truoc-550
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài T1/550 – T12/550, L1/550 – L2/550)
+    pages: Tr. 22–30
+    url: /thtt/554/06-giai-bai-ky-truoc-550/
+  - slug: 07-dai-so-trong-hinh-hoc
+    section: Phương pháp giải toán
+    title: Đại số trong hình học
+    pages: Tr. 31–40
+    url: /thtt/554/07-dai-so-trong-hinh-hoc/
+  - slug: 08-hai-ket-qua-dep-ve-ty-so-kep
+    section: Bạn đọc tìm tòi
+    title: Hai kết quả đẹp về tỷ số kép
+    pages: Tr. 41–42
+    url: /thtt/554/08-hai-ket-qua-dep-ve-ty-so-kep/
+  - slug: 09-tieng-anh-qua-cac-bai-toan-95
+    section: Tiếng Anh qua các bài toán
+    title: Tiếng Anh qua các bài toán — Bài số 95 & Bài toán 93
+    pages: Tr. 43
+    url: /thtt/554/09-tieng-anh-qua-cac-bai-toan-95/
+  - slug: 10-nhieu-cach-giai-cho-mot-bai-toan-74
+    section: Nhiều cách giải cho một bài toán
+    title: Nhiều cách giải cho một bài toán — Giải bài toán 74 & Đề bài toán 76
+    pages: Tr. 44–45
+    url: /thtt/554/10-nhieu-cach-giai-cho-mot-bai-toan-74/
+  - slug: 11-du-lich-the-gioi-qua-cac-bai-toan-hay-83
+    section: Du lịch thế giới qua các bài toán hay
+    title: Du lịch thế giới qua các bài toán hay — Bài toán 83 (RMO 1998) & Bài toán 85
+    pages: Tr. 46
+    url: /thtt/554/11-du-lich-the-gioi-qua-cac-bai-toan-hay-83/
+  - slug: 12-sai-lam-o-dau-sao-lai-the-nhi
+    section: Sai lầm ở đâu?
+    title: Sai lầm ở đâu? — Giải đáp số 550 & Sao lại thế nhỉ?
+    pages: Tr. 47
+    url: /thtt/554/12-sai-lam-o-dau-sao-lai-the-nhi/

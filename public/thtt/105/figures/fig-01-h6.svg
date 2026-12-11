@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 300" width="370" height="300" role="img" aria-label="Hình 6: Mạng điện 9 điện trở thứ hai cho cách cắt hình chữ nhật 61x69">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <pattern id="hatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#be123c" stroke-width="1.2" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.7; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.6; fill: rgba(190, 18, 60, 0.07); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-b { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; }
+  </style>
+  <rect class="bg" x="0" y="0" width="370" height="300"/>
+  <line class="accent" x1="180.0" y1="14.0" x2="180.0" y2="40.0" marker-end="url(#arr-red)"/>
+  <line class="accent" x1="195.0" y1="255.0" x2="195.0" y2="286.0" marker-end="url(#arr-red)"/>
+  <path class="main" d="M 180.0 40.0 L 152.4 70.0 L 145.4 69.5 L 147.5 83.5 L 133.4 82.5 L 135.5 96.5 L 121.4 95.5 L 123.6 109.5 L 109.5 108.5 L 111.6 122.5 L 97.5 121.5 L 99.6 135.5 L 92.6 135.0 L 65.0 165.0"/>
+  <text class="lbl-b" x="108.0" y="92.0" text-anchor="middle">25</text>
+  <path class="main" d="M 180.0 40.0 L 183.6 57.3 L 178.6 60.3 L 190.2 61.8 L 180.2 67.8 L 191.7 69.3 L 181.7 75.2 L 193.3 76.8 L 183.3 82.7 L 194.8 84.2 L 184.8 90.2 L 196.4 91.7 L 191.4 94.7 L 195.0 112.0"/>
+  <text class="lbl-b" x="170.0" y="76.0" text-anchor="middle">16</text>
+  <path class="main" d="M 180.0 40.0 L 211.2 73.1 L 210.6 80.5 L 225.3 80.1 L 224.1 94.8 L 238.9 94.5 L 237.6 109.2 L 252.4 108.8 L 251.1 123.5 L 265.9 123.2 L 264.7 137.9 L 279.4 137.5 L 278.8 144.9 L 310.0 178.0"/>
+  <text class="lbl-b" x="262.0" y="98.0" text-anchor="middle">28</text>
+  <path class="main" d="M 195.0 112.0 L 163.8 124.7 L 158.3 121.0 L 155.7 133.9 L 144.8 126.5 L 142.2 139.5 L 131.3 132.0 L 128.7 145.0 L 117.8 137.5 L 115.2 150.5 L 104.3 143.1 L 101.7 156.0 L 96.2 152.3 L 65.0 165.0"/>
+  <text class="lbl-b" x="122.0" y="132.0" text-anchor="middle">9</text>
+  <path class="main" d="M 195.0 112.0 L 195.0 125.4 L 189.5 126.9 L 200.5 129.8 L 189.5 132.7 L 200.5 135.6 L 189.5 138.5 L 200.5 141.5 L 189.5 144.4 L 200.5 147.3 L 189.5 150.2 L 200.5 153.1 L 195.0 154.6 L 195.0 168.0"/>
+  <text class="lbl-b" x="212.0" y="144.0" text-anchor="middle">7</text>
+  <path class="main" d="M 195.0 168.0 L 163.8 167.3 L 160.5 161.7 L 153.5 172.5 L 147.0 161.4 L 140.0 172.2 L 133.5 161.1 L 126.5 171.9 L 120.0 160.8 L 113.0 171.6 L 106.5 160.5 L 99.5 171.3 L 96.2 165.7 L 65.0 165.0"/>
+  <text class="lbl-b" x="128.0" y="184.0" text-anchor="middle">2</text>
+  <path class="main" d="M 195.0 168.0 L 222.6 170.4 L 225.1 176.1 L 232.0 165.7 L 237.1 177.2 L 244.0 166.7 L 249.0 178.2 L 256.0 167.8 L 261.0 179.3 L 267.9 168.8 L 273.0 180.3 L 279.9 169.9 L 282.4 175.6 L 310.0 178.0"/>
+  <text class="lbl-b" x="254.0" y="190.0" text-anchor="middle">5</text>
+  <path class="main" d="M 65.0 165.0 L 96.2 186.6 L 96.4 193.5 L 109.5 189.1 L 110.0 202.8 L 123.0 198.5 L 123.5 212.2 L 136.5 207.8 L 137.0 221.5 L 150.0 217.2 L 150.5 230.9 L 163.6 226.5 L 163.8 233.4 L 195.0 255.0"/>
+  <text class="lbl-b" x="115.0" y="232.0" text-anchor="middle">36</text>
+  <path class="main" d="M 310.0 178.0 L 282.4 196.5 L 276.3 193.9 L 276.5 207.1 L 264.4 201.9 L 264.5 215.1 L 252.4 209.9 L 252.6 223.1 L 240.5 217.9 L 240.6 231.1 L 228.5 225.9 L 228.7 239.1 L 222.6 236.5 L 195.0 255.0"/>
+  <text class="lbl-b" x="268.0" y="236.0" text-anchor="middle">33</text>
+  <circle class="pt" cx="180.0" cy="40.0" r="3.2"/>
+  <circle class="pt" cx="65.0" cy="165.0" r="3.2"/>
+  <circle class="pt" cx="195.0" cy="112.0" r="3.2"/>
+  <circle class="pt" cx="195.0" cy="168.0" r="3.2"/>
+  <circle class="pt" cx="310.0" cy="178.0" r="3.2"/>
+  <circle class="pt" cx="195.0" cy="255.0" r="3.2"/>
+  <text class="lbl" x="197.0" y="38.0" text-anchor="middle">A</text>
+  <text class="lbl" x="212.0" y="260.0" text-anchor="middle">B</text>
+</svg>

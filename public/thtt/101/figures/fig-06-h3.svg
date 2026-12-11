@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 296" width="304" height="296" role="img" aria-label="Hình 3: Các đường chéo đậm liền và đậm đứt xác định 4 vị trí hình vuông 1x1 trong bài toán 4">
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-dashed { stroke: #be123c; stroke-width: 2.0; stroke-dasharray: 6,4; fill: none; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-style: italic; font-weight: 600; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f766e; font-style: italic; font-weight: 600; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #334155; font-style: italic; }
+    .lbl-wt { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13.5px; fill: #be123c; font-weight: 700; }
+  </style>
+  <rect class="bg" width="304" height="296" rx="8"/>
+  <rect x="24" y="20" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="56" y="20" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="88" y="20" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="120" y="20" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="152" y="20" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="184" y="20" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="216" y="20" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="248" y="20" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="24" y="52" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="56" y="52" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="88" y="52" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="120" y="52" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="152" y="52" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="184" y="52" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="216" y="52" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="248" y="52" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="24" y="84" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="56" y="84" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="88" y="84" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="120" y="84" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="152" y="84" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="184" y="84" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="216" y="84" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="248" y="84" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="24" y="116" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="56" y="116" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="88" y="116" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="120" y="116" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="152" y="116" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="184" y="116" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="216" y="116" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="248" y="116" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="24" y="148" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="56" y="148" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="88" y="148" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="120" y="148" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="152" y="148" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="184" y="148" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="216" y="148" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="248" y="148" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="24" y="180" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="56" y="180" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="88" y="180" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="120" y="180" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="152" y="180" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="184" y="180" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="216" y="180" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="248" y="180" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="24" y="212" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="56" y="212" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="88" y="212" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="120" y="212" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="152" y="212" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="184" y="212" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="216" y="212" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="248" y="212" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="24" y="244" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="56" y="244" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="88" y="244" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="120" y="244" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="152" y="244" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="184" y="244" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="216" y="244" width="32" height="32" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="248" y="244" width="32" height="32" fill="#ffffff" stroke="#94a3b8" stroke-width="0.9"/>
+  <rect x="24" y="20" width="256" height="256" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <rect x="88" y="84" width="32" height="32" fill="rgba(190,18,60,0.22)" stroke="#be123c" stroke-width="1.8"/>
+  <rect x="184" y="84" width="32" height="32" fill="rgba(190,18,60,0.22)" stroke="#be123c" stroke-width="1.8"/>
+  <rect x="88" y="180" width="32" height="32" fill="rgba(190,18,60,0.22)" stroke="#be123c" stroke-width="1.8"/>
+  <rect x="184" y="180" width="32" height="32" fill="rgba(190,18,60,0.22)" stroke="#be123c" stroke-width="1.8"/>
+  <line class="main" x1="24" y1="20" x2="280" y2="276"/>
+  <line class="main" x1="120" y1="20" x2="280" y2="180"/>
+  <line class="main" x1="216" y1="20" x2="280" y2="84"/>
+  <line class="main" x1="24" y1="116" x2="184" y2="276"/>
+  <line class="main" x1="24" y1="212" x2="88" y2="276"/>
+  <line class="accent-dashed" x1="24" y1="84" x2="88" y2="20"/>
+  <line class="accent-dashed" x1="24" y1="180" x2="184" y2="20"/>
+  <line class="accent-dashed" x1="24" y1="276" x2="280" y2="20"/>
+  <line class="accent-dashed" x1="120" y1="276" x2="280" y2="116"/>
+  <line class="accent-dashed" x1="216" y1="276" x2="280" y2="212"/>
+</svg>

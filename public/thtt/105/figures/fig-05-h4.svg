@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 230" width="350" height="230" role="img" aria-label="Hình 4: Cái phễu hình nón bán kính miệng r, chiều cao h, đường sinh R">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <pattern id="hatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#be123c" stroke-width="1.2" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.7; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.6; fill: rgba(190, 18, 60, 0.07); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-b { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f172a; font-weight: 600; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #be123c; font-style: italic; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; }
+  </style>
+  <rect class="bg" x="0" y="0" width="350" height="230"/>
+  <ellipse class="main-fill" cx="175" cy="65" rx="100" ry="24"/>
+  <line class="main" x1="75.0" y1="65.0" x2="175.0" y2="205.0"/>
+  <line class="main" x1="275.0" y1="65.0" x2="175.0" y2="205.0"/>
+  <line class="dashed" x1="175.0" y1="65.0" x2="175.0" y2="205.0"/>
+  <line class="accent" x1="175.0" y1="65.0" x2="275.0" y2="65.0"/>
+  <polyline class="ra" points="183.0,65.0 183.0,73.0 175.0,73.0"/>
+  <circle class="pt" cx="175.0" cy="65.0" r="2.8"/>
+  <circle class="pt" cx="175.0" cy="205.0" r="2.8"/>
+  <text class="lbl-red" x="225.0" y="58.0" text-anchor="middle">r</text>
+  <text class="lbl-teal" x="163.0" y="138.0" text-anchor="middle">h</text>
+  <text class="lbl-teal" x="237.0" y="148.0" text-anchor="middle">R</text>
+</svg>

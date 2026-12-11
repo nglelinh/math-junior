@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 255" width="320" height="255">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .ttl { font-style: normal; font-weight: 600; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.05; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.75; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="320" height="255" fill="#ffffff"/>
+<line x1="47.0" y1="50.0" x2="47.0" y2="210.0" class="grid" />
+<text x="47.0" y="144.0" class="num" text-anchor="middle">-3</text>
+<line x1="83.0" y1="50.0" x2="83.0" y2="210.0" class="grid" />
+<text x="83.0" y="144.0" class="num" text-anchor="middle">-2</text>
+<line x1="119.0" y1="50.0" x2="119.0" y2="210.0" class="grid" />
+<text x="119.0" y="144.0" class="num" text-anchor="middle">-1</text>
+<line x1="155.0" y1="50.0" x2="155.0" y2="210.0" class="grid" />
+<line x1="191.0" y1="50.0" x2="191.0" y2="210.0" class="grid" />
+<text x="191.0" y="144.0" class="num" text-anchor="middle">1</text>
+<line x1="227.0" y1="50.0" x2="227.0" y2="210.0" class="grid" />
+<text x="227.0" y="144.0" class="num" text-anchor="middle">2</text>
+<line x1="263.0" y1="50.0" x2="263.0" y2="210.0" class="grid" />
+<text x="263.0" y="144.0" class="num" text-anchor="middle">3</text>
+<line x1="39.0" y1="202.0" x2="271.0" y2="202.0" class="grid" />
+<text x="145.0" y="206.0" class="num" text-anchor="middle">-2</text>
+<line x1="39.0" y1="166.0" x2="271.0" y2="166.0" class="grid" />
+<text x="145.0" y="170.0" class="num" text-anchor="middle">-1</text>
+<line x1="39.0" y1="130.0" x2="271.0" y2="130.0" class="grid" />
+<line x1="39.0" y1="94.0" x2="271.0" y2="94.0" class="grid" />
+<text x="145.0" y="98.0" class="num" text-anchor="middle">1</text>
+<line x1="39.0" y1="58.0" x2="271.0" y2="58.0" class="grid" />
+<text x="145.0" y="62.0" class="num" text-anchor="middle">2</text>
+<line x1="35.0" y1="130.0" x2="279.0" y2="130.0" class="axis" marker-end="url(#arr)"/>
+<line x1="155.0" y1="214.0" x2="155.0" y2="42.0" class="axis" marker-end="url(#arr)"/>
+<text x="281.0" y="144.0" class="lbl" text-anchor="middle">v</text>
+<text x="143.0" y="46.0" class="lbl" text-anchor="middle">u</text>
+<text x="147.0" y="143.0" class="num" text-anchor="middle">0</text>
+<circle cx="155.0" cy="130.0" r="80.5" class="accent"/>
+<line x1="39.8" y1="209.2" x2="227.0" y2="22.0" class="line" />
+<circle cx="191.0" cy="58.0" r="3" class="pt"/>
+<text x="183.0" y="48.0" class="lbl" text-anchor="middle">A</text>
+<circle cx="83.0" cy="166.0" r="3" class="pt"/>
+<text x="71.0" y="172.0" class="lbl" text-anchor="middle">B</text>
+<text x="245.0" y="52.0" class="lbl" text-anchor="middle">d : u − v = 1</text>
+<text x="245.0" y="225.0" class="lbl" text-anchor="middle">(C) : u² + v² = 5</text>
+</svg>

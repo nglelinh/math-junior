@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 215" width="220" height="215">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .ttl { font-style: normal; font-weight: 600; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.05; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.75; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="220" height="215" fill="#ffffff"/>
+<polygon points="110.0,25.0 45.0,85.0 110.0,190.0 175.0,85.0" class="line" fill="none"/>
+<line x1="110.0" y1="25.0" x2="110.0" y2="190.0" class="thin" />
+<line x1="45.0" y1="85.0" x2="175.0" y2="85.0" class="thin" />
+<polyline points="110.0,78.0 117.0,78.0 117.0,85.0" class="thin"/>
+<circle cx="110.0" cy="25.0" r="2.2" class="pt"/>
+<text x="110.0" y="17.0" class="lbl" text-anchor="middle">A</text>
+<circle cx="45.0" cy="85.0" r="2.2" class="pt"/>
+<text x="33.0" y="89.0" class="lbl" text-anchor="middle">B</text>
+<circle cx="110.0" cy="190.0" r="2.2" class="pt"/>
+<text x="110.0" y="205.0" class="lbl" text-anchor="middle">C</text>
+<circle cx="175.0" cy="85.0" r="2.2" class="pt"/>
+<text x="187.0" y="89.0" class="lbl" text-anchor="middle">D</text>
+<circle cx="110.0" cy="85.0" r="2.2" class="pt"/>
+<text x="120.0" y="97.0" class="lbl" text-anchor="middle">O</text>
+</svg>
