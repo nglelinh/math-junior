@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 315" width="260" height="315" font-family="Georgia, 'Times New Roman', serif" font-size="14">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="124.00" y1="17.00" x2="90.00" y2="187.00" stroke="#111827" stroke-width="1.5"/>
+  <line x1="90.00" y1="187.00" x2="206.00" y2="192.00" stroke="#111827" stroke-width="1.5"/>
+  <line x1="206.00" y1="192.00" x2="124.00" y2="17.00" stroke="#111827" stroke-width="1.5"/>
+  <line x1="90.00" y1="187.00" x2="165.00" y2="104.50" stroke="#111827" stroke-width="1.5"/>
+  <line x1="206.00" y1="192.00" x2="107.00" y2="102.00" stroke="#111827" stroke-width="1.5"/>
+  <line x1="124.00" y1="17.00" x2="172.00" y2="362.00" stroke="#111827" stroke-width="1.5"/>
+  <line x1="90.00" y1="187.00" x2="172.00" y2="362.00" stroke="#111827" stroke-width="1.5"/>
+  <line x1="206.00" y1="192.00" x2="172.00" y2="362.00" stroke="#111827" stroke-width="1.5"/>
+  <polyline points="135.29,137.18 140.47,141.89 145.18,136.71" fill="none" stroke="#111827" stroke-width="1"/>
+  <circle cx="124.00" cy="17.00" r="2.3" fill="#111827"/>
+  <circle cx="90.00" cy="187.00" r="2.3" fill="#111827"/>
+  <circle cx="206.00" cy="192.00" r="2.3" fill="#111827"/>
+  <circle cx="140.00" cy="132.00" r="2.3" fill="#111827"/>
+  <circle cx="148.00" cy="189.50" r="2.3" fill="#111827"/>
+  <circle cx="165.00" cy="104.50" r="2.3" fill="#111827"/>
+  <circle cx="107.00" cy="102.00" r="2.3" fill="#111827"/>
+  <circle cx="172.00" cy="362.00" r="2.3" fill="#111827"/>
+  <text x="124.00" y="9.00" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">A</text>
+  <text x="78.00" y="191.00" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">B</text>
+  <text x="218.00" y="196.00" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">C</text>
+  <text x="128.00" y="136.00" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">G</text>
+  <text x="138.00" y="205.50" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">M</text>
+  <text x="177.00" y="102.50" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">N</text>
+  <text x="95.00" y="100.00" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">P</text>
+  <text x="182.00" y="376.00" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">Q</text>
+</svg>

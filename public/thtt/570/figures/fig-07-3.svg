@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 235" width="330" height="235" font-family="Georgia, 'Times New Roman', serif" font-size="14">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="95.00" y1="50.00" x2="70.00" y2="145.00" stroke="#111827" stroke-width="1.5"/>
+  <line x1="70.00" y1="145.00" x2="180.00" y2="145.00" stroke="#111827" stroke-width="1.5"/>
+  <line x1="180.00" y1="145.00" x2="95.00" y2="50.00" stroke="#111827" stroke-width="1.5"/>
+  <line x1="70.00" y1="43.42" x2="70.00" y2="243.42" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="70.00" y1="243.42" x2="242.73" y2="88.88" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="242.73" y1="88.88" x2="70.00" y2="43.42" stroke="#1d4ed8" stroke-width="1.5"/>
+  <polyline points="93.22,56.77 86.45,54.99 88.23,48.22" fill="none" stroke="#111827" stroke-width="1"/>
+  <polyline points="77.00,145.00 77.00,152.00 70.00,152.00" fill="none" stroke="#111827" stroke-width="1"/>
+  <polyline points="175.33,139.78 180.55,135.12 185.22,140.33" fill="none" stroke="#111827" stroke-width="1"/>
+  <circle cx="95.00" cy="50.00" r="2.3" fill="#111827"/>
+  <circle cx="70.00" cy="145.00" r="2.3" fill="#111827"/>
+  <circle cx="180.00" cy="145.00" r="2.3" fill="#111827"/>
+  <circle cx="70.00" cy="43.42" r="2.3" fill="#111827"/>
+  <circle cx="70.00" cy="243.42" r="2.3" fill="#111827"/>
+  <circle cx="242.73" cy="88.88" r="2.3" fill="#111827"/>
+  <text x="99.00" y="40.00" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">A</text>
+  <text x="58.00" y="147.00" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">B</text>
+  <text x="192.00" y="155.00" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">C</text>
+  <text x="60.00" y="37.42" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">D</text>
+  <text x="60.00" y="255.42" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">E</text>
+  <text x="254.73" y="92.88" font-size="14" text-anchor="middle" fill="#111827" font-style="italic">F</text>
+  <text x="72.50" y="97.50" font-size="13" text-anchor="middle" fill="#111827" font-style="italic">c</text>
+  <text x="125.00" y="137.00" font-size="13" text-anchor="middle" fill="#111827" font-style="italic">a</text>
+  <text x="149.50" y="97.50" font-size="13" text-anchor="middle" fill="#111827" font-style="italic">b</text>
+  <text x="172.86" y="59.44" font-size="12" text-anchor="middle" fill="#111827">(a)</text>
+  <text x="52.00" y="108.21" font-size="12" text-anchor="middle" fill="#111827">(b)</text>
+  <text x="135.00" y="208.21" font-size="12" text-anchor="middle" fill="#111827">(c)</text>
+</svg>

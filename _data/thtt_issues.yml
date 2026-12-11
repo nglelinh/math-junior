@@ -2984,3 +2984,299 @@ issues:
     title: Sai lầm ở đâu? — Giải đáp số 558 & Bài toán xác suất
     pages: Tr. 47, 46
     url: /thtt/562/13-sai-lam-o-dau/
+- issue: 569
+  volume: 61
+  month: 11
+  year: 2024
+  pages: 52
+  title: Toán học và Tuổi trẻ — Số 569 (11/2024)
+  url: /thtt/569/
+  cover: /public/thtt/569/photos/cover.webp
+  articles:
+  - slug: 01-su-dung-dong-du-de-giai-toan
+    section: Dành cho Trung học Cơ sở
+    title: Sử dụng đồng dư để giải toán
+    pages: Tr. 1–5
+    url: /thtt/569/01-su-dung-dong-du-de-giai-toan/
+  - slug: 02-huong-dan-giai-de-thi-tuyen-sinh-lop-10-chuyen-le-quy-don-binh-dinh-2024-2025
+    section: Hướng dẫn giải đề thi tuyển sinh vào lớp 10
+    title: Hướng dẫn giải đề thi tuyển sinh vào lớp 10, THPT chuyên Lê Quý Đôn, Bình Định, năm học 2024–2025
+    pages: Tr. 6–9, 13
+    url: /thtt/569/02-huong-dan-giai-de-thi-tuyen-sinh-lop-10-chuyen-le-quy-don-binh-dinh-2024-2025/
+  - slug: 03-de-thi-tuyen-sinh-lop-10-chuyen-bac-ninh-2024-2025
+    section: Đề thi tuyển sinh vào lớp 10
+    title: Đề thi tuyển sinh vào lớp 10, THPT chuyên Bắc Ninh, năm học 2024–2025
+    pages: Tr. 10
+    url: /thtt/569/03-de-thi-tuyen-sinh-lop-10-chuyen-bac-ninh-2024-2025/
+  - slug: 04-thu-suc-truoc-ky-thi-thptqg-de-so-1
+    section: Thử sức trước kỳ thi THPTQG
+    title: Thử sức trước kỳ thi THPT Quốc gia năm 2025 — Đề số 1
+    pages: Tr. 11–13
+    url: /thtt/569/04-thu-suc-truoc-ky-thi-thptqg-de-so-1/
+  - slug: 05-bai-toan-gtln-gtnn-ham-so-chua-dau-gia-tri-tuyet-doi
+    section: Diễn đàn dạy học toán
+    title: Bài toán về giá trị lớn nhất, giá trị nhỏ nhất của hàm số chứa dấu giá trị tuyệt đối (Kỳ 1)
+    pages: Tr. 14–17
+    url: /thtt/569/05-bai-toan-gtln-gtnn-ham-so-chua-dau-gia-tri-tuyet-doi/
+  - slug: 06-de-ra-ky-nay-569
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (T1/569 – T12/569, L1/569 – L2/569) & Problems in This Issue
+    pages: Tr. 18–19, 38
+    url: /thtt/569/06-de-ra-ky-nay-569/
+  - slug: 07-giai-bai-ki-truoc-565
+    section: Giải bài kì trước
+    title: Giải bài kì trước (T1/565 – T12/565, L1/565 – L2/565)
+    pages: Tr. 20–28
+    url: /thtt/569/07-giai-bai-ki-truoc-565/
+  - slug: 08-mot-mo-rong-nho-cua-bat-dang-thuc-ptolemy-va-ap-dung
+    section: Bạn đọc tìm tòi
+    title: Một mở rộng nhỏ của bất đẳng thức Ptolemy và áp dụng
+    pages: Tr. 29–31
+    url: /thtt/569/08-mot-mo-rong-nho-cua-bat-dang-thuc-ptolemy-va-ap-dung/
+  - slug: 09-bo-de-lien-quan-den-duong-tron-noi-tiep-va-duong-tron-ngoai-tiep
+    section: Phương pháp giải toán
+    title: Bổ đề liên quan đến đường tròn nội tiếp và đường tròn ngoại tiếp
+    pages: Tr. 32–38
+    url: /thtt/569/09-bo-de-lien-quan-den-duong-tron-noi-tiep-va-duong-tron-ngoai-tiep/
+  - slug: 10-tieng-anh-qua-cac-bai-toan-110
+    section: Tiếng Anh qua các bài toán
+    title: Tiếng Anh qua các bài toán — Bài số 110 & Bài dịch số 108
+    pages: Tr. 39
+    url: /thtt/569/10-tieng-anh-qua-cac-bai-toan-110/
+  - slug: 11-ket-qua-cuoc-thi-giai-toan-va-vat-ly-2023-2024
+    section: Kết quả Cuộc thi giải Toán và Vật lý
+    title: Kết quả Cuộc thi giải Toán và Vật lý trên Toán học và Tuổi trẻ năm học 2023–2024
+    pages: Tr. 40–41
+    url: /thtt/569/11-ket-qua-cuoc-thi-giai-toan-va-vat-ly-2023-2024/
+  - slug: 12-nhieu-cach-giai-cho-mot-bai-toan-89
+    section: Nhiều cách giải cho một bài toán
+    title: Nhiều cách giải cho một bài toán — Giải bài toán 89 & Đề bài toán 91
+    pages: Tr. 42–45
+    url: /thtt/569/12-nhieu-cach-giai-cho-mot-bai-toan-89/
+  - slug: 13-du-lich-the-gioi-qua-cac-bai-toan-hay-97
+    section: Du lịch thế giới qua các bài toán hay
+    title: Du lịch thế giới qua các bài toán hay — Giải bài toán 97 & Đề bài toán 99
+    pages: Tr. 46
+    url: /thtt/569/13-du-lich-the-gioi-qua-cac-bai-toan-hay-97/
+  - slug: 14-sai-lam-o-dau
+    section: Sai lầm ở đâu?
+    title: Sai lầm ở đâu? — Giải đáp số 565 & Bài toán tổ hợp
+    pages: Tr. 47, 45
+    url: /thtt/569/14-sai-lam-o-dau/
+- issue: 570
+  volume: 61
+  month: 12
+  year: 2024
+  pages: 52
+  title: Toán học và Tuổi trẻ — Số 570 (12/2024)
+  url: /thtt/570/
+  cover: /public/thtt/570/photos/cover.webp
+  articles:
+  - slug: 01-ky-thuat-su-dung-dong-nhat-he-so-trong-giai-he-phuong-trinh
+    section: Dành cho Trung học Cơ sở
+    title: Kỹ thuật sử dụng đồng nhất hệ số trong giải hệ phương trình
+    pages: Tr. 1–4
+    url: /thtt/570/01-ky-thuat-su-dung-dong-nhat-he-so-trong-giai-he-phuong-trinh/
+  - slug: 02-huong-dan-giai-de-thi-tuyen-sinh-lop-10-chuyen-bac-ninh-2024-2025
+    section: Đề thi và Lời giải
+    title: Hướng dẫn giải đề thi tuyển sinh vào lớp 10 THPT chuyên Bắc Ninh năm học 2024–2025
+    pages: Tr. 5–8
+    url: /thtt/570/02-huong-dan-giai-de-thi-tuyen-sinh-lop-10-chuyen-bac-ninh-2024-2025/
+  - slug: 03-de-thi-hsg-lop-9-tp-quang-ngai-2023-2024
+    section: Đề thi và Lời giải
+    title: Đề thi chọn học sinh giỏi lớp 9 TP. Quảng Ngãi năm học 2023–2024
+    pages: Tr. 9
+    url: /thtt/570/03-de-thi-hsg-lop-9-tp-quang-ngai-2023-2024/
+  - slug: 04-huong-dan-giai-de-so-1-thu-suc-truoc-ky-thi-thptqg
+    section: Thử sức trước kỳ thi THPT Quốc gia
+    title: Hướng dẫn giải đề số 1 — Thử sức trước kỳ thi THPT Quốc gia năm 2025
+    pages: Tr. 10–14
+    url: /thtt/570/04-huong-dan-giai-de-so-1-thu-suc-truoc-ky-thi-thptqg/
+  - slug: 05-bai-toan-ve-gtln-gtnn-ham-so-co-chua-dau-gia-tri-tuyet-doi-ky-2
+    section: Diễn đàn dạy học toán
+    title: Bài toán về giá trị lớn nhất, giá trị nhỏ nhất của hàm số có chứa dấu giá trị tuyệt đối (kỳ 2)
+    pages: Tr. 15–19
+    url: /thtt/570/05-bai-toan-ve-gtln-gtnn-ham-so-co-chua-dau-gia-tri-tuyet-doi-ky-2/
+  - slug: 06-de-ra-ky-nay-570
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (T1/570 – T12/570, L1/570 – L2/570)
+    pages: Tr. 20–21, 31
+    url: /thtt/570/06-de-ra-ky-nay-570/
+  - slug: 07-giai-bai-ky-truoc-566
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (T1/566 – T12/566, L1/566 – L2/566)
+    pages: Tr. 22–31
+    url: /thtt/570/07-giai-bai-ky-truoc-566/
+  - slug: 08-to-mau-diem-trong-bai-toan-to-hop
+    section: Phương pháp giải toán
+    title: Tô màu điểm trong bài toán tổ hợp
+    pages: Tr. 32–42
+    url: /thtt/570/08-to-mau-diem-trong-bai-toan-to-hop/
+  - slug: 09-tieng-anh-qua-cac-bai-toan-111
+    section: Tiếng Anh qua các bài toán
+    title: Tiếng Anh qua các bài toán — Bài số 111 & Bài dịch số 109
+    pages: Tr. 43
+    url: /thtt/570/09-tieng-anh-qua-cac-bai-toan-111/
+  - slug: 10-nhieu-cach-giai-cho-mot-bai-toan-90
+    section: Nhiều cách giải cho một bài toán
+    title: Nhiều cách giải cho một bài toán — Giải bài toán 90 & Đề bài toán 92
+    pages: Tr. 44
+    url: /thtt/570/10-nhieu-cach-giai-cho-mot-bai-toan-90/
+  - slug: 11-ket-qua-cuoc-thi-viet-chuyen-de-toan-chao-mung-60-nam-thtt
+    section: Thông tin — Sự kiện
+    title: Kết quả cuộc thi Viết chuyên đề toán chào mừng 60 năm Toán học và Tuổi trẻ (1964–2024)
+    pages: Tr. 45
+    url: /thtt/570/11-ket-qua-cuoc-thi-viet-chuyen-de-toan-chao-mung-60-nam-thtt/
+  - slug: 12-du-lich-the-gioi-qua-cac-bai-toan-hay-98
+    section: Du lịch thế giới qua các bài toán hay
+    title: Du lịch thế giới qua các bài toán hay — Giải bài toán 98 & Đề bài toán 100
+    pages: Tr. 46
+    url: /thtt/570/12-du-lich-the-gioi-qua-cac-bai-toan-hay-98/
+  - slug: 13-sai-lam-o-dau
+    section: Sai lầm ở đâu?
+    title: Sai lầm ở đâu? — Giải đáp số 566 & Kết quả nào?
+    pages: Tr. 47
+    url: /thtt/570/13-sai-lam-o-dau/
+- issue: 574
+  volume: 62
+  month: 4
+  year: 2025
+  pages: 53
+  title: Toán học và Tuổi trẻ — Số 574 (4/2025)
+  url: /thtt/574/
+  cover: /public/thtt/574/photos/cover.webp
+  articles:
+  - slug: 01-ung-dung-mot-bai-toan-hinh-hoc-trong-chung-minh-bat-dang-thuc
+    section: Dành cho Trung học Cơ sở
+    title: Ứng dụng một bài toán hình học trong chứng minh bất đẳng thức
+    pages: Tr. 1–7
+    url: /thtt/574/01-ung-dung-mot-bai-toan-hinh-hoc-trong-chung-minh-bat-dang-thuc/
+  - slug: 02-huong-dan-giai-de-thi-hsg-lop-9-ha-noi-2024-2025
+    section: Đề thi & Hướng dẫn giải
+    title: Hướng dẫn giải đề thi chọn học sinh giỏi Thành phố Hà Nội lớp 9 cấp THCS, năm học 2024 – 2025
+    pages: Tr. 8–10
+    url: /thtt/574/02-huong-dan-giai-de-thi-hsg-lop-9-ha-noi-2024-2025/
+  - slug: 03-de-thi-hsg-toan-9-thanh-hoa-2024-2025
+    section: Đề thi học sinh giỏi
+    title: Đề thi chọn học sinh giỏi Toán 9 tỉnh Thanh Hóa, năm học 2024 – 2025
+    pages: Tr. 11
+    url: /thtt/574/03-de-thi-hsg-toan-9-thanh-hoa-2024-2025/
+  - slug: 04-thu-suc-truoc-ky-thi-thptqg-de-so-4
+    section: Thử sức trước kỳ thi
+    title: Thử sức trước kỳ thi tốt nghiệp THPT năm 2025 — Đề số 4
+    pages: Tr. 12–14
+    url: /thtt/574/04-thu-suc-truoc-ky-thi-thptqg-de-so-4/
+  - slug: 05-tu-bai-toan-tu-luan-xay-dung-cau-hoi-dang-thuc-2-thpt-2025
+    section: Diễn đàn dạy học toán
+    title: Từ bài toán tự luận xây dựng câu hỏi theo dạng thức 2 trong cấu trúc đề thi tốt nghiệp THPT từ năm 2025
+    pages: Tr. 15–20, 42
+    url: /thtt/574/05-tu-bai-toan-tu-luan-xay-dung-cau-hoi-dang-thuc-2-thpt-2025/
+  - slug: 06-de-ra-ky-nay-574
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (T1/574 – T12/574, L1/574 – L2/574) & Problems in This Issue
+    pages: Tr. 21–23
+    url: /thtt/574/06-de-ra-ky-nay-574/
+  - slug: 07-giai-bai-ky-truoc-570
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (T1/570 – T12/570, L1/570 – L2/570)
+    pages: Tr. 24–32
+    url: /thtt/574/07-giai-bai-ky-truoc-570/
+  - slug: 08-day-so-nghich-dao
+    section: Bạn đọc tìm tòi
+    title: Dãy số nghịch đảo
+    pages: Tr. 33–35
+    url: /thtt/574/08-day-so-nghich-dao/
+  - slug: 09-tim-gioi-han-cua-day-so-ky-2
+    section: Phương pháp giải toán
+    title: Tìm giới hạn của dãy số (kỳ 2)
+    pages: Tr. 36–42
+    url: /thtt/574/09-tim-gioi-han-cua-day-so-ky-2/
+  - slug: 10-tieng-anh-qua-cac-bai-toan-115
+    section: Tiếng Anh qua các bài toán
+    title: Tiếng Anh qua các bài toán — Bài số 115 & Bài dịch số 113
+    pages: Tr. 43
+    url: /thtt/574/10-tieng-anh-qua-cac-bai-toan-115/
+  - slug: 11-nhieu-cach-giai-cho-mot-bai-toan-94
+    section: Nhiều cách giải cho một bài toán
+    title: Nhiều cách giải cho một bài toán — Giải bài toán 94 & Đề bài toán 96
+    pages: Tr. 44–45
+    url: /thtt/574/11-nhieu-cach-giai-cho-mot-bai-toan-94/
+  - slug: 12-du-lich-the-gioi-qua-cac-bai-toan-hay-102
+    section: Du lịch thế giới qua các bài toán hay
+    title: Du lịch thế giới qua các bài toán hay — Giải bài toán 102 & Đề bài toán 104
+    pages: Tr. 46
+    url: /thtt/574/12-du-lich-the-gioi-qua-cac-bai-toan-hay-102/
+  - slug: 13-sai-lam-o-dau
+    section: Sai lầm ở đâu?
+    title: Sai lầm ở đâu? — Giải đáp số 570 & Kết quả có đúng không?
+    pages: Tr. 47, 45
+    url: /thtt/574/13-sai-lam-o-dau/
+- issue: 576
+  volume: 62
+  month: 6
+  year: 2025
+  pages: 52
+  title: Toán học và Tuổi trẻ — Số 576 (6/2025)
+  url: /thtt/576/
+  cover: /public/thtt/576/photos/cover.webp
+  articles:
+  - slug: 01-mot-cach-hoc-toan
+    section: Dành cho Trung học Cơ sở
+    title: Một cách học toán
+    pages: Tr. 1–4
+    url: /thtt/576/01-mot-cach-hoc-toan/
+  - slug: 02-huong-dan-giai-de-thi-hsg-lop-9-nam-dinh-2024-2025
+    section: Đề thi & Lời giải
+    title: Hướng dẫn giải đề thi chọn học sinh giỏi môn Toán, lớp 9, tỉnh Nam Định, năm học 2024–2025
+    pages: Tr. 5–9
+    url: /thtt/576/02-huong-dan-giai-de-thi-hsg-lop-9-nam-dinh-2024-2025/
+  - slug: 03-thu-suc-truoc-ky-thi-thpt-2025-huong-dan-de-5
+    section: Thử sức trước kỳ thi THPTQG
+    title: Thử sức trước kỳ thi tốt nghiệp THPT năm 2025 — Hướng dẫn giải đề số 5
+    pages: Tr. 10–13
+    url: /thtt/576/03-thu-suc-truoc-ky-thi-thpt-2025-huong-dan-de-5/
+  - slug: 04-xac-suat-co-dieu-kien-ky-2
+    section: Diễn đàn dạy học toán
+    title: Xác suất có điều kiện (kỳ 2)
+    pages: Tr. 14–17
+    url: /thtt/576/04-xac-suat-co-dieu-kien-ky-2/
+  - slug: 05-de-ra-ky-nay-576
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (T1/576 – T12/576, L1/576 – L2/576) & Problems in This Issue
+    pages: Tr. 18–19, 47
+    url: /thtt/576/05-de-ra-ky-nay-576/
+  - slug: 06-giai-bai-ky-truoc-572
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (T1/572 – T12/572, L1/572 – L2/572)
+    pages: Tr. 20–28
+    url: /thtt/576/06-giai-bai-ky-truoc-572/
+  - slug: 07-qua-trinh-hinh-thanh-co-so-cua-giai-tich-toan-hoc-co-dien
+    section: Lịch sử toán học
+    title: Quá trình hình thành cơ sở của Giải tích toán học cổ điển
+    pages: Tr. 29–34
+    url: /thtt/576/07-qua-trinh-hinh-thanh-co-so-cua-giai-tich-toan-hoc-co-dien/
+  - slug: 08-quy-tac-x
+    section: Phương pháp giải toán
+    title: Quy tắc X
+    pages: Tr. 35–40, 41
+    url: /thtt/576/08-quy-tac-x/
+  - slug: 09-tieng-anh-qua-cac-bai-toan-117
+    section: Tiếng Anh qua các bài toán
+    title: Tiếng Anh qua các bài toán — Bài số 117 & Bài dịch số 115
+    pages: Tr. 41
+    url: /thtt/576/09-tieng-anh-qua-cac-bai-toan-117/
+  - slug: 10-nhieu-cach-giai-cho-mot-bai-toan-96
+    section: Nhiều cách giải cho một bài toán
+    title: Nhiều cách giải cho một bài toán — Giải bài toán 96 & Đề bài toán 98
+    pages: Tr. 42–44
+    url: /thtt/576/10-nhieu-cach-giai-cho-mot-bai-toan-96/
+  - slug: 11-du-lich-the-gioi-qua-cac-bai-toan-hay-104
+    section: Du lịch thế giới qua các bài toán hay
+    title: Du lịch thế giới qua các bài toán hay — Giải bài toán 104 & Đề bài toán 106
+    pages: Tr. 45
+    url: /thtt/576/11-du-lich-the-gioi-qua-cac-bai-toan-hay-104/
+  - slug: 12-sai-lam-o-dau
+    section: Sai lầm ở đâu?
+    title: Sai lầm ở đâu? — Giải đáp số 572 & Xác suất để 2 rôbốt gặp nhau?
+    pages: Tr. 46–47
+    url: /thtt/576/12-sai-lam-o-dau/
