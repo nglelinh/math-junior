@@ -39,6 +39,13 @@ Hãy tưởng tượng bạn cầm một tấm kính phẳng trong không gian v
   $$A(x - x_0) + B(y - y_0) + C(z - z_0) = 0.$$
 - Nếu đề bài không cho sẵn cây đinh $\vec{n}$ mà cho **hai vector chỉ phương** $\vec{u}, \vec{v}$ không cùng phương nằm trên mặt phẳng (ví dụ $\overrightarrow{AB}$ và $\overrightarrow{AC}$ khi biết $3$ điểm $A, B, C$), ta dùng **tích có hướng** $\vec{n} = [\vec{u}, \vec{v}]$ để dựng ngay một vector vuông góc với cả hai!
 
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5501-plane-equation.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5501-plane-equation.vtt">
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">

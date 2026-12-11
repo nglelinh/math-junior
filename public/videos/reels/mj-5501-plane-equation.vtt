@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:06.848
+Hãy tưởng tượng một tấm kính phẳng trong không gian và một cây đinh cắm thẳng đứng vuông góc với mặt kính: đó là vectơ pháp tuyến n.
+
+2
+00:00:09.400 --> 00:00:14.536
+Khi ta nghiêng cây đinh n theo hướng nào, cả tấm kính tự động xoay theo để luôn giữ vuông góc với n.
+
+3
+00:00:17.200 --> 00:00:23.075
+Nhưng có vô số tấm kính song song cùng vuông góc với n. Để chọn duy nhất một mặt phẳng, ta ghim nó qua điểm M không.
+
+4
+00:00:25.800 --> 00:00:30.945
+Bây giờ, lấy một điểm M bất kì di chuyển trên tấm kính. Vectơ M không M luôn nằm gọn trong mặt phẳng.
+
+5
+00:00:33.400 --> 00:00:37.627
+Vì thế nó luôn vuông góc với pháp tuyến n, nghĩa là tích vô hướng n chấm M không M bằng không.
+
+6
+00:00:40.800 --> 00:00:46.583
+Khai triển tích vô hướng ấy ra, ta thu được ngay phương trình tổng quát A x cộng B y cộng C z cộng D bằng không.

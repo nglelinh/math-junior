@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:06.234
+Khác với mặt phẳng cần vectơ vuông góc, một đường thẳng trong không gian được dẫn hướng bởi vectơ chỉ phương u nằm dọc theo nó.
+
+2
+00:00:09.400 --> 00:00:15.241
+Bắt đầu từ một điểm cố định M không, muốn tới bất kì điểm M nào trên đường thẳng, ta chỉ cần bước t lần theo vectơ u.
+
+3
+00:00:18.000 --> 00:00:22.934
+Khi tham số t thay đổi liên tục từ âm sang dương, điểm M lướt trọn vẹn suốt chiều dài đường thẳng d.
+
+4
+00:00:26.000 --> 00:00:31.919
+Tách theo từng trục x, y, z, ta có ngay phương trình tham số: mọi điểm trên đường thẳng thu gọn về đúng một ẩn t.
+
+5
+00:00:34.600 --> 00:00:40.202
+Khi cả ba thành phần a, b, c đều khác không, rút t rồi cho bằng nhau sẽ ra phương trình chính tắc quen thuộc.
+
+6
+00:00:42.400 --> 00:00:46.605
+Đó là bí quyết tham số hóa: biến một điểm ba tọa độ thành một biến số duy nhất t.

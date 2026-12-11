@@ -42,6 +42,13 @@ Nếu dựng hình chiếu vuông góc trong không gian 3D bằng hình học c
    - Hai mặt phẳng có cặp VTPT $(\vec{n}_1, \vec{n}_2)$ cùng **vuông góc** với hai mặt, khi xoay cả hai đi $90^\circ$ thì góc giữa hai mặt vẫn bằng góc (nhọn) giữa hai VTPT $\implies$ dùng $\cos$.
    - Riêng **đường thẳng $d$ (VTCP $\vec{u}$)** và **mặt phẳng $(P)$ (VTPT $\vec{n}$)**: một vector thì **nằm dọc** theo $d$, một vector lại **đâm vuông góc** vào $(P)$! Góc giữa $\vec{u}$ và $\vec{n}$ và góc $\varphi = (d, (P))$ là **hai góc phụ nhau** (cộng lại bằng $90^\circ$). Vì $\sin\varphi = \cos(90^\circ - \varphi)$, ta thu được ngay công thức **$\sin$**!
 
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5503-angle-formulas.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5503-angle-formulas.vtt">
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-theorem" markdown="1">
