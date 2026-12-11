@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="360" height="270">
+  <rect width="360" height="270" fill="#ffffff"/>
+  <!-- Subtle grid -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="85" y1="20" x2="85" y2="250"/>
+    <line x1="180" y1="20" x2="180" y2="250"/>
+    <line x1="275" y1="20" x2="275" y2="250"/>
+    <line x1="40" y1="130" x2="320" y2="130"/>
+    <line x1="40" y1="35" x2="320" y2="35"/>
+  </g>
+  <!-- Axes -->
+  <line x1="35" y1="225" x2="325" y2="225" stroke="#475569" stroke-width="1.4"/>
+  <line x1="180" y1="252" x2="180" y2="22" stroke="#475569" stroke-width="1.4"/>
+  <!-- Triangle A1B1C1 -->
+  <polygon points="85.0,225.0 275.0,225.0 180.0,60.5" fill="#fef2f2" fill-opacity="0.55" stroke="#b91c1c" stroke-width="2.2"/>
+  <!-- Points -->
+  <circle cx="180" cy="225" r="3.2" fill="#0f172a"/>
+  <circle cx="85.0" cy="225.0" r="3.2" fill="#b91c1c"/>
+  <circle cx="275.0" cy="225.0" r="3.2" fill="#b91c1c"/>
+  <circle cx="180.0" cy="60.5" r="3.2" fill="#b91c1c"/>
+  <!-- Labels -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#0f172a">
+    <text x="61.0" y="247.0">A<tspan dy="4" font-size="12" font-style="normal">1</tspan></text>
+    <text x="164" y="247">O</text>
+    <text x="283.0" y="247.0">B<tspan dy="4" font-size="12" font-style="normal">1</tspan></text>
+    <text x="190.0" y="64.5">C<tspan dy="4" font-size="12" font-style="normal">1</tspan></text>
+  </g>
+</svg>

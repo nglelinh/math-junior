@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+      .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+  <!-- Tam giác ABI:
+       B = (50, 215), I = (270, 215) => độ dài BI = 220
+       G chia BI theo tỉ số BG = 2GI => G = (50 + 220*2/3, 215) = (196.7, 215)
+       A = (145, 45), H = (145, 215) (AH vuông góc BI)
+  -->
+  <polygon points="145,45 50,215 270,215" class="line"/>
+  <line x1="145" y1="45" x2="145" y2="215" class="line"/>
+  <line x1="145" y1="45" x2="196.7" y2="215" class="line"/>
+
+  <!-- Ký hiệu vuông góc tại H -->
+  <polyline points="145,204 156,204 156,215" class="thin"/>
+
+  <!-- Điểm -->
+  <circle cx="145" cy="45" r="2.6" class="pt"/>
+  <circle cx="50" cy="215" r="2.6" class="pt"/>
+  <circle cx="270" cy="215" r="2.6" class="pt"/>
+  <circle cx="145" cy="215" r="2.6" class="pt"/>
+  <circle cx="196.7" cy="215" r="2.6" class="pt"/>
+
+  <!-- Nhãn -->
+  <text x="140" y="34" class="lbl">A</text>
+  <text x="42" y="236" class="lbl">B</text>
+  <text x="139" y="236" class="lbl">H</text>
+  <text x="191" y="236" class="lbl">G</text>
+  <text x="268" y="236" class="lbl">I</text>
+</svg>

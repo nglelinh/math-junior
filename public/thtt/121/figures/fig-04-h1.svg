@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 212" width="260" height="212">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <line class="thin" x1="44" y1="176" x2="44" y2="40"/>
+  <line class="thin" x1="44" y1="176" x2="180" y2="176"/>
+  <line class="thin" x1="78" y1="176" x2="78" y2="40"/>
+  <line class="thin" x1="44" y1="142" x2="180" y2="142"/>
+  <line class="thin" x1="112" y1="176" x2="112" y2="40"/>
+  <line class="thin" x1="44" y1="108" x2="180" y2="108"/>
+  <line class="thin" x1="146" y1="176" x2="146" y2="40"/>
+  <line class="thin" x1="44" y1="74" x2="180" y2="74"/>
+  <line class="thin" x1="180" y1="176" x2="180" y2="40"/>
+  <line class="thin" x1="44" y1="40" x2="180" y2="40"/>
+  <line class="line" x1="44" y1="176" x2="226" y2="176"/>
+  <polygon class="dot" points="228,176 220,172.5 220,179.5"/>
+  <line class="line" x1="44" y1="176" x2="44" y2="8"/>
+  <polygon class="dot" points="44,6 40.5,14 47.5,14"/>
+  <line class="accent" x1="44" y1="40" x2="180" y2="176"/>
+  <circle class="dot" cx="180" cy="40" r="2.6"/>
+  <circle class="dot" cx="44" cy="40" r="2.4"/>
+  <circle class="dot" cx="180" cy="176" r="2.4"/>
+  <text class="lbl" x="32" y="192" text-anchor="middle">O</text>
+  <text class="lbl" x="30" y="45" text-anchor="middle">B</text>
+  <text class="lbl" x="180" y="194" text-anchor="middle">C</text>
+  <text class="lbl" x="182" y="30" text-anchor="middle">M</text>
+  <text class="lbl" x="224" y="193" text-anchor="middle">x</text>
+  <text class="lbl" x="30" y="18" text-anchor="middle">y</text>
+</svg>

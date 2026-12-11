@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 320" width="350" height="320" role="img" aria-label="Hình 1: Tam giác OA1B1 đồng dạng OA2B2 với O cố định">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.7; fill: rgba(15, 118, 110, 0.06); stroke-linejoin: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.6; fill: rgba(190, 18, 60, 0.07); stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,3.5; fill: none; }
+    .ra { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .arc { stroke: #be123c; stroke-width: 1.15; fill: none; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #0f172a; font-style: italic; }
+    .lbl-ang { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #be123c; font-style: italic; }
+  </style>
+  <rect class="bg" x="0" y="0" width="350" height="320"/>
+  <line class="aux" x1="309.0" y1="77.8" x2="242.2" y2="303.2"/>
+  <line class="aux" x1="196.0" y1="-16.8" x2="250.4" y2="179.3"/>
+  <line class="main" x1="45.0" y1="165.0" x2="295.0" y2="125.0"/>
+  <line class="main" x1="45.0" y1="165.0" x2="255.0" y2="260.0"/>
+  <line class="accent" x1="45.0" y1="165.0" x2="207.2" y2="23.6"/>
+  <line class="accent" x1="45.0" y1="165.0" x2="239.2" y2="138.9"/>
+  <line class="blue" x1="295.0" y1="125.0" x2="207.2" y2="23.6"/>
+  <line class="blue" x1="255.0" y1="260.0" x2="239.2" y2="138.9"/>
+  <path class="arc" d="M 66.1 146.6 A 28.0 28.0 0 0 1 72.6 160.6"/>
+  <path class="arc" d="M 80.7 160.2 A 36.0 36.0 0 0 1 77.8 179.8"/>
+  <circle class="pt" cx="45.0" cy="165.0" r="2.6"/>
+  <circle class="pt" cx="295.0" cy="125.0" r="2.6"/>
+  <circle class="pt" cx="255.0" cy="260.0" r="2.6"/>
+  <circle class="pt" cx="207.2" cy="23.6" r="2.6"/>
+  <circle class="pt" cx="239.2" cy="138.9" r="2.6"/>
+  <text class="lbl" x="31.0" y="170.0" text-anchor="middle">O</text>
+  <text class="lbl" x="309.0" y="129.0" text-anchor="middle">A<tspan dy='3' font-size='10'>1</tspan></text>
+  <text class="lbl" x="241.0" y="274.0" text-anchor="middle">A<tspan dy='3' font-size='10'>2</tspan></text>
+  <text class="lbl" x="219.2" y="15.6" text-anchor="middle">B<tspan dy='3' font-size='10'>1</tspan></text>
+  <text class="lbl" x="254.2" y="144.9" text-anchor="middle">B<tspan dy='3' font-size='10'>2</tspan></text>
+</svg>

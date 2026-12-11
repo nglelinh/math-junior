@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 390" width="380" height="390">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+      .accent { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+      .accent2 { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+      .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+      .sub { font-size: 11px; font-style: normal; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+  <!-- Đường tròn (O, R): O=(170,190), R=120 -->
+  <!-- Dây BC ở dưới O, d = OK = 42 => y_BC = 232
+       a' = sqrt(120^2 - 42^2) = 112.41
+       B = (57.6, 232), C = (282.4, 232), K = (170, 232)
+       J1 = (170, 310) (trung điểm cung nhỏ BC)
+       J2 = (170, 70) (trung điểm cung lớn BC)
+       r1 = J1B = sqrt(112.41^2 + 78^2) = 136.82
+       P1 = (170, 310 - 136.82) = (170, 173.18) -> d1 = KP1 = 232 - 173.18 = 58.82
+       r2 = J2B = sqrt(112.41^2 + 162^2) = 197.18
+       P2 = (170, 70 + 197.18) = (170, 267.18) -> d2 = KP2 = 267.18 - 232 = 35.18
+       Chọn r = 24 (< d2 < d1):
+       Delta1: y = 232 - 24 = 208 (khác phía J1 đối với BC)
+       Giao I1 của Delta1 với (v1): (x-170)^2 + (208-310)^2 = 136.82^2 => dx = sqrt(18719.7 - 10404) = 91.19 => I1 = (261.2, 208)
+       Delta2: y = 232 + 24 = 256 (khác phía J2 đối với BC)
+       Giao I2 của Delta2 với (v2): (x-170)^2 + (256-70)^2 = 197.18^2 => dx = sqrt(38880 - 34596) = 65.45 => I2 = (235.5, 256)
+  -->
+  <circle cx="170" cy="190" r="120" class="line"/>
+
+  <!-- Cung tròn (v1) tâm J1 bán kính 136.82 -->
+  <path d="M 48 248 A 136.82 136.82 0 0 1 292 248" class="accent" stroke-dasharray="6,4"/>
+  <!-- Cung tròn (v2) tâm J2 bán kính 197.18 -->
+  <path d="M 46 222 A 197.18 197.18 0 0 0 294 222" class="accent2" stroke-dasharray="6,4"/>
+
+  <!-- Đường kính J1J2 -->
+  <line x1="170" y1="55" x2="170" y2="325" class="line"/>
+
+  <!-- Dây BC -->
+  <line x1="57.6" y1="232" x2="282.4" y2="232" class="line"/>
+  <!-- Ký hiệu vuông góc tại K -->
+  <polyline points="170,224 178,224 178,232" class="thin"/>
+
+  <!-- Đường thẳng Delta1 và Delta2 -->
+  <line x1="40" y1="208" x2="330" y2="208" class="accent"/>
+  <line x1="40" y1="256" x2="330" y2="256" class="accent2"/>
+
+  <!-- Đoạn J1B, J1C mờ để thấy bán kính -->
+  <line x1="170" y1="310" x2="282.4" y2="232" class="dash"/>
+  <line x1="170" y1="70" x2="282.4" y2="232" class="dash"/>
+
+  <!-- Điểm -->
+  <circle cx="170" cy="190" r="2.5" class="pt"/>
+  <circle cx="170" cy="232" r="2.5" class="pt"/>
+  <circle cx="57.6" cy="232" r="2.5" class="pt"/>
+  <circle cx="282.4" cy="232" r="2.5" class="pt"/>
+  <circle cx="170" cy="310" r="2.5" class="pt"/>
+  <circle cx="170" cy="70" r="2.5" class="pt"/>
+  <circle cx="170" cy="173.2" r="2.5" fill="#b91c1c"/>
+  <circle cx="170" cy="267.2" r="2.5" fill="#1d4ed8"/>
+  <circle cx="261.2" cy="208" r="2.8" fill="#b91c1c"/>
+  <circle cx="235.5" cy="256" r="2.8" fill="#1d4ed8"/>
+
+  <!-- Nhãn -->
+  <text x="152" y="194" class="lbl">O</text>
+  <text x="176" y="220" class="lbl">d</text>
+  <text x="152" y="246" class="lbl">K</text>
+  <text x="40" y="242" class="lbl">B</text>
+  <text x="290" y="237" class="lbl">C</text>
+  <text x="164" y="334" class="lbl">J<tspan dy="4" class="sub">1</tspan></text>
+  <text x="164" y="60" class="lbl">J<tspan dy="4" class="sub">2</tspan></text>
+  <text x="176" y="170" class="lbl">P<tspan dy="4" class="sub">1</tspan></text>
+  <text x="176" y="280" class="lbl">P<tspan dy="4" class="sub">2</tspan></text>
+  <text x="262" y="200" class="lbl">I<tspan dy="4" class="sub">1</tspan></text>
+  <text x="239" y="274" class="lbl">I<tspan dy="4" class="sub">2</tspan></text>
+  <text x="335" y="212" class="lbl" fill="#b91c1c">Δ<tspan dy="4" class="sub">1</tspan></text>
+  <text x="335" y="260" class="lbl" fill="#1d4ed8">Δ<tspan dy="4" class="sub">2</tspan></text>
+  <text x="285" y="182" class="lbl" fill="#b91c1c">(v<tspan dy="4" class="sub">1</tspan><tspan dy="-4">)</tspan></text>
+  <text x="290" y="278" class="lbl" fill="#1d4ed8">(v<tspan dy="4" class="sub">2</tspan><tspan dy="-4">)</tspan></text>
+</svg>

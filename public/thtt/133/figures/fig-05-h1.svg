@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 245" width="300" height="245">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; stroke-linejoin: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red-dash { stroke: #b83227; stroke-width: 1.4; fill: none; stroke-dasharray: 5,3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .dot-accent { fill: #1d4e89; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 13px; font-style: normal; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Times, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .sub { font-size: 10px; font-style: normal; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a2a3a"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b83227"/>
+    </marker>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#1d4e89" opacity="0.45"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#b83227" stroke-width="0.9" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect x="14" y="14" width="272" height="217" fill="none" stroke="#b8c4d0" stroke-width="1"/>
+  <polygon points="25,25 145,25 145,70 115,70 115,50 50,50 50,82 132,82 132,145 42,145 42,102 105,102 105,122 65,122 65,130 118,130 118,95 30,95 30,165 158,165 158,42 205,42 205,25 275,25 275,55 185,55 185,78 275,78 275,165 190,165 190,115 238,115 238,138 212,138 212,150 255,150 255,95 172,95 172,182 275,182 275,200 155,200 155,180 45,180 45,205 135,205 135,220 25,220" fill="url(#hatch)" stroke="#1a2a3a" stroke-width="1.6" stroke-linejoin="miter"/>
+</svg>

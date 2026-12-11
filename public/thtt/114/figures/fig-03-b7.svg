@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 300" width="350" height="300">
+  <rect width="350" height="300" fill="#ffffff"/>
+  <!-- Circumcircle -->
+  <circle cx="175.0" cy="150.0" r="115.0" fill="#fef2f2" fill-opacity="0.2" stroke="#b91c1c" stroke-width="1.8"/>
+  <!-- Quadrilateral ABCD -->
+  <polygon points="80.8,84.0 229.0,48.5 265.6,220.8 84.4,220.8" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <!-- Diagonals -->
+  <line x1="80.8" y1="84.0" x2="265.6" y2="220.8" stroke="#334155" stroke-width="1.5"/>
+  <line x1="229.0" y1="48.5" x2="84.4" y2="220.8" stroke="#334155" stroke-width="1.5"/>
+  <!-- Angle arcs -->
+  <path d="M 136.1 125.0 A 22 22 0 0 1 167.9 121.2" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
+  <path d="M 203.7 54.5 A 26 26 0 0 0 212.3 68.4" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <!-- Points -->
+  <circle cx="153.8" cy="138.1" r="3" fill="#0f172a"/>
+  <!-- Labels -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#0f172a">
+    <text x="60.8" y="80.0">A</text>
+    <text x="233.0" y="40.5">B</text>
+    <text x="273.6" y="234.8">C</text>
+    <text x="64.4" y="234.8">D</text>
+    <text x="147.8" y="160.1">M</text>
+    <text x="148.9" y="58.2" fill="#b91c1c">a</text>
+    <text x="257.3" y="138.6" fill="#b91c1c">b</text>
+    <text x="171.0" y="238.8" fill="#b91c1c">c</text>
+    <text x="64.6" y="156.4" fill="#b91c1c">d</text>
+    <text x="149.8" y="112.1" fill="#1d4ed8">α</text>
+    <text x="197.0" y="74.5" fill="#b91c1c">φ</text>
+  </g>
+</svg>

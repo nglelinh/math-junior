@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 440" width="370" height="440" role="img" aria-label="Hình vẽ Bài 4/134: Cách đánh số 54 ô vuông trên khai triển khối lập phương Ru-bích sao cho hiệu hai ô kề nhau không vượt quá 13">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#0f766e" stroke-width="1.2" stroke-opacity="0.38"/>
+    </pattern>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .region { fill: url(#hatch); stroke: #0f766e; stroke-width: 1.6; stroke-linejoin: round; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13.5px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f766e; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
+    .cell { stroke: #334155; stroke-width: 1.1; fill: #f8fafc; }
+    .cell-hi { stroke: #0f766e; stroke-width: 1.3; fill: #f0fdfa; }
+    .num { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect class="bg" width="370" height="440" rx="8"/>
+  <rect class="cell" x="136" y="26" width="32" height="32"/>
+  <text class="num" x="152.0" y="42.0">46</text>
+  <rect class="cell" x="168" y="26" width="32" height="32"/>
+  <text class="num" x="184.0" y="42.0">53</text>
+  <rect class="cell" x="200" y="26" width="32" height="32"/>
+  <text class="num" x="216.0" y="42.0">52</text>
+  <rect class="cell" x="136" y="58" width="32" height="32"/>
+  <text class="num" x="152.0" y="74.0">47</text>
+  <rect class="cell" x="168" y="58" width="32" height="32"/>
+  <text class="num" x="184.0" y="74.0">54</text>
+  <rect class="cell" x="200" y="58" width="32" height="32"/>
+  <text class="num" x="216.0" y="74.0">51</text>
+  <rect class="cell" x="136" y="90" width="32" height="32"/>
+  <text class="num" x="152.0" y="106.0">48</text>
+  <rect class="cell" x="168" y="90" width="32" height="32"/>
+  <text class="num" x="184.0" y="106.0">49</text>
+  <rect class="cell" x="200" y="90" width="32" height="32"/>
+  <text class="num" x="216.0" y="106.0">50</text>
+  <rect class="cell" x="136" y="122" width="32" height="32"/>
+  <text class="num" x="152.0" y="138.0">36</text>
+  <rect class="cell" x="168" y="122" width="32" height="32"/>
+  <text class="num" x="184.0" y="138.0">37</text>
+  <rect class="cell" x="200" y="122" width="32" height="32"/>
+  <text class="num" x="216.0" y="138.0">38</text>
+  <rect class="cell" x="136" y="154" width="32" height="32"/>
+  <text class="num" x="152.0" y="170.0">23</text>
+  <rect class="cell" x="168" y="154" width="32" height="32"/>
+  <text class="num" x="184.0" y="170.0">24</text>
+  <rect class="cell" x="200" y="154" width="32" height="32"/>
+  <text class="num" x="216.0" y="170.0">25</text>
+  <rect class="cell" x="136" y="186" width="32" height="32"/>
+  <text class="num" x="152.0" y="202.0">10</text>
+  <rect class="cell" x="168" y="186" width="32" height="32"/>
+  <text class="num" x="184.0" y="202.0">11</text>
+  <rect class="cell" x="200" y="186" width="32" height="32"/>
+  <text class="num" x="216.0" y="202.0">12</text>
+  <rect class="cell" x="40" y="218" width="32" height="32"/>
+  <text class="num" x="56.0" y="234.0">35</text>
+  <rect class="cell" x="72" y="218" width="32" height="32"/>
+  <text class="num" x="88.0" y="234.0">22</text>
+  <rect class="cell" x="104" y="218" width="32" height="32"/>
+  <text class="num" x="120.0" y="234.0">21</text>
+  <rect class="cell" x="40" y="250" width="32" height="32"/>
+  <text class="num" x="56.0" y="266.0">34</text>
+  <rect class="cell" x="72" y="250" width="32" height="32"/>
+  <text class="num" x="88.0" y="266.0">33</text>
+  <rect class="cell" x="104" y="250" width="32" height="32"/>
+  <text class="num" x="120.0" y="266.0">20</text>
+  <rect class="cell" x="40" y="282" width="32" height="32"/>
+  <text class="num" x="56.0" y="298.0">45</text>
+  <rect class="cell" x="72" y="282" width="32" height="32"/>
+  <text class="num" x="88.0" y="298.0">32</text>
+  <rect class="cell" x="104" y="282" width="32" height="32"/>
+  <text class="num" x="120.0" y="298.0">19</text>
+  <rect class="cell-hi" x="136" y="218" width="32" height="32"/>
+  <text class="num" x="152.0" y="234.0">9</text>
+  <rect class="cell-hi" x="168" y="218" width="32" height="32"/>
+  <text class="num" x="184.0" y="234.0">2</text>
+  <rect class="cell-hi" x="200" y="218" width="32" height="32"/>
+  <text class="num" x="216.0" y="234.0">3</text>
+  <rect class="cell-hi" x="136" y="250" width="32" height="32"/>
+  <text class="num" x="152.0" y="266.0">8</text>
+  <rect class="cell-hi" x="168" y="250" width="32" height="32"/>
+  <text class="num" x="184.0" y="266.0">1</text>
+  <rect class="cell-hi" x="200" y="250" width="32" height="32"/>
+  <text class="num" x="216.0" y="266.0">4</text>
+  <rect class="cell-hi" x="136" y="282" width="32" height="32"/>
+  <text class="num" x="152.0" y="298.0">7</text>
+  <rect class="cell-hi" x="168" y="282" width="32" height="32"/>
+  <text class="num" x="184.0" y="298.0">6</text>
+  <rect class="cell-hi" x="200" y="282" width="32" height="32"/>
+  <text class="num" x="216.0" y="298.0">5</text>
+  <rect class="cell" x="232" y="218" width="32" height="32"/>
+  <text class="num" x="248.0" y="234.0">13</text>
+  <rect class="cell" x="264" y="218" width="32" height="32"/>
+  <text class="num" x="280.0" y="234.0">26</text>
+  <rect class="cell" x="296" y="218" width="32" height="32"/>
+  <text class="num" x="312.0" y="234.0">39</text>
+  <rect class="cell" x="232" y="250" width="32" height="32"/>
+  <text class="num" x="248.0" y="266.0">14</text>
+  <rect class="cell" x="264" y="250" width="32" height="32"/>
+  <text class="num" x="280.0" y="266.0">27</text>
+  <rect class="cell" x="296" y="250" width="32" height="32"/>
+  <text class="num" x="312.0" y="266.0">40</text>
+  <rect class="cell" x="232" y="282" width="32" height="32"/>
+  <text class="num" x="248.0" y="298.0">15</text>
+  <rect class="cell" x="264" y="282" width="32" height="32"/>
+  <text class="num" x="280.0" y="298.0">28</text>
+  <rect class="cell" x="296" y="282" width="32" height="32"/>
+  <text class="num" x="312.0" y="298.0">41</text>
+  <rect class="cell" x="136" y="314" width="32" height="32"/>
+  <text class="num" x="152.0" y="330.0">18</text>
+  <rect class="cell" x="168" y="314" width="32" height="32"/>
+  <text class="num" x="184.0" y="330.0">17</text>
+  <rect class="cell" x="200" y="314" width="32" height="32"/>
+  <text class="num" x="216.0" y="330.0">16</text>
+  <rect class="cell" x="136" y="346" width="32" height="32"/>
+  <text class="num" x="152.0" y="362.0">31</text>
+  <rect class="cell" x="168" y="346" width="32" height="32"/>
+  <text class="num" x="184.0" y="362.0">30</text>
+  <rect class="cell" x="200" y="346" width="32" height="32"/>
+  <text class="num" x="216.0" y="362.0">29</text>
+  <rect class="cell" x="136" y="378" width="32" height="32"/>
+  <text class="num" x="152.0" y="394.0">44</text>
+  <rect class="cell" x="168" y="378" width="32" height="32"/>
+  <text class="num" x="184.0" y="394.0">43</text>
+  <rect class="cell" x="200" y="378" width="32" height="32"/>
+  <text class="num" x="216.0" y="394.0">42</text>
+  <rect fill="none" stroke="#0f766e" stroke-width="2.0" x="136" y="26" width="96" height="96"/>
+  <rect fill="none" stroke="#0f766e" stroke-width="2.0" x="136" y="122" width="96" height="96"/>
+  <rect fill="none" stroke="#0f766e" stroke-width="2.0" x="40" y="218" width="96" height="96"/>
+  <rect fill="none" stroke="#0f766e" stroke-width="2.0" x="136" y="218" width="96" height="96"/>
+  <rect fill="none" stroke="#0f766e" stroke-width="2.0" x="232" y="218" width="96" height="96"/>
+  <rect fill="none" stroke="#0f766e" stroke-width="2.0" x="136" y="314" width="96" height="96"/>
+  <text class="lbl-red" x="122" y="38">D</text>
+  <text class="lbl-red" x="240" y="38">C</text>
+  <text class="lbl-red" x="122" y="126">A</text>
+  <text class="lbl-red" x="240" y="126">B</text>
+  <text class="lbl-red" x="26" y="214">A</text>
+  <text class="lbl-red" x="334" y="214">B</text>
+  <text class="lbl-red" x="26" y="328">D</text>
+  <text class="lbl-red" x="334" y="328">C</text>
+  <text class="lbl-red" x="122" y="424">D</text>
+  <text class="lbl-red" x="240" y="424">C</text>
+</svg>
