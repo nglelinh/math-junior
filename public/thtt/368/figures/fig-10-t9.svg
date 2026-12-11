@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <rect width="320" height="220" fill="#ffffff"/>
+  <g stroke="#0284c7" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <!-- A=(115,28), B=(40,185), C=(275,185) -->
+    <polygon points="115,28 40,185 275,185" fill="#f0f9ff" fill-opacity="0.4"/>
+    <!-- Midpoints: M0=(77.5,106.5), N0=(157.5,185), P0=(195,106.5) -->
+    <!-- M slightly below M0: (68,126.4), N right of N0: (178,185), P below P0: (212,123.2) -->
+    <polygon points="68,126.4 178,185 212,123.2" fill="rgba(2,132,199,0.16)" stroke="#0369a1" stroke-width="1.6"/>
+  </g>
+  <g fill="#0369a1">
+    <circle cx="77.5" cy="106.5" r="2.3"/>
+    <circle cx="157.5" cy="185" r="2.3"/>
+    <circle cx="195" cy="106.5" r="2.3"/>
+  </g>
+  <g font-family="Georgia, serif" font-style="italic" font-size="13" fill="#0f172a">
+    <text x="110" y="20">A</text>
+    <text x="24" y="192">B</text>
+    <text x="280" y="192">C</text>
+    <text x="51" y="131">M</text>
+    <text x="176" y="203">N</text>
+    <text x="218" y="124">P</text>
+    <text x="83" y="112" font-size="12">M<tspan dy="3" font-size="9">0</tspan></text>
+    <text x="144" y="177" font-size="12">N<tspan dy="3" font-size="9">0</tspan></text>
+    <text x="178" y="103" font-size="12">P<tspan dy="3" font-size="9">0</tspan></text>
+    <!-- Areas -->
+    <text x="148" y="150" fill="#0369a1">s<tspan dy="3" font-size="9">0</tspan></text>
+    <text x="130" y="88" fill="#0369a1">s<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="90" y="168" fill="#0369a1">s<tspan dy="3" font-size="9">2</tspan></text>
+    <text x="218" y="168" fill="#0369a1">s<tspan dy="3" font-size="9">3</tspan></text>
+    <!-- Edge segment labels -->
+    <text x="72" y="72" font-size="12">x<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="41" y="160" font-size="12">y<tspan dy="3" font-size="9">2</tspan></text>
+    <text x="108" y="203" font-size="12">y<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="225" y="203" font-size="12">z<tspan dy="3" font-size="9">2</tspan></text>
+    <text x="248" y="155" font-size="12">z<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="168" y="68" font-size="12">x<tspan dy="3" font-size="9">2</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 225">
+  <rect width="320" height="225" fill="#ffffff"/>
+  <g stroke="#be123c" stroke-width="1.5" fill="none">
+    <rect x="55.0" y="35.0" width="140.0" height="160.0" fill="#fff1f2" fill-opacity="0.3"/>
+    <!-- Semicircle on AB -->
+    <path d="M 55.0,35.0 A 70,70 0 0,0 195.0,35.0" stroke-width="1.8"/>
+    <!-- Lines MA->P, MB->Q, MC->E, MD->F -->
+    <line x1="55.0" y1="35.0" x2="280.1" y2="195.0"/>
+    <line x1="195.0" y1="35.0" x2="81.3" y2="195.0"/>
+    <line x1="195.0" y1="195.0" x2="114.9" y2="35.0"/>
+    <line x1="55.0" y1="195.0" x2="213.5" y2="35.0"/>
+    <!-- Extensions of AB and CD -->
+    <line x1="195.0" y1="35.0" x2="213.5" y2="35.0"/>
+    <line x1="195.0" y1="195.0" x2="280.1" y2="195.0"/>
+    <!-- MN perp BC -->
+    <line x1="148.0" y1="101.1" x2="195.0" y2="101.1" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="4,2"/>
+    <polyline points="187.0,101.1 187.0,109.1 195.0,109.1" stroke="#0f172a" stroke-width="1"/>
+  </g>
+  <circle cx="148.0" cy="101.1" r="2.6" fill="#be123c"/>
+  <g font-family="Georgia, serif" font-style="italic" font-size="13" fill="#0f172a">
+    <text x="41.0" y="31.0">A</text>
+    <text x="191.0" y="29.0">B</text>
+    <text x="191.0" y="211.0">C</text>
+    <text x="41.0" y="211.0">D</text>
+    <text x="108.9" y="29.0">E</text>
+    <text x="215.5" y="31.0">F</text>
+    <text x="282.1" y="210.0">P</text>
+    <text x="75.3" y="211.0">Q</text>
+    <text x="132.0" y="116.1" fill="#be123c">M</text>
+    <text x="201.0" y="105.1">N</text>
+  </g>
+</svg>

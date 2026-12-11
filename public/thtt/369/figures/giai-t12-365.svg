@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 225" width="265" height="225">
+  <style>
+    .ink { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .blue { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+    .teal { stroke: #0d9488; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <line x1="45" y1="118" x2="225" y2="165" class="dash"/>
+  <polygon points="138,25 45,118 98,198 225,165" class="ink"/>
+  <line x1="138" y1="25" x2="98" y2="198" class="ink"/>
+  <text x="134" y="18" class="lbl">D</text>
+  <text x="29" y="122" class="lbl">A</text>
+  <text x="92" y="214" class="lbl">B</text>
+  <text x="231" y="171" class="lbl">C</text>
+  <!-- Dihedral angle labels near edges -->
+  <text x="155" y="192" class="lbl" style="fill:#0284c7;">α</text>
+  <text x="80" y="68" class="lbl" style="fill:#0284c7;">α'</text>
+  <text x="145" y="148" class="lbl" style="fill:#0284c7;">β</text>
+  <text x="103" y="110" class="lbl" style="fill:#0284c7;">β'</text>
+  <text x="58" y="168" class="lbl" style="fill:#0284c7;">γ</text>
+  <text x="188" y="95" class="lbl" style="fill:#0284c7;">γ'</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 175" width="310" height="175">
+  <style>
+    .ink { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .blue { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+    .teal { stroke: #0d9488; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <defs>
+    <marker id="ar14" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <!-- Optical axis -->
+  <line x1="25" y1="85" x2="295" y2="85" class="ink"/>
+  <!-- Object AB -->
+  <line x1="55" y1="85" x2="55" y2="42" class="blue" style="stroke-width:2;" marker-end="url(#ar14)"/>
+  <!-- Converging lens L -->
+  <line x1="165" y1="30" x2="165" y2="140" class="blue" style="stroke-width:2;" marker-start="url(#ar14)" marker-end="url(#ar14)"/>
+  <!-- Concave mirror G -->
+  <path d="M 262 32 Q 278 85 262 138" class="blue" style="stroke-width:2.2;"/>
+  <line x1="266" y1="45" x2="274" y2="41" class="thin"/>
+  <line x1="270" y1="65" x2="278" y2="61" class="thin"/>
+  <line x1="271" y1="85" x2="279" y2="81" class="thin"/>
+  <line x1="270" y1="105" x2="278" y2="101" class="thin"/>
+  <line x1="266" y1="125" x2="274" y2="121" class="thin"/>
+  <!-- Dimension a -->
+  <line x1="165" y1="145" x2="165" y2="162" class="thin"/>
+  <line x1="270" y1="140" x2="270" y2="162" class="thin"/>
+  <line x1="168" y1="155" x2="267" y2="155" class="blue" marker-start="url(#ar14)" marker-end="url(#ar14)"/>
+  <text x="50" y="102" class="lbl">A</text>
+  <text x="50" y="34" class="lbl">B</text>
+  <text x="148" y="35" class="lbl">L</text>
+  <text x="171" y="102" class="lbl">O₁</text>
+  <text x="248" y="34" class="lbl">G</text>
+  <text x="275" y="102" class="lbl">O₂</text>
+  <text x="215" y="151" class="lbl">a</text>
+</svg>

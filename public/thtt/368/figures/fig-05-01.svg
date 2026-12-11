@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230">
+  <rect width="280" height="230" fill="#ffffff"/>
+  <defs>
+    <marker id="arr6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <!-- Directrix d: x=-1 -->
+  <line x1="78" y1="25" x2="78" y2="215" stroke="#be123c" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <!-- Parabola y^2 = 4x -->
+  <polyline points="182.0,241.0 177.3,237.8 172.7,234.6 168.3,231.4 164.1,228.2 160.0,225.0 156.1,221.8 152.3,218.6 148.7,215.4 145.3,212.2 142.0,209.0 138.9,205.8 135.9,202.6 133.1,199.4 130.5,196.2 128.0,193.0 125.7,189.8 123.5,186.6 121.5,183.4 119.7,180.2 118.0,177.0 116.5,173.8 115.1,170.6 113.9,167.4 112.9,164.2 112.0,161.0 111.3,157.8 110.7,154.6 110.3,151.4 110.1,148.2 110.0,145.0 110.1,141.8 110.3,138.6 110.7,135.4 111.3,132.2 112.0,129.0 112.9,125.8 113.9,122.6 115.1,119.4 116.5,116.2 118.0,113.0 119.7,109.8 121.5,106.6 123.5,103.4 125.7,100.2 128.0,97.0 130.5,93.8 133.1,90.6 135.9,87.4 138.9,84.2 142.0,81.0 145.3,77.8 148.7,74.6 152.3,71.4 156.1,68.2 160.0,65.0 164.1,61.8 168.3,58.6 172.7,55.4 177.3,52.2 182.0,49.0 186.9,45.8 191.9,42.6 197.1,39.4 202.5,36.2 208.0,33.0" fill="none" stroke="#be123c" stroke-width="2"/>
+  <!-- Tangents MA and MB -->
+  <line x1="65" y1="141" x2="185" y2="45" stroke="#be123c" stroke-width="1.4"/>
+  <line x1="70" y1="120.6" x2="148" y2="218" stroke="#be123c" stroke-width="1.4"/>
+  <!-- Chord AB through F -->
+  <line x1="160" y1="65" x2="130.5" y2="196.2" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Axes -->
+  <line x1="30" y1="145" x2="265" y2="145" stroke="#334155" stroke-width="1.5" marker-end="url(#arr6)"/>
+  <line x1="110" y1="220" x2="110" y2="20" stroke="#334155" stroke-width="1.5" marker-end="url(#arr6)"/>
+  <!-- Dots -->
+  <circle cx="160" cy="65" r="2.8" fill="#be123c"/>
+  <circle cx="130.5" cy="196.2" r="2.8" fill="#be123c"/>
+  <circle cx="142" cy="145" r="2.8" fill="#0f172a"/>
+  <circle cx="78" cy="130.6" r="2.8" fill="#be123c"/>
+  <g font-family="Georgia, serif" font-style="italic" font-size="13" fill="#0f172a">
+    <text x="260" y="138">x</text>
+    <text x="116" y="28">y</text>
+    <text x="113" y="160">O</text>
+    <text x="64" y="38" fill="#be123c">d</text>
+    <text x="62" y="134" fill="#be123c">M</text>
+    <text x="163" y="60" fill="#be123c">A</text>
+    <text x="136" y="202" fill="#be123c">B</text>
+    <text x="145" y="139">F</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="11" fill="#475569">
+    <text x="63" y="160">-1</text>
+    <text x="141" y="160">1</text>
+  </g>
+</svg>

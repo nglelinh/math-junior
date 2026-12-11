@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 165" width="270" height="165">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .small { font-family: "Times New Roman", Georgia, serif; font-size: 11px; font-style: italic; fill: #0f172a; }
+  </style>
+
+
+  <!-- Outer loop -->
+  <polyline points="45,62 45,30 230,30 230,130 45,130 45,78" class="line"/>
+  <!-- Middle vertical branch -->
+  <line x1="140" y1="30" x2="140" y2="130" class="line"/>
+  <!-- Battery U0 -->
+  <line x1="33" y1="62" x2="57" y2="62" class="line"/>
+  <line x1="39" y1="78" x2="51" y2="78" stroke="#1e293b" stroke-width="2.6"/>
+  <text x="16" y="75" class="lbl">U₀</text>
+  <!-- Ammeter A -->
+  <circle cx="92" cy="130" r="14" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="87" y="135" class="txt" fill="#b91c1c">A</text>
+  <!-- 4 nonlinear elements (boxes with ~) -->
+  <rect x="74" y="20" width="36" height="20" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="87" y="35" class="txt" fill="#b91c1c">~</text>
+  <rect x="166" y="20" width="36" height="20" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="179" y="35" class="txt" fill="#b91c1c">~</text>
+  <rect x="130" y="62" width="20" height="36" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="136" y="85" class="txt" fill="#b91c1c">~</text>
+  <rect x="220" y="62" width="20" height="36" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="226" y="85" class="txt" fill="#b91c1c">~</text>
+
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 185">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.1; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .circ { stroke: #0f766e; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111827; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111827; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #111827; }
+  </style>
+
+  <!-- Left terminal A & right terminal B -->
+  <line x1="15" y1="92" x2="42" y2="92" class="circ"/>
+  <line x1="322" y1="92" x2="348" y2="92" class="circ"/>
+  <polyline points="42,92 42,38 56,38" class="circ"/>
+  <polyline points="42,92 42,146 72,146" class="circ"/>
+  <!-- Top row: R1, V1, M(140,38), R2, P(225,38), R3, V2 -->
+  <rect x="56" y="32" width="32" height="12" class="circ" fill="#fff"/>
+  <line x1="88" y1="38" x2="100" y2="38" class="circ"/>
+  <circle cx="112" cy="38" r="12" class="circ" fill="#fff"/>
+  <text x="105" y="42" class="lbl-sm">V<tspan dy="2" font-size="8">1</tspan></text>
+  <line x1="124" y1="38" x2="164" y2="38" class="circ"/>
+  <rect x="164" y="32" width="32" height="12" class="circ" fill="#fff"/>
+  <line x1="196" y1="38" x2="238" y2="38" class="circ"/>
+  <rect x="238" y="32" width="32" height="12" class="circ" fill="#fff"/>
+  <line x1="270" y1="38" x2="282" y2="38" class="circ"/>
+  <circle cx="294" cy="38" r="12" class="circ" fill="#fff"/>
+  <text x="287" y="42" class="lbl-sm">V<tspan dy="2" font-size="8">2</tspan></text>
+  <polyline points="306,38 322,38 322,92" class="circ"/>
+  <!-- Bottom row: R4, N(140,146), R5, Q(225,146), R6 -->
+  <rect x="72" y="140" width="32" height="12" class="circ" fill="#fff"/>
+  <line x1="104" y1="146" x2="164" y2="146" class="circ"/>
+  <rect x="164" y="140" width="32" height="12" class="circ" fill="#fff"/>
+  <line x1="196" y1="146" x2="256" y2="146" class="circ"/>
+  <rect x="256" y="140" width="32" height="12" class="circ" fill="#fff"/>
+  <polyline points="288,146 322,146 322,92" class="circ"/>
+  <!-- Vertical branches MN (x=140) and PQ (x=225) -->
+  <line x1="140" y1="38" x2="140" y2="74" class="circ"/>
+  <rect x="134" y="74" width="12" height="34" class="circ" fill="#fff"/>
+  <line x1="140" y1="108" x2="140" y2="146" class="circ"/>
+  <line x1="225" y1="38" x2="225" y2="74" class="circ"/>
+  <rect x="219" y="74" width="12" height="34" class="circ" fill="#fff"/>
+  <line x1="225" y1="108" x2="225" y2="146" class="circ"/>
+  <!-- Nodes -->
+  <circle cx="140" cy="38" r="2.2" class="pt"/>
+  <circle cx="225" cy="38" r="2.2" class="pt"/>
+  <circle cx="140" cy="146" r="2.2" class="pt"/>
+  <circle cx="225" cy="146" r="2.2" class="pt"/>
+  <!-- Labels -->
+  <text x="16" y="84" class="lbl">A</text>
+  <text x="336" y="84" class="lbl">B</text>
+  <text x="136" y="27" class="lbl">M</text>
+  <text x="220" y="27" class="lbl">P</text>
+  <text x="136" y="166" class="lbl">N</text>
+  <text x="220" y="166" class="lbl">Q</text>
+  <text x="64" y="25" class="lbl-sm">3R</text>
+  <text x="174" y="25" class="lbl-sm">R</text>
+  <text x="246" y="25" class="lbl-sm">4R</text>
+  <text x="80" y="135" class="lbl-sm">6R</text>
+  <text x="174" y="135" class="lbl-sm">R</text>
+  <text x="264" y="135" class="lbl-sm">4R</text>
+  <text x="150" y="95" class="lbl-sm">R</text>
+  <text x="235" y="95" class="lbl-sm">R</text>
+
+  <text x="52" y="25" class="lbl-sm">I<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="52" y="168" class="lbl-sm">I<tspan dy="2" font-size="9">2</tspan></text>
+  <text x="195" y="25" class="lbl-sm">I<tspan dy="2" font-size="9">3</tspan></text>
+  <text x="195" y="168" class="lbl-sm">I<tspan dy="2" font-size="9">3</tspan></text>
+  <text x="122" y="116" class="lbl-sm">I<tspan dy="2" font-size="9">4</tspan></text>
+  <text x="234" y="116" class="lbl-sm">I<tspan dy="2" font-size="9">4</tspan></text>
+  <text x="305" y="25" class="lbl-sm">I<tspan dy="2" font-size="9">2</tspan></text>
+  <text x="305" y="168" class="lbl-sm">I<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="108" y="62" class="lbl-sm">R</text>
+  <text x="292" y="62" class="lbl-sm">2R</text>
+
+</svg>

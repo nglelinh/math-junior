@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 195" width="275" height="195">
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .aux { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .aux-dash { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-dasharray: 4,3; }
+    .red { stroke: #be123c; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #dbeafe; fill-opacity: 0.35; stroke: #1d4ed8; stroke-width: 1.6; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .num { font-family: Georgia, "Times New Roman", serif; font-size: 12px; fill: #1e3a8a; }
+    .txt { font-family: Georgia, "Times New Roman", serif; font-size: 14px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Horizontal cardboard plate -->
+  <polygon points="35,75 68,32 195,32 162,75" fill="#fdf2f8" stroke="#be123c" stroke-width="1.4"/>
+  <!-- Superconducting ring D -->
+  <ellipse cx="115" cy="54" rx="28" ry="11" fill="none" stroke="#be123c" stroke-width="2.2"/>
+  <line x1="87" y1="54" x2="143" y2="54" class="aux-dash"/>
+  <text x="110" y="48" class="lbl-sm">D</text>
+  <!-- Solenoid coils -->
+  <rect x="78" y="75" width="74" height="92" fill="none" stroke="#be123c" stroke-width="1.5"/>
+  <g stroke="#be123c" stroke-width="1.4" fill="none">
+    <path d="M78,86 Q115,96 152,86"/>
+    <path d="M78,100 Q115,110 152,100"/>
+    <path d="M78,114 Q115,124 152,114"/>
+    <path d="M78,128 Q115,138 152,128"/>
+    <path d="M78,142 Q115,152 152,142"/>
+    <path d="M78,156 Q115,166 152,156"/>
+  </g>
+  <!-- Circuit to C, K, U -->
+  <polyline points="152,86 218,86 218,102" class="red"/>
+  <!-- Capacitor C -->
+  <line x1="205" y1="102" x2="231" y2="102" class="red"/>
+  <line x1="205" y1="110" x2="231" y2="110" class="red"/>
+  <text x="236" y="109" class="lbl-sm">C</text>
+  <!-- Switch K -->
+  <line x1="218" y1="110" x2="218" y2="124" class="red"/>
+  <line x1="218" y1="124" x2="230" y2="138" class="red"/>
+  <circle cx="218" cy="124" r="2" class="pt"/>
+  <circle cx="218" cy="142" r="2" class="pt"/>
+  <text x="234" y="138" class="lbl-sm">K</text>
+  <!-- Source U -->
+  <polyline points="218,142 218,164 152,164" class="red"/>
+  <text x="200" y="159" class="txt" font-size="12">+</text>
+  <text x="224" y="176" class="lbl-sm">U</text>
+
+</svg>

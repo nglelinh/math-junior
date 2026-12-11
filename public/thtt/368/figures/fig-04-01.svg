@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210">
+  <rect width="340" height="210" fill="#ffffff"/>
+  <defs>
+    <marker id="arr1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <!-- Shaded area -->
+  <path d="M 70,155 L 70,95 C 120,90 160,48 215,52 C 245,55 260,65 270,70 L 270,155 Z" fill="rgba(225,29,72,0.22)" stroke="none"/>
+  <!-- Curve -->
+  <path d="M 70,95 C 120,90 160,48 215,52 C 245,55 260,65 270,70" fill="none" stroke="#be123c" stroke-width="2.2"/>
+  <line x1="70" y1="95" x2="70" y2="155" stroke="#be123c" stroke-width="1.5"/>
+  <line x1="270" y1="70" x2="270" y2="155" stroke="#be123c" stroke-width="1.5"/>
+  <!-- Axes -->
+  <line x1="25" y1="155" x2="315" y2="155" stroke="#334155" stroke-width="1.5" marker-end="url(#arr1)"/>
+  <line x1="135" y1="190" x2="135" y2="20" stroke="#334155" stroke-width="1.5" marker-end="url(#arr1)"/>
+  <g font-family="Georgia, serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="312" y="148">x</text>
+    <text x="142" y="28">y</text>
+    <text x="140" y="172">O</text>
+    <text x="65" y="172">a</text>
+    <text x="266" y="172">b</text>
+    <text x="180" y="42" fill="#be123c">y = f(x)</text>
+  </g>
+</svg>

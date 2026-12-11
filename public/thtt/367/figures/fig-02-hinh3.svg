@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .small { font-family: "Times New Roman", Georgia, serif; font-size: 11px; font-style: italic; fill: #0f172a; }
+  </style>
+
+
+  <!-- Ground line -->
+  <line x1="25" y1="225" x2="295" y2="225" class="line"/>
+  <text x="135" y="245" class="txt">Mặt đất</text>
+  <!-- Pulleys A1=(85,35), A2=(135,125), An=(230,55), knot P=(160,72) -->
+  <polygon points="85,35 135,125 230,55" class="thin"/>
+  <!-- Strings from P to Ai -->
+  <line x1="160" y1="72" x2="85" y2="35" class="accent"/>
+  <line x1="160" y1="72" x2="135" y2="125" class="accent"/>
+  <line x1="160" y1="72" x2="230" y2="55" class="accent"/>
+  <!-- Hanging vertical strings & weights -->
+  <line x1="85" y1="35" x2="85" y2="95" class="accent"/>
+  <rect x="78" y="95" width="14" height="24" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.3"/>
+  <text x="58" y="112" class="lbl">p₁</text>
+  <line x1="135" y1="125" x2="135" y2="165" class="accent"/>
+  <rect x="128" y="165" width="14" height="22" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.3"/>
+  <text x="148" y="180" class="lbl">p₂</text>
+  <line x1="230" y1="55" x2="230" y2="98" class="accent"/>
+  <rect x="223" y="98" width="14" height="24" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.3"/>
+  <text x="243" y="115" class="lbl">pₙ</text>
+  <!-- Height dimension lines d1, h1, d2, h2, dn, hn -->
+  <line x1="40" y1="35" x2="85" y2="35" class="dash"/>
+  <line x1="48" y1="35" x2="48" y2="225" class="thin"/>
+  <text x="32" y="135" class="lbl">d₁</text>
+  <line x1="68" y1="119" x2="68" y2="225" class="thin"/>
+  <text x="54" y="175" class="lbl">h₁</text>
+  <line x1="135" y1="187" x2="135" y2="225" class="dash"/>
+  <text x="142" y="212" class="lbl">h₂</text>
+  <line x1="182" y1="125" x2="182" y2="225" class="thin"/>
+  <line x1="135" y1="125" x2="188" y2="125" class="dash"/>
+  <text x="187" y="182" class="lbl">d₂</text>
+  <line x1="255" y1="122" x2="255" y2="225" class="thin"/>
+  <text x="242" y="178" class="lbl">hₙ</text>
+  <line x1="278" y1="55" x2="278" y2="225" class="thin"/>
+  <line x1="230" y1="55" x2="284" y2="55" class="dash"/>
+  <text x="282" y="155" class="lbl">dₙ</text>
+  <!-- Points -->
+  <circle cx="85" cy="35" r="3" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="78" y="24" class="lbl">A₁</text>
+  <circle cx="135" cy="125" r="3" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="112" y="136" class="lbl">A₂</text>
+  <circle cx="230" cy="55" r="3" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="226" y="45" class="lbl">Aₙ</text>
+  <circle cx="160" cy="72" r="2.8" class="pt"/>
+  <text x="157" y="90" class="lbl">P</text>
+  <text x="122" y="48" class="small">r₁</text>
+  <text x="136" y="96" class="small">r₂</text>
+  <text x="192" y="75" class="small">rₙ</text>
+
+</svg>

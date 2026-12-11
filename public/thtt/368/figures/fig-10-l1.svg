@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 155">
+  <rect width="320" height="155" fill="#ffffff"/>
+  <defs>
+    <marker id="arrL1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrL1s" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <g stroke="#0284c7" stroke-width="1.6" fill="none">
+    <!-- Left coin (Q) -->
+    <ellipse cx="66" cy="70" rx="18" ry="42" fill="#e0f2fe" fill-opacity="0.5"/>
+    <path d="M 66,28 L 76,28 A 18,42 0 0,1 76,112 L 66,112" fill="#bae6fd" fill-opacity="0.4"/>
+    <ellipse cx="76" cy="70" rx="18" ry="42"/>
+    <!-- Radius r -->
+    <line x1="76" y1="70" x2="88" y2="38" stroke="#0f172a" stroke-width="1.2"/>
+    <circle cx="76" cy="70" r="2" fill="#0f172a"/>
+    <!-- Right coin (q) -->
+    <ellipse cx="240" cy="70" rx="18" ry="42" fill="#e0f2fe" fill-opacity="0.5"/>
+    <path d="M 240,28 L 250,28 A 18,42 0 0,1 250,112 L 240,112" fill="#bae6fd" fill-opacity="0.4"/>
+    <ellipse cx="250" cy="70" rx="18" ry="42"/>
+    <!-- Distance d arrow -->
+    <line x1="76" y1="112" x2="76" y2="136" stroke-dasharray="3,2" stroke-width="1.1"/>
+    <line x1="245" y1="112" x2="245" y2="136" stroke-dasharray="3,2" stroke-width="1.1"/>
+    <line x1="80" y1="130" x2="241" y2="130" stroke-width="1.4" marker-start="url(#arrL1s)" marker-end="url(#arrL1)"/>
+  </g>
+  <g font-family="Georgia, serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="32" y="74" fill="#0369a1">Q</text>
+    <text x="276" y="74" fill="#0369a1">q</text>
+    <text x="72" y="54" font-size="13">r</text>
+    <text x="157" y="124" fill="#0369a1">d</text>
+  </g>
+</svg>
