@@ -37,41 +37,41 @@ def p3(xy):
 
 
 def make_stage():
-    """Return subtle digital-grid stage background + border."""
+    """Subtle digital-grid stage shifted slightly upward to leave a clean bottom safe zone for player controls/CC."""
     grid = VGroup()
     for x in np.arange(-4.0, 4.1, 0.5):
-        grid.add(Line([x, -4.4, 0], [x, 4.4, 0], stroke_color=GRID_COL, stroke_width=1.0, stroke_opacity=0.52))
-    for y in np.arange(-4.0, 4.1, 0.5):
+        grid.add(Line([x, -3.95, 0], [x, 4.45, 0], stroke_color=GRID_COL, stroke_width=1.0, stroke_opacity=0.52))
+    for y in np.arange(-3.75, 4.35, 0.5):
         grid.add(Line([-4.1, y, 0], [4.1, y, 0], stroke_color=GRID_COL, stroke_width=1.0, stroke_opacity=0.52))
     border = RoundedRectangle(
-        corner_radius=0.28, width=8.2, height=8.8,
+        corner_radius=0.28, width=8.2, height=8.4,
         stroke_color=STAGE_BORDER, stroke_width=1.6, stroke_opacity=0.68,
         fill_color=STAGE_BG, fill_opacity=0.38,
-    )
+    ).move_to([0, 0.25, 0])
     return VGroup(border, grid)
 
 
 def make_header(title_text, subtitle_text):
-    """Fixed Mathalon-style serif header + clean sans subtitle (no chapter/lesson numbers)."""
+    """Fixed Mathalon-style serif header + clean sans subtitle + top-right watermark (away from player controls)."""
     title = Text(title_text, font="Noto Serif", weight=BOLD, font_size=37, color=TEXT_MAIN)
     if title.width > 8.1:
         title.scale_to_fit_width(8.1)
-    title.move_to([0, 6.65, 0])
+    title.move_to([0, 6.72, 0])
     sub = Text(subtitle_text, font="Noto Sans", font_size=24, color=TEXT_SUB)
     if sub.width > 7.8:
         sub.scale_to_fit_width(7.8)
     sub.next_to(title, DOWN, buff=0.18)
-    wm = Text("math-junior", font="Noto Sans", font_size=18, color=TEXT_SUB).set_opacity(0.42)
-    wm.move_to([3.15, -7.25, 0])
+    wm = Text("math-junior", font="Noto Sans", font_size=17, color=TEXT_SUB).set_opacity(0.40)
+    wm.move_to([3.25, 7.48, 0])
     return VGroup(title, sub, wm)
 
 
-def make_pill(text, color=GOLD, width=6.4):
+def make_pill(text, color=GOLD, width=6.8):
     bg = RoundedRectangle(
-        corner_radius=0.28, width=width, height=0.64,
-        stroke_color=color, stroke_width=1.8, stroke_opacity=0.90,
-        fill_color="#0b1224", fill_opacity=0.92,
-    ).move_to([0, -5.05, 0])
+        corner_radius=0.28, width=width, height=0.66,
+        stroke_color=color, stroke_width=1.8, stroke_opacity=0.92,
+        fill_color="#0b1224", fill_opacity=0.94,
+    ).move_to([0, -4.65, 0])
     txt = Text(text, font="Noto Sans", weight=BOLD, font_size=22, color=color)
     if txt.width > width - 0.45:
         txt.scale_to_fit_width(width - 0.45)
@@ -83,16 +83,8 @@ def make_top_info(text, color="#7dd3fc", bold=False):
     t = Text(text, font="Noto Sans", weight=BOLD if bold else NORMAL, font_size=22, color=color)
     if t.width > 8.0:
         t.scale_to_fit_width(8.0)
-    t.move_to([0, 4.72, 0])
+    t.move_to([0, 4.82, 0])
     return t
-
-
-def make_caption_text(text):
-    cap = Text(text, font="Noto Sans", weight=BOLD, font_size=26, color=WHITE, line_spacing=1.25)
-    if cap.width > 7.9:
-        cap.scale_to_fit_width(7.9)
-    cap.move_to([0, -6.25, 0])
-    return cap
 
 
 def glow_orb(pt, color, radius=0.082):
@@ -167,13 +159,13 @@ def streaming_particles(p1, p2, phase_val, color=GOLD_SOFT, seed=42, count=14):
         spd = rng.uniform(0.6, 1.25)
         s = (s0 + phase_val * 0.11 * spd) % 1.0
         pos = a + s * u + lat * n_vec
-        if abs(pos[0]) < 3.95 and abs(pos[1]) < 4.25:
+        if abs(pos[0]) < 3.95 and -3.85 < pos[1] < 4.35:
             parts.add(Dot(pos, radius=0.026, color=color).set_opacity(0.76 * math.sin(s * math.pi)))
     return parts
 
 
 class MathalonScene(Scene):
-    """Base Scene with stage, header, top info, pill badge, and smooth caption switcher."""
+    """Base Scene with stage, header, top info, and pill badge (bottom safe zone kept clear for controls/CC)."""
 
     def setup_layout(self, title_text, subtitle_text):
         self.add(make_stage(), make_header(title_text, subtitle_text))
@@ -181,13 +173,11 @@ class MathalonScene(Scene):
         self.add(self.top_info)
         self.pill_holder = VGroup()
         self.add(self.pill_holder)
-        self.cap_holder = VGroup()
-        self.add(self.cap_holder)
 
     def set_top_info(self, text, color="#7dd3fc", bold=False):
         self.top_info.become(make_top_info(text, color=color, bold=bold))
 
-    def set_pill(self, text, color=GOLD, width=6.4, animate=True):
+    def set_pill(self, text, color=GOLD, width=6.8, animate=True):
         new_pill = make_pill(text, color=color, width=width)
         if len(self.pill_holder) > 0:
             old = self.pill_holder[0]
@@ -205,11 +195,5 @@ class MathalonScene(Scene):
         self.pill_holder.add(new_pill)
 
     def set_caption(self, text, rt=0.35):
-        new_cap = make_caption_text(text)
-        if len(self.cap_holder) > 0:
-            old = self.cap_holder[0]
-            self.play(FadeOut(old, run_time=0.22), FadeIn(new_cap, run_time=rt), rate_func=EASE)
-            self.cap_holder.remove(old)
-        else:
-            self.play(FadeIn(new_cap, run_time=rt), rate_func=EASE)
-        self.cap_holder.add(new_cap)
+        """No-op: bottom safe zone stays clean so optional WebVTT captions & player controls never overlap."""
+        return

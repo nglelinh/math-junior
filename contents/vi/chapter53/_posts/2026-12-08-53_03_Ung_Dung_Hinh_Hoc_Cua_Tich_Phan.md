@@ -39,6 +39,13 @@ Mọi công thức ứng dụng hình học của tích phân đều xuất phá
 3. **Thể tích khối tròn xoay quanh trục $Ox$:** Khi quay hình phẳng dưới đường $y = f(x)$ quanh trục $Ox$, mỗi lát cắt vuông góc với $Ox$ là một **hình tròn** có bán kính đúng bằng $R = \lvert f(x) \rvert$! Diện tích mặt cắt hình tròn đó là $S(x) = \pi R^2 = \pi \bigl[f(x)\bigr]^2$. Thay vào công thức lát cắt ở trên, ta thu ngay:
    $$V = \pi \int_a^b \bigl[f(x)\bigr]^2\,dx.$$
 
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{ site.baseurl }/public/videos/reels/mj-5303-integral-geometry.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{ site.baseurl }/public/videos/reels/mj-5303-integral-geometry.vtt">
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-theorem" markdown="1">
