@@ -38,6 +38,17 @@ Hãy tưởng tượng bốn hình bốn cạnh trong bài học này như nhữ
 2. **Từ hình vuông sang hình thoi:** Nếu em làm thí nghiệm y hệt với **hình vuông** ($4$ cạnh bằng nhau), khi đẩy nghiêng đi, $4$ cạnh vẫn bằng nhau nhưng $4$ góc không còn là $90^\circ$ — ta thu được **hình thoi**. Điểm thú vị là hai đường chéo của hình thoi tuy không bằng nhau nữa, nhưng chúng vẫn luôn **vuông góc với nhau** tại trung điểm của mỗi đường.
 3. **Hình thang cân:** Khác với ba hình trên có tới *hai* cặp cạnh đối song song, **hình thang cân** chỉ có *một* cặp cạnh đối song song (gọi là hai đáy, một đáy lớn và một đáy nhỏ). Hai cạnh bên không song song nhưng đối xứng nhau và có độ dài bằng nhau, tạo nên dáng cân đối như mặt cắt con đê hay mái nhà thang.
 
+### Video ngắn: Bốn tứ giác và bí quyết hai đường chéo
+
+Video minh họa trực quan (49 giây) phép biến hình giữa hình chữ nhật và hình bình hành, từ hình vuông sang hình thoi với hai đường chéo luôn vuông góc tại trung điểm $O$, cùng tính đối xứng và hai đường chéo bằng nhau của hình thang cân.
+
+<div style="max-width: 360px; margin: 1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.25);">
+    <source src="{{ '/public/videos/reels/mj-0402-quadrilaterals-diagonals.mp4' | relative_url }}" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ '/public/videos/reels/mj-0402-quadrilaterals-diagonals.vtt' | relative_url }}" default>
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">
