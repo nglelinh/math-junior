@@ -52,7 +52,7 @@ Video minh họa trực quan (54 giây) cách dựng tam giác đều bằng th�
 <div style="max-width: 360px; margin: 1.25rem auto;">
   <video controls playsinline preload="metadata" style="width: 100%; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.25);">
     <source src="{{ '/public/videos/reels/mj-0401-regular-polygons.mp4' | relative_url }}" type="video/mp4">
-    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ '/public/videos/reels/mj-0401-regular-polygons.vtt' | relative_url }}" default>
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ '/public/videos/reels/mj-0401-regular-polygons.vtt' | relative_url }}">
   </video>
 </div>
 
