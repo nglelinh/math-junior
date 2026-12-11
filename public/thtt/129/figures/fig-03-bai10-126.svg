@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 275" width="340" height="275">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .dot-accent { fill: #1d4e89; }
+    .dot-open { fill: #ffffff; stroke: #1d4e89; stroke-width: 1.6; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 13.5px; font-style: normal; fill: #111; }
+    .sub { font-size: 11px; font-style: normal; }
+  </style>
+  <!-- Hidden edges: AC, DH, HA, HB, HC -->
+  <line class="dash" x1="55.0" y1="175.0" x2="288.0" y2="165.0"/>
+  <line class="dash" x1="165.0" y1="35.0" x2="165.0" y2="226.0"/>
+  <line class="dash" x1="165.0" y1="196.0" x2="55.0" y2="175.0"/>
+  <line class="dash" x1="165.0" y1="196.0" x2="142.0" y2="245.0"/>
+  <line class="dash" x1="165.0" y1="196.0" x2="288.0" y2="165.0"/>
+  <!-- Visible edges -->
+  <line class="line" x1="165.0" y1="35.0" x2="55.0" y2="175.0"/>
+  <line class="line" x1="165.0" y1="35.0" x2="142.0" y2="245.0"/>
+  <line class="line" x1="165.0" y1="35.0" x2="288.0" y2="165.0"/>
+  <line class="line" x1="55.0" y1="175.0" x2="142.0" y2="245.0"/>
+  <line class="line" x1="142.0" y1="245.0" x2="288.0" y2="165.0"/>
+  <!-- Right angle mark at H -->
+  <polyline class="thin" points="165.0,187.0 174.0,185.0 174.0,194.0"/>
+  <!-- Points -->
+  <circle class="dot" cx="165.0" cy="196.0" r="2.3"/>
+  <!-- Vertex labels -->
+  <text class="lbl" x="175.0" y="37.0" text-anchor="middle">D</text>
+  <text class="lbl" x="43.0" y="179.0" text-anchor="middle">A</text>
+  <text class="lbl" x="134.0" y="261.0" text-anchor="middle">B</text>
+  <text class="lbl" x="300.0" y="169.0" text-anchor="middle">C</text>
+  <text class="lbl" x="177.0" y="210.0" text-anchor="middle">H</text>
+  <!-- Edge labels -->
+  <text class="lbl" x="98.0" y="102.0" text-anchor="middle">x</text>
+  <text class="lbl" x="145.0" y="132.0" text-anchor="middle">y</text>
+  <text class="lbl" x="236.0" y="96.0" text-anchor="middle">z</text>
+  <text class="lbl" x="225.0" y="218.0" text-anchor="middle">a</text>
+  <text class="lbl" x="208.0" y="162.0" text-anchor="middle">b</text>
+  <text class="lbl" x="88.0" y="220.0" text-anchor="middle">c</text>
+  <text class="lbl" x="115.0" y="194.0" text-anchor="middle">x'</text>
+  <text class="lbl" x="148.0" y="222.0" text-anchor="middle">y'</text>
+  <text class="lbl" x="222.0" y="189.0" text-anchor="middle">z'</text>
+</svg>

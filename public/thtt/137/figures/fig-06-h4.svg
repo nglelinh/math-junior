@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 310" width="380" height="310" role="img" aria-label="Hình 4: Biểu diễn hình học miền G giới hạn bởi hypebol (x-1)y &lt; 1 và các đường thẳng trong Ví dụ 4">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#0f766e" stroke-width="1.2" stroke-opacity="0.38"/>
+    </pattern>
+  </defs>
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
+    .region { fill: url(#hatch); stroke: #0f766e; stroke-width: 1.6; stroke-linejoin: round; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13.5px; fill: #0f172a; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f766e; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
+  </style>
+  <rect class="bg" width="380" height="310" rx="8"/>
+  <polygon class="region" points="80.0,95.0 80.0,55.0 132.8,55.0 133.2,63.7 133.6,71.7 134.0,79.0 134.4,85.8 134.8,92.1 135.2,97.9 135.6,103.3 136.0,108.4 136.4,113.1 136.8,117.5 137.2,121.7 137.6,125.6 138.0,129.3 138.4,132.8 138.8,136.1 139.2,139.3 139.6,142.2 140.0,145.0 140.4,147.7 140.8,150.3"/>
+  <polygon class="region" points="239.2,239.7 242.2,240.1 245.3,240.5 248.3,240.8 251.4,241.2 254.4,241.5 257.4,241.8 260.5,242.1 263.5,242.4 266.6,242.7 269.6,242.9 272.6,243.2 275.7,243.4 278.7,243.6 281.8,243.8 284.8,244.1 287.8,244.3 290.9,244.5 293.9,244.6 297.0,244.8 300.0,245.0 300.0,255.0 256.0,255.0"/>
+  <line class="axis" x1="36.0" y1="255.0" x2="361.6" y2="255.0" marker-end="url(#arr)"/>
+  <line class="axis" x1="80.0" y1="287.0" x2="80.0" y2="15.0" marker-end="url(#arr)"/>
+  <line class="dashed" x1="124.0" y1="275.0" x2="124.0" y2="27.0"/>
+  <line class="main" x1="53.6" y1="55.0" x2="335.2" y2="55.0"/>
+  <line class="main" x1="300.0" y1="275.0" x2="300.0" y2="23.0"/>
+  <line class="main" x1="44.8" y1="63.0" x2="291.2" y2="287.0"/>
+  <polyline class="accent" points="131.9,32.8 135.3,99.1 138.7,135.0 142.0,157.4 145.4,172.8 148.8,184.0 152.1,192.5 155.5,199.2 158.9,204.6 162.3,209.0 165.6,212.7 169.0,215.9 172.4,218.6 175.7,221.0 179.1,223.1 182.5,224.9 185.9,226.5 189.2,228.0 192.6,229.3 196.0,230.5 199.3,231.6 202.7,232.6 206.1,233.6 209.4,234.4 212.8,235.2 216.2,235.9 219.6,236.6 222.9,237.2 226.3,237.8 229.7,238.3 233.0,238.9 236.4,239.3 239.8,239.8 243.2,240.2 246.5,240.6 249.9,241.0 253.3,241.4 256.6,241.7 260.0,242.1 263.4,242.4 266.8,242.7 270.1,243.0 273.5,243.2 276.9,243.5 280.2,243.7 283.6,244.0 287.0,244.2 290.3,244.4 293.7,244.6 297.1,244.8 300.5,245.0 303.8,245.2 307.2,245.4 310.6,245.6 313.9,245.7 317.3,245.9 320.7,246.1 324.1,246.2 327.4,246.3 330.8,246.5"/>
+  <circle class="pt-red" cx="132.8" cy="55.0" r="3.0"/>
+  <circle class="pt-red" cx="140.8" cy="150.3" r="3.0"/>
+  <circle class="pt" cx="80.0" cy="95.0" r="3.0"/>
+  <circle class="pt" cx="80.0" cy="55.0" r="3.0"/>
+  <circle class="pt-red" cx="239.2" cy="150.3" r="3.0"/>
+  <circle class="pt-red" cx="300.0" cy="245.0" r="3.0"/>
+  <circle class="pt" cx="300.0" cy="255.0" r="3.0"/>
+  <circle class="pt" cx="256.0" cy="255.0" r="3.0"/>
+  <circle class="pt-teal" cx="168.0" cy="175.0" r="3.0"/>
+  <text class="lbl" x="351.6" y="246.0">x</text>
+  <text class="lbl" x="87.0" y="25.0">y</text>
+  <text class="lbl" x="66.0" y="270.0">O</text>
+  <text class="lbl-up" x="127.0" y="270.0">1</text>
+  <text class="lbl-red" x="137.8" y="49.0">A</text>
+  <text class="lbl-red" x="146.8" y="146.3">B</text>
+  <text class="lbl" x="64.0" y="100.0">C</text>
+  <text class="lbl" x="85.0" y="49.0">D</text>
+  <text class="lbl-red" x="243.2" y="143.3">M</text>
+  <text class="lbl-red" x="306.0" y="243.0">N</text>
+  <text class="lbl" x="305.0" y="271.0">P</text>
+  <text class="lbl" x="250.0" y="271.0">Q</text>
+  <text class="lbl-teal" x="174.0" y="172.0">O<tspan dy="3" font-size="9">1</tspan></text>
+  <text class="lbl-sm" x="306.6" y="35.0">x = 5</text>
+  <text class="lbl-sm" x="306.6" y="63.0">y = 5</text>
+  <text class="lbl-sm" x="45" y="65" transform="rotate(42 45 65)">x + y = 4</text>
+</svg>

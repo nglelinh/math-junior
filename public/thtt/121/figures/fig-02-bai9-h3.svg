@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 240" width="265" height="240">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 14px; font-style: normal; fill: #111; }
+    .sub { font-size: 10.5px; font-style: normal; }
+  </style>
+  <!-- Triangle OMN -->
+  <polygon class="line" points="218.0,208.0 202.9,43.7 68.1,139.0"/>
+  <!-- OO1 altitude -->
+  <line class="thin" x1="218.0" y1="208.0" x2="135.5" y2="91.3"/>
+  <!-- Vertical axis OI2I1 and radii MI1, NI2 -->
+  <line class="accent" x1="218.0" y1="208.0" x2="218.0" y2="43.7"/>
+  <line class="accent" x1="202.9" y1="43.7" x2="218.0" y2="43.7"/>
+  <line class="accent" x1="68.1" y1="139.0" x2="218.0" y2="139.0"/>
+  <!-- Right angle mark at O1 -->
+  <polyline class="thin" points="140.7,98.7 133.3,103.9 128.2,96.5"/>
+  <!-- Right angle marks at I1, I2 -->
+  <polyline class="thin" points="211.0,43.7 211.0,50.7 218.0,50.7"/>
+  <polyline class="thin" points="211.0,139.0 211.0,146.0 218.0,146.0"/>
+  <!-- Angle alpha arc -->
+  <path class="thin" d="M 198.4,180.2 A 34.0,34.0 0 0,1 218.0,174.0"/>
+  <!-- Points -->
+  <circle class="dot" cx="218.0" cy="208.0" r="2.3"/>
+  <circle class="dot" cx="202.9" cy="43.7" r="2.3"/>
+  <circle class="dot" cx="68.1" cy="139.0" r="2.3"/>
+  <circle class="dot" cx="135.5" cy="91.3" r="2.3"/>
+  <circle class="dot" cx="218.0" cy="43.7" r="2.3"/>
+  <circle class="dot" cx="218.0" cy="139.0" r="2.3"/>
+  <!-- Labels -->
+  <text class="lbl" x="222.0" y="225.0" text-anchor="middle">O</text>
+  <text class="lbl" x="196.9" y="34.7" text-anchor="middle">M</text>
+  <text class="lbl" x="56.1" y="145.0" text-anchor="middle">N</text>
+  <text class="lbl" x="121.5" y="85.3" text-anchor="middle">O<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="232.0" y="47.7" text-anchor="middle">I<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="232.0" y="144.0" text-anchor="middle">I<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="210.4" y="35.7" text-anchor="middle">r<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="131.1" y="155.0" text-anchor="middle">r<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="203.0" y="168.0" text-anchor="middle">α</text>
+</svg>

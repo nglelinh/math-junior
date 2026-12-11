@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 340" width="330" height="340">
+  <style>
+    .line { stroke: #1a2a3a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5570; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b5570; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #1d4e89; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b83227; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1a2a3a; }
+    .dot-accent { fill: #1d4e89; }
+    .dot-open { fill: #ffffff; stroke: #1d4e89; stroke-width: 1.6; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Times, serif; font-size: 13.5px; font-style: normal; fill: #111; }
+    .sub { font-size: 11px; font-style: normal; }
+  </style>
+  <defs>
+    <pattern id="hatch1" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1d4e89" stroke-width="1.2" opacity="0.55"/>
+    </pattern>
+    <pattern id="hatch2" width="6" height="6" patternTransform="rotate(-45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#b83227" stroke-width="1.2" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <!-- Shaded example rectangles -->
+  <rect x="76.6" y="66.4" width="52.0" height="41.6" fill="url(#hatch1)" stroke="#1d4e89" stroke-width="1.8"/>
+  <rect x="45.4" y="149.6" width="31.2" height="72.8" fill="url(#hatch2)" stroke="#b83227" stroke-width="1.8"/>
+  <!-- Grid lines -->
+  <line class="thin" x1="35.0" y1="56.0" x2="35.0" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="56.0" x2="295.0" y2="56.0"/>
+  <line class="thin" x1="45.4" y1="56.0" x2="45.4" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="66.4" x2="295.0" y2="66.4"/>
+  <line class="thin" x1="76.6" y1="56.0" x2="76.6" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="97.6" x2="295.0" y2="97.6"/>
+  <line class="thin" x1="87.0" y1="56.0" x2="87.0" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="108.0" x2="295.0" y2="108.0"/>
+  <line class="thin" x1="118.2" y1="56.0" x2="118.2" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="139.2" x2="295.0" y2="139.2"/>
+  <line class="thin" x1="128.6" y1="56.0" x2="128.6" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="149.6" x2="295.0" y2="149.6"/>
+  <line class="thin" x1="159.8" y1="56.0" x2="159.8" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="180.8" x2="295.0" y2="180.8"/>
+  <line class="thin" x1="170.2" y1="56.0" x2="170.2" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="191.2" x2="295.0" y2="191.2"/>
+  <line class="thin" x1="201.4" y1="56.0" x2="201.4" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="222.4" x2="295.0" y2="222.4"/>
+  <line class="thin" x1="211.8" y1="56.0" x2="211.8" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="232.8" x2="295.0" y2="232.8"/>
+  <line class="thin" x1="243.0" y1="56.0" x2="243.0" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="264.0" x2="295.0" y2="264.0"/>
+  <line class="thin" x1="253.4" y1="56.0" x2="253.4" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="274.4" x2="295.0" y2="274.4"/>
+  <line class="thin" x1="284.6" y1="56.0" x2="284.6" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="305.6" x2="295.0" y2="305.6"/>
+  <line class="thin" x1="295.0" y1="56.0" x2="295.0" y2="316.0"/>
+  <line class="thin" x1="35.0" y1="316.0" x2="295.0" y2="316.0"/>
+  <!-- Outer border -->
+  <rect class="line" x="35.0" y="56.0" width="260.0" height="260.0"/>
+  <!-- Pointer labels b, c, a -->
+  <line class="thin" x1="40.0" y1="61.0" x2="47.0" y2="28.0"/>
+  <text class="lbl" x="47.0" y="23.0" text-anchor="middle">b</text>
+  <line class="thin" x1="61.0" y1="61.0" x2="77.0" y2="28.0"/>
+  <text class="lbl" x="77.0" y="23.0" text-anchor="middle">c</text>
+  <line class="thin" x1="61.0" y1="82.0" x2="103.0" y2="28.0"/>
+  <text class="lbl" x="103.0" y="23.0" text-anchor="middle">a</text>
+  <!-- Dimension annotations 0,4m and 1,2m -->
+  <line class="thin" x1="159.8" y1="42.0" x2="159.8" y2="56.0"/>
+  <line class="thin" x1="170.2" y1="42.0" x2="170.2" y2="56.0"/>
+  <line class="thin" x1="201.4" y1="42.0" x2="201.4" y2="56.0"/>
+  <line class="thin" x1="159.8" y1="47.0" x2="201.4" y2="47.0"/>
+  <text class="lbl-rm" x="165.0" y="38.0" text-anchor="middle" font-size="12">0,4 m</text>
+  <text class="lbl-rm" x="191.8" y="38.0" text-anchor="middle" font-size="12">1,2 m</text>
+  <!-- Legend below -->
+  <text class="lbl-rm" x="165.0" y="333.0" text-anchor="middle" font-size="12">Hình chữ nhật a + 2b + 3c (3,2 m²) và 2a + c (3,36 m²)</text>
+</svg>
