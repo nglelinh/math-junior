@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .ttl { font-style: normal; font-weight: 600; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.05; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.75; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="280" height="280" fill="#ffffff"/>
+<polygon points="70.0,250.0 210.0,250.0 210.0,110.0 70.0,110.0" class="line"/>
+<line x1="70.0" y1="110.0" x2="121.0" y2="250.0" class="thin"/>
+<line x1="70.0" y1="110.0" x2="210.0" y2="175.3" class="thin"/>
+<line x1="121.0" y1="250.0" x2="210.0" y2="175.3" class="accent"/>
+<line x1="70.0" y1="110.0" x2="210.0" y2="250.0" class="thin"/>
+<line x1="210.0" y1="110.0" x2="210.0" y2="59.0" class="thin"/>
+<line x1="70.0" y1="110.0" x2="210.0" y2="59.0" class="accent"/>
+<text x="55.0" y="114.0" class="lbl">D</text>
+<text x="218.0" y="114.0" class="lbl">C</text>
+<text x="218.0" y="260.0" class="lbl">B</text>
+<text x="55.0" y="260.0" class="lbl">A</text>
+<text x="117.0" y="266.0" class="lbl">M</text>
+<text x="218.0" y="179.3" class="lbl">N</text>
+<text x="218.0" y="63.0" class="lbl">K</text>
+<text x="88.0" y="140.0" class="num">45°</text>
+<circle cx="121.0" cy="250.0" r="2.2" class="pt"/>
+<circle cx="210.0" cy="175.3" r="2.2" class="pt"/>
+<circle cx="210.0" cy="59.0" r="2.2" class="pt"/>
+</svg>

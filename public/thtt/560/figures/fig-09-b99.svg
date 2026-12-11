@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 155" width="385" height="155">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .num { font-style: normal; font-size: 11px; }
+  .ttl { font-style: normal; font-weight: 600; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.05; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #1e293b; stroke-width: 1.25; fill: none; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.75; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b91c1c"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="385" height="155" fill="#ffffff"/>
+<line x1="30" y1="95" x2="355" y2="95" class="axis"/>
+<line x1="30" y1="89" x2="30" y2="101" class="axis"/>
+<text x="30" y="117" text-anchor="middle" class="num">1</text>
+<line x1="55" y1="89" x2="55" y2="101" class="axis"/>
+<text x="55" y="117" text-anchor="middle" class="num">2</text>
+<line x1="80" y1="89" x2="80" y2="101" class="axis"/>
+<text x="80" y="117" text-anchor="middle" class="num">3</text>
+<line x1="105" y1="89" x2="105" y2="101" class="axis"/>
+<text x="105" y="117" text-anchor="middle" class="num">4</text>
+<line x1="130" y1="89" x2="130" y2="101" class="axis"/>
+<text x="130" y="117" text-anchor="middle" class="num">5</text>
+<line x1="155" y1="89" x2="155" y2="101" class="axis"/>
+<text x="155" y="117" text-anchor="middle" class="num">6</text>
+<line x1="180" y1="89" x2="180" y2="101" class="axis"/>
+<text x="180" y="117" text-anchor="middle" class="num">7</text>
+<line x1="205" y1="89" x2="205" y2="101" class="axis"/>
+<text x="205" y="117" text-anchor="middle" class="num">8</text>
+<line x1="230" y1="89" x2="230" y2="101" class="axis"/>
+<text x="230" y="117" text-anchor="middle" class="num">9</text>
+<line x1="255" y1="89" x2="255" y2="101" class="axis"/>
+<text x="255" y="117" text-anchor="middle" class="num">10</text>
+<line x1="280" y1="89" x2="280" y2="101" class="axis"/>
+<text x="280" y="117" text-anchor="middle" class="num">11</text>
+<line x1="305" y1="89" x2="305" y2="101" class="axis"/>
+<text x="305" y="117" text-anchor="middle" class="num">12</text>
+<line x1="330" y1="89" x2="330" y2="101" class="axis"/>
+<text x="330" y="117" text-anchor="middle" class="num">13</text>
+<line x1="355" y1="89" x2="355" y2="101" class="axis"/>
+<text x="355" y="117" text-anchor="middle" class="num">14</text>
+<line x1="42.5" y1="35" x2="42.5" y2="55" class="line"/>
+<line x1="42.5" y1="45" x2="105" y2="45" class="line"/>
+<rect x="105" y="27" width="150" height="36" fill="#eff6ff" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="255" y1="45" x2="330" y2="45" class="line"/>
+<line x1="330" y1="35" x2="330" y2="55" class="line"/>
+<text x="192.5" y="142" text-anchor="middle" class="ttl">Shoes sizes</text>
+</svg>
