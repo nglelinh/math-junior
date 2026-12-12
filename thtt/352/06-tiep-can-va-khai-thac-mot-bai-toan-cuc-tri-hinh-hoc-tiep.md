@@ -67,7 +67,7 @@ x_i x'_i = b^2 \quad (0 < b \le a) & (2) \\
 
 *Tìm giá trị lớn nhất $p_M$ và giá trị nhỏ nhất $p_m$ của hàm $2n$ biến $x_i, x'_i$ ($i \in \{1, 2, \dots, n\}, n \ge 2$) sau đây:*
 
-$$p(x_1; x'_1; \dots; x_n; x'_n) = \sum_{1 \le i < j \le n} \left(\sqrt{x_i^2 + x_j^2} + \sqrt{x_i^2 + {x'_j}^2} + \sqrt{{x'_i}^2 + x_j^2} + \sqrt{{x'_i}^2 + {x'_j}^2}\right). \qquad (*)$$
+$$p(x_1; x'_1; \dots; x_n; x'_n) = \sum_{1 \le i < j \le n} \left(\sqrt{x_i^2 + x_j^2} + \sqrt{x_i^2 + {x'_j}^2} + \sqrt{ {x'_i}^2 + x_j^2} + \sqrt{ {x'_i}^2 + {x'_j}^2}\right). \qquad (*)$$
 
 *Chú thích:* Nếu đặt $p_{ij} = p_{ij}(x_i; x'_i; x_j; x'_j)$ thì $(*)$ được viết gọn lại là $p(x_1; x'_1; \dots; x_n; x'_n) = \displaystyle\sum_{1 \le i < j \le n} p_{ij}(x_i; x'_i; x_j; x'_j)$, gồm tất cả $\dfrac{1}{2}(n-1)n = C_n^2$ hàm $p_{ij}$.
 

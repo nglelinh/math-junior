@@ -132,12 +132,13 @@ Giả sử $BP$ cắt đường tròn ngoại tiếp $KBN$ tại $B$ và $M'$. B
 
 Đặt $|OA| = a$, $|OB| = b$, $|OP| = p$ thì có:
 
-$$|BM|\cdot|BP| = |BN|\cdot|BC| = b^2 - a^2,$$
-$$|PM|\cdot|PB| = |PN|\cdot|PK| = p^2 - a^2.$$
+$$\lvert BM\rvert \cdot \lvert BP\rvert = \lvert BN\rvert \cdot \lvert BC\rvert = b^2 - a^2,$$
+
+$$\lvert PM\rvert \cdot \lvert PB\rvert = \lvert PN\rvert \cdot \lvert PK\rvert = p^2 - a^2.$$
 
 Từ đó, do $|BP|^2 = |BM||BP| + |MP||BP| = b^2 + p^2 - 2a^2$ suy ra:
 
-$$|BM|^2 = \frac{(b^2 - a^2)^2}{b^2 + p^2 - 2a^2}, \qquad |PM|^2 = \frac{(p^2 - a^2)^2}{b^2 + p^2 - 2a^2}.$$
+$$\lvert BM\rvert^2 = \frac{(b^2 - a^2)^2}{b^2 + p^2 - 2a^2}, \qquad \lvert PM\rvert^2 = \frac{(p^2 - a^2)^2}{b^2 + p^2 - 2a^2}.$$
 
 Vậy $|BM|^2 - |PM|^2 = b^2 - p^2 = |OB|^2 - |OP|^2$, do đó $OM$ thẳng góc với $BP$.
 

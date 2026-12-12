@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.776
+Làm thế nào để tính chính xác diện tích một hình thang cong không có cạnh thẳng?
+
+2
+00:00:06.200 --> 00:00:10.352
+Ý tưởng của Riemann rất đơn giản: chia đoạn từ a đến b thành nhiều dải hình chữ nhật nhỏ.
+
+3
+00:00:13.000 --> 00:00:18.180
+Với bốn hình chữ nhật, phần răng cưa còn thô. Tăng lên tám rồi hai mươi dải, sai số co nhỏ nhanh chóng.
+
+4
+00:00:21.200 --> 00:00:26.371
+Khi số hình chữ nhật tiến ra vô hạn, phần răng cưa biến mất và tổng diện tích hội tụ về đúng diện tích thật.
+
+5
+00:00:29.400 --> 00:00:34.428
+Mỗi khi nhích biên phải thêm một lát siêu mảnh dx, diện tích tăng thêm đúng bằng f x nhân dx.
+
+6
+00:00:37.400 --> 00:00:41.802
+Suy ra đạo hàm của hàm diện tích chính là f x — biến bài toán diện tích thành tìm nguyên hàm.
+
+7
+00:00:44.800 --> 00:00:49.732
+Nhờ công thức Newton Leibniz, tích phân từ a đến b chỉ đơn giản là F tại b trừ F tại a.

@@ -42,6 +42,13 @@ Cần phân biệt rạch ròi hai phép nhân vector:
 - **Tích vô hướng** $\vec{u} \cdot \vec{v}$ trả về **một số thực** — dùng để đo góc và kiểm tra vuông góc ($\vec{u} \cdot \vec{v} = 0$).
 - **Tích có hướng** $[\vec{u}, \vec{v}]$ trả về **một vector** vuông góc với cả $\vec{u}$ và $\vec{v}$ — chìa khóa vàng để tìm vector pháp tuyến của mặt phẳng và tính diện tích tam giác trong không gian!
 
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5403-vector-operations-oxyz.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5403-vector-operations-oxyz.vtt">
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 Trong toàn bộ bài học, xét $\vec{u} = (x_1; y_1; z_1)$, $\vec{v} = (x_2; y_2; z_2)$ và các điểm $A(x_A; y_A; z_A)$, $B(x_B; y_B; z_B)$, $C(x_C; y_C; z_C)$.

@@ -30,7 +30,7 @@ Assuming that, in the above graph, the walking pace is about the same for both p
 
 *Remark:* This problem is collected from Sample Questions from OECD's PISA Assessments (PISA: Programme for International Student Assessment).
 
-*Đường dẫn:* Take the Test: Sample Questions from OECD's PISA Assessments | PISA | OECD iLibrary (`oecd-ilibrary.org`).
+*Đường dẫn:* Take the Test: Sample Questions from OECD's PISA Assessments &#124; PISA &#124; OECD iLibrary (`oecd-ilibrary.org`).
 
 **Solution.**
 

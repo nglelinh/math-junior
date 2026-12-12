@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.289
+Nhiều bạn hay nhầm cực đại với giá trị lớn nhất, nhưng chúng hoàn toàn khác nhau.
+
+2
+00:00:06.200 --> 00:00:10.106
+Xét một hàm liên tục trên đoạn đóng từ a đến b, bị chặn bởi hai bức tường biên.
+
+3
+00:00:12.600 --> 00:00:16.995
+Bên trong đoạn có một đỉnh cực đại cục bộ ở x bằng âm một và một đáy cực tiểu ở x bằng một.
+
+4
+00:00:20.000 --> 00:00:24.012
+Nhưng hãy nhìn đầu mút bên phải: đường cong vọt lên cao hơn hẳn ngọn đồi cực đại ở giữa.
+
+5
+00:00:27.600 --> 00:00:32.282
+Quét thanh ngang từ thấp lên cao, chạm điểm thấp nhất tại đáy cực tiểu: đó là giá trị nhỏ nhất.
+
+6
+00:00:35.200 --> 00:00:39.291
+Tiếp tục đẩy thanh ngang lên đỉnh cao nhất trên cả đoạn: nó dừng lại ngay tại đầu mút b.
+
+7
+00:00:42.800 --> 00:00:47.664
+Đó là lý do trên đoạn đóng, ta luôn phải so sánh hai đầu mút cùng các điểm có đạo hàm bằng không.

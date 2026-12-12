@@ -35,12 +35,12 @@ Mỗi loại thuế có một ngưỡng thuế suất làm sản xuất giảm d
 
 Việc giải thích hình dạng đường Laffer hay xác định quỹ tích mối quan hệ giữa thuế suất và doanh thu thuế cần xuất phát từ việc tính nguồn thu này trong kinh tế học. Giả sử có phương trình đường cung, cầu mặt hàng là:
 $$S_x = -1 + P_x, \qquad D_x = 13 - 2P_x,$$
-$P_x$ là giá đơn vị $2\$$, mức thuế $t$. Lưu ý, mức giá sau thuế là $P_{xt} = P_x(1 + t)$.
+$P_x$ là giá đơn vị $2$ USD, mức thuế $t$. Lưu ý, mức giá sau thuế là $P_{xt} = P_x(1 + t)$.
 
 Doanh thu thuế của chính phủ là:
 $$TR \text{ (Tax Revenue)} = (D_x - S_x)t \cdot P_x \quad \text{(hay theo mô hình thay } P_{xt}\text{): } TR = 10t - 4t^2.$$
 
-Đây là phương trình của parabol. Giải phương trình này thu được mức thuế làm doanh thu bằng $0$ là $0\%$ và $250\%$. Đúng với nhận định của Laffer, mức thuế để thu nhập lớn nhất là $125\%$ với doanh thu tối đa $6{,}25\$$. Do giả định ban đầu khác nhau cho nên Laffer cho thuế tối ưu với doanh thu thuế lớn nhất $50\%$, khác với $125\%$ như dữ liệu giả định và mức thuế $250\%$ làm thu nhập bằng $0$ vì có thể không làm việc hoặc gây trốn, tránh thuế. Nếu có giao dịch nhập khẩu, mức thuế cao này có thể chấm dứt nhập khẩu. Thực tế, có mức thuế chống lẩn tránh biện pháp phòng vệ thương mại lên tới khoảng $500\%$.
+Đây là phương trình của parabol. Giải phương trình này thu được mức thuế làm doanh thu bằng $0$ là $0\%$ và $250\%$. Đúng với nhận định của Laffer, mức thuế để thu nhập lớn nhất là $125\%$ với doanh thu tối đa $6{,}25$ USD. Do giả định ban đầu khác nhau cho nên Laffer cho thuế tối ưu với doanh thu thuế lớn nhất $50\%$, khác với $125\%$ như dữ liệu giả định và mức thuế $250\%$ làm thu nhập bằng $0$ vì có thể không làm việc hoặc gây trốn, tránh thuế. Nếu có giao dịch nhập khẩu, mức thuế cao này có thể chấm dứt nhập khẩu. Thực tế, có mức thuế chống lẩn tránh biện pháp phòng vệ thương mại lên tới khoảng $500\%$.
 
 Dựa trên dữ liệu giả định, có thể vẽ đường cong Laffer ở Hình 2.
 

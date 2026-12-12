@@ -41,6 +41,13 @@ Khác với mặt phẳng (được khóa chặt hướng bởi $1$ vector vuôn
    - Nếu hai VTCP $\vec{u}_1, \vec{u}_2$ **cùng phương**: hai đường thẳng chỉ có thể **trùng nhau** (nếu lấy $1$ điểm của $d_1$ thế vào $d_2$ thấy thỏa mãn) hoặc **song song** (nếu không thỏa mãn).
    - Nếu hai VTCP $\vec{u}_1, \vec{u}_2$ **không cùng phương**: hai đường thẳng chỉ có thể **cắt nhau** (hệ phương trình giao điểm có nghiệm duy nhất $(t; s)$) hoặc **chéo nhau** (hệ vô nghiệm).
 
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5502-line-equation.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5502-line-equation.vtt">
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">

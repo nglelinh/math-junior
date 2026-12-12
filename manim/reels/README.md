@@ -1,46 +1,50 @@
-# Reel Manim (video dọc 9:16)
+# Math Junior — Manim Reels (Mathalon Style)
 
-Video dọc khoảng 3 phút (1080×1920, nền tối) minh hoạ bài học bằng [Manim Community](https://www.manim.community/).
-Mỗi reel: kịch bản mô phỏng và chuyển động là chính, công thức chỉ xuất hiện ngắn ở cuối.
+Vertical 9:16 (`1080×1920`, `30 fps`, H.264 + AAC 256k stereo, VieNeu-TTS v3turbo `Hải Đăng` `48 kHz` + `-22 dB` ambient piano bed) motion-first reels for `math-junior`.
 
-## Quy ước
-- **Chỉ render trên máy dựng của giảng viên** (Mac, môi trường `~/teaching/.venv-manim`). Không render trên máy agent hay máy chủ.
-- Máy dựng không có `dvisvgm`/LaTeX: mọi chữ dùng `Text` (Arial trên macOS, `REEL_FONT` để đổi). Không dùng `MathTex`, `Tex`, `Integer`, `DecimalNumber`.
-- Khung 9×16 đơn vị (1 đơn vị = 120 px), vùng an toàn |x| ≤ 4, −6,5 ≤ y ≤ 6,8. Phụ đề ở `CAP_Y = 6.3` (`cap`, `swap_cap` trong `common.py`).
-- Kiểu glow-pen (`fx_glow.py`): nền tối, bảng màu phổ, `glow_dot`, `comet_trail`, `lit_path`, một `ValueTracker` cho mọi chuyển động, tốc độ đều theo độ dài cung, `TimedPulse` ở các mốc đồng bộ.
-- Kiểm tra mọi con số bằng `assert` ngay trong file reel trước khi dựng.
-- Phát hành bản **không tiếng** trước. Lời dẫn viết sẵn trong `vo_scripts_<tên>.py` (6–10 đoạn, kèm mốc giây).
-- Nhạc nền chỉ dùng bản miễn phí bản quyền và ghi nguồn.
-- `media/` là thư mục render, không commit. Chỉ commit mp4 đã nén trong `public/videos/reels/`.
+## Studio Engine
+- `mathalon_studio.py`: Dark navy digital-grid stage (`#060914`), compact glowing point orbs (`r=0.082`) with non-overlapping circular badges, bright construction lines, golden invariant lines with streaming particles, pill invariant badges, and smooth `ease_in_out_sine` pacing.
+- `vieneu_dub.py` + `ambient_bg.py`: Offline `Vieneu(mode="v3turbo")` (`48 kHz`) voiceover + `-22 dB` ambient bed + synced `.vtt` subtitles.
 
-## Render và nén
-```bash
-cd manim/reels
-manim -qh --disable_caching sample_reel.py SampleReel      # -> media/videos/sample_reel/1920p60/SampleReel.mp4
-ffmpeg -i media/videos/sample_reel/1920p60/SampleReel.mp4 -c:v libx264 -crf 22 -preset slow \
-  -pix_fmt yuv420p -movflags +faststart -an ../../public/videos/reels/sample-reel.mp4
-```
-- Nền gradient bị sọc (banding): dùng gradient có dither, thêm grain nhẹ, nén crf 22–24.
-- Bloom tuỳ chọn: thêm `-vf "$BLOOM_VF"` (chuỗi trong `fx_glow.py`). Chuỗi này bắt đầu bằng `format=gbrp,`. Bỏ phần đó thì blend chạy trên yuv420p và cả khung bị ám tím.
+## Reels
 
-Nhúng vào bài: `{% include reel.html src="sample-reel.mp4" caption="..." %}`.
+| File | Scene | Video | Duration | Lesson |
+|---|---|---|---|---|
+| `mj_0401_regular_polygons.py` | `RegularPolygonsReel` | `public/videos/reels/mj-0401-regular-polygons.mp4` | 53.7s | `contents/vi/chapter04/_posts/2026-12-08-04_01_Tam_Giac_Deu_Hinh_Vuong_Luc_Giac_Deu.md` |
+| `mj_0402_quadrilaterals_diagonals.py` | `QuadrilateralsDiagonalsReel` | `public/videos/reels/mj-0402-quadrilaterals-diagonals.mp4` | 48.9s | `contents/vi/chapter04/_posts/2026-12-08-04_02_Chu_Nhat_Thoi_Binh_Hanh_Thang_Can.md` |
+| `mj_0403_perimeter_area_cutpaste.py` | `PerimeterAreaCutPasteReel` | `public/videos/reels/mj-0403-perimeter-area-cutpaste.mp4` | 50.0s | `contents/vi/chapter04/_posts/2026-12-08-04_03_Chu_Vi_Va_Dien_Tich.md` |
 
-## Lồng tiếng (`vo/`)
-ElevenLabs khi còn credit, sau đó Gemini TTS. Khoá API đọc từ `~/.config/gemini/tts.env` trên máy dựng: không in ra, không commit.
+### Chương 52 — Ứng dụng đạo hàm (Lớp 12, 5/5 bài)
 
-| Lệnh | Việc |
-|---|---|
-| `python vo/reel_vo.py probe <tên>` | dò mốc phụ đề, không render |
-| `python vo/reel_vo.py plan <tên>` | xếp lịch các đoạn thu, báo đoạn bị tràn |
-| `vo/gm.sh <tên>` | thu bằng Gemini (thoát mã 9 khi hết hạn mức) |
-| `python vo/freeze.py <tên> <giây>:<dài>` | chèn khung dừng vào bản không tiếng, dịch mốc lời dẫn |
-| `python vo/shift_beats.py <mod> <giây>:<dài>` | dịch mốc trong `vo_scripts_<mod>.py` sau khi chèn khung dừng |
-| `vo/run_reel.sh <tên> <video.mp4> "<tên hiển thị>"` | ghép tiếng, kiểm tra, commit và push |
+| Bài | Script | Video & Phụ đề |
+| :--- | :--- | :--- |
+| `52_01` | `mj_5201_monotonicity_extrema.py` | `mj-5201-monotonicity-extrema.mp4` + `.vtt` |
+| `52_02` | `mj_5202_global_extrema.py` | `mj-5202-global-extrema.mp4` + `.vtt` |
+| `52_03` | `mj_5203_asymptotes.py` | `mj-5203-asymptotes.mp4` + `.vtt` |
+| `52_04` | `mj_5204_curve_sketching.py` | `mj-5204-curve-sketching.mp4` + `.vtt` |
+| `52_05` | `mj_5205_optimization_realworld.py` | `mj-5205-optimization-realworld.mp4` + `.vtt` |
 
-Lời dẫn cho pipeline nằm ở `vo/narration.py`. `vo/commit_reel.sh` chặn commit nếu diff có dạng khoá API.
-`reel_vo.py` cần `vo_gemini.py` trong `~/teaching/skills/course-manim-voice/scripts`.
+### Chương 53 — Nguyên hàm và Tích phân (Lớp 12, 3/3 bài)
 
-## Danh sách reel
-| File | Scene | Video | Bài |
-|---|---|---|---|
-| `sample_reel.py` | `SampleReel` | `sample-reel.mp4` (mẫu, chưa render) | 00-01 |
+| Bài | Script | Video & Phụ đề |
+| :--- | :--- | :--- |
+| `53_01` | `mj_5301_antiderivative.py` | `mj-5301-antiderivative.mp4` + `.vtt` |
+| `53_02` | `mj_5302_definite_integral.py` | `mj-5302-definite-integral.mp4` + `.vtt` |
+| `53_03` | `mj_5303_integral_geometry.py` | `mj-5303-integral-geometry.mp4` + `.vtt` |
+
+### Chương 54 — Vectơ và Hệ trục tọa độ Oxyz (Lớp 12, 3/3 bài)
+
+| Bài | Script | Video & Phụ đề |
+| :--- | :--- | :--- |
+| `54_01` | `mj_5401_space_vectors.py` | `mj-5401-space-vectors.mp4` + `.vtt` |
+| `54_02` | `mj_5402_oxyz_coordinates.py` | `mj-5402-oxyz-coordinates.mp4` + `.vtt` |
+| `54_03` | `mj_5403_vector_operations_oxyz.py` | `mj-5403-vector-operations-oxyz.mp4` + `.vtt` |
+
+### Chương 55 — Phương pháp tọa độ trong không gian Oxyz (Lớp 12, 4/4 bài)
+
+| Bài | Script | Video & Phụ đề |
+| :--- | :--- | :--- |
+| `55_01` | `mj_5501_plane_equation.py` | `mj-5501-plane-equation.mp4` + `.vtt` |
+| `55_02` | `mj_5502_line_equation.py` | `mj-5502-line-equation.mp4` + `.vtt` |
+| `55_03` | `mj_5503_angle_formulas.py` | `mj-5503-angle-formulas.mp4` + `.vtt` |
+| `55_04` | `mj_5504_sphere_equation.py` | `mj-5504-sphere-equation.mp4` + `.vtt` |

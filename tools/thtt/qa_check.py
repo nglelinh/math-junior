@@ -76,11 +76,28 @@ def check_svgs():
     return errors
 
 
+
+def check_liquid_braces():
+    errs = []
+    if not THTT_DIR.exists():
+        return errs
+    for p in sorted(THTT_DIR.rglob("*.md")):
+        txt = p.read_text(encoding="utf-8")
+        for idx, line in enumerate(txt.splitlines(), 1):
+            for m in re.finditer(r"\{\{", line):
+                rest = line[m.start():]
+                if not re.match(r"\{\{\s*(?:['\"][^'\"]+['\"]\s*\|\s*relative_url|site\.|page\.|include\.)", rest):
+                    errs.append(f"Liquid syntax risk ({{{{ in LaTeX): {p.relative_to(ROOT)}:{idx}")
+                    break
+    return errs
+
+
 def main():
     errors = []
     errors.extend(check_no_pdfs())
     errors.extend(check_markdown())
     errors.extend(check_svgs())
+    errors.extend(check_liquid_braces())
 
     md_count = len(list(THTT_DIR.rglob("*.md"))) if THTT_DIR.exists() else 0
     svg_count = len(list(PUBLIC_THTT.rglob("*.svg"))) if PUBLIC_THTT.exists() else 0
