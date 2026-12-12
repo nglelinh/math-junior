@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 225" width="270" height="225">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 2.0; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .fill-soft { fill: #dbeafe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111827; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; }
+    .pt { fill: #1a2332; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="25.0" y1="140.0" x2="245.0" y2="140.0" class="axis"/>
+  <line x1="130.0" y1="210.0" x2="130.0" y2="20.0" class="axis"/>
+  <path d="M 38,140 Q 70.19999999999999,82.8 93.19999999999999,88 T 162.2,192 T 222,36" class="accent"/>
+  <line x1="93.2" y1="140.0" x2="93.2" y2="88.0" class="dash"/>
+  <line x1="130.0" y1="88.0" x2="93.2" y2="88.0" class="dash"/>
+  <line x1="162.2" y1="140.0" x2="162.2" y2="192.0" class="dash"/>
+  <line x1="130.0" y1="192.0" x2="162.2" y2="192.0" class="dash"/>
+  <line x1="222.0" y1="140.0" x2="222.0" y2="36.0" class="dash"/>
+  <line x1="130.0" y1="36.0" x2="222.0" y2="36.0" class="dash"/>
+  <text x="242" y="155" class="lbl">x</text><text x="138" y="26" class="lbl">y</text><text x="116" y="155" class="txt">O</text>
+  <text x="24" y="136" class="txt">-2</text><text x="226" y="155" class="txt">2</text>
+  <text x="135" y="92" class="txt">2</text><text x="112" y="196" class="txt">-2</text><text x="116" y="40" class="txt">4</text>
+
+</svg>

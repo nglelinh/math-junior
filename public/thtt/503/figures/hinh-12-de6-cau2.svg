@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="100%" style="max-width:280px;font-family:serif;">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="20" y1="100" x2="220" y2="100" stroke="#334155" stroke-width="1.2"/>
+<line x1="90" y1="185" x2="90" y2="15" stroke="#334155" stroke-width="1.2"/>
+<polygon points="220,100 213,96 213,104" fill="#334155"/>
+<polygon points="90,15 86,22 94,22" fill="#334155"/>
+<path d="M 48 18 C 68 125, 76 150, 90 150 C 110 150, 125 50, 150 50 C 165 50, 178 90, 195 180" fill="none" stroke="#2563eb" stroke-width="2"/>
+<line x1="90" y1="50" x2="150" y2="50" stroke="#94a3b8" stroke-dasharray="3,2"/>
+<line x1="150" y1="50" x2="150" y2="100" stroke="#94a3b8" stroke-dasharray="3,2"/>
+<text x="215" y="115" font-size="13" font-style="italic">x</text>
+<text x="76" y="22" font-size="13" font-style="italic">y</text>
+<text x="76" y="114" font-size="12" font-style="italic">O</text>
+<text x="77" y="54" font-size="12">2</text>
+<text x="73" y="154" font-size="12">-2</text>
+<text x="146" y="114" font-size="12">2</text>
+<text x="116" y="114" font-size="12">1</text>
+<text x="48" y="114" font-size="12">-1</text>
+</svg>

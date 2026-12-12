@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 175" width="260" height="175">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+  <rect width="260" height="175" fill="#ffffff"/>
+
+  <line x1="35" y1="145" x2="240" y2="145" class="line"/>
+  <line x1="35" y1="145" x2="35" y2="18" class="line"/>
+  <polygon points="240,145 233,141 233,149" fill="#1e293b"/>
+  <polygon points="35,18 31,25 39,25" fill="#1e293b"/>
+  <line x1="35" y1="35" x2="215" y2="35" class="dash"/>
+  <line x1="35" y1="75" x2="215" y2="75" class="dash"/>
+  <line x1="55" y1="35" x2="55" y2="145" class="dash"/>
+  <path d="M 35,145 C 42,80 48,35 55,35 C 72,35 120,65 215,92" class="blue"/>
+  <path d="M 35,145 C 50,120 85,75 130,75 C 165,75 190,82 215,98" class="accent"/>
+  <text x="42" y="26" class="lbl">P (W)</text>
+  <text x="218" y="138" class="lbl">R (Ω)</text>
+  <text x="28" y="160">0</text>
+  <text x="47" y="160">30</text>
+  <text x="220" y="92">(2)</text>
+  <text x="220" y="106">(1)</text>
+
+</svg>

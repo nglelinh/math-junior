@@ -5,7 +5,7 @@ slug: "12-tieng-anh-qua-cac-bai-toan-43"
 section: "Tiếng Anh qua các bài toán"
 author: "Nguyễn Phú Hoàng Lan – Hồ Hải"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "43"
 lang: vi

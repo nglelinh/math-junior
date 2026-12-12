@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="100%" style="max-width:310px;font-family:serif;">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="35" y1="205" x2="255" y2="205" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="125,135 80,205 245,205" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="125,135 55,90 80,205" fill="none" stroke="#2563eb" stroke-width="1.3"/>
+<polygon points="125,135 195,20 245,205" fill="none" stroke="#2563eb" stroke-width="1.3"/>
+<line x1="55" y1="90" x2="55" y2="205" stroke="#059669" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="195" y1="20" x2="195" y2="205" stroke="#059669" stroke-width="1.2" stroke-dasharray="3,2"/>
+<polygon points="125,135 55,205 195,205" fill="#fee2e2" fill-opacity="0.35" stroke="#dc2626" stroke-width="1.5"/>
+<line x1="67" y1="147" x2="125" y2="135" stroke="#64748b" stroke-width="1"/>
+<line x1="67" y1="147" x2="55" y2="205" stroke="#64748b" stroke-width="1"/>
+<line x1="220" y1="112" x2="125" y2="135" stroke="#64748b" stroke-width="1"/>
+<line x1="220" y1="112" x2="195" y2="205" stroke="#64748b" stroke-width="1"/>
+<text x="122" y="127" font-size="13" font-style="italic">A</text>
+<text x="74" y="220" font-size="13" font-style="italic">B</text>
+<text x="245" y="220" font-size="13" font-style="italic">C</text>
+<text x="42" y="88" font-size="13" font-style="italic">D</text>
+<text x="195" y="16" font-size="13" font-style="italic">E</text>
+<text x="46" y="220" font-size="13" font-style="italic">J</text>
+<text x="192" y="220" font-size="13" font-style="italic">K</text>
+<text x="54" y="150" font-size="12" font-style="italic">O</text>
+<text x="224" y="114" font-size="12" font-style="italic">Q</text>
+</svg>

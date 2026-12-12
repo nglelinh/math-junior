@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200">
+  <style>
+    .solid { stroke: #1e293b; stroke-width: 1.7; fill: none; }
+    .acc { stroke: #2563eb; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- S(120,25), A(35,175), B(205,175), H(120,175) -->
+  <!-- Incenter: half-base=85, h=150, side=sqrt(85^2+150^2)=172.4, r1 = 85*150/(85+172.4)=49.5 -->
+  <polygon points="120,25 35,175 205,175" class="solid"/>
+  <line x1="120" y1="25" x2="120" y2="175" class="solid"/>
+  <circle cx="120" cy="125.5" r="49.5" class="acc"/>
+  <!-- Radius to side SB -->
+  <line x1="120" y1="125.5" x2="163" y2="101" class="acc"/>
+  <circle cx="120" cy="125.5" r="2.5" class="pt"/>
+  <text x="116" y="18" class="lbl">S</text>
+  <text x="20" y="182" class="lbl">A</text>
+  <text x="210" y="182" class="lbl">B</text>
+  <text x="115" y="192" class="lbl">H</text>
+  <text x="104" y="128" class="lbl">O</text>
+  <text x="138" y="110" class="lbl">r₁</text>
+</svg>

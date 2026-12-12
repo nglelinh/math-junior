@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 2.0; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .fill-soft { fill: #dbeafe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111827; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; }
+    .pt { fill: #1a2332; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="45.0" y1="195.0" x2="240.0" y2="195.0" class="axis"/>
+  <line x1="45.0" y1="195.0" x2="45.0" y2="25.0" class="axis"/>
+  <line x1="45.0" y1="195.0" x2="150.0" y2="30.0" class="accent"/>
+  <line x1="110.0" y1="93.0" x2="110.0" y2="195.0" class="dash"/>
+  <line x1="45.0" y1="93.0" x2="110.0" y2="93.0" class="dash"/>
+  <path d="M 75,195 A 30,30 0 0 0 61,170" class="blue"/>
+  <text x="68" y="185" class="lbl">&#945;</text><text x="220" y="212" class="lbl">l (m)</text><text x="10" y="38" class="lbl">T&#178;(s&#178;)</text><text x="32" y="210" class="txt">0</text>
+
+</svg>

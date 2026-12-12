@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 70">
+  <style>
+    .solid { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .vec { stroke: #2563eb; stroke-width: 2.1; fill: none; }
+    .lbl { font-family: serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <defs>
+    <marker id="av24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <line x1="25" y1="42" x2="295" y2="42" class="solid"/>
+  <line x1="70" y1="42" x2="118" y2="42" class="vec" marker-end="url(#av24)"/>
+  <circle cx="70" cy="42" r="3" class="pt"/>
+  <circle cx="195" cy="42" r="3" class="pt"/>
+  <circle cx="255" cy="42" r="3" class="pt"/>
+  <text x="65" y="28" class="lbl">A</text>
+  <text x="94" y="28" class="lbl">e→</text>
+  <text x="190" y="28" class="lbl">B</text>
+  <text x="249" y="28" class="lbl">M</text>
+</svg>

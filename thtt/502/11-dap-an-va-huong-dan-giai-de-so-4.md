@@ -5,7 +5,7 @@ slug: "11-dap-an-va-huong-dan-giai-de-so-4"
 section: "Thử sức trước kì thi 2019"
 author: "Nguyễn Thanh Giang (GV THPT chuyên Hưng Yên, Hưng Yên)"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "37–42"
 lang: vi

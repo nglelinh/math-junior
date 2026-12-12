@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="100%" style="max-width:270px;font-family:serif;">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="20" y1="145" x2="225" y2="145" stroke="#334155" stroke-width="1.2"/>
+<line x1="120" y1="180" x2="120" y2="15" stroke="#334155" stroke-width="1.2"/>
+<path d="M 35 45 Q 120 245 205 45" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<line x1="150" y1="135" x2="195" y2="65" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="150" y1="135" x2="45" y2="65" stroke="#059669" stroke-width="1.4"/>
+<line x1="120" y1="115" x2="195" y2="65" stroke="#d97706" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="218" y="158" font-size="12" font-style="italic">x</text>
+<text x="108" y="22" font-size="12" font-style="italic">y</text>
+<text x="154" y="140" font-size="12" font-style="italic">A</text>
+<text x="198" y="65" font-size="12" font-style="italic">B</text>
+<text x="33" y="65" font-size="12" font-style="italic">D</text>
+<text x="108" y="112" font-size="12" font-style="italic">C</text>
+</svg>

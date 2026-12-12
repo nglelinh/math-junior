@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 175" width="280" height="175">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #0369a1; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    text { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl { font-style: normal; font-size: 11px; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <line class="line" x1="35" y1="90" x2="265" y2="90"/>
+  <line class="line" x1="35" y1="155" x2="35" y2="20"/>
+  <line class="dash" x1="35" y1="36" x2="250" y2="36"/>
+  <line class="dash" x1="35" y1="54" x2="250" y2="54"/>
+  <line class="dash" x1="35" y1="72" x2="250" y2="72"/>
+  <line class="dash" x1="35" y1="108" x2="250" y2="108"/>
+  <line class="dash" x1="35" y1="126" x2="250" y2="126"/>
+  <line class="dash" x1="35" y1="144" x2="250" y2="144"/>
+  <path class="accent" d="M 35,36 C 55,36 65,144 85,144 C 105,144 115,36 135,36 C 155,36 165,144 185,144 C 205,144 215,36 235,36"/>
+  <path class="red" d="M 35,72 C 55,126 75,126 95,126 C 115,126 125,54 145,54 C 165,54 175,126 195,126 C 215,126 225,54 245,54"/>
+  <text x="42" y="24" class="lbl">u (×100 V)</text>
+  <text x="235" y="106" class="lbl">t (ms)</text>
+  <text x="12" y="40" class="lbl">1,5</text><text x="22" y="58" class="lbl">1</text>
+  <text x="12" y="76" class="lbl">0,5</text><text x="8" y="112" class="lbl">-0,5</text>
+  <text x="16" y="130" class="lbl">-1</text><text x="8" y="148" class="lbl">-1,5</text>
+  <text x="225" y="46" class="lbl">(1)</text><text x="225" y="122" class="lbl">(2)</text>
+
+</svg>

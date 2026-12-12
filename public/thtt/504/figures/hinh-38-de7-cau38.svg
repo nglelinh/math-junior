@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180">
+  <style>
+    .solid { stroke: #1e293b; stroke-width: 1.7; fill: none; }
+    .plane { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.5; }
+    .acc { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <polygon points="30,155 190,155 240,85 80,85" class="plane"/>
+  <!-- Line MN on plane -->
+  <line x1="85" y1="108" x2="155" y2="148" class="solid"/>
+  <!-- Point H(118,30), foot B(118,108) on Q, foot A(120,128) on MN -->
+  <line x1="118" y1="30" x2="118" y2="108" class="acc"/>
+  <line x1="118" y1="30" x2="120" y2="128" class="solid"/>
+  <line x1="118" y1="108" x2="120" y2="128" class="solid"/>
+  <circle cx="118" cy="30" r="2.6" class="pt"/>
+  <circle cx="118" cy="108" r="2.6" class="pt"/>
+  <circle cx="120" cy="128" r="2.6" class="pt"/>
+  <circle cx="95" cy="114" r="2.6" class="pt"/>
+  <circle cx="145" cy="142" r="2.6" class="pt"/>
+  <text x="114" y="22" class="lbl">H</text>
+  <text x="125" y="108" class="lbl">B</text>
+  <text x="106" y="140" class="lbl">A</text>
+  <text x="76" y="122" class="lbl">M</text>
+  <text x="150" y="150" class="lbl">N</text>
+  <text x="200" y="102" class="lbl">(Q)</text>
+</svg>

@@ -5,7 +5,7 @@ slug: "03-de-thi-lop-10-chuyen-binh-dinh-2018-2019"
 section: "Đề thi tuyển sinh"
 author: "Bùi Văn Chi (21/2 đường Lê Hồng Phong, TP. Quy Nhơn, Bình Định) giới thiệu"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "5"
 lang: vi

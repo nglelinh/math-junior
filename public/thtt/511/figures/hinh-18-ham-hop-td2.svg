@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 180" width="230" height="180">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .axis { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .curve { stroke: #1d4ed8; stroke-width: 2; fill: none; }
+  </style>
+  <rect width="230" height="180" fill="#ffffff"/>
+
+  <line x1="20" y1="95" x2="210" y2="95" class="axis"/>
+  <line x1="55" y1="165" x2="55" y2="15" class="axis"/>
+  <polygon points="210,95 203,91 203,99" fill="#1e293b"/>
+  <polygon points="55,15 51,22 59,22" fill="#1e293b"/>
+  <path d="M 85,20 C 92,95 100,128 112,128 C 124,128 130,95 140,95 C 150,95 156,145 168,145 C 180,145 186,95 194,25" class="curve"/>
+  <text x="202" y="110" class="lbl">x</text>
+  <text x="42" y="24" class="lbl">y</text>
+  <text x="40" y="110" class="lbl">O</text>
+  <text x="88" y="110">1</text>
+  <text x="136" y="110">2</text>
+  <text x="180" y="110">3</text>
+
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" width="320" height="340">
+  <defs>
+    <style>
+      .tri { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+      .nine { stroke: #2563eb; stroke-width: 1.5; fill: none; }
+      .inc { stroke: #059669; stroke-width: 1.4; fill: none; }
+      .exc { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+      .aux { stroke: #64748b; stroke-width: 1; stroke-dasharray: 4 3; fill: none; }
+      .lbl { font-family: 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+  <!-- Extended sides AB, AC -->
+  <line x1="118" y1="45" x2="37" y2="256" class="aux"/>
+  <line x1="118" y1="45" x2="297" y2="218" class="aux"/>
+  <!-- Triangle ABC -->
+  <polygon points="118,45 72,165 242,165" class="tri"/>
+  <!-- Altitude AA' -->
+  <line x1="118" y1="45" x2="118" y2="165" class="aux"/>
+  <!-- Nine-point circle (w) -->
+  <circle cx="137.5" cy="123.1" r="46.2" class="nine"/>
+  <!-- Incircle (I) -->
+  <circle cx="135.0" cy="121.7" r="43.3" class="inc"/>
+  <!-- Excircle (J) clipped nicely in viewBox -->
+  <circle cx="179.0" cy="320.6" r="155.6" class="exc"/>
+  <!-- Radii JD' and JTa -->
+  <line x1="179.0" y1="320.6" x2="179.0" y2="165.0" class="aux"/>
+  <line x1="179.0" y1="320.6" x2="147.0" y2="168.3" class="aux"/>
+  <!-- Points -->
+  <circle cx="137.5" cy="123.1" r="2.2" class="pt"/>
+  <circle cx="135.0" cy="121.7" r="2.2" class="pt"/>
+  <circle cx="179.0" cy="320.6" r="2.2" class="pt"/>
+  <circle cx="147.0" cy="168.3" r="2.5" fill="#dc2626"/>
+  <circle cx="157.0" cy="165.0" r="2" class="pt"/>
+  <circle cx="180.0" cy="105.0" r="2" class="pt"/>
+  <circle cx="95.0" cy="105.0" r="2" class="pt"/>
+  <circle cx="118.0" cy="165.0" r="2" class="pt"/>
+  <circle cx="135.0" cy="165.0" r="2" class="pt"/>
+  <circle cx="179.0" cy="165.0" r="2" class="pt"/>
+  <!-- Labels -->
+  <text x="114" y="37" class="lbl">A</text>
+  <text x="57" y="169" class="lbl">B</text>
+  <text x="248" y="169" class="lbl">C</text>
+  <text x="81.0" y="105.0" class="lbl">P</text>
+  <text x="186.0" y="102.0" class="lbl">N</text>
+  <text x="153.0" y="159.0" class="lbl">M</text>
+  <text x="108" y="179" class="lbl">A'</text>
+  <text x="130.9786768651774" y="159" class="lbl">D</text>
+  <text x="183.02132313482255" y="179" class="lbl">D'</text>
+  <text x="122.97867686517739" y="123.69450217688411" class="lbl">I</text>
+  <text x="143.5" y="125.11666666666666" class="lbl">w</text>
+  <text x="184.02132313482255" y="324.6398532796447" class="lbl">J</text>
+  <text x="133.00403638856153" y="180.3287989260062" class="lbl">T<tspan dy="2" font-size="8">a</tspan></text>
+</svg>

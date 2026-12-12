@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 215" width="325" height="215">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 2.0; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .fill-soft { fill: #dbeafe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111827; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; }
+    .pt { fill: #1a2332; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="35.0" y1="115.0" x2="305.0" y2="115.0" class="axis"/>
+  <line x1="45.0" y1="200.0" x2="45.0" y2="25.0" class="axis"/>
+  <line x1="45.0" y1="187.0" x2="295.0" y2="187.0" class="dash"/>
+  <text x="10" y="191.0" class="txt">-1,5</text>
+  <line x1="45.0" y1="163.0" x2="295.0" y2="163.0" class="dash"/>
+  <text x="10" y="167.0" class="txt">-1</text>
+  <line x1="45.0" y1="139.0" x2="295.0" y2="139.0" class="dash"/>
+  <text x="10" y="143.0" class="txt">-0,5</text>
+  <line x1="45.0" y1="91.0" x2="295.0" y2="91.0" class="dash"/>
+  <text x="10" y="95.0" class="txt">0,5</text>
+  <line x1="45.0" y1="67.0" x2="295.0" y2="67.0" class="dash"/>
+  <text x="10" y="71.0" class="txt">1</text>
+  <line x1="45.0" y1="43.0" x2="295.0" y2="43.0" class="dash"/>
+  <text x="10" y="47.0" class="txt">1,5</text>
+  <path d="M 45.0,79.0 L 49.2,89.2 L 53.4,100.0 L 57.6,111.2 L 61.8,122.5 L 66.0,133.6 L 70.2,144.3 L 74.4,154.2 L 78.6,163.2 L 82.8,171.0 L 87.0,177.4 L 91.2,182.2 L 95.4,185.4 L 99.6,186.9 L 103.8,186.6 L 108.0,184.5 L 112.2,180.8 L 116.4,175.4 L 120.6,168.5 L 124.8,160.3 L 129.0,151.0 L 133.2,140.8 L 137.4,130.0 L 141.6,118.8 L 145.8,107.5 L 150.0,96.4 L 154.2,85.7 L 158.4,75.8 L 162.6,66.8 L 166.8,59.0 L 171.0,52.6 L 175.2,47.8 L 179.4,44.6 L 183.6,43.1 L 187.8,43.4 L 192.0,45.5 L 196.2,49.2 L 200.4,54.6 L 204.6,61.5 L 208.8,69.7 L 213.0,79.0 L 217.2,89.2 L 221.4,100.0 L 225.6,111.2 L 229.8,122.5 L 234.0,133.6 L 238.2,144.3 L 242.4,154.2 L 246.6,163.2 L 250.8,171.0 L 255.0,177.4 L 259.2,182.2 L 263.4,185.4 L 267.6,186.9 L 271.8,186.6 L 276.0,184.5 L 280.2,180.8 L 284.4,175.4 L 288.6,168.5 L 292.8,160.3 L 297.0,151.0" class="accent"/>
+  <path d="M 45.0,91.0 L 49.2,97.8 L 53.4,105.0 L 57.6,112.5 L 61.8,120.0 L 66.0,127.4 L 70.2,134.5 L 74.4,141.1 L 78.6,147.1 L 82.8,152.3 L 87.0,156.6 L 91.2,159.8 L 95.4,162.0 L 99.6,162.9 L 103.8,162.7 L 108.0,161.4 L 112.2,158.9 L 116.4,155.3 L 120.6,150.7 L 124.8,145.2 L 129.0,139.0 L 133.2,132.2 L 137.4,125.0 L 141.6,117.5 L 145.8,110.0 L 150.0,102.6 L 154.2,95.5 L 158.4,88.9 L 162.6,82.9 L 166.8,77.7 L 171.0,73.4 L 175.2,70.2 L 179.4,68.0 L 183.6,67.1 L 187.8,67.3 L 192.0,68.6 L 196.2,71.1 L 200.4,74.7 L 204.6,79.3 L 208.8,84.8 L 213.0,91.0 L 217.2,97.8 L 221.4,105.0 L 225.6,112.5 L 229.8,120.0 L 234.0,127.4 L 238.2,134.5 L 242.4,141.1 L 246.6,147.1 L 250.8,152.3 L 255.0,156.6 L 259.2,159.8 L 263.4,162.0 L 267.6,162.9 L 271.8,162.7 L 276.0,161.4 L 280.2,158.9 L 284.4,155.3 L 288.6,150.7 L 292.8,145.2 L 297.0,139.0" class="blue"/>
+  <text x="285" y="131" class="lbl">t (ms)</text><text x="50" y="22" class="txt">u (x100 V)</text><text x="200" y="55" class="txt">(1)</text><text x="200" y="82" class="txt">(2)</text>
+
+</svg>

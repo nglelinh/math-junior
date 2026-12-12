@@ -5,7 +5,7 @@ slug: "07-giai-bai-ky-truoc-498"
 section: "Giải bài kỳ trước"
 author: "Nhiều tác giả"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "16–23"
 lang: vi

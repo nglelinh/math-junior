@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 175">
+  <style>
+    .axis { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .c1 { stroke: #0f766e; stroke-width: 1.9; fill: none; }
+    .c2 { stroke: #2563eb; stroke-width: 2.1; fill: none; }
+    .c3 { stroke: #dc2626; stroke-width: 1.9; fill: none; }
+    .dash { stroke: #94a3b8; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .lbl { font-family: serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .num { font-family: serif; font-size: 11px; fill: #0f172a; }
+  </style>
+  <defs>
+    <marker id="a31" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- O at (155, 110), scale 22px per unit -->
+  <line x1="15" y1="110" x2="305" y2="110" class="axis" marker-end="url(#a31)"/>
+  <line x1="155" y1="165" x2="155" y2="15" class="axis" marker-end="url(#a31)"/>
+  <!-- Vertical guides at x=-2 (111), x=3 (221) -->
+  <line x1="111" y1="25" x2="111" y2="145" class="dash"/>
+  <line x1="221" y1="25" x2="221" y2="145" class="dash"/>
+  <!-- f'(x) on (-inf,-2]: crosses x=-5 (45) up to max at x=-3 (89,52), down to (-2,78) -->
+  <path d="M 35 145 Q 55 55, 89 52 T 111 78" class="c1"/>
+  <!-- f(x) on [-2,3]: (-2,78) -> max at (-1,65) -> min at (2,135) -> (3,125) -->
+  <path d="M 111 78 Q 128 60, 145 72 Q 175 135, 199 135 Q 212 135, 221 125" class="c2"/>
+  <!-- f''(x) on [3,+inf): crosses x=4 (243) and goes up past x=5 (265) -->
+  <path d="M 221 125 Q 238 118, 250 105 Q 268 75, 282 28" class="c3"/>
+  <text x="296" y="124" class="lbl">x</text>
+  <text x="160" y="23" class="lbl">y</text>
+  <text x="42" y="124" class="num">-5</text>
+  <text x="84" y="124" class="num">-3</text>
+  <text x="105" y="124" class="num">-2</text>
+  <text x="128" y="124" class="num">-1</text>
+  <text x="145" y="124" class="lbl">O</text>
+  <text x="195" y="124" class="num">2</text>
+  <text x="218" y="124" class="num">3</text>
+  <text x="240" y="124" class="num">4</text>
+  <text x="262" y="124" class="num">5</text>
+  <text x="25" y="95" class="lbl" fill="#0f766e">f'(x)</text>
+  <text x="158" y="88" class="lbl" fill="#2563eb">f(x)</text>
+  <text x="275" y="65" class="lbl" fill="#dc2626">f''(x)</text>
+</svg>

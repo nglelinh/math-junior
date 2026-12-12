@@ -5,7 +5,7 @@ slug: "04-ung-dung-tam-ti-cu-trong-giai-toan-hinh-hoc-giai-tich"
 section: "Chuẩn bị cho kỳ thi Trung học phổ thông Quốc gia"
 author: "Huỳnh Văn Minh (GV Trường PTDTNT Sa Thầy, Kon Tum)"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "6–10"
 lang: vi

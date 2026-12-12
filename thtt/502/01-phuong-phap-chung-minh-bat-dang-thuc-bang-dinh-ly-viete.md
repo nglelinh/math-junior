@@ -5,7 +5,7 @@ slug: "01-phuong-phap-chung-minh-bat-dang-thuc-bang-dinh-ly-viete"
 section: "Dành cho Trung học cơ sở"
 author: "Đoàn Cát Nhơn (GV THCS P. Bình Định, TX. An Nhơn, Bình Định)"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "1–2, 5"
 lang: vi

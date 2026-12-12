@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 225" width="250" height="225">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+  <rect width="250" height="225" fill="#ffffff"/>
+
+  <circle cx="120" cy="118" r="68" class="line"/>
+  <circle cx="115" cy="112" r="46" class="blue"/>
+  <polygon points="48,92 225,25 135,186" class="line"/>
+  <polygon points="105,58 78,132 165,124" class="accent"/>
+  <line x1="105" y1="58" x2="135" y2="186" class="dash"/>
+  <text x="102" y="50" class="lbl">A</text>
+  <text x="32" y="96" class="lbl">E*</text>
+  <text x="226" y="24" class="lbl">F*</text>
+  <text x="138" y="196" class="lbl">K*</text>
+  <text x="60" y="138" class="lbl">B*</text>
+  <text x="170" y="128" class="lbl">C*</text>
+  <text x="80" y="150" class="lbl">Q*</text>
+  <text x="180" y="102" class="lbl">R*</text>
+
+</svg>

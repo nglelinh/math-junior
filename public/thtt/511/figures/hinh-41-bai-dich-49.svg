@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+  </style>
+  <rect width="220" height="150" fill="#ffffff"/>
+
+  <line x1="90" y1="90" x2="90" y2="25" class="blue"/>
+  <polygon points="90,25 86,33 94,33" fill="#1d4ed8"/>
+  <line x1="90" y1="90" x2="195" y2="90" class="blue"/>
+  <polygon points="195,90 187,86 187,94" fill="#1d4ed8"/>
+  <line x1="90" y1="90" x2="40" y2="128" class="accent"/>
+  <polygon points="40,128 49,126 44,120" fill="#b91c1c"/>
+  <line x1="35" y1="90" x2="90" y2="90" class="dash"/>
+  <path d="M 65,90 A 25,25 0 0,0 70,105" class="line"/>
+  <text x="64" y="34">4 N</text>
+  <text x="180" y="108">7 N</text>
+  <text x="48" y="138" class="lbl">F N</text>
+  <text x="66" y="104" class="lbl">θ</text>
+
+</svg>

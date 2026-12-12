@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #0369a1; stroke-width: 1.6; fill: none; }
+    text { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl { font-style: normal; font-size: 11px; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <circle class="accent" cx="120" cy="120" r="82"/>
+  <polygon class="line" points="118,24 38,194 202,194"/>
+  <polygon class="dash" points="118,62 68,162 174,168"/>
+  <line class="line" x1="128" y1="126" x2="118" y2="24"/>
+  <line class="line" x1="128" y1="126" x2="38" y2="194"/>
+  <line class="line" x1="128" y1="126" x2="202" y2="194"/>
+  <text x="116" y="18">A'</text><text x="22" y="202">B'</text><text x="205" y="202">C'</text>
+  <text x="106" y="64">A</text><text x="72" y="176">B</text><text x="166" y="182">C</text>
+  <text x="134" y="128">P</text>
+
+</svg>

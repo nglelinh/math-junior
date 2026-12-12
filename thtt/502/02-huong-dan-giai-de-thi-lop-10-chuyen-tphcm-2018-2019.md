@@ -5,7 +5,7 @@ slug: "02-huong-dan-giai-de-thi-lop-10-chuyen-tphcm-2018-2019"
 section: "Hướng dẫn giải đề thi"
 author: "Nguyễn Đức Tấn – Nguyễn Anh Hoàng (TP. Hồ Chí Minh) giới thiệu"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "3–4"
 lang: vi

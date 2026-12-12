@@ -9294,431 +9294,186 @@ issues:
   url: /thtt/494/
   cover: /public/thtt/494/photos/cover.webp
   articles: 14
+- issue: 495
+  volume: 55
+  month: 09
+  year: 2018
+  pages: 53
+  title: Số 495 (09/2018)
+  url: /thtt/495/
+  cover: /public/thtt/495/photos/cover.webp
+  articles: 15
 - issue: 496
   volume: 55
-  month: 10
+  month: '10'
   year: 2018
   pages: 48
-  title: Toán học và Tuổi trẻ — Số 496 (10/2018)
+  title: Số 496 (10/2018)
   url: /thtt/496/
   cover: /public/thtt/496/photos/cover.webp
-  articles:
-  - slug: 01-su-dung-phuong-phap-phan-chung-giai-toan-hinh-hoc-lop-7
-    section: Dành cho Trung học cơ sở
-    title: Sử dụng phương pháp phản chứng giải một số bài toán hình học lớp 7
-    pages: Tr. 1–5
-    url: /thtt/496/01-su-dung-phuong-phap-phan-chung-giai-toan-hinh-hoc-lop-7/
-  - slug: 02-huong-dan-de-thi-tuyen-sinh-lop-10-ptnk-2018-2019
-    section: Thi tuyển sinh vào lớp 10
-    title: Hướng dẫn giải Đề thi tuyển sinh lớp 10 PTNK, ĐHQG TP. Hồ Chí Minh, năm
-      học 2018–2019
-    pages: Tr. 6–9, 11
-    url: /thtt/496/02-huong-dan-de-thi-tuyen-sinh-lop-10-ptnk-2018-2019/
-  - slug: 03-de-thi-tuyen-sinh-lop-10-chuyen-vinh-phuc-2018-2019
-    section: Thi tuyển sinh vào lớp 10
-    title: Đề thi tuyển sinh vào lớp 10 THPT chuyên Vĩnh Phúc năm học 2018–2019
-    pages: Tr. 10–11
-    url: /thtt/496/03-de-thi-tuyen-sinh-lop-10-chuyen-vinh-phuc-2018-2019/
-  - slug: 04-day-hoc-phat-trien-pham-chat-nang-luc-hoc-sinh-qua-bai-tap-sgk
-    section: Diễn đàn dạy học toán
-    title: Dạy học phát triển phẩm chất, năng lực học sinh qua dạy bài tập sách giáo
-      khoa
-    pages: Tr. 12–14
-    url: /thtt/496/04-day-hoc-phat-trien-pham-chat-nang-luc-hoc-sinh-qua-bai-tap-sgk/
-  - slug: 05-cuoc-khung-hoang-can-cu-cua-phep-tinh-cac-dai-luong-vo-cung-be-the-ky-xvii
-    section: Tìm hiểu lịch sử toán học
-    title: Cuộc khủng hoảng căn cứ của phép tính các đại lượng vô cùng bé ở thế kỷ
-      XVII
-    pages: Tr. 15–19
-    url: /thtt/496/05-cuoc-khung-hoang-can-cu-cua-phep-tinh-cac-dai-luong-vo-cung-be-the-ky-xvii/
-  - slug: 06-mot-vai-ap-dung-cua-dinh-ly-wolstenholme
-    section: Phương pháp giải toán
-    title: Một vài áp dụng của định lý Wolstenholme
-    pages: Tr. 20–23, 45
-    url: /thtt/496/06-mot-vai-ap-dung-cua-dinh-ly-wolstenholme/
-  - slug: 07-de-ra-ky-nay-496
-    section: Đề ra kỳ này
-    title: Đề ra kỳ này (Bài T1/496 – Bài T12/496, Vật lý & Problems in this issue)
-    pages: Tr. 24–25, 35
-    url: /thtt/496/07-de-ra-ky-nay-496/
-  - slug: 08-giai-bai-ky-truoc-492
-    section: Giải bài kỳ trước
-    title: 'Giải bài kỳ trước (Số 492: Bài T1/492 – Bài T12/492 & Bài Vật lý)'
-    pages: Tr. 26–35
-    url: /thtt/496/08-giai-bai-ky-truoc-492/
-  - slug: 09-tieng-anh-qua-cac-bai-toan-bai-37
-    section: Tiếng Anh qua các bài toán
-    title: Tiếng Anh qua các bài toán (Bài số 37) & Bài dịch số 34
-    pages: Tr. 36
-    url: /thtt/496/09-tieng-anh-qua-cac-bai-toan-bai-37/
-  - slug: 10-xac-dinh-so-nguyen-to-bang-thuat-toan-aks
-    section: Bạn có biết?
-    title: Xác định số nguyên tố bằng thuật toán AKS
-    pages: Tr. 37–43
-    url: /thtt/496/10-xac-dinh-so-nguyen-to-bang-thuat-toan-aks/
-  - slug: 11-nhieu-cach-giai-cho-mot-bai-toan-bai-17
-    section: Nhiều cách giải cho một bài toán
-    title: Nhiều cách giải cho một bài toán (Bài toán 17 & Bài toán 19)
-    pages: Tr. 44
-    url: /thtt/496/11-nhieu-cach-giai-cho-mot-bai-toan-bai-17/
-  - slug: 12-du-lich-the-gioi-qua-cac-bai-toan-hay-bai-25
-    section: Du lịch thế giới qua các bài toán hay
-    title: Du lịch thế giới qua các bài toán hay (Giải đáp Bài 25 & Bài 27)
-    pages: Tr. 46
-    url: /thtt/496/12-du-lich-the-gioi-qua-cac-bai-toan-hay-bai-25/
-  - slug: 13-sai-lam-o-dau
-    section: Sai lầm ở đâu?
-    title: Sai lầm ở đâu? (Giải đáp số 492 & Bài mới kỳ này)
-    pages: Tr. 47
-    url: /thtt/496/13-sai-lam-o-dau/
+  articles: 13
+- issue: 497
+  volume: 55
+  month: '11'
+  year: 2018
+  pages: 58
+  title: Số 497 (11/2018)
+  url: /thtt/497/
+  cover: /public/thtt/497/photos/cover.webp
+  articles: 15
+- issue: 498
+  volume: 55
+  month: '12'
+  year: 2018
+  pages: 66
+  title: Số 498 (12/2018)
+  url: /thtt/498/
+  cover: /public/thtt/498/photos/cover.webp
+  articles: 16
+- issue: 499
+  volume: 56
+  month: '01'
+  year: 2019
+  pages: 67
+  title: Số 499 (01/2019)
+  url: /thtt/499/
+  cover: /public/thtt/499/photos/cover.webp
+  articles: 16
 - issue: 500
   volume: 56
-  month: 2
+  month: '02'
   year: 2019
   pages: 54
-  title: Toán học và Tuổi trẻ — Số 500 (2/2019)
+  title: Số 500 (02/2019)
   url: /thtt/500/
   cover: /public/thtt/500/photos/cover.webp
-  articles:
-  - slug: 01-chung-minh-bat-dang-thuc-bang-cach-dua-ve-tong-cac-binh-phuong
-    section: Dành cho Trung học cơ sở
-    title: Chứng minh bất đẳng thức bằng cách đưa về tổng các bình phương
-    pages: Tr. 1–2, 5
-    url: /thtt/500/01-chung-minh-bat-dang-thuc-bang-cach-dua-ve-tong-cac-binh-phuong/
-  - slug: 02-huong-dan-giai-de-thi-hsg-lop-9-bac-ninh-2017-2018
-    section: Hướng dẫn giải đề thi
-    title: Hướng dẫn giải Đề thi chọn học sinh giỏi lớp 9 tỉnh Bắc Ninh, năm học 2017–2018
-    pages: Tr. 3–5
-    url: /thtt/500/02-huong-dan-giai-de-thi-hsg-lop-9-bac-ninh-2017-2018/
-  - slug: 03-de-thi-hsg-lop-9-vinh-phuc-2017-2018
-    section: Đề thi học sinh giỏi
-    title: Đề thi chọn học sinh giỏi lớp 9 tỉnh Vĩnh Phúc năm học 2017–2018
-    pages: Tr. 6
-    url: /thtt/500/03-de-thi-hsg-lop-9-vinh-phuc-2017-2018/
-  - slug: 04-ung-dung-cua-mot-bat-dang-thuc
-    section: Phương pháp giải toán
-    title: Ứng dụng của một bất đẳng thức
-    pages: Tr. 7–11
-    url: /thtt/500/04-ung-dung-cua-mot-bat-dang-thuc/
-  - slug: 05-lich-su-hinh-thanh-va-phat-trien-toan-cao-cap
-    section: Lịch sử toán học
-    title: Lịch sử hình thành và phát triển toán cao cấp
-    pages: Tr. 12–17
-    url: /thtt/500/05-lich-su-hinh-thanh-va-phat-trien-toan-cao-cap/
-  - slug: 06-de-ra-ky-nay-500
-    section: Đề ra kỳ này
-    title: Đề ra kỳ này (Bài T1/500 – T12/500, L1/500 – L2/500) & Problems in this
-      issue
-    pages: Tr. 18–19, 29
-    url: /thtt/500/06-de-ra-ky-nay-500/
-  - slug: 07-giai-bai-ky-truoc-496
-    section: Giải bài kỳ trước
-    title: Giải bài kỳ trước (Bài T1/496 – T12/496, L1/496 – L2/496)
-    pages: Tr. 20–29
-    url: /thtt/500/07-giai-bai-ky-truoc-496/
-  - slug: 08-thu-suc-truoc-ki-thi-2019-de-so-3
-    section: Thử sức trước kì thi 2019
-    title: Thử sức trước kì thi 2019 — Đề số 3
-    pages: Tr. 30–33, 42
-    url: /thtt/500/08-thu-suc-truoc-ki-thi-2019-de-so-3/
-  - slug: 09-dap-an-va-huong-dan-giai-de-so-2
-    section: Thử sức trước kì thi 2019
-    title: Đáp án và hướng dẫn giải Đề số 2
-    pages: Tr. 34–39
-    url: /thtt/500/09-dap-an-va-huong-dan-giai-de-so-2/
-  - slug: 10-nam-2019-tan-man-ve-so-9
-    section: Bạn có biết?
-    title: Năm 2019 tản mạn về số 9
-    pages: Tr. 40–42
-    url: /thtt/500/10-nam-2019-tan-man-ve-so-9/
-  - slug: 11-tieng-anh-qua-cac-bai-toan-41
-    section: Tiếng Anh qua các bài toán
-    title: Tiếng Anh qua các bài toán — Bài số 41 & Bài dịch số 38
-    pages: Tr. 43
-    url: /thtt/500/11-tieng-anh-qua-cac-bai-toan-41/
-  - slug: 12-nhieu-cach-giai-cho-mot-bai-toan-21
-    section: Nhiều cách giải cho một bài toán
-    title: Nhiều cách giải cho một bài toán — Bài toán 21 & Bài toán 23
-    pages: Tr. 44–45
-    url: /thtt/500/12-nhieu-cach-giai-cho-mot-bai-toan-21/
-  - slug: 13-du-lich-the-gioi-qua-cac-bai-toan-hay-29
-    section: Du lịch thế giới qua các bài toán hay
-    title: Du lịch thế giới qua các bài toán hay — Bài 29 (Olympic Moldova 1999) &
-      Bài tập đề nghị (Bài 31)
-    pages: Tr. 46
-    url: /thtt/500/13-du-lich-the-gioi-qua-cac-bai-toan-hay-29/
-  - slug: 14-sai-lam-o-dau-diem-cuc-tri-cua-ham-so
-    section: Sai lầm ở đâu?
-    title: Sai lầm ở đâu? — Giải đáp số 496 & Điểm cực trị của hàm số!
-    pages: Tr. 47
-    url: /thtt/500/14-sai-lam-o-dau-diem-cuc-tri-cua-ham-so/
-  - slug: 15-giai-tri-toan-hoc
-    section: Giải trí toán học
-    title: Giải trí toán học — Mừng Xuân Kỷ Hợi 2019, Giải đáp Đố vui T12.2018 & Đố
-      vui! Ba hình ngôi sao 6 cánh
-    pages: Tr. 48
-    url: /thtt/500/15-giai-tri-toan-hoc/
+  articles: 15
 - issue: 501
   volume: 56
-  month: 3
+  month: '03'
   year: 2019
   pages: 52
-  title: Toán học và Tuổi trẻ — Số 501 (3/2019)
+  title: Số 501 (03/2019)
   url: /thtt/501/
   cover: /public/thtt/501/photos/cover.webp
-  articles:
-  - slug: 01-khai-thac-va-phat-trien-bai-toan-dai-so-thcs
-    section: Dành cho Trung học cơ sở
-    title: Khai thác và phát triển bài toán đại số THCS
-    pages: Tr. 1–2, 4
-    url: /thtt/501/01-khai-thac-va-phat-trien-bai-toan-dai-so-thcs/
-  - slug: 02-khai-thac-mot-bai-toan-hinh-hoc
-    section: Dành cho Trung học cơ sở
-    title: Khai thác một bài toán hình học
-    pages: Tr. 3–4
-    url: /thtt/501/02-khai-thac-mot-bai-toan-hinh-hoc/
-  - slug: 03-huong-dan-giai-de-thi-hsg-lop-9-vinh-phuc-2017-2018
-    section: Đề thi & Hướng dẫn giải
-    title: Hướng dẫn giải Đề thi chọn học sinh giỏi lớp 9 tỉnh Vĩnh Phúc, năm học
-      2017–2018
-    pages: Tr. 5–7
-    url: /thtt/501/03-huong-dan-giai-de-thi-hsg-lop-9-vinh-phuc-2017-2018/
-  - slug: 04-de-thi-chuyen-lop-10-tp-hcm-2018-2019
-    section: Đề thi & Tuyển sinh
-    title: Đề thi tuyển sinh vào lớp 10 THPT chuyên Thành phố Hồ Chí Minh, năm học
-      2018–2019
-    pages: Tr. 7
-    url: /thtt/501/04-de-thi-chuyen-lop-10-tp-hcm-2018-2019/
-  - slug: 05-dap-an-va-huong-dan-giai-de-so-3
-    section: Thử sức trước kì thi 2019
-    title: Đáp án và hướng dẫn giải Đề số 3
-    pages: Tr. 8–12
-    url: /thtt/501/05-dap-an-va-huong-dan-giai-de-so-3/
-  - slug: 06-thu-suc-truoc-ki-thi-2019-de-so-4
-    section: Thử sức trước kì thi 2019
-    title: Thử sức trước kì thi 2019 — Đề số 4
-    pages: Tr. 13–16
-    url: /thtt/501/06-thu-suc-truoc-ki-thi-2019-de-so-4/
-  - slug: 07-de-ra-ky-nay-501
-    section: Đề ra kỳ này
-    title: Đề ra kỳ này (Bài T1/501 – T12/501, L1/501 – L2/501) & Problems in This
-      Issue
-    pages: Tr. 17–18, 27
-    url: /thtt/501/07-de-ra-ky-nay-501/
-  - slug: 08-giai-bai-ky-truoc-497
-    section: Giải bài kỳ trước
-    title: Giải bài kỳ trước (Bài T1/497 – T12/497, L1/497 – L2/497)
-    pages: Tr. 19–27
-    url: /thtt/501/08-giai-bai-ky-truoc-497/
-  - slug: 09-tieng-anh-qua-cac-bai-toan-42
-    section: Tiếng Anh qua các bài toán
-    title: Tiếng Anh qua các bài toán — Bài số 42 & Bài dịch số 39
-    pages: Tr. 28
-    url: /thtt/501/09-tieng-anh-qua-cac-bai-toan-42/
-  - slug: 10-he-thang-du-day-du-va-mot-so-bai-toan-ung-dung
-    section: Phương pháp giải toán
-    title: Hệ thặng dư đầy đủ và một số bài toán ứng dụng
-    pages: Tr. 29–36
-    url: /thtt/501/10-he-thang-du-day-du-va-mot-so-bai-toan-ung-dung/
-  - slug: 11-tong-quat-hoa-bai-toan-giao-diem-hinh-chop-va-lang-tru
-    section: Bạn đọc tìm tòi
-    title: Tổng quát hoá bài toán giao điểm của mặt phẳng với các đường thẳng chứa
-      cạnh bên của hình chóp tứ giác
-    pages: Tr. 37–43
-    url: /thtt/501/11-tong-quat-hoa-bai-toan-giao-diem-hinh-chop-va-lang-tru/
-  - slug: 12-nhieu-cach-giai-cho-mot-bai-toan-22
-    section: Nhiều cách giải cho một bài toán
-    title: Nhiều cách giải cho một bài toán — Bài toán 22 & Bài toán 24
-    pages: Tr. 44–45
-    url: /thtt/501/12-nhieu-cach-giai-cho-mot-bai-toan-22/
-  - slug: 13-du-lich-the-gioi-qua-cac-bai-toan-hay-30
-    section: Du lịch thế giới qua các bài toán hay
-    title: Du lịch thế giới qua các bài toán hay — Bài 30 (Olympic Moscow 1974), Bài
-      tập đề nghị (Bài 32) & Math Jokes
-    pages: Tr. 46
-    url: /thtt/501/13-du-lich-the-gioi-qua-cac-bai-toan-hay-30/
-  - slug: 14-sai-lam-o-dau-khi-nao-dien-tich-lon-nhat
-    section: Sai lầm ở đâu?
-    title: 'Sai lầm ở đâu? — Giải đáp: Được điểm 10! & Khi nào diện tích lớn nhất?'
-    pages: Tr. 47
-    url: /thtt/501/14-sai-lam-o-dau-khi-nao-dien-tich-lon-nhat/
-  - slug: 15-giai-tri-toan-hoc
-    section: Giải trí toán học
-    title: 'Giải trí toán học — Giải đáp: Đố vui T1.2019 (Chào năm mới 2019) & Đố
-      vui! Vẽ một nét qua 16 điểm'
-    pages: Tr. 48
-    url: /thtt/501/15-giai-tri-toan-hoc/
+  articles: 15
 - issue: 502
   volume: 56
-  month: 4
+  month: '04'
   year: 2019
   pages: 49
-  title: Toán học và Tuổi trẻ — Số 502 (4/2019)
+  title: Số 502 (04/2019)
   url: /thtt/502/
   cover: /public/thtt/502/photos/cover.webp
-  articles:
-  - slug: 01-phuong-phap-chung-minh-bat-dang-thuc-bang-dinh-ly-viete
-    section: Dành cho Trung học cơ sở
-    title: Phương pháp chứng minh bất đẳng thức bằng định lý Viète
-    pages: Tr. 1–2, 5
-    url: /thtt/502/01-phuong-phap-chung-minh-bat-dang-thuc-bang-dinh-ly-viete/
-  - slug: 02-huong-dan-giai-de-thi-lop-10-chuyen-tphcm-2018-2019
-    section: Hướng dẫn giải đề thi
-    title: Hướng dẫn giải Đề thi tuyển sinh lớp 10 THPT chuyên Thành phố Hồ Chí Minh
-      năm học 2018–2019
-    pages: Tr. 3–4
-    url: /thtt/502/02-huong-dan-giai-de-thi-lop-10-chuyen-tphcm-2018-2019/
-  - slug: 03-de-thi-lop-10-chuyen-binh-dinh-2018-2019
-    section: Đề thi tuyển sinh
-    title: Đề thi tuyển sinh lớp 10 THPT chuyên tỉnh Bình Định năm học 2018–2019
-    pages: Tr. 5
-    url: /thtt/502/03-de-thi-lop-10-chuyen-binh-dinh-2018-2019/
-  - slug: 04-ung-dung-tam-ti-cu-trong-giai-toan-hinh-hoc-giai-tich
-    section: Chuẩn bị cho kỳ thi Trung học phổ thông Quốc gia
-    title: Ứng dụng tâm tỉ cự của hệ điểm trong giải toán hình học giải tích
-    pages: Tr. 6–10
-    url: /thtt/502/04-ung-dung-tam-ti-cu-trong-giai-toan-hinh-hoc-giai-tich/
-  - slug: 05-cong-thuc-tinh-dien-tich-tu-giac-trong-cac-sach-toan-co
-    section: Lịch sử Toán học
-    title: Về sử dụng một công thức tính diện tích tứ giác trong các sách toán cổ
-    pages: Tr. 11–13
-    url: /thtt/502/05-cong-thuc-tinh-dien-tich-tu-giac-trong-cac-sach-toan-co/
-  - slug: 06-de-ra-ky-nay-502
-    section: Đề ra kỳ này
-    title: Đề ra kỳ này (Bài T1/502 – T12/502, L1/502 – L2/502) & Problems in this
-      issue
-    pages: Tr. 14–15
-    url: /thtt/502/06-de-ra-ky-nay-502/
-  - slug: 07-giai-bai-ky-truoc-498
-    section: Giải bài kỳ trước
-    title: Giải bài kỳ trước (Bài T1/498 – T12/498, L1/498 – L2/498)
-    pages: Tr. 16–23
-    url: /thtt/502/07-giai-bai-ky-truoc-498/
-  - slug: 08-chung-minh-bat-dang-thuc-bang-bieu-thuc-lien-ket
-    section: Phương pháp giải toán
-    title: Chứng minh bất đẳng thức bằng biểu thức liên kết
-    pages: Tr. 24–27
-    url: /thtt/502/08-chung-minh-bat-dang-thuc-bang-bieu-thuc-lien-ket/
-  - slug: 09-van-dung-cong-thuc-luong-giac-nhan-dang-tam-giac
-    section: Diễn đàn Dạy học toán
-    title: Vận dụng công thức lượng giác và các hệ thức lượng trong tam giác để nhận
-      dạng tam giác
-    pages: Tr. 28–32
-    url: /thtt/502/09-van-dung-cong-thuc-luong-giac-nhan-dang-tam-giac/
-  - slug: 10-thu-suc-truoc-ki-thi-2019-de-so-5
-    section: Thử sức trước kì thi 2019
-    title: Thử sức trước kì thi 2019 — Đề số 5
-    pages: Tr. 33–36
-    url: /thtt/502/10-thu-suc-truoc-ki-thi-2019-de-so-5/
-  - slug: 11-dap-an-va-huong-dan-giai-de-so-4
-    section: Thử sức trước kì thi 2019
-    title: Đáp án và hướng dẫn giải Đề số 4
-    pages: Tr. 37–42
-    url: /thtt/502/11-dap-an-va-huong-dan-giai-de-so-4/
-  - slug: 12-tieng-anh-qua-cac-bai-toan-43
-    section: Tiếng Anh qua các bài toán
-    title: Tiếng Anh qua các bài toán — Bài số 43 & Bài dịch số 40
-    pages: Tr. 43
-    url: /thtt/502/12-tieng-anh-qua-cac-bai-toan-43/
-  - slug: 13-nhieu-cach-giai-cho-mot-bai-toan-23
-    section: Nhiều cách giải cho một bài toán
-    title: Nhiều cách giải cho một bài toán — Bài toán 23 & Bài toán 25
-    pages: Tr. 44–45
-    url: /thtt/502/13-nhieu-cach-giai-cho-mot-bai-toan-23/
-  - slug: 14-du-lich-the-gioi-qua-cac-bai-toan-hay-31
-    section: Du lịch thế giới qua các bài toán hay
-    title: Du lịch thế giới qua các bài toán hay — Bài 31 (Crux 2018) & Bài tập đề
-      nghị
-    pages: Tr. 46
-    url: /thtt/502/14-du-lich-the-gioi-qua-cac-bai-toan-hay-31/
-  - slug: 15-sai-lam-o-dau-loi-giai-nao-dung
-    section: Sai lầm ở đâu?
-    title: Sai lầm ở đâu? — Điều kiện để phương trình có nghiệm duy nhất! & Lời giải
-      nào đúng?
-    pages: Tr. 47
-    url: /thtt/502/15-sai-lam-o-dau-loi-giai-nao-dung/
-  - slug: 16-giai-tri-toan-hoc
-    section: Giải trí toán học
-    title: Hành trình làm nên lịch sử của người phụ nữ giành giải "Nobel Toán học"
-      & Giải đáp Đố vui T2.2019
-    pages: Bìa 2
-    url: /thtt/502/16-giai-tri-toan-hoc/
-- issue: 513
+  articles: 16
+- issue: 503
+  volume: 56
+  month: '05'
+  year: 2019
+  pages: 52
+  title: Số 503 (05/2019)
+  url: /thtt/503/
+  cover: /public/thtt/503/photos/cover.webp
+  articles: 16
+- issue: 504
+  volume: 56
+  month: '06'
+  year: 2019
+  pages: 52
+  title: Số 504 (06/2019)
+  url: /thtt/504/
+  cover: /public/thtt/504/photos/cover.webp
+  articles: 16
+- issue: 505
+  volume: 56
+  month: '07'
+  year: 2019
+  pages: 52
+  title: Số 505 (07/2019)
+  url: /thtt/505/
+  cover: /public/thtt/505/photos/cover.webp
+  articles: 16
+- issue: 506
+  volume: 56
+  month: 08
+  year: 2019
+  pages: 53
+  title: Số 506 (08/2019)
+  url: /thtt/506/
+  cover: /public/thtt/506/photos/cover.webp
+  articles: 14
+- issue: 507
+  volume: 56
+  month: 09
+  year: 2019
+  pages: 52
+  title: Số 507 (09/2019)
+  url: /thtt/507/
+  cover: /public/thtt/507/photos/cover.webp
+  articles: 14
+- issue: 508
+  volume: 56
+  month: '10'
+  year: 2019
+  pages: 52
+  title: Số 508 (10/2019)
+  url: /thtt/508/
+  cover: /public/thtt/508/photos/cover.webp
+  articles: 14
+- issue: 509
+  volume: 56
+  month: '11'
+  year: 2019
+  pages: 52
+  title: Số 509 (11/2019)
+  url: /thtt/509/
+  cover: /public/thtt/509/photos/cover.webp
+  articles: 14
+- issue: 510
+  volume: 56
+  month: '12'
+  year: 2019
+  pages: 57
+  title: Số 510 (12/2019)
+  url: /thtt/510/
+  cover: /public/thtt/510/photos/cover.webp
+  articles: 15
+- issue: 511
   volume: 57
-  month: 3
+  month: '01'
   year: 2020
   pages: 52
-  title: Toán học và Tuổi trẻ — Số 513 (3/2020)
+  title: Số 511 (01/2020)
+  url: /thtt/511/
+  cover: /public/thtt/511/photos/cover.webp
+  articles: 15
+- issue: 512
+  volume: 57
+  month: '02'
+  year: 2020
+  pages: 52
+  title: Số 512 (02/2020)
+  url: /thtt/512/
+  cover: /public/thtt/512/photos/cover.webp
+  articles: 13
+- issue: 513
+  volume: 57
+  month: '03'
+  year: 2020
+  pages: 52
+  title: Số 513 (03/2020)
   url: /thtt/513/
   cover: /public/thtt/513/photos/cover.webp
-  articles:
-  - slug: 01-su-dung-ti-so-luong-giac-de-chung-minh-bat-dang-thuc-va-tim-cuc-tri
-    section: Dành cho Trung học cơ sở
-    title: Sử dụng tỉ số lượng giác để chứng minh bất đẳng thức và tìm cực trị
-    pages: Tr. 1–3
-    url: /thtt/513/01-su-dung-ti-so-luong-giac-de-chung-minh-bat-dang-thuc-va-tim-cuc-tri/
-  - slug: 02-giai-toan-hinh-hoc-bang-phep-doi-xung-truc
-    section: Dành cho Trung học cơ sở
-    title: Giải toán hình học bằng phép đối xứng trục
-    pages: Tr. 4–6
-    url: /thtt/513/02-giai-toan-hinh-hoc-bang-phep-doi-xung-truc/
-  - slug: 03-huong-dan-giai-de-thi-hsg-lop-9-vinh-phuc-2018-2019
-    section: Đề thi và Hướng dẫn giải
-    title: Hướng dẫn giải Đề thi chọn học sinh giỏi môn Toán lớp 9 tỉnh Vĩnh Phúc
-      năm học 2018–2019
-    pages: Tr. 7–9
-    url: /thtt/513/03-huong-dan-giai-de-thi-hsg-lop-9-vinh-phuc-2018-2019/
-  - slug: 04-de-thi-tuyen-sinh-lop-10-chuyen-bac-ninh-2019-2020
-    section: Đề thi và Hướng dẫn giải
-    title: Đề thi tuyển sinh vào lớp 10 THPT chuyên Bắc Ninh năm học 2019–2020
-    pages: Tr. 9
-    url: /thtt/513/04-de-thi-tuyen-sinh-lop-10-chuyen-bac-ninh-2019-2020/
-  - slug: 05-di-tim-loi-giai-cho-bai-toan-cuc-tri-trong-de-thi-tuyen-sinh-dai-hoc
-    section: Chuẩn bị cho kỳ thi THPT Quốc gia
-    title: Đi tìm lời giải cho bài toán cực trị trong đề thi tuyển sinh vào Đại học
-    pages: Tr. 10–16
-    url: /thtt/513/05-di-tim-loi-giai-cho-bai-toan-cuc-tri-trong-de-thi-tuyen-sinh-dai-hoc/
-  - slug: 06-dinh-ly-fermat-lon-va-ung-dung
-    section: Lịch sử Toán học
-    title: Định lý Fermat lớn và ứng dụng
-    pages: Tr. 17–21
-    url: /thtt/513/06-dinh-ly-fermat-lon-va-ung-dung/
-  - slug: 07-de-ra-ky-nay-513
-    section: Đề ra kỳ này
-    title: Đề ra kỳ này (Bài T1/513 – T12/513, L1/513 – L2/513) & Problems in this
-      issue
-    pages: Tr. 22–23, 32
-    url: /thtt/513/07-de-ra-ky-nay-513/
-  - slug: 08-giai-bai-ky-truoc-509
-    section: Giải bài kỳ trước
-    title: Giải bài kỳ trước (Bài T1/509 – T12/509, L1/509 – L2/509)
-    pages: Tr. 24–32
-    url: /thtt/513/08-giai-bai-ky-truoc-509/
-  - slug: 09-he-so-to-hop-trong-cac-dinh-ly-va-bai-toan-so-hoc-olympic
-    section: Phương pháp giải toán
-    title: Hệ số tổ hợp trong các định lý và bài toán số học Olympic
-    pages: Tr. 33–42
-    url: /thtt/513/09-he-so-to-hop-trong-cac-dinh-ly-va-bai-toan-so-hoc-olympic/
-  - slug: 10-tieng-anh-qua-cac-bai-toan-54
-    section: Tiếng Anh qua các bài toán
-    title: Tiếng Anh qua các bài toán — Bài số 54 & Bài dịch số 51
-    pages: Tr. 43
-    url: /thtt/513/10-tieng-anh-qua-cac-bai-toan-54/
-  - slug: 11-nhieu-cach-giai-cho-mot-bai-toan-34
-    section: Nhiều cách giải cho một bài toán
-    title: Nhiều cách giải cho một bài toán — Bài toán 34 & Bài toán 36
-    pages: Tr. 44–45
-    url: /thtt/513/11-nhieu-cach-giai-cho-mot-bai-toan-34/
-  - slug: 12-du-lich-the-gioi-qua-cac-bai-toan-hay-42
-    section: Du lịch thế giới qua các bài toán hay
-    title: Du lịch thế giới qua các bài toán hay — Bài 42 & Bài tập đề nghị (Bài 44)
-    pages: Tr. 46
-    url: /thtt/513/12-du-lich-the-gioi-qua-cac-bai-toan-hay-42/
-  - slug: 13-sai-lam-o-dau-loi-giai-ro-rang
-    section: Sai lầm ở đâu?
-    title: 'Sai lầm ở đâu? — Giải đáp: Đường tiệm cận! & Lời giải rõ ràng!'
-    pages: Tr. 47
-    url: /thtt/513/13-sai-lam-o-dau-loi-giai-ro-rang/
+  articles: 15
+- issue: 514
+  volume: 57
+  month: '04'
+  year: 2020
+  pages: 52
+  title: Số 514 (04/2020)
+  url: /thtt/514/
+  cover: /public/thtt/514/photos/cover.webp
+  articles: 13
 - issue: 515
   volume: 57
   month: 5

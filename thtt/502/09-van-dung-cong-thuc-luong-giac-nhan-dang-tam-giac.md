@@ -5,7 +5,7 @@ slug: "09-van-dung-cong-thuc-luong-giac-nhan-dang-tam-giac"
 section: "Diễn đàn Dạy học toán"
 author: "Bùi Trung Hiếu (GV THPT Hưng Đạo, Tứ Kỳ, Hải Dương)"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "28–32"
 lang: vi

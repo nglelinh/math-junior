@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 200" width="310" height="200">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .dim { font-size: 12px; fill: #334155; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+  <rect width="310" height="200" fill="#ffffff"/>
+
+  <line x1="40" y1="120" x2="265" y2="120" class="line"/>
+  <line x1="70" y1="88" x2="70" y2="120" class="line"/>
+  <line x1="230" y1="30" x2="230" y2="185" class="line"/>
+  <line x1="70" y1="88" x2="230" y2="30" class="dash"/>
+  <line x1="70" y1="88" x2="230" y2="185" class="accent"/>
+  <line x1="70" y1="88" x2="112" y2="120" class="blue"/>
+  <line x1="112" y1="120" x2="230" y2="30" class="blue"/>
+  <circle cx="70" cy="88" r="2.5" class="pt"/><text x="54" y="86" class="lbl">A</text>
+  <circle cx="70" cy="120" r="2.5" class="pt"/><text x="55" y="134" class="lbl">C</text>
+  <circle cx="112" cy="120" r="2.5" class="pt"/><text x="106" y="136" class="lbl">E</text>
+  <circle cx="230" cy="30" r="2.5" class="pt"/><text x="238" y="34" class="lbl">B</text>
+  <circle cx="230" cy="120" r="2.5" class="pt"/><text x="238" y="124" class="lbl">D</text>
+  <circle cx="230" cy="185" r="2.5" class="pt"/><text x="238" y="188" class="lbl">B'</text>
+  <text x="28" y="108" class="dim">118 m</text>
+  <text x="236" y="80" class="dim">487 m</text>
+  <text x="135" y="52" class="dim">615 m</text>
+
+</svg>

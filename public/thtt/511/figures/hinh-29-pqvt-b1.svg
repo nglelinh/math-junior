@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 185" width="220" height="185">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+  <rect width="220" height="185" fill="#ffffff"/>
+
+  <polygon points="110,45 55,125 165,125" class="line" fill="#f8fafc"/>
+  <polygon points="55,125 165,125 110,165" class="blue"/>
+  <polygon points="165,125 110,45 180,60" class="blue"/>
+  <polygon points="110,45 55,125 40,60" class="blue"/>
+  <polygon points="110,165 180,60 40,60" class="accent"/>
+  <text x="108" y="37" class="lbl">A</text>
+  <text x="40" y="130" class="lbl">B</text>
+  <text x="170" y="130" class="lbl">C</text>
+  <text x="106" y="180" class="lbl">X</text>
+  <text x="184" y="62" class="lbl">Y</text>
+  <text x="26" y="62" class="lbl">Z</text>
+
+</svg>

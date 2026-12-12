@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.3; fill: none; }
+      .hi { stroke: #2563eb; stroke-width: 1.4; fill: none; }
+      .lbl { font-family: 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .cap { font-family: 'Times New Roman', serif; font-size: 13px; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+  <!-- Hình 3 -->
+  <g transform="translate(20,5)">
+    <polygon points="90,35 190,35 190,155 90,155" class="line"/>
+    <line x1="30" y1="155" x2="190" y2="155" class="line"/>
+    <line x1="90" y1="95" x2="190" y2="95" class="hi"/>
+    <line x1="90" y1="35" x2="190" y2="155" class="line"/>
+    <!-- EM: (30,155)-(90,95) -> K on AC: y=35+1.2(x-90), y=155-(x-30) -> 2.2x = 258 -> x=117.3, y=67.7 -->
+    <line x1="30" y1="155" x2="117.3" y2="67.7" class="line"/>
+    <line x1="30" y1="155" x2="190" y2="95" class="line"/>
+    <!-- NK extended to AD at H(90, 57.5) -->
+    <line x1="90" y1="57.5" x2="190" y2="95" class="line"/>
+    <rect x="90" y="95" width="7" height="7" class="line"/>
+    <circle cx="117.3" cy="67.7" r="2.2" class="pt"/>
+    <text x="76" y="37" class="lbl">A</text>
+    <text x="195" y="37" class="lbl">B</text>
+    <text x="192" y="168" class="lbl">C</text>
+    <text x="86" y="169" class="lbl">D</text>
+    <text x="73" y="99" class="lbl">M</text>
+    <text x="195" y="99" class="lbl">N</text>
+    <text x="20" y="168" class="lbl">E</text>
+    <text x="122" y="65" class="lbl">K</text>
+    <text x="75" y="61" class="lbl">H</text>
+    <text x="78" y="132" class="lbl">I</text>
+    <text x="115" y="198" class="cap">Hình 3</text>
+  </g>
+  <!-- Hình 4 -->
+  <g transform="translate(300,5)">
+    <polygon points="90,35 190,35 190,155 90,155" class="line"/>
+    <line x1="30" y1="155" x2="190" y2="155" class="line"/>
+    <line x1="90" y1="95" x2="190" y2="95" class="hi"/>
+    <line x1="90" y1="35" x2="190" y2="155" class="line"/>
+    <line x1="30" y1="155" x2="117.3" y2="67.7" class="line"/>
+    <line x1="30" y1="155" x2="190" y2="95" class="line"/>
+    <line x1="117.3" y1="67.7" x2="190" y2="95" class="line"/>
+    <!-- I = AC cap MN: (140, 95); H on KN with IH || CN (vertical x=140): y_H = 67.7 + (95-67.7)*(140-117.3)/(190-117.3) = 76.2 -->
+    <line x1="140" y1="95" x2="140" y2="76.2" class="hi"/>
+    <line x1="90" y1="95" x2="140" y2="76.2" class="hi"/>
+    <circle cx="117.3" cy="67.7" r="2.2" class="pt"/>
+    <circle cx="140" cy="95" r="2.2" class="pt"/>
+    <circle cx="140" cy="76.2" r="2.2" class="pt"/>
+    <text x="76" y="37" class="lbl">A</text>
+    <text x="195" y="37" class="lbl">B</text>
+    <text x="192" y="168" class="lbl">C</text>
+    <text x="86" y="169" class="lbl">D</text>
+    <text x="73" y="99" class="lbl">M</text>
+    <text x="195" y="99" class="lbl">N</text>
+    <text x="20" y="168" class="lbl">E</text>
+    <text x="116" y="61" class="lbl">K</text>
+    <text x="143" y="73" class="lbl">H</text>
+    <text x="139" y="110" class="lbl">I</text>
+    <text x="115" y="198" class="cap">Hình 4</text>
+  </g>
+</svg>

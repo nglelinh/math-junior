@@ -5,7 +5,7 @@ slug: "16-giai-tri-toan-hoc"
 section: "Giải trí toán học"
 author: "Tổng hợp (nguồn: vnexpress.net) – Việt Hải (Hà Nội)"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "Bìa 2"
 lang: vi

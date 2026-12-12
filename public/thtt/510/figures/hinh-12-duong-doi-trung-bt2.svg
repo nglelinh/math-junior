@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 280" width="260" height="280">
+  <style>
+    .ln { stroke: #1a1a1a; stroke-width: 1.5; fill: none; }
+    .cir { stroke: #8b2635; stroke-width: 1.4; fill: none; }
+    .aux { stroke: #2b5b84; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #1a1a1a; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <circle cx="130" cy="105" r="80" class="cir"/>
+  <!-- A(105,29), B(57,138), C(203,138), tangents at B and C meet at D(130,255) approx -->
+  <polygon points="105,29 57,138 203,138" class="ln"/>
+  <line x1="57" y1="138" x2="130" y2="255" class="aux"/>
+  <line x1="203" y1="138" x2="130" y2="255" class="aux"/>
+  <line x1="105" y1="29" x2="130" y2="255" class="aux"/>
+  <circle cx="105" cy="29" r="2.5" class="pt"/><text x="100" y="20" class="lbl">A</text>
+  <circle cx="57" cy="138" r="2.5" class="pt"/><text x="39" y="143" class="lbl">B</text>
+  <circle cx="203" cy="138" r="2.5" class="pt"/><text x="211" y="143" class="lbl">C</text>
+  <circle cx="130" cy="255" r="2.5" class="pt"/><text x="126" y="272" class="lbl">D</text>
+  <circle cx="117" cy="138" r="2.5" class="pt"/><text x="103" y="155" class="lbl">E</text>
+</svg>

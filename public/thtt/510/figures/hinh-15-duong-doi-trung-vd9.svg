@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250">
+  <style>
+    .ln { stroke: #1a1a1a; stroke-width: 1.5; fill: none; }
+    .cir { stroke: #2b5b84; stroke-width: 1.3; fill: none; }
+    .aux { stroke: #8b2635; stroke-width: 1.3; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #1a1a1a; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <circle cx="130" cy="175" r="65" class="cir"/>
+  <polygon points="130,25 69,153 191,153" class="ln"/>
+  <!-- P(115,112), M(130,153), F(111,153) -->
+  <line x1="130" y1="25" x2="111" y2="153" class="aux"/>
+  <line x1="130" y1="25" x2="130" y2="153" class="ln" stroke-dasharray="4,3"/>
+  <line x1="115" y1="112" x2="69" y2="153" class="ln"/>
+  <line x1="115" y1="112" x2="191" y2="153" class="ln"/>
+  <line x1="115" y1="112" x2="130" y2="153" class="aux"/>
+  <circle cx="130" cy="25" r="2.5" class="pt"/><text x="126" y="18" class="lbl">C</text>
+  <circle cx="69" cy="153" r="2.5" class="pt"/><text x="51" y="158" class="lbl">A</text>
+  <circle cx="191" cy="153" r="2.5" class="pt"/><text x="198" y="158" class="lbl">B</text>
+  <circle cx="115" cy="112" r="2.5" class="pt"/><text x="100" y="110" class="lbl">P</text>
+  <circle cx="111" cy="153" r="2.3" class="pt"/><text x="103" y="169" class="lbl">F</text>
+  <circle cx="130" cy="153" r="2.3" class="pt"/><text x="129" y="169" class="lbl">M</text>
+</svg>

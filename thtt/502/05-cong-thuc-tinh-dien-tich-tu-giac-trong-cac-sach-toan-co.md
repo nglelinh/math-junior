@@ -5,7 +5,7 @@ slug: "05-cong-thuc-tinh-dien-tich-tu-giac-trong-cac-sach-toan-co"
 section: "Lịch sử Toán học"
 author: "Tạ Duy Phượng (Viện Toán học Việt Nam) – Mai Văn Thu (Học viên Cao học, ĐH Hồng Đức)"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "11–13"
 lang: vi
