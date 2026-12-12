@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 235 220">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.1; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .circ { stroke: #0f766e; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111827; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111827; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #111827; }
+  </style>
+
+  <circle cx="115.0" cy="110.0" r="80.0" class="accent"/>
+  <polygon points="53.7,58.6 52.0,159.3 184.3,150.0 145.0,35.8" class="accent"/>
+  <line x1="53.7" y1="58.6" x2="184.3" y2="150.0" class="accent"/>
+  <line x1="52.0" y1="159.3" x2="145.0" y2="35.8" class="accent"/>
+  <line x1="118.0" y1="136.0" x2="53.7" y2="58.6" class="thin"/>
+  <line x1="118.0" y1="136.0" x2="52.0" y2="159.3" class="thin"/>
+  <line x1="118.0" y1="136.0" x2="184.3" y2="150.0" class="thin"/>
+  <line x1="118.0" y1="136.0" x2="145.0" y2="35.8" class="thin"/>
+  <line x1="118.0" y1="136.0" x2="119.0" y2="104.3" class="thin"/>
+  <line x1="118.0" y1="136.0" x2="98.5" y2="97.5" class="thin"/>
+  <circle cx="119.0" cy="104.3" r="2" class="pt"/>
+  <circle cx="98.5" cy="97.5" r="2" class="pt"/>
+  <circle cx="102.2" cy="92.5" r="2" class="pt"/>
+  <circle cx="118.0" cy="136.0" r="2" class="pt"/>
+  <text x="38.7" y="56.6" class="lbl">A</text>
+  <text x="37.0" y="171.3" class="lbl">B</text>
+  <text x="190.3" y="160.0" class="lbl">C</text>
+  <text x="141.0" y="27.8" class="lbl">D</text>
+  <text x="125.0" y="100.3" class="lbl-sm">E</text>
+  <text x="86.5" y="99.5" class="lbl-sm">F</text>
+  <text x="90.2" y="86.5" class="lbl-sm">O</text>
+  <text x="114.0" y="150.0" class="lbl-sm">X</text>
+  <text x="168.0" y="43.3" class="lbl-sm">Z</text>
+  <text x="67.4" y="194.6" class="lbl-sm">T</text>
+</svg>

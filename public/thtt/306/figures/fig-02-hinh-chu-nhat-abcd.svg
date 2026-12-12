@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 155" font-family="DejaVu Serif, Georgia, serif">
+  <!-- A=(80,35), B=(230,35), C=(230,115), D=(80,115), M=(230,85) -->
+  <!-- AM: (80,35)->(230,85), at y=115 => Px = 80 + 150*(80/50) = 320 -->
+  <!-- AN perp AM: dir=(150,50)=(3,1), perp=(-1,3) => at y=115, Nx=80-80/3=53.3 -->
+  <!-- EF perp AM: E=(185,35), F=(158.3,115) -->
+  <!-- Bisector DAM: angle=atan(150/50)=71.56, half=35.78 => Kx=80+80*tan(35.78)=137.7 -->
+  <rect x="80" y="35" width="150" height="80" fill="none" stroke="#b83b5e" stroke-width="1.8"/>
+  <line x1="40" y1="115" x2="335" y2="115" stroke="#b83b5e" stroke-width="1.6"/>
+  <line x1="80" y1="35" x2="320" y2="115" stroke="#b83b5e" stroke-width="1.6"/>
+  <line x1="80" y1="35" x2="53.3" y2="115" stroke="#1a7ea0" stroke-width="1.5"/>
+  <line x1="185" y1="35" x2="158.3" y2="115" stroke="#1a7ea0" stroke-width="1.5"/>
+  <line x1="80" y1="35" x2="137.7" y2="115" stroke="#2d7a4d" stroke-width="1.5"/>
+  <text x="74" y="27" font-size="14" font-style="italic" fill="#b83b5e">A</text>
+  <text x="180" y="27" font-size="14" font-style="italic" fill="#1a5c73">E</text>
+  <text x="232" y="28" font-size="14" font-style="italic" fill="#b83b5e">B</text>
+  <text x="235" y="88" font-size="14" font-style="italic" fill="#b83b5e">M</text>
+  <text x="45" y="133" font-size="14" font-style="italic" fill="#1a5c73">N</text>
+  <text x="75" y="133" font-size="14" font-style="italic" fill="#b83b5e">D</text>
+  <text x="132" y="133" font-size="14" font-style="italic" fill="#2d7a4d">K</text>
+  <text x="155" y="133" font-size="14" font-style="italic" fill="#1a5c73">F</text>
+  <text x="226" y="133" font-size="14" font-style="italic" fill="#b83b5e">C</text>
+  <text x="318" y="133" font-size="14" font-style="italic" fill="#b83b5e">P</text>
+</svg>

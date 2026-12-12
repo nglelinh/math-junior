@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 165" width="360" height="165">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.6; fill: none; }
+    .axis { stroke: #37474f; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #111; }
+  </style>
+
+  <line x1="20" y1="85" x2="340" y2="85" class="axis"/>
+  <!-- Object AB -->
+  <line x1="60" y1="85" x2="60" y2="35" class="accent"/>
+  <polygon points="60,30 56,40 64,40" fill="#c62828"/>
+  <text x="55" y="103" class="lbl">A</text>
+  <text x="66" y="38" class="lbl">B</text>
+  <!-- Converging lens H at x=160 -->
+  <line x1="160" y1="22" x2="160" y2="148" class="line"/>
+  <polyline points="154,30 160,22 166,30" class="line"/>
+  <polyline points="154,140 160,148 166,140" class="line"/>
+  <text x="135" y="102" class="lbl">O₁</text>
+  <text x="168" y="146" class="txt" font-weight="bold">H</text>
+  <!-- Diverging lens P at x=255 -->
+  <line x1="255" y1="22" x2="255" y2="148" class="line"/>
+  <polyline points="249,18 255,26 261,18" class="line"/>
+  <polyline points="249,152 255,144 261,152" class="line"/>
+  <text x="262" y="102" class="lbl">O₂</text>
+  <text x="265" y="146" class="txt" font-weight="bold">P</text>
+
+</svg>

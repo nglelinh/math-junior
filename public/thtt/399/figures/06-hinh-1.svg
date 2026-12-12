@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 175" width="300" height="175">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .blue { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #be123c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .plane { fill: #f0f9ff; stroke: #0284c7; stroke-width: 1.4; fill-opacity: 0.7; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  .ra { stroke: #334155; stroke-width: 1.1; fill: none; }
+</style>
+<rect width="300" height="175" fill="#ffffff"/>
+<polygon points="30.0,155.0 210.0,155.0 275.0,85.0 95.0,85.0" class="plane"/>
+<line x1="85.0" y1="140.0" x2="240.0" y2="100.0" class="blue"/>
+<line x1="115.0" y1="28.0" x2="115.0" y2="108.0" class="red"/>
+<line x1="115.0" y1="28.0" x2="185.0" y2="114.0" class="red"/>
+<line x1="115.0" y1="108.0" x2="185.0" y2="114.0" class="red"/>
+<polyline points="115,98 125,99 125,109" class="ra"/>
+<polyline points="177,113 181,106 188,107" class="ra"/>
+<circle cx="115.0" cy="28.0" r="2.3" class="pt"/><text x="101.0" y="32.0" class="lbl">A</text>
+<circle cx="115.0" cy="108.0" r="2.3" class="pt"/><text x="99.0" y="116.0" class="lbl">H</text>
+<circle cx="185.0" cy="114.0" r="2.3" class="pt"/><text x="183.0" y="130.0" class="lbl">K</text>
+<text x="220" y="96" class="lbl">Δ</text>
+<text x="42" y="148" class="lbl">α</text>
+<circle cx="46" cy="144" r="9" class="blue"/>
+</svg>

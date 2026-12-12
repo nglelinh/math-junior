@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 225" width="280" height="225">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #0f766e; stroke-width: 1.7; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <polygon class="line" points="55,85 189,85 189,195 55,195"/>
+  <polyline class="line" points="55,85 108,42 242,42 189,85"/>
+  <polyline class="line" points="242,42 242,152 189,195"/>
+  <line class="dash" x1="108" y1="42" x2="108" y2="152"/>
+  <line class="dash" x1="55" y1="195" x2="108" y2="152"/>
+  <line class="dash" x1="108" y1="152" x2="242" y2="152"/>
+  <line class="blue" x1="55" y1="85" x2="242" y2="42"/>
+  <line class="blue" x1="55" y1="195" x2="108" y2="42"/>
+  <line class="accent" x1="133.5" y1="66.9" x2="77.3" y2="130.7"/>
+  <line class="dash" x1="133.5" y1="66.9" x2="77.3" y2="66.9"/>
+  <line class="dash" x1="77.3" y1="130.7" x2="77.3" y2="66.9"/>
+  <text class="lbl" x="40" y="89">A</text>
+  <text class="lbl" x="104" y="34">B</text>
+  <text class="lbl" x="248" y="44">C</text>
+  <text class="lbl" x="195" y="89">D</text>
+  <text class="lbl" x="39" y="209">A'</text>
+  <text class="lbl" x="112" y="166">B'</text>
+  <text class="lbl" x="248" y="160">C'</text>
+  <text class="lbl" x="193" y="209">D'</text>
+  <text class="lbl" x="137.5" y="80.9">M</text>
+  <text class="lbl" x="61.3" y="134.7">N</text>
+  <text class="lbl" x="61.3" y="64.9">H</text>
+
+</svg>

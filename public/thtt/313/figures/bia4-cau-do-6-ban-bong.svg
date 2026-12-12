@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120" width="340" height="120">
+  <defs>
+    <marker id="up" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0288d1"/>
+    </marker>
+  </defs>
+  <circle cx="24" cy="24" r="9" fill="#e91e63"/><circle cx="56" cy="24" r="9" fill="#e91e63"/><circle cx="152" cy="24" r="9" fill="#e91e63"/><circle cx="184" cy="24" r="9" fill="#e91e63"/><circle cx="216" cy="24" r="9" fill="#e91e63"/><circle cx="248" cy="24" r="9" fill="#e91e63"/><circle cx="280" cy="24" r="9" fill="#e91e63"/><circle cx="312" cy="24" r="9" fill="#e91e63"/>
+  <line x1="168" y1="68" x2="168" y2="44" stroke="#0288d1" stroke-width="2" marker-end="url(#up)"/>
+  <circle cx="168" cy="92" r="20" fill="#03a9f4"/>
+</svg>

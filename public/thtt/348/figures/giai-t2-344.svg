@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 185" width="310" height="185">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.4; fill: none; }
+  </style>
+  <!-- D(30,155), A(155,155), C(280,155), B(155,30) -->
+  <!-- M mid BC (217.5, 92.5), N mid BD (92.5, 92.5), G(155, 113.3) -->
+  <!-- Foot E of M on CG, Foot K of B on NC -->
+  <polygon points="30,155 155,30 280,155" class="solid"/>
+  <line x1="155" y1="30" x2="155" y2="155" class="solid"/>
+  <line x1="30" y1="155" x2="217.5" y2="92.5" class="solid"/>
+  <line x1="280" y1="155" x2="92.5" y2="92.5" class="solid"/>
+  <!-- K on NC: approx (125,103), E on CG: approx (204,130) -->
+  <line x1="155" y1="30" x2="125" y2="103" class="solid"/>
+  <line x1="217.5" y1="92.5" x2="204" y2="130" class="solid"/>
+  <line x1="125" y1="103" x2="204" y2="130" class="solid"/>
+  <line x1="30" y1="155" x2="204" y2="130" class="solid"/>
+  <line x1="125" y1="103" x2="217.5" y2="92.5" class="solid"/>
+  <rect x="155" y="147" width="8" height="8" class="solid" stroke-width="1"/>
+  <text x="16" y="170" class="lbl">D</text>
+  <text x="150" y="172" class="lbl">A</text>
+  <text x="284" y="170" class="lbl">C</text>
+  <text x="151" y="22" class="lbl">B</text>
+  <text x="74" y="92" class="lbl">N</text>
+  <text x="122" y="95" class="lbl">K</text>
+  <text x="224" y="92" class="lbl">M</text>
+  <text x="158" y="128" class="lbl">G</text>
+  <text x="206" y="144" class="lbl">E</text>
+</svg>

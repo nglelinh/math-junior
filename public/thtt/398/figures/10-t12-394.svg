@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.8; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; }
+    .teal { stroke: #0f766e; stroke-width: 1.8; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.6; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #1e3a5f; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12.5px; }
+  </style>
+
+  <!-- A(110,25), B(35,175), D(115,205), C(245,145), E(162,148) -->
+  <polygon points="110,25 35,175 115,205 245,145" class="accent"/>
+  <line x1="110" y1="25" x2="115" y2="205" class="line"/>
+  <line x1="35" y1="175" x2="245" y2="145" class="dash"/>
+  <line x1="110" y1="25" x2="162" y2="148" class="teal"/>
+  <line x1="115" y1="205" x2="162" y2="148" class="teal"/>
+  <!-- EF perp AD at F(113,148) -->
+  <line x1="162" y1="148" x2="113" y2="148" class="thin"/>
+  <line x1="115" y1="205" x2="142" y2="96" class="dash"/>
+  <line x1="110" y1="25" x2="136" y2="178" class="dash"/>
+  <text x="106" y="18" class="it">A</text>
+  <text x="20" y="182" class="it">B</text>
+  <text x="250" y="148" class="it">C</text>
+  <text x="110" y="224" class="it">D</text>
+  <text x="168" y="146" class="it sm">E</text>
+  <text x="98" y="152" class="it sm">F</text>
+  <text x="148" y="96" class="it sm">K</text>
+  <text x="140" y="186" class="it sm">H</text>
+</svg>

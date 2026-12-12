@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 165" width="250" height="165">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #0284c7; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 13px; fill: #0284c7; }
+  </style>
+  <!-- Grids 1, 2, 3, ..., 2N -->
+  <line x1="85" y1="28" x2="85" y2="140" class="line"/>
+  <line x1="115" y1="28" x2="115" y2="140" class="line"/>
+  <line x1="145" y1="28" x2="145" y2="140" class="line"/>
+  <line x1="210" y1="28" x2="210" y2="140" class="line"/>
+  <!-- Normal line -->
+  <line x1="25" y1="84" x2="235" y2="84" class="line"/>
+  <!-- Electron velocity v0 -->
+  <line x1="35" y1="114" x2="85" y2="84" class="line"/>
+  <polyline points="75,85 85,84 80,93" class="line"/>
+  <path d="M 55,84 A 30 30 0 0 0 60,99" class="line"/>
+  <text x="44" y="96" class="lbl">α</text>
+  <text x="48" y="122" class="lbl">v<tspan dy="3" font-size="9">0</tspan></text>
+  <!-- Labels -->
+  <text x="74" y="20" class="lbl">-Q</text>
+  <text x="110" y="20" class="lbl">Q</text>
+  <text x="135" y="20" class="lbl">-Q</text>
+  <text x="172" y="20" class="lbl">...</text>
+  <text x="205" y="20" class="lbl">Q</text>
+  <text x="81" y="156" class="lbl">1</text>
+  <text x="111" y="156" class="lbl">2</text>
+  <text x="141" y="156" class="lbl">3</text>
+  <text x="172" y="156" class="lbl">...</text>
+  <text x="202" y="156" class="lbl">2N</text>
+</svg>

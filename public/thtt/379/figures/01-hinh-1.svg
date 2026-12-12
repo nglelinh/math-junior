@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" width="300" height="280">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.6; fill: none; }
+    .axis { stroke: #37474f; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #111; }
+  </style>
+
+  <circle cx="150" cy="140" r="105" class="line"/>
+  <polygon points="100.7,47.3 48.6,167.2 251.4,167.2" class="line"/>
+  <line x1="100.7" y1="47.3" x2="199.3" y2="232.7" class="line"/>
+  <line x1="251.4" y1="167.2" x2="199.3" y2="232.7" class="line"/>
+  <line x1="100.7" y1="47.3" x2="100.7" y2="167.2" class="line"/>
+  <polyline points="100.7,158.2 109.7,158.2 109.7,167.2" class="thin"/>
+  <circle cx="150.0" cy="140.0" r="2.6" class="pt"/>
+  <circle cx="100.7" cy="47.3" r="2.6" class="pt"/>
+  <circle cx="48.6" cy="167.2" r="2.6" class="pt"/>
+  <circle cx="251.4" cy="167.2" r="2.6" class="pt"/>
+  <circle cx="199.3" cy="232.7" r="2.6" class="pt"/>
+  <circle cx="100.7" cy="167.2" r="2.6" class="pt"/>
+  <text x="88.7" y="39.3" class="lbl">A</text>
+  <text x="30.6" y="175.2" class="lbl">B</text>
+  <text x="259.4" y="175.2" class="lbl">C</text>
+  <text x="205.3" y="248.7" class="lbl">D</text>
+  <text x="94.7" y="185.2" class="lbl">H</text>
+  <text x="157" y="136" class="lbl">O</text>
+  <text x="58.6" y="107.2" class="lbl-sm">c</text>
+  <text x="184.1" y="101.2" class="lbl-sm">b</text>
+  <text x="176.1" y="183.2" class="lbl-sm">a</text>
+
+</svg>

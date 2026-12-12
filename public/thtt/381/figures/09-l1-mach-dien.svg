@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 175" width="300" height="175">
+<style>
+  .line { stroke: #1a2a4a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #4a6080; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #4a6080; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1f618d; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2a4a; }
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2a4a; }
+  .lbl { font-style: italic; font-size: 15px; }
+  .sub { font-size: 10px; }
+  .cap { font-family: sans-serif; font-size: 13px; fill: #333; }
+</style>
+<rect width="300" height="175" fill="#ffffff"/>
+
+<defs><marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f618d"/>
+</marker></defs>
+<!-- Mạch nguồn và tụ -->
+<polyline points="110,45 45,45 45,82" class="blue"/>
+<polyline points="45,92 45,140 275,140" class="blue"/>
+<!-- Nguồn E -->
+<line x1="30" y1="82" x2="60" y2="82" class="blue" stroke-width="1.8"/>
+<line x1="37" y1="92" x2="53" y2="92" class="blue" stroke-width="3"/>
+<text x="16" y="88" class="lbl">E</text>
+<!-- Chốt Q, A, khóa K -->
+<circle cx="110" cy="45" r="3" fill="#fff" stroke="#1f618d" stroke-width="1.5"/>
+<text x="104" y="34" class="lbl">Q</text>
+<circle cx="152" cy="45" r="3" fill="#fff" stroke="#1f618d" stroke-width="1.5"/>
+<text x="147" y="34" class="lbl">A</text>
+<line x1="155" y1="45" x2="275" y2="45" class="blue"/>
+<circle cx="131" cy="70" r="2.8" class="pt"/>
+<line x1="131" y1="70" x2="112" y2="48" class="line"/>
+<text x="137" y="75" class="lbl">K</text>
+<!-- Tụ C -->
+<line x1="131" y1="70" x2="131" y2="98" class="blue"/>
+<line x1="117" y1="98" x2="145" y2="98" class="blue" stroke-width="2"/>
+<line x1="117" y1="108" x2="145" y2="108" class="blue" stroke-width="2"/>
+<line x1="131" y1="108" x2="131" y2="140" class="blue"/>
+<text x="101" y="109" class="lbl">C</text>
+<text x="125" y="156" class="lbl">D</text>
+<!-- Thanh dẫn MN -->
+<line x1="215" y1="45" x2="215" y2="140" stroke="#1a2a4a" stroke-width="3.2"/>
+<text x="208" y="34" class="lbl">M</text>
+<text x="208" y="156" class="lbl">N</text>
+<text x="268" y="34" class="lbl">P</text>
+<text x="268" y="156" class="lbl">F</text>
+<!-- Từ trường B dấu cộng -->
+<circle cx="242" cy="92" r="10" class="blue"/>
+<line x1="236" y1="92" x2="248" y2="92" class="blue"/>
+<line x1="242" y1="86" x2="242" y2="98" class="blue"/>
+<text x="257" y="98" class="lbl">B</text>
+<line x1="257" y1="84" x2="269" y2="84" class="blue" marker-end="url(#arB)"/>
+
+</svg>

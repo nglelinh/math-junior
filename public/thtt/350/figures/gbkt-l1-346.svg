@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 175">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <!-- Floor -->
+  <line x1="20" y1="125" x2="340" y2="125" class="main"/>
+  <!-- Acceleration arrow a -->
+  <line x1="295" y1="108" x2="338" y2="108" class="accent"/>
+  <polyline points="331,104 338,108 331,112" class="accent"/>
+  <text x="315" y="102" class="it sm">a</text>
+  <!-- Crate m2 -->
+  <rect x="68" y="85" width="76" height="40" fill="#eef4fb" stroke="#1a4b8c" stroke-width="1.6"/>
+  <!-- Forces on crate: N2 up, P2 down, f2 left, Fq2 left, F at angle alpha -->
+  <line x1="106" y1="85" x2="106" y2="48" class="accent"/>
+  <polyline points="102,55 106,48 110,55" class="accent"/>
+  <text x="112" y="54" class="it sm">N₂</text>
+  <line x1="106" y1="125" x2="106" y2="158" class="accent"/>
+  <polyline points="102,151 106,158 110,151" class="accent"/>
+  <text x="112" y="160" class="it sm">P₂</text>
+  <line x1="68" y1="105" x2="32" y2="105" class="accent"/>
+  <polyline points="39,101 32,105 39,109" class="accent"/>
+  <text x="34" y="98" class="it sm">Fq₂</text>
+  <line x1="68" y1="125" x2="32" y2="125" class="accent"/>
+  <polyline points="39,121 32,125 39,129" class="accent"/>
+  <text x="38" y="143" class="it sm">f₂</text>
+  <!-- Rope from crate to person -->
+  <line x1="144" y1="85" x2="275" y2="45" class="main"/>
+  <line x1="144" y1="85" x2="195" y2="85" class="dash"/>
+  <text x="180" y="80" class="it sm">α</text>
+  <text x="165" y="68" class="it sm">F</text>
+  <text x="232" y="50" class="it sm">F'</text>
+  <!-- Person as point mass m1 -->
+  <circle cx="275" cy="45" r="9" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+  <!-- Forces on person: N1 up, P1 down, Fq1 left, f1 right -->
+  <line x1="275" y1="36" x2="275" y2="10" class="accent"/>
+  <polyline points="271,17 275,10 279,17" class="accent"/>
+  <text x="282" y="18" class="it sm">N₁</text>
+  <line x1="275" y1="54" x2="275" y2="84" class="accent"/>
+  <polyline points="271,77 275,84 279,77" class="accent"/>
+  <text x="256" y="82" class="it sm">P₁</text>
+  <line x1="266" y1="45" x2="236" y2="45" class="accent"/>
+  <polyline points="243,41 236,45 243,49" class="accent"/>
+  <text x="236" y="34" class="it sm">Fq₁</text>
+  <line x1="284" y1="45" x2="318" y2="45" class="accent"/>
+  <polyline points="311,41 318,45 311,49" class="accent"/>
+  <text x="302" y="62" class="it sm">f₁</text>
+</svg>

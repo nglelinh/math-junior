@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 210" width="215" height="210">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .blue { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #be123c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .plane { fill: #f0f9ff; stroke: #0284c7; stroke-width: 1.4; fill-opacity: 0.7; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  .ra { stroke: #334155; stroke-width: 1.1; fill: none; }
+</style>
+<rect width="215" height="210" fill="#ffffff"/>
+<line x1="45.0" y1="22.0" x2="115.0" y2="22.0" class="red"/>
+<line x1="50.0" y1="22.0" x2="56.0" y2="14.0" class="red"/>
+<line x1="60.0" y1="22.0" x2="66.0" y2="14.0" class="red"/>
+<line x1="70.0" y1="22.0" x2="76.0" y2="14.0" class="red"/>
+<line x1="80.0" y1="22.0" x2="86.0" y2="14.0" class="red"/>
+<line x1="90.0" y1="22.0" x2="96.0" y2="14.0" class="red"/>
+<line x1="100.0" y1="22.0" x2="106.0" y2="14.0" class="red"/>
+<path d="M 80 22 L 80 34 L 72 38 L 88 45 L 72 52 L 88 59 L 72 66 L 88 73 L 72 80 L 88 87 L 80 96 L 80 105" class="red"/>
+<text x="94" y="65" class="lbl">k</text>
+<rect x="64" y="105" width="32" height="22" fill="#f43f5e" fill-opacity="0.35" stroke="#be123c" stroke-width="1.5"/>
+<text x="102" y="121" class="lbl">m</text>
+<rect x="30" y="127" width="128" height="16" fill="#ffffff" stroke="#be123c" stroke-width="1.5"/>
+<text x="60" y="140" class="lbl">C</text>
+<line x1="166.0" y1="70.0" x2="166.0" y2="195.0" class="red"/>
+<line x1="172.0" y1="70.0" x2="172.0" y2="195.0" class="red"/>
+<circle cx="169" cy="135" r="7" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+<text x="178" y="82" class="lbl">A</text>
+<text x="178" y="190" class="lbl">B</text>
+</svg>

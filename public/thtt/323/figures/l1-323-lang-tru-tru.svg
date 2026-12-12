@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 170" width="215" height="170">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.4; fill: none; }
+    .fill { stroke: #922b21; stroke-width: 1.4; fill: #fdf2f2; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #922b21; }
+    .rm { font-family: Georgia, serif; font-size: 12px; fill: #922b21; }
+  </style>
+  <!-- Floor -->
+  <line x1="20" y1="145" x2="195" y2="145" class="s"/>
+  <!-- Equilateral triangle ABC -->
+  <polygon points="50,25 153.9,85 50,145" class="fill"/>
+  <!-- Cylinder T -->
+  <circle cx="130" cy="123.6" r="21.4" class="fill"/>
+  <circle cx="130" cy="123.6" r="1.8" fill="#922b21"/>
+  <!-- Labels -->
+  <text x="36" y="25" class="txt">A</text>
+  <text x="159" y="88" class="txt">B</text>
+  <text x="44" y="160" class="txt">C</text>
+  <text x="108" y="99" class="txt">D</text>
+  <text x="125" y="160" class="txt">M</text>
+  <text x="133" y="128" class="txt">O'</text>
+  <text x="108" y="54" class="rm">L</text>
+  <text x="157" y="128" class="rm">T</text>
+</svg>

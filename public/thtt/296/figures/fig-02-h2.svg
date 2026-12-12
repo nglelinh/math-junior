@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 205">
+  <rect width="280" height="205" fill="#ffffff"/>
+  <g stroke="#b8255f" stroke-width="1.5" fill="none">
+    <!-- Ox and Oy from O(35,165) -->
+    <line x1="35" y1="165" x2="265" y2="165"/>
+    <line x1="35" y1="165" x2="185" y2="20"/>
+    <!-- Line d through A(155,49) and B(210,165) -->
+    <line x1="145" y1="28" x2="220" y2="186"/>
+    <!-- M on AB: t=0.5 -> M(182.5, 107) -->
+    <!-- ME // Oy -> E on Ox at y=107: x = 35 + (185-35)*(165-107)/(165-20) = 95 -->
+    <line x1="182.5" y1="107" x2="95" y2="107"/>
+    <!-- MF // Ox -> F on Oy: dx/dy of Ox = 150/-145 -> F = (182.5 - 150*(165-107)/145, 165) = (122.5, 165) -->
+    <line x1="182.5" y1="107" x2="122.5" y2="165"/>
+    <line x1="95" y1="107" x2="122.5" y2="165"/>
+  </g>
+  <g font-family="serif" font-size="14" font-style="italic" fill="#b8255f">
+    <text x="24" y="180">O</text>
+    <text x="176" y="18">x</text>
+    <text x="255" y="180">y</text>
+    <text x="135" y="45">A</text>
+    <text x="200" y="182">B</text>
+    <text x="188" y="110">M</text>
+    <text x="78" y="106">E</text>
+    <text x="118" y="182">F</text>
+    <text x="210" y="140">d</text>
+  </g>
+  <text x="140" y="199" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#1e293b">Hình 2</text>
+</svg>

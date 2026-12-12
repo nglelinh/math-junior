@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <style>
+    .line { stroke: #1a2b4c; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5998; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5a6d8c; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circle { stroke: #2c5282; stroke-width: 1.3; fill: none; }
+    .circle-light { stroke: #7a9cc6; stroke-width: 1.1; fill: none; }
+    .pt { fill: #1a2b4c; }
+    .pt-red { fill: #c0392b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #1a2b4c; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #1a2b4c; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #1a2b4c; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a2b4c"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <!-- Inclined plane -->
+  <polygon points="95,30 275,30 200,175 20,175" fill="#f0f5fa" stroke="#1a2b4c" stroke-width="1.5"/>
+  <!-- Horizontal base line for angle alpha -->
+  <line x1="200" y1="175" x2="290" y2="175" class="line"/>
+  <path d="M 235,175 A 35,35 0 0,0 218,142" class="thin"/>
+  <text x="242" y="166" class="lbl">α</text>
+  <!-- Down-slope reference line through A -->
+  <line x1="168" y1="55" x2="122" y2="145" class="dash"/>
+  <!-- Horizontal line through A for v0 -->
+  <line x1="168" y1="55" x2="225" y2="55" stroke="#c0392b" stroke-width="1.7" marker-end="url(#arr-red)"/>
+  <text x="195" y="47" class="lbl" fill="#c0392b">v<tspan dy="3" font-size="10">0</tspan></text>
+  <!-- Right angle mark between v0 and down-slope -->
+  <polyline points="159,55 154,64 163,64" class="thin"/>
+  <!-- Curved trajectory of washer -->
+  <path d="M 168,55 Q 158,85 115,120" class="dash"/>
+  <!-- Washer A -->
+  <circle cx="168" cy="55" r="5" fill="#ffffff" stroke="#1a2b4c" stroke-width="1.6"/>
+  <text x="176" y="72" class="lbl">A</text>
+  <!-- Velocity v at lower point -->
+  <circle cx="143" cy="95" r="3.5" fill="#1a2b4c"/>
+  <line x1="143" y1="95" x2="105" y2="112" stroke="#1a2b4c" stroke-width="1.7" marker-end="url(#arr)"/>
+  <text x="108" y="97" class="lbl">v</text>
+  <!-- Angle phi between down-slope and v -->
+  <path d="M 134,113 A 20,20 0 0,1 124,104" class="thin"/>
+  <text x="118" y="128" class="lbl">φ</text>
+
+</svg>

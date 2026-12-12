@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" width="300" height="180">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #0f766e; stroke-width: 1.7; fill: none; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <polygon class="line" points="65,30 65,145 255,145"/>
+  <rect class="thin" x="65" y="135" width="10" height="10"/>
+  <path class="thin" d="M 218,145 A 37,37 0 0,1 224,126"/>
+  <!-- Block A on slope -->
+  <g transform="translate(125,66) rotate(31.2)">
+    <rect fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5" x="-16" y="-14" width="32" height="14"/>
+  </g>
+  <text class="lbl" x="48" y="34">B</text>
+  <text class="lbl" x="48" y="154">H</text>
+  <text class="lbl" x="260" y="154">C</text>
+  <text class="lbl" x="128" y="45">A</text>
+  <text class="lbl" x="150" y="62">m</text>
+  <text class="lbl" x="200" y="138">α</text>
+
+</svg>

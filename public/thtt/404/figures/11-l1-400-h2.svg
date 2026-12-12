@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 135" width="210" height="135">
+  <rect width="210" height="135" fill="#ffffff"/>
+  <!-- Outer loop -->
+  <polyline points="96,105 35,105 35,35 98,35" fill="none" stroke="#0f766e" stroke-width="1.4"/>
+  <polyline points="108,35 175,35 175,105 114,105" fill="none" stroke="#0f766e" stroke-width="1.4"/>
+  <!-- Inner branch C2 -->
+  <polyline points="60,35 60,72 98,72" fill="none" stroke="#0f766e" stroke-width="1.4"/>
+  <polyline points="108,72 150,72 150,35" fill="none" stroke="#0f766e" stroke-width="1.4"/>
+  <!-- Capacitor C1 -->
+  <line x1="98" y1="24" x2="98" y2="46" stroke="#0f766e" stroke-width="2.2"/>
+  <line x1="108" y1="24" x2="108" y2="46" stroke="#0f766e" stroke-width="2.2"/>
+  <text x="96" y="18" font-family="serif" font-style="italic" font-size="13" fill="#0f766e">C<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="86" y="48" font-family="serif" font-size="11" fill="#0f766e">1</text>
+  <text x="112" y="48" font-family="serif" font-size="11" fill="#0f766e">2</text>
+  <!-- Capacitor C2 -->
+  <line x1="98" y1="61" x2="98" y2="83" stroke="#0f766e" stroke-width="2.2"/>
+  <line x1="108" y1="61" x2="108" y2="83" stroke="#0f766e" stroke-width="2.2"/>
+  <text x="96" y="57" font-family="serif" font-style="italic" font-size="13" fill="#0f766e">C<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="86" y="85" font-family="serif" font-size="11" fill="#0f766e">3</text>
+  <text x="112" y="85" font-family="serif" font-size="11" fill="#0f766e">2</text>
+  <!-- Source U -->
+  <line x1="96" y1="97" x2="96" y2="113" stroke="#0f766e" stroke-width="1.8"/>
+  <line x1="114" y1="97" x2="114" y2="113" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="100" y="100" font-family="serif" font-style="italic" font-size="13" fill="#0f766e">U</text>
+  <text x="92" y="126" font-family="serif" font-size="13" fill="#0f766e">+</text>
+  <text x="110" y="126" font-family="serif" font-size="13" fill="#0f766e">−</text>
+</svg>

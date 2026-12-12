@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 195" width="310" height="195">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8f0fe; stroke: #1a237e; stroke-width: 1.5; }
+    .fill-red { fill: #ef9a9a; stroke: #c62828; stroke-width: 1.5; }
+    .fill-water { fill: #b3e5fc; stroke: #0277bd; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111; }
+    .txt-b { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- B=(35,160), C=(275,160), A=(168,66) -->
+  <!-- Line CA extended through A to K: dir C->A = (-107,-94), unit=(-0.751,-0.660) -->
+  <!-- Projection of B(35,160) onto CA: t = ((35-275)*(-0.751)+(160-160)*(-0.660)) = 180.24 => K=(139.6,41.0) -->
+  <polygon points="168,66 35,160 275,160" class="line"/>
+  <line x1="168" y1="66" x2="139.6" y2="41" class="dash"/>
+  <line x1="35" y1="160" x2="139.6" y2="41" class="thin"/>
+  <line x1="35" y1="160" x2="221.5" y2="113" class="accent"/>
+  <!-- Right angle at K -->
+  <polyline points="146.2,46.8 140.4,53.4 133.8,47.6" class="thin"/>
+  <circle cx="221.5" cy="113" r="2.5" class="pt"/>
+  <text x="135" y="32" class="lbl">K</text>
+  <text x="172" y="61" class="lbl">A</text>
+  <text x="226" y="108" class="lbl">N</text>
+  <text x="20" y="175" class="lbl">B</text>
+  <text x="275" y="175" class="lbl">C</text>
+
+</svg>

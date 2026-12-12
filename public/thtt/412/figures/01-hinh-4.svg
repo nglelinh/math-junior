@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 180">
+  <style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .upright { font-style: normal; font-weight: 600; }
+  .small { font-size: 11px; }
+  .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .line-red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #1d4ed8; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .dash-red { stroke: #b91c1c; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a2332; }
+</style>
+  <polygon points="105.0,150.0 105.0,35.0 295.0,35.0 295.0,150.0" class="line"/>
+  <rect x="44.2" y="113.2" width="60.8" height="36.8" class="line"/>
+  <line x1="105.0" y1="150.0" x2="295.0" y2="35.0" class="line"/>
+  <line x1="105.0" y1="35.0" x2="295.0" y2="150.0" class="line"/>
+  <line x1="44.2" y1="113.2" x2="295.0" y2="35.0" class="line"/>
+  <line x1="44.2" y1="113.2" x2="105.0" y2="150.0" class="line"/>
+  <line x1="44.2" y1="150.0" x2="169.6" y2="74.1" class="line"/>
+  <text x="101.0" y="166.0" class="lbl">A</text>
+  <text x="101.0" y="28.0" class="lbl">B</text>
+  <text x="299.0" y="30.0" class="lbl">C</text>
+  <text x="299.0" y="164.0" class="lbl">D</text>
+  <text x="196.0" y="108.5" class="lbl">O</text>
+  <text x="173.6" y="67.1" class="lbl">P</text>
+  <text x="29.2" y="115.2" class="lbl">M</text>
+  <text x="40.2" y="166.0" class="lbl">E</text>
+  <text x="111.0" y="127.2" class="lbl">F</text>
+  <text x="70.6" y="146.6" class="lbl">I</text>
+</svg>

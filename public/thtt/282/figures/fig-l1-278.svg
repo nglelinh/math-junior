@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 185" width="320" height="185">
+  <style>
+    .box { fill: #fff; stroke: #b71c1c; stroke-width: 1.4; }
+    .tbl { fill: #ffebee; stroke: #b71c1c; stroke-width: 1.5; }
+    .dash { fill: none; stroke: #b71c1c; stroke-width: 1.0; stroke-dasharray: 4 3; }
+    .lbl { font-family: serif; font-size: 13px; fill: #b71c1c; }
+  </style>
+  <!-- Bricks D1..Dn from top to bottom -->
+  <rect x="30" y="20" width="130" height="22" class="box"/>
+  <text x="166" y="34" class="lbl">D₁</text>
+  <rect x="65" y="42" width="130" height="22" class="box"/>
+  <text x="201" y="56" class="lbl">D₂</text>
+  <rect x="92" y="64" width="130" height="22" class="box"/>
+  <text x="228" y="78" class="lbl">D₃</text>
+  <!-- Ellipsis dots -->
+  <circle cx="155" cy="96" r="1.5" fill="#b71c1c"/>
+  <circle cx="163" cy="103" r="1.5" fill="#b71c1c"/>
+  <circle cx="171" cy="110" r="1.5" fill="#b71c1c"/>
+  <!-- Brick Dn -->
+  <rect x="135" y="116" width="130" height="22" class="box"/>
+  <text x="271" y="130" class="lbl">Dₙ</text>
+  <!-- Table -->
+  <rect x="155" y="138" width="145" height="36" class="tbl"/>
+  <text x="227" y="161" text-anchor="middle" class="lbl">BÀN</text>
+  <!-- Dimension lines b1, b2, d -->
+  <line x1="30" y1="42" x2="30" y2="174" class="dash"/>
+  <line x1="65" y1="64" x2="65" y2="80" class="dash"/>
+  <line x1="30" y1="53" x2="65" y2="53" stroke="#b71c1c" stroke-width="1.1"/>
+  <text x="42" y="50" class="lbl">b₁</text>
+  <line x1="65" y1="75" x2="92" y2="75" stroke="#b71c1c" stroke-width="1.1"/>
+  <text x="72" y="72" class="lbl">b₂</text>
+  <line x1="30" y1="168" x2="155" y2="168" stroke="#b71c1c" stroke-width="1.1"/>
+  <text x="92" y="164" text-anchor="middle" class="lbl">d</text>
+</svg>

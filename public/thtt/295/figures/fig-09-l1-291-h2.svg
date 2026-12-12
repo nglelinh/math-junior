@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 205">
+  <rect width="300" height="205" fill="#ffffff"/>
+  <defs>
+    <marker id="ar14" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <path d="M 70 145 A 80 80 0 0 1 230 145 Z" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="25" y1="145" x2="275" y2="145" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="30" y1="145" x2="23" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="40" y1="145" x2="33" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="50" y1="145" x2="43" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="60" y1="145" x2="53" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="70" y1="145" x2="63" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="80" y1="145" x2="73" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="90" y1="145" x2="83" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="100" y1="145" x2="93" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="110" y1="145" x2="103" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="120" y1="145" x2="113" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="130" y1="145" x2="123" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="140" y1="145" x2="133" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="150" y1="145" x2="143" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="160" y1="145" x2="153" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="170" y1="145" x2="163" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="180" y1="145" x2="173" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="190" y1="145" x2="183" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="200" y1="145" x2="193" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="210" y1="145" x2="203" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="220" y1="145" x2="213" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="230" y1="145" x2="223" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="240" y1="145" x2="233" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="250" y1="145" x2="243" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="260" y1="145" x2="253" y2="153" stroke="#1e293b" stroke-width="1"/><line x1="270" y1="145" x2="263" y2="153" stroke="#1e293b" stroke-width="1"/>
+  <line x1="150" y1="145" x2="150" y2="65" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="150" y1="145" x2="187.6" y2="74.4" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Forces on m at C: N outward, N' inward, mg downward -->
+  <line x1="187.6" y1="74.4" x2="213.6" y2="29.4" stroke="#1e293b" stroke-width="1.6" marker-end="url(#ar14)"/>
+  <line x1="187.6" y1="74.4" x2="171.6" y2="102.4" stroke="#1e293b" stroke-width="1.6" marker-end="url(#ar14)"/>
+  <line x1="187.6" y1="74.4" x2="187.6" y2="119.4" stroke="#1e293b" stroke-width="1.6" marker-end="url(#ar14)"/>
+  <!-- Forces on M at O: Q upward, Mg downward, Fms rightward -->
+  <line x1="150" y1="145" x2="150" y2="95" stroke="#1e293b" stroke-width="1.6" marker-end="url(#ar14)"/>
+  <line x1="150" y1="145" x2="150" y2="192" stroke="#1e293b" stroke-width="1.6" marker-end="url(#ar14)"/>
+  <line x1="150" y1="145" x2="200" y2="145" stroke="#1e293b" stroke-width="1.8" marker-end="url(#ar14)"/>
+  <circle cx="187.6" cy="74.4" r="3.5" fill="#1e293b"/>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#1e293b">
+    <text x="144" y="58">A</text>
+    <text x="175.6" y="66.4">C</text>
+    <text x="199.6" y="72.4">m</text>
+    <text x="213.6" y="27.4">N&#8407;</text>
+    <text x="157.6" y="96.4">N'&#8407;</text>
+    <text x="192.6" y="119.4">mg&#8407;</text>
+    <text x="132" y="102">Q&#8407;</text>
+    <text x="155" y="192">Mg&#8407;</text>
+    <text x="182" y="138">F&#8407;<tspan dy="3" font-size="9">ms</tspan></text>
+    <text x="86" y="128">M</text>
+    <text x="156" y="114">&#952;</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300" height="210">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="300" height="210" fill="#ffffff"/>
+
+  <!-- Axes -->
+  <line x1="65" y1="30" x2="270" y2="30" class="thin"/>
+  <polyline points="263,26 270,30 263,34" class="thin"/>
+  <text x="272" y="34" class="lbl">x</text>
+  <line x1="65" y1="30" x2="65" y2="195" class="thin"/>
+  <polyline points="61,188 65,195 69,188" class="thin"/>
+  <text x="50" y="198" class="lbl">y</text>
+  <!-- Ground -->
+  <line x1="40" y1="175" x2="275" y2="175" class="ln"/>
+  <!-- Parabola m1: (65,30) to (230,175) -->
+  <path d="M 65 30 Q 150 30 230 175" class="accent"/>
+  <!-- Parabola m2: (65,120) to B(120,175), bounce to (175,120) to A(230,175) -->
+  <path d="M 65 120 Q 95 120 120 175 Q 175 65 230 175" class="red"/>
+  <!-- Velocity arrows -->
+  <line x1="65" y1="30" x2="105" y2="30" class="accent"/>
+  <polyline points="98,26 105,30 98,34" class="accent"/>
+  <line x1="65" y1="120" x2="105" y2="120" class="red"/>
+  <polyline points="98,116 105,120 98,124" class="red"/>
+  <!-- Height markers -->
+  <line x1="25" y1="30" x2="25" y2="175" class="thin"/>
+  <line x1="45" y1="120" x2="45" y2="175" class="thin"/>
+  <text x="8" y="105" class="lbl">h₁</text>
+  <text x="29" y="150" class="lbl">h₂</text>
+  <text x="50" y="34" class="lbl">O</text>
+  <text x="72" y="22" class="lbl">m₁, v₁</text>
+  <text x="72" y="112" class="lbl">m₂, v₂</text>
+  <text x="68" y="170" class="lbl">H</text>
+  <text x="116" y="192" class="lbl">B</text>
+  <text x="226" y="192" class="lbl">A</text>
+
+</svg>

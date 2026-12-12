@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .lbl { font-style: italic; }
+    .sub { font-size: 10px; font-style: normal; }
+    .cap { font-family: Arial, sans-serif; font-size: 12px; fill: #334155; }
+    line, circle, polygon, polyline, path, rect { stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <line x1="25" y1="165" x2="215" y2="165" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Cone trough walls from vertex (120, 165) up to (55, 30) and (185, 30) -->
+  <line x1="120" y1="165" x2="55" y2="30" stroke="#0284c7" stroke-width="2.0"/>
+  <line x1="120" y1="165" x2="185" y2="30" stroke="#0284c7" stroke-width="2.0"/>
+  <!-- Vertical axis -->
+  <line x1="120" y1="165" x2="120" y2="25" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <!-- Height H line -->
+  <line x1="40" y1="30" x2="60" y2="30" stroke="#64748b" stroke-width="1.0"/>
+  <line x1="45" y1="30" x2="45" y2="165" stroke="#64748b" stroke-width="1.0"/>
+  <text x="28" y="102" class="lbl">H</text>
+  <!-- Charges q at height h (y=85) -->
+  <!-- At y=85: dx = 65*(165-85)/135 = 38.5 => x = 81.5 and 158.5 -->
+  <line x1="81.5" y1="85" x2="158.5" y2="85" stroke="#1e293b" stroke-width="1.3"/>
+  <circle cx="81.5" cy="85" r="4.5" fill="#0284c7"/>
+  <circle cx="158.5" cy="85" r="4.5" fill="#0284c7"/>
+  <line x1="165" y1="85" x2="198" y2="85" stroke="#64748b" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <line x1="192" y1="85" x2="192" y2="165" stroke="#64748b" stroke-width="1.0"/>
+  <text x="198" y="130" class="lbl">h</text>
+  <text x="86" y="75" class="lbl">q</text>
+  <text x="148" y="75" class="lbl">q</text>
+  <!-- Angle alpha -->
+  <path d="M 107 138 A 30 30 0 0 1 120 135" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+  <path d="M 120 135 A 30 30 0 0 1 133 138" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="106" y="128" class="lbl">α</text>
+  <text x="124" y="128" class="lbl">α</text>
+
+</svg>

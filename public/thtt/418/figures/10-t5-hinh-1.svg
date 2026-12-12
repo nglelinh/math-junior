@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 195" width="300" height="195">
+
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #1a2332; }
+    .roman { font-style: normal; }
+    .line { stroke: #1d4ed8; stroke-width: 1.4; fill: none; }
+    .line-red { stroke: #be123c; stroke-width: 1.4; fill: none; }
+    .line-thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .circle { stroke: #1d4ed8; stroke-width: 1.4; fill: none; }
+    .circle-red { stroke: #be123c; stroke-width: 1.4; fill: none; }
+    .dot { fill: #1a2332; }
+    .dot-red { fill: #be123c; }
+    .dot-blue { fill: #1d4ed8; }
+  </style>
+
+  <rect width="300" height="195" fill="#ffffff"/>
+  <circle cx="205.0" cy="105.0" r="65.0" class="circle-red"/>
+  <line x1="45.0" y1="155.0" x2="163.1" y2="55.3" class="line-red"/>
+  <line x1="45.0" y1="155.0" x2="198.8" y2="169.7" class="line-red"/>
+  <line x1="163.1" y1="55.3" x2="198.8" y2="169.7" class="line-red"/>
+  <line x1="45.0" y1="155.0" x2="253.6" y2="61.8" class="line-red"/>
+  <line x1="163.1" y1="55.3" x2="140.4" y2="112.4" class="line-red"/>
+  <line x1="163.1" y1="55.3" x2="253.6" y2="61.8" class="line-red"/>
+  <line x1="198.8" y1="169.7" x2="140.4" y2="112.4" class="line-red"/>
+  <line x1="198.8" y1="169.7" x2="253.6" y2="61.8" class="line-red"/>
+  <circle cx="205.0" cy="105.0" r="2.2" class="dot-red"/>
+  <circle cx="163.1" cy="55.3" r="2.2" class="dot-red"/>
+  <circle cx="198.8" cy="169.7" r="2.2" class="dot-red"/>
+  <circle cx="140.4" cy="112.4" r="2.2" class="dot-red"/>
+  <circle cx="253.6" cy="61.8" r="2.2" class="dot-red"/>
+  <circle cx="45.0" cy="155.0" r="2.2" class="dot-red"/>
+  <circle cx="175.9" cy="96.5" r="2.2" class="dot-red"/>
+  <text x="211.0" y="109.0" >O</text>
+  <text x="155.1" y="47.3" >A</text>
+  <text x="200.8" y="184.7" >B</text>
+  <text x="127.4" y="115.4" >C</text>
+  <text x="260.6" y="57.8" >D</text>
+  <text x="35.0" y="170.0" >M</text>
+  <text x="172.9" y="111.5" >N</text>
+
+</svg>

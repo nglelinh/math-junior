@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 90" width="420" height="90">
+  <style>
+    .w { stroke: #1a5276; stroke-width: 1.8; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 14px; font-style: italic; fill: #1a5276; }
+  </style>
+  <!-- Terminal A -->
+  <circle cx="24" cy="52" r="3" fill="#1a5276"/>
+  <text x="18" y="38" class="txt">A</text>
+  <line x1="27" y1="52" x2="66" y2="52" class="w"/>
+  <!-- Resistor R -->
+  <rect x="66" y="42" width="60" height="20" fill="#fff" stroke="#1a5276" stroke-width="1.8"/>
+  <text x="90" y="34" class="txt">R</text>
+  <line x1="126" y1="52" x2="176" y2="52" class="w"/>
+  <!-- Node M -->
+  <circle cx="151" cy="52" r="3" fill="#1a5276"/>
+  <text x="144" y="38" class="txt">M</text>
+  <!-- Inductor L, r -->
+  <path d="M 176 52 C 176 34, 192 34, 192 52 C 192 64, 186 64, 186 52 C 186 34, 204 34, 204 52 C 204 64, 198 64, 198 52 C 198 34, 216 34, 216 52 C 216 64, 210 64, 210 52 C 210 34, 228 34, 228 52 C 228 64, 222 64, 222 52 C 222 34, 240 34, 240 52 C 240 64, 234 64, 234 52 C 234 34, 252 34, 252 52 C 252 64, 246 64, 246 52 C 246 34, 264 34, 264 52" class="w"/>
+  <text x="208" y="28" class="txt">L, r</text>
+  <line x1="264" y1="52" x2="328" y2="52" class="w"/>
+  <!-- Node N -->
+  <circle cx="296" cy="52" r="3" fill="#1a5276"/>
+  <text x="290" y="38" class="txt">N</text>
+  <!-- Capacitor C -->
+  <line x1="328" y1="36" x2="328" y2="68" class="w"/>
+  <line x1="340" y1="36" x2="340" y2="68" class="w"/>
+  <text x="329" y="28" class="txt">C</text>
+  <line x1="340" y1="52" x2="394" y2="52" class="w"/>
+  <!-- Terminal B -->
+  <circle cx="394" cy="52" r="3" fill="#1a5276"/>
+  <text x="388" y="38" class="txt">B</text>
+</svg>

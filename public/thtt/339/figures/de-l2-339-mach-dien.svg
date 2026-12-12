@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 215">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .fill-light { fill: #e3f2fd; stroke: #0277bd; stroke-width: 1.6; }
+    .fill-accent { fill: #b3e5fc; stroke: #01579b; stroke-width: 1.6; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, sans-serif; font-size: 14px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a237e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+  </defs>
+
+  <!-- Main wires -->
+  <line x1="30" y1="105" x2="80" y2="105" class="line"/>
+  <line x1="80" y1="45" x2="80" y2="165" class="line"/>
+  <line x1="80" y1="45" x2="300" y2="45" class="line"/>
+  <line x1="80" y1="165" x2="300" y2="165" class="line"/>
+  <line x1="300" y1="45" x2="300" y2="165" class="line"/>
+  <line x1="300" y1="105" x2="350" y2="105" class="line"/>
+  <!-- Bridge MN -->
+  <line x1="190" y1="45" x2="190" y2="165" class="line"/>
+  <!-- Terminals A, B, M, N -->
+  <circle cx="30" cy="105" r="3" fill="#fff" stroke="#1a237e" stroke-width="1.6"/>
+  <circle cx="350" cy="105" r="3" fill="#fff" stroke="#1a237e" stroke-width="1.6"/>
+  <circle cx="190" cy="45" r="2.8" class="pt"/>
+  <circle cx="190" cy="165" r="2.8" class="pt"/>
+  <text x="20" y="96" class="lbl">A</text>
+  <text x="348" y="96" class="lbl">B</text>
+  <text x="184" y="34" class="lbl">M</text>
+  <text x="184" y="185" class="lbl">N</text>
+  <!-- Lamps D1..D5 -->
+  
+  <circle cx="135" cy="45" r="11" fill="#fff" stroke="#1a237e" stroke-width="1.6"/>
+  <line x1="127.5" y1="37.5" x2="142.5" y2="52.5" stroke="#1a237e" stroke-width="1.4"/>
+  <line x1="127.5" y1="52.5" x2="142.5" y2="37.5" stroke="#1a237e" stroke-width="1.4"/>
+  <text x="128" y="72" class="lbl">Đ₁</text>
+  
+  <circle cx="245" cy="45" r="11" fill="#fff" stroke="#1a237e" stroke-width="1.6"/>
+  <line x1="237.5" y1="37.5" x2="252.5" y2="52.5" stroke="#1a237e" stroke-width="1.4"/>
+  <line x1="237.5" y1="52.5" x2="252.5" y2="37.5" stroke="#1a237e" stroke-width="1.4"/>
+  <text x="238" y="72" class="lbl">Đ₂</text>
+  
+  <circle cx="135" cy="165" r="11" fill="#fff" stroke="#1a237e" stroke-width="1.6"/>
+  <line x1="127.5" y1="157.5" x2="142.5" y2="172.5" stroke="#1a237e" stroke-width="1.4"/>
+  <line x1="127.5" y1="172.5" x2="142.5" y2="157.5" stroke="#1a237e" stroke-width="1.4"/>
+  <text x="128" y="195" class="lbl">Đ₃</text>
+  
+  <circle cx="245" cy="165" r="11" fill="#fff" stroke="#1a237e" stroke-width="1.6"/>
+  <line x1="237.5" y1="157.5" x2="252.5" y2="172.5" stroke="#1a237e" stroke-width="1.4"/>
+  <line x1="237.5" y1="172.5" x2="252.5" y2="157.5" stroke="#1a237e" stroke-width="1.4"/>
+  <text x="238" y="195" class="lbl">Đ₄</text>
+  
+  <circle cx="190" cy="82" r="11" fill="#fff" stroke="#1a237e" stroke-width="1.6"/>
+  <line x1="182.5" y1="74.5" x2="197.5" y2="89.5" stroke="#1a237e" stroke-width="1.4"/>
+  <line x1="182.5" y1="89.5" x2="197.5" y2="74.5" stroke="#1a237e" stroke-width="1.4"/>
+  <text x="206" y="87" class="lbl">Đ₅</text>
+  <!-- Rheostat Rb -->
+  <rect x="182" y="110" width="16" height="34" fill="#fff" stroke="#1a237e" stroke-width="1.6"/>
+  <line x1="175" y1="142" x2="205" y2="112" stroke="#1a237e" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="206" y="133" class="lbl">R_b</text>
+  <!-- Current arrows -->
+  <line x1="100" y1="45" x2="115" y2="45" stroke="#c62828" stroke-width="1.6" marker-end="url(#arr-red)"/>
+  <text x="98" y="35" class="lbl" fill="#c62828">I₁</text>
+  <line x1="270" y1="45" x2="285" y2="45" stroke="#c62828" stroke-width="1.6" marker-end="url(#arr-red)"/>
+  <text x="270" y="35" class="lbl" fill="#c62828">I₂</text>
+  <line x1="100" y1="165" x2="115" y2="165" stroke="#c62828" stroke-width="1.6" marker-end="url(#arr-red)"/>
+  <text x="98" y="185" class="lbl" fill="#c62828">I₃</text>
+  <line x1="270" y1="165" x2="285" y2="165" stroke="#c62828" stroke-width="1.6" marker-end="url(#arr-red)"/>
+  <text x="270" y="185" class="lbl" fill="#c62828">I₄</text>
+  <line x1="190" y1="53" x2="190" y2="66" stroke="#c62828" stroke-width="1.6" marker-end="url(#arr-red)"/>
+  <text x="197" y="63" class="lbl" fill="#c62828">I₅</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 155" width="520" height="155">
+  <style>
+    .sq { fill: #fff; stroke: #222; stroke-width: 1.4; }
+    .tri { fill: #29b6f6; stroke: #222; stroke-width: 1.3; }
+    .cap { font-family: serif; font-style: italic; font-size: 13px; fill: #111; }
+  </style>
+  <!-- Hình 3a: left square (a+b)^2 with a^2, b^2 and 4 right triangles -->
+  <g transform="translate(15, 22)">
+    <rect x="0" y="0" width="100" height="100" class="sq"/>
+    <!-- Top-left rect 60x40 split into 2 blue triangles -->
+    <polygon points="0,0 60,0 0,40" class="tri"/>
+    <polygon points="60,0 60,40 0,40" class="tri"/>
+    <!-- Bottom-right rect 40x60 split into 2 blue triangles -->
+    <polygon points="60,40 100,40 60,100" class="tri"/>
+    <polygon points="100,40 100,100 60,100" class="tri"/>
+    <rect x="60" y="0" width="40" height="40" class="sq"/>
+    <rect x="0" y="40" width="60" height="60" class="sq"/>
+  </g>
+  <!-- Hình 3a: right square (a+b)^2 with c^2 tilted in middle and 4 corner triangles -->
+  <g transform="translate(130, 22)">
+    <rect x="0" y="0" width="100" height="100" class="sq"/>
+    <polygon points="0,0 60,0 0,40" class="tri"/>
+    <polygon points="60,0 100,0 100,60" class="tri"/>
+    <polygon points="100,60 100,100 40,100" class="tri"/>
+    <polygon points="40,100 0,100 0,40" class="tri"/>
+  </g>
+  <text x="122" y="142" text-anchor="middle" class="cap">Hình 3a</text>
+
+  <!-- Hình 3b: left pentagon with a^2 + b^2 + 2 triangles -->
+  <g transform="translate(260, 12)">
+    <rect x="0" y="50" width="60" height="60" class="sq"/>
+    <rect x="60" y="50" width="50" height="60" class="sq"/>
+    <!-- Upper triangle & bottom triangles -->
+    <polygon points="0,50 60,50 60,0" class="sq"/>
+    <polygon points="60,0 110,50 60,50" class="sq"/>
+    <polygon points="0,50 60,110 0,110" class="tri"/>
+    <polygon points="60,110 110,50 110,110" class="tri"/>
+  </g>
+  <!-- Hình 3b: right pentagon with c^2 + 2 top triangles -->
+  <g transform="translate(390, 12)">
+    <polygon points="0,50 55,0 110,50 110,110 0,110" class="sq"/>
+    <polygon points="0,50 55,0 55,50" class="tri"/>
+    <polygon points="55,0 110,50 55,50" class="tri"/>
+    <line x1="0" y1="50" x2="60" y2="110" stroke="#222" stroke-width="1.3"/>
+    <line x1="60" y1="110" x2="110" y2="50" stroke="#222" stroke-width="1.3"/>
+  </g>
+  <text x="380" y="142" text-anchor="middle" class="cap">Hình 3b</text>
+</svg>

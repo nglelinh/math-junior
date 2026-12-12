@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 145" width="320" height="145">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.05; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #00838f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f7fa; stroke: #00838f; stroke-width: 1.3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 12px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+    .prime { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-weight: bold; fill: #c62828; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- Left node A=(28,72), Right node B=(228,72) -->
+  <line x1="16" y1="72" x2="246" y2="72" class="teal"/>
+  <!-- Top rail y=34, Bottom rail y=110 -->
+  <polyline points="42,72 42,34 214,34 214,72" class="teal"/>
+  <polyline points="42,72 42,110 214,110 214,72" class="teal"/>
+  <!-- Vertical ammeter bus x=128 -->
+  <line x1="128" y1="34" x2="128" y2="110" class="teal"/>
+  <!-- Outer A3 loop connecting top/bottom to x=275 -->
+  <polyline points="128,34 128,16 275,16 275,128 128,128 128,110" class="teal"/>
+  <!-- Resistors (6 boxes) -->
+  <rect x="64" y="28" width="32" height="12" fill="#fff" stroke="#00838f" stroke-width="1.4"/>
+  <rect x="64" y="66" width="32" height="12" fill="#fff" stroke="#00838f" stroke-width="1.4"/>
+  <rect x="64" y="104" width="32" height="12" fill="#fff" stroke="#00838f" stroke-width="1.4"/>
+  <rect x="156" y="28" width="32" height="12" fill="#fff" stroke="#00838f" stroke-width="1.4"/>
+  <rect x="156" y="66" width="32" height="12" fill="#fff" stroke="#00838f" stroke-width="1.4"/>
+  <rect x="156" y="104" width="32" height="12" fill="#fff" stroke="#00838f" stroke-width="1.4"/>
+  <!-- Ammeters A2 (128,53), A1 (128,91), A3 (275,72) -->
+  <circle cx="128" cy="53" r="10" fill="#fff" stroke="#00838f" stroke-width="1.4"/>
+  <circle cx="128" cy="91" r="10" fill="#fff" stroke="#00838f" stroke-width="1.4"/>
+  <circle cx="275" cy="72" r="10" fill="#fff" stroke="#00838f" stroke-width="1.4"/>
+  <text x="122" y="57" class="lbl-sm">A<tspan dy="2" font-size="9">2</tspan></text>
+  <text x="122" y="95" class="lbl-sm">A<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="269" y="76" class="lbl-sm">A<tspan dy="2" font-size="9">3</tspan></text>
+  <text x="75" y="24" class="lbl-sm">R</text>
+  <text x="75" y="62" class="lbl-sm">R</text>
+  <text x="75" y="100" class="lbl-sm">R</text>
+  <text x="166" y="24" class="lbl-sm">R<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="166" y="62" class="lbl-sm">R<tspan dy="2" font-size="9">2</tspan></text>
+  <text x="166" y="100" class="lbl-sm">R<tspan dy="2" font-size="9">3</tspan></text>
+  <text x="12" y="88" class="lbl">A</text>
+  <text x="230" y="88" class="lbl">B</text>
+  <text x="132" y="30" class="lbl-sm">C</text>
+
+</svg>

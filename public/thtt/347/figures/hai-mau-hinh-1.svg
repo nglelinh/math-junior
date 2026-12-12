@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <defs>
+    <pattern id="hatch1" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#b02040" stroke-width="1.2"/>
+    </pattern>
+    <clipPath id="clipB1"><circle cx="80" cy="82" r="48"/></clipPath>
+    <clipPath id="clipA1"><circle cx="122" cy="132" r="60"/></clipPath>
+  </defs>
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.5; fill: none; }
+  </style>
+  <!-- Shaded intersection of A and B (minus C region) -->
+  <g clip-path="url(#clipA1)">
+    <circle cx="80" cy="82" r="48" fill="url(#hatch1)"/>
+  </g>
+  <!-- Circle C arc (incomplete circle): white inside overlapping part? Actually in Fig 1, arc C cuts the overlap creating ? region -->
+  <circle cx="145" cy="68" r="46" fill="#fff" clip-path="url(#clipB1)" opacity="0.9"/>
+  <circle cx="80" cy="82" r="48" class="solid"/>
+  <circle cx="122" cy="132" r="60" class="solid"/>
+  <!-- Arc C (open bottom-right) -->
+  <path d="M 103,86 A 46,46 0 1,1 182,95" class="solid"/>
+  <text x="106" y="96" font-family="Times New Roman, serif" font-weight="bold" font-size="16" fill="#b02040">?</text>
+  <text x="20" y="45" class="lbl">B</text>
+  <text x="180" y="28" class="lbl">C</text>
+  <text x="186" y="175" class="lbl">A</text>
+</svg>

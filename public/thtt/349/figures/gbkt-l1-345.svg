@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+<line x1="35" y1="30" x2="240" y2="30" class="main"/>
+<text x="65" y="22" class="it">A</text>
+<path d="M 70 30 L 70 38 Q 79 40.475 70 42.95 Q 61 45.425 70 47.9 Q 79 50.375 70 52.85 Q 61 55.325 70 57.8 Q 79 60.275 70 62.75 Q 61 65.225 70 67.7 Q 79 70.175 70 72.65 Q 61 75.125 70 77.60000000000001 Q 79 80.07499999999999 70 82.55 Q 61 85.02499999999999 70 87.5 Q 79 89.975 70 92.45 Q 61 94.925 70 97.4 Q 79 99.875 70 102.35000000000001 Q 61 104.825 70 107.30000000000001 Q 79 109.77499999999999 70 112.25 Q 61 114.725 70 117.2 Q 79 119.675 70 122.15 Q 61 124.625 70 127.10000000000001 Q 79 129.57500000000002 70 132.05 Q 61 134.525 70 137.0 L 70 145" class="aux"/>
+<circle cx="70" cy="153" r="8" fill="#eaf2fb" stroke="#1a4b8c" stroke-width="1.6"/>
+<text x="82" y="92" class="it sm">k₁</text>
+<text x="82" y="152" class="it sm">m₁</text>
+<text x="64" y="178" class="it sm">O₁</text>
+<text x="135" y="22" class="it">B</text>
+<path d="M 140 30 L 140 38 Q 149 40.475 140 42.95 Q 131 45.425 140 47.9 Q 149 50.375 140 52.85 Q 131 55.325 140 57.8 Q 149 60.275 140 62.75 Q 131 65.225 140 67.7 Q 149 70.175 140 72.65 Q 131 75.125 140 77.60000000000001 Q 149 80.07499999999999 140 82.55 Q 131 85.02499999999999 140 87.5 Q 149 89.975 140 92.45 Q 131 94.925 140 97.4 Q 149 99.875 140 102.35000000000001 Q 131 104.825 140 107.30000000000001 Q 149 109.77499999999999 140 112.25 Q 131 114.725 140 117.2 Q 149 119.675 140 122.15 Q 131 124.625 140 127.10000000000001 Q 149 129.57500000000002 140 132.05 Q 131 134.525 140 137.0 L 140 145" class="aux"/>
+<circle cx="140" cy="153" r="8" fill="#eaf2fb" stroke="#1a4b8c" stroke-width="1.6"/>
+<text x="152" y="92" class="it sm">k₂</text>
+<text x="152" y="152" class="it sm">m₂</text>
+<text x="134" y="178" class="it sm">O₂</text>
+<text x="205" y="22" class="it">C</text>
+<path d="M 210 30 L 210 38 Q 219 40.475 210 42.95 Q 201 45.425 210 47.9 Q 219 50.375 210 52.85 Q 201 55.325 210 57.8 Q 219 60.275 210 62.75 Q 201 65.225 210 67.7 Q 219 70.175 210 72.65 Q 201 75.125 210 77.60000000000001 Q 219 80.07499999999999 210 82.55 Q 201 85.02499999999999 210 87.5 Q 219 89.975 210 92.45 Q 201 94.925 210 97.4 Q 219 99.875 210 102.35000000000001 Q 201 104.825 210 107.30000000000001 Q 219 109.77499999999999 210 112.25 Q 201 114.725 210 117.2 Q 219 119.675 210 122.15 Q 201 124.625 210 127.10000000000001 Q 219 129.57500000000002 210 132.05 Q 201 134.525 210 137.0 L 210 145" class="aux"/>
+<circle cx="210" cy="153" r="8" fill="#eaf2fb" stroke="#1a4b8c" stroke-width="1.6"/>
+<text x="222" y="92" class="it sm">k₃</text>
+<text x="222" y="152" class="it sm">m₃</text>
+<text x="204" y="178" class="it sm">O₃</text>
+<line x1="35" y1="153" x2="275" y2="153" class="dash"/>
+<text x="278" y="157" class="it">O</text>
+<line x1="265" y1="153" x2="265" y2="198" class="main"/>
+<polyline points="261,191 265,198 269,191" class="main"/>
+<text x="273" y="200" class="it">x</text>
+</svg>

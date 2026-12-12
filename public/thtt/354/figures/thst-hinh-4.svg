@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="270" height="200">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="270" height="200" fill="#ffffff"/>
+
+  <polyline points="60,155 185,160 215,75 115,40 55,85 60,155" class="ln"/>
+  <line x1="120" y1="105" x2="209.6" y2="136.6" class="accent"/>
+  <line x1="160" y1="82" x2="206.7" y2="98.5" class="red"/>
+  <circle cx="120" cy="105" r="2.3" class="pt"/>
+  <circle cx="160" cy="82" r="2.3" class="pt"/>
+  <text x="106" y="109" class="lbl">O</text>
+  <text x="146" y="78" class="lbl">M</text>
+  <text x="211.7" y="102.5" class="lbl">N</text>
+  <text x="183.4" y="85.2" class="lbl">hᵢ</text>
+  <text x="187" y="175" class="lbl">Aᵢ</text>
+  <text x="220" y="75" class="lbl">Aᵢ₊₁</text>
+  <text x="212.4" y="143.6" class="lbl">eᵢ</text>
+
+</svg>

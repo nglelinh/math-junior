@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="270" height="200" font-family="Georgia, 'Times New Roman', serif" font-size="15">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="50,155 42,90 105,35 205,55 225,165" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="50" y1="155" x2="105" y2="35" stroke="#2563eb" stroke-width="1.3"/>
+  <line x1="42" y1="90" x2="205" y2="55" stroke="#2563eb" stroke-width="1.3"/>
+  <line x1="50" y1="155" x2="205" y2="55" stroke="#2563eb" stroke-width="1.3"/>
+  <line x1="50" y1="155" x2="73.5" y2="62.5" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="73.5" y1="62.5" x2="205" y2="55" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <circle cx="73.5" cy="62.5" r="2.5" fill="#dc2626"/>
+  <text x="35" y="167" font-style="italic">A</text>
+  <text x="26" y="94" font-style="italic">B</text>
+  <text x="101" y="27" font-style="italic">C</text>
+  <text x="211" y="57" font-style="italic">D</text>
+  <text x="231" y="175" font-style="italic">E</text>
+  <text x="57.5" y="58.5" font-style="italic" fill="#dc2626">M</text>
+
+</svg>

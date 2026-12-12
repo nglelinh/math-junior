@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 155" width="260" height="155">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.4; fill: none; }
+    .d { stroke: #922b21; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #922b21; }
+    .dim { font-family: Georgia, serif; font-size: 11px; fill: #922b21; }
+  </style>
+  <!-- Front face: Q=(85,125), bottom-right=(225,125), top-right=(225,65), top-left=(85,65) -->
+  <!-- Back-left offset: (-45, -35) -->
+  <polygon points="85,65 225,65 225,125 85,125" class="s"/>
+  <polyline points="85,65 40,30 180,30 225,65" class="s"/>
+  <polyline points="40,30 40,90 85,125" class="s"/>
+  <!-- Hidden edges -->
+  <line x1="40" y1="90" x2="180" y2="90" class="d"/>
+  <line x1="180" y1="30" x2="180" y2="90" class="d"/>
+  <line x1="180" y1="90" x2="225" y2="125" class="d"/>
+  <!-- Points Q and P -->
+  <circle cx="85" cy="125" r="2.5" fill="#922b21"/>
+  <circle cx="180" cy="30" r="2.5" fill="#922b21"/>
+  <text x="76" y="142" class="txt">Q</text>
+  <text x="180" y="22" class="txt">P</text>
+  <text x="145" y="142" class="dim">4cm</text>
+  <text x="90" y="100" class="dim">2cm</text>
+  <text x="35" y="114" class="dim">3cm</text>
+</svg>

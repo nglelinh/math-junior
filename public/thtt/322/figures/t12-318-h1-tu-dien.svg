@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 222" width="265" height="222">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2b3c; }
+  .it { font-style: italic; }
+  .sm { font-size: 11px; }
+  .line { stroke: #1a4d7c; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #3a6d9c; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #5a7d9a; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83250; stroke-width: 1.5; fill: none; }
+  .red-thin { stroke: #b83250; stroke-width: 1.05; fill: none; }
+  .teal { stroke: #167a7a; stroke-width: 1.4; fill: none; }
+  .dot { fill: #1a4d7c; }
+  .dot-r { fill: #b83250; }
+</style>
+<rect width="265" height="222" fill="#ffffff"/>
+
+  <polygon points="58.0,128.0 100.0,185.0 212.0,145.0 128.0,48.0" class="teal"/>
+  <line x1="128.0" y1="48.0" x2="100.0" y2="185.0" class="teal"/>
+  <line x1="58.0" y1="128.0" x2="212.0" y2="145.0" class="dash"/>
+  <!-- Rays Pa, Pb, Pc, Pd -->
+  <line x1="128.0" y1="128.0" x2="25" y2="128" class="thin"/>
+  <line x1="128.0" y1="128.0" x2="88" y2="208" class="thin"/>
+  <line x1="128.0" y1="128.0" x2="245" y2="152" class="thin"/>
+  <line x1="128.0" y1="128.0" x2="128" y2="18" class="thin"/>
+  <circle cx="128.0" cy="128.0" r="2.5" class="dot"/>
+  <text x="134.0" y="123.0" class="it">P</text>
+  <text x="52.0" y="122.0" class="it">A</text>
+  <text x="85.0" y="191.0" class="it">B</text>
+  <text x="214.0" y="159.0" class="it">C</text>
+  <text x="134.0" y="51.0" class="it">D</text>
+  <text x="22" y="142" class="it sm">a</text>
+  <text x="95" y="210" class="it sm">b</text>
+  <text x="242" y="145" class="it sm">c</text>
+  <text x="115" y="24" class="it sm">d</text>
+  <text x="86" y="122" class="it sm">a&#8407;</text>
+  <text x="116" y="162" class="it sm">b&#8407;</text>
+  <text x="172" y="129" class="it sm">c&#8407;</text>
+  <text x="134" y="88" class="it sm">d&#8407;</text>
+
+</svg>

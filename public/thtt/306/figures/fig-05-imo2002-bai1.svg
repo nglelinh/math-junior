@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 210" font-family="DejaVu Serif, Georgia, serif">
+  <!-- Axes -->
+  <line x1="35" y1="175" x2="235" y2="175" stroke="#b83b5e" stroke-width="1.5"/>
+  <line x1="35" y1="175" x2="35" y2="20" stroke="#b83b5e" stroke-width="1.5"/>
+  <!-- Hypotenuse x+y=n -->
+  <line x1="35" y1="35" x2="205" y2="175" stroke="#b83b5e" stroke-width="1.4"/>
+  <!-- Staircase red region -->
+  <polygon points="35,175 35,95 75,95 75,130 115,130 115,152 155,152 155,175" fill="#e6a4b4" stroke="#b83b5e" stroke-width="1.4"/>
+  <!-- Corner points -->
+  <circle cx="75" cy="95" r="2.8" fill="#b83b5e"/>
+  <circle cx="155" cy="152" r="2.8" fill="#b83b5e"/>
+  <!-- Labels -->
+  <text x="20" y="188" font-size="13" font-style="italic" fill="#b83b5e">O</text>
+  <text x="22" y="40" font-size="13" font-style="italic" fill="#b83b5e">n</text>
+  <text x="200" y="191" font-size="13" font-style="italic" fill="#b83b5e">n</text>
+  <text x="226" y="191" font-size="13" font-style="italic" fill="#b83b5e">x</text>
+  <text x="22" y="25" font-size="13" font-style="italic" fill="#b83b5e">y</text>
+  <text x="82" y="92" font-size="12" font-style="italic" fill="#b83b5e">(x<tspan dy="3" font-size="9">1</tspan><tspan dy="-3">, y</tspan><tspan dy="3" font-size="9">1</tspan><tspan dy="-3">)</tspan></text>
+  <text x="160" y="150" font-size="12" font-style="italic" fill="#b83b5e">(x<tspan dy="3" font-size="9">k</tspan><tspan dy="-3">, y</tspan><tspan dy="3" font-size="9">k</tspan><tspan dy="-3">)</tspan></text>
+</svg>

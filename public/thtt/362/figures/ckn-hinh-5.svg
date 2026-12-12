@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 228" width="260" height="228">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .grid { stroke: #cbd5e1; stroke-width: 1.0; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #dc2626; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #2563eb; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #0d9488; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+<line x1="45.0" y1="195.0" x2="45.0" y2="51.0" class="grid"/>
+<line x1="69.0" y1="195.0" x2="69.0" y2="51.0" class="grid"/>
+<line x1="93.0" y1="195.0" x2="93.0" y2="51.0" class="grid"/>
+<line x1="117.0" y1="195.0" x2="117.0" y2="51.0" class="grid"/>
+<line x1="141.0" y1="195.0" x2="141.0" y2="51.0" class="grid"/>
+<line x1="165.0" y1="195.0" x2="165.0" y2="51.0" class="grid"/>
+<line x1="189.0" y1="195.0" x2="189.0" y2="51.0" class="grid"/>
+<line x1="213.0" y1="195.0" x2="213.0" y2="51.0" class="grid"/>
+<line x1="45.0" y1="195.0" x2="213.0" y2="195.0" class="grid"/>
+<line x1="45.0" y1="171.0" x2="213.0" y2="171.0" class="grid"/>
+<line x1="45.0" y1="147.0" x2="213.0" y2="147.0" class="grid"/>
+<line x1="45.0" y1="123.0" x2="213.0" y2="123.0" class="grid"/>
+<line x1="45.0" y1="99.0" x2="213.0" y2="99.0" class="grid"/>
+<line x1="45.0" y1="75.0" x2="213.0" y2="75.0" class="grid"/>
+<line x1="45.0" y1="51.0" x2="213.0" y2="51.0" class="grid"/>
+<line x1="27.0" y1="195.0" x2="241.0" y2="195.0" class="line"/>
+<line x1="45.0" y1="213.0" x2="45.0" y2="27.0" class="line"/>
+<text x="239.0" y="211.0" class="lbl-sm" text-anchor="middle">x</text>
+<text x="31.0" y="35.0" class="lbl-sm" text-anchor="middle">y</text>
+<text x="33.0" y="210.0" class="lbl-sm" text-anchor="middle">O</text>
+<polyline points="45,195 45,171 93,171 93,147 141,147 141,123 189,123 189,99 213,99" class="accent"/>
+<polyline points="93,195 117,195 117,171 141,171 141,147 165,147 165,99 189,99 189,51 213,51" class="blue"/>
+<text x="55.0" y="212.0" class="lbl-sm" text-anchor="middle">A</text>
+<text x="93.0" y="212.0" class="lbl-sm" text-anchor="middle">B(p)</text>
+<text x="141.0" y="212.0" class="lbl-sm" text-anchor="middle">i</text>
+<text x="213.0" y="212.0" class="lbl-sm" text-anchor="middle">m</text>
+<text x="225.0" y="103.0" class="lbl-sm" text-anchor="middle">C</text>
+<text x="225.0" y="55.0" class="lbl-sm" text-anchor="middle">D</text>
+<text x="151.0" y="161.0" class="lbl-sm" text-anchor="middle">K</text>
+<text x="32.0" y="151.0" class="lbl-sm" text-anchor="middle">j</text>
+<text x="32.0" y="103.0" class="lbl-sm" text-anchor="middle">q</text>
+<text x="32.0" y="55.0" class="lbl-sm" text-anchor="middle">n</text>
+</svg>

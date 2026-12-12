@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 265" width="460" height="265">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #0f766e; stroke-width: 1.7; fill: none; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+<line class="grid" x1="85" y1="35" x2="85" y2="203"/>
+<line class="grid" x1="113" y1="35" x2="113" y2="203"/>
+<line class="grid" x1="141" y1="35" x2="141" y2="203"/>
+<line class="grid" x1="169" y1="35" x2="169" y2="203"/>
+<line class="grid" x1="197" y1="35" x2="197" y2="203"/>
+<line class="grid" x1="225" y1="35" x2="225" y2="203"/>
+<line class="grid" x1="253" y1="35" x2="253" y2="203"/>
+<line class="grid" x1="281" y1="35" x2="281" y2="203"/>
+<line class="grid" x1="309" y1="35" x2="309" y2="203"/>
+<line class="grid" x1="337" y1="35" x2="337" y2="203"/>
+<line class="grid" x1="365" y1="35" x2="365" y2="203"/>
+<line class="grid" x1="393" y1="35" x2="393" y2="203"/>
+<line class="grid" x1="421" y1="35" x2="421" y2="203"/>
+<line class="grid" x1="85" y1="35" x2="421" y2="35"/>
+<text class="txt" x="57" y="40">72</text>
+<line class="grid" x1="85" y1="63" x2="421" y2="63"/>
+<text class="txt" x="57" y="68">60</text>
+<line class="grid" x1="85" y1="91" x2="421" y2="91"/>
+<text class="txt" x="57" y="96">48</text>
+<line class="grid" x1="85" y1="119" x2="421" y2="119"/>
+<text class="txt" x="57" y="124">36</text>
+<line class="grid" x1="85" y1="147" x2="421" y2="147"/>
+<text class="txt" x="57" y="152">24</text>
+<line class="grid" x1="85" y1="175" x2="421" y2="175"/>
+<text class="txt" x="57" y="180">12</text>
+<line class="grid" x1="85" y1="203" x2="421" y2="203"/>
+<text class="txt" x="57" y="208">0</text>
+<text class="txt" x="71" y="223">9:00</text>
+<text class="txt" x="183" y="223">9:04</text>
+<text class="txt" x="295" y="223">9:08</text>
+<text class="txt" x="407" y="223">9:12</text>
+  <rect class="thin" x="85" y="35" width="336" height="168"/>
+  <polyline stroke="#0f766e" stroke-width="2.4" fill="none" points="85.0,203.0 113.0,175.0 141.0,63.0 253.0,63.0 257.2,175.0 309.0,119.0 393.0,119.0 421.0,203.0"/>
+  <text class="txt" x="200" y="20" font-weight="bold" fill="#0f766e">Kelly lái xe</text>
+  <text class="txt" x="10" y="55" font-weight="bold">Vận tốc</text>
+  <text class="txt" x="14" y="72">(km/h)</text>
+  <text class="txt" x="215" y="247" font-weight="bold">Thời gian</text>
+
+</svg>

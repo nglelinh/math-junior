@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 155">
+  <rect width="380" height="155" fill="#ffffff"/>
+  <g stroke="#0284c7" stroke-width="1.6" fill="none">
+    <!-- Main line A to B -->
+    <circle cx="25" cy="48" r="3" fill="#0284c7"/>
+    <line x1="28" y1="48" x2="62" y2="48"/>
+    <!-- Capacitor C -->
+    <line x1="62" y1="34" x2="62" y2="62"/>
+    <line x1="70" y1="34" x2="70" y2="62"/>
+    <line x1="70" y1="48" x2="128" y2="48"/>
+    <!-- Inductor L (5 coils) -->
+    <path d="M 128 48 C 128 32, 140 32, 140 48 C 140 32, 152 32, 152 48 C 152 32, 164 32, 164 48 C 164 32, 176 32, 176 48 C 176 32, 188 32, 188 48"/>
+    <line x1="188" y1="48" x2="225" y2="48"/>
+    <!-- Resistor R top -->
+    <rect x="225" y="40" width="38" height="16"/>
+    <line x1="263" y1="48" x2="282" y2="48"/>
+    <!-- Ammeter A2 -->
+    <circle cx="296" cy="48" r="14"/>
+    <line x1="310" y1="48" x2="352" y2="48"/>
+    <circle cx="355" cy="48" r="3" fill="#0284c7"/>
+    <!-- Bottom branch from node after C (x=105) to node after A2 (x=328), and mid-tap after L (x=206) -->
+    <polyline points="105,48 105,112 126,112"/>
+    <!-- Ammeter A1 -->
+    <circle cx="140" cy="112" r="14"/>
+    <line x1="154" y1="112" x2="168" y2="112"/>
+    <!-- Resistor R bottom -->
+    <rect x="168" y="104" width="32" height="16"/>
+    <line x1="200" y1="112" x2="210" y2="112"/>
+    <!-- Switch K1 vertically to mid-tap x=206 -->
+    <line x1="206" y1="48" x2="206" y2="95"/>
+    <line x1="206" y1="95" x2="218" y2="110"/>
+    <!-- Switch K2 horizontally -->
+    <line x1="210" y1="112" x2="245" y2="112"/>
+    <line x1="245" y1="112" x2="275" y2="100"/>
+    <polyline points="278,112 328,112 328,48"/>
+  </g>
+  <g font-family="serif" font-size="13" font-style="italic" fill="#0369a1" text-anchor="middle">
+    <text x="22" y="68">A</text>
+    <text x="358" y="68">B</text>
+    <text x="66" y="28">C</text>
+    <text x="158" y="28">L</text>
+    <text x="244" y="34">R</text>
+    <text x="296" y="53">A<tspan dy="3" font-size="9">2</tspan></text>
+    <text x="140" y="117">A<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="184" y="98">R</text>
+    <text x="224" y="96">K<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="268" y="96">K<tspan dy="3" font-size="9">2</tspan></text>
+  </g>
+</svg>

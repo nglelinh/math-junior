@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 10 220 180" width="100%">
+  <style>
+    .ln { stroke: #1a237e; stroke-width: 1.4; fill: none; }
+    .ln-thin { stroke: #1a237e; stroke-width: 0.9; fill: none; }
+    .ln-dash { stroke: #1a237e; stroke-width: 1.05; stroke-dasharray: 4 3; fill: none; }
+    .ln-red { stroke: #b71c1c; stroke-width: 1.4; fill: none; }
+    .ln-red-thin { stroke: #b71c1c; stroke-width: 0.95; fill: none; }
+    .pt { fill: #1a237e; }
+    .pt-red { fill: #b71c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; font-style: italic; fill: #111; }
+  </style>
+  <line x1="42" y1="162" x2="215" y2="162" class="ln"/>
+  <polygon points="215,162 207,158 207,166" class="pt"/>
+  <line x1="42" y1="162" x2="42" y2="20" class="ln"/>
+  <polygon points="42,20 38,28 46,28" class="pt"/>
+  <line x1="42" y1="138" x2="90" y2="138" class="ln-dash"/>
+  <line x1="42" y1="42" x2="90" y2="42" class="ln-dash"/>
+  <line x1="90" y1="138" x2="90" y2="162" class="ln-dash"/>
+  <line x1="180" y1="90" x2="180" y2="162" class="ln-dash"/>
+  <line x1="42" y1="162" x2="90" y2="138" class="ln-dash"/>
+  <line x1="90.0" y1="138.0" x2="180.0" y2="90.0" class="ln"/>
+  <line x1="180.0" y1="90.0" x2="90.0" y2="42.0" class="ln"/>
+  <line x1="90.0" y1="42.0" x2="90.0" y2="138.0" class="ln"/>
+  <polygon points="138,112 129,113 133,120" class="pt"/>
+  <polygon points="132,64 139,71 142,64" class="pt"/>
+  <polygon points="90,94 86,86 94,86" class="pt"/>
+  <circle cx="90.0" cy="138.0" r="2.2" class="pt"/>
+  <circle cx="180.0" cy="90.0" r="2.2" class="pt"/>
+  <circle cx="90.0" cy="42.0" r="2.2" class="pt"/>
+  <text x="26.0" y="28.0" class="lbl">P</text>
+  <text x="206.0" y="178.0" class="lbl">V</text>
+  <text x="34.0" y="178.0" class="lbl">O</text>
+  <text x="18.0" y="46.0" class="lbl">P₃</text>
+  <text x="18.0" y="142.0" class="lbl">P₁</text>
+  <text x="84.0" y="178.0" class="lbl">V₁</text>
+  <text x="174.0" y="178.0" class="lbl">V₂</text>
+  <text x="95.0" y="148.0" class="lbl-rm">1</text>
+  <text x="186.0" y="94.0" class="lbl-rm">2</text>
+  <text x="96.0" y="39.0" class="lbl-rm">3</text>
+</svg>

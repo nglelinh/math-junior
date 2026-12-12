@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150" width="340" height="150">
+  <style>
+    .w { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .bold { font-family: "Times New Roman", serif; font-weight: bold; font-size: 15px; fill: #0f172a; }
+    .sub { font-size: 11px; font-style: normal; }
+  </style>
+  <!-- Optical axis -->
+  <line x1="25" y1="80" x2="315" y2="80" class="w"/>
+  <!-- Object AB -->
+  <line x1="65" y1="80" x2="65" y2="35" class="w"/>
+  <polygon points="65,30 61,40 69,40" fill="#1e293b"/>
+  <!-- Converging lens H at O1(160, 80) -->
+  <line x1="160" y1="22" x2="160" y2="138" class="w"/>
+  <polyline points="154,30 160,22 166,30" class="w"/>
+  <polyline points="154,130 160,138 166,130" class="w"/>
+  <!-- Diverging lens P at O2(245, 80) -->
+  <line x1="245" y1="22" x2="245" y2="138" class="w"/>
+  <polyline points="239,18 245,26 251,18" class="w"/>
+  <polyline points="239,142 245,134 251,142" class="w"/>
+  <text x="58" y="98" class="lbl">A</text>
+  <text x="72" y="38" class="lbl">B</text>
+  <text x="136" y="98" class="lbl">O<tspan dy="3" class="sub">1</tspan></text>
+  <text x="168" y="136" class="bold">H</text>
+  <text x="252" y="98" class="lbl">O<tspan dy="3" class="sub">2</tspan></text>
+  <text x="254" y="136" class="bold">P</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 190">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+    <path d="M 102 22 Q 152 24 194 44" class="accent"/>
+  <path d="M 194 44 Q 214 82 208 122" class="accent"/>
+  <path d="M 208 122 Q 168 164 108 168" class="accent"/>
+  <path d="M 108 168 Q 56 146 34 92" class="accent"/>
+  <path d="M 34 92 Q 58 44 102 22" class="accent"/>
+  <line x1="102" y1="22" x2="118" y2="68" class="accent"/>
+  <line x1="194" y1="44" x2="168" y2="76" class="accent"/>
+  <line x1="208" y1="122" x2="162" y2="118" class="accent"/>
+  <line x1="108" y1="168" x2="112" y2="126" class="accent"/>
+  <line x1="34" y1="92" x2="118" y2="68" class="accent"/>
+  <line x1="34" y1="92" x2="112" y2="126" class="accent"/>
+  <line x1="118" y1="68" x2="168" y2="76" class="accent"/>
+  <line x1="168" y1="76" x2="162" y2="118" class="accent"/>
+  <line x1="162" y1="118" x2="112" y2="126" class="accent"/>
+  <line x1="112" y1="126" x2="118" y2="68" class="accent"/>
+  <line x1="118" y1="68" x2="162" y2="118" class="accent"/>
+  <circle cx="102" cy="22" r="3.5" fill="#0284c7"/>
+  <circle cx="194" cy="44" r="3.5" fill="#0284c7"/>
+  <circle cx="208" cy="122" r="3.5" fill="#0284c7"/>
+  <circle cx="108" cy="168" r="3.5" fill="#0284c7"/>
+  <circle cx="34" cy="92" r="3.5" fill="#0284c7"/>
+  <circle cx="118" cy="68" r="3.5" fill="#0284c7"/>
+  <circle cx="168" cy="76" r="3.5" fill="#0284c7"/>
+  <circle cx="162" cy="118" r="3.5" fill="#0284c7"/>
+  <circle cx="112" cy="126" r="3.5" fill="#0284c7"/>
+</svg>

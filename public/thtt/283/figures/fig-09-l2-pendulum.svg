@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 200" width="250" height="200">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #2f855a; stroke-width: 1.6; fill: none; }
+    .fill-soft { fill: #ebf8ff; stroke: #2b6cb0; stroke-width: 1.4; }
+    .fill-accent { fill: #fff5f5; stroke: #c53030; stroke-width: 1.4; }
+    .fill-green { fill: #f0fff4; stroke: #2f855a; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a202c; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+    .sub { font-size: 10px; }
+    .pt { fill: #1a365d; }
+  </style>
+
+
+  <!-- Support -->
+  <line x1="48" y1="24" x2="82" y2="24" class="line"/>
+  <line x1="52" y1="24" x2="58" y2="18" class="thin"/>
+  <line x1="60" y1="24" x2="66" y2="18" class="thin"/>
+  <line x1="68" y1="24" x2="74" y2="18" class="thin"/>
+  <line x1="76" y1="24" x2="82" y2="18" class="thin"/>
+  <!-- Vertical ref -->
+  <line x1="65" y1="24" x2="65" y2="176" class="thin"/>
+  <!-- Ground -->
+  <line x1="45" y1="176" x2="215" y2="176" class="line"/>
+  <!-- Peg at D -->
+  <line x1="130.0" y1="136.6" x2="130.0" y2="176" stroke="#2f855a" stroke-width="2.5"/>
+  <!-- Strings -->
+  <line x1="65" y1="24" x2="177.6" y2="89.0" class="line"/>
+  <line x1="65" y1="24" x2="130.0" y2="136.6" class="line"/>
+  <!-- Arc -->
+  <path d="M 177.6,89.0 A 130,130 0 0,1 130.0,136.6" class="dash"/>
+  <!-- Horizontal guides for Delta h and Delta l -->
+  <line x1="48" y1="89.0" x2="177.6" y2="89.0" class="dash"/>
+  <line x1="48" y1="136.6" x2="130.0" y2="136.6" class="dash"/>
+  <line x1="52" y1="89.0" x2="52" y2="136.6" class="thin"/>
+  <!-- Velocity vectors at D -->
+  <line x1="130.0" y1="136.6" x2="102.0" y2="152.6" class="accent"/>
+  <line x1="130.0" y1="136.6" x2="158.0" y2="152.6" class="accent"/>
+  <line x1="130.0" y1="136.6" x2="158.0" y2="136.6" class="green"/>
+  <circle cx="177.6" cy="89.0" r="4" fill="#2b6cb0"/>
+  <circle cx="130.0" cy="136.6" r="4" fill="#c53030"/>
+  <text x="24" y="116.8" class="txt">Δh</text>
+  <text x="149.8" y="83.0" class="txt">Δl</text>
+  <text x="92.0" y="158.6" class="lbl">v</text>
+  <text x="162.0" y="158.6" class="lbl">v'</text>
+  <text x="162.0" y="138.6" class="lbl">v<tspan dy="3" class="sub">2</tspan></text>
+  <text x="114.0" y="130.6" class="lbl">D</text>
+
+</svg>

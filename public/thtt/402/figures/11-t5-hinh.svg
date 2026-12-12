@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 225" width="285" height="225">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1d3557; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1d3557; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #457b9d; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c1121f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-dash { stroke: #c1121f; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .teal { stroke: #0077b6; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal-dash { stroke: #0077b6; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12.5px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; fill: #111; }
+    .dot { fill: #1d3557; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0077b6"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c1121f"/>
+    </marker>
+  </defs>
+
+
+  <polygon points="184.5,28.8 45,195 245,195" class="accent"/>
+  <line x1="184.5" y1="28.8" x2="145.0" y2="195" class="accent"/>
+  <line x1="114.7" y1="111.9" x2="214.7" y2="111.9" class="accent"/>
+  <line x1="164.7" y1="111.9" x2="164.7" y2="195" class="accent"/>
+  <line x1="121.2" y1="104.2" x2="218.2" y2="121.3" class="thin"/>
+  <line x1="164.7" y1="140.7" x2="218.2" y2="121.3" class="accent"/>
+  <line x1="164.7" y1="140.7" x2="121.2" y2="104.2" class="accent"/>
+  <line x1="164.7" y1="140.7" x2="214.7" y2="111.9" class="thin"/>
+  <line x1="164.7" y1="140.7" x2="114.7" y2="111.9" class="thin"/>
+  <text x="180.49308436346985" y="20.758615567787587" class="lbl">A</text>
+  <text x="31" y="211" class="lbl">B</text>
+  <text x="251" y="211" class="lbl">C</text>
+  <text x="139.0" y="211" class="lbl-sm">D</text>
+  <text x="166.74654218173492" y="211" class="lbl-sm">F</text>
+  <text x="150.74654218173492" y="105.8793077838938" class="lbl-sm">E</text>
+  <text x="169.74654218173492" y="152.74682124337505" class="lbl-sm">M</text>
+  <text x="220.74654218173492" y="109.8793077838938" class="lbl-sm">B₁</text>
+  <text x="96.74654218173492" y="109.8793077838938" class="lbl-sm">C₁</text>
+  <text x="224.17549324681636" y="133.3002734076199" class="lbl-sm">N</text>
+  <text x="107.19086220752098" y="98.19926624133646" class="lbl-sm">P</text>
+
+</svg>

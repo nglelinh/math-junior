@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 75" width="360" height="75">
+  <style>
+    .line { stroke: #991b3b; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 16px; fill: #991b3b; }
+  </style>
+  <line x1="20" y1="32" x2="62" y2="32" class="line"/>
+  <circle cx="20" cy="32" r="3.5" fill="#fff" stroke="#991b3b" stroke-width="1.6"/>
+  <circle cx="77" cy="32" r="15" fill="#fff" stroke="#991b3b" stroke-width="1.8"/>
+  <text x="71" y="38" class="lbl">A</text>
+  <line x1="92" y1="32" x2="148" y2="32" class="line"/>
+  <circle cx="118" cy="32" r="2.5" fill="#991b3b"/>
+  <text x="113" y="56" class="lbl">B</text>
+  <rect x="148" y="18" width="46" height="28" fill="#fff" stroke="#991b3b" stroke-width="1.8"/>
+  <text x="165" y="38" class="lbl">X</text>
+  <line x1="194" y1="32" x2="250" y2="32" class="line"/>
+  <circle cx="222" cy="32" r="2.5" fill="#991b3b"/>
+  <text x="216" y="56" class="lbl">D</text>
+  <rect x="250" y="18" width="46" height="28" fill="#fff" stroke="#991b3b" stroke-width="1.8"/>
+  <text x="267" y="38" class="lbl">Y</text>
+  <line x1="296" y1="32" x2="340" y2="32" class="line"/>
+  <circle cx="322" cy="32" r="2.5" fill="#991b3b"/>
+  <text x="317" y="56" class="lbl">F</text>
+  <circle cx="340" cy="32" r="3.5" fill="#fff" stroke="#991b3b" stroke-width="1.6"/>
+</svg>

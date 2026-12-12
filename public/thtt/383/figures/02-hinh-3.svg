@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .circ { stroke: #1d4ed8; stroke-width: 1.3; fill: none; stroke-dasharray: 4,2; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+  </style>
+  <!-- Side = 198, unit = 66, h_unit = 57.16, H = 171.47 -->
+  <!-- B(41, 210), C(239, 210), A(140, 38.5) -->
+  <polygon points="140,38.5 41,210 239,210" class="line"/>
+  <!-- Grid lines parallel to BC -->
+  <line x1="107" y1="95.7" x2="173" y2="95.7" class="thin"/>
+  <line x1="74" y1="152.8" x2="206" y2="152.8" class="thin"/>
+  <!-- Parallel to AB -->
+  <line x1="107" y1="210" x2="173" y2="95.7" class="thin"/>
+  <line x1="173" y1="210" x2="206" y2="152.8" class="thin"/>
+  <!-- Parallel to AC -->
+  <line x1="107" y1="210" x2="74" y2="152.8" class="thin"/>
+  <line x1="173" y1="210" x2="107" y2="95.7" class="thin"/>
+  <!-- I on BC with IC=1: I(173, 210) -->
+  <!-- J on CA with JA=1: J(173, 95.7) -->
+  <!-- K on AB with KB=1: K(74, 152.8) -->
+  <!-- Arcs of radius 66 inside/around triangle -->
+  <circle cx="173" cy="210" r="66" class="circ" clip-path="url(#tri)"/>
+  <circle cx="173" cy="95.7" r="66" class="circ" clip-path="url(#tri)"/>
+  <circle cx="74" cy="152.8" r="66" class="circ" clip-path="url(#tri)"/>
+  <defs>
+    <clipPath id="tri"><polygon points="140,38.5 41,210 239,210"/></clipPath>
+  </defs>
+  <circle cx="173" cy="210" r="2.5" fill="#1d4ed8"/>
+  <circle cx="173" cy="95.7" r="2.5" fill="#1d4ed8"/>
+  <circle cx="74" cy="152.8" r="2.5" fill="#1d4ed8"/>
+  <text x="134" y="28" class="lbl">A</text>
+  <text x="24" y="220" class="lbl">B</text>
+  <text x="245" y="220" class="lbl">C</text>
+  <text x="170" y="232" class="lbl">I</text>
+  <text x="183" y="96" class="lbl">J</text>
+  <text x="53" y="155" class="lbl">K</text>
+</svg>

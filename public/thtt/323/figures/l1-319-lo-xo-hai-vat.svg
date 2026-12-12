@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 95" width="240" height="95">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.4; fill: none; }
+    .box { stroke: #922b21; stroke-width: 1.4; fill: #fdf2f2; }
+    .h { stroke: #922b21; stroke-width: 0.9; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #922b21; }
+  </style>
+  <!-- Horizontal floor -->
+  <line x1="25" y1="75" x2="225" y2="75" class="s"/>
+  <!-- Floor hatching -->
+  <g class="h">
+    <line x1="35" y1="75" x2="29" y2="83"/>
+    <line x1="50" y1="75" x2="44" y2="83"/>
+    <line x1="65" y1="75" x2="59" y2="83"/>
+    <line x1="80" y1="75" x2="74" y2="83"/>
+    <line x1="95" y1="75" x2="89" y2="83"/>
+    <line x1="110" y1="75" x2="104" y2="83"/>
+    <line x1="125" y1="75" x2="119" y2="83"/>
+    <line x1="140" y1="75" x2="134" y2="83"/>
+    <line x1="155" y1="75" x2="149" y2="83"/>
+    <line x1="170" y1="75" x2="164" y2="83"/>
+    <line x1="185" y1="75" x2="179" y2="83"/>
+    <line x1="200" y1="75" x2="194" y2="83"/>
+    <line x1="215" y1="75" x2="209" y2="83"/>
+  </g>
+  <!-- Wall at J -->
+  <line x1="32" y1="45" x2="32" y2="75" class="s"/>
+  <!-- Spring from x=32 to x=122 at y=58 -->
+  <path d="M 32,58 L 40,58 C 44,44 52,44 50,58 C 48,72 56,72 58,58 C 60,44 68,44 66,58 C 64,72 72,72 74,58 C 76,44 84,44 82,58 C 80,72 88,72 90,58 C 92,44 100,44 98,58 C 96,72 104,72 106,58 C 108,44 116,44 114,58 L 122,58" class="s"/>
+  <!-- Block M -->
+  <rect x="122" y="42" width="52" height="33" class="box"/>
+  <text x="142" y="63" class="txt">M</text>
+  <!-- Block m on top of M -->
+  <rect x="132" y="16" width="32" height="26" class="box"/>
+  <text x="143" y="34" class="txt">m</text>
+  <text x="16" y="62" class="txt">J</text>
+</svg>

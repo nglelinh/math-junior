@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 195" width="250" height="195">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.6; fill: none; }
+    .axis { stroke: #37474f; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+
+  <!-- I axis -->
+  <line x1="40.0" y1="165.0" x2="220" y2="165.0" class="axis"/>
+  <polygon points="222,165.0 214,161.0 214,169.0" fill="#37474f"/>
+  <text x="225" y="170.0" class="lbl">I</text>
+  <!-- Vectors -->
+  <line x1="40.0" y1="165.0" x2="92.5" y2="165.0" class="line"/>
+  <line x1="40.0" y1="165.0" x2="57.5" y2="43.8" class="line"/>
+  <line x1="40.0" y1="165.0" x2="110.0" y2="43.8" class="accent"/>
+  <line x1="92.5" y1="165.0" x2="110.0" y2="43.8" class="dash"/>
+  <line x1="57.5" y1="43.8" x2="110.0" y2="43.8" class="dash"/>
+  <text x="82.5" y="185.0" class="lbl">Uʀ</text>
+  <text x="31.5" y="47.8" class="lbl">U_{L,r}</text>
+  <text x="116.0" y="39.8" class="lbl">Uᴍɴ</text>
+  <text x="64.0" y="153.0" class="lbl-sm">φ</text>
+  <text x="46.0" y="129.0" class="lbl-sm">φ'</text>
+
+</svg>

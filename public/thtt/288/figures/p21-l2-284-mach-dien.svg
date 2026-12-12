@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 86" width="340" height="86" font-family="DejaVu Serif, Georgia, serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr12" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d7a9c"/>
+    </marker>
+  </defs>
+  <line x1="20" y1="42" x2="62" y2="42" stroke="#0d7a9c" stroke-width="1.6"/>
+  <rect x="62" y="34" width="44" height="16" fill="#fff" stroke="#0d7a9c" stroke-width="1.6"/>
+  <line x1="68" y1="58" x2="102" y2="24" stroke="#0d7a9c" stroke-width="1.4" marker-end="url(#arr12)"/>
+  <line x1="106" y1="42" x2="156" y2="42" stroke="#0d7a9c" stroke-width="1.6"/>
+  <!-- Inductor coil -->
+  <path d="M 156 42 C 156 26, 168 26, 168 42 C 168 26, 180 26, 180 42 C 180 26, 192 26, 192 42 C 192 26, 204 26, 204 42" fill="none" stroke="#0d7a9c" stroke-width="1.6"/>
+  <line x1="204" y1="42" x2="256" y2="42" stroke="#0d7a9c" stroke-width="1.6"/>
+  <!-- Capacitor -->
+  <line x1="256" y1="28" x2="256" y2="56" stroke="#0d7a9c" stroke-width="2"/>
+  <line x1="264" y1="28" x2="264" y2="56" stroke="#0d7a9c" stroke-width="2"/>
+  <line x1="264" y1="42" x2="318" y2="42" stroke="#0d7a9c" stroke-width="1.6"/>
+  <circle cx="20" cy="42" r="2.8" fill="#0d7a9c"/>
+  <circle cx="132" cy="42" r="2.8" fill="#0d7a9c"/>
+  <circle cx="230" cy="42" r="2.8" fill="#0d7a9c"/>
+  <circle cx="318" cy="42" r="2.8" fill="#0d7a9c"/>
+  <text x="16" y="30" font-size="13" font-style="italic" fill="#0d7a9c">A</text>
+  <text x="126" y="30" font-size="13" font-style="italic" fill="#0d7a9c">M</text>
+  <text x="224" y="30" font-size="13" font-style="italic" fill="#0d7a9c">N</text>
+  <text x="312" y="30" font-size="13" font-style="italic" fill="#0d7a9c">B</text>
+  <text x="78" y="70" font-size="13" font-style="italic" fill="#0d7a9c">R</text>
+  <text x="168" y="68" font-size="13" font-style="italic" fill="#0d7a9c">r, Z_L</text>
+  <text x="252" y="72" font-size="13" font-style="italic" fill="#0d7a9c">Z_C</text>
+
+</svg>

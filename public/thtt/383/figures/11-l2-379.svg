@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 95" width="360" height="95">
+  <style>
+    .w { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+  </style>
+  <line x1="30" y1="52" x2="72" y2="52" class="w"/>
+  <circle cx="30" cy="52" r="3" fill="#1e293b"/>
+  <!-- R -->
+  <rect x="72" y="44" width="46" height="16" class="w"/>
+  <line x1="118" y1="52" x2="165" y2="52" class="w"/>
+  <circle cx="142" cy="52" r="2.8" fill="#1e293b"/>
+  <!-- L (inductor coil) -->
+  <path d="M165,52 C165,38 179,38 179,52 C179,38 193,38 193,52 C193,38 207,38 207,52 C207,38 221,38 221,52" class="w"/>
+  <line x1="221" y1="52" x2="274" y2="52" class="w"/>
+  <circle cx="248" cy="52" r="2.8" fill="#1e293b"/>
+  <!-- C (capacitor) -->
+  <line x1="274" y1="36" x2="274" y2="68" class="w"/>
+  <line x1="284" y1="36" x2="284" y2="68" class="w"/>
+  <line x1="284" y1="52" x2="328" y2="52" class="w"/>
+  <circle cx="328" cy="52" r="3" fill="#1e293b"/>
+  <text x="24" y="40" class="lbl">A</text>
+  <text x="89" y="34" class="lbl">R</text>
+  <text x="135" y="75" class="lbl">M</text>
+  <text x="188" y="32" class="lbl">L</text>
+  <text x="241" y="75" class="lbl">N</text>
+  <text x="273" y="28" class="lbl">C</text>
+  <text x="322" y="40" class="lbl">B</text>
+</svg>

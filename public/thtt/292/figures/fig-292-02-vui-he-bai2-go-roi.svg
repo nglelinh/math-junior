@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 170" width="310" height="170">
+  <style>
+    .spool { fill: rgba(43,122,120,0.18); stroke: #2b7a78; stroke-width: 1.8; }
+    .rod { fill: none; stroke: #1d4e89; stroke-width: 2.2; }
+    .rope { fill: none; stroke: #b83227; stroke-width: 1.7; }
+    .dash { fill: none; stroke: #2b7a78; stroke-width: 1.3; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #1a2433; }
+  </style>
+  <!-- Spool B -->
+  <circle class="spool" cx="72" cy="85" r="46"/>
+  <path stroke="#2b7a78" stroke-width="1" fill="none" d="M 32 72 Q 72 60 112 72 M 28 85 Q 72 73 116 85 M 32 98 Q 72 86 112 98 M 55 42 Q 48 85 55 128 M 89 42 Q 96 85 89 128"/>
+  <text class="lbl" x="66" y="30">B</text>
+  <!-- Fixed vertical rod on right -->
+  <line class="rod" x1="250" y1="22" x2="250" y2="148"/>
+  <line stroke="#1d4e89" stroke-width="1.5" x1="232" y1="22" x2="268" y2="22"/>
+  <line stroke="#1d4e89" stroke-width="1.5" x1="232" y1="148" x2="268" y2="148"/>
+  <!-- Rope from spool to loop A around rod -->
+  <line class="rope" x1="118" y1="79" x2="244" y2="79"/>
+  <line class="rope" x1="118" y1="91" x2="244" y2="91"/>
+  <!-- Loop A around rod -->
+  <ellipse class="rope" cx="250" cy="85" rx="14" ry="18"/>
+  <!-- Intermediate loop positions moving left -->
+  <ellipse class="dash" cx="205" cy="85" rx="10" ry="15"/>
+  <ellipse class="dash" cx="162" cy="85" rx="10" ry="15"/>
+  <!-- Arrow showing direction -->
+  <line stroke="#1d4e89" stroke-width="1.4" x1="222" y1="85" x2="140" y2="85"/>
+  <polygon points="140,85 148,81 148,89" fill="#1d4e89"/>
+  <!-- Labels -->
+  <text class="lbl" x="234" y="64">A</text>
+  <text class="lbl" x="266" y="66">A<tspan dy="3" font-size="11">1</tspan></text>
+  <text class="lbl" x="266" y="114">A<tspan dy="3" font-size="11">2</tspan></text>
+</svg>

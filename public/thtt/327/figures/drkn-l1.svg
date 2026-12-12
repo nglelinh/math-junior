@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" width="300" height="120" font-family="serif" font-size="14">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.2; fill: none; }
+    .curve { stroke: #1d4ed8; stroke-width: 2; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+    .green { stroke: #047857; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { fill: #0f172a; font-style: italic; font-size: 14px; }
+    .txt { fill: #0f172a; font-size: 13px; }
+  </style>
+  <rect width="300" height="120" fill="#ffffff"/>
+
+  <rect x="30" y="48" width="150" height="45" fill="#bae6fd" stroke="#0369a1" stroke-width="1.5"/>
+  <line x1="120" y1="45" x2="265" y2="45" stroke="#0f172a" stroke-width="3.5"/>
+  <line x1="265" y1="45" x2="265" y2="95" stroke="#b91c1c" stroke-width="1.8"/>
+  <polygon points="265,98 261,88 269,88" fill="#b91c1c"/>
+  <text x="116" y="36" class="lbl">B</text>
+  <text x="183" y="62" class="lbl">C</text>
+  <text x="262" y="36" class="lbl">A</text>
+  <text x="250" y="82" class="lbl">F</text>
+
+</svg>

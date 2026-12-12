@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 265" width="330" height="265">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #0f766e; stroke-width: 1.7; fill: none; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <circle class="line" cx="165" cy="130" r="95"/>
+  <polygon class="line" points="124.9,43.9 87.2,184.5 242.8,184.5"/>
+  <line class="accent" x1="124.9" y1="43.9" x2="176.4" y2="224.3"/>
+  <line class="accent" x1="87.2" y1="184.5" x2="240.8" y2="72.8"/>
+  <line class="accent" x1="242.8" y1="184.5" x2="75.4" y2="98.5"/>
+  <circle class="dot" cx="124.9" cy="43.9" r="2.3"/>
+  <circle class="dot" cx="87.2" cy="184.5" r="2.3"/>
+  <circle class="dot" cx="242.8" cy="184.5" r="2.3"/>
+  <circle class="dot" cx="176.4" cy="224.3" r="2.3"/>
+  <circle class="dot" cx="240.8" cy="72.8" r="2.3"/>
+  <circle class="dot" cx="75.4" cy="98.5" r="2.3"/>
+  <circle class="dot" cx="165.0" cy="184.5" r="2.3"/>
+  <circle class="dot" cx="183.8" cy="114.2" r="2.3"/>
+  <circle class="dot" cx="106.0" cy="114.2" r="2.3"/>
+  <text class="lbl" x="114.9" y="35.9">A</text>
+  <text class="lbl" x="71.2" y="194.5">B</text>
+  <text class="lbl" x="248.8" y="194.5">C</text>
+  <text class="lbl" x="180.4" y="240.3">A₁</text>
+  <text class="lbl" x="246.8" y="68.8">B₁</text>
+  <text class="lbl" x="55.4" y="94.5">C₁</text>
+  <text class="lbl" x="149.0" y="200.5">A₀</text>
+  <text class="lbl" x="189.8" y="128.2">B₀</text>
+  <text class="lbl" x="86.0" y="110.2">C₀</text>
+
+</svg>

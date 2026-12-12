@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 175" width="320" height="175">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #1a237e; font-style: italic; }
+    .rm { font-style: normal; }
+    .lbl { font-size: 13px; }
+    .solid { stroke: #1565c0; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dash { stroke: #1565c0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .red-dash { stroke: #c2185b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .axis { stroke: #1565c0; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1565c0; }
+    .pt-red { fill: #c2185b; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2185b"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="115,28 35,145 285,145" class="solid"/>
+  <line x1="115" y1="28" x2="115" y2="145" class="solid"/>
+  <line x1="35" y1="145" x2="200" y2="86.5" class="solid"/>
+  <line x1="115" y1="145" x2="200" y2="86.5" class="solid"/>
+  <line x1="75" y1="86.5" x2="285" y2="145" class="solid"/>
+  <polyline points="115,135 125,135 125,145" class="solid" stroke-width="1"/>
+  <text x="111" y="20">A</text>
+  <text x="20" y="152">B</text>
+  <text x="289" y="152">C</text>
+  <text x="110" y="162">H</text>
+  <text x="58" y="82">D</text>
+  <text x="204" y="80">M</text>
+  <text x="137" y="102">K</text>
+
+</svg>

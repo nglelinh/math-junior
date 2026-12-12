@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 95" width="360" height="95">
+  <style>
+    .w { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+  </style>
+  <line x1="25" y1="45" x2="68" y2="45" class="w"/>
+  <circle cx="25" cy="45" r="3" fill="#1e293b"/>
+  <rect x="68" y="37" width="46" height="16" class="w"/>
+  <line x1="114" y1="45" x2="162" y2="45" class="w"/>
+  <circle cx="138" cy="45" r="2.8" fill="#1e293b"/>
+  <path d="M162,45 C162,31 176,31 176,45 C176,31 190,31 190,45 C190,31 204,31 204,45 C204,31 218,31 218,45" class="w"/>
+  <line x1="218" y1="45" x2="274" y2="45" class="w"/>
+  <circle cx="246" cy="45" r="2.8" fill="#1e293b"/>
+  <line x1="274" y1="29" x2="274" y2="61" class="w"/>
+  <line x1="284" y1="29" x2="284" y2="61" class="w"/>
+  <line x1="284" y1="45" x2="332" y2="45" class="w"/>
+  <circle cx="332" cy="45" r="3" fill="#1e293b"/>
+  <text x="19" y="70" class="lbl">A</text>
+  <text x="86" y="70" class="lbl">R</text>
+  <text x="131" y="70" class="lbl">M</text>
+  <text x="184" y="70" class="lbl">D</text>
+  <text x="239" y="70" class="lbl">N</text>
+  <text x="273" y="70" class="lbl">C</text>
+  <text x="326" y="70" class="lbl">B</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200" width="350" height="200">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #1a237e; font-style: italic; }
+    .rm { font-style: normal; }
+    .lbl { font-size: 13px; }
+    .solid { stroke: #1565c0; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dash { stroke: #1565c0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .red-dash { stroke: #c2185b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .axis { stroke: #1565c0; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1565c0; }
+    .pt-red { fill: #c2185b; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2185b"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+    <polygon points="75.0,58.0 45.6,41.0 75.0,24.0 104.4,41.0" class="solid"/>
+    <polygon points="75.0,58.0 45.6,41.0 45.6,75.0 75.0,92.0" class="solid"/>
+    <polygon points="75.0,58.0 104.4,41.0 104.4,75.0 75.0,92.0" class="solid"/>
+    
+    <line x1="60.3" y1="49.5" x2="60.3" y2="83.5" class="solid"/>
+    <circle cx="89.7" cy="66.5" r="6.5" fill="#1565c0"/>
+    <text x="35.6" y="96.0">A</text>
+    
+    <polygon points="175.0,58.0 145.6,41.0 175.0,24.0 204.4,41.0" class="solid"/>
+    <polygon points="175.0,58.0 145.6,41.0 145.6,75.0 175.0,92.0" class="solid"/>
+    <polygon points="175.0,58.0 204.4,41.0 204.4,75.0 175.0,92.0" class="solid"/>
+    <line x1="145.6" y1="41.0" x2="204.4" y2="41.0" class="solid"/>
+    <line x1="145.6" y1="41.0" x2="175.0" y2="92.0" class="solid"/>
+    <line x1="189.7" y1="49.5" x2="189.7" y2="83.5" class="solid"/>
+    <text x="135.6" y="96.0">B</text>
+    
+    <polygon points="275.0,58.0 245.6,41.0 275.0,24.0 304.4,41.0" class="solid"/>
+    <polygon points="275.0,58.0 245.6,41.0 245.6,75.0 275.0,92.0" class="solid"/>
+    <polygon points="275.0,58.0 304.4,41.0 304.4,75.0 275.0,92.0" class="solid"/>
+    <circle cx="275.0" cy="41.0" r="6.5" fill="#1565c0"/>
+    <circle cx="260.3" cy="66.5" r="6.5" class="solid"/>
+    <line x1="304.4" y1="41.0" x2="275.0" y2="92.0" class="solid"/>
+    <text x="235.6" y="96.0">C</text>
+    
+    <polygon points="125.0,148.0 95.6,131.0 125.0,114.0 154.4,131.0" class="solid"/>
+    <polygon points="125.0,148.0 95.6,131.0 95.6,165.0 125.0,182.0" class="solid"/>
+    <polygon points="125.0,148.0 154.4,131.0 154.4,165.0 125.0,182.0" class="solid"/>
+    <circle cx="125.0" cy="131.0" r="6.5" fill="#1565c0"/>
+    <line x1="125.0" y1="148.0" x2="95.6" y2="165.0" class="solid"/>
+    <line x1="125.0" y1="148.0" x2="154.4" y2="165.0" class="solid"/>
+    <text x="85.6" y="186.0">D</text>
+    
+    <polygon points="225.0,148.0 195.6,131.0 225.0,114.0 254.4,131.0" class="solid"/>
+    <polygon points="225.0,148.0 195.6,131.0 195.6,165.0 225.0,182.0" class="solid"/>
+    <polygon points="225.0,148.0 254.4,131.0 254.4,165.0 225.0,182.0" class="solid"/>
+    <line x1="195.6" y1="131.0" x2="254.4" y2="131.0" class="solid"/>
+    <circle cx="210.3" cy="156.5" r="6.5" class="solid"/>
+    <circle cx="239.7" cy="156.5" r="6.5" fill="#1565c0"/>
+    <text x="185.6" y="186.0">E</text>
+    
+</svg>

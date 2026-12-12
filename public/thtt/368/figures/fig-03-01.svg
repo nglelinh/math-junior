@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250">
+  <rect width="360" height="250" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Triangle ABC: A=(50,210), B=(50,40), C=(310,210) -->
+    <polygon points="50,210 50,40 310,210" fill="#f8fafc"/>
+    <!-- Right angle at A -->
+    <polyline points="50,196 64,196 64,210" stroke-width="1.2"/>
+    <!-- Altitude AH: H projection of A onto BC -->
+    <!-- BC vector = (260, 170), |BC|^2 = 96500. A-B = (0, 170). t = (0*260 + 170*170)/96500 = 28900/96500 = 0.2995 -->
+    <!-- H = (50 + 0.2995*260, 40 + 0.2995*170) = (127.9, 90.9) -->
+    <line x1="50" y1="210" x2="127.9" y2="90.9" stroke="#dc2626" stroke-width="1.5"/>
+    <!-- Rectangle MNPQ: Q midpoint of AB (50,125), P midpoint of AC (180,210) -->
+    <!-- M on BC: Q + 0.5*(H-A) = (50+38.95, 125-59.55) = (88.95, 65.45) -->
+    <!-- N on BC: P + 0.5*(H-A) = (180+38.95, 210-59.55) = (218.95, 150.45) -->
+    <polygon points="50,125 89,65.5 219,150.5 180,210" fill="rgba(220,38,38,0.08)" stroke="#dc2626" stroke-width="1.6"/>
+  </g>
+  <g font-family="Georgia, serif" font-style="italic" font-size="15" fill="#0f172a">
+    <text x="34" y="220">A</text>
+    <text x="42" y="30">B</text>
+    <text x="316" y="220">C</text>
+    <text x="132" y="84" fill="#dc2626">H</text>
+    <text x="32" y="130" fill="#dc2626">Q</text>
+    <text x="175" y="229" fill="#dc2626">P</text>
+    <text x="88" y="56" fill="#dc2626">M</text>
+    <text x="224" y="146" fill="#dc2626">N</text>
+    <text x="61" y="92" font-size="13" fill="#dc2626">x</text>
+    <text x="122" y="162" font-size="13" fill="#dc2626">y</text>
+    <text x="72" y="156" font-size="13" fill="#dc2626">h</text>
+  </g>
+</svg>

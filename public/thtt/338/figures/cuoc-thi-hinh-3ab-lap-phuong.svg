@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335 142" font-family="serif">
+  <polygon points="46.0,36.0 74.0,36.0 90.0,24.0 62.0,24.0" fill="#e6194b" stroke="#111" stroke-width="1.2"/>
+<polygon points="74.0,36.0 102.0,36.0 118.0,24.0 90.0,24.0" fill="#0099cc" stroke="#111" stroke-width="1.2"/>
+<polygon points="30.0,48.0 58.0,48.0 74.0,36.0 46.0,36.0" fill="#4b2e83" stroke="#111" stroke-width="1.2"/>
+<polygon points="58.0,48.0 86.0,48.0 102.0,36.0 74.0,36.0" fill="#e6194b" stroke="#111" stroke-width="1.2"/>
+<polygon points="30.0,48.0 58.0,48.0 58.0,76.0 30.0,76.0" fill="#0099cc" stroke="#111" stroke-width="1.2"/>
+<polygon points="58.0,48.0 86.0,48.0 86.0,76.0 58.0,76.0" fill="#4b2e83" stroke="#111" stroke-width="1.2"/>
+<polygon points="30.0,76.0 58.0,76.0 58.0,104.0 30.0,104.0" fill="#e6194b" stroke="#111" stroke-width="1.2"/>
+<polygon points="58.0,76.0 86.0,76.0 86.0,104.0 58.0,104.0" fill="#0099cc" stroke="#111" stroke-width="1.2"/>
+<polygon points="86.0,48.0 102.0,36.0 102.0,64.0 86.0,76.0" fill="#4b2e83" stroke="#111" stroke-width="1.2"/>
+<polygon points="102.0,36.0 118.0,24.0 118.0,52.0 102.0,64.0" fill="#0099cc" stroke="#111" stroke-width="1.2"/>
+<polygon points="86.0,76.0 102.0,64.0 102.0,92.0 86.0,104.0" fill="#e6194b" stroke="#111" stroke-width="1.2"/>
+<polygon points="102.0,64.0 118.0,52.0 118.0,80.0 102.0,92.0" fill="#4b2e83" stroke="#111" stroke-width="1.2"/>
+<text x="55" y="18" font-style="italic" font-size="13">D</text>
+<text x="118" y="18" font-style="italic" font-size="13">C</text>
+<text x="14" y="52" font-style="italic" font-size="13">A</text>
+<text x="88" y="54" font-style="italic" font-size="13">B</text>
+<text x="16" y="114" font-style="italic" font-size="13">E</text>
+<text x="84" y="114" font-style="italic" font-size="13">F</text>
+<text x="122" y="92" font-style="italic" font-size="13">K</text>
+<text x="72" y="130" text-anchor="middle" font-style="italic" font-size="13">Hình 3a (Các mặt phía trước)</text>
+
+  <polygon points="211.0,36.0 239.0,36.0 255.0,24.0 227.0,24.0" fill="#4b2e83" stroke="#111" stroke-width="1.2"/>
+<polygon points="239.0,36.0 267.0,36.0 283.0,24.0 255.0,24.0" fill="#e6194b" stroke="#111" stroke-width="1.2"/>
+<polygon points="195.0,48.0 223.0,48.0 239.0,36.0 211.0,36.0" fill="#e6194b" stroke="#111" stroke-width="1.2"/>
+<polygon points="223.0,48.0 251.0,48.0 267.0,36.0 239.0,36.0" fill="#0099cc" stroke="#111" stroke-width="1.2"/>
+<polygon points="195.0,48.0 223.0,48.0 223.0,76.0 195.0,76.0" fill="#0099cc" stroke="#111" stroke-width="1.2"/>
+<polygon points="223.0,48.0 251.0,48.0 251.0,76.0 223.0,76.0" fill="#4b2e83" stroke="#111" stroke-width="1.2"/>
+<polygon points="195.0,76.0 223.0,76.0 223.0,104.0 195.0,104.0" fill="#0099cc" stroke="#111" stroke-width="1.2"/>
+<polygon points="223.0,76.0 251.0,76.0 251.0,104.0 223.0,104.0" fill="#e6194b" stroke="#111" stroke-width="1.2"/>
+<polygon points="251.0,48.0 267.0,36.0 267.0,64.0 251.0,76.0" fill="#0099cc" stroke="#111" stroke-width="1.2"/>
+<polygon points="267.0,36.0 283.0,24.0 283.0,52.0 267.0,64.0" fill="#e6194b" stroke="#111" stroke-width="1.2"/>
+<polygon points="251.0,76.0 267.0,64.0 267.0,92.0 251.0,104.0" fill="#4b2e83" stroke="#111" stroke-width="1.2"/>
+<polygon points="267.0,64.0 283.0,52.0 283.0,80.0 267.0,92.0" fill="#0099cc" stroke="#111" stroke-width="1.2"/>
+<text x="220" y="18" font-style="italic" font-size="13">D</text>
+<text x="283" y="18" font-style="italic" font-size="13">C</text>
+<text x="179" y="52" font-style="italic" font-size="13">A</text>
+<text x="225" y="96" font-style="italic" font-size="13">H</text>
+<text x="181" y="114" font-style="italic" font-size="13">E</text>
+<text x="249" y="114" font-style="italic" font-size="13">F</text>
+<text x="287" y="92" font-style="italic" font-size="13">K</text>
+<text x="237" y="130" text-anchor="middle" font-style="italic" font-size="13">Hình 3b (Các mặt phía sau)</text>
+
+</svg>

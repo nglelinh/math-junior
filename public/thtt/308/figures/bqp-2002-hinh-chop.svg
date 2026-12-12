@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+  .green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+  .fill-pink { fill: #fbcfe8; fill-opacity: 0.55; stroke: #be185d; stroke-width: 1.3; }
+  .fill-blue { fill: #bfdbfe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.3; }
+  .pt { fill: #1e293b; }
+</style>
+  <!-- S=(55,25), A=(55,155), B=(140,220), C=(235,155) -->
+  <!-- t = (sqrt(5)-1)/2 ~ 0.618, MS/MB = 0.618 => MS/SB = 0.382 -->
+  <!-- M = S + 0.62*(B-S) = (55+52.7, 25+120.9) = (107.7, 145.9) -->
+  <!-- N = S + 0.62*(C-S) = (55+111.6, 25+80.6) = (166.6, 105.6) -->
+  <line x1="55" y1="25" x2="55" y2="155" class="line"/>
+  <line x1="55" y1="155" x2="140" y2="220" class="line"/>
+  <line x1="140" y1="220" x2="235" y2="155" class="line"/>
+  <line x1="55" y1="25" x2="140" y2="220" class="line"/>
+  <line x1="55" y1="25" x2="235" y2="155" class="line"/>
+  <line x1="55" y1="155" x2="235" y2="155" class="dash"/>
+  <!-- MN || BC -->
+  <line x1="107.7" y1="145.9" x2="166.6" y2="105.6" class="blue"/>
+  <!-- AN and CM -->
+  <line x1="55" y1="155" x2="166.6" y2="105.6" class="dash"/>
+  <line x1="235" y1="155" x2="107.7" y2="145.9" class="accent"/>
+  <!-- Right angle mark at A -->
+  <polyline points="55,143 67,143 67,155" class="thin"/>
+  <text x="48" y="18" class="lbl">S</text>
+  <text x="38" y="160" class="lbl">A</text>
+  <text x="136" y="238" class="lbl">B</text>
+  <text x="241" y="160" class="lbl">C</text>
+  <text x="92" y="160" class="lbl">M</text>
+  <text x="172" y="102" class="lbl">N</text>
+</svg>

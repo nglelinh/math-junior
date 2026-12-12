@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150" width="340" height="150">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <polygon points="35,70 60,40 140,25 180,68 250,20 315,62 275,115 70,115" fill="#dc2626" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="170" y="140" text-anchor="middle" class="it">Hình 1</text>
+
+</svg>

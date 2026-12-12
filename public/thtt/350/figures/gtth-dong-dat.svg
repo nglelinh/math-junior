@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <circle cx="140.0" cy="115.0" r="75.0" fill="#f8e8ee" stroke="#1a4b8c" stroke-width="1.8"/>
+  <line x1="140.0" y1="115.0" x2="75.0" y2="77.5" class="main"/>
+  <line x1="140.0" y1="115.0" x2="205.0" y2="77.5" class="main"/>
+  <line x1="75.0" y1="77.5" x2="205.0" y2="77.5" class="dash"/>
+  <path d="M 124.0 106.0 A 18 18 0 0 1 156.0 106.0" class="aux"/>
+  <circle cx="140.0" cy="115.0" r="2.3" class="pt"/>
+  <circle cx="75.0" cy="77.5" r="2.8" fill="#c0392b"/>
+  <circle cx="205.0" cy="77.5" r="2.8" fill="#c0392b"/>
+  <text x="60.0" y="79.5" class="it">E</text>
+  <text x="213.0" y="79.5" class="it">S</text>
+  <text x="136.0" y="93.0" class="it sm">θ</text>
+  <text x="93.5" y="110.2" class="it sm">R</text>
+  <text x="180.5" y="110.2" class="it sm">R</text>
+  <text x="12" y="42" class="sm">tâm động đất</text>
+  <text x="206" y="42" class="sm">trạm quan sát</text>
+</svg>

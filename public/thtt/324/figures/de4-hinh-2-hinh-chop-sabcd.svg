@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 200" width="225" height="200">
+  <style>
+    .s { stroke: #0d7377; stroke-width: 1.4; fill: none; }
+    .d { stroke: #0d7377; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0d7377; }
+  </style>
+  <line x1="120.0" y1="25.0" x2="35.0" y2="175.0" class="s"/>
+  <line x1="120.0" y1="25.0" x2="145.0" y2="175.0" class="s"/>
+  <line x1="120.0" y1="25.0" x2="195.0" y2="120.0" class="s"/>
+  <line x1="35.0" y1="175.0" x2="145.0" y2="175.0" class="s"/>
+  <line x1="145.0" y1="175.0" x2="195.0" y2="120.0" class="s"/>
+  <line x1="120.0" y1="25.0" x2="85.0" y2="120.0" class="d"/>
+  <line x1="85.0" y1="120.0" x2="35.0" y2="175.0" class="d"/>
+  <line x1="85.0" y1="120.0" x2="195.0" y2="120.0" class="d"/>
+  <line x1="85.0" y1="120.0" x2="145.0" y2="175.0" class="d"/>
+  <line x1="35.0" y1="175.0" x2="195.0" y2="120.0" class="d"/>
+  <line x1="35.0" y1="175.0" x2="140.0" y2="120.0" class="d"/>
+  <line x1="128.3" y1="75.0" x2="35.0" y2="175.0" class="d"/>
+  <line x1="128.3" y1="75.0" x2="140.0" y2="120.0" class="d"/>
+  <line x1="128.3" y1="75.0" x2="105.0" y2="138.3" class="d"/>
+  <line x1="128.3" y1="75.0" x2="195.0" y2="120.0" class="s"/>
+  <line x1="120.0" y1="25.0" x2="115.0" y2="147.5" class="d"/>
+  <text x="116.0" y="18.0" class="txt">S</text>
+  <text x="72.0" y="117.0" class="txt">A</text>
+  <text x="22.0" y="187.0" class="txt">B</text>
+  <text x="148.0" y="189.0" class="txt">C</text>
+  <text x="200.0" y="124.0" class="txt">D</text>
+  <text x="119.0" y="161.5" class="txt">O</text>
+  <text x="142.0" y="114.0" class="txt">M</text>
+  <text x="92.0" y="150.3" class="txt">N</text>
+  <text x="134.3" y="73.0" class="txt">K</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0f4c81; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .small { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+  </style>
+  <rect width="320" height="180" fill="#ffffff"/>
+  <line x1="45.0" y1="165.0" x2="45.0" y2="22.0" class="thin"/>
+  <line x1="35.0" y1="95.0" x2="300.0" y2="95.0" class="thin"/>
+  <text x="56.0" y="28.0" class="lbl" text-anchor="middle">y</text>
+  <text x="294.0" y="112.0" class="lbl" text-anchor="middle">x</text>
+  <polygon points="45.0,95.0 94.0,50.8 143.1,95.0 94.0,139.2" class="accent"/>
+  <polygon points="143.1,95.0 175.8,65.6 208.5,95.0 175.8,124.4" class="accent"/>
+  <polygon points="208.5,95.0 224.8,80.3 241.2,95.0 224.8,109.7" class="accent"/>
+  <circle cx="45.0" cy="95.0" r="2.3" class="dot"/>
+  <circle cx="94.0" cy="50.8" r="2.3" class="dot"/>
+  <circle cx="143.1" cy="95.0" r="2.3" class="dot"/>
+  <circle cx="175.8" cy="65.6" r="2.3" class="dot"/>
+  <circle cx="208.5" cy="95.0" r="2.3" class="dot"/>
+  <circle cx="224.8" cy="80.3" r="2.3" class="dot"/>
+  <circle cx="241.2" cy="95.0" r="2.3" class="dot"/>
+  <text x="33.0" y="109.0" class="lbl" text-anchor="middle">O</text>
+  <text x="75.0" y="87.0" class="small" text-anchor="middle">α</text>
+  <text x="94.0" y="40.8" class="small" text-anchor="middle">B₁</text>
+  <text x="147.1" y="111.0" class="small" text-anchor="middle">A₁</text>
+  <text x="175.8" y="55.6" class="small" text-anchor="middle">B₂</text>
+  <text x="212.5" y="111.0" class="small" text-anchor="middle">A₂</text>
+  <text x="253.2" y="89.0" class="small" text-anchor="middle">A₃</text>
+
+</svg>

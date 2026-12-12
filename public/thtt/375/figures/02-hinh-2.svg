@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 165" width="320" height="165">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; }
+  .line { stroke: #1a2332; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.0; fill: none; stroke-dasharray: 4 3; }
+  .accent { stroke: #0d6efd; stroke-width: 1.5; fill: none; }
+  .red { stroke: #c62828; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2332; }
+  .fill-soft { fill: #e8f1fb; stroke: #1a2332; stroke-width: 1.3; }
+</style>
+
+  <line class="line" x1="20" y1="135" x2="298" y2="135"/>
+  <polygon class="line" points="145,25 26,135 178,135"/>
+  <line class="line" x1="145" y1="25" x2="145" y2="135"/>
+  <line class="accent" x1="145" y1="25" x2="112" y2="135"/>
+  <line class="accent" x1="145" y1="25" x2="292" y2="135"/>
+  <polyline class="thin" points="145,127 153,127 153,135"/>
+  <text x="148" y="20">A</text>
+  <text x="18" y="152">B</text>
+  <text x="106" y="152">D</text>
+  <text x="140" y="152">H</text>
+  <text x="175" y="152">C</text>
+  <text x="286" y="152">D'</text>
+
+</svg>

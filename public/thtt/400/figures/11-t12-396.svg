@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 172" width="230" height="172">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .blue { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #be123c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  .ra { stroke: #334155; stroke-width: 1.1; fill: none; }
+</style>
+<rect width="230" height="172" fill="#ffffff"/>
+<polygon points="155.0,28.0 35.0,148.0 200.0,148.0" class="blue"/><line x1="200.0" y1="148.0" x2="117.5" y2="65.5" class="blue"/><line x1="155.0" y1="28.0" x2="155.0" y2="103.0" class="blue"/><line x1="35.0" y1="148.0" x2="155.0" y2="103.0" class="blue"/><circle cx="155.0" cy="28.0" r="2.2" class="pt"/><text x="151.0" y="20.0" class="lbl">A</text><circle cx="35.0" cy="148.0" r="2.2" class="pt"/><text x="21.0" y="158.0" class="lbl">B</text><circle cx="200.0" cy="148.0" r="2.2" class="pt"/><text x="206.0" y="158.0" class="lbl">C</text><circle cx="117.5" cy="65.5" r="2.2" class="pt"/><text x="102.5" y="61.5" class="lbl">K</text><circle cx="155.0" cy="103.0" r="2.2" class="pt"/><text x="161.0" y="109.0" class="lbl">H</text>
+</svg>

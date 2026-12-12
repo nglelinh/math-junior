@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 175" width="360" height="175">
+<rect width="360" height="175" fill="#ffffff"/>
+<style>text{font-family:serif;font-style:italic;font-size:13px;fill:#1e293b;} .cap{fill:#0f766e;}</style>
+<g transform="translate(20,15)">
+<line x1="0" y1="0" x2="0" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="0" x2="130" y2="0" stroke="#475569" stroke-width="1"/>
+<line x1="26" y1="0" x2="26" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="26" x2="130" y2="26" stroke="#475569" stroke-width="1"/>
+<line x1="52" y1="0" x2="52" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="52" x2="130" y2="52" stroke="#475569" stroke-width="1"/>
+<line x1="78" y1="0" x2="78" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="78" x2="130" y2="78" stroke="#475569" stroke-width="1"/>
+<line x1="104" y1="0" x2="104" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="104" x2="130" y2="104" stroke="#475569" stroke-width="1"/>
+<line x1="130" y1="0" x2="130" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="130" x2="130" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="0" x2="52" y2="26" stroke="#be123c" stroke-width="2"/>
+<line x1="0" y1="0" x2="26" y2="52" stroke="#be123c" stroke-width="2"/>
+<line x1="26" y1="52" x2="0" y2="104" stroke="#be123c" stroke-width="2"/>
+<line x1="0" y1="104" x2="52" y2="130" stroke="#be123c" stroke-width="2"/>
+<line x1="52" y1="130" x2="78" y2="78" stroke="#be123c" stroke-width="2"/>
+<line x1="52" y1="26" x2="78" y2="78" stroke="#be123c" stroke-width="2"/>
+<text x="56" y="22">a</text><text x="83" y="88">b</text>
+<text x="109" y="56">c</text><text x="109" y="22">d</text>
+<text x="6" y="98">α</text>
+<text x="65.0" y="150" text-anchor="middle" class="cap">Hình 2</text>
+</g>
+<g transform="translate(195,15)">
+<line x1="0" y1="0" x2="0" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="0" x2="130" y2="0" stroke="#475569" stroke-width="1"/>
+<line x1="26" y1="0" x2="26" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="26" x2="130" y2="26" stroke="#475569" stroke-width="1"/>
+<line x1="52" y1="0" x2="52" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="52" x2="130" y2="52" stroke="#475569" stroke-width="1"/>
+<line x1="78" y1="0" x2="78" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="78" x2="130" y2="78" stroke="#475569" stroke-width="1"/>
+<line x1="104" y1="0" x2="104" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="104" x2="130" y2="104" stroke="#475569" stroke-width="1"/>
+<line x1="130" y1="0" x2="130" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="130" x2="130" y2="130" stroke="#475569" stroke-width="1"/>
+<line x1="0" y1="0" x2="52" y2="26" stroke="#be123c" stroke-width="2"/>
+<line x1="0" y1="0" x2="26" y2="52" stroke="#be123c" stroke-width="2"/>
+<line x1="26" y1="52" x2="0" y2="104" stroke="#be123c" stroke-width="2"/>
+<line x1="0" y1="104" x2="52" y2="130" stroke="#be123c" stroke-width="2"/>
+<line x1="52" y1="130" x2="78" y2="78" stroke="#be123c" stroke-width="2"/>
+<line x1="52" y1="26" x2="104" y2="52" stroke="#0284c7" stroke-width="2.2"/>
+<line x1="78" y1="78" x2="104" y2="26" stroke="#0284c7" stroke-width="2.2"/>
+<text x="56" y="22">a</text><text x="83" y="88">b</text>
+<text x="109" y="56">c</text><text x="109" y="22">d</text>
+<text x="6" y="98">α</text>
+<text x="65.0" y="150" text-anchor="middle" class="cap">Hình 3</text>
+</g>
+</svg>

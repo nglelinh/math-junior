@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 195" width="440" height="195">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-blue { stroke: #0277bd; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke-dasharray: 5,4; }
+    .thin { stroke-width: 1.0; }
+    .bold { stroke-width: 2.0; }
+    .pt { fill: #1a237e; }
+    .pt-red { fill: #c2185b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-style: normal; font-size: 14px; fill: #111; }
+    .fill-pink { fill: #f8bbd0; fill-opacity: 0.45; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a237e"/>
+    </marker>
+  </defs>
+  <rect x="10" y="10" width="420" height="175" fill="#fff" stroke="#1a237e" stroke-width="1.2"/>
+  <line x1="80" y1="10" x2="80" y2="185" class="line"/>
+  <line x1="10" y1="45" x2="430" y2="45" class="line"/>
+  <line x1="10" y1="85" x2="430" y2="85" class="line"/>
+  <!-- double vertical bars at 0 and 6 in f'(x) row -->
+  <line x1="105" y1="45" x2="105" y2="85" class="line thin"/>
+  <line x1="109" y1="45" x2="109" y2="85" class="line thin"/>
+  <line x1="402" y1="45" x2="402" y2="85" class="line thin"/>
+  <line x1="406" y1="45" x2="406" y2="85" class="line thin"/>
+  <!-- labels -->
+  <text x="40" y="33" class="lbl">x</text>
+  <text x="103" y="33" class="lbl-rm">0</text>
+  <text x="250" y="33" class="lbl-rm">2</text>
+  <text x="400" y="33" class="lbl-rm">6</text>
+  <text x="32" y="70" class="lbl">f'(x)</text>
+  <text x="175" y="70" class="lbl-rm">+</text>
+  <text x="250" y="70" class="lbl-rm">0</text>
+  <text x="328" y="70" class="lbl-rm">−</text>
+  <text x="32" y="140" class="lbl">f(x)</text>
+  <text x="88" y="172" class="lbl-rm">2√6 + 2⁴√6</text>
+  <text x="220" y="110" class="lbl-rm">3√2 + 6</text>
+  <text x="342" y="172" class="lbl-rm">⁴√12 + 2√3</text>
+  <line x1="150" y1="152" x2="218" y2="112" class="line" marker-end="url(#arr)"/>
+  <line x1="286" y1="112" x2="352" y2="152" class="line" marker-end="url(#arr)"/>
+
+</svg>

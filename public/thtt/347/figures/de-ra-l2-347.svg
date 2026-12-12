@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 175" width="320" height="175">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #b02040; }
+    .sub { font-family: "Times New Roman", serif; font-size: 11px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.5; fill: none; }
+  </style>
+  <!-- Top wire (K2): F(40,80) -> (40,22) -> K2 -> (280,22) -> G(280,80) -->
+  <polyline points="40,80 40,22 145,22" class="solid"/>
+  <line x1="145" y1="22" x2="178" y2="10" class="solid"/>
+  <polyline points="180,22 280,22 280,80" class="solid"/>
+  <!-- Middle wire: F(40,80) -> coil L -> D(160,80) -> A(195,80)  B(220,80) -> G(280,80) -->
+  <line x1="40" y1="80" x2="68" y2="80" class="solid"/>
+  <path d="M 68,80 C 71,68 78,68 80,80 C 82,68 89,68 91,80 C 93,68 100,68 102,80 C 104,68 111,68 113,80 C 115,68 122,68 124,80" class="solid"/>
+  <line x1="124" y1="80" x2="195" y2="80" class="solid"/>
+  <circle cx="195" cy="80" r="2.5" fill="#fff" stroke="#b02040" stroke-width="1.5"/>
+  <circle cx="220" cy="80" r="2.5" fill="#fff" stroke="#b02040" stroke-width="1.5"/>
+  <line x1="220" y1="80" x2="280" y2="80" class="solid"/>
+  <!-- Bottom wire: F(40,80) -> (40,145) -> R -> (160,145) -> C -> (280,145) -> G(280,80) -->
+  <polyline points="40,80 40,145 78,145" class="solid"/>
+  <rect x="78" y="136" width="44" height="18" class="solid"/>
+  <line x1="122" y1="145" x2="206" y2="145" class="solid"/>
+  <!-- Capacitor C -->
+  <line x1="206" y1="133" x2="206" y2="157" class="solid"/>
+  <line x1="214" y1="133" x2="214" y2="157" class="solid"/>
+  <polyline points="214,145 280,145 280,80" class="solid"/>
+  <!-- Vertical wire with K1 from D(160,80) to (160,145) -->
+  <line x1="160" y1="80" x2="160" y2="100" class="solid"/>
+  <line x1="160" y1="100" x2="172" y2="122" class="solid"/>
+  <line x1="160" y1="125" x2="160" y2="145" class="solid"/>
+  <!-- Dots -->
+  <circle cx="40" cy="80" r="2.5" fill="#b02040"/>
+  <circle cx="160" cy="80" r="2.5" fill="#b02040"/>
+  <circle cx="160" cy="145" r="2.5" fill="#b02040"/>
+  <circle cx="280" cy="80" r="2.5" fill="#b02040"/>
+  <!-- Labels -->
+  <text x="155" y="42" class="lbl">K<tspan dy="3" class="sub">2</tspan></text>
+  <text x="90" y="64" class="lbl">L</text>
+  <text x="24" y="85" class="lbl">F</text>
+  <text x="154" y="72" class="lbl">D</text>
+  <text x="190" y="98" class="lbl">A</text>
+  <text x="218" y="98" class="lbl">B</text>
+  <text x="286" y="85" class="lbl">G</text>
+  <text x="174" y="120" class="lbl">K<tspan dy="3" class="sub">1</tspan></text>
+  <text x="94" y="130" class="lbl">R</text>
+  <text x="204" y="172" class="lbl">C</text>
+</svg>

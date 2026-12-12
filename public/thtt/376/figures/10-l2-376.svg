@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 95" width="280" height="95">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #1a2332; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; }
+  .line { stroke: #1a2332; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.0; fill: none; stroke-dasharray: 4 3; }
+  .accent { stroke: #0d6efd; stroke-width: 1.5; fill: none; }
+  .red { stroke: #c62828; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2332; }
+  .shade { fill: #e2e8f0; }
+  .fill-soft { fill: #e8f1fb; stroke: #1a2332; stroke-width: 1.3; }
+</style>
+
+  <!-- Wall & Floor -->
+  <line class="line" x1="22" y1="15" x2="22" y2="74"/>
+  <line class="line" x1="22" y1="74" x2="265" y2="74"/>
+  <!-- Hatching -->
+  <path class="thin" d="M 22,22 L 15,29 M 22,36 L 15,43 M 22,50 L 15,57 M 22,64 L 15,71"/>
+  <path class="thin" d="M 35,74 L 28,81 M 65,74 L 58,81 M 95,74 L 88,81 M 125,74 L 118,81 M 155,74 L 148,81 M 185,74 L 178,81 M 215,74 L 208,81 M 245,74 L 238,81"/>
+  <!-- Spring K -->
+  <path class="line" d="M 22,58 L 36,58 C 36,48 48,48 48,58 C 48,48 60,48 60,58 C 60,48 72,48 72,58 C 72,48 84,48 84,58 C 84,48 96,48 96,58 L 112,58"/>
+  <text x="64" y="42">K</text>
+  <!-- Block M -->
+  <rect class="fill-soft" x="112" y="42" width="118" height="32"/>
+  <text x="195" y="64">M</text>
+  <text x="104" y="38">A</text>
+  <text x="232" y="38">B</text>
+  <!-- Small block m on top -->
+  <rect class="red" x="164" y="29" width="14" height="13" fill="#fde8e8"/>
+  <text x="165" y="22">m</text>
+
+</svg>

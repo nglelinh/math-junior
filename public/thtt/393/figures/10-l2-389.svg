@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 125" width="275" height="125">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .pt-blue { fill: #1d4ed8; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bd { font-weight: bold; }
+  </style>
+
+
+  <line class="ln" x1="20" y1="100" x2="245" y2="100"/>
+  <line class="ln" x1="245" y1="25" x2="245" y2="100"/>
+  <line class="thin" x1="25" y1="100" x2="19" y2="108"/><line class="thin" x1="35" y1="100" x2="29" y2="108"/><line class="thin" x1="45" y1="100" x2="39" y2="108"/><line class="thin" x1="55" y1="100" x2="49" y2="108"/><line class="thin" x1="65" y1="100" x2="59" y2="108"/><line class="thin" x1="75" y1="100" x2="69" y2="108"/><line class="thin" x1="85" y1="100" x2="79" y2="108"/><line class="thin" x1="95" y1="100" x2="89" y2="108"/><line class="thin" x1="105" y1="100" x2="99" y2="108"/><line class="thin" x1="115" y1="100" x2="109" y2="108"/><line class="thin" x1="125" y1="100" x2="119" y2="108"/><line class="thin" x1="135" y1="100" x2="129" y2="108"/><line class="thin" x1="145" y1="100" x2="139" y2="108"/><line class="thin" x1="155" y1="100" x2="149" y2="108"/><line class="thin" x1="165" y1="100" x2="159" y2="108"/><line class="thin" x1="175" y1="100" x2="169" y2="108"/><line class="thin" x1="185" y1="100" x2="179" y2="108"/><line class="thin" x1="195" y1="100" x2="189" y2="108"/><line class="thin" x1="205" y1="100" x2="199" y2="108"/><line class="thin" x1="215" y1="100" x2="209" y2="108"/><line class="thin" x1="225" y1="100" x2="219" y2="108"/><line class="thin" x1="235" y1="100" x2="229" y2="108"/><line class="thin" x1="245" y1="100" x2="239" y2="108"/><line class="thin" x1="245" y1="30" x2="253" y2="24"/><line class="thin" x1="245" y1="40" x2="253" y2="34"/><line class="thin" x1="245" y1="50" x2="253" y2="44"/><line class="thin" x1="245" y1="60" x2="253" y2="54"/><line class="thin" x1="245" y1="70" x2="253" y2="64"/><line class="thin" x1="245" y1="80" x2="253" y2="74"/><line class="thin" x1="245" y1="90" x2="253" y2="84"/><line class="thin" x1="245" y1="100" x2="253" y2="94"/>
+  <circle class="ln" cx="85" cy="70" r="30" fill="#e2e8f0" fill-opacity="0.35"/>
+  <circle class="pt" cx="85" cy="70" r="2.5"/>
+  <path class="accent" d="M 85 70 L 115 70 C 119 55, 125 55, 128 70 C 131 85, 125 85, 128 70 C 132 55, 138 55, 141 70 C 144 85, 138 85, 141 70 C 145 55, 151 55, 154 70 C 157 85, 151 85, 154 70 C 158 55, 164 55, 167 70 C 170 85, 164 85, 167 70 C 171 55, 177 55, 180 70 C 183 85, 177 85, 180 70 C 184 55, 190 55, 193 70 C 196 85, 190 85, 193 70 C 197 55, 203 55, 206 70 C 209 85, 203 85, 206 70 C 210 55, 216 55, 219 70 C 222 85, 216 85, 219 70 L 245 70"/>
+  <text class="it" x="78" y="34">m</text>
+  <text class="it" x="165" y="48">k</text>
+
+</svg>

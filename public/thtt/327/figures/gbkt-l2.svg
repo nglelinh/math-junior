@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 170" width="160" height="170" font-family="serif" font-size="14">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.2; fill: none; }
+    .curve { stroke: #1d4ed8; stroke-width: 2; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+    .green { stroke: #047857; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { fill: #0f172a; font-style: italic; font-size: 14px; }
+    .txt { fill: #0f172a; font-size: 13px; }
+  </style>
+  <rect width="160" height="170" fill="#ffffff"/>
+
+  <rect x="40" y="22" width="80" height="130" fill="none" stroke="#b91c1c" stroke-width="1.8"/>
+  <rect x="41" y="88" width="78" height="63" fill="rgba(225,29,72,0.18)"/>
+  <line x1="40" y1="88" x2="120" y2="88" stroke="#b91c1c" stroke-width="3.5"/>
+  <!-- Hai vấu trên cùng -->
+  <line x1="40" y1="22" x2="52" y2="22" stroke="#b91c1c" stroke-width="4"/>
+  <line x1="108" y1="22" x2="120" y2="22" stroke="#b91c1c" stroke-width="4"/>
+  <text x="72" y="62" class="lbl">P₀</text>
+  <text x="72" y="126" class="lbl">T₀</text>
+
+</svg>

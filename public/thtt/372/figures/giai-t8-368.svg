@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 215" width="270" height="215">
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .aux { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .aux-dash { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-dasharray: 4,3; }
+    .red { stroke: #be123c; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #dbeafe; fill-opacity: 0.35; stroke: #1d4ed8; stroke-width: 1.6; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .num { font-family: Georgia, "Times New Roman", serif; font-size: 12px; fill: #1e3a8a; }
+    .txt { font-family: Georgia, "Times New Roman", serif; font-size: 14px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- A=(105,24), B=(35,186), C=(235,186) -->
+  <!-- Incenter I=(120,136), r=50 -->
+  <!-- A'=(120,186), B'=(158,103), C'=(74,116) -->
+  <polygon points="105,24 35,186 235,186" class="red"/>
+  <circle cx="120" cy="136" r="50" class="red"/>
+  <polygon points="120,186 158,103 74,116" class="aux"/>
+  <line x1="105" y1="24" x2="120" y2="136" class="aux"/>
+  <line x1="35" y1="186" x2="120" y2="136" class="aux"/>
+  <line x1="235" y1="186" x2="120" y2="136" class="aux"/>
+  <line x1="120" y1="136" x2="120" y2="186" class="aux-dash"/>
+  <line x1="120" y1="136" x2="158" y2="103" class="aux-dash"/>
+  <line x1="120" y1="136" x2="74" y2="116" class="aux-dash"/>
+  <text x="102" y="17" class="lbl">A</text>
+  <text x="21" y="196" class="lbl">B</text>
+  <text x="239" y="196" class="lbl">C</text>
+  <text x="115" y="204" class="lbl">A'</text>
+  <text x="164" y="102" class="lbl">B'</text>
+  <text x="53" y="116" class="lbl">C'</text>
+  <text x="124" y="148" class="lbl">I</text>
+
+</svg>

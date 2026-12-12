@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 225" width="240" height="225">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .aux { stroke: #0277bd; stroke-width: 1.25; fill: none; stroke-linecap: round; }
+    .red { stroke: #c62828; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+  <polygon points="105.0,32.0 45.0,150.0 145.0,165.0" class="line"/>
+  <line x1="75.0" y1="91.0" x2="175.6" y2="197.3" class="line"/>
+  <line x1="45.0" y1="150.0" x2="175.6" y2="197.3" class="red"/>
+  <text x="101.0" y="24.0" class="lbl">A</text>
+  <text x="31.0" y="156.0" class="lbl">B</text>
+  <text x="151.0" y="159.0" class="lbl">C</text>
+  <text x="61.0" y="89.0" class="lbl">E</text>
+  <text x="181.6" y="203.3" class="lbl">M</text>
+  <text x="79.0" y="109.0" class="txt">α</text>
+  <text x="129.0" y="151.0" class="txt">β</text>
+  <text x="147.6" y="191.3" class="txt">β</text>
+</svg>

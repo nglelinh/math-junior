@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 200" width="190" height="200">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .lbl { font-style: italic; }
+    .sub { font-size: 10px; font-style: normal; }
+    .num { font-family: Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    line, circle, polygon, polyline, path, rect { stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <polygon points="45,165 45,35 125,65 160,175" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="45" y1="165" x2="125" y2="65" stroke="#b91c1c" stroke-width="1.6"/>
+  <line x1="45" y1="35" x2="160" y2="175" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Point N=(72, 102) -->
+  <line x1="72" y1="102" x2="45" y2="165" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="72" y1="102" x2="45" y2="35" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="72" y1="102" x2="125" y2="65" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="72" y1="102" x2="160" y2="175" stroke="#64748b" stroke-width="1.1"/>
+  <circle cx="94" cy="103" r="2.3" fill="#b91c1c"/>
+  <circle cx="72" cy="102" r="2.3" fill="#1e293b"/>
+  <text x="36" y="182" class="lbl">A</text>
+  <text x="36" y="28" class="lbl">B</text>
+  <text x="130" y="62" class="lbl">C</text>
+  <text x="162" y="188" class="lbl">D</text>
+  <text x="100" y="106" class="lbl">M</text>
+  <text x="55" y="106" class="lbl">N</text>
+
+</svg>

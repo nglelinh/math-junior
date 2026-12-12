@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 25 320 180">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8eaf6; fill-opacity: 0.45; }
+    .fill-red { fill: #ffebee; fill-opacity: 0.5; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; }
+  </style>
+  <polygon points="175,85 75,175 245,175" class="line"/>
+  <polygon points="175,85 75,175 47.1,43.4" class="thin"/>
+  <polygon points="175,85 245,175 287.9,69.4" class="thin"/>
+  <polygon points="160.0,175.0 111.0,64.2 231.5,77.2" class="accent"/>
+  <text x="171" y="105" class="lbl">A</text>
+  <text x="60" y="187" class="lbl">B</text>
+  <text x="251" y="187" class="lbl">C</text>
+  <text x="31.1" y="39.4" class="lbl">E</text>
+  <text x="293.9" y="65.4" class="lbl">F</text>
+  <text x="155.0" y="191.0" class="lbl">M</text>
+  <text x="105.0" y="56.2" class="lbl">N</text>
+  <text x="229.5" y="69.2" class="lbl">P</text>
+</svg>

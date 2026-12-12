@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <!-- A(130,25), B(40,210), C(220,210), H(130,210), O(105,140) -->
+  <!-- Line CO from (220,210) through (105,140): at x=130, y = 210 + (140-210)*(130-220)/(105-220) = 210 - 70*90/115 = 155.2 -->
+  <polygon points="130,25 40,210 220,210" class="main"/>
+  <line x1="130" y1="25" x2="130" y2="210" class="aux"/>
+  <polyline points="130,198 142,198 142,210" class="aux"/>
+  <line x1="130" y1="25" x2="105" y2="140" class="aux"/>
+  <line x1="40" y1="210" x2="105" y2="140" class="aux"/>
+  <line x1="220" y1="210" x2="105" y2="140" class="aux"/>
+  <line x1="40" y1="210" x2="130" y2="155.2" class="dash"/>
+  <circle cx="105" cy="140" r="2.5" class="pt"/>
+  <circle cx="130" cy="155.2" r="2.5" class="pt"/>
+  <text x="126" y="18" class="it">A</text>
+  <text x="26" y="220" class="it">B</text>
+  <text x="224" y="220" class="it">C</text>
+  <text x="125" y="226" class="it">H</text>
+  <text x="89" y="138" class="it">O</text>
+  <text x="136" y="153" class="it">M</text>
+</svg>

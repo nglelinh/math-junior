@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 215" width="240" height="215">
+  <style>
+    .s { fill: none; stroke: #0284c7; stroke-width: 1.5; stroke-linejoin: round; }
+    .d { fill: none; stroke: #0284c7; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .lbl { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect width="240" height="215" fill="#ffffff"/>
+  <!-- B=(125,25), C=(35,180), D=(210,180), A=(125,130) -->
+  <!-- Face BCD shaded cyan, face ABC lighter -->
+  <polygon points="125,25 35,180 125,130" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <polygon points="125,25 125,130 210,180" fill="#0ea5e9" fill-opacity="0.75" stroke="#0284c7" stroke-width="1.5"/>
+  <polygon points="35,180 125,130 210,180" fill="#38bdf8" fill-opacity="0.65" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Midpoints on face ABC: G mid BC=(80,102.5), E mid AB=(125,77.5), F mid AC=(80,155) -->
+  <polygon points="80,102.5 125,77.5 80,155" fill="#ffffff" fill-opacity="0.85" stroke="#0284c7" stroke-width="1.3"/>
+  <line class="s" x1="35" y1="180" x2="210" y2="180"/>
+  <text x="120" y="18" class="lbl">B</text>
+  <text x="20" y="192" class="lbl">C</text>
+  <text x="213" y="192" class="lbl">D</text>
+  <text x="108" y="132" class="lbl">A</text>
+  <text x="64" y="102" class="lbl">G</text>
+  <text x="110" y="80" class="lbl">E</text>
+  <text x="66" y="156" class="lbl">F</text>
+</svg>

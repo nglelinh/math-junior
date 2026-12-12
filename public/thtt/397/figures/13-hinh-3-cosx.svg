@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <defs>
+    <marker id="ax3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+  </defs>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.8; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; }
+    .teal { stroke: #0f766e; stroke-width: 1.8; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #1e3a5f; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 13px; }
+  </style>
+
+  <polygon points="100,115 100.0,50.0 103.0,50.1 106.0,50.4 108.9,50.9 111.9,51.5 114.9,52.4 117.9,53.4 120.9,54.6 123.8,56.0 126.8,57.6 129.8,59.3 132.8,61.2 135.7,63.3 138.7,65.5 141.7,67.8 144.7,70.3 147.7,72.9 150.6,75.7 153.6,78.5 156.6,81.5 159.6,84.6 162.6,87.7 165.5,90.9 168.5,94.2 171.5,97.6 174.5,101.0 177.5,104.5 180.4,108.0 183.4,111.5 186.4,115.0 186.4,115" fill="#fce7f3" stroke="none"/>
+  <line x1="25" y1="115" x2="260" y2="115" class="line" marker-end="url(#ax3)"/>
+  <line x1="100" y1="185" x2="100" y2="18" class="line" marker-end="url(#ax3)"/>
+  <polyline points="56.0,69.7 58.9,67.3 61.8,65.1 64.7,63.0 67.6,61.0 70.4,59.2 73.3,57.5 76.2,56.0 79.1,54.6 82.0,53.4 84.9,52.4 87.8,51.6 90.7,50.9 93.6,50.4 96.5,50.1 99.3,50.0 102.2,50.1 105.1,50.3 108.0,50.7 110.9,51.3 113.8,52.0 116.7,53.0 119.6,54.1 122.5,55.3 125.4,56.8 128.2,58.4 131.1,60.1 134.0,62.0 136.9,64.1 139.8,66.3 142.7,68.6 145.6,71.1 148.5,73.7 151.4,76.3 154.3,79.1 157.1,82.0 160.0,85.0 162.9,88.1 165.8,91.2 168.7,94.5 171.6,97.7 174.5,101.0 177.4,104.4 180.3,107.8 183.2,111.2 186.0,114.6 188.9,118.0 191.8,121.4 194.7,124.8 197.6,128.2 200.5,131.5 203.4,134.8 206.3,138.0 209.2,141.1 212.1,144.2 214.9,147.2 217.8,150.2 220.7,153.0 223.6,155.7 226.5,158.3" class="accent"/>
+  <line x1="40" y1="50" x2="225" y2="50" class="dash"/>
+  <text x="252" y="130" class="it">x</text>
+  <text x="108" y="26" class="it">y</text>
+  <text x="84" y="132" class="it">O</text>
+  <text x="112" y="45" class="it sm">y = 1</text>
+  <text x="182" y="106" class="sm">π/2</text>
+  <text x="200" y="168" class="it sm">(C)</text>
+</svg>

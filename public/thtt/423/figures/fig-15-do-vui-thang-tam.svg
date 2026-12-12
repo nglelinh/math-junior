@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 200" width="315" height="200">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-blue { stroke: #0277bd; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke-dasharray: 5,4; }
+    .thin { stroke-width: 1.0; }
+    .bold { stroke-width: 2.0; }
+    .pt { fill: #1a237e; }
+    .pt-red { fill: #c2185b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-style: normal; font-size: 14px; fill: #111; }
+    .fill-pink { fill: #f8bbd0; fill-opacity: 0.45; }
+  </style>
+  <line x1="35.0" y1="64.0" x2="35.0" y2="166.0" class="line-red thin"/>
+  <line x1="69.0" y1="30.0" x2="69.0" y2="166.0" class="line-red thin"/>
+  <line x1="103.0" y1="64.0" x2="103.0" y2="166.0" class="line-red thin"/>
+  <line x1="35.0" y1="64.0" x2="103.0" y2="132.0" class="line-red thin"/>
+  <line x1="103.0" y1="64.0" x2="35.0" y2="132.0" class="line-red thin"/>
+  <line x1="35.0" y1="98.0" x2="103.0" y2="166.0" class="line-red thin"/>
+  <line x1="103.0" y1="98.0" x2="35.0" y2="166.0" class="line-red thin"/>
+  <circle cx="35" cy="30" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="69" cy="30" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="103" cy="30" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="35" cy="64" r="4.5" fill="#fff" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="69" cy="64" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="103" cy="64" r="4.5" fill="#fff" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="35" cy="98" r="4.5" fill="#fff" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="69" cy="98" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="103" cy="98" r="4.5" fill="#fff" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="35" cy="132" r="4.5" fill="#fff" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="69" cy="132" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="103" cy="132" r="4.5" fill="#fff" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="35" cy="166" r="4.5" fill="#fff" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="69" cy="166" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="103" cy="166" r="4.5" fill="#fff" stroke="#c2185b" stroke-width="1.2"/>
+  <line x1="205.0" y1="30.0" x2="273.0" y2="30.0" class="line-red thin"/>
+  <line x1="205.0" y1="98.0" x2="273.0" y2="98.0" class="line-red thin"/>
+  <line x1="205.0" y1="166.0" x2="273.0" y2="166.0" class="line-red thin"/>
+  <line x1="205.0" y1="64.0" x2="273.0" y2="132.0" class="line-red thin"/>
+  <line x1="273.0" y1="64.0" x2="205.0" y2="132.0" class="line-red thin"/>
+  <circle cx="205" cy="30" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="239" cy="30" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="273" cy="30" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="205" cy="64" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="239" cy="64" r="4.5" fill="#fff" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="273" cy="64" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="205" cy="98" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="239" cy="98" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="273" cy="98" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="205" cy="132" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="239" cy="132" r="4.5" fill="#fff" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="273" cy="132" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="205" cy="166" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="239" cy="166" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+  <circle cx="273" cy="166" r="4.5" fill="#e91e63" stroke="#c2185b" stroke-width="1.2"/>
+
+</svg>

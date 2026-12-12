@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="360" height="270">
+  <style>
+    .line { stroke: #be123c; stroke-width: 1.3; fill: none; }
+    .pt { fill: #be123c; }
+    .lbl { font-family: Georgia, serif; font-style: italic; font-size: 13px; fill: #be123c; }
+  </style>
+  <line x1="25" y1="68" x2="185" y2="12" class="line"/>
+  <text x="98" y="34" class="lbl">d</text>
+  <circle cx="205" cy="145" r="76" class="line"/>
+  <circle cx="135" cy="155" r="95" class="line"/>
+  <!-- A(186,71), B(148,194), C(262,194), A'(277,120), P(44,194), L(335,194) -->
+  <!-- K(213,115), E(188,219), Q(206,221), Z(242,211), N(140,183), M(187,194) -->
+  <polygon points="186,71 148,194 262,194" class="line"/>
+  <line x1="44" y1="194" x2="335" y2="194" class="line"/>
+  <line x1="44" y1="194" x2="213" y2="115" class="line"/>
+  <line x1="44" y1="194" x2="277" y2="120" class="line"/>
+  <line x1="186" y1="71" x2="188" y2="219" class="line"/>
+  <line x1="186" y1="71" x2="335" y2="194" class="line"/>
+  <line x1="44" y1="194" x2="206" y2="221" class="line"/>
+  <line x1="206" y1="221" x2="335" y2="194" class="line"/>
+  <line x1="140" y1="183" x2="242" y2="211" class="line"/>
+  <!-- Points -->
+  <circle cx="205" cy="145" r="2.2" class="pt"/>
+  <circle cx="186" cy="71" r="2.2" class="pt"/>
+  <circle cx="148" cy="194" r="2.2" class="pt"/>
+  <circle cx="262" cy="194" r="2.2" class="pt"/>
+  <circle cx="277" cy="120" r="2.2" class="pt"/>
+  <circle cx="44" cy="194" r="2.2" class="pt"/>
+  <circle cx="335" cy="194" r="2.2" class="pt"/>
+  <circle cx="213" cy="115" r="2.2" class="pt"/>
+  <circle cx="188" cy="219" r="2.2" class="pt"/>
+  <circle cx="206" cy="221" r="2.2" class="pt"/>
+  <circle cx="242" cy="211" r="2.2" class="pt"/>
+  <circle cx="140" cy="183" r="2.2" class="pt"/>
+  <circle cx="187" cy="194" r="2.2" class="pt"/>
+  <!-- Labels -->
+  <text x="183" y="64" class="lbl">A</text>
+  <text x="140" y="210" class="lbl">B</text>
+  <text x="264" y="209" class="lbl">C</text>
+  <text x="283" y="121" class="lbl">A'</text>
+  <text x="32" y="205" class="lbl">P</text>
+  <text x="339" y="206" class="lbl">L</text>
+  <text x="217" y="111" class="lbl">K</text>
+  <text x="176" y="235" class="lbl">E</text>
+  <text x="204" y="236" class="lbl">Q</text>
+  <text x="245" y="225" class="lbl">Z</text>
+  <text x="124" y="184" class="lbl">N</text>
+  <text x="170" y="210" class="lbl">M</text>
+  <text x="208" y="140" class="lbl">O</text>
+</svg>

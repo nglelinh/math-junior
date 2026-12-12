@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" font-family="serif" font-size="14">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.2; fill: none; }
+    .curve { stroke: #1d4ed8; stroke-width: 2; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+    .green { stroke: #047857; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { fill: #0f172a; font-style: italic; font-size: 14px; }
+    .txt { fill: #0f172a; font-size: 13px; }
+  </style>
+  <rect width="200" height="240" fill="#ffffff"/>
+
+  <!-- Nắp bình -->
+  <polygon points="62,20 138,20 138,38" fill="#1e3a8a" stroke="#0f172a" stroke-width="1"/>
+  <polygon points="62,20 62,38 138,38" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <!-- Cổ bình -->
+  <polygon points="78,38 122,38 122,72" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <polygon points="78,38 78,72 122,72" fill="#1e3a8a" stroke="#0f172a" stroke-width="1"/>
+  <!-- Vai bình -->
+  <polygon points="78,72 122,72 162,115" fill="#1e3a8a" stroke="#0f172a" stroke-width="1"/>
+  <polygon points="78,72 38,115 162,115" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <!-- Thân bình -->
+  <polygon points="38,115 162,115 142,220" fill="#1e3a8a" stroke="#0f172a" stroke-width="1"/>
+  <polygon points="38,115 58,220 142,220" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+
+</svg>

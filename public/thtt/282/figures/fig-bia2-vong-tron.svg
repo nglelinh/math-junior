@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <style>
+    .ring { fill: none; stroke-width: 7; }
+    .halo { fill: none; stroke: #fff; stroke-width: 11; }
+  </style>
+  <!-- 5 Olympic-style rings -->
+  <circle cx="80" cy="68" r="46" class="ring" stroke="#1565c0"/>
+  <circle cx="160" cy="68" r="46" class="ring" stroke="#212121"/>
+  <circle cx="240" cy="68" r="46" class="ring" stroke="#d32f2f"/>
+  <circle cx="120" cy="112" r="46" class="ring" stroke="#fbc02d"/>
+  <circle cx="200" cy="112" r="46" class="ring" stroke="#2e7d32"/>
+  <!-- Over-pass arcs to show double linking -->
+  <path d="M 114 48 A 46 46 0 0 1 124 84" class="halo"/>
+  <path d="M 114 48 A 46 46 0 0 1 124 84" class="ring" stroke="#1565c0"/>
+  <path d="M 194 48 A 46 46 0 0 1 204 84" class="halo"/>
+  <path d="M 194 48 A 46 46 0 0 1 204 84" class="ring" stroke="#212121"/>
+  <path d="M 95 74 A 46 46 0 0 1 140 68" class="halo"/>
+  <path d="M 95 74 A 46 46 0 0 1 140 68" class="ring" stroke="#fbc02d"/>
+  <path d="M 175 74 A 46 46 0 0 1 220 68" class="halo"/>
+  <path d="M 175 74 A 46 46 0 0 1 220 68" class="ring" stroke="#2e7d32"/>
+</svg>

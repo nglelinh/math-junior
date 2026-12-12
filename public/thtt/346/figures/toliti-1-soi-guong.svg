@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+
+  <style>
+    .ink { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #0f766e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #1e3a5f; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="55.0" y1="175.0" x2="175.0" y2="55.0" class="teal"/>
+  <line x1="55.0" y1="55.0" x2="175.0" y2="175.0" class="teal"/>
+  <line x1="165.0" y1="95.0" x2="135.0" y2="55.0" class="dash"/>
+  <line x1="135.0" y1="55.0" x2="65.0" y2="135.0" class="dash"/>
+  <line x1="165.0" y1="95.0" x2="65.0" y2="135.0" class="dash"/>
+  <circle cx="115.0" cy="115.0" r="2.2" class="pt"/>
+  <circle cx="165.0" cy="95.0" r="2.2" class="pt"/>
+  <circle cx="135.0" cy="55.0" r="2.2" class="pt"/>
+  <circle cx="65.0" cy="135.0" r="2.2" class="pt"/>
+  <text x="180.0" y="54.0" text-anchor="middle" class="txt">1</text>
+  <text x="180.0" y="178.0" text-anchor="middle" class="txt">2</text>
+  <text x="113.0" y="131.0" text-anchor="middle" class="lbl">O</text>
+  <text x="175.0" y="99.0" text-anchor="middle" class="lbl">A</text>
+  <text x="135.0" y="47.0" text-anchor="middle" class="lbl">A'</text>
+  <text x="55.0" y="145.0" text-anchor="middle" class="lbl">A''</text>
+</svg>

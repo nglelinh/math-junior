@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" width="300" height="150">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr19" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <!-- Optical axis -->
+  <line x1="20" y1="80" x2="280" y2="80" class="ln-blue"/>
+  <!-- Object AB -->
+  <line x1="55" y1="80" x2="55" y2="40" class="ln-blue" marker-end="url(#arr19)"/>
+  <line x1="55" y1="40" x2="115" y2="40" class="ln-thin" marker-end="url(#arr19)"/>
+  <!-- Lens L at O1 -->
+  <line x1="115" y1="22" x2="115" y2="138" class="ln-blue" marker-start="url(#arr19)" marker-end="url(#arr19)"/>
+  <!-- Concave mirror G at O2 -->
+  <path d="M 248,25 Q 262,80 248,135" class="ln-blue"/>
+  <line x1="254" y1="35" x2="262" y2="30" class="ln-thin"/>
+  <line x1="258" y1="55" x2="266" y2="50" class="ln-thin"/>
+  <line x1="259" y1="75" x2="267" y2="70" class="ln-thin"/>
+  <line x1="258" y1="95" x2="266" y2="90" class="ln-thin"/>
+  <line x1="254" y1="115" x2="262" y2="110" class="ln-thin"/>
+  <!-- Points C and F1 -->
+  <circle cx="170" cy="80" r="2.5" class="dot"/>
+  <circle cx="212" cy="80" r="2.5" class="dot"/>
+  <text x="48" y="96" class="txt-it">A</text>
+  <text x="48" y="34" class="txt-it">B</text>
+  <text x="122" y="34" class="txt-it">L</text>
+  <text x="94" y="96" class="txt-it">O<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="166" y="98" class="txt-it">C</text>
+  <text x="206" y="68" class="txt-it">F<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="234" y="96" class="txt-it">O<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="234" y="32" class="txt-it">G</text>
+
+</svg>

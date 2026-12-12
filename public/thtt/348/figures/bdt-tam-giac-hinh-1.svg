@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 175" width="280" height="175">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #007799; }
+    .solid { stroke: #007799; stroke-width: 1.4; fill: none; }
+  </style>
+  <!-- A(75,25), B(30,150), C(210,150) -->
+  <!-- Midpoints: K on BC (120,150), N on AC (142.5,87.5), P on AB (52.5,87.5), G(105,108.3) -->
+  <!-- Parallelogram APCH -> H = A + C - P = (75+210-52.5, 25+150-87.5) = (232.5, 87.5) -->
+  <polygon points="75,25 30,150 210,150" class="solid"/>
+  <line x1="75" y1="25" x2="120" y2="150" class="solid"/>
+  <line x1="30" y1="150" x2="142.5" y2="87.5" class="solid"/>
+  <line x1="210" y1="150" x2="52.5" y2="87.5" class="solid"/>
+  <!-- Parallelogram APCH & KH, NH -->
+  <line x1="75" y1="25" x2="232.5" y2="87.5" class="solid"/>
+  <line x1="210" y1="150" x2="232.5" y2="87.5" class="solid"/>
+  <line x1="120" y1="150" x2="232.5" y2="87.5" class="solid"/>
+  <line x1="142.5" y1="87.5" x2="232.5" y2="87.5" class="solid"/>
+  <line x1="120" y1="150" x2="142.5" y2="87.5" class="solid"/>
+  <text x="68" y="18" class="lbl">A</text>
+  <text x="16" y="164" class="lbl">B</text>
+  <text x="214" y="164" class="lbl">C</text>
+  <text x="116" y="166" class="lbl">K</text>
+  <text x="145" y="80" class="lbl">N</text>
+  <text x="36" y="88" class="lbl">P</text>
+  <text x="94" y="102" class="lbl">G</text>
+  <text x="238" y="86" class="lbl">H</text>
+</svg>

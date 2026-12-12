@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+  </style>
+  <!-- Right prism ABC.A'B'C': C'(35,30), A'(205,30), B'(145,65); C(35,165), A(205,165), B(145,200) -->
+  <polygon points="35,30 205,30 145,65" class="line"/>
+  <line x1="35" y1="30" x2="35" y2="165" class="line"/>
+  <line x1="205" y1="30" x2="205" y2="165" class="line"/>
+  <line x1="145" y1="65" x2="145" y2="200" class="line"/>
+  <line x1="35" y1="165" x2="145" y2="200" class="line"/>
+  <line x1="145" y1="200" x2="205" y2="165" class="line"/>
+  <line x1="35" y1="165" x2="205" y2="165" class="dash"/>
+  <!-- M midpoint of BC: (90, 182.5); E midpoint of BB': (145, 132.5) -->
+  <line x1="145" y1="65" x2="35" y2="165" class="line"/>
+  <line x1="90" y1="182.5" x2="145" y2="132.5" class="accent"/>
+  <line x1="145" y1="132.5" x2="205" y2="165" class="accent"/>
+  <line x1="90" y1="182.5" x2="205" y2="165" class="dash"/>
+  <text x="18" y="32" class="lbl">C'</text>
+  <text x="210" y="32" class="lbl">A'</text>
+  <text x="150" y="75" class="lbl">B'</text>
+  <text x="18" y="172" class="lbl">C</text>
+  <text x="210" y="172" class="lbl">A</text>
+  <text x="142" y="216" class="lbl">B</text>
+  <text x="82" y="200" class="lbl">M</text>
+  <text x="152" y="132" class="lbl">E</text>
+</svg>

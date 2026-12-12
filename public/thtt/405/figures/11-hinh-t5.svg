@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 240" width="310" height="240">
+  <style>
+    text { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #1a237e; font-style: italic; }
+    .rm { font-style: normal; }
+    .lbl { font-size: 13px; }
+    .solid { stroke: #1565c0; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dash { stroke: #1565c0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .red-dash { stroke: #c2185b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .axis { stroke: #1565c0; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1565c0; }
+    .pt-red { fill: #c2185b; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1565c0"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2185b"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <circle cx="133.0" cy="143.4" r="65.0" class="red"/>
+  <circle cx="166.4" cy="87.6" r="62.9" class="red"/>
+  <polygon points="35.0,200.0 68.0,142.0 198.0,142.0 165.0,200.0" class="red"/>
+  <line x1="35.0" y1="200.0" x2="229.3" y2="87.0" class="red"/>
+  <line x1="198.0" y1="142.0" x2="229.3" y2="87.0" class="red"/>
+  <line x1="68.0" y1="142.0" x2="165.0" y2="200.0" class="red"/>
+  <line x1="198.0" y1="142.0" x2="103.5" y2="85.5" class="red"/>
+  <line x1="35.0" y1="200.0" x2="103.5" y2="85.5" class="red"/>
+  <line x1="103.5" y1="85.5" x2="165.0" y2="200.0" class="red"/>
+  <line x1="166.4" y1="87.6" x2="133.0" y2="143.4" class="red-dash"/>
+  <line x1="166.4" y1="87.6" x2="198.0" y2="142.0" class="red-dash"/>
+  <line x1="166.4" y1="87.6" x2="134.7" y2="142.0" class="red-dash"/>
+  <line x1="166.4" y1="87.6" x2="165.0" y2="200.0" class="red-dash"/>
+  <circle cx="166.4" cy="87.6" r="2.2" class="pt-red"/>
+  <circle cx="133.0" cy="143.4" r="2.2" class="pt-red"/>
+  <text x="21.0" y="210.0" fill="#c2185b">A</text>
+  <text x="54.0" y="146.0" fill="#c2185b">B</text>
+  <text x="204.0" y="154.0" fill="#c2185b">C</text>
+  <text x="167.0" y="216.0" fill="#c2185b">D</text>
+  <text x="130.7" y="158.0" fill="#c2185b">M</text>
+  <text x="234.3" y="89.0" fill="#c2185b">N</text>
+  <text x="88.5" y="82.5" fill="#c2185b">E</text>
+  <text x="162.4" y="80.6" fill="#c2185b">I</text>
+  <text x="138.0" y="141.4" fill="#c2185b">K</text>
+
+</svg>

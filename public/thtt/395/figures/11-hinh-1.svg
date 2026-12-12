@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 230" width="285" height="230">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #059669; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+    .pt-r { fill: #dc2626; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="120.0" y1="145.0" x2="120.0" y2="45.0" class="dash"/>
+  <line x1="120.0" y1="145.0" x2="245.0" y2="145.0" class="dash"/>
+  <line x1="120.0" y1="145.0" x2="55.0" y2="200.0" class="dash"/>
+  <line x1="55.0" y1="200.0" x2="180.0" y2="200.0" class="line"/>
+  <line x1="180.0" y1="200.0" x2="245.0" y2="145.0" class="line"/>
+  <line x1="120.0" y1="45.0" x2="245.0" y2="45.0" class="line"/>
+  <line x1="245.0" y1="45.0" x2="180.0" y2="100.0" class="line"/>
+  <line x1="180.0" y1="100.0" x2="55.0" y2="100.0" class="line"/>
+  <line x1="55.0" y1="100.0" x2="120.0" y2="45.0" class="line"/>
+  <line x1="55.0" y1="200.0" x2="55.0" y2="100.0" class="line"/>
+  <line x1="180.0" y1="200.0" x2="180.0" y2="100.0" class="line"/>
+  <line x1="245.0" y1="145.0" x2="245.0" y2="45.0" class="line"/>
+  <line x1="120.0" y1="145.0" x2="55.0" y2="100.0" class="blue"/>
+  <line x1="55.0" y1="200.0" x2="245.0" y2="145.0" class="blue"/>
+  <line x1="98.3" y1="130.0" x2="118.3" y2="181.7" class="red"/>
+  <line x1="98.3" y1="130.0" x2="98.3" y2="163.3" class="dash"/>
+  <line x1="118.3" y1="181.7" x2="76.7" y2="181.7" class="dash"/>
+  <line x1="98.3" y1="130.0" x2="76.7" y2="181.7" class="dash"/>
+  <line x1="118.3" y1="181.7" x2="98.3" y2="163.3" class="dash"/>
+  <circle cx="120.0" cy="145.0" r="2.4" class="pt"/>
+  <circle cx="245.0" cy="145.0" r="2.4" class="pt"/>
+  <circle cx="180.0" cy="200.0" r="2.4" class="pt"/>
+  <circle cx="55.0" cy="200.0" r="2.4" class="pt"/>
+  <circle cx="120.0" cy="45.0" r="2.4" class="pt"/>
+  <circle cx="245.0" cy="45.0" r="2.4" class="pt"/>
+  <circle cx="180.0" cy="100.0" r="2.4" class="pt"/>
+  <circle cx="55.0" cy="100.0" r="2.4" class="pt"/>
+  <circle cx="98.3" cy="130.0" r="2.4" class="pt"/>
+  <circle cx="118.3" cy="181.7" r="2.4" class="pt"/>
+  <circle cx="98.3" cy="163.3" r="2.4" class="pt"/>
+  <circle cx="76.7" cy="181.7" r="2.4" class="pt"/>
+  <text x="126.0" y="141.0" class="lbl">A</text>
+  <text x="251.0" y="149.0" class="lbl">B</text>
+  <text x="184.0" y="216.0" class="lbl">C</text>
+  <text x="41.0" y="214.0" class="lbl">D</text>
+  <text x="114.0" y="37.0" class="lbl">E</text>
+  <text x="251.0" y="41.0" class="lbl">F</text>
+  <text x="186.0" y="104.0" class="lbl">G</text>
+  <text x="39.0" y="102.0" class="lbl">H</text>
+  <text x="84.3" y="126.0" class="lbl">M</text>
+  <text x="122.3" y="195.7" class="lbl">N</text>
+  <text x="104.3" y="169.3" class="lbl">P</text>
+  <text x="62.7" y="185.7" class="lbl">Q</text>
+
+</svg>

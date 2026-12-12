@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 225" width="370" height="225">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1d3557; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1d3557; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #457b9d; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c1121f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-dash { stroke: #c1121f; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .teal { stroke: #0077b6; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal-dash { stroke: #0077b6; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12.5px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; fill: #111; }
+    .dot { fill: #1d3557; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0077b6"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c1121f"/>
+    </marker>
+  </defs>
+
+
+  <circle cx="231.2" cy="110.0" r="86.8" class="teal"/>
+  <rect x="40" y="40" width="140" height="140" class="teal"/>
+  <line x1="180" y1="180" x2="282.5" y2="180" class="teal"/>
+  <line x1="40" y1="40" x2="282.5" y2="180" class="teal"/>
+  <line x1="40" y1="180" x2="161.2" y2="110.0" class="teal"/>
+  <line x1="180" y1="40" x2="282.5" y2="180" class="teal"/>
+  <line x1="180" y1="40" x2="99.2" y2="180" class="teal"/>
+  <line x1="161.2" y1="110.0" x2="161.2" y2="40" class="thin"/>
+  <line x1="161.2" y1="110.0" x2="180" y2="40" class="thin"/>
+  <line x1="161.2" y1="110.0" x2="180" y2="180" class="thin"/>
+  <line x1="170.6" y1="145.0" x2="231.2" y2="110.0" class="thin"/>
+  <line x1="170.6" y1="75.0" x2="231.2" y2="110.0" class="thin"/>
+  <text x="28" y="34" class="lbl">B</text>
+  <text x="153.2435565298214" y="34" class="lbl">E</text>
+  <text x="184" y="34" class="lbl">C</text>
+  <text x="28" y="196" class="lbl">A</text>
+  <text x="95.17096231345239" y="196" class="lbl">I</text>
+  <text x="176" y="196" class="lbl">D</text>
+  <text x="288.4871130596428" y="194" class="lbl">P</text>
+  <text x="130.0" y="104.62177826491073" class="lbl-sm">H</text>
+  <text x="165.2435565298214" y="114.0" class="lbl-sm">K</text>
+  <text x="239.2435565298214" y="108.0" class="lbl-sm">M</text>
+  <text x="174.6217782649107" y="157.0" class="lbl-sm">L</text>
+  <text x="174.6217782649107" y="79.0" class="lbl-sm">L'</text>
+
+</svg>

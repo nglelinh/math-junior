@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 175" width="260" height="175">
+  <style>
+    .line { stroke: #be123c; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: Georgia, serif; font-style: italic; font-size: 14px; fill: #be123c; }
+  </style>
+  <!-- Wedge B(45,25), H(45,145), C(225,145) -->
+  <polygon points="45,25 45,145 225,145" class="line" fill="#fff5f7"/>
+  <!-- Right angle at H -->
+  <polyline points="45,132 58,132 58,145" class="line" stroke-width="1.1"/>
+  <!-- Block A near B on hypotenuse BC (slope 120/180 = 2/3, angle 33.7 deg) -->
+  <g transform="translate(86,52) rotate(33.7)">
+    <rect x="0" y="-16" width="26" height="16" fill="#fce7f3" stroke="#be123c" stroke-width="1.5"/>
+  </g>
+  <!-- Angle alpha arc at C -->
+  <path d="M 183 145 A 42 42 0 0 1 190 122" class="line" stroke-width="1.2"/>
+  <text x="30" y="30" class="lbl">B</text>
+  <text x="30" y="152" class="lbl">H</text>
+  <text x="230" y="152" class="lbl">C</text>
+  <text x="108" y="38" class="lbl">A</text>
+  <text x="164" y="138" class="lbl">α</text>
+</svg>

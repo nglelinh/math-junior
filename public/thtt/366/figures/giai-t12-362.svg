@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 235">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.1; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .circ { stroke: #0f766e; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111827; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111827; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11px; fill: #111827; }
+  </style>
+
+  <!-- Back edges dashed -->
+  <line x1="48" y1="165" x2="198" y2="170" class="dash"/>
+  <!-- Front & visible prism edges -->
+  <polygon points="72,32 114,79 222,37" class="accent"/>
+  <line x1="48" y1="165" x2="90" y2="212" class="accent"/>
+  <line x1="90" y1="212" x2="198" y2="170" class="accent"/>
+  <line x1="48" y1="165" x2="72" y2="32" class="accent"/>
+  <line x1="90" y1="212" x2="114" y2="79" class="accent"/>
+  <line x1="198" y1="170" x2="222" y2="37" class="accent"/>
+  <!-- Diagonal BC' and segments NP, A'P, MN -->
+  <line x1="90" y1="212" x2="222" y2="37" class="thin"/>
+  <line x1="149.4" y1="188.9" x2="162.6" y2="115.8" class="line"/>
+  <line x1="72" y1="32" x2="162.6" y2="115.8" class="line"/>
+  <line x1="58.8" y1="105.2" x2="149.4" y2="188.9" class="dash"/>
+  <circle cx="58.8" cy="105.2" r="2.2" class="pt"/>
+  <circle cx="149.4" cy="188.9" r="2.2" class="pt"/>
+  <circle cx="162.6" cy="115.8" r="2.2" class="pt"/>
+  <text x="34" y="169" class="lbl">A</text>
+  <text x="86" y="228" class="lbl">B</text>
+  <text x="204" y="174" class="lbl">C</text>
+  <text x="60" y="26" class="lbl">A'</text>
+  <text x="110" y="95" class="lbl">B'</text>
+  <text x="227" y="33" class="lbl">C'</text>
+  <text x="42.8" y="108.2" class="lbl">M</text>
+  <text x="153.4" y="202.9" class="lbl">N</text>
+  <text x="150.6" y="111.8" class="lbl">P</text>
+</svg>

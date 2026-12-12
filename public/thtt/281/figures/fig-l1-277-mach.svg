@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120">
+  <style>
+    .wire { fill: none; stroke: #b71c1c; stroke-width: 1.5; }
+    .comp { fill: #fff; stroke: #b71c1c; stroke-width: 1.5; }
+    .lbl { font-family: serif; font-size: 14px; fill: #b71c1c; }
+    .dot { fill: #b71c1c; }
+  </style>
+  <!-- Main horizontal line A to B -->
+  <circle cx="25" cy="35" r="2.8" class="dot"/>
+  <text x="20" y="25" class="lbl">A</text>
+  <line x1="25" y1="35" x2="60" y2="35" class="wire"/>
+  <!-- Resistor R -->
+  <rect x="60" y="27" width="46" height="16" class="comp"/>
+  <text x="83" y="58" text-anchor="middle" class="lbl">R</text>
+  <line x1="106" y1="35" x2="140" y2="35" class="wire"/>
+  <!-- Inductor L -->
+  <path d="M 140 35 C 143 23, 151 23, 154 35 C 157 23, 165 23, 168 35 C 171 23, 179 23, 182 35 C 185 23, 193 23, 196 35" class="wire"/>
+  <text x="168" y="56" text-anchor="middle" class="lbl">L</text>
+  <line x1="196" y1="35" x2="280" y2="35" class="wire"/>
+  <!-- Capacitor C -->
+  <line x1="280" y1="22" x2="280" y2="48" class="wire"/>
+  <line x1="288" y1="22" x2="288" y2="48" class="wire"/>
+  <text x="284" y="18" text-anchor="middle" class="lbl">C</text>
+  <line x1="288" y1="35" x2="335" y2="35" class="wire"/>
+  <circle cx="335" cy="35" r="2.8" class="dot"/>
+  <text x="330" y="25" class="lbl">B</text>
+  <!-- Vertical branch with C', Ammeter A, switch K -->
+  <circle cx="230" cy="35" r="2.5" class="dot"/>
+  <line x1="230" y1="35" x2="230" y2="55" class="wire"/>
+  <line x1="218" y1="55" x2="242" y2="55" class="wire"/>
+  <line x1="218" y1="62" x2="242" y2="62" class="wire"/>
+  <text x="206" y="63" class="lbl">C'</text>
+  <line x1="230" y1="62" x2="230" y2="75" class="wire"/>
+  <circle cx="230" cy="86" r="11" class="comp"/>
+  <text x="230" y="91" text-anchor="middle" class="lbl">A</text>
+  <line x1="230" y1="97" x2="230" y2="112" class="wire"/>
+  <circle cx="230" cy="112" r="2.8" class="dot"/>
+  <text x="238" y="116" class="lbl">K</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 280" width="315" height="280">
+  <style>
+    .ink { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .blue { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+    .teal { stroke: #0d9488; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <line x1="175" y1="25" x2="88" y2="72" class="blue"/>
+  <text x="121.5" y="42.5" text-anchor="middle" class="txt" style="font-size:11px;">45</text>
+  <line x1="175" y1="25" x2="175" y2="72" class="blue"/>
+  <text x="163.0" y="52.5" text-anchor="middle" class="txt" style="font-size:11px;">27</text>
+  <line x1="175" y1="25" x2="262" y2="72" class="blue"/>
+  <text x="228.5" y="42.5" text-anchor="middle" class="txt" style="font-size:11px;">45</text>
+  <line x1="88" y1="72" x2="175" y2="72" class="blue"/>
+  <text x="131.5" y="84.0" text-anchor="middle" class="txt" style="font-size:11px;">36</text>
+  <line x1="175" y1="72" x2="262" y2="72" class="blue"/>
+  <text x="218.5" y="66.0" text-anchor="middle" class="txt" style="font-size:11px;">36</text>
+  <line x1="88" y1="72" x2="52" y2="162" class="blue"/>
+  <text x="54.0" y="117.0" text-anchor="middle" class="txt" style="font-size:11px;">50</text>
+  <line x1="88" y1="72" x2="88" y2="162" class="blue"/>
+  <text x="98.0" y="117.0" text-anchor="middle" class="txt" style="font-size:11px;">48</text>
+  <line x1="175" y1="72" x2="88" y2="162" class="blue"/>
+  <text x="123.5" y="113.0" text-anchor="middle" class="txt" style="font-size:11px;">60</text>
+  <line x1="175" y1="72" x2="175" y2="162" class="blue"/>
+  <text x="185.0" y="117.0" text-anchor="middle" class="txt" style="font-size:11px;">48</text>
+  <line x1="262" y1="72" x2="175" y2="162" class="blue"/>
+  <text x="224.5" y="113.0" text-anchor="middle" class="txt" style="font-size:11px;">60</text>
+  <line x1="262" y1="72" x2="235" y2="212" class="blue"/>
+  <text x="260.5" y="146.0" text-anchor="middle" class="txt" style="font-size:11px;">68</text>
+  <line x1="52" y1="162" x2="88" y2="162" class="blue"/>
+  <text x="70.0" y="157.0" text-anchor="middle" class="txt" style="font-size:11px;">14</text>
+  <line x1="88" y1="162" x2="175" y2="162" class="blue"/>
+  <text x="131.5" y="157.0" text-anchor="middle" class="txt" style="font-size:11px;">36</text>
+  <line x1="175" y1="162" x2="235" y2="212" class="blue"/>
+  <text x="215.0" y="182.0" text-anchor="middle" class="txt" style="font-size:11px;">32</text>
+  <line x1="52" y1="162" x2="88" y2="252" class="blue"/>
+  <text x="54.0" y="211.0" text-anchor="middle" class="txt" style="font-size:11px;">50</text>
+  <line x1="88" y1="162" x2="88" y2="252" class="blue"/>
+  <text x="98.0" y="207.0" text-anchor="middle" class="txt" style="font-size:11px;">48</text>
+  <line x1="175" y1="162" x2="88" y2="252" class="blue"/>
+  <text x="139.5" y="213.0" text-anchor="middle" class="txt" style="font-size:11px;">60</text>
+  <line x1="235" y1="212" x2="88" y2="252" class="blue"/>
+  <text x="167.5" y="244.0" text-anchor="middle" class="txt" style="font-size:11px;">68</text>
+  <circle cx="175" cy="25" r="2.5" class="pt"/>
+  <text x="175" y="17" text-anchor="middle" class="lbl">A</text>
+  <circle cx="88" cy="72" r="2.5" class="pt"/>
+  <text x="76" y="68" text-anchor="middle" class="lbl">B</text>
+  <circle cx="175" cy="72" r="2.5" class="pt"/>
+  <text x="183" y="66" text-anchor="middle" class="lbl">C</text>
+  <circle cx="262" cy="72" r="2.5" class="pt"/>
+  <text x="274" y="70" text-anchor="middle" class="lbl">D</text>
+  <circle cx="52" cy="162" r="2.5" class="pt"/>
+  <text x="38" y="166" text-anchor="middle" class="lbl">E</text>
+  <circle cx="88" cy="162" r="2.5" class="pt"/>
+  <text x="76" y="174" text-anchor="middle" class="lbl">F</text>
+  <circle cx="175" cy="162" r="2.5" class="pt"/>
+  <text x="185" y="158" text-anchor="middle" class="lbl">G</text>
+  <circle cx="235" cy="212" r="2.5" class="pt"/>
+  <text x="247" y="218" text-anchor="middle" class="lbl">H</text>
+  <circle cx="88" cy="252" r="2.5" class="pt"/>
+  <text x="88" y="268" text-anchor="middle" class="lbl">K</text>
+</svg>

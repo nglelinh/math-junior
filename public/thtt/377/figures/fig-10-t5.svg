@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 205" width="240" height="205">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .aux { stroke: #0277bd; stroke-width: 1.25; fill: none; stroke-linecap: round; }
+    .red { stroke: #c62828; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+  <circle cx="120" cy="110" r="68" class="aux"/>
+  <polygon points="91.3,48.4 75.0,110.0 165.0,110.0" class="line"/>
+  <line x1="91.3" y1="48.4" x2="64.6" y2="149.4" class="line"/>
+  <line x1="91.3" y1="48.4" x2="185.8" y2="127.3" class="line"/>
+  <line x1="91.3" y1="48.4" x2="148.7" y2="171.6" class="aux"/>
+  <line x1="91.3" y1="48.4" x2="91.3" y2="110.0" class="aux"/>
+  <line x1="148.7" y1="171.6" x2="148.7" y2="110.0" class="aux"/>
+  <line x1="148.7" y1="171.6" x2="64.6" y2="149.4" class="aux"/>
+  <line x1="148.7" y1="171.6" x2="185.8" y2="127.3" class="aux"/>
+  <line x1="64.6" y1="149.4" x2="148.7" y2="110.0" class="red"/>
+  <line x1="185.8" y1="127.3" x2="148.7" y2="110.0" class="red"/>
+  <line x1="64.6" y1="149.4" x2="120.0" y2="110.0" class="red"/>
+  <line x1="185.8" y1="127.3" x2="120.0" y2="110.0" class="red"/>
+  <line x1="64.6" y1="149.4" x2="185.8" y2="127.3" class="aux"/>
+  <circle cx="120.0" cy="110.0" r="2" class="pt"/>
+  <circle cx="91.3" cy="110.0" r="1.8" class="pt"/>
+  <circle cx="148.7" cy="110.0" r="1.8" class="pt"/>
+  <text x="85.3" y="40.4" class="lbl">A</text>
+  <text x="61.0" y="114.0" class="lbl">B</text>
+  <text x="171.0" y="108.0" class="lbl">C</text>
+  <text x="150.7" y="186.6" class="lbl">D</text>
+  <text x="50.6" y="161.4" class="lbl">E</text>
+  <text x="191.8" y="137.3" class="lbl">F</text>
+  <text x="85.3" y="125.0" class="lbl">H</text>
+  <text x="116.0" y="102.0" class="lbl">M</text>
+  <text x="150.7" y="102.0" class="lbl">K</text>
+</svg>

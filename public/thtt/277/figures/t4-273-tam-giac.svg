@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 235">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+  <polygon points="175,32 95,205 305,205" class="red" stroke-width="1.7"/>
+  <!-- Cevians for M -->
+  <line x1="175" y1="32" x2="170.1" y2="205.0" class="red"/>
+  <line x1="95" y1="205" x2="351.0" y2="-17.8" class="red"/>
+  <line x1="305" y1="205" x2="38.3" y2="70.7" class="red"/>
+  <line x1="222.0" y1="94.5" x2="134.7" y2="119.2" class="red"/>
+  <!-- Parallel lines through A -->
+  <line x1="38.3" y1="70.7" x2="351.0" y2="-17.8" class="red"/>
+  <line x1="175" y1="32" x2="293.8" y2="32.0" class="red"/>
+  <!-- Cevians for N -->
+  <line x1="175" y1="32" x2="218.2" y2="205.0" class="red" stroke-width="1.2"/>
+  <line x1="95" y1="205" x2="245.8" y2="126.2" class="red" stroke-width="1.2"/>
+
+  <!-- Labels -->
+  <text x="170" y="24" class="lbl">A</text>
+  <text x="81" y="219" class="lbl">B</text>
+  <text x="309" y="219" class="lbl">C</text>
+  <text x="166.1" y="221.0" class="lbl">A<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="216.2" y="221.0" class="lbl">A<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="227.0" y="92.5" class="lbl">B<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="251.8" y="131.2" class="lbl">B<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="116.7" y="122.2" class="lbl">C<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="158.8" y="104.4" class="lbl">D</text>
+  <text x="156" y="144" class="lbl">M</text>
+  <text x="209" y="158" class="lbl">N</text>
+  <text x="356.0" y="-14.8" class="lbl">H</text>
+  <text x="23.3" y="74.7" class="lbl">K</text>
+  <text x="299.8" y="40.0" class="lbl">S</text>
+</svg>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150" width="280" height="150">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .fill-soft { fill: rgba(14, 165, 233, 0.14); stroke: #0284c7; stroke-width: 1.5; }
+  .right { stroke: #334155; stroke-width: 1.1; fill: none; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+</style>
+<rect width="280" height="150" fill="#ffffff"/>
+
+  <!-- Outer wires -->
+  <polyline class="line" points="95,120 40,120 40,95"/>
+  <polyline class="line" points="40,60 40,30 95,30"/>
+  <line class="line" x1="135" y1="30" x2="170" y2="30"/>
+  <polyline class="line" points="195,30 245,30 245,120 185,120"/>
+  <line class="line" x1="40" y1="68" x2="120" y2="68"/>
+  <line class="line" x1="160" y1="68" x2="245" y2="68"/>
+  <!-- R1 vertical -->
+  <rect x="33" y="60" width="14" height="35" class="line" fill="#ffffff"/>
+  <text class="lbl" x="52" y="88">R₁</text>
+  <!-- R3 horizontal top -->
+  <rect x="95" y="23" width="40" height="14" class="line" fill="#ffffff"/>
+  <text class="lbl" x="107" y="18">R₃</text>
+  <!-- Diode D -->
+  <polygon points="170,21 170,39 190,30" class="line" fill="#ffffff"/>
+  <line x1="190" y1="20" x2="190" y2="40" class="line"/>
+  <text class="lbl" x="174" y="18">Đ</text>
+  <!-- R2 middle -->
+  <rect x="120" y="61" width="40" height="14" class="line" fill="#ffffff"/>
+  <text class="lbl" x="132" y="92">R₂</text>
+  <!-- Source terminals A, B -->
+  <circle cx="98" cy="120" r="3.5" class="line" fill="#ffffff"/>
+  <circle cx="182" cy="120" r="3.5" class="line" fill="#ffffff"/>
+  <text class="lbl" x="93" y="110">A</text>
+  <text class="lbl" x="177" y="110">B</text>
+  <text class="txt" x="133" y="124">~</text>
+  <text class="lbl" x="133" y="140">U</text>
+
+</svg>

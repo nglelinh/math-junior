@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 90" width="320" height="90">
+  <rect width="320" height="90" fill="#ffffff"/>
+  <defs>
+    <marker id="arr11" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#be123c"/>
+    </marker>
+  </defs>
+  <!-- Wall Q -->
+  <line x1="25" y1="22" x2="25" y2="62" stroke="#be123c" stroke-width="2"/>
+  <line x1="25" y1="54" x2="305" y2="54" stroke="#be123c" stroke-width="1.6"/>
+  <!-- Rough surface hatching -->
+  <line x1="205" y1="54" x2="200" y2="61" stroke="#be123c" stroke-width="1"/>
+  <line x1="217" y1="54" x2="212" y2="61" stroke="#be123c" stroke-width="1"/>
+  <line x1="229" y1="54" x2="224" y2="61" stroke="#be123c" stroke-width="1"/>
+  <line x1="241" y1="54" x2="236" y2="61" stroke="#be123c" stroke-width="1"/>
+  <line x1="253" y1="54" x2="248" y2="61" stroke="#be123c" stroke-width="1"/>
+  <line x1="265" y1="54" x2="260" y2="61" stroke="#be123c" stroke-width="1"/>
+  <line x1="277" y1="54" x2="272" y2="61" stroke="#be123c" stroke-width="1"/>
+  <line x1="289" y1="54" x2="284" y2="61" stroke="#be123c" stroke-width="1"/>
+  <!-- Spring k -->
+  <path d="M 25 45 L 30.0 45 L 32.5 40 L 37.5 50 L 42.5 40 L 47.5 50 L 52.5 40 L 57.5 50 L 62.5 40 L 67.5 50 L 72.5 40 L 77.5 50 L 82.5 40 L 87.5 50 L 92.5 40 L 97.5 50 L 100.0 45 L 105 45" fill="none" stroke="#be123c" stroke-width="1.4"/>
+  <!-- Ruler MN -->
+  <rect x="105" y="38" width="95" height="14" fill="#f43f5e" fill-opacity="0.35" stroke="#be123c" stroke-width="1.4"/>
+  <!-- Velocity arrow -->
+  <line x1="205" y1="45" x2="240" y2="45" stroke="#be123c" stroke-width="1.4" marker-end="url(#arr11)"/>
+  <text x="20" y="18" font-family="serif" font-style="italic" font-size="13" fill="#be123c">Q</text>
+  <text x="60" y="32" font-family="serif" font-style="italic" font-size="13" fill="#be123c">k</text>
+  <text x="102" y="30" font-family="serif" font-style="italic" font-size="13" fill="#be123c">M</text>
+  <text x="194" y="30" font-family="serif" font-style="italic" font-size="13" fill="#be123c">N</text>
+  <text x="220" y="36" font-family="serif" font-style="italic" font-size="13" fill="#be123c">v&#8407;<tspan dy="3" font-size="9">0</tspan></text>
+  <text x="85" y="78" font-family="serif" font-size="12" fill="#be123c">(Phần nhẵn)</text>
+  <text x="220" y="78" font-family="serif" font-size="12" fill="#be123c">(Phần nhám)</text>
+</svg>

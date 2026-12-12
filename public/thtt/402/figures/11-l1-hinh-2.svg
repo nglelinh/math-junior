@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 115" width="240" height="115">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1d3557; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1d3557; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #457b9d; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c1121f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-dash { stroke: #c1121f; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .teal { stroke: #0077b6; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal-dash { stroke: #0077b6; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12.5px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; fill: #111; }
+    .dot { fill: #1d3557; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0077b6"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c1121f"/>
+    </marker>
+  </defs>
+
+
+  <line x1="25" y1="35" x2="215" y2="35" class="teal"/>
+  <line x1="25" y1="75" x2="215" y2="75" class="teal"/>
+  <line x1="100" y1="15" x2="100" y2="95" class="teal-dash"/>
+  <line x1="100" y1="35" x2="145" y2="75" class="teal"/>
+  <line x1="65" y1="35" x2="65" y2="75" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="42" y="60" class="lbl-sm">dy</text>
+  <line x1="100" y1="88" x2="145" y2="88" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="116" y="104" class="lbl-sm">dx</text>
+  <text x="104" y="60" class="lbl-sm">αᵢ</text>
+
+</svg>

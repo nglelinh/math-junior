@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 180" width="205" height="180">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .aux { stroke: #0277bd; stroke-width: 1.25; fill: none; stroke-linecap: round; }
+    .red { stroke: #c62828; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+  <line x1="95.0" y1="95.0" x2="35.0" y2="95.0" class="aux"/>
+  <polygon points="35.0,95.0 43.0,98.5 43.0,91.5" fill="#0277bd"/>
+  <line x1="95.0" y1="95.0" x2="95.0" y2="155.0" class="aux"/>
+  <polygon points="95.0,155.0 98.5,147.0 91.5,147.0" fill="#0277bd"/>
+  <line x1="95.0" y1="95.0" x2="145.9" y2="44.1" class="aux"/>
+  <polygon points="145.9,44.1 137.8,47.3 142.7,52.2" fill="#0277bd"/>
+  <line x1="95.0" y1="95.0" x2="150.0" y2="95.0" class="dash"/>
+  <rect x="85" y="95" width="10" height="10" class="aux"/>
+  <path d="M 117,95 A 22,22 0 0,0 110.5,79.5" class="aux"/>
+  <text x="27.0" y="87.0" class="lbl">F'₁</text>
+  <text x="101.0" y="161.0" class="lbl">F'₂</text>
+  <text x="149.9" y="38.1" class="lbl">F'₃</text>
+  <text x="63.0" y="121.0" class="txt">90°</text>
+  <text x="121.0" y="89.0" class="txt">45°</text>
+</svg>

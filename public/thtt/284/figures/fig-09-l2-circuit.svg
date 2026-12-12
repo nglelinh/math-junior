@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" width="360" height="100">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #2f855a; stroke-width: 1.6; fill: none; }
+    .fill-soft { fill: #ebf8ff; stroke: #2b6cb0; stroke-width: 1.4; }
+    .fill-accent { fill: #fff5f5; stroke: #c53030; stroke-width: 1.4; }
+    .fill-green { fill: #f0fff4; stroke: #2f855a; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a202c; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+    .sub { font-size: 10px; }
+    .pt { fill: #1a365d; }
+  </style>
+
+
+  <line x1="25" y1="45" x2="65" y2="45" class="line"/>
+  <!-- Resistor R with arrow -->
+  <rect x="65" y="36" width="46" height="18" fill="#fff5f5" stroke="#c53030" stroke-width="1.5"/>
+  <line x1="72" y1="62" x2="104" y2="28" class="accent"/>
+  <polygon points="104,28 96,31 101,36" fill="#c53030"/>
+  <line x1="111" y1="45" x2="155" y2="45" class="line"/>
+  <!-- Coil (r, ZL) -->
+  <path d="M 155,45 Q 162,28 169,45 Q 176,28 183,45 Q 190,28 197,45 Q 204,28 211,45" class="accent"/>
+  <line x1="211" y1="45" x2="265" y2="45" class="line"/>
+  <!-- Capacitor ZC -->
+  <line x1="265" y1="28" x2="265" y2="62" class="accent" stroke-width="2"/>
+  <line x1="275" y1="28" x2="275" y2="62" class="accent" stroke-width="2"/>
+  <line x1="275" y1="45" x2="330" y2="45" class="line"/>
+  <!-- Terminals -->
+  <circle cx="25" cy="45" r="3" class="pt"/>
+  <circle cx="133" cy="45" r="3" class="pt"/>
+  <circle cx="238" cy="45" r="3" class="pt"/>
+  <circle cx="330" cy="45" r="3" class="pt"/>
+  <text x="21" y="34" class="lbl">A</text>
+  <text x="128" y="34" class="lbl">M</text>
+  <text x="234" y="34" class="lbl">N</text>
+  <text x="326" y="34" class="lbl">B</text>
+  <text x="83" y="76" class="lbl">R</text>
+  <text x="168" y="76" class="lbl">r, Z<tspan dy="3" class="sub">L</tspan></text>
+  <text x="263" y="78" class="lbl">Z<tspan dy="3" class="sub">C</tspan></text>
+
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 240" width="285" height="240">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-blue { stroke: #0277bd; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke-dasharray: 5,4; }
+    .thin { stroke-width: 1.0; }
+    .bold { stroke-width: 2.0; }
+    .pt { fill: #1a237e; }
+    .pt-red { fill: #c2185b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-style: normal; font-size: 14px; fill: #111; }
+    .fill-pink { fill: #f8bbd0; fill-opacity: 0.45; }
+  </style>
+  <line x1="105.0" y1="35.0" x2="45.0" y2="215.0" class="line-blue"/>
+  <line x1="105.0" y1="35.0" x2="185.0" y2="215.0" class="line-blue"/>
+  <line x1="105.0" y1="35.0" x2="245.0" y2="170.0" class="line-blue"/>
+  <line x1="45.0" y1="215.0" x2="185.0" y2="215.0" class="line-blue"/>
+  <line x1="185.0" y1="215.0" x2="245.0" y2="170.0" class="line-blue"/>
+  <line x1="145.0" y1="125.0" x2="45.0" y2="215.0" class="line-blue"/>
+  <line x1="145.0" y1="125.0" x2="245.0" y2="170.0" class="line-blue"/>
+  <line x1="105.0" y1="35.0" x2="105.0" y2="170.0" class="line-blue dashed"/>
+  <line x1="105.0" y1="170.0" x2="45.0" y2="215.0" class="line-blue dashed"/>
+  <line x1="105.0" y1="170.0" x2="245.0" y2="170.0" class="line-blue dashed"/>
+  <line x1="105.0" y1="170.0" x2="185.0" y2="215.0" class="line-blue dashed"/>
+  <line x1="45.0" y1="215.0" x2="245.0" y2="170.0" class="line-blue dashed"/>
+  <line x1="145.0" y1="125.0" x2="145.0" y2="192.5" class="line-blue dashed"/>
+  <circle cx="105.0" cy="35.0" r="2.3" class="pt"/>
+  <text x="100.0" y="27.0" class="lbl">S</text>
+  <circle cx="105.0" cy="170.0" r="2.3" class="pt"/>
+  <text x="111.0" y="166.0" class="lbl">A</text>
+  <circle cx="45.0" cy="215.0" r="2.3" class="pt"/>
+  <text x="31.0" y="227.0" class="lbl">B</text>
+  <circle cx="185.0" cy="215.0" r="2.3" class="pt"/>
+  <text x="191.0" y="227.0" class="lbl">C</text>
+  <circle cx="245.0" cy="170.0" r="2.3" class="pt"/>
+  <text x="253.0" y="174.0" class="lbl">D</text>
+  <circle cx="145.0" cy="192.5" r="2.3" class="pt"/>
+  <text x="141.0" y="207.5" class="lbl">O</text>
+  <circle cx="145.0" cy="125.0" r="2.3" class="pt"/>
+  <text x="153.0" y="121.0" class="lbl">M</text>
+
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 155" width="280" height="155">
+  <rect width="280" height="155" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <!-- Origin O=(35,130), v0=(245,130), dv=(-60,-35) -->
+  <!-- v1=(185,95), v2=(125,60), v3=(65,25) -->
+  <line x1="35" y1="130" x2="245" y2="130" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="35" y1="130" x2="185" y2="95" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="35" y1="130" x2="125" y2="60" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="35" y1="130" x2="65" y2="25" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr)"/>
+  <!-- Delta v segments -->
+  <line x1="245" y1="130" x2="185" y2="95" stroke="#0f766e" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="185" y1="95" x2="125" y2="60" stroke="#0f766e" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="125" y1="60" x2="65" y2="25" stroke="#0f766e" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="135" y="147" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">v&#8407;<tspan dy="3" font-size="10">0</tspan></text>
+  <text x="115" y="106" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">v&#8407;<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="72" y="88" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">v&#8407;<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="28" y="75" font-family="serif" font-style="italic" font-size="14" fill="#1d4ed8">v&#8407;<tspan dy="3" font-size="10">3</tspan></text>
+  <text x="220" y="107" font-family="serif" font-style="italic" font-size="13" fill="#0f766e">&#916;v&#8407;</text>
+  <text x="160" y="72" font-family="serif" font-style="italic" font-size="13" fill="#0f766e">&#916;v&#8407;</text>
+  <text x="98" y="34" font-family="serif" font-style="italic" font-size="13" fill="#0f766e">&#916;v&#8407;</text>
+</svg>

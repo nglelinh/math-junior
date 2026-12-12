@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 190" width="160" height="190">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .lbl { font-style: italic; }
+    .sub { font-size: 10px; font-style: normal; }
+    .cap { font-family: Arial, sans-serif; font-size: 12px; fill: #334155; }
+    line, circle, polygon, polyline, path, rect { stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <line x1="30" y1="25" x2="130" y2="25" stroke="#1e293b" stroke-width="2.2"/>
+  <path d="M 35 25 L 42 18 M 50 25 L 57 18 M 65 25 L 72 18 M 80 25 L 87 18 M 95 25 L 102 18 M 110 25 L 117 18 M 122 25 L 129 18" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="72" y1="25" x2="72" y2="152" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="88" y1="25" x2="88" y2="152" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="72" cy="160" r="8" fill="#334155" stroke="#0f172a" stroke-width="1.3"/>
+  <circle cx="88" cy="160" r="8" fill="#334155" stroke="#0f172a" stroke-width="1.3"/>
+  <text x="52" y="165" class="lbl">m<tspan class="sub" dy="3">1</tspan></text>
+  <text x="100" y="165" class="lbl">m<tspan class="sub" dy="3">2</tspan></text>
+
+</svg>

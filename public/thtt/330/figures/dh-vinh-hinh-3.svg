@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <style>
+    .s { fill: none; stroke: #be123c; stroke-width: 1.5; }
+    .l { fill: none; stroke: #be123c; stroke-width: 1.1; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect width="280" height="220" fill="#ffffff"/>
+  <!-- A=(140,85), radius r=48 => B=(140,181), D=(236,85), E=(44,85) -->
+  <!-- Line xy at y=195, H=(140,195), M=(210,195) -->
+  <!-- AM vector=(70,110), len=130.38. AB*AH = 96*110 = 10560 => AI = 10560/130.38 = 81.0 => I=(140+70*81/130.38, 85+110*81/130.38)=(183.5, 153.3) -->
+  <!-- K rotated -90 deg from I around A: AI=(43.5, 68.3) => AK=(68.3, -43.5) => K=(208.3, 41.5) -->
+  <circle class="s" cx="140" cy="133" r="48"/>
+  <circle class="s" cx="188" cy="85" r="48"/>
+  <circle class="s" cx="92" cy="85" r="48"/>
+  <line class="s" x1="25" y1="85" x2="255" y2="85"/>
+  <line class="s" x1="140" y1="45" x2="140" y2="195"/>
+  <line class="s" x1="65" y1="195" x2="255" y2="195"/>
+  <line class="l" x1="140" y1="85" x2="210" y2="195"/>
+  <line class="l" x1="140" y1="181" x2="183.5" y2="153.3"/>
+  <line class="l" x1="140" y1="85" x2="208.3" y2="41.5"/>
+  <line class="l" x1="236" y1="85" x2="208.3" y2="41.5"/>
+  <text x="128" y="78" class="lbl">A</text>
+  <text x="128" y="185" class="lbl">B</text>
+  <text x="136" y="210" class="lbl">H</text>
+  <text x="210" y="210" class="lbl">M</text>
+  <text x="65" y="210" class="lbl">x</text>
+  <text x="252" y="210" class="lbl">y</text>
+  <text x="188" y="158" class="lbl">I</text>
+  <text x="210" y="36" class="lbl">K</text>
+  <text x="240" y="80" class="lbl">D</text>
+  <text x="30" y="80" class="lbl">E</text>
+  <text x="102" y="185" class="lbl">γ</text>
+  <text x="172" y="32" class="lbl">γ<tspan dy="2" font-size="9">1</tspan></text>
+  <text x="95" y="32" class="lbl">γ<tspan dy="2" font-size="9">2</tspan></text>
+</svg>

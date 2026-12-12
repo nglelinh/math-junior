@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 150" font-family="serif" font-size="14">
+  <circle cx="85" cy="75" r="56" fill="#f7b7c6" opacity="0.7" stroke="#a31f34" stroke-width="1.6"/>
+  <line x1="85" y1="75" x2="178" y2="75" stroke="#a31f34" stroke-width="1.5"/>
+  <circle cx="85" cy="75" r="2.5" fill="#a31f34"/>
+  <circle cx="122" cy="75" r="2.5" fill="#a31f34"/>
+  <circle cx="141" cy="75" r="2.5" fill="#a31f34"/>
+  <circle cx="168" cy="75" r="2.5" fill="#a31f34"/>
+  <text x="79" y="68" font-style="italic">O</text>
+  <text x="108" y="68" font-style="italic">r</text>
+  <text x="117" y="92" font-style="italic">M</text>
+  <text x="145" y="68" font-style="italic">A</text>
+  <text x="164" y="92" font-style="italic">N</text>
+</svg>

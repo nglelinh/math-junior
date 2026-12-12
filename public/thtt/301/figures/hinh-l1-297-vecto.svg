@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 230" width="250" height="230">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .bold { font-weight: bold; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a1a1a"/>
+  </marker>
+  <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#c0392b"/>
+  </marker>
+  <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f618d"/>
+  </marker>
+</defs>
+
+  <!-- Horizontal axis I -->
+  <line x1="65" y1="155" x2="225" y2="155" stroke="#c0392b" stroke-width="1.5" marker-end="url(#arr-r)"/>
+  <text x="218" y="172" class="it">I</text>
+  <!-- U_L upward -->
+  <line x1="65" y1="155" x2="65" y2="28" stroke="#c0392b" stroke-width="1.5" marker-end="url(#arr-r)"/>
+  <text x="38" y="34" class="it">U<tspan dy="4" class="sm">L</tspan></text>
+  <!-- U_C downward -->
+  <line x1="65" y1="155" x2="65" y2="195" stroke="#c0392b" stroke-width="1.5" marker-end="url(#arr-r)"/>
+  <text x="38" y="198" class="it">U<tspan dy="4" class="sm">C</tspan></text>
+  <!-- U_r and U_R -->
+  <line x1="65" y1="155" x2="115" y2="155" stroke="#c0392b" stroke-width="2" marker-end="url(#arr-r)"/>
+  <text x="96" y="147" class="it sm">Uᵣ</text>
+  <line x1="115" y1="155" x2="195" y2="155" stroke="#c0392b" stroke-width="2" marker-end="url(#arr-r)"/>
+  <text x="172" y="147" class="it sm">Uʀ</text>
+  <!-- U_MD (from O to (115, 28)) -->
+  <line x1="65" y1="155" x2="115" y2="28" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr-r)"/>
+  <line x1="65" y1="28" x2="115" y2="28" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="115" y1="155" x2="115" y2="28" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="96" y="20" class="it sm">U<tspan dy="3">MD</tspan></text>
+  <!-- U_DN (from O to (195, 195)) -->
+  <line x1="65" y1="155" x2="195" y2="195" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arr-r)"/>
+  <line x1="65" y1="195" x2="195" y2="195" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="195" y1="155" x2="195" y2="195" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="186" y="213" class="it sm">U<tspan dy="3">DN</tspan></text>
+  <!-- U_MN = U_MD + U_DN: (115+130=245 -> scale down: let U_DN=(160,185), U_MD=(100,45)) -->
+  <line x1="65" y1="155" x2="215" y2="68" stroke="#1f618d" stroke-width="1.6" marker-end="url(#arr-b)"/>
+  <line x1="115" y1="28" x2="215" y2="68" stroke="#7f8c8d" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="195" y1="195" x2="215" y2="68" stroke="#7f8c8d" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="165" y="72" class="it sm">U<tspan dy="3">MN</tspan></text>
+  <!-- Angle labels -->
+  <text x="78" y="148" class="it sm">φ₁</text>
+  <text x="115" y="169" class="it sm">φ₂</text>
+  <text x="135" y="147" class="it sm">α</text>
+
+</svg>

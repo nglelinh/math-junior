@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 206">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .green { stroke: #16a34a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+    <circle cx="28" cy="28" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="58" cy="28" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="88" cy="28" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="118" cy="28" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="148" cy="28" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="178" cy="28" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="208" cy="28" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="28" cy="58" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="58" cy="58" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="88" cy="58" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="118" cy="58" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="148" cy="58" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="178" cy="58" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="208" cy="58" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="28" cy="88" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="58" cy="88" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="88" cy="88" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="118" cy="88" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="148" cy="88" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="178" cy="88" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="208" cy="88" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="28" cy="118" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="58" cy="118" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="88" cy="118" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="118" cy="118" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="148" cy="118" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="178" cy="118" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="208" cy="118" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="28" cy="148" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="58" cy="148" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="88" cy="148" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="118" cy="148" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="148" cy="148" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="178" cy="148" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="208" cy="148" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="28" cy="178" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="58" cy="178" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="88" cy="178" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="118" cy="178" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="148" cy="178" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="178" cy="178" r="8" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <circle cx="208" cy="178" r="8" fill="#0284c7" stroke="#0284c7" stroke-width="1.4"/>
+  <polyline points="43,13 43,43 73,43 73,73 103,73 103,103 133,103 133,133 163,133 163,163 193,163 193,193" class="green" stroke-width="1.8"/>
+</svg>

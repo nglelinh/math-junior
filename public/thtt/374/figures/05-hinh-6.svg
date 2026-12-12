@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 232" width="265" height="232">
+  <style>
+    .ln { stroke: #1e3a5f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln2 { stroke: #0d9488; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln3 { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.25; stroke-dasharray: 4 3; fill: none; }
+    .ax { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lblr { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .sub { font-size: 10px; }
+  </style>
+  <rect width="265" height="232" fill="#ffffff"/>
+  <polygon points="130.0,24.0 46.0,169.5 214.0,169.5" class="ln"/>
+  <line x1="214.0" y1="169.5" x2="219.4" y2="178.9" class="dash"/>
+  <line x1="46.0" y1="169.5" x2="63.6" y2="139.1" class="dash"/>
+  <line x1="176.0" y1="204.0" x2="176.0" y2="169.5" class="ln3"/>
+  <line x1="176.0" y1="204.0" x2="219.4" y2="178.9" class="ln3"/>
+  <line x1="176.0" y1="204.0" x2="63.6" y2="139.1" class="ln3"/>
+  <line x1="130.0" y1="121.0" x2="176.0" y2="169.5" class="ln2"/>
+  <line x1="130.0" y1="121.0" x2="219.4" y2="178.9" class="ln2"/>
+  <line x1="130.0" y1="121.0" x2="63.6" y2="139.1" class="ln2"/>
+  <circle cx="130.0" cy="24.0" r="2.0" class="pt"/>
+  <circle cx="46.0" cy="169.5" r="2.0" class="pt"/>
+  <circle cx="214.0" cy="169.5" r="2.0" class="pt"/>
+  <circle cx="130.0" cy="121.0" r="2.0" class="pt"/>
+  <circle cx="176.0" cy="204.0" r="2.0" class="pt"/>
+  <circle cx="176.0" cy="169.5" r="2.0" class="pt"/>
+  <circle cx="219.4" cy="178.9" r="2.0" class="pt"/>
+  <circle cx="63.6" cy="139.1" r="2.0" class="pt"/>
+  <text x="125.0" y="17.0" class="lbl">A</text>
+  <text x="31.0" y="174.5" class="lbl">B</text>
+  <text x="220.0" y="172.5" class="lbl">C</text>
+  <text x="126.0" y="113.0" class="lbl">O</text>
+  <text x="172.0" y="220.0" class="lbl">M</text>
+  <text x="164.0" y="183.5" class="lbl">M<tspan dy='3' class='sub'>a</tspan></text>
+  <text x="224.4" y="184.9" class="lbl">M<tspan dy='3' class='sub'>b</tspan></text>
+  <text x="41.6" y="137.1" class="lbl">M<tspan dy='3' class='sub'>c</tspan></text>
+
+</svg>

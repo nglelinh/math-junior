@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230">
+  <style>
+    .wire { fill: none; stroke: #1d4e89; stroke-width: 1.6; }
+    .res { fill: #ffffff; stroke: #1d4e89; stroke-width: 1.6; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #1a2433; }
+  </style>
+  <!-- Main horizontal line A(45,80) to B(335,80) with C1, M, C2, N, C3 -->
+  <line class="wire" x1="45" y1="80" x2="90" y2="80"/>
+  <line class="wire" x1="90" y1="68" x2="90" y2="92"/>
+  <line class="wire" x1="98" y1="68" x2="98" y2="92"/>
+  <line class="wire" x1="98" y1="80" x2="184" y2="80"/>
+  <line class="wire" x1="184" y1="68" x2="184" y2="92"/>
+  <line class="wire" x1="192" y1="68" x2="192" y2="92"/>
+  <line class="wire" x1="192" y1="80" x2="274" y2="80"/>
+  <line class="wire" x1="274" y1="68" x2="274" y2="92"/>
+  <line class="wire" x1="282" y1="68" x2="282" y2="92"/>
+  <line class="wire" x1="282" y1="80" x2="335" y2="80"/>
+  <!-- Top branch M(142,80) -> up to y=36 -> R -> K1 -> B(315,80) -->
+  <polyline class="wire" points="142,80 142,36 196,36"/>
+  <rect class="res" x="196" y="29" width="44" height="14"/>
+  <line class="wire" x1="240" y1="36" x2="268" y2="36"/>
+  <!-- Switch K1 -->
+  <line class="wire" x1="268" y1="36" x2="290" y2="26"/>
+  <polyline class="wire" points="292,36 315,36 315,80"/>
+  <!-- Middle branch A(65,80) -> down to y=120 -> R -> K2 -> N(228,80) -->
+  <polyline class="wire" points="65,80 65,120 110,120"/>
+  <rect class="res" x="110" y="113" width="44" height="14"/>
+  <line class="wire" x1="154" y1="120" x2="178" y2="120"/>
+  <!-- Switch K2 -->
+  <line class="wire" x1="178" y1="120" x2="200" y2="110"/>
+  <polyline class="wire" points="202,120 228,120 228,80"/>
+  <!-- C4 branch at y=162 -->
+  <line class="wire" x1="45" y1="80" x2="45" y2="162"/>
+  <line class="wire" x1="335" y1="80" x2="335" y2="204"/>
+  <line class="wire" x1="45" y1="162" x2="184" y2="162"/>
+  <line class="wire" x1="184" y1="150" x2="184" y2="174"/>
+  <line class="wire" x1="192" y1="150" x2="192" y2="174"/>
+  <line class="wire" x1="192" y1="162" x2="335" y2="162"/>
+  <!-- Bottom branch with switch K and source U -->
+  <line class="wire" x1="45" y1="162" x2="45" y2="178"/>
+  <line class="wire" x1="45" y1="178" x2="55" y2="196"/>
+  <polyline class="wire" points="45,198 45,204 182,204"/>
+  <!-- Battery U -->
+  <line stroke="#b83227" stroke-width="1.8" x1="182" y1="192" x2="182" y2="216"/>
+  <line stroke="#b83227" stroke-width="3.0" x1="192" y1="198" x2="192" y2="210"/>
+  <line class="wire" x1="192" y1="204" x2="335" y2="204"/>
+  <!-- Labels -->
+  <text class="lbl" x="30" y="84">A</text>
+  <text class="lbl" x="342" y="84">B</text>
+  <text class="lbl" x="136" y="96">M</text>
+  <text class="lbl" x="223" y="68">N</text>
+  <text class="lbl" x="72" y="70">C<tspan dy="3" font-size="10">1</tspan></text>
+  <text class="lbl" x="160" y="70">C<tspan dy="3" font-size="10">2</tspan></text>
+  <text class="lbl" x="290" y="70">C<tspan dy="3" font-size="10">3</tspan></text>
+  <text class="lbl" x="162" y="152">C<tspan dy="3" font-size="10">4</tspan></text>
+  <text class="lbl" x="212" y="23">R</text>
+  <text class="lbl" x="275" y="22">K<tspan dy="3" font-size="10">1</tspan></text>
+  <text class="lbl" x="126" y="142">R</text>
+  <text class="lbl" x="186" y="142">K<tspan dy="3" font-size="10">2</tspan></text>
+  <text class="lbl" x="26" y="194">K</text>
+  <text class="lbl" x="182" y="226">U</text>
+</svg>

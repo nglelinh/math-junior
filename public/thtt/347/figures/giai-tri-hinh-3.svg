@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect x="10" y="10" width="180" height="180" fill="#fff" stroke="#0088aa" stroke-width="1.8"/>
+  <!-- Vertical solid lines dividing 4 columns -->
+  <line x1="55" y1="10" x2="55" y2="190" stroke="#0088aa" stroke-width="1.6"/>
+  <line x1="100" y1="10" x2="100" y2="190" stroke="#0088aa" stroke-width="1.6"/>
+  <line x1="145" y1="10" x2="145" y2="190" stroke="#0088aa" stroke-width="1.6"/>
+  <!-- Middle horizontal solid line -->
+  <line x1="10" y1="100" x2="190" y2="100" stroke="#0088aa" stroke-width="1.6"/>
+  <!-- Dashed lines inside dominos -->
+  <line x1="10" y1="55" x2="190" y2="55" stroke="#0088aa" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="10" y1="145" x2="190" y2="145" stroke="#0088aa" stroke-width="1.3" stroke-dasharray="5,4"/>
+</svg>

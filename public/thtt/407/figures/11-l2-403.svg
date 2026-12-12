@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 5 110 225" width="100%">
+  <style>
+    .ln { stroke: #1a237e; stroke-width: 1.4; fill: none; }
+    .ln-thin { stroke: #1a237e; stroke-width: 0.9; fill: none; }
+    .ln-dash { stroke: #1a237e; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .ln-red { stroke: #b71c1c; stroke-width: 1.4; fill: none; }
+    .ln-red-thin { stroke: #b71c1c; stroke-width: 0.95; fill: none; }
+    .pt { fill: #1a237e; }
+    .pt-red { fill: #b71c1c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; font-style: italic; fill: #111; }
+  </style>
+  <line x1="45" y1="28" x2="95" y2="28" class="ln-red"/>
+  <line x1="48" y1="28" x2="54" y2="22" class="ln-red-thin"/>
+  <line x1="56" y1="28" x2="62" y2="22" class="ln-red-thin"/>
+  <line x1="64" y1="28" x2="70" y2="22" class="ln-red-thin"/>
+  <line x1="72" y1="28" x2="78" y2="22" class="ln-red-thin"/>
+  <line x1="80" y1="28" x2="86" y2="22" class="ln-red-thin"/>
+  <line x1="88" y1="28" x2="94" y2="22" class="ln-red-thin"/>
+
+  <path d="M 70 28 L 70 36 L 77 40.0 L 63 44.0 L 77 48.0 L 63 52.0 L 77 56.0 L 63 60.0 L 77 64.0 L 63 68.0 L 77 72.0 L 63 76.0 L 77 80.0 L 63 84.0 L 77 88.0 L 63 92.0 L 70 92 L 70 100" class="ln-red"/>
+  <circle cx="70" cy="108" r="8" fill="#c62828"/>
+  <path d="M 70 116 L 70 124 L 77 127.7 L 63 131.4 L 77 135.1 L 63 138.9 L 77 142.6 L 63 146.3 L 77 150.0 L 63 153.7 L 77 157.4 L 63 161.1 L 77 164.9 L 63 168.6 L 77 172.3 L 63 176.0 L 70 176 L 70 184" class="ln-red"/>
+  <circle cx="70" cy="192" r="8" fill="#c62828"/>
+  <line x1="30" y1="200" x2="110" y2="200" class="ln-red"/>
+  <line x1="33" y1="200" x2="27" y2="206" class="ln-red-thin"/>
+  <line x1="41" y1="200" x2="35" y2="206" class="ln-red-thin"/>
+  <line x1="49" y1="200" x2="43" y2="206" class="ln-red-thin"/>
+  <line x1="57" y1="200" x2="51" y2="206" class="ln-red-thin"/>
+  <line x1="65" y1="200" x2="59" y2="206" class="ln-red-thin"/>
+  <line x1="73" y1="200" x2="67" y2="206" class="ln-red-thin"/>
+  <line x1="81" y1="200" x2="75" y2="206" class="ln-red-thin"/>
+  <line x1="89" y1="200" x2="83" y2="206" class="ln-red-thin"/>
+  <line x1="97" y1="200" x2="91" y2="206" class="ln-red-thin"/>
+  <line x1="105" y1="200" x2="99" y2="206" class="ln-red-thin"/>
+
+  <text x="65.0" y="18.0" class="lbl">A</text>
+  <text x="65.0" y="220.0" class="lbl">B</text>
+  <text x="85.0" y="68.0" class="lbl">L₁</text>
+  <text x="85.0" y="154.0" class="lbl">L₂</text>
+  <text x="85.0" y="112.0" class="lbl-rm">(I)</text>
+  <text x="85.0" y="195.0" class="lbl-rm">(II)</text>
+</svg>

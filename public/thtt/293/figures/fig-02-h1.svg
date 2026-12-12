@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300" height="210">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <line x1="35" y1="170" x2="275" y2="170" class="line"/>
+  <line x1="35" y1="170" x2="185" y2="25" class="line"/>
+  <line x1="35" y1="170" x2="245" y2="75" class="line"/>
+  <!-- Rhombus ODIE: O=(35,170), D=(110,170), E=(89,118), I=(164,118) -->
+  <line x1="110" y1="170" x2="164" y2="118" class="line"/>
+  <line x1="89" y1="118" x2="164" y2="118" class="line"/>
+  <!-- Line d through I=(164,118): N=(125,83), M=(235,170) -->
+  <line x1="95" y1="56" x2="255" y2="186" class="accent"/>
+  <path d="M 65,170 A 30,30 0 0,0 62,158" class="thin"/>
+  <path d="M 62,158 A 30,30 0 0,0 56,149" class="thin"/>
+  <text x="26" y="185" class="it">O</text>
+  <text x="106" y="186" class="it">D</text>
+  <text x="228" y="186" class="it">M</text>
+  <text x="268" y="164" class="it">x</text>
+  <text x="188" y="34" class="it">y</text>
+  <text x="242" y="70" class="it">t</text>
+  <text x="74" y="116" class="it">E</text>
+  <text x="168" y="112" class="it">I</text>
+  <text x="128" y="78" class="it">N</text>
+  <text x="95" y="52" class="it">d</text>
+  <text x="150" y="204" text-anchor="middle" class="it">Hình 1</text>
+
+</svg>

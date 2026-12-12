@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 180" width="315" height="180">
+<defs>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="40.0" y1="35.0" x2="40.0" y2="115.0" class="blue"/>
+<line x1="205.0" y1="35.0" x2="205.0" y2="115.0" class="blue"/>
+<line x1="40.0" y1="35.0" x2="205.0" y2="35.0" class="blue"/>
+<rect x="62" y="27" width="36" height="16" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><text x="80.0" y="40.0" class="txt" text-anchor="middle">1</text>
+<rect x="144" y="27" width="36" height="16" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><text x="162.0" y="40.0" class="txt" text-anchor="middle">2</text>
+<line x1="40.0" y1="75.0" x2="205.0" y2="75.0" class="blue"/>
+<rect x="62" y="67" width="36" height="16" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><text x="80.0" y="80.0" class="txt" text-anchor="middle">3</text>
+<rect x="144" y="67" width="36" height="16" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><text x="162.0" y="80.0" class="txt" text-anchor="middle">4</text>
+<line x1="40.0" y1="115.0" x2="205.0" y2="115.0" class="blue"/>
+<rect x="62" y="107" width="36" height="16" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><text x="80.0" y="120.0" class="txt" text-anchor="middle">5</text>
+<rect x="144" y="107" width="36" height="16" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><text x="162.0" y="120.0" class="txt" text-anchor="middle">6</text>
+<line x1="205.0" y1="75.0" x2="290.0" y2="75.0" class="blue"/>
+<rect x="228" y="67" width="36" height="16" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><text x="246.0" y="80.0" class="txt" text-anchor="middle">7</text>
+<line x1="40.0" y1="75.0" x2="20.0" y2="75.0" class="blue"/>
+<line x1="20.0" y1="75.0" x2="20.0" y2="148.0" class="blue"/>
+<line x1="20.0" y1="148.0" x2="132.0" y2="148.0" class="blue"/>
+<line x1="290.0" y1="75.0" x2="290.0" y2="148.0" class="blue"/>
+<line x1="290.0" y1="148.0" x2="178.0" y2="148.0" class="blue"/>
+<circle cx="132.0" cy="148.0" r="3" class="dot"/>
+<circle cx="178.0" cy="148.0" r="3" class="dot"/>
+<circle cx="121.0" cy="35.0" r="3" class="dot"/>
+<circle cx="205.0" cy="75.0" r="3" class="dot"/>
+<text x="121.0" y="20.0" class="lbl" text-anchor="middle">C</text>
+<text x="216.0" y="60.0" class="lbl" text-anchor="middle">D</text>
+<text x="132.0" y="168.0" class="lbl" text-anchor="middle">A</text>
+<text x="178.0" y="168.0" class="lbl" text-anchor="middle">B</text>
+<text x="155.0" y="152.0" class="lbl" text-anchor="middle">U</text>
+</svg>

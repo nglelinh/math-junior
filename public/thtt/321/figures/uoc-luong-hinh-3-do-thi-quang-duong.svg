@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 185" width="460" height="185">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .ln-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-green { stroke: #16a34a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .txt-it { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- 3a -->
+  <line x1="35" y1="145" x2="205" y2="145" class="ln" marker-end="url(#arr3)"/>
+  <line x1="35" y1="145" x2="35" y2="25" class="ln" marker-end="url(#arr3)"/>
+  <polyline points="35,145 105,65 185,65" class="ln-blue"/>
+  <text x="22" y="120" class="txt-sm" transform="rotate(-90 22,120)">quãng đường</text>
+  <text x="135" y="162" class="txt-sm">thời gian</text>
+  <text x="48" y="102" class="txt-sm" transform="rotate(-48 48,102)">vận tốc đều</text>
+  <text x="128" y="57" class="txt-sm">nghỉ</text>
+  <text x="95" y="178" class="txt-it">Hình 3a</text>
+  <!-- 3b -->
+  <line x1="265" y1="145" x2="435" y2="145" class="ln" marker-end="url(#arr3)"/>
+  <line x1="265" y1="145" x2="265" y2="25" class="ln" marker-end="url(#arr3)"/>
+  <path d="M 265,145 C 315,142 365,100 415,45" class="ln-blue"/>
+  <text x="252" y="120" class="txt-sm" transform="rotate(-90 252,120)">quãng đường</text>
+  <text x="365" y="162" class="txt-sm">thời gian</text>
+  <text x="300" y="112" class="txt-sm" transform="rotate(-35 300,112)">vận tốc thay đổi</text>
+  <text x="325" y="178" class="txt-it">Hình 3b</text>
+
+</svg>

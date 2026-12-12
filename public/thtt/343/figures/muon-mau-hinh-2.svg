@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 236" width="240" height="236">
+<style>
+  .ln { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln2 { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .ln-thin { stroke: #334155; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+  .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .ax { stroke: #334155; stroke-width: 1.3; fill: none; }
+  .pt { fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txtr { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="78" y="20" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="106" y="20" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="134" y="20" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="78" y="48" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="106" y="48" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="134" y="48" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="22" y="76" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="50" y="76" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="78" y="76" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="106" y="76" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="134" y="76" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="162" y="76" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="190" y="76" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="22" y="104" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="50" y="104" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="78" y="104" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="106" y="104" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="134" y="104" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="162" y="104" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="190" y="104" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="22" y="132" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="50" y="132" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="78" y="132" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="106" y="132" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="134" y="132" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="162" y="132" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="190" y="132" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="78" y="160" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="106" y="160" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="134" y="160" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="78" y="188" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<rect x="106" y="188" width="28" height="28" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<rect x="134" y="188" width="28" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2"/>
+<polyline points="120.0,34.0 92.0,90.0 36.0,118.0 92.0,146.0 120.0,202.0 148.0,146.0 204.0,118.0 148.0,90.0 120.0,34.0" class="ln2"/>
+<text x="108.0" y="32.0" class="txt">A</text>
+<text x="24.0" y="123.0" class="txt">B</text>
+<text x="108.0" y="210.0" class="txt">C</text>
+<text x="209.0" y="122.0" class="txt">D</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 140" font-family="serif">
+  <polygon points="42.0,30.0 98.0,30.0 98.0,86.0 42.0,86.0" fill="none" stroke="#2c3e50" stroke-width="1.4"/>
+<polygon points="42.0,30.0 70.0,16.0 98.0,30.0 112.0,58.0 98.0,86.0 70.0,100.0 42.0,86.0 28.0,58.0" fill="none" stroke="#2c3e50" stroke-width="1.2"/>
+<circle cx="42.0" cy="30.0" r="6.5" fill="#e74c3c" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="70.0" cy="16.0" r="6.5" fill="#29b6f6" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="98.0" cy="30.0" r="6.5" fill="#f1c40f" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="112.0" cy="58.0" r="6.5" fill="#4a235a" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="98.0" cy="86.0" r="6.5" fill="#29b6f6" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="70.0" cy="100.0" r="6.5" fill="#e74c3c" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="42.0" cy="86.0" r="6.5" fill="#4a235a" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="28.0" cy="58.0" r="6.5" fill="#f1c40f" stroke="#2c3e50" stroke-width="0.9"/>
+  <polygon points="182.0,30.0 238.0,30.0 238.0,86.0 182.0,86.0" fill="none" stroke="#2c3e50" stroke-width="1.4"/>
+<polygon points="182.0,30.0 210.0,16.0 238.0,30.0 252.0,58.0 238.0,86.0 210.0,100.0 182.0,86.0 168.0,58.0" fill="none" stroke="#2c3e50" stroke-width="1.2"/>
+<circle cx="182.0" cy="30.0" r="6.5" fill="#e74c3c" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="210.0" cy="16.0" r="6.5" fill="#4a235a" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="238.0" cy="30.0" r="6.5" fill="#f1c40f" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="252.0" cy="58.0" r="6.5" fill="#e74c3c" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="238.0" cy="86.0" r="6.5" fill="#29b6f6" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="210.0" cy="100.0" r="6.5" fill="#f1c40f" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="182.0" cy="86.0" r="6.5" fill="#4a235a" stroke="#2c3e50" stroke-width="0.9"/>
+<circle cx="168.0" cy="58.0" r="6.5" fill="#29b6f6" stroke="#2c3e50" stroke-width="0.9"/>
+  <text x="140" y="130" text-anchor="middle" font-style="italic" font-size="13">Hình 3</text>
+</svg>

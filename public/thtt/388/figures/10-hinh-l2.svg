@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 175" width="280" height="175">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .right { stroke: #334155; stroke-width: 1.1; fill: none; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+</style>
+<rect width="280" height="175" fill="#ffffff"/>
+
+  <!-- Principal axis -->
+  <line class="line" x1="15" y1="88" x2="250" y2="88"/>
+  <!-- Converging lens -->
+  <line class="accent" x1="120" y1="20" x2="120" y2="156"/>
+  <polyline class="accent" points="115,28 120,20 125,28"/>
+  <polyline class="accent" points="115,148 120,156 125,148"/>
+  <!-- Plane mirror G -->
+  <line stroke="#1e293b" stroke-width="2.2" x1="250" y1="22" x2="250" y2="154"/>
+  <line class="right" x1="250" y1="30" x2="256" y2="24"/>
+  <line class="right" x1="250" y1="50" x2="256" y2="44"/>
+  <line class="right" x1="250" y1="70" x2="256" y2="64"/>
+  <line class="right" x1="250" y1="90" x2="256" y2="84"/>
+  <line class="right" x1="250" y1="110" x2="256" y2="104"/>
+  <line class="right" x1="250" y1="130" x2="256" y2="124"/>
+  <line class="right" x1="250" y1="150" x2="256" y2="144"/>
+  <!-- Object AB at F (x=55) and image A'B' -->
+  <line class="accent" x1="55" y1="88" x2="55" y2="54"/>
+  <line class="accent" x1="55" y1="88" x2="55" y2="122"/>
+  <!-- Rays -->
+  <polyline class="line" points="55,54 120,54 250,122 120,145 55,122"/>
+  <polyline class="line" points="55,54 120,88 250,122"/>
+  <polyline class="dash" points="250,122 120,88 55,122"/>
+  <text class="lbl" x="42" y="52">B</text>
+  <text class="lbl" x="40" y="84">A</text>
+  <text class="lbl" x="40" y="102">F</text>
+  <text class="lbl" x="58" y="102">A'</text>
+  <text class="lbl" x="58" y="128">B'</text>
+  <text class="lbl" x="108" y="102">O</text>
+  <text class="lbl" x="182" y="82">F'</text>
+  <text class="lbl" x="234" y="162">G</text>
+
+</svg>

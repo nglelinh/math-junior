@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 210">
+  <rect width="330" height="210" fill="#ffffff"/>
+  <g stroke="#b8255f" stroke-width="1.6" fill="none">
+    <!-- Quadrilateral ABCD & extensions to E -->
+    <line x1="40" y1="30" x2="280" y2="121.8"/>
+    <line x1="90" y1="180" x2="280" y2="121.8"/>
+    <line x1="40" y1="30" x2="90" y2="180"/>
+    <line x1="210" y1="95" x2="204" y2="145.1"/>
+    <!-- Diagonals AC, BD -->
+    <line x1="40" y1="30" x2="204" y2="145.1" stroke-width="1.2"/>
+    <line x1="90" y1="180" x2="210" y2="95" stroke-width="1.2"/>
+    <!-- Triangle EIJ -->
+    <polygon points="280,121.8 122,87.5 150,137.5" fill="#fce7f3" fill-opacity="0.45" stroke="#b8255f" stroke-width="1.6"/>
+  </g>
+  <g fill="#b8255f" font-family="serif" font-size="14" font-style="italic">
+    <text x="26" y="32">A</text>
+    <text x="82" y="198">B</text>
+    <text x="200" y="164">C</text>
+    <text x="212" y="88">D</text>
+    <text x="288" y="126">E</text>
+    <text x="122" y="79">I</text>
+    <text x="140" y="148">J</text>
+  </g>
+</svg>

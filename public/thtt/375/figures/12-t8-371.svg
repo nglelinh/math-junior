@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; }
+  .line { stroke: #1a2332; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.0; fill: none; stroke-dasharray: 4 3; }
+  .accent { stroke: #0d6efd; stroke-width: 1.5; fill: none; }
+  .red { stroke: #c62828; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2332; }
+  .fill-soft { fill: #e8f1fb; stroke: #1a2332; stroke-width: 1.3; }
+</style>
+
+  <!-- Center O(120,126), R=55 -->
+  <circle class="line" cx="120" cy="126" r="55"/>
+  <!-- Triangle ABC roughly equilateral-like surrounding circle -->
+  <polygon class="line" points="108,20 26,184 214,184"/>
+  <!-- 6 points on circle: D(82,86), E(136,74), F(172,115), G(155,170), H(96,176), K(66,118) -->
+  <line class="accent" x1="82" y1="86" x2="136" y2="74"/>
+  <line class="accent" x1="172" y1="115" x2="155" y2="170"/>
+  <line class="accent" x1="96" y1="176" x2="66" y2="118"/>
+  <line class="thin" x1="66" y1="118" x2="172" y2="115"/>
+  <line class="thin" x1="120" y1="126" x2="82" y2="86"/>
+  <line class="thin" x1="120" y1="126" x2="136" y2="74"/>
+  <line class="thin" x1="120" y1="126" x2="66" y2="118"/>
+  <line class="thin" x1="120" y1="126" x2="108" y2="20"/>
+  <line class="thin" x1="120" y1="126" x2="26" y2="184"/>
+  <line class="thin" x1="120" y1="126" x2="214" y2="184"/>
+  <circle class="pt" cx="120" cy="126" r="2.2"/>
+  <text x="104" y="15">A</text>
+  <text x="218" y="192">B</text>
+  <text x="14" y="192">C</text>
+  <text x="66" y="84">D</text>
+  <text x="139" y="72">E</text>
+  <text x="177" y="116">F</text>
+  <text x="158" y="198">G</text>
+  <text x="89" y="198">H</text>
+  <text x="51" y="122">K</text>
+  <text x="125" y="124">O</text>
+  <text class="sm" x="92" y="116">R</text>
+
+</svg>

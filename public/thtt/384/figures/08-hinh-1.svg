@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <style>
+    .axis { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .curve { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .fill { fill: #cbd5e1; fill-opacity: 0.45; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+  </style>
+  <!-- Axes O(55,180) -->
+  <line x1="25" y1="180" x2="295" y2="180" class="axis"/>
+  <polygon points="298,180 290,176 290,184" fill="#1e293b"/>
+  <line x1="55" y1="205" x2="55" y2="20" class="axis"/>
+  <polygon points="55,17 51,25 59,25" fill="#1e293b"/>
+  <!-- Shaded region under curve y=f(x) from x=a(105) to x=b(245) -->
+  <path d="M 105,180 L 105,142 Q 185,140 245,55 L 245,180 Z" class="fill"/>
+  <path d="M 105,142 Q 185,140 245,55" class="curve"/>
+  <!-- Rectangles / guides -->
+  <line x1="55" y1="55" x2="245" y2="55" class="dash"/>
+  <line x1="55" y1="142" x2="105" y2="142" class="dash"/>
+  <line x1="105" y1="142" x2="105" y2="180" class="axis"/>
+  <line x1="245" y1="55" x2="245" y2="180" class="axis"/>
+  <text x="38" y="196" class="lbl">O</text>
+  <text x="285" y="198" class="lbl">x</text>
+  <text x="63" y="28" class="lbl">y</text>
+  <text x="102" y="198" class="lbl">a</text>
+  <text x="242" y="198" class="lbl">b</text>
+  <text x="18" y="146" class="lbl">f(a)</text>
+  <text x="18" y="59" class="lbl">f(b)</text>
+  <text x="90" y="175" class="lbl">A</text>
+  <text x="96" y="135" class="lbl">B</text>
+  <text x="250" y="54" class="lbl">C</text>
+  <text x="250" y="175" class="lbl">D</text>
+  <text x="61" y="50" class="lbl">E</text>
+  <text x="61" y="137" class="lbl">F</text>
+  <text x="150" y="112" class="lbl">y = f(x)</text>
+</svg>

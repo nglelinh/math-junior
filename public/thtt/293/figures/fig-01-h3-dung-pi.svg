@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 290" width="300" height="290">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a202c; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1e3a5f; }
+</style>
+
+  <!-- O=(115,195), R=48 -->
+  <circle cx="115" cy="195" r="48" class="line"/>
+  <line x1="60" y1="195" x2="235" y2="195" class="line"/>
+  <line x1="115" y1="30" x2="115" y2="255" class="line"/>
+  <!-- B=(115,50), N=(115,78), P=(115,147), Q=(115,243), A=(163,195), C=(67,195), M=(211,195) -->
+  <!-- G=(115, 195+27.7)=(115,222.7) approx -->
+  <line x1="115" y1="50" x2="163" y2="195" class="accent"/>
+  <line x1="115" y1="78" x2="211" y2="195" class="accent"/>
+  <line x1="115" y1="195" x2="149" y2="161" class="line"/>
+  <line x1="163" y1="195" x2="115" y2="243" class="line"/>
+  <line x1="67" y1="195" x2="115" y2="243" class="line"/>
+  <line x1="115" y1="195" x2="149" y2="161" class="line"/>
+  <path d="M 115,147 A 48,48 0 0,1 163,195" class="thin"/>
+  <text x="100" y="54" class="it">B</text>
+  <text x="98" y="84" class="it">N</text>
+  <text x="118" y="102" class="it sm">α</text>
+  <text x="98" y="145" class="it">P</text>
+  <text x="138" y="164" class="it">E</text>
+  <text x="100" y="191" class="it">O</text>
+  <text x="53" y="202" class="it">C</text>
+  <text x="148" y="211" class="it">D</text>
+  <text x="166" y="211" class="it">A</text>
+  <text x="210" y="211" class="it">M</text>
+  <text x="100" y="232" class="it">G</text>
+  <text x="120" y="255" class="it">Q</text>
+  <text x="150" y="278" text-anchor="middle" class="it">Hình 3</text>
+
+</svg>

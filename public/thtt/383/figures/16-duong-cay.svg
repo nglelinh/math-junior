@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 270" width="340" height="270">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-weight: bold; font-size: 15px; fill: #0f172a; }
+    .arr { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+  </style>
+  <rect x="70" y="14" width="204" height="202" rx="4" fill="#7f1d1d" stroke="#450a0a" stroke-width="1.5"/>
+  <circle cx="92" cy="34" r="3.4" fill="#fde047"/>
+  <circle cx="124" cy="34" r="3.4" fill="#fde047"/>
+  <circle cx="156" cy="34" r="3.4" fill="#fde047"/>
+  <circle cx="188" cy="34" r="3.4" fill="#fde047"/>
+  <circle cx="220" cy="34" r="3.4" fill="#fde047"/>
+  <circle cx="252" cy="34" r="3.4" fill="#fde047"/>
+  <circle cx="92" cy="66" r="3.4" fill="#fde047"/>
+  <circle cx="124" cy="66" r="3.4" fill="#fde047"/>
+  <circle cx="156" cy="66" r="3.4" fill="#fde047"/>
+  <circle cx="188" cy="66" r="3.4" fill="#fde047"/>
+  <circle cx="220" cy="66" r="3.4" fill="#fde047"/>
+  <circle cx="252" cy="66" r="3.4" fill="#fde047"/>
+  <circle cx="92" cy="98" r="3.4" fill="#fde047"/>
+  <circle cx="124" cy="98" r="3.4" fill="#fde047"/>
+  <circle cx="156" cy="98" r="3.4" fill="#fde047"/>
+  <circle cx="188" cy="98" r="3.4" fill="#fde047"/>
+  <circle cx="220" cy="98" r="3.4" fill="#fde047"/>
+  <circle cx="252" cy="98" r="3.4" fill="#fde047"/>
+  <circle cx="92" cy="130" r="3.4" fill="#fde047"/>
+  <circle cx="124" cy="130" r="3.4" fill="#fde047"/>
+  <circle cx="156" cy="130" r="3.4" fill="#fde047"/>
+  <circle cx="188" cy="130" r="3.4" fill="#fde047"/>
+  <circle cx="220" cy="130" r="3.4" fill="#fde047"/>
+  <circle cx="252" cy="130" r="3.4" fill="#fde047"/>
+  <circle cx="92" cy="162" r="3.4" fill="#fde047"/>
+  <circle cx="124" cy="162" r="3.4" fill="#fde047"/>
+  <circle cx="156" cy="162" r="3.4" fill="#fde047"/>
+  <circle cx="188" cy="162" r="3.4" fill="#fde047"/>
+  <circle cx="220" cy="162" r="3.4" fill="#fde047"/>
+  <circle cx="252" cy="162" r="3.4" fill="#fde047"/>
+  <circle cx="92" cy="194" r="3.4" fill="#fde047"/>
+  <circle cx="124" cy="194" r="3.4" fill="#fde047"/>
+  <circle cx="156" cy="194" r="3.4" fill="#fde047"/>
+  <circle cx="188" cy="194" r="3.4" fill="#fde047"/>
+  <circle cx="220" cy="194" r="3.4" fill="#fde047"/>
+  <circle cx="252" cy="194" r="3.4" fill="#fde047"/>
+  <text x="22" y="120" class="lbl">Tây</text>
+  <text x="284" y="120" class="lbl">Đông</text>
+  <!-- Vào arrow pointing up under col 2 (x=124) -->
+  <line x1="124" y1="244" x2="124" y2="222" class="arr"/>
+  <polygon points="124,219 120,227 128,227" fill="#1e293b"/>
+  <text x="110" y="262" class="lbl">Vào</text>
+  <!-- Ra arrow pointing down under col 3 (x=156) -->
+  <line x1="156" y1="220" x2="156" y2="242" class="arr"/>
+  <polygon points="156,245 152,237 160,237" fill="#1e293b"/>
+  <text x="148" y="262" class="lbl">Ra</text>
+</svg>

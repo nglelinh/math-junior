@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 195" width="210" height="195">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #1a2332; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; }
+  .line { stroke: #1a2332; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.0; fill: none; stroke-dasharray: 4 3; }
+  .accent { stroke: #0d6efd; stroke-width: 1.5; fill: none; }
+  .red { stroke: #c62828; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2332; }
+  .shade { fill: #e2e8f0; }
+  .fill-soft { fill: #e8f1fb; stroke: #1a2332; stroke-width: 1.3; }
+</style>
+
+  <!-- B'=O(65,125), A'(30,162), C'(155,125), D'(120,162) -->
+  <!-- B(65,35), A(30,72), C(155,35), D(120,72) -->
+  <!-- Axes -->
+  <line class="accent" x1="65" y1="125" x2="18" y2="175"/>
+  <line class="accent" x1="65" y1="125" x2="195" y2="125"/>
+  <line class="accent" x1="65" y1="125" x2="65" y2="12"/>
+  <polygon class="pt" points="195,125 188,122 188,128"/>
+  <polygon class="pt" points="65,12 62,19 68,19"/>
+  <!-- Cube visible edges -->
+  <polygon class="line" points="30,72 65,35 155,35 120,72"/>
+  <polyline class="line" points="30,72 30,162 120,162 120,72"/>
+  <polyline class="line" points="120,162 155,125 155,35"/>
+  <!-- Hidden edges -->
+  <line class="dash" x1="65" y1="35" x2="65" y2="125"/>
+  <line class="dash" x1="65" y1="125" x2="30" y2="162"/>
+  <line class="dash" x1="65" y1="125" x2="155" y2="125"/>
+  <!-- Diagonals AC and A'B, segment MN -->
+  <line class="line" x1="30" y1="72" x2="155" y2="35"/>
+  <line class="dash" x1="30" y1="162" x2="65" y2="35"/>
+  <line class="red" x1="80" y1="57" x2="46" y2="104"/>
+  <circle class="pt" cx="80" cy="57" r="2.2"/>
+  <circle class="pt" cx="46" cy="104" r="2.2"/>
+  <text x="15" y="74">A</text>
+  <text x="70" y="32">B</text>
+  <text x="158" y="33">C</text>
+  <text x="124" y="76">D</text>
+  <text x="14" y="166">A'</text>
+  <text x="71" y="121">B'≡O</text>
+  <text x="157" y="140">C'</text>
+  <text x="122" y="176">D'</text>
+  <text x="78" y="51">M</text>
+  <text x="34" y="108">N</text>
+  <text x="14" y="186">x</text>
+  <text x="192" y="120">y</text>
+  <text x="71" y="18">z</text>
+
+</svg>

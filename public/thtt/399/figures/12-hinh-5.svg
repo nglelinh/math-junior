@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 135" width="220" height="135">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .blue { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #be123c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .plane { fill: #f0f9ff; stroke: #0284c7; stroke-width: 1.4; fill-opacity: 0.7; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  .ra { stroke: #334155; stroke-width: 1.1; fill: none; }
+</style>
+<rect width="220" height="135" fill="#ffffff"/>
+<defs><marker id="ar5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/></marker></defs><line x1="20.0" y1="108.0" x2="200.0" y2="108.0" class="blue"/><path d="M 35 28 Q 115 160 190 28" class="blue"/><line x1="30.0" y1="56.0" x2="185.0" y2="118.0" class="dash"/><path d="M 115 72 Q 105 90 102 106" class="blue" marker-end="url(#ar5)"/><circle cx="115.0" cy="72.0" r="2.3" class="pt"/><text x="121.0" y="68.0" class="lbl">A</text><circle cx="58.0" cy="67.0" r="2.3" class="pt"/><text x="44.0" y="77.0" class="lbl">B</text><text x="32" y="50" class="lbl">m</text><text x="26" y="123" class="lbl">d</text>
+</svg>

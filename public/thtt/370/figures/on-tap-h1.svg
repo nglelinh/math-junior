@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 230" width="260" height="230">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #be123c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #1e293b; }
+    .dot-accent { fill: #be123c; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <line x1="60.0" y1="130.0" x2="175.0" y2="35.0" class="blue"/>
+  <line x1="60.0" y1="130.0" x2="175.0" y2="200.0" class="blue"/>
+  <line x1="175.0" y1="35.0" x2="175.0" y2="200.0" class="blue"/>
+  <line x1="60.0" y1="130.0" x2="175.0" y2="130.0" class="blue"/>
+  <polyline points="165,130 165,120 175,120" class="thin"/>
+  <text x="48.0" y="135.0" class="lbl" text-anchor="middle">C</text>
+  <text x="175.0" y="25.0" class="lbl" text-anchor="middle">A</text>
+  <text x="175.0" y="216.0" class="lbl" text-anchor="middle">B</text>
+  <text x="187.0" y="135.0" class="lbl" text-anchor="middle">H</text>
+  <text x="118.0" y="122.0" class="lbl-sm" text-anchor="middle">√c</text>
+  <text x="105.0" y="76.0" class="lbl-sm" text-anchor="middle">√a</text>
+  <text x="110.0" y="178.0" class="lbl-sm" text-anchor="middle">√b</text>
+  <text x="205.0" y="85.0" class="lbl-sm" text-anchor="middle">√(a − c)</text>
+  <text x="205.0" y="170.0" class="lbl-sm" text-anchor="middle">√(b − c)</text>
+
+</svg>

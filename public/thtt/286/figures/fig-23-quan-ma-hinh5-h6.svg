@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 275" width="540" height="275">
+<rect width="540" height="275" fill="#ffffff"/>
+<style>.cap{font-family:serif;font-style:italic;font-size:13px;fill:#0f766e;}</style>
+<g transform="translate(22,16)">
+<line x1="0" y1="0" x2="0" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="0" x2="224" y2="0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="32" y1="0" x2="32" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="32" x2="224" y2="32" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="64" y1="0" x2="64" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="64" x2="224" y2="64" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="96" y1="0" x2="96" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="96" x2="224" y2="96" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="128" y1="0" x2="128" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="128" x2="224" y2="128" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="160" y1="0" x2="160" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="160" x2="224" y2="160" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="192" y1="0" x2="192" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="192" x2="224" y2="192" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="224" y1="0" x2="224" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="224" x2="224" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="64" y="64" width="96" height="96" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+<polyline points="0,0 64,32 128,0 192,32 224,96 192,160 224,224 160,192 96,224 32,192 0,128 32,64 0,0" fill="none" stroke="#16a34a" stroke-width="1.6"/>
+<polyline points="32,0 96,32 160,0 224,32 192,96 224,160 192,224 128,192 64,224 0,192 32,128 0,64 32,0" fill="none" stroke="#eab308" stroke-width="1.6"/>
+<polyline points="64,0 0,32 32,96 0,160 32,224 96,192 160,224 224,192 192,128 224,64 192,0 128,32 64,0" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<polyline points="96,0 160,32 224,0 192,64 224,128 192,192 128,224 64,192 0,224 32,160 0,96 32,32 96,0" fill="none" stroke="#dc2626" stroke-width="1.6"/>
+<polyline points="64,64 96,128 128,64 160,128" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<polyline points="96,64 64,128 128,160 160,96" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<polyline points="128,96 64,160 96,96 160,64" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<polyline points="64,96 128,128 160,160 96,160" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<text x="112.0" y="248" text-anchor="middle" class="cap">Hình 5</text>
+</g>
+<g transform="translate(290,16)">
+<line x1="0" y1="0" x2="0" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="0" x2="224" y2="0" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="32" y1="0" x2="32" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="32" x2="224" y2="32" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="64" y1="0" x2="64" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="64" x2="224" y2="64" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="96" y1="0" x2="96" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="96" x2="224" y2="96" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="128" y1="0" x2="128" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="128" x2="224" y2="128" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="160" y1="0" x2="160" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="160" x2="224" y2="160" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="192" y1="0" x2="192" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="192" x2="224" y2="192" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="224" y1="0" x2="224" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="0" y1="224" x2="224" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="64" y="64" width="96" height="96" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+<polyline points="0,0 64,32 128,0 192,32 224,96 192,160 224,224 160,192 96,224 32,192 0,128 32,64 0,0" fill="none" stroke="#16a34a" stroke-width="1.6"/>
+<polyline points="32,0 96,32 160,0 224,32 192,96 224,160 192,224 128,192 64,224 0,192 32,128 0,64 32,0" fill="none" stroke="#eab308" stroke-width="1.6"/>
+<polyline points="64,0 0,32 32,96 0,160 32,224 96,192 160,224 224,192 192,128 224,64 192,0 128,32 64,0" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<polyline points="96,0 160,32 224,0 192,64 224,128 192,192 128,224 64,192 0,224 32,160 0,96 32,32 96,0" fill="none" stroke="#dc2626" stroke-width="1.6"/>
+<polyline points="64,64 96,128 128,64 160,128" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<polyline points="96,64 64,128 128,160 160,96" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<polyline points="128,96 64,160 96,96 160,64" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<polyline points="64,96 128,128 160,160 96,160" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<line x1="64" y1="64" x2="0" y2="96" stroke="#0f172a" stroke-width="2" stroke-dasharray="4,2"/>
+<line x1="64" y1="96" x2="32" y2="32" stroke="#0f172a" stroke-width="2" stroke-dasharray="4,2"/>
+<line x1="160" y1="64" x2="224" y2="96" stroke="#0f172a" stroke-width="2" stroke-dasharray="4,2"/>
+<line x1="160" y1="96" x2="192" y2="32" stroke="#0f172a" stroke-width="2" stroke-dasharray="4,2"/>
+<text x="112.0" y="248" text-anchor="middle" class="cap">Hình 6</text>
+</g>
+</svg>

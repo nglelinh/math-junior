@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+    .sub { font-size: 10px; font-style: normal; }
+  </style>
+  <!-- Circumcircle O1(120,115), R=88; Incircle O2(120,101), r=63 -->
+  <circle cx="120" cy="115" r="88" class="line"/>
+  <circle cx="120" cy="101" r="63" class="line"/>
+  <!-- Isosceles trapezoid ABCD: A(75,38), B(165,38), C(193,164), D(47,164) -->
+  <polygon points="75,38 165,38 193,164 47,164" class="line"/>
+  <line x1="120" y1="38" x2="120" y2="164" class="thin"/>
+  <line x1="75" y1="38" x2="120" y2="101" class="thin"/>
+  <line x1="47" y1="164" x2="120" y2="101" class="thin"/>
+  <line x1="75" y1="38" x2="120" y2="115" class="thin"/>
+  <line x1="47" y1="164" x2="120" y2="115" class="thin"/>
+  <circle cx="120" cy="115" r="2.2" fill="#0f172a"/>
+  <circle cx="120" cy="101" r="2.2" fill="#0f172a"/>
+  <text x="60" y="34" class="lbl">A</text>
+  <text x="170" y="34" class="lbl">B</text>
+  <text x="198" y="176" class="lbl">C</text>
+  <text x="32" y="176" class="lbl">D</text>
+  <text x="123" y="51" class="lbl">M</text>
+  <text x="115" y="180" class="lbl">N</text>
+  <text x="126" y="102" class="lbl">O<tspan dy="3" class="sub">2</tspan></text>
+  <text x="126" y="124" class="lbl">O<tspan dy="3" class="sub">1</tspan></text>
+</svg>

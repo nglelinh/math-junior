@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="320" height="250" font-family="Georgia, 'Times New Roman', serif" font-size="15">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <polygon points="140,40 50,210 270,210" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="140" y1="40" x2="140" y2="210" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="50" y1="210" x2="188.8" y2="103.8" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="270" y1="210" x2="98.2" y2="119.0" stroke="#2563eb" stroke-width="1.4"/>
+  <!-- Right angle at D -->
+  <polyline points="140,200 150,200 150,210" fill="none" stroke="#2563eb" stroke-width="1.1"/>
+  <!-- Angle arcs alpha at B and beta at C -->
+  <path d="M 85,210 A 35,35 0 0,0 77.8,188.7" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <path d="M 235,210 A 35,35 0 0,1 239.1,193.6" fill="none" stroke="#059669" stroke-width="1.4"/>
+  <circle cx="140" cy="141.1" r="2.8" fill="#1e293b"/>
+  <text x="135" y="30" font-style="italic">A</text>
+  <text x="34" y="216" font-style="italic">B</text>
+  <text x="276" y="216" font-style="italic">C</text>
+  <text x="135" y="228" font-style="italic" fill="#2563eb">D</text>
+  <text x="195" y="102" font-style="italic" fill="#2563eb">E</text>
+  <text x="82" y="117" font-style="italic" fill="#2563eb">F</text>
+  <text x="145" y="135" font-style="italic">H</text>
+  <text x="88" y="203" font-style="italic" fill="#dc2626" font-size="14">α</text>
+  <text x="218" y="203" font-style="italic" fill="#059669" font-size="14">β</text>
+
+</svg>

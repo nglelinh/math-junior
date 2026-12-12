@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 210" width="260" height="210">
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-red { stroke: #b91c4a; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .line-dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .circle { stroke: #1e3a5f; stroke-width: 1.6; fill: none; }
+    .circle-red { stroke: #b91c4a; stroke-width: 1.6; fill: none; }
+    .dot { fill: #1e3a5f; }
+    .dot-red { fill: #b91c4a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-red { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #9f1239; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+    .lbl-sans { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #1e293b; }
+  </style>
+  <rect width="260" height="210" fill="#ffffff"/>
+  <line x1="165.0" y1="35.0" x2="105.0" y2="175.0" class="line"/>
+  <line x1="105.0" y1="175.0" x2="225.0" y2="175.0" class="line"/>
+  <line x1="225.0" y1="175.0" x2="165.0" y2="35.0" class="line"/>
+  <line x1="165.0" y1="35.0" x2="165.0" y2="175.0" class="line"/>
+  <polyline points="165.0,167.0 173.0,167.0 173.0,175.0" class="line-thin"/>
+  <text x="160.0" y="27.0" class="lbl">A</text>
+  <text x="89.0" y="185.0" class="lbl">B</text>
+  <text x="231.0" y="185.0" class="lbl">C</text>
+  <text x="160.0" y="193.0" class="lbl">H</text>
+  <text x="15" y="45" class="lbl-sm" font-weight="bold">GT: ΔABC,</text>
+  <text x="15" y="66" class="lbl-sm">∠B = ∠C = α</text>
+  <text x="15" y="102" class="lbl-sm" font-weight="bold">KL: AB = AC</text>
+
+</svg>

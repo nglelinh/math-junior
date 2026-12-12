@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="240" height="260">
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .aux { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .aux-dash { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-dasharray: 4,3; }
+    .red { stroke: #be123c; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #dbeafe; fill-opacity: 0.35; stroke: #1d4ed8; stroke-width: 1.6; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .num { font-family: Georgia, "Times New Roman", serif; font-size: 12px; fill: #1e3a8a; }
+    .txt { font-family: Georgia, "Times New Roman", serif; font-size: 14px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- B=(38,105), C=(210,105), A=(82,32) -->
+  <!-- vec BA=(44,-73) -> rot -90 deg (into lower half-plane): BD=(73,44) -> D=(111,149) -->
+  <!-- BE=(0,172) -> E=(38,242) (scaled slightly vertically for clean fit: let BC=140: B=(45,98), C=(205,98), A=(88,28), D=(115,141), E=(45,235), M=(125,166.5), F=(158,71) ) -->
+  <polygon points="88,28 45,98 205,98" class="red"/>
+  <line x1="45" y1="98" x2="115" y2="141" class="red"/>
+  <line x1="45" y1="98" x2="45" y2="235" class="red"/>
+  <line x1="45" y1="235" x2="205" y2="98" class="red"/>
+  <line x1="45" y1="235" x2="158" y2="71" class="aux"/>
+  <line x1="88" y1="28" x2="125" y2="167" class="line"/>
+  <line x1="45" y1="98" x2="158" y2="71" class="aux"/>
+  <line x1="45" y1="98" x2="125" y2="167" class="aux"/>
+  <line x1="158" y1="71" x2="125" y2="167" class="aux"/>
+  <text x="85" y="21" class="lbl">A</text>
+  <text x="27" y="102" class="lbl">B</text>
+  <text x="210" y="103" class="lbl">C</text>
+  <text x="163" y="68" class="lbl">F</text>
+  <text x="98" y="152" class="lbl">D</text>
+  <text x="131" y="176" class="lbl">M</text>
+  <text x="38" y="252" class="lbl">E</text>
+
+</svg>

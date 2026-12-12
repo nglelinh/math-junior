@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 195">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+  <circle cx="195" cy="92" r="56" class="line"/>
+  <polygon points="249.1,77.5 60.0,72.0 233.7,200.6" class="line"/>
+  <line x1="249.1" y1="77.5" x2="193.0" y2="36.0" class="line"/>
+  <line x1="193.0" y1="36.0" x2="145.6" y2="65.7" class="line"/>
+  <line x1="193.0" y1="36.0" x2="128.8" y2="122.9" class="line"/>
+  <line x1="249.1" y1="77.5" x2="184.8" y2="164.4" class="line"/>
+  <line x1="60.0" y1="72.0" x2="249.1" y2="77.5" class="line"/>
+  <text x="48.0" y="68.0" class="lbl">B</text>
+  <text x="190.0" y="29.0" class="lbl">I</text>
+  <text x="255.1" y="75.5" class="lbl">A</text>
+  <text x="131.6" y="75.7" class="lbl">M</text>
+  <text x="257.1" y="110.5" class="lbl">N</text>
+  <text x="120.8" y="138.9" class="lbl">K</text>
+  <text x="172.8" y="180.4" class="lbl">H</text>
+  <text x="238.7" y="208.6" class="lbl">C</text>
+</svg>

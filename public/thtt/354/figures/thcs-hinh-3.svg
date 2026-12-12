@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="260" height="250" fill="#ffffff"/>
+
+  <polygon points="130,25 65,225 195,225" class="ln"/>
+  <line x1="65" y1="225" x2="170.2" y2="148.6" class="accent"/>
+  <text x="125" y="19" class="lbl">A</text>
+  <text x="51" y="237" class="lbl">B</text>
+  <text x="200" y="237" class="lbl">C</text>
+  <text x="176.2" y="148.6" class="lbl">D</text>
+  <text x="80" y="207" class="lbl-rm">1</text>
+  <text x="89" y="220" class="lbl-rm">2</text>
+  <text x="156.2" y="163.6" class="lbl-rm">1</text>
+
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 145" width="250" height="145">
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .aux { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .aux-dash { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-dasharray: 4,3; }
+    .red { stroke: #be123c; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #dbeafe; fill-opacity: 0.35; stroke: #1d4ed8; stroke-width: 1.6; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .num { font-family: Georgia, "Times New Roman", serif; font-size: 12px; fill: #1e3a8a; }
+    .txt { font-family: Georgia, "Times New Roman", serif; font-size: 14px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <rect x="35" y="75" width="176" height="44" class="line"/>
+  <rect x="35" y="31" width="88" height="88" class="aux"/>
+  <line x1="123" y1="75" x2="123" y2="119" class="red"/>
+  <text x="22" y="132" class="lbl">A</text>
+  <text x="19" y="80" class="lbl">B</text>
+  <text x="216" y="80" class="lbl">C</text>
+  <text x="212" y="132" class="lbl">D</text>
+  <text x="28" y="24" class="lbl">E</text>
+  <text x="120" y="24" class="lbl">F</text>
+  <text x="118" y="136" class="lbl">G</text>
+  <text x="72" y="114" class="lbl-sm">2a</text>
+  <text x="160" y="114" class="lbl-sm">2a</text>
+  <text x="127" y="60" class="lbl-sm">a</text>
+  <text x="127" y="102" class="lbl-sm">a</text>
+
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 252" width="350" height="252">
+<defs>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="16" width="140" height="220" fill="none" stroke="#be185d" stroke-width="1.6"/>
+<circle cx="48" cy="40" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="90" cy="40" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="132" cy="40" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="48" cy="82" r="6.5" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="90" cy="82" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="132" cy="82" r="6.5" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="48" cy="124" r="6.5" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="90" cy="124" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="132" cy="124" r="6.5" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="48" cy="166" r="6.5" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="90" cy="166" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="132" cy="166" r="6.5" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="48" cy="208" r="6.5" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="90" cy="208" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="132" cy="208" r="6.5" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+<rect x="190" y="16" width="140" height="220" fill="none" stroke="#be185d" stroke-width="1.6"/>
+<circle cx="218" cy="40" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="260" cy="40" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="302" cy="40" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="218" cy="82" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="260" cy="82" r="6.5" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="302" cy="82" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="218" cy="124" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="260" cy="124" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="302" cy="124" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="218" cy="166" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="260" cy="166" r="6.5" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="302" cy="166" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="218" cy="208" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="260" cy="208" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="302" cy="208" r="6.5" fill="#be185d" stroke="#be185d" stroke-width="1.5"/>
+</svg>

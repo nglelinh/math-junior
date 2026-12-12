@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190">
+  <rect width="260" height="190" fill="#fff"/>
+  <!-- Water surface -->
+  <rect x="20" y="85" width="220" height="90" fill="#eef6fb" stroke="none"/>
+  <line x1="20" y1="85" x2="240" y2="85" stroke="#1f5c99" stroke-width="1.6"/>
+  <!-- Vertical HB -->
+  <line x1="95" y1="85" x2="95" y2="165" stroke="#555" stroke-width="1.2"/>
+  <polyline points="95,92 102,92 102,85" fill="none" stroke="#555" stroke-width="1"/>
+  <!-- Ruler AB -->
+  <line x1="95" y1="165" x2="220" y2="22" stroke="#9b2c2c" stroke-width="1.8"/>
+  <!-- Apparent image CB' -->
+  <line x1="165" y1="85" x2="95" y2="145" stroke="#9b2c2c" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <!-- Angle arcs at C -->
+  <path d="M 135 85 A 30 30 0 0 0 144 108" fill="none" stroke="#333" stroke-width="1.1"/>
+  <path d="M 142 105 A 30 30 0 0 0 146 112" fill="none" stroke="#c0392b" stroke-width="1.1"/>
+  <!-- Points -->
+  <circle cx="220" cy="22" r="2.2" fill="#111"/>
+  <circle cx="165" cy="85" r="2.2" fill="#111"/>
+  <circle cx="95" cy="85" r="2.2" fill="#111"/>
+  <circle cx="95" cy="145" r="2.2" fill="#111"/>
+  <circle cx="95" cy="165" r="2.2" fill="#111"/>
+  <text x="225" y="25" font-family="serif" font-style="italic" font-size="13">A</text>
+  <text x="169" y="100" font-family="serif" font-style="italic" font-size="13">C</text>
+  <text x="89" y="77" font-family="serif" font-style="italic" font-size="13">H</text>
+  <text x="76" y="149" font-family="serif" font-style="italic" font-size="13">B'</text>
+  <text x="80" y="172" font-family="serif" font-style="italic" font-size="13">B</text>
+  <text x="126" y="99" font-family="serif" font-style="italic" font-size="12">α</text>
+  <text x="148" y="122" font-family="serif" font-style="italic" font-size="12" fill="#c0392b">β</text>
+</svg>

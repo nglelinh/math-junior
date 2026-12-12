@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 265" width="340" height="265">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #0f766e; stroke-width: 1.7; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <polygon class="line" points="175.0,25.0 84.1,182.5 265.9,182.5"/>
+  <polygon class="thin" points="90.0,64.6 160.8,236.3 274.2,89.1"/>
+  <line class="accent" x1="138.6" y1="182.5" x2="206.8" y2="80.1"/>
+  <line class="accent" x1="238.7" y1="135.2" x2="115.9" y2="127.4"/>
+  <line class="accent" x1="147.7" y1="72.2" x2="202.3" y2="182.5"/>
+  <polygon class="blue" points="25,205 90,205 57.5,252"/>
+  <circle class="dot" cx="172.9" cy="131.0" r="2.5"/>
+  <text class="lbl" x="170.0" y="19.0">A</text>
+  <text class="lbl" x="68.1" y="192.5">B</text>
+  <text class="lbl" x="271.9" y="192.5">C</text>
+  <text class="lbl" x="74.0" y="68.6">D</text>
+  <text class="lbl" x="156.8" y="252.3">E</text>
+  <text class="lbl" x="280.2" y="93.1">F</text>
+  <text class="lbl" x="178.9" y="127.0">G</text>
+  <text class="lbl" x="124.6" y="197.5">A₁</text>
+  <text class="lbl" x="204.3" y="197.5">A₂</text>
+  <text class="lbl" x="246.7" y="141.2">B₁</text>
+  <text class="lbl" x="212.8" y="74.1">B₂</text>
+  <text class="lbl" x="127.7" y="66.2">C₁</text>
+  <text class="lbl" x="93.9" y="133.4">C₂</text>
+  <text class="lbl" x="14" y="202">M</text>
+  <text class="lbl" x="93" y="202">N</text>
+  <text class="lbl" x="53" y="264">P</text>
+
+</svg>

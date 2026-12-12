@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 215" width="210" height="215">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #2f855a; stroke-width: 1.6; fill: none; }
+    .fill-soft { fill: #ebf8ff; stroke: #2b6cb0; stroke-width: 1.4; }
+    .fill-accent { fill: #fff5f5; stroke: #c53030; stroke-width: 1.4; }
+    .fill-green { fill: #f0fff4; stroke: #2f855a; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a202c; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+    .sub { font-size: 10px; }
+    .pt { fill: #1a365d; }
+  </style>
+
+
+  <!-- Finger outline -->
+  <path d="M 80,185 L 80,55 Q 80,28 105,28 Q 130,28 130,55 L 130,185" fill="#fff5f5" stroke="#c53030" stroke-width="1.6"/>
+  <!-- Fingernail -->
+  <path d="M 88,52 L 88,42 Q 88,33 105,33 Q 122,33 122,42 L 122,52 Q 105,57 88,52 Z" fill="#fed7d7" stroke="#c53030" stroke-width="1.1"/>
+  <!-- Knuckle creases -->
+  <path d="M 94,95 Q 105,99 116,95" class="thin"/>
+  <path d="M 92,140 Q 105,145 118,140" class="thin"/>
+  <path d="M 96,147 Q 105,150 114,147" class="thin"/>
+  <!-- Points A..G -->
+  <text x="66" y="168" text-anchor="end" class="txt">Hai <tspan font-weight="bold">A</tspan></text>
+  <text x="66" y="128" text-anchor="end" class="txt">Ba <tspan font-weight="bold">B</tspan></text>
+  <text x="66" y="84" text-anchor="end" class="txt">Tư <tspan font-weight="bold">C</tspan></text>
+  <text x="105" y="18" text-anchor="middle" class="txt"><tspan font-weight="bold">D</tspan> Năm</text>
+  <text x="144" y="84" class="txt"><tspan font-weight="bold">Đ</tspan> Sáu</text>
+  <text x="144" y="128" class="txt"><tspan font-weight="bold">E</tspan> Bảy</text>
+  <text x="144" y="168" class="txt"><tspan font-weight="bold">G</tspan> CN</text>
+  <text x="105" y="205" text-anchor="middle" class="lbl">Mã năm 2001</text>
+
+</svg>

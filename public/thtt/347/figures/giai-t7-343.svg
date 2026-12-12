@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 165" width="340" height="165">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #b02040; }
+    .sub { font-family: "Times New Roman", serif; font-size: 10px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.4; fill: none; }
+  </style>
+  <!-- A(35,140), B(130,65), C(310,140) -->
+  <!-- Line // AC through B: y=65 from x=15 to 300 -->
+  <!-- Ray x: extension of CB past B: (310,140)->(130,65)->(45,30) -->
+  <polygon points="35,140 130,65 310,140" class="solid"/>
+  <line x1="15" y1="65" x2="300" y2="65" class="solid"/>
+  <line x1="130" y1="65" x2="45" y2="30" class="solid"/>
+  <!-- B1 on AC: (142,140), C1 on AB: (82,103), A1 on BC: (198,93) -->
+  <line x1="130" y1="65" x2="142" y2="140" class="solid"/>
+  <line x1="35" y1="140" x2="198" y2="93" class="solid"/>
+  <line x1="310" y1="140" x2="82" y2="103" class="solid"/>
+  <!-- B1C1 extended to C2(40,65), B1A1 extended to A2(232,65) -->
+  <line x1="142" y1="140" x2="40" y2="65" class="solid"/>
+  <line x1="142" y1="140" x2="232" y2="65" class="solid"/>
+  <text x="26" y="156" class="lbl">A</text>
+  <text x="132" y="57" class="lbl">B</text>
+  <text x="314" y="154" class="lbl">C</text>
+  <text x="138" y="156" class="lbl">B<tspan dy="3" class="sub">1</tspan></text>
+  <text x="64" y="104" class="lbl">C<tspan dy="3" class="sub">1</tspan></text>
+  <text x="208" y="96" class="lbl">A<tspan dy="3" class="sub">1</tspan></text>
+  <text x="32" y="57" class="lbl">C<tspan dy="3" class="sub">2</tspan></text>
+  <text x="226" y="57" class="lbl">A<tspan dy="3" class="sub">2</tspan></text>
+  <text x="64" y="32" class="lbl">x</text>
+</svg>

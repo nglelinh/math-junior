@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 215" width="300" height="215">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #2f855a; stroke-width: 1.6; fill: none; }
+    .fill-soft { fill: #ebf8ff; stroke: #2b6cb0; stroke-width: 1.4; }
+    .fill-accent { fill: #fff5f5; stroke: #c53030; stroke-width: 1.4; }
+    .fill-green { fill: #f0fff4; stroke: #2f855a; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a202c; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+    .sub { font-size: 10px; }
+    .pt { fill: #1a365d; }
+  </style>
+
+
+  <circle cx="196.1" cy="125.9" r="57.3" class="green" stroke-opacity="0.8"/>
+  <circle cx="118.0" cy="117.0" r="53.6" class="accent" stroke-opacity="0.8"/>
+  <circle cx="-98.7" cy="536.5" r="522.1" class="line" stroke-dasharray="4,2"/>
+  <!-- Quad and diagonals -->
+  <line x1="50.0" y1="36.0" x2="245" y2="36" class="line"/>
+  <line x1="50" y1="155" x2="88" y2="36" class="line"/>
+  <line x1="245" y1="36" x2="250" y2="165" class="line"/>
+  <line x1="250" y1="165" x2="50" y2="155" class="line"/>
+  <line x1="50" y1="155" x2="245" y2="36" class="thin"/>
+  <line x1="88" y1="36" x2="250" y2="165" class="thin"/>
+  <line x1="50" y1="155" x2="50.0" y2="36.0" class="thin"/>
+  <line x1="50" y1="155" x2="249.3" y2="147.3" class="thin"/>
+  <circle cx="158.9" cy="82.3" r="3" fill="#c53030"/>
+  <text x="34" y="165" class="lbl">A<tspan dy="3" class="sub">1</tspan></text>
+  <text x="82" y="28" class="lbl">A<tspan dy="3" class="sub">2</tspan></text>
+  <text x="241" y="28" class="lbl">A<tspan dy="3" class="sub">3</tspan></text>
+  <text x="254" y="173" class="lbl">A<tspan dy="3" class="sub">4</tspan></text>
+  <text x="40.0" y="28.0" class="lbl">A<tspan dy="3" class="sub">14</tspan></text>
+  <text x="124.7" y="57.7" class="lbl">A<tspan dy="3" class="sub">13</tspan></text>
+  <text x="255.3" y="153.3" class="lbl">A<tspan dy="3" class="sub">12</tspan></text>
+  <text x="53.0" y="95.5" class="lbl">M</text>
+  <text x="253.5" y="100.5" class="lbl">N</text>
+  <text x="175.0" y="110.5" class="lbl">Q</text>
+  <text x="146.0" y="176.0" class="lbl">R</text>
+  <text x="154.9" y="74.3" class="lbl">T</text>
+
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 265" width="310" height="265">
+
+  <style>
+    .ink { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1e3a5f; stroke-width: 1.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1e3a5f; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #0f766e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #1e3a5f; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="25.0" y1="130.0" x2="285.0" y2="130.0" class="teal"/>
+  <line x1="155.0" y1="20.0" x2="155.0" y2="240.0" class="teal"/>
+  <path d="M 155 108 Q 135 112 131 130" class="teal"/><path d="M 155 86 Q 115 94 107 130" class="teal"/><path d="M 155 64 Q 95 76 83 130" class="teal"/><path d="M 155 42 Q 75 58 59 130" class="teal"/>
+  <path d="M 135 130 Q 139 146 155 150" class="teal"/><path d="M 115 130 Q 123 162 155 170" class="teal"/><path d="M 95 130 Q 107 178 155 190" class="teal"/><path d="M 75 130 Q 91 194 155 210" class="teal"/>
+  <path d="M 155 150 Q 173 148 177 130" class="teal"/><path d="M 155 170 Q 191 166 199 130" class="teal"/><path d="M 155 190 Q 209 184 221 130" class="teal"/><path d="M 155 210 Q 227 202 243 130" class="teal"/>
+  <path d="M 173 130 Q 171 114 155 112" class="teal"/><path d="M 191 130 Q 187 98 155 94" class="teal"/><path d="M 209 130 Q 203 82 155 76" class="teal"/><path d="M 227 130 Q 219 66 155 58" class="teal"/><path d="M 245 130 Q 235 50 155 40" class="teal"/>
+  <text x="155.0" y="14.0" text-anchor="middle" class="lbl">E</text>
+  <text x="16.0" y="134.0" text-anchor="middle" class="lbl">F</text>
+  <text x="155.0" y="254.0" text-anchor="middle" class="lbl">G</text>
+  <text x="294.0" y="134.0" text-anchor="middle" class="lbl">H</text>
+  <text x="155.0" y="124.0" text-anchor="middle" class="lbl-sm">A</text>
+  <text x="143.0" y="134.0" text-anchor="middle" class="lbl-sm">B</text>
+  <text x="155.0" y="144.0" text-anchor="middle" class="lbl-sm">C</text>
+  <text x="167.0" y="134.0" text-anchor="middle" class="lbl-sm">D</text>
+  <text x="88.0" y="52.0" text-anchor="middle" class="lbl-sm">a&#x2084;</text>
+  <text x="85.0" y="195.0" text-anchor="middle" class="lbl-sm">b&#x2084;</text>
+  <text x="222.0" y="195.0" text-anchor="middle" class="lbl-sm">c&#x2084;</text>
+  <text x="225.0" y="48.0" text-anchor="middle" class="lbl-sm">d&#x2085;</text>
+</svg>

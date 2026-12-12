@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="50,190 220,190 50,20" fill="none" stroke="#b53b3b" stroke-width="1.6"/>
+<line x1="50" y1="190" x2="170" y2="140" stroke="#b53b3b" stroke-width="1.5"/>
+<line x1="50" y1="190" x2="100" y2="70" stroke="#b53b3b" stroke-width="1.3"/>
+<line x1="170" y1="140" x2="170" y2="190" stroke="#b53b3b" stroke-width="1.5"/>
+<line x1="100" y1="70" x2="100" y2="190" stroke="#b53b3b" stroke-width="1.3"/>
+<rect x="162" y="182" width="8" height="8" fill="none" stroke="#b53b3b" stroke-width="1"/>
+<rect x="50" y="182" width="8" height="8" fill="none" stroke="#b53b3b" stroke-width="1"/>
+<text x="36" y="200" font-family="serif" font-style="italic" font-size="14" fill="#222">B</text>
+<text x="225" y="198" font-family="serif" font-style="italic" font-size="14" fill="#222">G</text>
+<text x="36" y="24" font-family="serif" font-style="italic" font-size="14" fill="#222">H</text>
+<text x="175" y="136" font-family="serif" font-style="italic" font-size="14" fill="#222">C</text>
+<text x="104" y="65" font-family="serif" font-style="italic" font-size="14" fill="#222">C'</text>
+<text x="166" y="208" font-family="serif" font-style="italic" font-size="14" fill="#222">A</text>
+<text x="95" y="208" font-family="serif" font-style="italic" font-size="14" fill="#222">A'</text>
+<text x="108" y="160" font-family="serif" font-style="italic" font-size="13" fill="#222">a</text>
+<text x="175" y="170" font-family="serif" font-style="italic" font-size="13" fill="#222">b</text>
+<text x="130" y="186" font-family="serif" font-style="italic" font-size="13" fill="#222">c</text>
+</svg>

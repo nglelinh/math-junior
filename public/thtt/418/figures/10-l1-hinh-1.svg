@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150" width="340" height="150">
+
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #1a2332; }
+    .roman { font-style: normal; }
+    .line { stroke: #1d4ed8; stroke-width: 1.4; fill: none; }
+    .line-red { stroke: #be123c; stroke-width: 1.4; fill: none; }
+    .line-thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+    .dashed { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .circle { stroke: #1d4ed8; stroke-width: 1.4; fill: none; }
+    .circle-red { stroke: #be123c; stroke-width: 1.4; fill: none; }
+    .dot { fill: #1a2332; }
+    .dot-red { fill: #be123c; }
+    .dot-blue { fill: #1d4ed8; }
+  </style>
+
+  <rect width="340" height="150" fill="#ffffff"/>
+  <line x1="20.0" y1="105.0" x2="320.0" y2="105.0" class="line"/>
+  <circle cx="52" cy="99" r="6" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.2"/>
+  <line x1="58" y1="88" x2="88" y2="88" stroke="#1d4ed8" stroke-width="1.5"/>
+  <polygon points="88,88 81,84 81,92" fill="#1d4ed8"/>
+  <text x="66.0" y="82.0" >v₀</text>
+  <line x1="115.0" y1="105.0" x2="165.0" y2="72.0" class="line"/>
+  <path d="M 140,105 A 25,25 0 0 0 135,92" class="line-thin"/>
+  <text x="145.0" y="100.0" >α</text>
+  <path d="M 165,72 Q 228,28 290,105" class="line"/>
+  <line x1="115.0" y1="105.0" x2="115.0" y2="130.0" class="line-thin"/>
+  <line x1="290.0" y1="105.0" x2="290.0" y2="130.0" class="line-thin"/>
+  <line x1="115.0" y1="122.0" x2="290.0" y2="122.0" class="line-thin"/>
+  <polygon points="115,122 122,119 122,125" fill="#475569"/>
+  <polygon points="290,122 283,119 283,125" fill="#475569"/>
+  <text x="100.0" y="120.0" >A</text>
+  <text x="200.0" y="137.0" >l</text>
+
+</svg>

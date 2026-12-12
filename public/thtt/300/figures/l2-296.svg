@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" width="360" height="150">
+  <defs>
+    <marker id="al" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#be185d"/>
+    </marker>
+  </defs>
+  <rect width="360" height="150" fill="#ffffff"/>
+  <line x1="25" y1="75" x2="335" y2="75" stroke="#be185d" stroke-width="1.5"/>
+  <!-- Point A -->
+  <circle cx="85" cy="75" r="3" fill="#be185d"/>
+  <!-- Lens L1 at B(180, 75) -->
+  <line x1="180" y1="16" x2="180" y2="134" stroke="#be185d" stroke-width="1.8" marker-start="url(#al)" marker-end="url(#al)"/>
+  <!-- Lens L2 at C(240, 75) -->
+  <line x1="240" y1="16" x2="240" y2="134" stroke="#be185d" stroke-width="1.8" marker-start="url(#al)" marker-end="url(#al)"/>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="80" y="95">A</text><text x="166" y="95">B</text><text x="226" y="95">C</text>
+    <text x="188" y="26">(L<tspan dy="3" font-size="10" font-style="normal">1</tspan><tspan dy="-3">)</tspan></text>
+    <text x="248" y="26">(L<tspan dy="3" font-size="10" font-style="normal">2</tspan><tspan dy="-3">)</tspan></text>
+  </g>
+</svg>

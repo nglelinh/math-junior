@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 285" width="540" height="285">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #0f766e; stroke-width: 1.7; fill: none; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+<line class="grid" x1="80" y1="30" x2="80" y2="234"/>
+<text class="txt" x="72" y="250">10</text>
+<line class="grid" x1="108" y1="30" x2="108" y2="234"/>
+<text class="txt" x="100" y="250">11</text>
+<line class="grid" x1="136" y1="30" x2="136" y2="234"/>
+<text class="txt" x="128" y="250">12</text>
+<line class="grid" x1="164" y1="30" x2="164" y2="234"/>
+<text class="txt" x="156" y="250">13</text>
+<line class="grid" x1="192" y1="30" x2="192" y2="234"/>
+<text class="txt" x="184" y="250">14</text>
+<line class="grid" x1="220" y1="30" x2="220" y2="234"/>
+<text class="txt" x="212" y="250">15</text>
+<line class="grid" x1="248" y1="30" x2="248" y2="234"/>
+<text class="txt" x="240" y="250">16</text>
+<line class="grid" x1="276" y1="30" x2="276" y2="234"/>
+<text class="txt" x="268" y="250">17</text>
+<line class="grid" x1="304" y1="30" x2="304" y2="234"/>
+<text class="txt" x="296" y="250">18</text>
+<line class="grid" x1="332" y1="30" x2="332" y2="234"/>
+<text class="txt" x="324" y="250">19</text>
+<line class="grid" x1="360" y1="30" x2="360" y2="234"/>
+<text class="txt" x="352" y="250">20</text>
+<line class="grid" x1="80" y1="30" x2="360" y2="30"/>
+<text class="txt" x="46" y="35">190</text>
+<line class="grid" x1="80" y1="62" x2="360" y2="62"/>
+<text class="txt" x="46" y="67">180</text>
+<line class="grid" x1="80" y1="94" x2="360" y2="94"/>
+<text class="txt" x="46" y="99">170</text>
+<line class="grid" x1="80" y1="126" x2="360" y2="126"/>
+<text class="txt" x="46" y="131">160</text>
+<line class="grid" x1="80" y1="158" x2="360" y2="158"/>
+<text class="txt" x="46" y="163">150</text>
+<line class="grid" x1="80" y1="190" x2="360" y2="190"/>
+<text class="txt" x="46" y="195">140</text>
+<line class="grid" x1="80" y1="222" x2="360" y2="222"/>
+<text class="txt" x="46" y="227">130</text>
+  <rect class="line" x="80" y="30" width="280" height="204"/>
+  <polyline stroke="#0f172a" stroke-width="2.2" fill="none" points="80.0,180.4 108.0,170.8 136.0,151.6 164.0,122.8 192.0,97.2 220.0,78.0 248.0,65.2 276.0,55.6 304.0,49.2 332.0,46.0 360.0,44.4"/>
+  <polyline stroke="#0f766e" stroke-width="2.2" stroke-dasharray="4 3" fill="none" points="80.0,186.8 108.0,170.8 136.0,142.0 164.0,121.2 192.0,111.6 220.0,105.2 248.0,100.4 276.0,95.6 304.0,92.4 332.0,90.8 360.0,90.2"/>
+  <text class="txt" x="10" y="38" font-weight="bold" font-style="italic">Chiều</text>
+  <text class="txt" x="10" y="54" font-weight="bold" font-style="italic">cao</text>
+  <text class="txt" x="10" y="70" font-style="italic">(cm)</text>
+  <text class="txt" x="374" y="244" font-weight="bold" font-style="italic">Tuổi</text>
+  <text class="txt" x="374" y="260" font-style="italic">(Năm)</text>
+  <line stroke="#0f172a" stroke-width="2.2" x1="374" y1="52" x2="400" y2="52"/>
+  <text class="txt" x="406" y="56">Nam thanh niên 1998</text>
+  <line stroke="#0f766e" stroke-width="2.2" stroke-dasharray="4 3" x1="374" y1="98" x2="400" y2="98"/>
+  <text class="txt" x="406" y="102">Nữ thanh niên 1998</text>
+
+</svg>

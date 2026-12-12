@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 230">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="40" y="30" width="160" height="160" fill="none" stroke="#b53b3b" stroke-width="1.8"/>
+<line x1="40" y1="190" x2="120" y2="30" stroke="#b53b3b" stroke-width="1.5"/>
+<line x1="200" y1="30" x2="120" y2="190" stroke="#b53b3b" stroke-width="1.5"/>
+<line x1="40" y1="30" x2="200" y2="110" stroke="#b53b3b" stroke-width="1.5"/>
+<line x1="40" y1="110" x2="200" y2="190" stroke="#b53b3b" stroke-width="1.5"/>
+<text x="26" y="30" font-family="serif" font-style="italic" font-size="14" fill="#222">A</text>
+<text x="206" y="30" font-family="serif" font-style="italic" font-size="14" fill="#222">D</text>
+<text x="206" y="198" font-family="serif" font-style="italic" font-size="14" fill="#222">C</text>
+<text x="26" y="198" font-family="serif" font-style="italic" font-size="14" fill="#222">B</text>
+<text x="115" y="22" font-family="serif" font-style="italic" font-size="14" fill="#222">M</text>
+<text x="206" y="114" font-family="serif" font-style="italic" font-size="14" fill="#222">N</text>
+<text x="116" y="208" font-family="serif" font-style="italic" font-size="14" fill="#222">P</text>
+<text x="24" y="114" font-family="serif" font-style="italic" font-size="14" fill="#222">Q</text>
+<text x="72" y="22" font-family="serif" font-size="12" fill="#222">a/2</text>
+<text x="152" y="22" font-family="serif" font-size="12" fill="#222">a/2</text>
+<text x="206" y="72" font-family="serif" font-size="12" fill="#222">a/2</text>
+<text x="206" y="152" font-family="serif" font-size="12" fill="#222">a/2</text>
+<text x="64" y="54" font-family="serif" font-style="italic" font-size="13" fill="#222">x</text>
+<text x="128" y="88" font-family="serif" font-style="italic" font-size="13" fill="#222">x</text>
+<text x="172" y="115" font-family="serif" font-size="12" fill="#222">x/2</text>
+</svg>

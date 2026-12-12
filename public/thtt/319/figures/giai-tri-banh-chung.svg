@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 190">
+  <rect width="210" height="190" fill="#fff"/>
+  <!-- Wall/cabinet side on left -->
+  <line x1="36" y1="35" x2="36" y2="170" stroke="#7f8c8d" stroke-width="1.4"/>
+  <line x1="36" y1="35" x2="66" y2="18" stroke="#7f8c8d" stroke-width="1.1"/>
+  <!-- Hanging string at T -->
+  <line x1="150" y1="15" x2="150" y2="48" stroke="#0b4f6c" stroke-width="2.2"/>
+  <!-- Banh chung 3D box tilted slightly -->
+  <polygon points="62,62 128,44 166,64 100,82" fill="#d9eff6" stroke="#1f7a8c" stroke-width="1.6"/>
+  <polygon points="62,62 100,82 100,152 62,132" fill="#eef8fb" stroke="#1f7a8c" stroke-width="1.6"/>
+  <polygon points="100,82 166,64 166,134 100,152" fill="#c5e4ef" stroke="#1f7a8c" stroke-width="1.6"/>
+  <!-- Cross strings (day lat) -->
+  <polyline points="81,72 147,54 147,124" fill="none" stroke="#0b4f6c" stroke-width="2"/>
+  <polyline points="133,73 133,143" fill="none" stroke="#0b4f6c" stroke-width="2"/>
+  <polyline points="62,97 100,117 166,99" fill="none" stroke="#0b4f6c" stroke-width="2"/>
+  <!-- Point T and Point M -->
+  <circle cx="150" cy="48" r="3.2" fill="#c0392b"/>
+  <circle cx="100" cy="152" r="3.2" fill="#c0392b"/>
+  <text x="157" y="42" font-family="serif" font-style="italic" font-size="14" fill="#111">T</text>
+  <text x="93" y="170" font-family="serif" font-style="italic" font-size="14" fill="#111">M</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a4b8c; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #4b7bb5; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #4b7bb5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .pt { fill: #1a4b8c; }
+</style>
+  <!-- Wall AC -->
+  <line x1="65" y1="25" x2="65" y2="195" class="main"/>
+  <!-- Beam AB: A(65,175), B(175,112) -->
+  <line x1="65" y1="175" x2="175" y2="112" class="main" stroke-width="2.6"/>
+  <!-- Wire BC: C(65,35) to B(175,112) -->
+  <line x1="65" y1="35" x2="175" y2="112" class="aux"/>
+  <!-- Hanging mass M from B -->
+  <line x1="175" y1="112" x2="175" y2="172" class="aux"/>
+  <circle cx="175" cy="182" r="10" fill="#85c1e9" stroke="#1a4b8c" stroke-width="1.5"/>
+  <text x="170" y="208" class="it">M</text>
+  <!-- Force vectors -->
+  <!-- Weight p of beam at midpoint (120, 143.5) -->
+  <line x1="120" y1="143.5" x2="120" y2="178" class="accent"/>
+  <polyline points="116,171 120,178 124,171" class="accent"/>
+  <text x="126" y="172" class="it sm">p</text>
+  <!-- Tension T along BC -->
+  <line x1="175" y1="112" x2="145" y2="91" class="accent"/>
+  <polyline points="152,91 145,91 148,98" class="accent"/>
+  <text x="152" y="85" class="it sm">T</text>
+  <!-- Tension T' downward at B -->
+  <line x1="175" y1="112" x2="175" y2="148" class="accent"/>
+  <polyline points="171,141 175,148 179,141" class="accent"/>
+  <text x="182" y="138" class="it sm">T'</text>
+  <!-- Reaction N, Nx, Ny at A -->
+  <line x1="65" y1="175" x2="108" y2="175" class="accent"/>
+  <polyline points="101,171 108,175 101,179" class="accent"/>
+  <text x="98" y="193" class="it sm">Nₓ</text>
+  <line x1="65" y1="175" x2="65" y2="125" class="accent"/>
+  <polyline points="61,132 65,125 69,132" class="accent"/>
+  <text x="42" y="142" class="it sm">Nᵧ</text>
+  <line x1="65" y1="175" x2="108" y2="125" class="accent"/>
+  <polyline points="100,128 108,125 106,133" class="accent"/>
+  <text x="108" y="122" class="it sm">N</text>
+  <text x="72" y="148" class="it sm">α</text>
+  <!-- Labels A, B, C -->
+  <text x="58" y="192" class="it">A</text>
+  <text x="180" y="110" class="it">B</text>
+  <text x="58" y="25" class="it">C</text>
+  <!-- Coordinate axes Oxy -->
+  <line x1="230" y1="80" x2="295" y2="80" class="aux"/>
+  <polyline points="288,76 295,80 288,84" class="aux"/>
+  <line x1="230" y1="80" x2="230" y2="22" class="aux"/>
+  <polyline points="226,29 230,22 234,29" class="aux"/>
+  <text x="223" y="96" class="it sm">O</text>
+  <text x="292" y="96" class="it sm">x</text>
+  <text x="214" y="28" class="it sm">y</text>
+</svg>

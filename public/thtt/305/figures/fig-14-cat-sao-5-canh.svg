@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 285" font-family="DejaVu Serif, Georgia, serif">
+  <rect x="40" y="30" width="220" height="220" fill="none" stroke="#1a7ea0" stroke-width="1.5"/>
+  <line x1="40" y1="140" x2="260" y2="140" stroke="#1a7ea0" stroke-width="1.2"/>
+  <line x1="150" y1="30" x2="150" y2="250" stroke="#1a7ea0" stroke-width="1.2"/>
+  <!-- 5-pointed star -->
+  <polygon points="184.0,35.4 184.0,115.3 260.0,140.0 184.0,164.7 184.0,244.6 137.0,180.0 61.0,204.7 108.0,140.0 61.0,75.3 137.0,100.0" fill="none" stroke="#b83b5e" stroke-width="1.8"/>
+  <!-- Fold lines -->
+  <path d="M 40,140 A 110,110 0 0,0 150,250" fill="none" stroke="#1a7ea0" stroke-width="1" stroke-dasharray="3,3"/>
+  <path d="M 150,250 A 110,110 0 0,0 260,140" fill="none" stroke="#1a7ea0" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="150" y1="140" x2="40" y2="220" stroke="#1a7ea0" stroke-width="1.2"/>
+  <line x1="150" y1="140" x2="239" y2="205" stroke="#1a7ea0" stroke-width="1.2"/>
+  <line x1="150" y1="140" x2="184" y2="245" stroke="#1a7ea0" stroke-width="1.2"/>
+  <line x1="260" y1="140" x2="184" y2="168" stroke="#2d7a4d" stroke-width="1.6"/>
+  <!-- Labels -->
+  <text x="24" y="34" font-size="14" font-style="italic" fill="#1a5c73">B</text>
+  <text x="146" y="23" font-size="13" font-style="italic" fill="#1a5c73">K</text>
+  <text x="266" y="34" font-size="14" font-style="italic" fill="#1a5c73">C</text>
+  <text x="266" y="262" font-size="14" font-style="italic" fill="#1a5c73">D</text>
+  <text x="25" y="262" font-size="14" font-style="italic" fill="#1a5c73">A</text>
+  <text x="24" y="144" font-size="13" font-style="italic" fill="#1a5c73">E</text>
+  <text x="266" y="144" font-size="13" font-style="italic" fill="#1a5c73">F</text>
+  <text x="155" y="135" font-size="13" font-style="italic" fill="#1a5c73">G</text>
+  <text x="146" y="268" font-size="13" font-style="italic" fill="#1a5c73">H</text>
+  <text x="24" y="224" font-size="13" font-style="italic" fill="#1a5c73">P</text>
+  <text x="115" y="246" font-size="13" font-style="italic" fill="#1a5c73">Q</text>
+  <text x="176" y="160" font-size="13" font-style="italic" fill="#2d7a4d">J</text>
+  <text x="187" y="198" font-size="13" font-style="italic" fill="#1a5c73">I</text>
+  <text x="112" y="156" font-size="13" font-style="italic" fill="#1a5c73">α</text>
+</svg>

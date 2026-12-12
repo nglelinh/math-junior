@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.8; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; }
+    .teal { stroke: #0f766e; stroke-width: 1.8; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #1e3a5f; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 13px; }
+  </style>
+
+  <circle cx="140" cy="130" r="98" class="accent"/>
+  <!-- C(140, 32), A(72, 202), B(208, 202), M(140, 202), O(140, 130), I(140, 162) -->
+  <!-- D on BC: (166, 97) -->
+  <polygon points="140,32 72,202 208,202" class="line"/>
+  <line x1="140" y1="32" x2="140" y2="202" class="thin"/>
+  <line x1="208" y1="202" x2="140" y2="162" class="teal"/>
+  <line x1="140" y1="130" x2="166" y2="97" class="accent"/>
+  <line x1="140" y1="130" x2="120" y2="155" class="accent"/>
+  <line x1="166" y1="97" x2="140" y2="162" class="dash"/>
+  <polyline points="140,192 150,192 150,202" class="thin"/>
+  <circle cx="140" cy="130" r="2.3" class="dot"/>
+  <circle cx="140" cy="162" r="2.3" class="dot"/>
+  <circle cx="166" cy="97" r="2.3" class="dot"/>
+  <text x="135" y="24" class="it">C</text>
+  <text x="58" y="216" class="it">A</text>
+  <text x="212" y="216" class="it">B</text>
+  <text x="135" y="220" class="it">M</text>
+  <text x="123" y="130" class="it">O</text>
+  <text x="124" y="172" class="it">I</text>
+  <text x="172" y="96" class="it">D</text>
+  <text x="108" y="156" class="it">H</text>
+</svg>

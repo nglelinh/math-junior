@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 245" width="340" height="245">
+  <style>
+    .tri { fill: none; stroke: #1d4e89; stroke-width: 1.8; }
+    .aux { fill: none; stroke: #2b7a78; stroke-width: 1.2; }
+    .hi { fill: none; stroke: #b83227; stroke-width: 1.6; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #1a2433; }
+  </style>
+  <polygon class="tri" points="170.0,80.0 40.0,210.0 300.0,210.0"/>
+  <line class="aux" x1="170.0" y1="53.1" x2="170.0" y2="210.0"/>
+  <line class="aux" x1="235.0" y1="145.0" x2="78.1" y2="171.9"/>
+  <line class="aux" x1="235.0" y1="145.0" x2="170.0" y2="210.0"/>
+  <line class="aux" x1="40.0" y1="210.0" x2="170.0" y2="156.2"/>
+  <line class="aux" x1="170.0" y1="156.2" x2="131.9" y2="118.1"/>
+  <line class="aux" x1="124.0" y1="164.0" x2="105.0" y2="183.1"/>
+  <line class="aux" x1="105.0" y1="210.0" x2="105.0" y2="183.1"/>
+  <line class="hi" x1="105.0" y1="210.0" x2="170.0" y2="53.1"/>
+  <line class="aux" stroke-dasharray="4,3" x1="235.0" y1="210.0" x2="97.1" y2="152.9"/>
+  <!-- Labels -->
+  <text class="lbl" x="176.0" y="82.0">A</text>
+  <text class="lbl" x="28.0" y="226.0">B</text>
+  <text class="lbl" x="304.0" y="226.0">C</text>
+  <text class="lbl" x="166.0" y="226.0">H</text>
+  <text class="lbl" x="101.0" y="226.0">F</text>
+  <text class="lbl" x="231.0" y="226.0">F'</text>
+  <text class="lbl" x="241.0" y="143.0">M</text>
+  <text class="lbl" x="176.0" y="160.2">I</text>
+  <text class="lbl" x="64.1" y="173.9">N</text>
+  <text class="lbl" x="117.9" y="116.1">G</text>
+  <text class="lbl" x="137.0" y="97.0">D</text>
+  <text class="lbl" x="79.1" y="150.9">D'</text>
+  <text class="lbl" x="128.0" y="160.0">E</text>
+  <text class="lbl" x="101.0" y="197.1">J</text>
+  <text class="lbl" x="175.0" y="57.1">K</text>
+  <text class="lbl" x="175.0" y="187.1">K'</text>
+</svg>

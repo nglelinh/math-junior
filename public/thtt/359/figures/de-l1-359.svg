@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" width="280" height="100">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #0369a1; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+  <line x1="20" y1="80" x2="260" y2="80" class="accent"/>
+  <rect x="40" y="42" width="55" height="24" class="accent"/>
+  <circle cx="54" cy="73" r="6" class="accent"/>
+  <circle cx="81" cy="73" r="6" class="accent"/>
+  <rect x="175" y="34" width="60" height="32" class="accent"/>
+  <circle cx="190" cy="73" r="6" class="accent"/>
+  <circle cx="220" cy="73" r="6" class="accent"/>
+  <polyline points="95.0,52.0 106.4,45.0 117.9,59.0 129.3,45.0 140.7,59.0 152.1,45.0 163.6,59.0 175.0,52.0" class="accent"/>
+  <text x="67.0" y="34.0" text-anchor="middle" class="lbl">A</text>
+  <text x="205.0" y="26.0" text-anchor="middle" class="lbl">B</text>
+</svg>

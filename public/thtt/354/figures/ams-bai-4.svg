@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="320" height="220" fill="#ffffff"/>
+
+  <path d="M 60 175 A 115 115 0 0 1 290 175" class="ln"/>
+  <circle cx="87.0" cy="126.2" r="55.8" class="accent"/>
+  <polygon points="60,175 290,175 114.1,77.5" class="ln"/>
+  <line x1="114.1" y1="77.5" x2="114.1" y2="175" class="thin"/>
+  <line x1="114.1" y1="77.5" x2="87.0" y2="182.0" class="red"/>
+  <line x1="60" y1="175" x2="87.0" y2="182.0" class="thin"/>
+  <line x1="60" y1="175" x2="142.8" y2="126.2" class="red"/>
+  <line x1="290" y1="175" x2="101.4" y2="126.2" class="accent"/>
+  <line x1="142.8" y1="126.2" x2="114.1" y2="175" class="thin"/>
+  <line x1="101.4" y1="126.2" x2="114.1" y2="175" class="thin"/>
+  <text x="46" y="187" class="lbl">A</text>
+  <text x="295" y="187" class="lbl">B</text>
+  <text x="110.1" y="69.5" class="lbl">C</text>
+  <text x="110.1" y="191" class="lbl">D</text>
+  <text x="170" y="191" class="lbl">O</text>
+  <text x="71.0" y="128.2" class="lbl">O'</text>
+  <text x="77.0" y="196.0" class="lbl">E</text>
+  <text x="147.8" y="124.2" class="lbl">F</text>
+  <text x="87.4" y="128.2" class="lbl">H</text>
+  <text x="82.0" y="153.0" class="lbl">I</text>
+  <text x="126.2" y="125.7" class="lbl">J</text>
+  <text x="154.2" y="152.8" class="lbl">K</text>
+  <text x="90.8" y="171.0" class="lbl">M</text>
+
+</svg>

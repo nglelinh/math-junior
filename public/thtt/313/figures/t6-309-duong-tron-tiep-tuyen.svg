@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250">
+  <style>
+    .main { stroke: #1a5276; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #2980b9; stroke-width: 1.2; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1a5276; }
+  </style>
+  <circle cx="240.0" cy="125.0" r="78.0" class="main"/>
+  <line x1="45.0" y1="125.0" x2="318.0" y2="125.0" class="main"/>
+  <line x1="45.0" y1="125.0" x2="208.8" y2="53.5" class="main"/>
+  <line x1="45.0" y1="125.0" x2="208.8" y2="196.5" class="main"/>
+  <line x1="208.8" y1="53.5" x2="208.8" y2="196.5" class="aux"/>
+  <line x1="318.0" y1="125.0" x2="208.8" y2="196.5" class="aux"/>
+  <line x1="208.8" y1="53.5" x2="274.3" y2="153.6" class="aux"/>
+  <line x1="318.0" y1="125.0" x2="173.4" y2="84.4" class="aux"/>
+  <line x1="45.0" y1="125.0" x2="173.4" y2="84.4" class="aux"/>
+  <line x1="173.4" y1="84.4" x2="208.8" y2="196.5" class="aux"/>
+  <line x1="173.4" y1="84.4" x2="208.8" y2="125.0" class="aux"/>
+  <line x1="208.8" y1="125.0" x2="241.6" y2="103.6" class="aux"/>
+  <circle cx="240.0" cy="125.0" r="2" fill="#1a5276"/>
+  <text x="33.0" y="141.0" class="txt">A</text>
+  <text x="149.0" y="141.0" class="txt">B</text>
+  <text x="324.0" y="130.0" class="txt">C</text>
+  <text x="204.8" y="45.5" class="txt">D</text>
+  <text x="204.8" y="212.5" class="txt">E</text>
+  <text x="213.8" y="140.0" class="txt">I</text>
+  <text x="236.0" y="141.0" class="txt">O</text>
+  <text x="280.3" y="163.6" class="txt">H</text>
+  <text x="246.6" y="99.6" class="txt">P</text>
+  <text x="177.4" y="79.4" class="txt">Q</text>
+</svg>

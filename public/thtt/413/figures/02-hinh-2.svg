@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="360" height="280">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #0f766e; stroke-width: 1.7; fill: none; }
+    .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <circle class="line" cx="195" cy="110" r="75"/>
+  <line class="line" x1="30" y1="245" x2="330" y2="245"/>
+  <line class="line" x1="195" y1="110" x2="195" y2="245"/>
+  <line class="accent" x1="75" y1="245" x2="123.3" y2="87.9"/>
+  <line class="accent" x1="75" y1="245" x2="225.3" y2="178.6"/>
+  <line class="blue" x1="123.3" y1="87.9" x2="225.3" y2="178.6"/>
+  <line class="thin" x1="195" y1="110" x2="75" y2="245"/>
+  <rect class="thin" x="195" y="235" width="10" height="10"/>
+  <circle class="dot" cx="195" cy="110" r="2.5"/>
+  <circle class="dot" cx="123.3" cy="87.9" r="2.5"/>
+  <circle class="dot" cx="225.3" cy="178.6" r="2.5"/>
+  <circle class="dot" cx="75" cy="245" r="2.5"/>
+  <circle class="dot" cx="195" cy="245" r="2.5"/>
+  <circle class="dot" cx="195.0" cy="151.7" r="2.5"/>
+  <circle class="dot" cx="174.3" cy="133.3" r="2.5"/>
+  <text class="lbl" x="201" y="104">O</text>
+  <text class="lbl" x="105.3" y="83.9">A</text>
+  <text class="lbl" x="231.3" y="192.6">B</text>
+  <text class="lbl" x="67" y="265">M</text>
+  <text class="lbl" x="189" y="265">H</text>
+  <text class="lbl" x="202.0" y="147.7">I</text>
+  <text class="lbl" x="159.3" y="127.3">K</text>
+  <text class="lbl" x="318" y="237">d</text>
+
+</svg>

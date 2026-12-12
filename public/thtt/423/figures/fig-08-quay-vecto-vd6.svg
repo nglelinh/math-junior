@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" width="300" height="190">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-blue { stroke: #0277bd; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke-dasharray: 5,4; }
+    .thin { stroke-width: 1.0; }
+    .bold { stroke-width: 2.0; }
+    .pt { fill: #1a237e; }
+    .pt-red { fill: #c2185b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-style: normal; font-size: 14px; fill: #111; }
+    .fill-pink { fill: #f8bbd0; fill-opacity: 0.45; }
+  </style>
+  <polygon points="60.0,100.0 160.0,150.0 260.0,100.0 160.0,50.0" class="line-blue"/>
+  <line x1="60.0" y1="100.0" x2="260.0" y2="100.0" class="line-blue"/>
+  <line x1="160.0" y1="150.0" x2="160.0" y2="50.0" class="line-blue"/>
+  <line x1="160.0" y1="150.0" x2="110.0" y2="100.0" class="line-blue"/>
+  <line x1="40.0" y1="130.0" x2="110.0" y2="25.0" class="line-blue thin"/>
+  <line x1="45.0" y1="134.0" x2="245.0" y2="162.0" class="line-blue thin"/>
+  <text x="92.0" y="34.0" class="lbl">d₁</text>
+  <text x="226.0" y="150.0" class="lbl">d₂</text>
+  <circle cx="60.0" cy="100.0" r="2.3" class="pt"/>
+  <text x="44.0" y="104.0" class="lbl">A</text>
+  <circle cx="160.0" cy="150.0" r="2.3" class="pt"/>
+  <text x="156.0" y="166.0" class="lbl">B</text>
+  <circle cx="260.0" cy="100.0" r="2.3" class="pt"/>
+  <text x="266.0" y="104.0" class="lbl">C</text>
+  <circle cx="160.0" cy="50.0" r="2.3" class="pt"/>
+  <text x="155.0" y="42.0" class="lbl">D</text>
+  <circle cx="160.0" cy="100.0" r="2.3" class="pt"/>
+  <text x="148.0" y="94.0" class="lbl">I</text>
+  <circle cx="110.0" cy="100.0" r="2.3" class="pt"/>
+  <text x="104.0" y="92.0" class="lbl">E</text>
+
+</svg>

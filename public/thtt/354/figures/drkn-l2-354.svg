@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="320" height="120" fill="#ffffff"/>
+
+  <circle cx="25" cy="60" r="3" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="20" y="48" class="lbl">A</text>
+  <line x1="28" y1="60" x2="65" y2="60" class="ln"/>
+  <path d="M 65 60 Q 70 46 75 60 Q 80 46 85 60 Q 90 46 95 60 Q 100 46 105 60 Q 110 46 115 60" class="ln"/>
+  <text x="80" y="40" class="lbl">L, r</text>
+  <line x1="115" y1="60" x2="165" y2="60" class="ln"/>
+  <circle cx="148" cy="60" r="2.3" class="pt"/>
+  <text x="142" y="48" class="lbl">M</text>
+  <!-- Parallel branches with bulbs -->
+  <polyline points="165,60 165,30 202,30" class="ln"/>
+  <circle cx="214" cy="30" r="12" class="accent"/>
+  <line x1="206" y1="22" x2="222" y2="38" class="accent"/>
+  <line x1="222" y1="22" x2="206" y2="38" class="accent"/>
+  <polyline points="226,30 262,30 262,60" class="ln"/>
+  <polyline points="165,60 165,90 202,90" class="ln"/>
+  <circle cx="214" cy="90" r="12" class="accent"/>
+  <line x1="206" y1="82" x2="222" y2="98" class="accent"/>
+  <line x1="222" y1="82" x2="206" y2="98" class="accent"/>
+  <polyline points="226,90 262,90 262,60" class="ln"/>
+  <line x1="185" y1="60" x2="242" y2="60" class="dash"/>
+  <line x1="262" y1="60" x2="295" y2="60" class="ln"/>
+  <circle cx="298" cy="60" r="3" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="294" y="48" class="lbl">B</text>
+
+</svg>

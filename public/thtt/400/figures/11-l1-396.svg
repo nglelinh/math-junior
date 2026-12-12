@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 175" width="250" height="175">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .blue { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #be123c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  .ra { stroke: #334155; stroke-width: 1.1; fill: none; }
+</style>
+<rect width="250" height="175" fill="#ffffff"/>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/></marker></defs>
+<line x1="35" y1="150" x2="230" y2="150" class="blue" marker-end="url(#ab)"/>
+<line x1="35" y1="150" x2="35" y2="20" class="blue" marker-end="url(#ab)"/>
+<path d="M 35 150 Q 125 -20 205 150" class="blue"/>
+<line x1="35" y1="150" x2="150" y2="78" class="blue" marker-end="url(#ab)"/>
+<line x1="150" y1="78" x2="195" y2="115" class="blue" marker-end="url(#ab)"/>
+<line x1="150" y1="78" x2="195" y2="78" class="dash" marker-end="url(#ab)"/>
+<line x1="150" y1="78" x2="150" y2="115" class="dash" marker-end="url(#ab)"/>
+<line x1="150" y1="115" x2="195" y2="115" class="dash"/>
+<line x1="35" y1="150" x2="95" y2="90" class="dash"/>
+<text x="20" y="156" class="lbl">O</text><text x="20" y="28" class="lbl">y</text><text x="226" y="164" class="lbl">x</text>
+<text x="82" y="144" class="lbl">α</text><text x="88" y="108" class="lbl">r</text>
+<text x="188" y="70" class="lbl">vₓ</text><text x="132" y="108" class="lbl">vᵧ</text><text x="200" y="122" class="lbl">v</text>
+</svg>

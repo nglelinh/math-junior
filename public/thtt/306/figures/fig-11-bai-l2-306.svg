@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 175" font-family="DejaVu Serif, Georgia, serif">
+  <!-- Two vertical capacitor plates -->
+  <line x1="70" y1="25" x2="70" y2="115" stroke="#b83b5e" stroke-width="3"/>
+  <line x1="150" y1="25" x2="150" y2="115" stroke="#b83b5e" stroke-width="3"/>
+  <!-- Thin +q plate close to left plate -->
+  <line x1="78" y1="25" x2="78" y2="115" stroke="#1a7ea0" stroke-width="2"/>
+  <!-- + signs -->
+  <text x="83" y="38" font-size="12" fill="#1a7ea0">+</text>
+  <text x="83" y="56" font-size="12" fill="#1a7ea0">+</text>
+  <text x="83" y="74" font-size="12" fill="#1a7ea0">+</text>
+  <text x="83" y="92" font-size="12" fill="#1a7ea0">+</text>
+  <text x="83" y="112" font-size="13" font-style="italic" fill="#1a7ea0">+q</text>
+  <!-- Shorting wire -->
+  <polyline points="70,70 40,70 40,150 180,150 180,70 150,70" fill="none" stroke="#b83b5e" stroke-width="1.6"/>
+</svg>

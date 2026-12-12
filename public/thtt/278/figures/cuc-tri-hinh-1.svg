@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-size: 14px; fill: #1e293b; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .green { stroke: #16a34a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke-dasharray: 5,4; }
+  .pt { fill: #1e293b; }
+</style>
+  <!-- Semicircle -->
+  <path d="M 80 210 A 100 100 0 0 1 280 210" class="accent" stroke-width="1.6"/>
+  <line x1="80" y1="210" x2="280" y2="210" class="accent" stroke-width="1.6"/>
+  <!-- Tangents AC, BD, CD -->
+  <line x1="80" y1="210" x2="80" y2="147.5" class="accent"/>
+  <line x1="280" y1="210" x2="280" y2="50.0" class="accent"/>
+  <line x1="80" y1="147.5" x2="280" y2="50.0" class="accent"/>
+  <!-- OC, OD, AM, BM, OM, MH, EF, OI -->
+  <line x1="180" y1="210" x2="80" y2="147.5" class="accent"/>
+  <line x1="180" y1="210" x2="280" y2="50.0" class="accent"/>
+  <line x1="80" y1="210" x2="136.2" y2="120.1" class="accent"/>
+  <line x1="280" y1="210" x2="136.2" y2="120.1" class="accent"/>
+  <line x1="180" y1="210" x2="136.2" y2="120.1" class="accent"/>
+  <line x1="136.2" y1="120.1" x2="136.2" y2="210.0" class="accent"/>
+  <line x1="108.1" y1="165.1" x2="208.1" y2="165.1" class="accent"/>
+  <line x1="180" y1="210" x2="180.0" y2="98.7" class="accent"/>
+  <!-- Circle (K) arc through C, E, F, D -->
+  <path d="M 80.0 147.5 A 122.0 122.0 0 0 0 280.0 50.0" class="accent" stroke-width="1.2"/>
+  <line x1="158.1" y1="53.8" x2="80.0" y2="147.5" class="accent"/>
+  <line x1="158.1" y1="53.8" x2="180.0" y2="98.7" class="accent"/>
+  <line x1="158.1" y1="53.8" x2="158.1" y2="165.1" class="accent"/>
+
+  <!-- Labels -->
+  <text x="72" y="226" class="lbl">A</text>
+  <text x="278" y="226" class="lbl">B</text>
+  <text x="176" y="226" class="lbl">O</text>
+  <text x="132.2" y="226" class="lbl">H</text>
+  <text x="66" y="151.5" class="lbl">C</text>
+  <text x="285" y="54.0" class="lbl">D</text>
+  <text x="122.2" y="114.1" class="lbl">M</text>
+  <text x="184" y="122" class="lbl">P</text>
+  <text x="185.0" y="94.7" class="lbl">I</text>
+  <text x="96.1" y="179.1" class="lbl">E</text>
+  <text x="212.1" y="179.1" class="lbl">F</text>
+  <text x="162.1" y="161.1" class="lbl">N</text>
+  <text x="154.1" y="47.8" class="lbl">K</text>
+</svg>

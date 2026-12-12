@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 270" width="260" height="270">
+  <style>
+    .line { stroke: #1d4ed8; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1d4ed8; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; }
+    .aux { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .aux-dash { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-dasharray: 4,3; }
+    .red { stroke: #be123c; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #dbeafe; fill-opacity: 0.35; stroke: #1d4ed8; stroke-width: 1.6; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .lbl-sm { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .num { font-family: Georgia, "Times New Roman", serif; font-size: 12px; fill: #1e3a8a; }
+    .txt { font-family: Georgia, "Times New Roman", serif; font-size: 14px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- A=(130,25), B=(40,235), C=(220,235), M=(130,235), N=(85,235) -->
+  <!-- AC vector=(90,210), unit=(3/sqrt(58),7/sqrt(58)); D is foot of B on AC: t=((40-130)*90+(235-25)*210)/(90^2+210^2) = (-8100+44100)/52200 = 36000/52200 = 0.6897 -> D=(192.1,169.8) -->
+  <!-- I midpt BD = (116.0, 202.4), line NI through (85,235) and (116,202.4) intersects AC at K=(170.5,119.5) -->
+  <polygon points="130,25 40,235 220,235" class="line"/>
+  <line x1="130" y1="25" x2="130" y2="235" class="aux"/>
+  <line x1="40" y1="235" x2="192" y2="170" class="line"/>
+  <line x1="130" y1="235" x2="192" y2="170" class="aux"/>
+  <line x1="85" y1="235" x2="171" y2="120" class="red"/>
+  <line x1="40" y1="235" x2="171" y2="120" class="aux-dash"/>
+  <!-- Right angle at M -->
+  <polyline points="130,224 141,224 141,235" class="aux"/>
+  <!-- Points -->
+  <circle cx="130" cy="25" r="2.2" class="pt"/>
+  <circle cx="40" cy="235" r="2.2" class="pt"/>
+  <circle cx="220" cy="235" r="2.2" class="pt"/>
+  <circle cx="130" cy="235" r="2.2" class="pt"/>
+  <circle cx="85" cy="235" r="2.2" class="pt"/>
+  <circle cx="192" cy="170" r="2.2" class="pt"/>
+  <circle cx="116" cy="202" r="2.2" class="pt"/>
+  <circle cx="171" cy="120" r="2.2" class="pt"/>
+  <!-- Labels -->
+  <text x="125" y="18" class="lbl">A</text>
+  <text x="24" y="242" class="lbl">B</text>
+  <text x="226" y="242" class="lbl">C</text>
+  <text x="125" y="253" class="lbl">M</text>
+  <text x="79" y="253" class="lbl">N</text>
+  <text x="198" y="170" class="lbl">D</text>
+  <text x="118" y="218" class="lbl">I</text>
+  <text x="178" y="118" class="lbl">K</text>
+
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+  </style>
+  <!-- Rectangle A(50,55), B(250,55), C(250,185), D(50,185), I(150,185), E(108,55) -->
+  <rect x="50" y="55" width="200" height="130" class="line"/>
+  <!-- DE and CE -->
+  <line x1="50" y1="185" x2="108" y2="55" class="thin"/>
+  <line x1="250" y1="185" x2="108" y2="55" class="thin"/>
+  <!-- IM perp DE: slope DE = -130/58 = -2.241, perp slope = 0.446 -> H(50, 140.4) -->
+  <line x1="150" y1="185" x2="50" y2="140.4" class="line"/>
+  <!-- IN perp CE: slope CE = 130/142 = 0.9155, perp slope = -1.092 -> K(250, 75.8) (Wait: K can be above B if E closer to A; let's compute exact: K=(250, 185 - 109.2) = (250, 75.8), or let's match scan where K is slightly above B! For K above B, let height=110: A(50,65), B(250,65), C(250,175), D(50,175), I(150,175), E(105,65). Slope CE = 110/145, perp = -145/110 = -1.318 -> K(250, 175-131.8) = (250, 43.2)!) -->
+  <!-- Wait let's redraw cleanly with exact geometry for H on AD and K above B -->
+  <rect x="50" y="65" width="200" height="110" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Extend BC up to K(250, 43.2) -->
+  <line x1="250" y1="65" x2="250" y2="43.2" class="line"/>
+  <!-- DE and CE -->
+  <line x1="50" y1="175" x2="105" y2="65" class="thin"/>
+  <line x1="250" y1="175" x2="105" y2="65" class="thin"/>
+  <!-- IH: slope DE = -2, perp = 0.5 -> H(50, 125) -->
+  <line x1="150" y1="175" x2="50" y2="125" class="line"/>
+  <!-- IK: slope CE = 110/145 = 0.7586, perp = -1.3182 -> K(250, 43.2) -->
+  <line x1="150" y1="175" x2="250" y2="43.2" class="line"/>
+  <!-- EI and HK -->
+  <line x1="105" y1="65" x2="150" y2="175" class="thin"/>
+  <line x1="50" y1="125" x2="250" y2="43.2" class="thin"/>
+  <!-- EH and EK -->
+  <line x1="105" y1="65" x2="50" y2="125" class="thin"/>
+  <line x1="105" y1="65" x2="250" y2="43.2" class="thin"/>
+  <!-- M = IH cap DE: (70, 135); N = IK cap CE: (189.2, 123.3) -->
+  <line x1="70" y1="135" x2="189.2" y2="123.3" class="thin"/>
+  <text x="34" y="65" class="lbl">A</text>
+  <text x="256" y="72" class="lbl">B</text>
+  <text x="256" y="185" class="lbl">C</text>
+  <text x="34" y="185" class="lbl">D</text>
+  <text x="100" y="55" class="lbl">E</text>
+  <text x="147" y="194" class="lbl">I</text>
+  <text x="32" y="130" class="lbl">H</text>
+  <text x="256" y="45" class="lbl">K</text>
+  <text x="68" y="153" class="lbl">M</text>
+  <text x="194" y="136" class="lbl">N</text>
+  <text x="115" y="114" class="lbl">G</text>
+</svg>

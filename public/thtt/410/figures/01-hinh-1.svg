@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .pt { fill: #0284c7; }
+    .lbl { font-family: Georgia, serif; font-style: italic; font-size: 13px; fill: #0369a1; }
+  </style>
+  <!-- Circle O(190,115), r=70 -->
+  <circle cx="190" cy="115" r="70" class="line"/>
+  <!-- M(40,85), B(175,47), A(155,176), C(125,138), D(246,158), N(145,236) -->
+  <!-- Tangent MA, MB -->
+  <line x1="40" y1="85" x2="175" y2="47" class="line"/>
+  <line x1="40" y1="85" x2="155" y2="176" class="line"/>
+  <!-- Line AB extended to N' = N -->
+  <line x1="175" y1="47" x2="145" y2="236" class="line"/>
+  <!-- Secant MCD -->
+  <line x1="40" y1="85" x2="246" y2="158" class="line"/>
+  <!-- Line MO meeting AB at K(168,108) -->
+  <line x1="40" y1="85" x2="190" y2="115" class="line"/>
+  <!-- Line ON meeting CD at H(176,133) -->
+  <line x1="190" y1="115" x2="145" y2="236" class="line"/>
+  <!-- Tangents NC, ND and radii OC, OD -->
+  <line x1="145" y1="236" x2="125" y2="138" class="line"/>
+  <line x1="145" y1="236" x2="246" y2="158" class="line"/>
+  <line x1="190" y1="115" x2="125" y2="138" class="line"/>
+  <line x1="190" y1="115" x2="246" y2="158" class="line"/>
+  <!-- Right angle marks at K and H -->
+  <polyline points="169,96 179,98 177,109" class="line" stroke-width="1"/>
+  <polyline points="186,137 183,147 173,144" class="line" stroke-width="1"/>
+  <!-- Points -->
+  <circle cx="40" cy="85" r="2.3" class="pt"/>
+  <circle cx="190" cy="115" r="2.3" class="pt"/>
+  <circle cx="175" cy="47" r="2.3" class="pt"/>
+  <circle cx="155" cy="176" r="2.3" class="pt"/>
+  <circle cx="125" cy="138" r="2.3" class="pt"/>
+  <circle cx="246" cy="158" r="2.3" class="pt"/>
+  <circle cx="145" cy="236" r="2.3" class="pt"/>
+  <!-- Labels -->
+  <text x="24" y="83" class="lbl">M</text>
+  <text x="172" y="39" class="lbl">B</text>
+  <text x="195" y="110" class="lbl">O</text>
+  <text x="175" y="106" class="lbl">K</text>
+  <text x="112" y="148" class="lbl">C</text>
+  <text x="251" y="167" class="lbl">D</text>
+  <text x="142" y="182" class="lbl">A</text>
+  <text x="164" y="146" class="lbl">H</text>
+  <text x="130" y="253" class="lbl">N' ≡ N</text>
+</svg>

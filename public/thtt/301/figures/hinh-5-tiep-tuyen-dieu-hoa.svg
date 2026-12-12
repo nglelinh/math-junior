@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 275" width="240" height="275">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .bold { font-weight: bold; }
+</style>
+
+
+  <circle cx="105" cy="175" r="50" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <line x1="185" y1="15" x2="185" y2="255" stroke="#c0392b" stroke-width="1.4"/>
+  <!-- Tangents JA (to P) and JB (to Q) -->
+  <line x1="96.1" y1="90.4" x2="46.7" y2="176.0" stroke="#c0392b" stroke-width="1.1"/>
+  <line x1="96.1" y1="90.4" x2="185.0" y2="-63.6" stroke="#c0392b" stroke-width="1.2"/>
+  <line x1="185.0" y1="189.1" x2="112.2" y2="108.2" stroke="#c0392b" stroke-width="1.2"/>
+  <!-- AB to E -->
+  <line x1="61.7" y1="150.0" x2="185.0" y2="137.0" stroke="#c0392b" stroke-width="1.2"/>
+  <!-- JM to F -->
+  <line x1="96.1" y1="90.4" x2="185.0" y2="277.7" stroke="#c0392b" stroke-width="1.2"/>
+  <!-- OH -->
+  <line x1="105" y1="175" x2="185" y2="175" stroke="#c0392b" stroke-width="1.1"/>
+  <rect x="178" y="168" width="7" height="7" fill="none" stroke="#c0392b" stroke-width="1"/>
+  <circle cx="105" cy="175" r="2.2" fill="#c0392b"/>
+  <text x="101" y="190" class="it sm">O</text>
+  <text x="48.7" y="155.0" class="it sm">A</text>
+  <text x="145.2" y="136.5" class="it sm">B</text>
+  <text x="111.4" y="157.7" class="it sm">M</text>
+  <text x="85.1" y="88.4" class="it sm">J</text>
+  <text x="191" y="193.1" class="it sm">Q</text>
+  <text x="191" y="141.0" class="it sm">E</text>
+  <text x="191" y="-59.6" class="it sm">P</text>
+  <text x="191" y="179.0" class="it sm">H</text>
+  <text x="191" y="281.7" class="it sm">F</text>
+  <text x="191" y="75" class="it sm">δ</text>
+  <text x="95" y="266" class="it">Hình 5</text>
+
+</svg>

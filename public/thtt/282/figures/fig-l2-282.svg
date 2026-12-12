@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 165" width="240" height="165">
+  <style>
+    .wire { fill: none; stroke: #0277bd; stroke-width: 1.5; }
+    .comp { fill: #fff; stroke: #0277bd; stroke-width: 1.5; }
+    .lbl { font-family: serif; font-size: 13px; fill: #01579b; }
+    .dot { fill: #01579b; }
+  </style>
+  <!-- Top branch: Fuse C (R_C) -->
+  <line x1="40" y1="30" x2="105" y2="30" class="wire"/>
+  <path d="M 105 30 Q 112 20, 120 30 Q 128 40, 135 30" class="wire"/>
+  <line x1="135" y1="30" x2="200" y2="30" class="wire"/>
+  <text x="120" y="18" text-anchor="middle" class="lbl">R_C</text>
+  <text x="120" y="47" text-anchor="middle" class="lbl">C</text>
+  <!-- Middle branch: M - R1 - N -->
+  <line x1="40" y1="82" x2="95" y2="82" class="wire"/>
+  <rect x="95" y="74" width="50" height="16" class="comp"/>
+  <line x1="145" y1="82" x2="200" y2="82" class="wire"/>
+  <circle cx="40" cy="82" r="2.5" class="dot"/>
+  <circle cx="200" cy="82" r="2.5" class="dot"/>
+  <text x="22" y="86" class="lbl">M</text>
+  <text x="208" y="86" class="lbl">N</text>
+  <text x="120" y="106" text-anchor="middle" class="lbl">R₁</text>
+  <!-- Left vertical: M down through battery E to bottom -->
+  <line x1="40" y1="30" x2="40" y2="105" class="wire"/>
+  <line x1="30" y1="105" x2="50" y2="105" class="wire"/>
+  <line x1="34" y1="112" x2="46" y2="112" stroke="#0277bd" stroke-width="2.6"/>
+  <line x1="40" y1="112" x2="40" y2="138" class="wire"/>
+  <text x="20" y="116" class="lbl">E</text>
+  <text x="48" y="102" class="lbl">+</text>
+  <!-- Right vertical: N down through switch K to bottom -->
+  <line x1="200" y1="30" x2="200" y2="102" class="wire"/>
+  <line x1="200" y1="102" x2="212" y2="118" class="wire"/>
+  <line x1="200" y1="118" x2="200" y2="138" class="wire"/>
+  <text x="215" y="116" class="lbl">K</text>
+  <!-- Bottom branch: Inductor L -->
+  <line x1="40" y1="138" x2="96" y2="138" class="wire"/>
+  <path d="M 96 138 C 99 126, 105 126, 108 138 C 111 126, 117 126, 120 138 C 123 126, 129 126, 132 138 C 135 126, 141 126, 144 138" class="wire"/>
+  <line x1="144" y1="138" x2="200" y2="138" class="wire"/>
+  <text x="120" y="156" text-anchor="middle" class="lbl">L</text>
+</svg>

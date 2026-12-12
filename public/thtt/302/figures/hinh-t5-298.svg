@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 145" width="240" height="145">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+</style>
+
+
+  <rect x="105" y="60" width="60" height="60" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <line x1="-35.0" y1="120.0" x2="190.7" y2="120.0" stroke="#c0392b" stroke-width="1.3"/>
+  <line x1="-35.0" y1="120.0" x2="165" y2="60" stroke="#c0392b" stroke-width="1.2"/>
+  <line x1="190.7" y1="120.0" x2="105" y2="60" stroke="#c0392b" stroke-width="1.2"/>
+  <line x1="-35.0" y1="120.0" x2="155.7" y2="38.3" stroke="#c0392b" stroke-width="1.3"/>
+  <line x1="190.7" y1="120.0" x2="155.7" y2="38.3" stroke="#c0392b" stroke-width="1.3"/>
+  <text x="-41.0" y="135.0" class="it sm">N</text>
+  <text x="101" y="135" class="it sm">D</text>
+  <text x="161" y="135" class="it sm">A</text>
+  <text x="186.7" y="135.0" class="it sm">M</text>
+  <text x="170" y="62" class="it sm">B</text>
+  <text x="93" y="57" class="it sm">C</text>
+  <text x="170" y="106" class="it sm">E</text>
+  <text x="110" y="89" class="it sm">F</text>
+  <text x="152.7" y="32.3" class="it sm">P</text>
+
+</svg>

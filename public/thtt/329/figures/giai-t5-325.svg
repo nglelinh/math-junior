@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 215" width="340" height="215">
+  <style>
+    .s { fill: none; stroke: #0284c7; stroke-width: 1.6; stroke-linejoin: round; }
+    .lbl { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1e293b; }
+  </style>
+  <rect width="340" height="215" fill="#ffffff"/>
+  <!-- A=(45,35), B=(130,35), C=(195,190), D=(35,140) -->
+  <!-- O midpoint BC = (162.5, 112.5) -->
+  <!-- E symmetric to D across O: E = 2O - D = (290, 85) -->
+  <!-- M on AD: t=0.3 => M=(42, 66.5) -->
+  <!-- N midpoint MD = (38.5, 103.25) -->
+  <!-- Line EM meets OA: O=(162.5,112.5), A=(45,35) => OA(s) = (45+117.5s, 35+77.5s) -->
+  <!-- EM(u) = (42+248u, 66.5+18.5u). Solve: 45+117.5s=42+248u, 35+77.5s=66.5+18.5u => s=0.456, u=0.228 => I=(98.6, 70.7) -->
+  <!-- Line through I parallel to BC (slope (190-35)/(195-130)=155/65=2.385): meets AB (y=35) at K=(83.6, 35), meets AC at H=(110.8, 99.8) -->
+  <polygon class="s" points="45,35 130,35 195,190 35,140"/>
+  <line class="s" x1="45" y1="35" x2="195" y2="190"/>
+  <line class="s" x1="45" y1="35" x2="162.5" y2="112.5"/>
+  <line class="s" x1="35" y1="140" x2="290" y2="85"/>
+  <line class="s" x1="42" y1="66.5" x2="290" y2="85"/>
+  <line class="s" x1="38.5" y1="103.25" x2="162.5" y2="112.5"/>
+  <line class="s" x1="83.6" y1="35" x2="110.8" y2="99.8"/>
+  <text x="32" y="32" class="lbl">A</text>
+  <text x="80" y="28" class="lbl">K</text>
+  <text x="133" y="32" class="lbl">B</text>
+  <text x="198" y="202" class="lbl">C</text>
+  <text x="20" y="146" class="lbl">D</text>
+  <text x="24" y="70" class="lbl">M</text>
+  <text x="22" y="108" class="lbl">N</text>
+  <text x="103" y="65" class="lbl">I</text>
+  <text x="95" y="114" class="lbl">H</text>
+  <text x="168" y="124" class="lbl">O</text>
+  <text x="295" y="86" class="lbl">E</text>
+</svg>

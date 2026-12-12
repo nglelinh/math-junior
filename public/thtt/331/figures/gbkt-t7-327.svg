@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 250" width="270" height="250">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8f0fe; stroke: #1a237e; stroke-width: 1.5; }
+    .fill-red { fill: #ef9a9a; stroke: #c62828; stroke-width: 1.5; }
+    .fill-water { fill: #b3e5fc; stroke: #0277bd; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111; }
+    .txt-b { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <circle cx="135" cy="125" r="95" class="line"/>
+  <circle cx="145" cy="125" r="54" class="accent"/>
+  <!-- Approx bicentric quad vertices on outer circle -->
+  <polygon points="178,40 227,102 152,218 46,92" class="line"/>
+  <line x1="178" y1="40" x2="152" y2="218" class="thin"/>
+  <line x1="227" y1="102" x2="46" y2="92" class="thin"/>
+  <line x1="145" y1="125" x2="112" y2="82" class="thin"/>
+  <circle cx="135" cy="125" r="2.2" class="pt"/>
+  <circle cx="145" cy="125" r="2.2" class="pt"/>
+  <text x="180" y="34" class="lbl">A</text>
+  <text x="232" y="106" class="lbl">B</text>
+  <text x="148" y="236" class="lbl">C</text>
+  <text x="30" y="92" class="lbl">D</text>
+  <text x="122" y="138" class="lbl">O</text>
+  <text x="151" y="122" class="lbl">I</text>
+  <text x="121" y="104" class="lbl-sm">r</text>
+  <text x="208" y="70" class="lbl-sm">a</text>
+  <text x="197" y="170" class="lbl-sm">b</text>
+  <text x="86" y="172" class="lbl-sm">c</text>
+  <text x="108" y="56" class="lbl-sm">d</text>
+
+</svg>

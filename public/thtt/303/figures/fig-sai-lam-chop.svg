@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 255" width="280" height="255">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b4b63; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .sub { font-size: 10px; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- Pyramid S=(145,25), A=(42,222), B=(192,222), C=(248,162), D=(98,162) -->
+  <line x1="42" y1="222" x2="192" y2="222" class="line"/>
+  <line x1="192" y1="222" x2="248" y2="162" class="line"/>
+  <line x1="42" y1="222" x2="98" y2="162" class="dash"/>
+  <line x1="98" y1="162" x2="248" y2="162" class="dash"/>
+  <!-- Diagonals AC, BD -> O=(145,192) -->
+  <line x1="42" y1="222" x2="248" y2="162" class="dash"/>
+  <line x1="192" y1="222" x2="98" y2="162" class="dash"/>
+  <!-- Slant edges -->
+  <line x1="145" y1="25" x2="42" y2="222" class="line"/>
+  <line x1="145" y1="25" x2="192" y2="222" class="line"/>
+  <line x1="145" y1="25" x2="248" y2="162" class="line"/>
+  <line x1="145" y1="25" x2="98" y2="162" class="dash"/>
+  <line x1="145" y1="25" x2="145" y2="192" class="dash"/>
+  <!-- Midpoints Q=(117,222) of AB, E=(173,162) of CD -->
+  <line x1="117" y1="222" x2="173" y2="162" class="dash"/>
+  <line x1="145" y1="25" x2="117" y2="222" class="thin"/>
+  <line x1="145" y1="25" x2="173" y2="162" class="dash"/>
+  <!-- Section ABMN: M on SC=(204,104), N on SD=(118,104), R on SE=(161,104) -->
+  <line x1="118" y1="104" x2="204" y2="104" class="accent"/>
+  <line x1="42" y1="222" x2="118" y2="104" class="accent"/>
+  <line x1="192" y1="222" x2="204" y2="104" class="accent"/>
+  <line x1="117" y1="222" x2="161" y2="104" class="red"/>
+  <text x="141" y="18" class="lbl">S</text>
+  <text x="28" y="232" class="lbl">A</text>
+  <text x="195" y="234" class="lbl">B</text>
+  <text x="252" y="166" class="lbl">C</text>
+  <text x="84" y="160" class="lbl">D</text>
+  <text x="112" y="238" class="lbl">Q</text>
+  <text x="176" y="172" class="lbl">E</text>
+  <text x="148" y="206" class="lbl">O</text>
+  <text x="103" y="104" class="lbl">N</text>
+  <text x="208" y="104" class="lbl">M</text>
+  <text x="164" y="102" class="lbl">R</text>
+</svg>

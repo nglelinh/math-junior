@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <defs>
+    <pattern id="hatch2" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#b02040" stroke-width="1.2"/>
+    </pattern>
+    <clipPath id="clipA2"><circle cx="122" cy="132" r="60"/></clipPath>
+    <clipPath id="clipB2"><circle cx="80" cy="82" r="48"/></clipPath>
+    <clipPath id="clipC2"><circle cx="145" cy="68" r="46"/></clipPath>
+  </defs>
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #b02040; }
+    .solid { stroke: #b02040; stroke-width: 1.5; fill: none; }
+  </style>
+  <!-- 2-colorable 3-circle Venn: shade pairwise overlaps only, white inside triple overlap -->
+  <g clip-path="url(#clipA2)"><circle cx="80" cy="82" r="48" fill="url(#hatch2)"/></g>
+  <g clip-path="url(#clipB2)"><circle cx="145" cy="68" r="46" fill="url(#hatch2)"/></g>
+  <g clip-path="url(#clipC2)"><circle cx="122" cy="132" r="60" fill="url(#hatch2)"/></g>
+  <!-- Triple overlap white -->
+  <g clip-path="url(#clipA2)">
+    <g clip-path="url(#clipB2)">
+      <circle cx="145" cy="68" r="46" fill="#fff"/>
+    </g>
+  </g>
+  <circle cx="80" cy="82" r="48" class="solid"/>
+  <circle cx="122" cy="132" r="60" class="solid"/>
+  <circle cx="145" cy="68" r="46" class="solid"/>
+  <text x="20" y="45" class="lbl">B</text>
+  <text x="180" y="28" class="lbl">C</text>
+  <text x="186" y="175" class="lbl">A</text>
+</svg>

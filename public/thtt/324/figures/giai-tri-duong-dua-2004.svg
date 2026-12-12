@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 100" width="440" height="100">
+  <style>
+    .cell { stroke: #1a8f9a; stroke-width: 1.1; fill: #f7fafc; }
+    .ln { stroke: #0d7377; stroke-width: 1.4; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0d7377; }
+    .kn { font-family: serif; font-size: 20px; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="55" y="22" width="26" height="26" class="cell"/>
+  <rect x="81" y="22" width="26" height="26" class="cell"/>
+  <rect x="107" y="22" width="26" height="26" class="cell"/>
+  <rect x="133" y="22" width="26" height="26" class="cell"/>
+  <rect x="159" y="22" width="26" height="26" class="cell"/>
+  <rect x="185" y="22" width="26" height="26" class="cell"/>
+  <rect x="211" y="22" width="26" height="26" class="cell"/>
+  <rect x="237" y="22" width="26" height="26" class="cell"/>
+  <rect x="263" y="22" width="26" height="26" class="cell"/>
+  <rect x="289" y="22" width="26" height="26" class="cell"/>
+  <rect x="315" y="22" width="26" height="26" class="cell"/>
+  <rect x="341" y="22" width="26" height="26" class="cell"/>
+  <rect x="367" y="22" width="26" height="26" class="cell"/>
+  <rect x="55" y="48" width="26" height="26" class="cell"/>
+  <rect x="81" y="48" width="26" height="26" class="cell"/>
+  <rect x="107" y="48" width="26" height="26" class="cell"/>
+  <rect x="133" y="48" width="26" height="26" class="cell"/>
+  <rect x="159" y="48" width="26" height="26" class="cell"/>
+  <rect x="185" y="48" width="26" height="26" class="cell"/>
+  <rect x="211" y="48" width="26" height="26" class="cell"/>
+  <rect x="237" y="48" width="26" height="26" class="cell"/>
+  <rect x="263" y="48" width="26" height="26" class="cell"/>
+  <rect x="289" y="48" width="26" height="26" class="cell"/>
+  <rect x="315" y="48" width="26" height="26" class="cell"/>
+  <rect x="341" y="48" width="26" height="26" class="cell"/>
+  <rect x="367" y="48" width="26" height="26" class="cell"/>
+  <circle cx="224.0" cy="48.0" r="3" fill="#0d7377"/>
+  <text x="228.0" y="42.0" class="txt">O</text>
+  <line x1="120.0" y1="35.0" x2="328.0" y2="61.0" class="ln"/>
+  <line x1="94.0" y1="61.0" x2="354.0" y2="35.0" class="ln"/>
+  <circle cx="120.0" cy="35.0" r="4.5" fill="#ffffff" stroke="#0d7377" stroke-width="1.3"/>
+  <circle cx="94.0" cy="61.0" r="4.5" fill="#ffffff" stroke="#0d7377" stroke-width="1.3"/>
+  <circle cx="328.0" cy="61.0" r="4.5" fill="#0d7377" stroke="#0d7377" stroke-width="1.3"/>
+  <circle cx="354.0" cy="35.0" r="4.5" fill="#0d7377" stroke="#0d7377" stroke-width="1.3"/>
+  <text x="30" y="35.0" class="kn" fill="#0d7377">♘</text>
+  <text x="30" y="61.0" class="kn" fill="#0d7377">♘</text>
+  <text x="417.0" y="35.0" class="kn" fill="#0d7377">♞</text>
+  <text x="417.0" y="61.0" class="kn" fill="#0d7377">♞</text>
+</svg>

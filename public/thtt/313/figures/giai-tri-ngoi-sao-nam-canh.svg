@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 225" width="240" height="225">
+  <style>
+    .l { stroke: #922b21; stroke-width: 1.5; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #922b21; }
+    .sub { font-family: Georgia, serif; font-size: 10px; fill: #922b21; }
+  </style>
+  <polygon points="120.0,27.0 68.3,186.2 203.7,87.8 36.3,87.8 171.7,186.2" class="l"/>
+  <text x="115.0" y="19.0" class="txt">A</text>
+  <text x="53.3" y="196.2" class="txt">B</text>
+  <text x="209.7" y="91.8" class="txt">C</text>
+  <text x="20.3" y="91.8" class="txt">D</text>
+  <text x="177.7" y="196.2" class="txt">E</text>
+  <text x="116.0" y="164.6" class="txt">F</text>
+  <text x="147.8" y="97.8" class="txt">G</text>
+  <text x="117.0" y="53.0" class="sub">1</text>
+  <text x="82.3" y="172.2" class="sub">1</text>
+  <text x="177.7" y="97.8" class="sub">1</text>
+  <text x="58.3" y="98.8" class="sub">1</text>
+  <text x="151.7" y="172.2" class="sub">1</text>
+  <text x="118.0" y="140.6" class="sub">1</text>
+  <text x="125.8" y="98.8" class="sub">1</text>
+  <text x="129.8" y="80.8" class="sub">2</text>
+</svg>

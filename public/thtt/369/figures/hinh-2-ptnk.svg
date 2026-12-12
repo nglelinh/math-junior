@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 225" width="300" height="225">
+  <style>
+    .ink { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .blue { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+    .teal { stroke: #0d9488; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <circle cx="150" cy="125" r="82" class="blue"/>
+  <polygon points="90.0,43.0 210.0,43.0 232.0,125.0 68.0,125.0" class="ink"/>
+  <line x1="79.0" y1="84.0" x2="221.0" y2="84.0" class="ink"/>
+  <line x1="150" y1="125" x2="150" y2="43" class="ink"/>
+  <line x1="150" y1="125" x2="79.0" y2="84.0" class="thin"/>
+  <rect x="142" y="43" width="8" height="8" class="thin"/>
+  <circle cx="150" cy="125" r="2.2" class="pt"/>
+  <text x="77.97183377935207" y="37" class="lbl">A</text>
+  <text x="214.02816622064793" y="37" class="lbl">B</text>
+  <text x="239" y="130" class="lbl">C</text>
+  <text x="51" y="130" class="lbl">D</text>
+  <text x="146" y="36" class="lbl">E</text>
+  <text x="60.985916889676034" y="88.0" class="lbl">M</text>
+  <text x="228.01408311032395" y="88.0" class="lbl">N</text>
+  <text x="155.0" y="79.0" class="lbl">H</text>
+  <text x="145" y="141" class="lbl">O</text>
+</svg>

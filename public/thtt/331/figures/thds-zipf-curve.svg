@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8f0fe; stroke: #1a237e; stroke-width: 1.5; }
+    .fill-red { fill: #ef9a9a; stroke: #c62828; stroke-width: 1.5; }
+    .fill-water { fill: #b3e5fc; stroke: #0277bd; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111; }
+    .txt-b { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <line x1="36" y1="162" x2="240" y2="162" class="line"/>
+  <line x1="46" y1="172" x2="46" y2="18" class="line"/>
+  <polygon points="240,162 232,158 232,166" class="pt"/>
+  <polygon points="46,18 42,26 50,26" class="pt"/>
+  <path d="M 54,48 Q 140,62 195,152" class="accent"/>
+  <line x1="42" y1="48" x2="50" y2="48" class="thin"/>
+  <line x1="195" y1="158" x2="195" y2="166" class="thin"/>
+  <text x="14" y="52" class="txt">100</text>
+  <text x="182" y="180" class="txt">100</text>
+  <text x="30" y="178" class="lbl">O</text>
+  <text x="235" y="178" class="lbl">x</text>
+  <text x="53" y="28" class="lbl">y</text>
+  <text x="146" y="72" class="lbl">y = 1 / x<tspan dy="-6" font-size="11">a</tspan></text>
+
+</svg>

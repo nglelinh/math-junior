@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 190" width="245" height="190">
+  <style>
+    .s { stroke: #1b6ca8; stroke-width: 1.5; fill: none; }
+    .a { stroke: #2e86c1; stroke-width: 1.05; fill: none; }
+    .d { stroke: #2e86c1; stroke-width: 1.0; stroke-dasharray: 4 3; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #1b6ca8; }
+  </style>
+  <!-- Vertices: A(122,20), B(26,110), C(96,170), D(218,116) -->
+  <polygon points="122,20 26,110 96,170" class="s"/>
+  <line x1="122" y1="20" x2="218" y2="116" class="s"/>
+  <line x1="96" y1="170" x2="218" y2="116" class="s"/>
+  <line x1="26" y1="110" x2="218" y2="116" class="d"/>
+  <!-- M on CD: (158, 143), N on AB: (78, 61) -->
+  <line x1="122" y1="20" x2="158" y2="143" class="a"/>
+  <line x1="26" y1="110" x2="158" y2="143" class="d"/>
+  <line x1="78" y1="61" x2="158" y2="143" class="d"/>
+  <!-- Orthocenter H(116,101), feet A'(114,132), B'(142,96), D'(92,98) -->
+  <line x1="122" y1="20" x2="114" y2="132" class="d"/>
+  <line x1="26" y1="110" x2="142" y2="96" class="d"/>
+  <line x1="218" y1="116" x2="92" y2="98" class="d"/>
+  <circle cx="116" cy="101" r="2.2" fill="#1b6ca8"/>
+  <text x="118" y="15" class="txt">A</text>
+  <text x="12" y="114" class="txt">B</text>
+  <text x="91" y="184" class="txt">C</text>
+  <text x="223" y="120" class="txt">D</text>
+  <text x="64" y="57" class="txt">N</text>
+  <text x="163" y="155" class="txt">M</text>
+  <text x="120" y="96" class="txt">H</text>
+  <text x="145" y="94" class="txt">B'</text>
+  <text x="80" y="96" class="txt">D'</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 178" width="365" height="178">
+  <style>
+    .ring { stroke: #922b21; stroke-width: 1.5; fill: none; }
+    .link { stroke: #c0392b; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #922b21; }
+  </style>
+  <text x="18" y="27" class="lbl">A</text>
+  <circle cx="45" cy="22" r="9" class="ring"/>
+  <ellipse cx="57" cy="22" rx="7" ry="3.5" class="link"/>
+  <circle cx="72" cy="22" r="9" class="ring"/>
+  <ellipse cx="84" cy="22" rx="7" ry="3.5" class="link"/>
+  <circle cx="99" cy="22" r="9" class="ring"/>
+  <ellipse cx="111" cy="22" rx="7" ry="3.5" class="link"/>
+  <circle cx="126" cy="22" r="9" class="ring"/>
+  <ellipse cx="138" cy="22" rx="7" ry="3.5" class="link"/>
+  <circle cx="153" cy="22" r="9" class="ring"/>
+  <ellipse cx="165" cy="22" rx="7" ry="3.5" class="link"/>
+  <text x="224" y="27" class="lbl">B</text>
+  <circle cx="251" cy="22" r="9" class="ring"/>
+  <ellipse cx="263" cy="22" rx="7" ry="3.5" class="link"/>
+  <circle cx="278" cy="22" r="9" class="ring"/>
+  <ellipse cx="290" cy="22" rx="7" ry="3.5" class="link"/>
+  <circle cx="305" cy="22" r="9" class="ring"/>
+  <ellipse cx="317" cy="22" rx="7" ry="3.5" class="link"/>
+  <text x="18" y="57" class="lbl">C</text>
+  <circle cx="45" cy="52" r="9" class="ring"/>
+  <ellipse cx="57" cy="52" rx="7" ry="3.5" class="link"/>
+  <circle cx="72" cy="52" r="9" class="ring"/>
+  <ellipse cx="84" cy="52" rx="7" ry="3.5" class="link"/>
+  <circle cx="99" cy="52" r="9" class="ring"/>
+  <ellipse cx="111" cy="52" rx="7" ry="3.5" class="link"/>
+  <circle cx="126" cy="52" r="9" class="ring"/>
+  <ellipse cx="138" cy="52" rx="7" ry="3.5" class="link"/>
+  <text x="197" y="57" class="lbl">D</text>
+  <circle cx="224" cy="52" r="9" class="ring"/>
+  <ellipse cx="236" cy="52" rx="7" ry="3.5" class="link"/>
+  <circle cx="251" cy="52" r="9" class="ring"/>
+  <ellipse cx="263" cy="52" rx="7" ry="3.5" class="link"/>
+  <circle cx="278" cy="52" r="9" class="ring"/>
+  <ellipse cx="290" cy="52" rx="7" ry="3.5" class="link"/>
+  <circle cx="305" cy="52" r="9" class="ring"/>
+  <ellipse cx="317" cy="52" rx="7" ry="3.5" class="link"/>
+  <text x="18" y="87" class="lbl">E</text>
+  <circle cx="45" cy="82" r="9" class="ring"/>
+  <ellipse cx="57" cy="82" rx="7" ry="3.5" class="link"/>
+  <circle cx="72" cy="82" r="9" class="ring"/>
+  <ellipse cx="84" cy="82" rx="7" ry="3.5" class="link"/>
+  <circle cx="99" cy="82" r="9" class="ring"/>
+  <ellipse cx="111" cy="82" rx="7" ry="3.5" class="link"/>
+  <circle cx="126" cy="82" r="9" class="ring"/>
+  <ellipse cx="138" cy="82" rx="7" ry="3.5" class="link"/>
+  <circle cx="153" cy="82" r="9" class="ring"/>
+  <text x="180" y="87" class="lbl">F</text>
+  <circle cx="207" cy="82" r="9" class="ring"/>
+  <ellipse cx="219" cy="82" rx="7" ry="3.5" class="link"/>
+  <circle cx="234" cy="82" r="9" class="ring"/>
+  <text x="257" y="87" class="lbl">G</text>
+  <circle cx="284" cy="82" r="9" class="ring"/>
+  <ellipse cx="296" cy="82" rx="7" ry="3.5" class="link"/>
+  <circle cx="311" cy="82" r="9" class="ring"/>
+  <ellipse cx="323" cy="82" rx="7" ry="3.5" class="link"/>
+  <text x="18" y="117" class="lbl">H</text>
+  <circle cx="45" cy="112" r="9" class="ring"/>
+  <ellipse cx="57" cy="112" rx="7" ry="3.5" class="link"/>
+  <circle cx="72" cy="112" r="9" class="ring"/>
+  <ellipse cx="84" cy="112" rx="7" ry="3.5" class="link"/>
+  <circle cx="99" cy="112" r="9" class="ring"/>
+  <text x="128" y="117" class="lbl">K</text>
+  <circle cx="155" cy="112" r="9" class="ring"/>
+  <ellipse cx="167" cy="112" rx="7" ry="3.5" class="link"/>
+  <circle cx="182" cy="112" r="9" class="ring"/>
+  <text x="200" y="117" class="lbl">L</text>
+  <circle cx="227" cy="112" r="9" class="ring"/>
+  <ellipse cx="239" cy="112" rx="7" ry="3.5" class="link"/>
+  <circle cx="254" cy="112" r="9" class="ring"/>
+  <ellipse cx="266" cy="112" rx="7" ry="3.5" class="link"/>
+  <circle cx="281" cy="112" r="9" class="ring"/>
+  <ellipse cx="293" cy="112" rx="7" ry="3.5" class="link"/>
+  <circle cx="308" cy="112" r="9" class="ring"/>
+  <ellipse cx="320" cy="112" rx="7" ry="3.5" class="link"/>
+  <text x="18" y="147" class="lbl">M</text>
+  <circle cx="45" cy="142" r="9" class="ring"/>
+  <ellipse cx="57" cy="142" rx="7" ry="3.5" class="link"/>
+  <circle cx="72" cy="142" r="9" class="ring"/>
+  <ellipse cx="84" cy="142" rx="7" ry="3.5" class="link"/>
+  <circle cx="99" cy="142" r="9" class="ring"/>
+  <ellipse cx="111" cy="142" rx="7" ry="3.5" class="link"/>
+  <text x="138" y="147" class="lbl">N</text>
+  <circle cx="165" cy="142" r="9" class="ring"/>
+  <ellipse cx="177" cy="142" rx="7" ry="3.5" class="link"/>
+  <circle cx="192" cy="142" r="9" class="ring"/>
+  <text x="210" y="147" class="lbl">P</text>
+  <circle cx="237" cy="142" r="9" class="ring"/>
+  <ellipse cx="249" cy="142" rx="7" ry="3.5" class="link"/>
+  <circle cx="264" cy="142" r="9" class="ring"/>
+  <ellipse cx="276" cy="142" rx="7" ry="3.5" class="link"/>
+  <circle cx="291" cy="142" r="9" class="ring"/>
+  <ellipse cx="303" cy="142" rx="7" ry="3.5" class="link"/>
+  <circle cx="318" cy="142" r="9" class="ring"/>
+  <text x="165" y="172" class="lbl" style="font-style:normal;">Hình 2</text>
+</svg>

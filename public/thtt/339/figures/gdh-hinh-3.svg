@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 265">
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .fill-light { fill: #e3f2fd; stroke: #0277bd; stroke-width: 1.6; }
+    .fill-accent { fill: #b3e5fc; stroke: #01579b; stroke-width: 1.6; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; font-style: italic; fill: #111; }
+    .txt { font-family: Arial, sans-serif; font-size: 14px; fill: #111; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1a237e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c62828"/>
+    </marker>
+  </defs>
+
+  <circle cx="145" cy="130" r="82" class="line"/>
+  <line x1="70.7" y1="164.7" x2="216.0" y2="171.0" class="line"/>
+  <line x1="145" y1="130" x2="70.7" y2="164.7" class="thin"/>
+  <line x1="145" y1="130" x2="216.0" y2="171.0" class="thin"/>
+  <line x1="70.7" y1="164.7" x2="218.3" y2="24.6" class="line" marker-end="url(#arr)"/>
+  <line x1="216.0" y1="171.0" x2="170.3" y2="11.5" class="line" marker-end="url(#arr)"/>
+  <line x1="70.7" y1="164.7" x2="162.0" y2="210.2" class="thin"/>
+  <line x1="216.0" y1="171.0" x2="125.6" y2="236.7" class="line" marker-end="url(#arr)"/>
+  <circle cx="145" cy="130" r="2.5" class="pt"/>
+  <text x="151" y="126" class="lbl">O</text>
+  <text x="52.7" y="172.7" class="lbl">A</text>
+  <text x="224.0" y="179.0" class="lbl">B</text>
+  <text x="193.5" y="61.6" class="lbl">C</text>
+  <text x="170.0" y="224.2" class="lbl">D</text>
+  <text x="223.3" y="28.6" class="lbl">A₁</text>
+  <text x="148.3" y="15.5" class="lbl">B₁</text>
+  <text x="103.6" y="246.7" class="lbl">B₂</text>
+</svg>

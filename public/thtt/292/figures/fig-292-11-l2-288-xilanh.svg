@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 215" width="210" height="215">
+  <style>
+    .cyl { fill: rgba(43,122,120,0.06); stroke: #1d4e89; stroke-width: 1.8; }
+    .pis { fill: #2b7a78; stroke: #1d4e89; stroke-width: 1.0; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; fill: #1a2433; text-anchor: middle; }
+    .mlbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #1a2433; }
+  </style>
+  <!-- Cylinder outer box: height = 180 (ratio 5:3:1 => 100, 60, 20) -->
+  <rect class="cyl" x="45" y="18" width="110" height="180"/>
+  <!-- Piston m1 at y=118 -->
+  <rect class="pis" x="45" y="114" width="110" height="8"/>
+  <!-- Piston m2 at y=178 -->
+  <rect class="pis" x="45" y="170" width="110" height="8"/>
+  <!-- Labels -->
+  <text class="lbl" x="100" y="72">(1)</text>
+  <text class="lbl" x="100" y="150">(2)</text>
+  <text class="lbl" x="100" y="192">(3)</text>
+  <text class="mlbl" x="164" y="122">m<tspan dy="3" font-size="11">1</tspan></text>
+  <text class="mlbl" x="164" y="178">m<tspan dy="3" font-size="11">2</tspan></text>
+</svg>

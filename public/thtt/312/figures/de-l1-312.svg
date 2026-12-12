@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 86" width="340" height="86">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #4a6b8a; stroke-width: 1.25; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.25; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #64748b; stroke-width: 1.0; fill: none; }
+    .pt { fill: #1e3a5f; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111827; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .city { font-family: Arial, sans-serif; font-size: 10px; fill: #111827; text-anchor: middle; }
+  </style>
+
+  <rect width="340" height="86" fill="#ffffff"/>
+
+  <line x1="22" y1="45" x2="62" y2="45" class="line"/>
+  <circle cx="78" cy="45" r="16" class="line"/>
+  <text x="73" y="50" class="lbl">A</text>
+  <line x1="94" y1="45" x2="148" y2="45" class="line"/>
+  <line x1="148" y1="29" x2="148" y2="61" class="line"/>
+  <line x1="158" y1="29" x2="158" y2="61" class="line"/>
+  <line x1="158" y1="45" x2="215" y2="45" class="line"/>
+  <rect x="215" y="31" width="56" height="28" class="line"/>
+  <text x="237" y="50" class="lbl">X</text>
+  <line x1="271" y1="45" x2="315" y2="45" class="line"/>
+  <circle cx="118" cy="45" r="2.8" class="pt"/>
+  <circle cx="186" cy="45" r="2.8" class="pt"/>
+  <circle cx="295" cy="45" r="2.8" class="pt"/>
+  <text x="112" y="68" class="lbl">M</text>
+  <text x="180" y="68" class="lbl">P</text>
+  <text x="290" y="68" class="lbl">N</text>
+  <text x="148" y="22" class="lbl">C</text>
+
+</svg>

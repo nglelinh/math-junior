@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 195" width="300" height="195">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #0f766e; stroke-width: 1.7; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+
+  <polygon class="line" points="85,50 205,35 255,165 40,150"/>
+  <line class="blue" x1="135" y1="115" x2="85" y2="50"/>
+  <line class="blue" x1="135" y1="115" x2="205" y2="35"/>
+  <line class="blue" x1="135" y1="115" x2="255" y2="165"/>
+  <line class="blue" x1="135" y1="115" x2="40" y2="150"/>
+  <line class="accent" x1="185" y1="110" x2="205" y2="35"/>
+  <line class="accent" x1="185" y1="110" x2="255" y2="165"/>
+  <line class="accent" x1="185" y1="110" x2="135" y2="115"/>
+  <circle class="dot" cx="135" cy="115" r="2.5"/>
+  <circle class="dot" cx="185" cy="110" r="2.5"/>
+  <text class="lbl" x="73" y="44">A</text>
+  <text class="lbl" x="209" y="31">B</text>
+  <text class="lbl" x="261" y="175">C</text>
+  <text class="lbl" x="24" y="158">D</text>
+  <text class="lbl" x="123" y="133">M</text>
+  <text class="lbl" x="191" y="114">N</text>
+
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" width="260" height="150">
+  <style>
+    .l { stroke: #922b21; stroke-width: 1.5; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #922b21; }
+  </style>
+  <!-- Ceiling -->
+  <line x1="25" y1="26" x2="235" y2="26" class="l"/>
+  <g stroke="#922b21" stroke-width="1">
+    <line x1="35" y1="26" x2="43" y2="18"/><line x1="55" y1="26" x2="63" y2="18"/>
+    <line x1="75" y1="26" x2="83" y2="18"/><line x1="95" y1="26" x2="103" y2="18"/>
+    <line x1="115" y1="26" x2="123" y2="18"/><line x1="135" y1="26" x2="143" y2="18"/>
+    <line x1="155" y1="26" x2="163" y2="18"/><line x1="175" y1="26" x2="183" y2="18"/>
+    <line x1="195" y1="26" x2="203" y2="18"/><line x1="215" y1="26" x2="223" y2="18"/>
+  </g>
+  <!-- 4 cords -->
+  <line x1="40" y1="26" x2="40" y2="112" class="l"/>
+  <line x1="100" y1="26" x2="100" y2="112" class="l"/>
+  <line x1="160" y1="26" x2="160" y2="112" class="l"/>
+  <line x1="220" y1="26" x2="220" y2="112" class="l"/>
+  <!-- Rod AD -->
+  <rect x="38" y="112" width="184" height="6" fill="#f9ebea" stroke="#922b21" stroke-width="1.5"/>
+  <text x="24" y="72" class="txt">a</text>
+  <text x="84" y="72" class="txt">b</text>
+  <text x="144" y="72" class="txt">c</text>
+  <text x="204" y="72" class="txt">d</text>
+  <text x="32" y="135" class="txt">A</text>
+  <text x="214" y="135" class="txt">D</text>
+</svg>

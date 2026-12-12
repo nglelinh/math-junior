@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240">
+  <style>
+    .axis { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .curve { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .fill { fill: #fca5a5; fill-opacity: 0.35; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .num { font-family: "Times New Roman", serif; font-size: 14px; fill: #0f172a; }
+  </style>
+  <!-- Origin O(50,175), scale x: 65px/unit, y: 55px/unit -->
+  <!-- y = x^3 - 5x^2 + 6x: roots 0, 2, 3. Peak at x=0.785, y=2.11 -> (101, 59); trough at x=2.55, y=-0.63 -> (216, 210) -->
+  <line x1="20" y1="175" x2="280" y2="175" class="axis"/>
+  <polygon points="283,175 275,171 275,179" fill="#1e293b"/>
+  <line x1="50" y1="225" x2="50" y2="20" class="axis"/>
+  <polygon points="50,17 46,25 54,25" fill="#1e293b"/>
+  <!-- Shaded loops -->
+  <path d="M 50,175 C 72,30 115,30 180,175 Z" class="fill"/>
+  <path d="M 180,175 C 205,222 228,222 245,175 Z" class="fill"/>
+  <!-- Curve y = x^3 - 5x^2 + 6x -->
+  <path d="M 42,215 L 50,175 C 72,30 115,30 180,175 C 205,222 228,222 245,175 L 265,65" class="curve"/>
+  <!-- Symmetric loop on [2,3] reflected across Ox -->
+  <path d="M 180,175 C 205,128 228,128 245,175" class="dash"/>
+  <text x="34" y="191" class="lbl">O</text>
+  <text x="272" y="193" class="lbl">x</text>
+  <text x="58" y="28" class="lbl">y</text>
+  <text x="111" y="193" class="num">1</text>
+  <text x="172" y="193" class="num">2</text>
+  <text x="247" y="193" class="num">3</text>
+  <text x="34" y="124" class="num">1</text>
+  <text x="34" y="69" class="num">2</text>
+  <text x="135" y="75" class="lbl">y = x³ - 5x² + 6x</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; }
+  .small { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #b91c1c; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+  .green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+  .fill-pink { fill: #fbcfe8; fill-opacity: 0.55; stroke: #be185d; stroke-width: 1.3; }
+  .fill-blue { fill: #bfdbfe; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.3; }
+  .fill-green { fill: #bbf7d0; fill-opacity: 0.45; stroke: #15803d; stroke-width: 1.3; }
+  .pt { fill: #1e293b; }
+</style>
+  <!-- Axes O=(45,155) -->
+  <line x1="45" y1="155" x2="295" y2="155" class="line"/>
+  <polygon points="295,155 288,151 288,159" class="pt"/>
+  <line x1="45" y1="155" x2="45" y2="20" class="line"/>
+  <polygon points="45,20 41,27 49,27" class="pt"/>
+  <!-- Shaded region between two parabolas -->
+  <path d="M 45,155 Q 150,20 250,115 L 250,155 Q 150,85 45,155 Z" class="fill-pink"/>
+  <!-- Upper parabola passing through C=(250,115) -->
+  <path d="M 45,155 Q 150,20 265,135" class="accent"/>
+  <!-- Lower parabola passing through A=(250,155) -->
+  <path d="M 45,155 Q 150,85 250,155" class="blue"/>
+  <!-- Goal post AC -->
+  <line x1="250" y1="155" x2="250" y2="115" stroke="#1e293b" stroke-width="2.5"/>
+  <!-- Velocity vectors -->
+  <line x1="45" y1="155" x2="92" y2="78" class="accent"/>
+  <polygon points="92,78 84,82 90,87" fill="#b91c1c"/>
+  <line x1="45" y1="155" x2="108" y2="112" class="blue"/>
+  <polygon points="108,112 100,113 104,119" fill="#1d4ed8"/>
+  <!-- Angle arcs -->
+  <path d="M 80,155 A 35,35 0 0,0 74,135" class="thin"/>
+  <path d="M 65,155 A 20,20 0 0,0 56,138" class="thin"/>
+  <text x="52" y="28" class="lbl">y</text>
+  <text x="285" y="172" class="lbl">x</text>
+  <text x="32" y="172" class="lbl">O &#8801; B</text>
+  <text x="246" y="172" class="lbl">A</text>
+  <text x="255" y="114" class="lbl">C</text>
+  <text x="72" y="75" class="lbl small">v<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="111" y="114" class="lbl small">v<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="84" y="148" class="lbl small">&#952;<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="54" y="133" class="lbl small">&#952;<tspan dy="3" font-size="9">2</tspan></text>
+</svg>

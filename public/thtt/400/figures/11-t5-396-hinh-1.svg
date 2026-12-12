@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 200" width="295" height="200">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .blue { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .red { stroke: #be123c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .pt { fill: #0f172a; }
+  .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  .ra { stroke: #334155; stroke-width: 1.1; fill: none; }
+</style>
+<rect width="295" height="200" fill="#ffffff"/>
+<polygon points="128.0,25.0 65.0,175.0 265.0,175.0" class="red"/><circle cx="144.8" cy="122.0" r="53.0" class="red"/><line x1="53.5" y1="108.8" x2="247.7" y2="75.2" class="red"/><line x1="65.0" y1="175.0" x2="53.5" y2="108.8" class="red"/><line x1="265.0" y1="175.0" x2="247.7" y2="75.2" class="red"/><line x1="144.8" y1="175.0" x2="131.0" y2="95.4" class="red"/><line x1="65.0" y1="175.0" x2="131.0" y2="95.4" class="red"/><line x1="265.0" y1="175.0" x2="131.0" y2="95.4" class="red"/><line x1="95.9" y1="101.5" x2="144.8" y2="175.0" class="red"/><line x1="183.9" y1="86.2" x2="144.8" y2="175.0" class="red"/><circle cx="128.0" cy="25.0" r="2.2" class="pt"/><text x="124.0" y="17.0" class="lbl">A</text><circle cx="65.0" cy="175.0" r="2.2" class="pt"/><text x="51.0" y="187.0" class="lbl">B</text><circle cx="265.0" cy="175.0" r="2.2" class="pt"/><text x="271.0" y="187.0" class="lbl">C</text><circle cx="144.8" cy="122.0" r="2.2" class="pt"/><text x="149.8" y="126.0" class="lbl">I</text><circle cx="95.9" cy="101.5" r="2.2" class="pt"/><text x="80.9" y="103.5" class="lbl">M</text><circle cx="183.9" cy="86.2" r="2.2" class="pt"/><text x="189.9" y="82.2" class="lbl">N</text><circle cx="144.8" cy="175.0" r="2.2" class="pt"/><text x="140.8" y="191.0" class="lbl">P</text><circle cx="131.0" cy="95.4" r="2.2" class="pt"/><text x="129.0" y="87.4" class="lbl">F</text><circle cx="53.5" cy="108.8" r="2.2" class="pt"/><text x="39.5" y="104.8" class="lbl">K</text><circle cx="247.7" cy="75.2" r="2.2" class="pt"/><text x="251.7" y="69.2" class="lbl">H</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 190" width="210" height="190">
+  <style>
+    .c { stroke: #1a5276; stroke-width: 1.5; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1a5276; }
+  </style>
+  <circle cx="105" cy="95" r="78" class="c"/>
+  <circle cx="105" cy="95" r="44" fill="#eef7fa" stroke="#1a5276" stroke-width="1.5"/>
+  <circle cx="105" cy="95" r="2.2" fill="#1a5276"/>
+  <line x1="105" y1="95" x2="105" y2="51" stroke="#1a5276" stroke-width="1.2"/>
+  <line x1="105" y1="95" x2="177" y2="66" stroke="#1a5276" stroke-width="1.2"/>
+  <line x1="105" y1="95" x2="152" y2="132" stroke="#1a5276" stroke-width="1.2"/>
+  <circle cx="152" cy="132" r="2.5" fill="#1a5276"/>
+  <text x="86" y="100" class="txt">A<tspan dy="3" font-size="9">i</tspan></text>
+  <text x="90" y="76" class="txt">ρ<tspan dy="3" font-size="9">i</tspan></text>
+  <text x="148" y="72" class="txt">r</text>
+  <text x="36" y="98" class="txt">S<tspan dy="3" font-size="9">i</tspan></text>
+  <text x="152" y="148" class="txt">K<tspan dy="3" font-size="9">i</tspan></text>
+</svg>

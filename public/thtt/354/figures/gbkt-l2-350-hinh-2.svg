@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect width="220" height="200" fill="#ffffff"/>
+
+  <line x1="55" y1="170" x2="195" y2="170" class="ln"/>
+  <polyline points="188,166 195,170 188,174" class="ln"/>
+  <text x="198" y="174" class="lbl">x</text>
+  <line x1="55" y1="170" x2="55" y2="20" class="ln"/>
+  <polyline points="51,27 55,20 59,27" class="ln"/>
+  <text x="40" y="26" class="lbl">y</text>
+  <!-- Aim line OB -->
+  <line x1="55" y1="170" x2="150" y2="42" class="accent"/>
+  <!-- Curved trajectory from O to A(55,42) -->
+  <path d="M 55 170 Q 115 105 55 42" class="red"/>
+  <line x1="55" y1="42" x2="150" y2="42" class="dash"/>
+  <!-- Wind arrow -->
+  <line x1="180" y1="105" x2="140" y2="105" class="accent"/>
+  <polyline points="147,101 140,105 147,109" class="accent"/>
+  <text x="148" y="97" class="lbl-rm">gió</text>
+  <text x="42" y="184" class="lbl">O</text>
+  <text x="38" y="46" class="lbl">A</text>
+  <text x="154" y="46" class="lbl">B</text>
+  <text x="98" y="36" class="lbl">D</text>
+  <text x="32" y="110" class="lbl">L</text>
+  <text x="64" y="140" class="lbl">α</text>
+  <text x="92" y="148" class="lbl">v₀</text>
+
+</svg>

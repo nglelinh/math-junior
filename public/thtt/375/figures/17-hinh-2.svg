@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 190" width="190" height="190">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; }
+  .line { stroke: #1a2332; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.0; fill: none; stroke-dasharray: 4 3; }
+  .accent { stroke: #0d6efd; stroke-width: 1.5; fill: none; }
+  .red { stroke: #c62828; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2332; }
+  .fill-soft { fill: #e8f1fb; stroke: #1a2332; stroke-width: 1.3; }
+</style>
+<line class="dash" x1="68.6" y1="114.4" x2="58.5" y2="161.6"/>
+  <line class="dash" x1="68.6" y1="114.4" x2="19.6" y2="91.8"/>
+  <line class="dash" x1="68.6" y1="114.4" x2="137.8" y2="75.2"/>
+  <line class="dash" x1="68.6" y1="114.4" x2="68.6" y2="38.4"/>
+  <line class="dash" x1="68.6" y1="114.4" x2="131.5" y2="151.3"/>
+  <line class="line" x1="58.5" y1="161.6" x2="19.6" y2="91.8"/>
+  <line class="line" x1="58.5" y1="161.6" x2="121.4" y2="151.6"/>
+  <line class="dash" x1="58.5" y1="161.6" x2="131.5" y2="151.3"/>
+  <line class="line" x1="58.5" y1="161.6" x2="52.2" y2="114.8"/>
+  <line class="line" x1="19.6" y1="91.8" x2="58.5" y2="38.7"/>
+  <line class="dash" x1="19.6" y1="91.8" x2="68.6" y2="38.4"/>
+  <line class="line" x1="19.6" y1="91.8" x2="52.2" y2="114.8"/>
+  <line class="line" x1="121.4" y1="151.6" x2="131.5" y2="151.3"/>
+  <line class="line" x1="121.4" y1="151.6" x2="52.2" y2="114.8"/>
+  <line class="line" x1="121.4" y1="151.6" x2="121.4" y2="75.6"/>
+  <line class="line" x1="121.4" y1="151.6" x2="170.4" y2="98.2"/>
+  <line class="line" x1="58.5" y1="38.7" x2="68.6" y2="38.4"/>
+  <line class="line" x1="58.5" y1="38.7" x2="52.2" y2="114.8"/>
+  <line class="line" x1="58.5" y1="38.7" x2="121.4" y2="75.6"/>
+  <line class="line" x1="58.5" y1="38.7" x2="131.5" y2="28.4"/>
+  <line class="dash" x1="137.8" y1="75.2" x2="68.6" y2="38.4"/>
+  <line class="dash" x1="137.8" y1="75.2" x2="131.5" y2="151.3"/>
+  <line class="dash" x1="137.8" y1="75.2" x2="131.5" y2="28.4"/>
+  <line class="dash" x1="137.8" y1="75.2" x2="170.4" y2="98.2"/>
+  <line class="dash" x1="68.6" y1="38.4" x2="131.5" y2="28.4"/>
+  <line class="dash" x1="131.5" y1="151.3" x2="170.4" y2="98.2"/>
+  <line class="line" x1="52.2" y1="114.8" x2="121.4" y2="75.6"/>
+  <line class="line" x1="121.4" y1="75.6" x2="131.5" y2="28.4"/>
+  <line class="line" x1="121.4" y1="75.6" x2="170.4" y2="98.2"/>
+  <line class="line" x1="131.5" y1="28.4" x2="170.4" y2="98.2"/>
+</svg>

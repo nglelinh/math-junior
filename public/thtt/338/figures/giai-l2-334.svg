@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 155" font-family="serif" font-size="13">
+  <!-- Wires -->
+  <polyline points="55,48 55,112 90,112" fill="none" stroke="#1d6fa5" stroke-width="1.6"/>
+  <polyline points="55,48 90,48" fill="none" stroke="#1d6fa5" stroke-width="1.6"/>
+  <polyline points="165,48 200,48 200,112 165,112" fill="none" stroke="#1d6fa5" stroke-width="1.6"/>
+  <!-- Source box -->
+  <rect x="90" y="28" width="75" height="40" fill="#eef7fb" stroke="#1d6fa5" stroke-width="1.6"/>
+  <text x="127" y="45" text-anchor="middle">Bộ <tspan font-style="italic">x</tspan></text>
+  <text x="127" y="61" text-anchor="middle">nguồn</text>
+  <!-- Lamp box -->
+  <rect x="90" y="92" width="75" height="40" fill="#eef7fb" stroke="#1d6fa5" stroke-width="1.6"/>
+  <text x="127" y="109" text-anchor="middle">Bộ <tspan font-style="italic">y</tspan></text>
+  <text x="127" y="125" text-anchor="middle">đèn</text>
+  <!-- Nodes A, B -->
+  <circle cx="55" cy="80" r="2.6" fill="#1d6fa5"/>
+  <circle cx="200" cy="80" r="2.6" fill="#1d6fa5"/>
+  <text x="61" y="84" font-style="italic">A</text>
+  <text x="184" y="84" font-style="italic">B</text>
+  <text x="74" y="42">+</text>
+  <text x="124" y="20" font-style="italic">n</text>
+  <text x="124" y="86" font-style="italic">q</text>
+  <!-- Braces for m and p -->
+  <path d="M 208 28 L 214 28 L 214 68 L 208 68" fill="none" stroke="#1d6fa5" stroke-width="1.2"/>
+  <text x="220" y="52" font-style="italic">m</text>
+  <path d="M 208 92 L 214 92 L 214 132 L 208 132" fill="none" stroke="#1d6fa5" stroke-width="1.2"/>
+  <text x="220" y="116" font-style="italic">p</text>
+</svg>

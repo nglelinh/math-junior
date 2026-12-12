@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 125" width="240" height="125">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2332; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; }
+  .line { stroke: #1a2332; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.0; fill: none; stroke-dasharray: 4 3; }
+  .accent { stroke: #0d6efd; stroke-width: 1.5; fill: none; }
+  .red { stroke: #c62828; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2332; }
+  .fill-soft { fill: #e8f1fb; stroke: #1a2332; stroke-width: 1.3; }
+</style>
+
+  <!-- Terminals A, B -->
+  <circle class="line" cx="26" cy="30" r="3"/>
+  <circle class="line" cx="26" cy="98" r="3"/>
+  <text x="12" y="34">A</text>
+  <text x="12" y="102">B</text>
+  <text class="rm" x="20" y="68">~</text>
+  <!-- Top wire through R1 -->
+  <line class="line" x1="29" y1="30" x2="72" y2="30"/>
+  <rect class="line" x="72" y="22" width="38" height="16"/>
+  <text x="84" y="17">R₁</text>
+  <line class="line" x1="110" y1="30" x2="195" y2="30"/>
+  <!-- Diode D branch at x=142 -->
+  <line class="line" x1="142" y1="30" x2="142" y2="54"/>
+  <polygon class="line" points="135,54 149,54 142,66"/>
+  <line class="line" x1="135" y1="66" x2="149" y2="66"/>
+  <line class="line" x1="142" y1="66" x2="142" y2="98"/>
+  <text x="120" y="65">D</text>
+  <!-- R2 + K branch at x=195 -->
+  <line class="line" x1="195" y1="30" x2="195" y2="40"/>
+  <rect class="line" x="188" y="40" width="14" height="28"/>
+  <text x="207" y="58">R₂</text>
+  <line class="line" x1="195" y1="68" x2="195" y2="75"/>
+  <line class="line" x1="195" y1="75" x2="205" y2="87"/>
+  <line class="line" x1="195" y1="88" x2="195" y2="98"/>
+  <text x="207" y="88">K</text>
+  <!-- Bottom wire with Ammeter A -->
+  <line class="line" x1="29" y1="98" x2="62" y2="98"/>
+  <circle class="line" cx="74" cy="98" r="12"/>
+  <text class="rm" x="69" y="103">A</text>
+  <line class="line" x1="86" y1="98" x2="195" y2="98"/>
+
+</svg>

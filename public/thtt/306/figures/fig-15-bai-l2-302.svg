@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 155" font-family="DejaVu Serif, Georgia, serif">
+  <!-- Rails -->
+  <line x1="35" y1="30" x2="245" y2="30" stroke="#b83b5e" stroke-width="1.8"/>
+  <line x1="35" y1="115" x2="245" y2="115" stroke="#b83b5e" stroke-width="1.8"/>
+  <!-- Left & right sources E -->
+  <line x1="35" y1="30" x2="35" y2="66" stroke="#b83b5e" stroke-width="1.5"/>
+  <line x1="24" y1="66" x2="46" y2="66" stroke="#b83b5e" stroke-width="2"/>
+  <line x1="29" y1="74" x2="41" y2="74" stroke="#b83b5e" stroke-width="3"/>
+  <line x1="35" y1="74" x2="35" y2="115" stroke="#b83b5e" stroke-width="1.5"/>
+  <text x="42" y="88" font-size="13" font-style="italic" fill="#b83b5e">E</text>
+
+  <line x1="245" y1="30" x2="245" y2="66" stroke="#b83b5e" stroke-width="1.5"/>
+  <line x1="234" y1="66" x2="256" y2="66" stroke="#b83b5e" stroke-width="2"/>
+  <line x1="239" y1="74" x2="251" y2="74" stroke="#b83b5e" stroke-width="3"/>
+  <line x1="245" y1="74" x2="245" y2="115" stroke="#b83b5e" stroke-width="1.5"/>
+  <text x="224" y="65" font-size="13" font-style="italic" fill="#b83b5e">E</text>
+
+  <!-- Sliding rod at x -->
+  <line x1="125" y1="30" x2="125" y2="115" stroke="#1a7ea0" stroke-width="2.6"/>
+  <text x="131" y="78" font-size="13" font-style="italic" fill="#1a5c73">l</text>
+  <!-- Center O -->
+  <circle cx="140" cy="115" r="2.6" fill="#b83b5e"/>
+  <text x="136" y="132" font-size="13" font-style="italic" fill="#b83b5e">O</text>
+  <text x="120" y="132" font-size="13" font-style="italic" fill="#1a5c73">x</text>
+  <!-- x-axis extension -->
+  <line x1="245" y1="115" x2="275" y2="115" stroke="#b83b5e" stroke-width="1.4"/>
+  <polygon points="280,115 272,111 272,119" fill="#b83b5e"/>
+  <text x="268" y="131" font-size="13" font-style="italic" fill="#b83b5e">x</text>
+  <!-- Magnetic field B (dot in circle) -->
+  <circle cx="80" cy="72" r="9" fill="none" stroke="#1a7ea0" stroke-width="1.5"/>
+  <circle cx="80" cy="72" r="2.5" fill="#1a7ea0"/>
+  <text x="74" y="98" font-size="13" font-style="italic" fill="#1a5c73">B</text>
+  <!-- Labels 2L, I1, I2, I3 -->
+  <text x="78" y="22" font-size="13" font-style="italic" fill="#b83b5e">2L</text>
+  <text x="165" y="22" font-size="13" font-style="italic" fill="#b83b5e">I<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="131" y="54" font-size="13" font-style="italic" fill="#1a5c73">I<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="14" y="52" font-size="13" font-style="italic" fill="#b83b5e">I<tspan dy="3" font-size="9">3</tspan></text>
+</svg>

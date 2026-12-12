@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 195" width="215" height="195">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2b3c; }
+  .it { font-style: italic; }
+  .sm { font-size: 11px; }
+  .line { stroke: #1a4d7c; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #3a6d9c; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #5a7d9a; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83250; stroke-width: 1.5; fill: none; }
+  .red-thin { stroke: #b83250; stroke-width: 1.05; fill: none; }
+  .teal { stroke: #167a7a; stroke-width: 1.4; fill: none; }
+  .dot { fill: #1a4d7c; }
+  .dot-r { fill: #b83250; }
+</style>
+<rect width="215" height="195" fill="#ffffff"/>
+
+  <circle cx="100.0" cy="100.0" r="72.0" class="teal"/>
+  <circle cx="140.0" cy="100.0" r="32.0" class="teal"/>
+  <circle cx="149.8" cy="100.0" r="22.2" class="dash"/>
+  <line x1="100.0" y1="100.0" x2="172.0" y2="100.0" class="thin"/>
+  <line x1="75.4" y1="32.3" x2="150.9" y2="130.1" class="teal"/>
+  <line x1="172.0" y1="100.0" x2="75.4" y2="32.3" class="thin"/>
+  <line x1="172.0" y1="100.0" x2="150.9" y2="130.1" class="thin"/>
+  <line x1="172.0" y1="100.0" x2="144.3" y2="121.4" class="red"/>
+  <line x1="100.0" y1="100.0" x2="75.4" y2="32.3" class="thin"/>
+  <line x1="140.0" y1="100.0" x2="150.9" y2="130.1" class="thin"/>
+  <text x="88.0" y="113.0" class="it sm">O</text>
+  <text x="138.0" y="95.0" class="it sm">O'</text>
+  <text x="177.0" y="104.0" class="it sm">A</text>
+  <text x="117.7" y="114.0" class="it sm">K</text>
+  <text x="65.4" y="27.3" class="it sm">B</text>
+  <text x="154.9" y="142.1" class="it sm">C</text>
+  <text x="132.3" y="131.4" class="it sm">H</text>
+
+</svg>

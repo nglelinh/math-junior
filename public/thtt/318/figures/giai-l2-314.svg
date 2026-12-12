@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180">
+  <style>
+    .s { stroke: #1a5276; stroke-width: 1.5; fill: none; }
+    .box { stroke: #1a5276; stroke-width: 1.5; fill: #fff; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #1a5276; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; fill: #1a5276; text-anchor: middle; }
+  </style>
+  <!-- Terminals A(34,154), B(246,154) -->
+  <circle cx="34" cy="154" r="2.5" fill="#1a5276"/>
+  <circle cx="246" cy="154" r="2.5" fill="#1a5276"/>
+  <!-- Left vertical with Ammeter A1 -->
+  <line x1="34" y1="154" x2="34" y2="30" class="s"/>
+  <circle cx="34" cy="108" r="14" class="box"/>
+  <text x="34" y="112" class="lbl">A<tspan dy="3" font-size="9">1</tspan></text>
+  <!-- Bridge rectangle -->
+  <polyline points="34,30 246,30 246,154" class="s"/>
+  <line x1="34" y1="84" x2="246" y2="84" class="s"/>
+  <!-- Middle branch with Ammeter A2 -->
+  <line x1="140" y1="30" x2="140" y2="84" class="s"/>
+  <circle cx="140" cy="57" r="14" class="box"/>
+  <text x="140" y="61" class="lbl">A<tspan dy="3" font-size="9">2</tspan></text>
+  <!-- Voltmeter V across A-B -->
+  <polyline points="34,136 246,136" class="s"/>
+  <circle cx="140" cy="136" r="15" class="box"/>
+  <text x="140" y="140" class="lbl">V</text>
+  <!-- Resistors R1, R3 top; R2, R4 middle -->
+  <rect x="66" y="23" width="44" height="14" class="box"/>
+  <rect x="170" y="23" width="44" height="14" class="box"/>
+  <rect x="66" y="77" width="44" height="14" class="box"/>
+  <rect x="170" y="77" width="44" height="14" class="box"/>
+  <!-- Labels -->
+  <text x="80" y="52" class="txt">R<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="184" y="52" class="txt">R<tspan dy="3" font-size="9">3</tspan></text>
+  <text x="80" y="106" class="txt">R<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="184" y="106" class="txt">R<tspan dy="3" font-size="9">4</tspan></text>
+  <text x="20" y="162" class="txt">A</text>
+  <text x="252" y="162" class="txt">B</text>
+</svg>

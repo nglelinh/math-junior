@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+  <style>
+    .line { stroke: #be123c; stroke-width: 1.4; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .pt { fill: #be123c; }
+    .lbl { font-family: Georgia, serif; font-style: italic; font-size: 14px; fill: #be123c; }
+  </style>
+  <!-- Circle (O): center(150,125), r=92 -->
+  <circle cx="150" cy="125" r="92" class="line"/>
+  <!-- A(108,43), B(70,171), C(230,171) -> arc BC = 120 deg -> BAC = 60 deg -->
+  <!-- K = midpoint of minor arc BC = (150,217) -->
+  <!-- F = mid(A,K) = (129,130) -->
+  <!-- E = foot of C on AB: line AB from (108,43) to (70,171), E approx (86,117) -->
+  <!-- H = intersection of OF and CE: approx (115,133) -->
+  <polygon points="108,43 70,171 230,171" class="line"/>
+  <line x1="108" y1="43" x2="150" y2="217" class="line"/>
+  <line x1="150" y1="125" x2="70" y2="171" class="line"/>
+  <line x1="150" y1="125" x2="230" y2="171" class="line"/>
+  <line x1="230" y1="171" x2="86" y2="117" class="line"/>
+  <line x1="150" y1="125" x2="86" y2="140" class="line"/>
+  <line x1="70" y1="171" x2="115" y2="133" class="dash"/>
+  <!-- Points -->
+  <circle cx="108" cy="43" r="2.5" class="pt"/>
+  <circle cx="70" cy="171" r="2.5" class="pt"/>
+  <circle cx="230" cy="171" r="2.5" class="pt"/>
+  <circle cx="150" cy="125" r="2.5" class="pt"/>
+  <circle cx="150" cy="217" r="2.5" class="pt"/>
+  <circle cx="129" cy="130" r="2.5" class="pt"/>
+  <circle cx="86" cy="117" r="2.5" class="pt"/>
+  <circle cx="115" cy="133" r="2.5" class="pt"/>
+  <!-- Labels -->
+  <text x="103" y="34" class="lbl">A</text>
+  <text x="55" y="180" class="lbl">B</text>
+  <text x="236" y="180" class="lbl">C</text>
+  <text x="150" y="116" class="lbl">O</text>
+  <text x="148" y="234" class="lbl">K</text>
+  <text x="131" y="122" class="lbl">F</text>
+  <text x="70" y="118" class="lbl">E</text>
+  <text x="101" y="126" class="lbl">H</text>
+</svg>

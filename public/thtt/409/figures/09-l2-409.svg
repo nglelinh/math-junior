@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 220" width="160" height="220">
+  <style>
+    .line { stroke: #be123c; stroke-width: 1.5; fill: none; }
+    .box { fill: #fce7f3; stroke: #be123c; stroke-width: 1.5; }
+    .lbl { font-family: Georgia, serif; font-style: italic; font-size: 14px; fill: #be123c; }
+  </style>
+  <!-- Ceiling -->
+  <line x1="55" y1="20" x2="115" y2="20" class="line" stroke-width="2"/>
+  <line x1="62" y1="20" x2="68" y2="12" class="line" stroke-width="1"/>
+  <line x1="74" y1="20" x2="80" y2="12" class="line" stroke-width="1"/>
+  <line x1="86" y1="20" x2="92" y2="12" class="line" stroke-width="1"/>
+  <line x1="98" y1="20" x2="104" y2="12" class="line" stroke-width="1"/>
+  <!-- String -->
+  <line x1="85" y1="20" x2="85" y2="55" class="line"/>
+  <!-- Mass m -->
+  <rect x="70" y="55" width="30" height="22" class="box"/>
+  <!-- Spring -->
+  <polyline points="85,77 85,86 96,92 74,102 96,112 74,122 96,132 74,142 96,152 85,158 85,168" class="line"/>
+  <!-- Mass 2m -->
+  <rect x="64" y="168" width="42" height="28" class="box"/>
+  <text x="45" y="71" class="lbl">m</text>
+  <text x="38" y="187" class="lbl">2m</text>
+</svg>

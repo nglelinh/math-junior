@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230" font-family="DejaVu Serif, Georgia, serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2185b"/>
+    </marker>
+  </defs>
+  <!-- Axes -->
+  <line x1="25" y1="185" x2="295" y2="185" stroke="#c2185b" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="160" y1="215" x2="160" y2="20" stroke="#c2185b" stroke-width="1.4" marker-end="url(#arr)"/>
+  <!-- Triangle ABC: B(70,185), C(250,185), A(122,45) -->
+  <polygon points="122,45 70,185 250,185" fill="none" stroke="#c2185b" stroke-width="1.8"/>
+  <!-- Midpoints E=(96,115), F=(186,115), I=(141,115) -->
+  <line x1="96" y1="115" x2="186" y2="115" stroke="#c2185b" stroke-width="1.3"/>
+  <!-- Dashed coords of A -->
+  <line x1="122" y1="45" x2="122" y2="185" stroke="#c2185b" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="122" y1="45" x2="160" y2="45" stroke="#c2185b" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- Line (d) through C(250,185) perp AB (vec AB=(-52,140), perp=(140,52)) -->
+  <line x1="50" y1="111" x2="290" y2="200" stroke="#c2185b" stroke-width="1.4"/>
+  <text x="166" y="26" font-size="13" font-style="italic" fill="#c2185b">y</text>
+  <text x="292" y="198" font-size="13" font-style="italic" fill="#c2185b">x</text>
+  <text x="165" y="200" font-size="13" fill="#c2185b">O</text>
+  <text x="108" y="45" font-size="14" font-style="italic" fill="#c2185b">A</text>
+  <text x="165" y="49" font-size="12" font-style="italic" fill="#c2185b">a₂</text>
+  <text x="116" y="200" font-size="12" font-style="italic" fill="#c2185b">a₁</text>
+  <text x="64" y="202" font-size="14" font-style="italic" fill="#c2185b">B</text>
+  <text x="52" y="179" font-size="12" font-style="italic" fill="#c2185b">-b</text>
+  <text x="244" y="202" font-size="14" font-style="italic" fill="#c2185b">C</text>
+  <text x="252" y="179" font-size="12" font-style="italic" fill="#c2185b">b</text>
+  <text x="80" y="114" font-size="13" font-style="italic" fill="#c2185b">E</text>
+  <text x="192" y="114" font-size="13" font-style="italic" fill="#c2185b">F</text>
+  <text x="142" y="110" font-size="13" font-style="italic" fill="#c2185b">I</text>
+  <text x="54" y="106" font-size="13" font-style="italic" fill="#c2185b">(d)</text>
+
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.05; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .teal { stroke: #00838f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f7fa; stroke: #00838f; stroke-width: 1.3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 12px; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+    .prime { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-weight: bold; fill: #c62828; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <!-- Pyramid S.ABC: S=(88,28), A=(34,125), B=(110,162), C=(212,112), H=(88,125) -->
+  <polygon points="88,28 34,125 110,162 212,112" class="line"/>
+  <line x1="88" y1="28" x2="110" y2="162" class="line"/>
+  <line x1="34" y1="125" x2="212" y2="112" class="dash"/>
+  <line x1="88" y1="28" x2="88" y2="125" class="accent"/>
+  <!-- HK perp AB -> K=(65,140) -->
+  <line x1="88" y1="125" x2="65" y2="140" class="dash"/>
+  <line x1="88" y1="28" x2="65" y2="140" class="teal"/>
+  <text x="84" y="21" class="lbl">S</text>
+  <text x="20" y="130" class="lbl">A</text>
+  <text x="106" y="178" class="lbl">B</text>
+  <text x="216" y="116" class="lbl">C</text>
+  <text x="92" y="136" class="lbl-sm">H</text>
+  <text x="53" y="154" class="lbl-sm">K</text>
+
+</svg>

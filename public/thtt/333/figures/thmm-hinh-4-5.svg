@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 155" width="460" height="155">
+  <style>text { font-family: 'Times New Roman', serif; }</style>
+  <polygon points="130.0,45.9 119.0,26.9 97.0,26.9 86.0,45.9 97.0,65.0 119.0,65.0" fill="#fef08a" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="174.0,45.9 163.0,26.9 141.0,26.9 130.0,45.9 141.0,65.0 163.0,65.0" fill="#fef08a" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="152.0,84.1 141.0,65.0 119.0,65.0 108.0,84.1 119.0,103.1 141.0,103.1" fill="#fef08a" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="108.0,84.1 97.0,65.0 75.0,65.0 64.0,84.1 75.0,103.1 97.0,103.1" fill="#fef08a" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="130.0,45.9 119.0,65.0 141.0,65.0" fill="#f472b6" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="108.0,84.1 97.0,65.0 119.0,65.0" fill="#f472b6" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="130.0,45.9 119.0,26.9 141.0,26.9" fill="#f472b6" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="108.0,84.1 97.0,103.1 119.0,103.1" fill="#f472b6" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="119.0" y="121.1" text-anchor="middle" font-style="italic" font-size="13" fill="#334155">Hình 4 (đỉnh loại C)</text>
+  <polygon points="345.0,45.9 334.0,26.9 312.0,26.9 301.0,45.9 312.0,65.0 334.0,65.0" fill="#fef08a" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="345.0,84.1 334.0,65.0 312.0,65.0 301.0,84.1 312.0,103.1 334.0,103.1" fill="#fef08a" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="389.0,45.9 378.0,26.9 356.0,26.9 345.0,45.9 356.0,65.0 378.0,65.0" fill="#fef08a" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="389.0,84.1 378.0,65.0 356.0,65.0 345.0,84.1 356.0,103.1 378.0,103.1" fill="#fef08a" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="345.0,45.9 334.0,26.9 356.0,26.9" fill="#f472b6" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="345.0,45.9 334.0,65.0 356.0,65.0" fill="#f472b6" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="345.0,84.1 334.0,65.0 356.0,65.0" fill="#f472b6" stroke="#1e293b" stroke-width="1.1"/>
+  <polygon points="345.0,84.1 334.0,103.1 356.0,103.1" fill="#f472b6" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="345.0" y="121.1" text-anchor="middle" font-style="italic" font-size="13" fill="#334155">Hình 5 (đỉnh loại C, D)</text>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 290" width="310" height="290">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.6; fill: none; }
+    .axis { stroke: #37474f; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #111; }
+  </style>
+
+  <circle cx="155" cy="145" r="102" class="line"/>
+  <polygon points="128.6,46.5 66.7,196.0 243.3,196.0" class="line"/>
+  <line x1="128.6" y1="46.5" x2="128.6" y2="196.0" class="line"/>
+  <line x1="128.6" y1="196.0" x2="75.7" y2="174.1" class="line"/>
+  <line x1="128.6" y1="196.0" x2="200.8" y2="140.6" class="line"/>
+  <line x1="75.7" y1="174.1" x2="200.8" y2="140.6" class="accent"/>
+  <polyline points="128.6,188.0 136.6,188.0 136.6,196.0" class="thin"/>
+  <polyline points="78.4,167.6 84.9,170.3 82.2,176.8" class="thin"/>
+  <polyline points="196.6,135.0 191.0,139.3 195.3,144.8" class="thin"/>
+  <circle cx="155.0" cy="145.0" r="2.6" class="pt"/>
+  <circle cx="128.6" cy="46.5" r="2.6" class="pt"/>
+  <circle cx="66.7" cy="196.0" r="2.6" class="pt"/>
+  <circle cx="243.3" cy="196.0" r="2.6" class="pt"/>
+  <circle cx="128.6" cy="196.0" r="2.6" class="pt"/>
+  <circle cx="75.7" cy="174.1" r="2.6" class="pt"/>
+  <circle cx="200.8" cy="140.6" r="2.6" class="pt"/>
+  <text x="118.6" y="38.5" class="lbl">A</text>
+  <text x="48.7" y="208.0" class="lbl">B</text>
+  <text x="251.3" y="208.0" class="lbl">C</text>
+  <text x="122.6" y="214.0" class="lbl">H</text>
+  <text x="59.7" y="172.1" class="lbl">D</text>
+  <text x="208.8" y="136.6" class="lbl">K</text>
+  <text x="161" y="141" class="lbl">O</text>
+
+</svg>

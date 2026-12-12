@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 185" width="260" height="185">
+  <defs>
+    <marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#922b21"/>
+    </marker>
+  </defs>
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.5; fill: none; }
+    .d { stroke: #922b21; stroke-width: 1; stroke-dasharray: 3 3; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #922b21; }
+  </style>
+  <line x1="32" y1="155" x2="242" y2="155" class="s" marker-end="url(#arr4)"/>
+  <line x1="32" y1="155" x2="32" y2="18" class="s" marker-end="url(#arr4)"/>
+  <!-- xe 1 horizontal -->
+  <line x1="32" y1="95" x2="215" y2="95" class="s"/>
+  <!-- xe 2 piecewise linear -->
+  <polyline points="32,95 72,130 210,36" class="s"/>
+  <!-- vertical drops t1, t2 -->
+  <line x1="72" y1="130" x2="72" y2="155" class="d"/>
+  <line x1="123" y1="95" x2="123" y2="155" class="d"/>
+  <text x="40" y="26" class="txt">v</text>
+  <text x="236" y="172" class="txt">t</text>
+  <text x="26" y="172" class="txt">O</text>
+  <text x="68" y="172" class="txt">t<tspan dy="3" font-size="9">1</tspan></text>
+  <text x="118" y="172" class="txt">t<tspan dy="3" font-size="9">2</tspan></text>
+  <text x="195" y="90" class="txt">xe 1</text>
+  <text x="165" y="55" class="txt">xe 2</text>
+</svg>

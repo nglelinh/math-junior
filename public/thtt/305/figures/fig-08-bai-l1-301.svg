@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" font-family="DejaVu Serif, Georgia, serif">
+  <!-- Ground -->
+  <line x1="20" y1="190" x2="340" y2="190" stroke="#1a7ea0" stroke-width="2"/>
+  <!-- Cart -->
+  <rect x="65" y="168" width="60" height="10" fill="#e6f4f9" stroke="#1a7ea0" stroke-width="1.6"/>
+  <circle cx="78" cy="183" r="6" fill="#fff" stroke="#1a7ea0" stroke-width="1.6"/>
+  <circle cx="112" cy="183" r="6" fill="#fff" stroke="#1a7ea0" stroke-width="1.6"/>
+  <!-- Cannon barrel at 60 deg -->
+  <line x1="82" y1="168" x2="104" y2="138" stroke="#1a7ea0" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 102,168 A 20,20 0 0,0 94,152" fill="none" stroke="#1a7ea0" stroke-width="1.2"/>
+  <text x="103" y="162" font-size="13" font-style="italic" fill="#1a5c73">α</text>
+  <!-- Parabolic trajectory to A -->
+  <path d="M 104,138 Q 155,95 215,95" fill="none" stroke="#1a7ea0" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <!-- Pendulum pivot O=(215,45), l=50 -->
+  <circle cx="215" cy="45" r="2.5" fill="#1a7ea0"/>
+  <text x="200" y="48" font-size="14" font-style="italic" fill="#1a5c73">O</text>
+  <!-- Horizontal reference through O -->
+  <line x1="215" y1="45" x2="285" y2="45" stroke="#1a7ea0" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- String OA -->
+  <line x1="215" y1="45" x2="215" y2="95" stroke="#1a7ea0" stroke-width="1.6"/>
+  <text x="203" y="76" font-size="13" font-style="italic" fill="#1a5c73">l</text>
+  <!-- Block A -->
+  <circle cx="215" cy="95" r="6.5" fill="#5cb8d8" stroke="#1a7ea0" stroke-width="1.5"/>
+  <text x="225" y="102" font-size="14" font-style="italic" fill="#1a5c73">A</text>
+  <text x="195" y="113" font-size="13" font-style="italic" fill="#1a5c73">m<tspan dy="3" font-size="9">1</tspan></text>
+  <!-- Circular arc A to B (beta = 30 deg above horizontal) -->
+  <!-- B = (215 + 50*cos(30), 45 - 50*sin(30)) = (258.3, 20) -->
+  <path d="M 215,95 A 50,50 0 0,0 258.3,20" fill="none" stroke="#c04832" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="215" y1="45" x2="258.3" y2="20" stroke="#1a7ea0" stroke-width="1.6"/>
+  <circle cx="258.3" cy="20" r="6.5" fill="#5cb8d8" stroke="#1a7ea0" stroke-width="1.5"/>
+  <text x="268" y="23" font-size="14" font-style="italic" fill="#1a5c73">B</text>
+  <!-- Angle beta -->
+  <path d="M 243,45 A 28,28 0 0,0 239,31" fill="none" stroke="#1a7ea0" stroke-width="1.2"/>
+  <text x="247" y="40" font-size="13" font-style="italic" fill="#1a5c73">β</text>
+</svg>

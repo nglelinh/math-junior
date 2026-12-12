@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 185" width="340" height="185" font-family="DejaVu Serif, Georgia, serif" font-size="14">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="40.00" y1="45.00" x2="305.00" y2="45.00" stroke="#1a365d" stroke-width="1.4"/>
+  <line x1="40.00" y1="50.00" x2="305.00" y2="50.00" stroke="#1a365d" stroke-width="1.4"/>
+  <line x1="40.00" y1="145.00" x2="305.00" y2="145.00" stroke="#1a365d" stroke-width="1.4"/>
+  <line x1="40.00" y1="150.00" x2="305.00" y2="150.00" stroke="#1a365d" stroke-width="1.4"/>
+  <line x1="75.00" y1="50.00" x2="75.00" y2="145.00" stroke="#2b6cb0" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="150.00" y1="145.00" x2="275.00" y2="50.00" stroke="#1a365d" stroke-width="1.5"/>
+  <circle cx="75.00" cy="47.50" r="2.3" fill="#1a365d"/>
+  <circle cx="75.00" cy="147.50" r="2.3" fill="#1a365d"/>
+  <circle cx="150.00" cy="147.50" r="2.3" fill="#1a365d"/>
+  <circle cx="275.00" cy="47.50" r="2.3" fill="#1a365d"/>
+  <text x="75.00" y="35.00" font-size="14" font-style="italic" fill="#1a202c" text-anchor="middle">A</text>
+  <text x="275.00" y="35.00" font-size="14" font-style="italic" fill="#1a202c" text-anchor="middle">D</text>
+  <text x="298.00" y="63.00" font-size="14" font-style="italic" fill="#1a202c" text-anchor="middle">x</text>
+  <text x="75.00" y="168.00" font-size="14" font-style="italic" fill="#1a202c" text-anchor="middle">B</text>
+  <text x="150.00" y="168.00" font-size="14" font-style="italic" fill="#1a202c" text-anchor="middle">M</text>
+  <text x="298.00" y="165.00" font-size="14" font-style="italic" fill="#1a202c" text-anchor="middle">y</text>
+
+</svg>

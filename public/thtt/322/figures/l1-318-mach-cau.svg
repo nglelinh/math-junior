@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 152" width="300" height="152">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2b3c; }
+  .it { font-style: italic; }
+  .sm { font-size: 11px; }
+  .line { stroke: #1a4d7c; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #3a6d9c; stroke-width: 1.05; fill: none; }
+  .dash { stroke: #5a7d9a; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83250; stroke-width: 1.5; fill: none; }
+  .red-thin { stroke: #b83250; stroke-width: 1.05; fill: none; }
+  .teal { stroke: #167a7a; stroke-width: 1.4; fill: none; }
+  .dot { fill: #1a4d7c; }
+  .dot-r { fill: #b83250; }
+</style>
+<rect width="300" height="152" fill="#ffffff"/>
+
+  <!-- Outer terminals A and B -->
+  <line x1="15" y1="75" x2="45" y2="75" class="teal"/>
+  <line x1="255" y1="75" x2="285" y2="75" class="teal"/>
+  <circle cx="45" cy="75" r="2.5" class="dot"/>
+  <circle cx="255" cy="75" r="2.5" class="dot"/>
+  <!-- Left & right vertical wires -->
+  <line x1="45" y1="30" x2="45" y2="120" class="teal"/>
+  <line x1="255" y1="30" x2="255" y2="120" class="teal"/>
+  <!-- Top wire with R1 and R3 -->
+  <line x1="45" y1="30" x2="72" y2="30" class="teal"/>
+  <rect x="72" y="23" width="42" height="14" class="teal"/>
+  <line x1="114" y1="30" x2="186" y2="30" class="teal"/>
+  <rect x="186" y="23" width="42" height="14" class="teal"/>
+  <line x1="228" y1="30" x2="255" y2="30" class="teal"/>
+  <!-- Bottom wire with R2 and R4 -->
+  <line x1="45" y1="120" x2="72" y2="120" class="teal"/>
+  <rect x="72" y="113" width="42" height="14" class="teal"/>
+  <line x1="114" y1="120" x2="186" y2="120" class="teal"/>
+  <rect x="186" y="113" width="42" height="14" class="teal"/>
+  <line x1="228" y1="120" x2="255" y2="120" class="teal"/>
+  <!-- Bridge CD with R5 -->
+  <line x1="150" y1="30" x2="150" y2="54" class="teal"/>
+  <rect x="143" y="54" width="14" height="42" class="teal"/>
+  <line x1="150" y1="96" x2="150" y2="120" class="teal"/>
+  <circle cx="150" cy="30" r="2.5" class="dot"/>
+  <circle cx="150" cy="120" r="2.5" class="dot"/>
+  <!-- Labels -->
+  <text x="51" y="79" class="it">A</text>
+  <text x="238" y="79" class="it">B</text>
+  <text x="145" y="21" class="it">C</text>
+  <text x="145" y="137" class="it">D</text>
+  <text x="25" y="69" class="it sm">I</text>
+  <text x="86" y="18" class="it sm">R<tspan dy="3" font-size="8">1</tspan></text>
+  <text x="200" y="18" class="it sm">R<tspan dy="3" font-size="8">3</tspan></text>
+  <text x="86" y="142" class="it sm">R<tspan dy="3" font-size="8">2</tspan></text>
+  <text x="200" y="142" class="it sm">R<tspan dy="3" font-size="8">4</tspan></text>
+  <text x="122" y="80" class="it sm">R<tspan dy="3" font-size="8">5</tspan></text>
+  <text x="123" y="24" class="it sm">I<tspan dy="3" font-size="8">1</tspan></text>
+  <text x="123" y="113" class="it sm">I<tspan dy="3" font-size="8">2</tspan></text>
+  <text x="164" y="24" class="it sm">I<tspan dy="3" font-size="8">3</tspan></text>
+  <text x="164" y="113" class="it sm">I<tspan dy="3" font-size="8">4</tspan></text>
+  <text x="161" y="65" class="it sm">I<tspan dy="3" font-size="8">5</tspan></text>
+
+</svg>

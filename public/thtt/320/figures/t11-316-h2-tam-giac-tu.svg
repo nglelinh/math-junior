@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+  <style>
+    .s { stroke: #922b21; stroke-width: 1.4; fill: none; }
+    .a { stroke: #c0392b; stroke-width: 1.0; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 11.5px; font-style: italic; fill: #922b21; }
+  </style>
+  <!-- Obtuse triangle ABC: B=(45,30), A=(120,138), C=(225,148) -->
+  <polygon points="45,30 120,138 225,148" class="s"/>
+  <!-- C1 on AB: (88,92), B1 on AC: (165,142), A1 on BC: (132,87) -->
+  <polygon points="88,92 165,142 132,87" class="a"/>
+  <!-- C2 symmetric of C1 across BC: (146,42) -->
+  <!-- C3 symmetric of C1 across AB/AC: (86,162) -->
+  <line x1="146" y1="42" x2="86" y2="162" class="a"/>
+  <line x1="225" y1="148" x2="146" y2="42" class="a"/>
+  <line x1="225" y1="148" x2="86" y2="162" class="a"/>
+  <line x1="225" y1="148" x2="115" y2="104" class="a"/>
+  <line x1="88" y1="92" x2="146" y2="42" class="a"/>
+  <line x1="88" y1="92" x2="86" y2="162" class="a"/>
+  <!-- Labels -->
+  <text x="35" y="28" class="txt">B</text>
+  <text x="112" y="151" class="txt">A</text>
+  <text x="230" y="153" class="txt">C</text>
+  <text x="72" y="96" class="txt">C₁</text>
+  <text x="137" y="85" class="txt">A₁</text>
+  <text x="163" y="136" class="txt">B₁</text>
+  <text x="148" y="38" class="txt">C₂</text>
+  <text x="72" y="172" class="txt">C₃</text>
+  <text x="115" y="118" class="txt">H</text>
+  <text x="148" y="182" class="txt" style="font-style:normal;">Hình 2</text>
+</svg>

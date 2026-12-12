@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 265" width="280" height="265">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .green { stroke: #2f855a; stroke-width: 1.6; fill: none; }
+    .fill-soft { fill: #ebf8ff; stroke: #2b6cb0; stroke-width: 1.4; }
+    .fill-accent { fill: #fff5f5; stroke: #c53030; stroke-width: 1.4; }
+    .fill-green { fill: #f0fff4; stroke: #2f855a; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a202c; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+    .sub { font-size: 10px; }
+    .pt { fill: #1a365d; }
+  </style>
+
+
+  <polygon points="140,32 58,174 222,174" class="fill-soft" fill-opacity="0.35"/>
+  <polygon points="160.0,240.0 195.8,87.3 64.2,52.7" class="fill-accent" fill-opacity="0.2"/>
+  <polygon points="140,32 58,174 222,174" class="line"/>
+  <polygon points="160.0,240.0 195.8,87.3 64.2,52.7" class="accent"/>
+  <line x1="140" y1="32" x2="140.0" y2="174.0" class="line"/>
+  <line x1="112.1" y1="146.3" x2="195.8" y2="87.3" class="line"/>
+  <line x1="112.1" y1="146.3" x2="140.0" y2="174.0" class="green"/>
+  <line x1="140" y1="32" x2="195.8" y2="87.3" class="thin"/>
+  <line x1="140" y1="32" x2="64.2" y2="52.7" class="thin"/>
+  <line x1="58" y1="174" x2="64.2" y2="52.7" class="thin"/>
+  <line x1="58" y1="174" x2="160.0" y2="240.0" class="thin"/>
+  <line x1="58" y1="174" x2="112.1" y2="146.3" class="dash"/>
+  <circle cx="160" cy="108" r="2.2" class="pt"/>
+  <circle cx="140.0" cy="126.7" r="2.5" fill="#c53030"/>
+  <text x="136" y="24" class="lbl">A</text>
+  <text x="42" y="180" class="lbl">B</text>
+  <text x="228" y="180" class="lbl">C</text>
+  <text x="144.0" y="189" class="lbl">H</text>
+  <text x="165" y="118" class="lbl">M</text>
+  <text x="164.0" y="250.0" class="lbl">X</text>
+  <text x="201.82743231181195" y="89.31091936923536" class="lbl">Y</text>
+  <text x="48.17851829812557" y="48.6664683130021" class="lbl">Z</text>
+  <text x="100.08925914906278" y="158.33323415650105" class="lbl">I</text>
+  <text x="126.0" y="122.66666666666667" class="lbl">G</text>
+
+</svg>

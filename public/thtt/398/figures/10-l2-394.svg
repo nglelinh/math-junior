@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 175">
+  <defs>
+    <marker id="al2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#be123c"/>
+    </marker>
+  </defs>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.8; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #be123c; stroke-width: 1.8; fill: none; }
+    .teal { stroke: #0f766e; stroke-width: 1.8; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.6; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #1e3a5f; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12.5px; }
+  </style>
+
+  <!-- Table -->
+  <rect x="25" y="75" width="205" height="14" fill="#38bdf8" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="25" y="89" width="22" height="72" fill="#38bdf8" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="208" y="89" width="22" height="72" fill="#38bdf8" stroke="#0284c7" stroke-width="1.4"/>
+  <!-- Wall on right -->
+  <rect x="230" y="25" width="18" height="136" fill="#0ea5e9" stroke="#0369a1" stroke-width="1.4"/>
+  <!-- Mass m1 -->
+  <rect x="65" y="47" width="42" height="28" class="fill-soft"/>
+  <text x="78" y="66" class="it sm">m₁</text>
+  <!-- Mass m2 -->
+  <rect x="172" y="53" width="32" height="22" class="fill-soft"/>
+  <text x="180" y="69" class="it sm">m₂</text>
+  <!-- Velocity v2 to the left -->
+  <line x1="205" y1="42" x2="172" y2="42" class="accent" marker-end="url(#al2)"/>
+  <text x="182" y="34" class="it sm">v₂</text>
+</svg>

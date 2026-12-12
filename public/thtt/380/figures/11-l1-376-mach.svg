@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 138" width="295" height="138">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a237e; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.6; fill: none; }
+    .axis { stroke: #37474f; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+
+  <polyline points="110,25 30,25 30,95 60,95" class="line"/>
+  <polyline points="150,25 265,25 265,95 235,95" class="line"/>
+  <circle cx="110" cy="25" r="2.8" class="pt"/>
+  <circle cx="150" cy="25" r="2.8" class="pt"/>
+  <text x="104" y="18" class="lbl">M</text>
+  <text x="146" y="18" class="lbl">N</text>
+  <!-- R branch -->
+  <rect x="60" y="85" width="52" height="20" class="line"/>
+  <text x="80" y="122" class="lbl">R</text>
+  <!-- V1 parallel to R -->
+  <polyline points="46,95 46,60 72,60" class="thin"/>
+  <polyline points="100,60 126,60 126,95" class="thin"/>
+  <circle cx="86" cy="60" r="14" fill="#fff" stroke="#1a237e" stroke-width="1.4"/>
+  <text x="77" y="65" class="txt">V₁</text>
+  <line x1="112" y1="95" x2="170" y2="95" class="line"/>
+  <!-- L, r branch -->
+  <path d="M170,95 C170,82 180,82 180,95 C180,82 190,82 190,95 C190,82 200,82 200,95 C200,82 210,82 210,95 C210,82 220,82 220,95" class="line"/>
+  <line x1="220" y1="95" x2="235" y2="95" class="line"/>
+  <text x="184" y="122" class="lbl">L, r</text>
+  <!-- V2 parallel to L,r -->
+  <polyline points="152,95 152,60 181,60" class="thin"/>
+  <polyline points="209,60 242,60 242,95" class="thin"/>
+  <circle cx="195" cy="60" r="14" fill="#fff" stroke="#1a237e" stroke-width="1.4"/>
+  <text x="186" y="65" class="txt">V₂</text>
+
+</svg>

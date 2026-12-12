@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 215" width="240" height="215">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a2332; }
+    .pt-blue { fill: #1d4ed8; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+    .it { font-style: italic; }
+    .sm { font-size: 11px; }
+    .bd { font-weight: bold; }
+  </style>
+
+<line class="thin" x1="65" y1="185" x2="190" y2="185"/>
+  <line class="thin" x1="75" y1="195" x2="39.5" y2="75.6"/>
+  <text class="it" x="193" y="189">x</text>
+  <text class="it" x="27.5" y="75.6">y</text>
+  <text class="it" x="61" y="200">O</text>
+  <circle class="pt-blue" cx="75" cy="185" r="3.5"/>
+  <polygon class="accent" points="75.0,185.0 101.0,185.0 109.0,160.3 88.0,145.0 67.0,160.3"/>
+  <circle class="pt-blue" cx="75.0" cy="185.0" r="3.2"/>
+  <circle class="pt-blue" cx="101.0" cy="185.0" r="3.2"/>
+  <circle class="pt-blue" cx="109.0" cy="160.3" r="3.2"/>
+  <circle class="pt-blue" cx="88.0" cy="145.0" r="3.2"/>
+  <circle class="pt-blue" cx="67.0" cy="160.3" r="3.2"/>
+  <polygon class="accent" points="75.0,185.0 127.0,185.0 143.1,135.5 101.0,105.0 58.9,135.5"/>
+  <circle class="pt-blue" cx="75.0" cy="185.0" r="3.2"/>
+  <circle class="pt-blue" cx="101.0" cy="185.0" r="3.2"/>
+  <circle class="pt-blue" cx="127.0" cy="185.0" r="3.2"/>
+  <circle class="pt-blue" cx="135.0" cy="160.3" r="3.2"/>
+  <circle class="pt-blue" cx="143.1" cy="135.5" r="3.2"/>
+  <circle class="pt-blue" cx="122.0" cy="120.3" r="3.2"/>
+  <circle class="pt-blue" cx="101.0" cy="105.0" r="3.2"/>
+  <circle class="pt-blue" cx="80.0" cy="120.3" r="3.2"/>
+  <circle class="pt-blue" cx="58.9" cy="135.5" r="3.2"/>
+  <circle class="pt-blue" cx="67.0" cy="160.3" r="3.2"/>
+  <polygon class="accent" points="75.0,185.0 153.0,185.0 177.1,110.8 114.0,65.0 50.9,110.8"/>
+  <circle class="pt-blue" cx="75.0" cy="185.0" r="3.2"/>
+  <circle class="pt-blue" cx="101.0" cy="185.0" r="3.2"/>
+  <circle class="pt-blue" cx="127.0" cy="185.0" r="3.2"/>
+  <circle class="pt-blue" cx="153.0" cy="185.0" r="3.2"/>
+  <circle class="pt-blue" cx="161.0" cy="160.3" r="3.2"/>
+  <circle class="pt-blue" cx="169.1" cy="135.5" r="3.2"/>
+  <circle class="pt-blue" cx="177.1" cy="110.8" r="3.2"/>
+  <circle class="pt-blue" cx="156.1" cy="95.5" r="3.2"/>
+  <circle class="pt-blue" cx="135.0" cy="80.3" r="3.2"/>
+  <circle class="pt-blue" cx="114.0" cy="65.0" r="3.2"/>
+  <circle class="pt-blue" cx="93.0" cy="80.3" r="3.2"/>
+  <circle class="pt-blue" cx="71.9" cy="95.5" r="3.2"/>
+  <circle class="pt-blue" cx="50.9" cy="110.8" r="3.2"/>
+  <circle class="pt-blue" cx="58.9" cy="135.5" r="3.2"/>
+  <circle class="pt-blue" cx="67.0" cy="160.3" r="3.2"/>
+</svg>

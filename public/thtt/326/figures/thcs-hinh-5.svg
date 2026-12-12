@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 10 230 215">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3949ab; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #5c6bc0; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c62828; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e8eaf6; fill-opacity: 0.45; }
+    .fill-red { fill: #ffebee; fill-opacity: 0.5; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <line x1="130" y1="115" x2="212.0" y2="115.0" class="line"/>
+  <text x="221.0" y="120.0" class="lbl">A</text>
+  <line x1="130" y1="115" x2="89.0" y2="44.0" class="line"/>
+  <text x="77.0" y="36.9" class="lbl">B</text>
+  <line x1="130" y1="115" x2="130.0" y2="197.0" class="line"/>
+  <text x="125.0" y="216.0" class="lbl">C</text>
+  <line x1="130" y1="115" x2="59.0" y2="156.0" class="line"/>
+  <text x="41.9" y="168.0" class="lbl">D</text>
+  <line x1="130" y1="115" x2="171.0" y2="44.0" class="accent"/>
+  <text x="173.0" y="36.9" class="lbl">M</text>
+  <line x1="130" y1="115" x2="89.0" y2="186.0" class="accent"/>
+  <text x="77.0" y="203.1" class="lbl">N</text>
+  <rect x="130" y="115" width="9" height="9" class="thin"/>
+  <text x="142" y="109" class="lbl">O</text>
+</svg>

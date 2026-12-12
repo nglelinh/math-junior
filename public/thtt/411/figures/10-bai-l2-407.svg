@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 140">
+  <style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .upright { font-style: normal; font-weight: 600; }
+  .small { font-size: 11px; }
+  .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .line-red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #1d4ed8; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .dash-red { stroke: #b91c1c; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a2332; }
+</style>
+  <!-- Left & right terminals A, B -->
+  <circle cx="28" cy="70" r="3" fill="#fff" stroke="#1d4ed8" stroke-width="1.4"/>
+  <text x="12" y="64" class="lbl">A</text>
+  <circle cx="332" cy="70" r="3" fill="#fff" stroke="#1d4ed8" stroke-width="1.4"/>
+  <text x="334" y="64" class="lbl">B</text>
+  <!-- Top branch: R1, C, R2 -->
+  <polyline points="31,70 42,70 42,30 78,30" class="line"/>
+  <rect x="78" y="22" width="44" height="16" class="line" fill="#fff"/>
+  <text x="93" y="16" class="lbl">R<tspan dy="3" class="small">1</tspan></text>
+  <line x1="122" y1="30" x2="215" y2="30" class="line"/>
+  <rect x="215" y="22" width="44" height="16" class="line" fill="#fff"/>
+  <text x="230" y="16" class="lbl">R<tspan dy="3" class="small">2</tspan></text>
+  <polyline points="259,30 318,30 318,70 329,70" class="line"/>
+  <text x="164" y="20" class="lbl">C</text>
+  <!-- Bottom branch: R3, D, r, r -->
+  <polyline points="42,70 42,110 78,110" class="line"/>
+  <rect x="78" y="102" width="44" height="16" class="line" fill="#fff"/>
+  <text x="93" y="96" class="lbl">R<tspan dy="3" class="small">3</tspan></text>
+  <line x1="122" y1="110" x2="195" y2="110" class="line"/>
+  <rect x="195" y="102" width="38" height="16" class="line" fill="#fff"/>
+  <text x="210" y="96" class="lbl">r</text>
+  <line x1="233" y1="110" x2="255" y2="110" class="line"/>
+  <rect x="255" y="102" width="38" height="16" class="line" fill="#fff"/>
+  <text x="270" y="96" class="lbl">r</text>
+  <polyline points="293,110 318,110 318,70" class="line"/>
+  <text x="164" y="128" class="lbl">D</text>
+  <!-- Voltmeter between C and D -->
+  <line x1="168" y1="30" x2="168" y2="56" class="line"/>
+  <circle cx="168" cy="70" r="14" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="168" y="75" text-anchor="middle" class="upright">V</text>
+  <line x1="168" y1="84" x2="168" y2="110" class="line"/>
+</svg>

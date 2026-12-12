@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.05; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.3; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .sub { font-size: 10px; font-style: normal; }
+  </style>
+  <!-- A(195,28), B(35,212), C(325,212) -->
+  <polygon points="195,28 35,212 325,212" class="line"/>
+  <!-- A1(125,212), A2(225,212) on BC -->
+  <!-- B2(228,75), B1(272,138) on AC -->
+  <!-- C1(135,97), C2(78,162) on AB -->
+  <polygon points="125,212 225,212 272,138 228,75 135,97 78,162" class="thin"/>
+  <!-- Diagonals A1B2, B1C2, C1A2 concurrent at O_p -->
+  <line x1="125" y1="212" x2="228" y2="75" class="accent"/>
+  <line x1="272" y1="138" x2="78" y2="162" class="accent"/>
+  <line x1="135" y1="97" x2="225" y2="212" class="accent"/>
+  <!-- Parallelograms: M = C2 + (A2-A1) = (178, 162), P = B2 + (C2-C1) = (171, 140), N = A2 + (B2-B1) = (181, 149) -->
+  <line x1="125" y1="212" x2="178" y2="162" class="thin"/>
+  <line x1="225" y1="212" x2="178" y2="162" class="thin"/>
+  <line x1="78" y1="162" x2="178" y2="162" class="thin"/>
+  <line x1="135" y1="97" x2="178" y2="162" class="thin"/>
+  <line x1="228" y1="75" x2="171" y2="140" class="thin"/>
+  <line x1="272" y1="138" x2="181" y2="149" class="thin"/>
+  <text x="190" y="21" class="lbl">A</text>
+  <text x="20" y="220" class="lbl">B</text>
+  <text x="330" y="220" class="lbl">C</text>
+  <text x="118" y="230" class="lbl">A<tspan dy="3" class="sub">1</tspan></text>
+  <text x="220" y="230" class="lbl">A<tspan dy="3" class="sub">2</tspan></text>
+  <text x="278" y="142" class="lbl">B<tspan dy="3" class="sub">1</tspan></text>
+  <text x="234" y="75" class="lbl">B<tspan dy="3" class="sub">2</tspan></text>
+  <text x="112" y="96" class="lbl">C<tspan dy="3" class="sub">1</tspan></text>
+  <text x="54" y="164" class="lbl">C<tspan dy="3" class="sub">2</tspan></text>
+  <text x="172" y="182" class="lbl">M</text>
+  <text x="155" y="135" class="lbl">P</text>
+</svg>

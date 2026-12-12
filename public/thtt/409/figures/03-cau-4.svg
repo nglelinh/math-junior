@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .aux { stroke: #b91c1c; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: Georgia, serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  </style>
+  <!-- Circumcircle (O) of ABC -->
+  <circle cx="195" cy="145" r="78" class="aux"/>
+  <!-- Outer circle passing through F, A, E, K -->
+  <circle cx="182" cy="175" r="115" class="aux" stroke-opacity="0.8"/>
+  <!-- Circle (OBC) passing through O, B, C, K -->
+  <circle cx="195" cy="205" r="65" class="dash"/>
+  <!-- Key points: A(170,71), B(130,185), C(260,185), O(195,145), K(242,258), F(78,108), E(276,75), H(170,152), O'(195,185), K'(242,185), I(216,185) -->
+  <!-- Triangle ABC -->
+  <polygon points="170,71 130,185 260,185" class="line"/>
+  <!-- Segments -->
+  <line x1="170" y1="71" x2="242" y2="258" class="line"/>
+  <line x1="130" y1="185" x2="242" y2="258" class="line"/>
+  <line x1="260" y1="185" x2="242" y2="258" class="line"/>
+  <line x1="170" y1="71" x2="78" y2="108" class="aux"/>
+  <line x1="260" y1="185" x2="78" y2="108" class="aux"/>
+  <line x1="170" y1="71" x2="276" y2="75" class="aux"/>
+  <line x1="130" y1="185" x2="276" y2="75" class="aux"/>
+  <line x1="260" y1="185" x2="276" y2="75" class="aux"/>
+  <line x1="78" y1="108" x2="276" y2="75" class="aux"/>
+  <line x1="242" y1="258" x2="276" y2="75" class="dash"/>
+  <!-- O, O', K', H -->
+  <line x1="195" y1="145" x2="195" y2="185" class="line"/>
+  <line x1="195" y1="145" x2="242" y2="258" class="line"/>
+  <line x1="242" y1="258" x2="242" y2="185" class="dash"/>
+  <line x1="195" y1="145" x2="130" y2="185" class="dash"/>
+  <line x1="195" y1="145" x2="260" y2="185" class="dash"/>
+  <line x1="170" y1="71" x2="170" y2="185" class="dash"/>
+  <!-- Points -->
+  <circle cx="170" cy="71" r="2.6" class="pt"/>
+  <circle cx="130" cy="185" r="2.6" class="pt"/>
+  <circle cx="260" cy="185" r="2.6" class="pt"/>
+  <circle cx="195" cy="145" r="2.6" class="pt"/>
+  <circle cx="242" cy="258" r="2.6" class="pt"/>
+  <circle cx="78" cy="108" r="2.6" class="pt"/>
+  <circle cx="276" cy="75" r="2.6" class="pt"/>
+  <circle cx="195" cy="185" r="2.2" class="pt"/>
+  <circle cx="242" cy="185" r="2.2" class="pt"/>
+  <circle cx="212" cy="185" r="2.2" class="pt"/>
+  <circle cx="170" cy="152" r="2.2" class="pt"/>
+  <!-- Labels -->
+  <text x="163" y="61" class="lbl">A</text>
+  <text x="115" y="193" class="lbl">B</text>
+  <text x="266" y="193" class="lbl">C</text>
+  <text x="200" y="142" class="lbl">O</text>
+  <text x="247" y="271" class="lbl">K</text>
+  <text x="63" y="108" class="lbl">F</text>
+  <text x="281" y="72" class="lbl">E</text>
+  <text x="155" y="154" class="lbl">H</text>
+  <text x="184" y="200" class="lbl">O'</text>
+  <text x="210" y="200" class="lbl">I</text>
+  <text x="234" y="178" class="lbl">K'</text>
+</svg>

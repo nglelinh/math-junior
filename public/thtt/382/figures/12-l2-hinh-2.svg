@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 198" width="265" height="198">
+<style>
+  .line { stroke: #1a2a4a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #4a6080; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #4a6080; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #1f618d; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1a2a4a; }
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #1a2a4a; }
+  .lbl { font-style: italic; font-size: 15px; }
+  .cap { font-family: sans-serif; font-size: 13px; fill: #333; }
+</style>
+<rect width="265" height="198" fill="#ffffff"/>
+
+<defs><marker id="arF" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f618d"/>
+</marker></defs>
+<line x1="35" y1="167" x2="245" y2="167" class="line"/>
+<circle cx="165" cy="115" r="52" class="blue"/>
+<line x1="75" y1="167" x2="127" y2="77" class="line" stroke-width="2.2"/>
+<!-- M = (120, 89), G = (101, 122), C = (165, 167), A = (75, 167), O = (165, 115) -->
+<line x1="120" y1="89" x2="165" y2="115" class="dash"/>
+<line x1="165" y1="115" x2="165" y2="167" class="dash"/>
+<line x1="120" y1="89" x2="165" y2="167" class="thin"/>
+<!-- Forces -->
+<line x1="120" y1="89" x2="146" y2="104" class="blue" marker-end="url(#arF)"/>
+<text x="144" y="96" class="lbl">N</text>
+<line x1="120" y1="89" x2="94" y2="74" class="blue" marker-end="url(#arF)"/>
+<text x="74" y="72" class="lbl">−N</text>
+<line x1="120" y1="89" x2="135" y2="63" class="blue" marker-end="url(#arF)"/>
+<text x="139" y="65" class="lbl">−F</text>
+<line x1="120" y1="89" x2="105" y2="115" class="blue" marker-end="url(#arF)"/>
+<text x="115" y="114" class="lbl">F</text>
+<line x1="101" y1="122" x2="101" y2="155" class="blue" marker-end="url(#arF)"/>
+<text x="106" y="152" class="lbl">P</text>
+<line x1="165" y1="115" x2="165" y2="148" class="blue" marker-end="url(#arF)"/>
+<text x="171" y="142" class="lbl">P</text>
+<line x1="165" y1="167" x2="165" y2="140" class="blue" marker-end="url(#arF)"/>
+<text x="171" y="160" class="lbl">N₁</text>
+<line x1="165" y1="167" x2="135" y2="167" class="blue" marker-end="url(#arF)"/>
+<text x="138" y="184" class="lbl">F₁</text>
+<line x1="75" y1="167" x2="75" y2="138" class="blue" marker-end="url(#arF)"/>
+<text x="54" y="152" class="lbl">N₂</text>
+<line x1="75" y1="167" x2="105" y2="167" class="blue" marker-end="url(#arF)"/>
+<text x="90" y="184" class="lbl">F₂</text>
+<text x="64" y="182" class="lbl">A</text>
+<text x="128" y="76" class="lbl">B</text>
+<text x="166" y="182" class="lbl">C</text>
+<text x="105" y="88" class="lbl">M</text>
+<text x="86" y="124" class="lbl">G</text>
+<text x="171" y="116" class="lbl">O</text>
+
+</svg>

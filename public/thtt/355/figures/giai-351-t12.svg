@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 275">
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c53030; stroke-width: 1.6; fill: none; }
+    .blue { stroke: #2b6cb0; stroke-width: 1.5; fill: none; }
+    .green { stroke: #2f855a; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a365d; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 15px; font-style: italic; fill: #1a202c; }
+    .lbl-rm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #1a202c; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #1a202c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Visible box edges -->
+  <polygon points="65,95 245,95 245,240 65,240" class="blue"/>
+  <polyline points="65,95 120,45 300,45 300,190 245,240" class="blue"/>
+  <line x1="245" y1="95" x2="300" y2="45" class="blue"/>
+  <!-- Hidden box edges -->
+  <line x1="120" y1="45" x2="120" y2="190" class="dash"/>
+  <line x1="120" y1="190" x2="65" y2="240" class="dash"/>
+  <line x1="120" y1="190" x2="300" y2="190" class="dash"/>
+  <!-- Tetrahedron ABCD -->
+  <line x1="65" y1="95" x2="300" y2="45" class="accent"/>
+  <line x1="65" y1="95" x2="245" y2="240" class="accent"/>
+  <line x1="245" y1="240" x2="300" y2="45" class="accent"/>
+  <line x1="65" y1="95" x2="120" y2="190" class="dash" stroke="#c53030"/>
+  <line x1="120" y1="190" x2="245" y2="240" class="dash" stroke="#c53030"/>
+  <line x1="120" y1="190" x2="300" y2="45" class="dash" stroke="#c53030"/>
+  <!-- Center O -->
+  <circle cx="182.5" cy="142.5" r="2.5" class="pt"/>
+  <text x="48" y="98" class="lbl">A</text>
+  <text x="252" y="102" class="lbl">B'</text>
+  <text x="247" y="258" class="lbl">C</text>
+  <text x="48" y="255" class="lbl">D'</text>
+  <text x="112" y="38" class="lbl">C'</text>
+  <text x="306" y="48" class="lbl">D</text>
+  <text x="307" y="196" class="lbl">A'</text>
+  <text x="103" y="196" class="lbl">B</text>
+  <text x="170.5" y="137.5" class="lbl">O</text>
+  <text x="50" y="172" class="lbl-sm">x</text>
+  <text x="84" y="212" class="lbl-sm">y</text>
+  <text x="155" y="256" class="lbl-sm">z</text>
+
+</svg>

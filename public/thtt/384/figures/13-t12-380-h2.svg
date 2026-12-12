@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 185" width="240" height="185">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  </style>
+  <circle cx="120" cy="82" r="64" class="line"/>
+  <!-- Tangent AB at K(120,146): B(38,146), A(202,146) -->
+  <line x1="38" y1="146" x2="202" y2="146" class="line"/>
+  <line x1="120" y1="82" x2="38" y2="146" class="thin"/>
+  <line x1="120" y1="82" x2="202" y2="146" class="thin"/>
+  <!-- M(96,141) -->
+  <line x1="96" y1="141" x2="38" y2="146" class="thin"/>
+  <line x1="96" y1="141" x2="202" y2="146" class="thin"/>
+  <line x1="70" y1="121" x2="170" y2="121" class="thin"/>
+  <text x="115" y="74" class="lbl">O</text>
+  <text x="26" y="160" class="lbl">B</text>
+  <text x="200" y="160" class="lbl">A</text>
+  <text x="115" y="163" class="lbl">K</text>
+  <text x="56" y="122" class="lbl">F</text>
+  <text x="174" y="122" class="lbl">E</text>
+  <text x="86" y="135" class="lbl">M</text>
+</svg>

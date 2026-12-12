@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+  <style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a2332; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .upright { font-style: normal; font-weight: 600; }
+  .small { font-size: 11px; }
+  .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+  .line-red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #1d4ed8; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .dash-red { stroke: #b91c1c; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #64748b; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a2332; }
+</style>
+  <defs><marker id="arr2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><polygon points="0,0 7,3.5 0,7" fill="#b91c1c"/></marker></defs>
+  <!-- Axes -->
+  <line x1="25" y1="150" x2="285" y2="150" class="line-red" marker-end="url(#arr2)"/>
+  <line x1="60" y1="205" x2="60" y2="20" class="line-red" marker-end="url(#arr2)"/>
+  <!-- Shaded disk around A=(225, 58), r=46 -->
+  <circle cx="225" cy="58" r="46" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <!-- Line Delta through (60, 172) and (275, 24) -->
+  <line x1="30" y1="192" x2="280" y2="20" class="line-red"/>
+  <!-- Points N=(155, 106), M=(220, 106), H projection of M on Delta -->
+  <line x1="60" y1="106" x2="220" y2="106" class="dash-red"/>
+  <line x1="155" y1="106" x2="155" y2="150" class="dash-red"/>
+  <line x1="220" y1="106" x2="220" y2="150" class="dash-red"/>
+  <!-- MA and MH -->
+  <line x1="225" y1="58" x2="220" y2="106" class="line-red"/>
+  <line x1="196" y1="78" x2="220" y2="106" class="line-red"/>
+  <text x="45" y="164" class="lbl">O</text>
+  <text x="275" y="166" class="lbl">x</text>
+  <text x="45" y="28" class="lbl">y</text>
+  <text x="25" y="182" class="lbl">Δ</text>
+  <text x="65" y="180" class="small">-12/25</text>
+  <text x="92" y="167" class="small">4/5</text>
+  <text x="115" y="144" class="lbl small">α</text>
+  <text x="172" y="102" class="lbl small">α</text>
+  <text x="46" y="110" class="lbl">n</text>
+  <text x="148" y="166" class="lbl">x<tspan dy="3" class="small">N</tspan></text>
+  <text x="215" y="166" class="lbl">m</text>
+  <text x="140" y="102" class="lbl">N</text>
+  <text x="224" y="116" class="lbl">M</text>
+  <text x="186" y="72" class="lbl">H</text>
+  <text x="228" y="54" class="lbl">A</text>
+</svg>
