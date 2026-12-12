@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 215" width="100%" style="max-width:420px;background:#fff;">
+<style>
+  .ln { stroke:#1e293b; stroke-width:1.5; fill:none; }
+  .dash { stroke:#475569; stroke-width:1.2; stroke-dasharray:4,3; fill:none; }
+  .hl { stroke:#2563eb; stroke-width:1.7; fill:none; }
+  text { font-family: Georgia, serif; font-size:13.5px; font-style:italic; fill:#0f172a; }
+</style>
+
+  <circle cx="95" cy="115" r="72" class="ln"/>
+  <!-- A=(65,49), B=(148,162), P=(106,105) -->
+  <line x1="65" y1="49" x2="148" y2="162" class="hl"/>
+  <!-- A1=(128,51), B1=(88,186) through P -->
+  <line x1="128" y1="51" x2="88" y2="186" class="ln"/>
+  <!-- A2=(88,44), B2=(135,175) -->
+  <line x1="88" y1="44" x2="135" y2="175" class="ln"/>
+  <!-- C1=(265,200), C2=(215,52) -->
+  <line x1="128" y1="51" x2="265" y2="200" class="ln"/>
+  <line x1="88" y1="186" x2="265" y2="200" class="ln"/>
+  <line x1="88" y1="44" x2="215" y2="52" class="ln"/>
+  <line x1="135" y1="175" x2="215" y2="52" class="ln"/>
+  <line x1="215" y1="52" x2="265" y2="200" class="hl"/>
+  <line x1="95" y1="115" x2="265" y2="200" class="dash"/>
+  <line x1="95" y1="115" x2="215" y2="52" class="dash"/>
+  <circle cx="95" cy="115" r="2.2" fill="#1e293b"/>
+  <text x="53" y="45">A</text>
+  <text x="150" y="172">B</text>
+  <text x="112" y="102">P</text>
+  <text x="82" y="120">O</text>
+  <text x="130" y="46">A₁</text>
+  <text x="78" y="200">B₁</text>
+  <text x="84" y="38">A₂</text>
+  <text x="137" y="190">B₂</text>
+  <text x="268" y="205">C₁</text>
+  <text x="216" y="46">C₂</text>
+
+</svg>

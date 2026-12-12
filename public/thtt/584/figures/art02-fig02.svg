@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 205" width="380" height="205">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a1a1a; stroke-width: 1.6; fill: none; }
+  .aux { stroke: #336699; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+  .red { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect width="380" height="205" fill="#ffffff"/>
+<rect x="30" y="25" width="320" height="32" fill="#d6eaf8" stroke="none"/>
+<line x1="30" y1="57" x2="350" y2="57" stroke="#2980b9" stroke-width="2"/>
+<text x="155" y="45" fill="#1f618d" class="sm">Bờ sông</text>
+<polyline points="75,57 75,165 305,165 305,57" class="red"/>
+<line x1="150" y1="57" x2="150" y2="165" class="dash"/>
+<line x1="230" y1="57" x2="230" y2="165" class="dash"/>
+<text x="58" y="115" class="it">x</text>
+<text x="313" y="115" class="it">x</text>
+<text x="182" y="185" class="it">y</text>
+<text x="102" y="115" class="sm">Khu 1</text>
+<text x="175" y="115" class="sm">Khu 2</text>
+<text x="252" y="115" class="sm">Khu 3</text>
+</svg>

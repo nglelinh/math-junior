@@ -31,7 +31,7 @@ summary: "Tạp chí ra hằng tháng, Năm thứ 58 (Số 527, tháng 5/2021, 5
 10. [Tiếng Anh qua các bài toán — Bài số 68 & Bài dịch số 65]({{ '/thtt/527/10-tieng-anh-qua-cac-bai-toan-68/' | relative_url }}) — *Nguyễn Phú Hoàng Lan & Hồ Hải* (Tr. 43)
 11. [Nhiều cách giải cho một bài toán — Giải bài toán 48, Đề bài toán 50 & Giải đáp đố vui]({{ '/thtt/527/11-nhieu-cach-giai-cho-mot-bai-toan-48/' | relative_url }}) — *Dương Văn Sơn, Lê Mai, Trương Quang An & Vân Khanh* (Tr. 44–45)
 12. [Du lịch thế giới qua các bài toán hay — Giải bài toán 56 & Đề bài toán 58]({{ '/thtt/527/12-du-lich-the-gioi-qua-cac-bai-toan-hay-56/' | relative_url }}) — *Như Hoàng & Khánh Hữu* (Tr. 46)
-13. [Sai lầm ở đâu? — Giải đáp số 520 & Số điểm cực trị của hàm f(|x|)!]({{ '/thtt/527/13-sai-lam-o-dau-so-diem-cuc-tri/' | relative_url }}) — *KIHIVI & Nguyễn Văn Xá* (Tr. 47)
+13. [Sai lầm ở đâu? — Giải đáp số 520 & Số điểm cực trị của hàm f(&#124;x&#124;)!]({{ '/thtt/527/13-sai-lam-o-dau-so-diem-cuc-tri/' | relative_url }}) — *KIHIVI & Nguyễn Văn Xá* (Tr. 47)
 
 ## Tòa soạn & Thông tin xuất bản
 

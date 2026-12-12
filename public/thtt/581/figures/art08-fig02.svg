@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 248" width="100%" style="max-width:420px;background:#fff;">
+<style>
+  .ln { stroke:#1e293b; stroke-width:1.5; fill:none; }
+  .dash { stroke:#475569; stroke-width:1.2; stroke-dasharray:4,3; fill:none; }
+  .hl { stroke:#2563eb; stroke-width:1.7; fill:none; }
+  text { font-family: Georgia, serif; font-size:13.5px; font-style:italic; fill:#0f172a; }
+</style>
+
+  <circle cx="105" cy="155" r="70" class="ln"/>
+  <circle cx="165" cy="155" r="85" class="ln"/>
+  <line x1="35" y1="155" x2="250" y2="155" class="ln"/>
+  <!-- XY vertical at x=113 -->
+  <line x1="113" y1="25" x2="113" y2="225" class="hl"/>
+  <!-- E=(113,25), A=(35,155), D=(250,155) -->
+  <line x1="35" y1="155" x2="113" y2="25" class="ln"/>
+  <line x1="250" y1="155" x2="113" y2="25" class="ln"/>
+  <!-- P=(113,108), CP to M, BP to N -->
+  <line x1="175" y1="155" x2="88" y2="87" class="hl"/>
+  <line x1="80" y1="155" x2="132" y2="75" class="hl"/>
+  <line x1="35" y1="155" x2="132" y2="75" class="dash"/>
+  <line x1="250" y1="155" x2="88" y2="87" class="dash"/>
+  <text x="20" y="160">A</text>
+  <text x="72" y="170">B</text>
+  <text x="175" y="170">C</text>
+  <text x="255" y="160">D</text>
+  <text x="117" y="170">Z</text>
+  <text x="117" y="90">X</text>
+  <text x="109" y="238">Y</text>
+  <text x="118" y="116">P</text>
+  <text x="72" y="88">M</text>
+  <text x="134" y="70">N</text>
+  <text x="100" y="20">E≡E'</text>
+
+</svg>

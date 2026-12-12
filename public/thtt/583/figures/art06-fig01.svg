@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 185" width="310" height="185" style="background:#fff;font-family:serif;font-size:14px;">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>
+<path d="M 40,25 L 40,160 L 270,160 L 270,25" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="195.0" y1="25.0" x2="195.0" y2="145.0" stroke="#0f172a" stroke-width="2.2"/>
+<rect x="42" y="65" width="151" height="8" fill="#475569"/>
+<rect x="197" y="65" width="71" height="8" fill="#475569"/>
+<path d="M 240,155 L 228,151 L 252,145 L 240,141 L 228,137 L 252,131 L 240,127 L 228,123 L 252,117 L 240,113 L 228,109 L 252,103 L 240,99 L 228,95 L 252,89 L 240,85 L 228,81 L 252,75 L 240,71" fill="none" stroke="#0369a1" stroke-width="1.8"/>
+<text x="115" y="56" text-anchor="middle" font-size="14">4S</text>
+<text x="232" y="56" text-anchor="middle" font-size="14">S</text>
+</svg>

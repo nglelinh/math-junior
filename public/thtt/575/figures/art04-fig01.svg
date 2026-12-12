@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="320" height="260" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="1.4" fill="none">
+    <line x1="145" y1="30" x2="55" y2="215"/>
+    <line x1="145" y1="30" x2="185" y2="215"/>
+    <line x1="145" y1="30" x2="275" y2="175"/>
+    <line x1="55" y1="215" x2="185" y2="215"/>
+    <line x1="185" y1="215" x2="275" y2="175"/>
+    <line x1="145" y1="30" x2="145" y2="175" stroke-dasharray="4,3"/>
+    <line x1="55" y1="215" x2="145" y2="175" stroke-dasharray="4,3"/>
+    <line x1="145" y1="175" x2="275" y2="175" stroke-dasharray="4,3"/>
+    <line x1="55" y1="215" x2="275" y2="175" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="145" y1="175" x2="185" y2="215" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+    <polygon points="145,102 115,92 154,71 182,71" fill="rgba(37,99,235,0.12)" stroke="#2563eb" stroke-width="1.4"/>
+    <line x1="145" y1="30" x2="165" y2="195" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="3,2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="142" y="22">S</text><text x="40" y="222">B</text><text x="184" y="232">C</text>
+    <text x="280" y="178">D</text><text x="130" y="172">A</text><text x="163" y="210">I</text>
+    <text x="130" y="106">M</text><text x="100" y="92">E</text><text x="186" y="72">F</text><text x="156" y="66">N</text>
+  </g>
+</svg>

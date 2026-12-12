@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250">
+  <rect width="360" height="250" fill="#ffffff"/>
+  <!-- Axes: origin (55, 205), V-axis right (scale 40px/L), p-axis up (scale 34px/atm) -->
+  <line x1="55" y1="205" x2="335" y2="205" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="55" y1="205" x2="55" y2="25" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="335,205 327,201 327,209" fill="#1e293b"/>
+  <polygon points="55,25 51,33 59,33" fill="#1e293b"/>
+  <!-- State 1: V=6 -> x=295, p=1.8 -> y=205-61.2=143.8 -->
+  <!-- State 2: V=2 -> x=135, p=4.2 -> y=205-142.8=62.2 -->
+  <!-- Max T at V=4.5 -> x=235, p=2.7 -> y=205-91.8=113.2 -->
+  <line x1="295" y1="143.8" x2="135" y2="62.2" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="205,97.9 214,98.3 210,105.5" fill="#2563eb"/>
+  <!-- Dashed projections -->
+  <g stroke="#94a3b8" stroke-dasharray="4,3" stroke-width="1.2">
+    <line x1="135" y1="62.2" x2="135" y2="205"/><line x1="135" y1="62.2" x2="55" y2="62.2"/>
+    <line x1="295" y1="143.8" x2="295" y2="205"/><line x1="295" y1="143.8" x2="55" y2="143.8"/>
+    <line x1="235" y1="113.2" x2="235" y2="205"/><line x1="235" y1="113.2" x2="55" y2="113.2"/>
+  </g>
+  <circle cx="295" cy="143.8" r="3.5" fill="#1e293b"/>
+  <circle cx="135" cy="62.2" r="3.5" fill="#1e293b"/>
+  <circle cx="235" cy="113.2" r="3.5" fill="#dc2626"/>
+  <g font-family="serif" font-size="13" fill="#111">
+    <text x="38" y="218" font-style="italic">O</text>
+    <text x="315" y="224" font-style="italic">V (L)</text>
+    <text x="15" y="34" font-style="italic">p (atm)</text>
+    <text x="131" y="222">2</text><text x="226" y="222" fill="#dc2626">4,5</text><text x="291" y="222">6</text>
+    <text x="26" y="66">4,2</text><text x="26" y="117" fill="#dc2626">2,7</text><text x="26" y="148">1,8</text>
+    <text x="301" y="141">(1)</text><text x="139" y="55">(2)</text>
+    <text x="242" y="108" fill="#dc2626" font-style="italic">Tₘₐₓ</text>
+  </g>
+</svg>

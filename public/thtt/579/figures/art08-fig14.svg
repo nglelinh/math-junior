@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 275" width="340" height="275">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/></marker></defs>
+<rect width="340" height="275" fill="#ffffff"/>
+<style>text{font-family:"Times New Roman",serif;font-size:14px;fill:#0f172a;} .lbl{font-style:italic;font-size:15px;} .sm{font-size:12px;}</style>
+<polygon points="160.0,65.0 218.0,108.0 265.0,215.0 95.0,225.0" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<circle cx="265.2" cy="103.1" r="111.9" stroke="#2563eb" stroke-width="1.2" fill="none"/>
+<circle cx="79.3" cy="125.4" r="100.8" stroke="#dc2626" stroke-width="1.2" fill="none"/>
+<line x1="160.0" y1="65.0" x2="265.0" y2="215.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="218.0" y1="108.0" x2="95.0" y2="225.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="172.0" y1="165.0" x2="160.0" y2="65.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="172.0" y1="165.0" x2="218.0" y2="108.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="172.0" y1="165.0" x2="265.0" y2="215.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="172.0" y1="165.0" x2="95.0" y2="225.0" stroke="#1e293b" stroke-width="1.4"/>
+<circle cx="160.0" cy="65.0" r="2.6" fill="#0f172a"/><text class="lbl" x="148.0" y="59.0">A</text>
+<circle cx="218.0" cy="108.0" r="2.6" fill="#0f172a"/><text class="lbl" x="224.0" y="102.0">B</text>
+<circle cx="265.0" cy="215.0" r="2.6" fill="#0f172a"/><text class="lbl" x="273.0" y="223.0">C</text>
+<circle cx="95.0" cy="225.0" r="2.6" fill="#0f172a"/><text class="lbl" x="81.0" y="237.0">D</text>
+<circle cx="172.0" cy="165.0" r="2.6" fill="#0f172a"/><text class="lbl" x="176.0" y="180.0">P</text>
+</svg>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 145" width="400" height="145">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #2563eb; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #dbeafe; stroke: #2563eb; stroke-width: 1.2; fill-opacity: 0.45; }
+    .fill-gray { fill: #cbd5e1; stroke: #475569; stroke-width: 1.1; fill-opacity: 0.55; }
+    .fill-pink { fill: #f472b6; stroke: #be185d; stroke-width: 1.4; fill-opacity: 0.55; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.5px; fill: #0f172a; }
+    .txt-sm { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .box { fill: #f8fafc; stroke: #334155; stroke-width: 1.3; rx: 4; ry: 4; }
+  </style>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+<rect class="bg" x="0" y="0" width="400" height="145"/>
+<rect class="box" x="12.0" y="58.0" width="66.0" height="28.0"/>
+<text class="txt-sm" x="45.0" y="76.0" text-anchor="middle">THPT A</text>
+<rect class="box" x="128.0" y="22.0" width="76.0" height="36.0"/>
+<text class="txt-sm" x="166.0" y="36.5" text-anchor="middle">Chọn</text>
+<text class="txt-sm" x="166.0" y="51.5" text-anchor="middle">khối D</text>
+<rect class="box" x="128.0" y="86.0" width="76.0" height="36.0"/>
+<text class="txt-sm" x="166.0" y="100.5" text-anchor="middle">Không</text>
+<text class="txt-sm" x="166.0" y="115.5" text-anchor="middle">khối D</text>
+<rect class="box" x="256.0" y="26.0" width="62.0" height="28.0"/>
+<text class="txt-sm" x="287.0" y="44.0" text-anchor="middle">Đỗ ĐH</text>
+<rect class="box" x="256.0" y="90.0" width="62.0" height="28.0"/>
+<text class="txt-sm" x="287.0" y="108.0" text-anchor="middle">Đỗ ĐH</text>
+<line class="line" x1="78.0" y1="68.0" x2="128.0" y2="40.0" marker-end="url(#arrow)"/><text class="txt-sm" x="95.0" y="46.0" text-anchor="middle">60%</text>
+<line class="line" x1="78.0" y1="76.0" x2="128.0" y2="104.0" marker-end="url(#arrow)"/><text class="txt-sm" x="95.0" y="106.0" text-anchor="middle">40%</text>
+<line class="line" x1="204.0" y1="40.0" x2="256.0" y2="40.0" marker-end="url(#arrow)"/><text class="txt-sm" x="230.0" y="33.0" text-anchor="middle">0,7</text>
+<line class="line" x1="204.0" y1="104.0" x2="256.0" y2="104.0" marker-end="url(#arrow)"/><text class="txt-sm" x="230.0" y="97.0" text-anchor="middle">0,8</text>
+<text class="txt-sm" x="355.0" y="44.0" text-anchor="middle">nhánh (1)</text>
+<text class="txt-sm" x="355.0" y="108.0" text-anchor="middle">nhánh (2)</text>
+</svg>

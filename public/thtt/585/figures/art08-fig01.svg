@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 110" width="315" height="110">
+  <style>
+    .ln { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b4b63; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1a2332; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111827; }
+    .rm { font-style: normal; font-size: 13px; }
+  </style>
+  <line class="ln" x1="30" y1="30" x2="30" y2="75"/>
+  <line class="ln" x1="30" y1="52.5" x2="60" y2="52.5"/>
+  <rect class="ln" x="60" y="30" width="130" height="45"/>
+  <line class="ln" x1="158" y1="30" x2="158" y2="75"/>
+  <line class="ln" x1="190" y1="52.5" x2="285" y2="52.5"/>
+  <line class="ln" x1="285" y1="30" x2="285" y2="75"/>
+  <text class="rm" x="22" y="94">10</text>
+  <text x="56" y="94">L</text>
+  <text class="rm" x="150" y="94">40</text>
+  <text x="184" y="94">U</text>
+  <text class="rm" x="277" y="94">75</text>
+
+</svg>

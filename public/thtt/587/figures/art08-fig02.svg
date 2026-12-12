@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 185" width="510" height="185">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-style: italic; }
+    .lbl-sm { font-size: 12px; font-style: italic; }
+    .num { font-size: 13px; }
+    .num-sm { font-size: 11px; }
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <polygon points="10,145 45,95 155,95 120,145" fill="#f8fafc" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="55.0" y1="45.0" x2="115.0" y2="28.0" class="ln" />
+  <line x1="55.0" y1="45.0" x2="55.0" y2="115.0" class="dash" />
+  <line x1="115.0" y1="28.0" x2="115.0" y2="120.0" class="dash" />
+  <line x1="85.0" y1="36.5" x2="85.0" y2="117.5" class="blue" />
+  <line x1="85.0" y1="36.5" x2="65.0" y2="135.0" class="red" />
+  <line x1="55.0" y1="115.0" x2="115.0" y2="120.0" class="ln-thin" />
+  <circle cx="55.0" cy="45.0" r="2.6" class="pt"/>
+  <circle cx="115.0" cy="28.0" r="2.6" class="pt"/>
+  <circle cx="85.0" cy="36.5" r="2.6" class="pt"/>
+  <circle cx="65.0" cy="135.0" r="2.6" class="pt"/>
+  <text x="48.0" y="42.0" class="lbl-sm" text-anchor="middle">N</text>
+  <text x="120.0" y="26.0" class="lbl-sm" text-anchor="middle">Q</text>
+  <text x="85.0" y="26.0" class="lbl-sm" text-anchor="middle">A</text>
+  <text x="56.0" y="138.0" class="lbl-sm" text-anchor="middle">M</text>
+  <text x="85.0" y="132.0" class="lbl-sm" text-anchor="middle">H</text>
+  <text x="80.0" y="165.0" class="num-sm" text-anchor="middle">TH1</text>
+  <polygon points="175,115 210,75 325,75 290,115" fill="#f8fafc" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="225.0" y1="30.0" x2="225.0" y2="90.0" class="blue" />
+  <line x1="280.0" y1="155.0" x2="280.0" y2="95.0" class="blue" />
+  <line x1="225.0" y1="30.0" x2="280.0" y2="155.0" class="red" />
+  <line x1="225.0" y1="90.0" x2="280.0" y2="95.0" class="dash" />
+  <circle cx="225.0" cy="30.0" r="2.6" class="pt"/>
+  <circle cx="280.0" cy="155.0" r="2.6" class="pt"/>
+  <circle cx="255.0" cy="92.5" r="2.6" class="pt"/>
+  <text x="220.0" y="26.0" class="lbl-sm" text-anchor="middle">N</text>
+  <text x="288.0" y="160.0" class="lbl-sm" text-anchor="middle">Q</text>
+  <text x="252.0" y="108.0" class="lbl-sm" text-anchor="middle">I</text>
+  <text x="250.0" y="175.0" class="num-sm" text-anchor="middle">TH2</text>
+  <polygon points="345,145 380,95 495,95 460,145" fill="#f8fafc" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="400.0" y1="35.0" x2="400.0" y2="115.0" class="blue" />
+  <line x1="400.0" y1="35.0" x2="435.0" y2="128.0" class="red" />
+  <line x1="400.0" y1="115.0" x2="435.0" y2="128.0" class="ln-thin" />
+  <line x1="405.0" y1="138.0" x2="465.0" y2="112.0" class="ln" />
+  <circle cx="400.0" cy="35.0" r="2.6" class="pt"/>
+  <circle cx="400.0" cy="115.0" r="2.6" class="pt"/>
+  <circle cx="435.0" cy="128.0" r="2.6" class="pt"/>
+  <circle cx="405.0" cy="138.0" r="2.6" class="pt"/>
+  <circle cx="465.0" cy="112.0" r="2.6" class="pt"/>
+  <text x="394.0" y="32.0" class="lbl-sm" text-anchor="middle">N</text>
+  <text x="392.0" y="124.0" class="lbl-sm" text-anchor="middle">A</text>
+  <text x="444.0" y="136.0" class="lbl-sm" text-anchor="middle">H</text>
+  <text x="394.0" y="142.0" class="lbl-sm" text-anchor="middle">M</text>
+  <text x="472.0" y="110.0" class="lbl-sm" text-anchor="middle">Q</text>
+  <text x="420.0" y="165.0" class="num-sm" text-anchor="middle">TH3</text>
+</svg>

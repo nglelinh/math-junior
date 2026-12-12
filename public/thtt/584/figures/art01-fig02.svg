@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 255" width="330" height="255">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a1a1a; stroke-width: 1.6; fill: none; }
+  .aux { stroke: #336699; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+  .red { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect width="330" height="255" fill="#ffffff"/>
+<circle cx="165.0" cy="152.3" r="110.8" class="aux"/>
+<polygon points="155.0,42.0 65.0,200.0 265.0,200.0" class="main"/>
+<line x1="155.0" y1="42.0" x2="155.0" y2="200.0" class="dash"/>
+<line x1="65.0" y1="200.0" x2="199.7" y2="106.2" class="dash"/>
+<line x1="265.0" y1="200.0" x2="114.0" y2="114.0" class="dash"/>
+<line x1="199.7" y1="106.2" x2="114.0" y2="114.0" class="red"/>
+<line x1="165.0" y1="152.3" x2="165.0" y2="200.0" class="aux"/>
+<line x1="155.0" y1="137.3" x2="165.0" y2="200.0" class="dash"/>
+<circle cx="155.0" cy="42.0" r="2.6" class="pt"/><text x="151.0" y="34.0" class="it">A</text>
+<circle cx="65.0" cy="200.0" r="2.6" class="pt"/><text x="50.0" y="214.0" class="it">B</text>
+<circle cx="265.0" cy="200.0" r="2.6" class="pt"/><text x="271.0" y="214.0" class="it">C</text>
+<circle cx="165.0" cy="152.3" r="2.6" class="pt"/><text x="171.0" y="148.3" class="it">O</text>
+<circle cx="155.0" cy="137.3" r="2.6" class="pt"/><text x="139.0" y="135.3" class="it">H</text>
+<circle cx="155.0" cy="200.0" r="2.6" class="pt"/><text x="159.0" y="215.0" class="it">D</text>
+<circle cx="199.7" cy="106.2" r="2.6" class="pt"/><text x="205.7" y="104.2" class="it">E</text>
+<circle cx="114.0" cy="114.0" r="2.6" class="pt"/><text x="98.0" y="112.0" class="it">F</text>
+<circle cx="165.0" cy="200.0" r="2.6" class="pt"/><text x="151.0" y="215.0" class="it">M</text>
+<circle cx="155.0" cy="262.7" r="2.6" class="pt"/><text x="161.0" y="274.7" class="it">H'</text>
+</svg>

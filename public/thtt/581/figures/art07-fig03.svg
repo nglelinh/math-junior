@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 190" width="100%" style="max-width:420px;background:#fff;">
+<style>
+  .ln { stroke:#1e293b; stroke-width:1.6; fill:none; }
+  .dash { stroke:#475569; stroke-width:1.3; stroke-dasharray:5,4; fill:none; }
+  .hl { stroke:#2563eb; stroke-width:1.8; fill:none; }
+  text { font-family: Georgia, serif; font-size:14px; font-style:italic; fill:#0f172a; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+
+  <line x1="40" y1="100" x2="220" y2="100" class="hl" marker-end="url(#arr)"/>
+  <line x1="40" y1="100" x2="130" y2="32" class="ln" marker-end="url(#arr)"/>
+  <line x1="40" y1="100" x2="130" y2="168" class="ln" marker-end="url(#arr)"/>
+  <line x1="130" y1="32" x2="220" y2="100" class="dash"/>
+  <line x1="130" y1="168" x2="220" y2="100" class="dash"/>
+  <path d="M 65 81 A 32 32 0 0 1 65 119" class="ln"/>
+  <text x="22" y="105">O</text>
+  <text x="74" y="105">φ</text>
+  <text x="155" y="92">p_p</text>
+  <text x="68" y="55">p_α</text>
+  <text x="68" y="155">p'_α</text>
+
+</svg>

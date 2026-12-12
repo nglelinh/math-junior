@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280">
+  <rect width="400" height="280" fill="#ffffff"/>
+  <!-- Right triangle ABC at A: A=(120,65), B=(60,210), C=(340,210). Wait check right angle: AB=(-60,145), AC=(220,145) -> dot = -13200+21025 !=0. -->
+  <!-- Exact right angle at A: B=(60,210), C=(340,210), D=(145,210), BD=85, DC=195, AD=sqrt(85*195)=128.74 -> A=(145, 81.26) -->
+  <!-- F on CD: F=(230,210). E is projection of F onto AB: AB=(-85,128.74), |AB|^2=23800. BF=(170,0). -->
+  <!-- t = (F-A).AB/|AB|^2: FA=(85,128.74), dot=-7225+16574=9349, t=0.3928 -> E = (145-33.4, 81.26+50.6) = (111.6, 131.8) -->
+  <!-- Ax perp AF: AF=(85,128.74), perp=(-128.74, 85). Line DE: D=(145,210), E=(111.6,131.8), dir=(-33.4,-78.2) -->
+  <!-- Solve A + u*(-128.74,85) = D + v*(-33.4,-78.2): -->
+  <!-- -128.74u + 33.4v = 0 => u = 0.2594v; 85u + 78.2v = 128.74 => (22.05+78.2)v = 128.74 => v=1.284, u=0.333 -->
+  <!-- H = (145 - 42.9, 81.26 + 28.3) = (102.1, 109.6) -->
+  <!-- I = midpoint(AF) = (187.5, 145.6); K = midpoint(DE) = (128.3, 170.9) -->
+  <!-- Check C,I,H collinearity: C=(340,210), I=(187.5,145.6) -> vec=(-152.5,-64.4), slope=0.4223; C to H=(-237.9,-100.4), slope=0.4220! Exact! -->
+  <polygon points="145,81.3 60,210 340,210" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="145" y1="81.3" x2="145" y2="210" stroke="#475569" stroke-width="1.4"/>
+  <line x1="145" y1="81.3" x2="230" y2="210" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="230" y1="210" x2="111.6" y2="131.8" stroke="#2563eb" stroke-width="1.3"/>
+  <line x1="145" y1="210" x2="96" y2="95.3" stroke="#0f766e" stroke-width="1.4"/>
+  <line x1="145" y1="81.3" x2="80" y2="124.2" stroke="#0f766e" stroke-width="1.4"/>
+  <line x1="340" y1="210" x2="102.1" y2="109.6" stroke="#dc2626" stroke-width="1.7"/>
+  <line x1="187.5" y1="145.6" x2="128.3" y2="170.9" stroke="#9333ea" stroke-dasharray="4,3" stroke-width="1.3"/>
+  <line x1="145" y1="81.3" x2="128.3" y2="170.9" stroke="#9333ea" stroke-dasharray="4,3" stroke-width="1.3"/>
+  <g fill="#1e293b">
+    <circle cx="145" cy="81.3" r="2.7"/><circle cx="60" cy="210" r="2.7"/><circle cx="340" cy="210" r="2.7"/>
+    <circle cx="145" cy="210" r="2.7"/><circle cx="230" cy="210" r="2.7"/><circle cx="111.6" cy="131.8" r="2.7"/>
+    <circle cx="102.1" cy="109.6" r="2.7"/><circle cx="187.5" cy="145.6" r="2.7"/><circle cx="128.3" cy="170.9" r="2.7"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#111">
+    <text x="142" y="70">A</text><text x="45" y="218">B</text><text x="346" y="218">C</text>
+    <text x="142" y="226">D</text><text x="227" y="226">F</text><text x="95" y="138">E</text>
+    <text x="87" y="106">H</text><text x="193" y="142">I</text><text x="113" y="182">K</text>
+    <text x="72" y="134">x</text>
+  </g>
+</svg>

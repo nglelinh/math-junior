@@ -25,7 +25,7 @@ A. $0$. | B. $1$. | C. $2$. | D. $3$.
   <figcaption>Đồ thị hàm số $y = \dfrac{ax + b}{cx + d}$ (Câu 2).</figcaption>
 </figure>
 
-A. $a < 0, b > 0, c < 0, d > 0$. | B. $a > 0, b < 0, c < 0, d > 0$. | C. $a < 0, b < 0, c < 0, d > 0$. | D. $a < 0, b < 0, c > 0, d < 0$.
+A. $a < 0, b > 0, c < 0, d > 0$. &#124; B. $a > 0, b < 0, c < 0, d > 0$. &#124; C. $a < 0, b < 0, c < 0, d > 0$. &#124; D. $a < 0, b < 0, c > 0, d < 0$.
 
 **Câu 3.** Đồ thị hàm số $y = x^2(x^2 - 3)$ tiếp xúc với đường thẳng $y = 2x$ tại bao nhiêu điểm?
 A. $0$. | B. $1$. | C. $2$. | D. $3$.
@@ -40,7 +40,7 @@ A. Đồ thị có đúng một tiệm cận đứng. | B. Đồ thị có đún
   <figcaption>Đồ thị hàm số (Câu 5) đi qua $(0, 4)$, $(1, 3)$, $(2, 0)$ và $(-2, 0)$.</figcaption>
 </figure>
 
-A. $y = 4 - \dfrac{x^4}{4}$. | B. $y = 4 - x^2$. | C. $y = 4 - \dfrac{x^2}{2} - \dfrac{x^4}{8}$. | D. $y = 4 - \dfrac{x^2}{4} - \dfrac{x^4}{16}$.
+A. $y = 4 - \dfrac{x^4}{4}$. &#124; B. $y = 4 - x^2$. &#124; C. $y = 4 - \dfrac{x^2}{2} - \dfrac{x^4}{8}$. &#124; D. $y = 4 - \dfrac{x^2}{4} - \dfrac{x^4}{16}$.
 
 **Câu 6.** Giả sử hàm số $y = f(x)$ xác định trên $\mathbb{R} \setminus \{\pm 1\}$, liên tục trên mỗi khoảng xác định và có bảng biến thiên như sau:
 

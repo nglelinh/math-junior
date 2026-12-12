@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 245" width="305" height="245">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #2563eb; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #dbeafe; stroke: #2563eb; stroke-width: 1.2; fill-opacity: 0.45; }
+    .fill-gray { fill: #cbd5e1; stroke: #475569; stroke-width: 1.1; fill-opacity: 0.55; }
+    .fill-pink { fill: #f472b6; stroke: #be185d; stroke-width: 1.4; fill-opacity: 0.55; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.5px; fill: #0f172a; }
+    .txt-sm { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .box { fill: #f8fafc; stroke: #334155; stroke-width: 1.3; rx: 4; ry: 4; }
+  </style>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+<rect class="bg" x="0" y="0" width="305" height="245"/>
+<line class="line" x1="15" y1="165" x2="290" y2="165" marker-end="url(#arrow)"/>
+<line class="line" x1="145" y1="230" x2="145" y2="18" marker-end="url(#arrow)"/>
+<line class="dash" x1="113.0" y1="225.0" x2="113.0" y2="33.0"/>
+<line class="dash" x1="10.6" y1="117.0" x2="279.4" y2="117.0"/>
+<polyline class="accent" points="17.0,109.0 20.2,108.7 23.4,108.4 26.6,108.1 29.8,107.8 33.0,107.4 36.2,107.0 39.4,106.6 42.6,106.1 45.8,105.6 49.0,105.0 52.2,104.4 55.4,103.7 58.6,102.9 61.8,102.0 65.0,101.0 68.2,99.9 71.4,98.5 74.6,97.0 77.8,95.2 81.0,93.0 84.2,90.3 87.4,87.0 90.6,82.7 93.8,77.0 97.0,69.0 100.2,57.0 103.4,37.0"/>
+<polyline class="accent" points="121.0,213.0 124.2,185.6 127.4,170.3 130.6,160.6 133.8,153.9 137.0,149.0 140.2,145.2 143.4,142.3 146.6,139.9 149.8,137.9 153.0,136.2 156.2,134.8 159.4,133.6 162.6,132.5 165.8,131.5 169.0,130.7 172.2,130.0 175.4,129.3 178.6,128.7 181.8,128.2 185.0,127.7 188.2,127.2 191.4,126.8 194.6,126.4 197.8,126.1 201.0,125.7 204.2,125.4 207.4,125.1 210.6,124.9 213.8,124.6 217.0,124.4 220.2,124.2 223.4,124.0 226.6,123.8 229.8,123.6 233.0,123.4 236.2,123.2 239.4,123.1 242.6,122.9 245.8,122.8 249.0,122.6 252.2,122.5 255.4,122.4 258.6,122.3 261.8,122.2"/>
+<text class="lbl" x="285.0" y="157.0" text-anchor="middle">x</text>
+<text class="lbl" x="157.0" y="24.0" text-anchor="middle">y</text>
+<text class="lbl" x="155.0" y="179.0" text-anchor="middle">O</text>
+<text class="txt-sm" x="101.0" y="179.0" text-anchor="middle">-1</text>
+<text class="txt-sm" x="157.0" y="112.0" text-anchor="middle">2</text>
+<text class="txt-sm" x="157.0" y="73.0" text-anchor="middle">4</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="100%" style="max-width:420px;background:#fff;">
+<style>
+  .ln { stroke:#1e293b; stroke-width:1.5; fill:none; }
+  .dash { stroke:#475569; stroke-width:1.2; stroke-dasharray:4,3; fill:none; }
+  .hl { stroke:#2563eb; stroke-width:1.7; fill:none; }
+  text { font-family: Georgia, serif; font-size:13.5px; font-style:italic; fill:#0f172a; }
+</style>
+  <circle cx="148" cy="122" r="95" class="ln"/>
+  <!-- A=(98,42), B=(76,172), C=(238,172), I=(98,202) -->
+  <polygon points="98,42 76,172 238,172" class="ln"/>
+  <line x1="98" y1="42" x2="98" y2="202" class="ln"/>
+  <!-- M=(132,216), N=(188,208) with MN // BC -->
+  <line x1="132" y1="216" x2="188" y2="208" class="ln"/>
+  <!-- AM, AN -->
+  <line x1="98" y1="42" x2="132" y2="216" class="ln"/>
+  <line x1="98" y1="42" x2="188" y2="208" class="ln"/>
+  <!-- Bisector CQ through P=(115,128) and Q=(148,132) -->
+  <line x1="238" y1="172" x2="115" y2="128" class="hl"/>
+  <!-- MQ to E on BC -->
+  <line x1="132" y1="216" x2="148" y2="132" class="hl"/>
+  <!-- S = MI cap BC -->
+  <line x1="48" y1="172" x2="238" y2="172" class="ln"/>
+  <line x1="48" y1="172" x2="132" y2="216" class="hl"/>
+  <!-- P to H symmetric across BC -->
+  <line x1="115" y1="128" x2="115" y2="216" class="dash"/>
+  <line x1="48" y1="172" x2="115" y2="216" class="hl"/>
+  <line x1="98" y1="202" x2="148" y2="132" class="dash"/>
+  <circle cx="148" cy="122" r="2.2" fill="#1e293b"/>
+  <text x="92" y="34">A</text>
+  <text x="64" y="168">B</text>
+  <text x="242" y="176">C</text>
+  <text x="86" y="210">I</text>
+  <text x="130" y="232">M</text>
+  <text x="190" y="222">N</text>
+  <text x="100" y="128">P</text>
+  <text x="148" y="126">Q</text>
+  <text x="152" y="114">O</text>
+  <text x="34" y="176">S</text>
+  <text x="110" y="232">H</text>
+  <text x="140" y="187">E</text>
+</svg>

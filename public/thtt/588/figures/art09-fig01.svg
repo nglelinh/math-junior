@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <style>
+    .circ { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .poly { stroke: #1e293b; stroke-width: 1.6; fill: #f8fafc; }
+    .pt { fill: #2563eb; }
+  </style>
+  <circle cx="100" cy="100" r="75" class="circ"/>
+  <polygon points="100.0,25.0 137.5,35.0 165.0,62.5 175.0,100.0 165.0,137.5 137.5,165.0 100.0,175.0 62.5,165.0 35.0,137.5 25.0,100.0 35.0,62.5 62.5,35.0" class="poly"/>
+  <circle cx="100" cy="100" r="2.5" class="pt"/>
+</svg>

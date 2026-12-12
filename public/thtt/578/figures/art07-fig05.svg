@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#ffffff"/>
+  <circle cx="145" cy="120" r="92" fill="#eff6ff" fill-opacity="0.35" stroke="#2563eb" stroke-width="1.8"/>
+  <circle cx="177" cy="120" r="60" fill="#f0fdf4" fill-opacity="0.45" stroke="#0f766e" stroke-width="1.8"/>
+  <line x1="145" y1="120" x2="237" y2="120" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="145" cy="120" r="3" fill="#1e293b"/>
+  <circle cx="177" cy="120" r="3" fill="#1e293b"/>
+  <circle cx="237" cy="120" r="3" fill="#dc2626"/>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#111">
+    <text x="139" y="111">I</text><text x="173" y="111">O</text>
+    <text x="86" y="50" fill="#2563eb">(C')</text>
+    <text x="168" y="77" fill="#0f766e">(C)</text>
+  </g>
+</svg>

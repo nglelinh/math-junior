@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180">
+  <rect width="280" height="180" fill="#ffffff"/>
+  <rect x="20" y="18" width="240" height="144" fill="#f8fafc" stroke="#0f172a" stroke-width="1.4"/>
+  <rect x="95" y="75" width="165" height="87" fill="rgba(100,116,139,0.35)" stroke="#0f172a" stroke-width="1.2"/>
+  <ellipse cx="95" cy="92" rx="45" ry="66" fill="rgba(37,99,235,0.18)" stroke="#0f172a" stroke-width="1.4"/>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="26" y="36" font-style="normal">Ω</text>
+    <text x="72" y="46">A</text><text x="195" y="102">B</text><text x="104" y="118">AB</text>
+  </g>
+</svg>

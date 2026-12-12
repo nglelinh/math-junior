@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" width="300" height="190">
+<style>text{font-family:Georgia,"Times New Roman",serif;font-size:15px;font-style:italic;fill:#111}.rm{font-style:normal;font-size:13px}.line{stroke:#1d4ed8;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}.dark{stroke:#1f2937;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}.dash{stroke:#1d4ed8;stroke-width:1.3;stroke-dasharray:5,4;fill:none}.dashk{stroke:#4b5563;stroke-width:1.2;stroke-dasharray:4,4;fill:none}.aux{stroke:#b91c1c;stroke-width:1.4;fill:none}.fill-soft{fill:#dbeafe;fill-opacity:0.45;stroke:#1d4ed8;stroke-width:1.5}.pt{fill:#111}</style>
+<rect width="300" height="190" fill="#ffffff"/>
+<line x1="45.0" y1="155.0" x2="225.0" y2="155.0" class="line"/>
+<line x1="255.0" y1="35.0" x2="45.0" y2="155.0" class="line"/>
+<line x1="255.0" y1="35.0" x2="225.0" y2="155.0" class="line"/>
+<line x1="255.0" y1="35.0" x2="156.6" y2="155.0" class="aux"/>
+<circle cx="45.0" cy="155.0" r="2.6" class="pt"/>
+<text x="31.0" y="167.0">A</text>
+<circle cx="225.0" cy="155.0" r="2.6" class="pt"/>
+<text x="231.0" y="167.0">B</text>
+<circle cx="156.6" cy="155.0" r="2.6" class="pt"/>
+<text x="152.6" y="173.0">I</text>
+<circle cx="255.0" cy="35.0" r="2.6" class="pt"/>
+<text x="261.0" y="31.0">X</text>
+<text x="100.8" y="146">a</text>
+<text x="190.8" y="146">b</text>
+</svg>
