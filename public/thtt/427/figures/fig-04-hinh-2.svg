@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 200" width="310" height="200">
+
+  <style>
+    .line { stroke: #1a4b8c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a4b8c; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #1a4b8c; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b8293d; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1a4b8c; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="105.0" cy="100.0" r="60.0" class="line"/>
+  <line x1="105.0" y1="100.0" x2="275.0" y2="100.0" class="line"/>
+  <line x1="275.0" y1="100.0" x2="126.2" y2="43.9" class="line"/>
+  <line x1="275.0" y1="100.0" x2="126.2" y2="156.1" class="line"/>
+  <line x1="105.0" y1="100.0" x2="126.2" y2="43.9" class="line"/>
+  <line x1="105.0" y1="100.0" x2="126.2" y2="156.1" class="line"/>
+  <line x1="126.2" y1="43.9" x2="126.2" y2="156.1" class="line"/>
+  <polyline points="136.2,100.0 136.2,90.0 126.2,90.0" class="thin"/>
+  <circle cx="105.0" cy="100.0" r="2.4" class="pt"/>
+  <circle cx="275.0" cy="100.0" r="2.4" class="pt"/>
+  <circle cx="126.2" cy="43.9" r="2.4" class="pt"/>
+  <circle cx="126.2" cy="156.1" r="2.4" class="pt"/>
+  <circle cx="126.2" cy="100.0" r="2.4" class="pt"/>
+  <text x="91.0" y="105.0" class="lbl">I</text>
+  <text x="282.0" y="105.0" class="lbl">M</text>
+  <text x="122.2" y="33.9" class="lbl">A</text>
+  <text x="122.2" y="174.1" class="lbl">B</text>
+  <text x="132.2" y="115.0" class="lbl">H</text>
+
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150" width="320" height="150">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(198,40,40,0.12); stroke: #c62828; stroke-width: 1.5; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="320" height="150" fill="#ffffff"/>
+
+  <!-- Horizontal tunnel with bottom pocket -->
+  <line x1="25" y1="45" x2="295" y2="45" class="line"/>
+  <polyline points="25,75 140,75 140,135 175,135 175,75 295,75" class="line"/>
+  <!-- Arrows showing flow in, into pocket, and out -->
+  <path d="M 55,60 L 115,60" class="accent"/>
+  <polygon points="115,60 107,56 107,64" fill="#c62828"/>
+  <path d="M 148,65 Q 152,85 152,112" class="accent"/>
+  <polygon points="152,112 148,104 156,104" fill="#c62828"/>
+  <path d="M 164,112 Q 164,85 172,65" class="thin"/>
+  <path d="M 205,60 L 265,60" class="accent"/>
+  <polygon points="265,60 257,56 257,64" fill="#c62828"/>
+  <!-- Ant dots -->
+  <circle cx="42" cy="60" r="4" fill="#333"/>
+  <circle cx="72" cy="60" r="4" fill="#333"/>
+  <circle cx="157" cy="122" r="4" fill="#333"/>
+  <circle cx="240" cy="60" r="4" fill="#333"/>
+  <text x="35" y="34" class="txt">V&#x00E0;o</text>
+  <text x="245" y="34" class="txt">Ra</text>
+  <text x="182" y="120" class="txt">Ng&#x00E1;ch ngh&#x1EC9;</text>
+
+</svg>

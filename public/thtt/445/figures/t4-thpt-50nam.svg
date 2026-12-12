@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" width="360" height="210">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.7; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.6; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <!-- F(30,170), B(148,170), P(218,170), C(288,170), A(192,28) -->
+  <polygon points="192,28 148,170 288,170" class="line"/>
+  <line x1="30" y1="170" x2="288" y2="170" class="line"/>
+  <line x1="192" y1="28" x2="192" y2="170" class="thin"/>
+  <line x1="192" y1="28" x2="218" y2="170" class="thin"/>
+  <!-- B'(228,82), C'(170,100), H(192,112) -->
+  <line x1="148" y1="170" x2="228" y2="82" class="thin"/>
+  <line x1="288" y1="170" x2="170" y2="100" class="thin"/>
+  <!-- F-C'-B' line -->
+  <line x1="30" y1="170" x2="245" y2="75" class="accent"/>
+  <!-- F-H line -->
+  <line x1="30" y1="170" x2="258" y2="88" class="thin"/>
+  <!-- Circles (CHB') and (BHC') -->
+  <circle cx="240" cy="126" r="54" class="accent"/>
+  <circle cx="170" cy="136" r="40" class="accent"/>
+  <!-- I(255,75), J(152,98), M(159,135), N(258,126) -->
+  <line x1="152" y1="98" x2="255" y2="75" class="red"/>
+  <line x1="159" y1="135" x2="255" y2="75" class="thin"/>
+  <line x1="258" y1="126" x2="152" y2="98" class="thin"/>
+  <text x="190" y="20" class="lbl">A</text>
+  <text x="142" y="186" class="lbl">B</text>
+  <text x="286" y="186" class="lbl">C</text>
+  <text x="214" y="186" class="lbl">P</text>
+  <text x="22" y="186" class="lbl">F</text>
+  <text x="228" y="75" class="lbl">B'</text>
+  <text x="163" y="96" class="lbl">C'</text>
+  <text x="195" y="124" class="lbl">H</text>
+  <text x="258" y="72" class="lbl">I</text>
+  <text x="140" y="96" class="lbl">J</text>
+  <text x="144" y="142" class="lbl">M</text>
+  <text x="263" y="128" class="lbl">N</text>
+  <text x="164" y="114" class="lbl">X</text>
+  <text x="236" y="102" class="lbl">Y</text>
+
+</svg>

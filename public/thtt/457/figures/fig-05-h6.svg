@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" width="280" height="240">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(198,40,40,0.12); stroke: #c62828; stroke-width: 1.5; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="280" height="240" fill="#ffffff"/>
+
+  <polygon points="145,22 45,145 100,210 245,145" class="line"/>
+  <line x1="145" y1="22" x2="100" y2="210" class="line"/>
+  <line x1="45" y1="145" x2="245" y2="145" class="dash"/>
+  <!-- M midpoint BC=(172.5, 177.5), S' centroid ABC=(130, 166.7), G=(133.8, 130.5) -->
+  <line x1="145" y1="22" x2="172.5" y2="177.5" class="line"/>
+  <line x1="45" y1="145" x2="172.5" y2="177.5" class="dash"/>
+  <line x1="145" y1="22" x2="130" y2="166.7" class="dash"/>
+  <!-- D on SA=(78,104), E on SB=(114,151), F on SC=(210,102) -->
+  <polygon points="78,104 114,151 210,102" class="fill-soft"/>
+  <line x1="78" y1="104" x2="210" y2="102" class="dash"/>
+  <circle cx="133.8" cy="130.5" r="2.5" class="pt"/>
+  <text x="142" y="16" class="lbl">S</text>
+  <text x="28" y="150" class="lbl">A</text>
+  <text x="95" y="227" class="lbl">B</text>
+  <text x="250" y="150" class="lbl">C</text>
+  <text x="63" y="106" class="lbl">D</text>
+  <text x="118" y="162" class="lbl">E</text>
+  <text x="215" y="100" class="lbl">F</text>
+  <text x="139" y="128" class="lbl">G</text>
+  <text x="122" y="182" class="lbl">S&#x2032;</text>
+  <text x="176" y="192" class="lbl">M</text>
+
+</svg>

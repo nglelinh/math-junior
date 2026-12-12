@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" font-family="serif" font-size="14">
+  <rect width="300" height="220" fill="#ffffff"/>
+  <g stroke="#b83b7a" stroke-width="1.4" fill="none">
+    <!-- A=(115,28), B=(55,155), C=(225,155), P=(36,195), Q=(262,195) -->
+    <!-- F=(135,195) on PQ -->
+    <polygon points="115,28 36,195 262,195"/>
+    <line x1="55" y1="155" x2="225" y2="155"/>
+    <!-- MD // AC through F: D on AB=(72,119), M on BC=(105,155) -->
+    <line x1="72" y1="119" x2="135" y2="195"/>
+    <!-- EN // AB through F: E on AC=(177,100), N on BC=(154,155) -->
+    <line x1="177" y1="100" x2="135" y2="195"/>
+  </g>
+  <g fill="#b83b7a" font-style="italic">
+    <text x="110" y="22">A</text>
+    <text x="58" y="118">D</text>
+    <text x="40" y="158">B</text>
+    <text x="28" y="212">P</text>
+    <text x="130" y="212">F</text>
+    <text x="262" y="212">Q</text>
+    <text x="230" y="156">C</text>
+    <text x="182" y="96">E</text>
+    <text x="98" y="149">M</text>
+    <text x="140" y="149">N</text>
+  </g>
+</svg>

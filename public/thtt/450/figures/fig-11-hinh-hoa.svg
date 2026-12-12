@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 285">
+<style>
+  .c { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+  .nd { stroke: #0284c7; stroke-width: 1.4; fill: #fff; }
+  .num { font-family: Georgia, serif; font-size: 13px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+</style>
+<circle cx="150.0" cy="99.0" r="54" class="c"/>
+<circle cx="193.7" cy="130.8" r="54" class="c"/>
+<circle cx="177.0" cy="182.2" r="54" class="c"/>
+<circle cx="123.0" cy="182.2" r="54" class="c"/>
+<circle cx="106.3" cy="130.8" r="54" class="c"/>
+<circle cx="150" cy="145" r="9.5" class="c"/>
+<circle cx="150.0" cy="45.0" r="11" class="nd"/>
+<text x="150.0" y="45.0" class="num">15</text>
+<circle cx="245.1" cy="114.1" r="11" class="nd"/>
+<circle cx="208.8" cy="225.9" r="11" class="nd"/>
+<circle cx="91.2" cy="225.9" r="11" class="nd"/>
+<circle cx="54.9" cy="114.1" r="11" class="nd"/>
+<circle cx="144.4" cy="152.7" r="11" class="nd"/>
+<circle cx="140.9" cy="142.1" r="11" class="nd"/>
+<circle cx="150.0" cy="135.5" r="11" class="nd"/>
+<text x="150.0" y="135.5" class="num">10</text>
+<circle cx="159.1" cy="142.1" r="11" class="nd"/>
+<circle cx="155.6" cy="152.7" r="11" class="nd"/>
+<circle cx="199.3" cy="77.1" r="11" class="nd"/>
+<circle cx="229.8" cy="170.9" r="11" class="nd"/>
+<circle cx="150.0" cy="229.0" r="11" class="nd"/>
+<text x="150.0" y="229.0" class="num">9</text>
+<circle cx="70.2" cy="170.9" r="11" class="nd"/>
+<circle cx="100.7" cy="77.1" r="11" class="nd"/>
+</svg>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210" width="420" height="210">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.7; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.6; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <!-- Circuit (a) -->
+  <g transform="translate(20,10)">
+    <!-- Left vertical rail with resistors r -->
+    <line x1="30" y1="15" x2="30" y2="55" class="thin"/>
+    <rect x="24" y="55" width="12" height="28" fill="#fff" stroke="#0d7a8c" stroke-width="1.4"/>
+    <line x1="30" y1="83" x2="30" y2="115" class="thin"/>
+    <rect x="24" y="115" width="12" height="28" fill="#fff" stroke="#0d7a8c" stroke-width="1.4"/>
+    <line x1="30" y1="143" x2="30" y2="162" class="thin"/>
+    <line x1="30" y1="162" x2="30" y2="176" class="dash"/>
+    <!-- Right vertical rail with resistors 3r -->
+    <line x1="95" y1="15" x2="95" y2="55" class="thin"/>
+    <rect x="89" y="55" width="12" height="28" fill="#fff" stroke="#0d7a8c" stroke-width="1.4"/>
+    <line x1="95" y1="83" x2="95" y2="115" class="thin"/>
+    <rect x="89" y="115" width="12" height="28" fill="#fff" stroke="#0d7a8c" stroke-width="1.4"/>
+    <line x1="95" y1="143" x2="95" y2="162" class="thin"/>
+    <line x1="95" y1="162" x2="95" y2="176" class="dash"/>
+    <!-- Horizontal rungs with 2r -->
+    <line x1="30" y1="35" x2="49" y2="35" class="thin"/>
+    <rect x="49" y="29" width="28" height="12" fill="#fff" stroke="#0d7a8c" stroke-width="1.4"/>
+    <line x1="77" y1="35" x2="95" y2="35" class="thin"/>
+    <line x1="30" y1="98" x2="49" y2="98" class="thin"/>
+    <rect x="49" y="92" width="28" height="12" fill="#fff" stroke="#0d7a8c" stroke-width="1.4"/>
+    <line x1="77" y1="98" x2="95" y2="98" class="thin"/>
+    <!-- Terminals -->
+    <circle cx="30" cy="15" r="2.8" class="dot"/>
+    <circle cx="95" cy="15" r="2.8" class="dot"/>
+    <text x="55" y="24" class="lbl">2r</text>
+    <text x="55" y="87" class="lbl">2r</text>
+    <text x="11" y="73" class="lbl">r</text>
+    <text x="11" y="133" class="lbl">r</text>
+    <text x="105" y="73" class="lbl">3r</text>
+    <text x="105" y="133" class="lbl">3r</text>
+    <text x="54" y="194" class="lbl">(a)</text>
+  </g>
+  <!-- Circuit (b) nested squares -->
+  <g transform="translate(220,25)">
+    <rect x="0" y="0" width="140" height="140" class="accent"/>
+    <polygon points="70,0 140,70 70,140 0,70" class="accent"/>
+    <rect x="35" y="35" width="70" height="70" class="accent"/>
+    <polygon points="70,35 105,70 70,105 35,70" class="dash"/>
+    <line x1="-18" y1="-16" x2="0" y2="0" class="thin"/>
+    <line x1="140" y1="140" x2="158" y2="156" class="thin"/>
+    <circle cx="-18" cy="-16" r="2.8" class="dot"/>
+    <circle cx="158" cy="156" r="2.8" class="dot"/>
+    <text x="-14" y="14" class="lbl">A</text>
+    <text x="144" y="2" class="lbl">C</text>
+    <text x="-15" y="152" class="lbl">D</text>
+    <text x="145" y="142" class="lbl">B</text>
+    <text x="62" y="178" class="lbl">(b)</text>
+  </g>
+
+</svg>

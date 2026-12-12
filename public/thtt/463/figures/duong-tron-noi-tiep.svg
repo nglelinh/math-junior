@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 330" width="340" height="330">
+  <style>
+    .line { stroke: #1f2937; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #2563eb; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #059669; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1f2937; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #111827; }
+  </style>
+  <!-- Circumcircle centered at I(170,120), R=85 -->
+  <circle cx="170" cy="120" r="85" class="circ"/>
+  <!-- A(142,40), B(88,142), C(250,150) -->
+  <polygon points="142,40 88,142 250,150" class="line"/>
+  <!-- Incircle centered at J(153,108), r=38 -->
+  <circle cx="153" cy="108" r="38" class="circ" stroke="#dc2626"/>
+  <!-- E midpoint of arc BC: (170,205) -->
+  <!-- Circle centered at E passing through B, J, C, K -->
+  <circle cx="170" cy="205" r="103" class="aux" stroke-dasharray="4 3"/>
+  <!-- K excenter on AE extended: (192,306) -->
+  <line x1="142" y1="40" x2="192" y2="306" class="line"/>
+  <line x1="88" y1="142" x2="192" y2="306" class="aux"/>
+  <line x1="250" y1="150" x2="192" y2="306" class="aux"/>
+  <line x1="88" y1="142" x2="170" y2="205" class="aux"/>
+  <line x1="250" y1="150" x2="170" y2="205" class="aux"/>
+  <!-- Touchpoints P(119,86), N(182,78), M(151,146) -->
+  <line x1="119" y1="86" x2="215" y2="74" class="line"/>
+  <line x1="88" y1="142" x2="205" y2="75" class="line"/>
+  <!-- Extensions AB to Q, AC to R -->
+  <line x1="88" y1="142" x2="55" y2="204" class="line"/>
+  <line x1="250" y1="150" x2="302" y2="198" class="line"/>
+  <line x1="55" y1="204" x2="192" y2="306" class="aux"/>
+  <line x1="302" y1="198" x2="192" y2="306" class="aux"/>
+  <circle cx="142" cy="40" r="2.5" class="pt"/>
+  <circle cx="88" cy="142" r="2.5" class="pt"/>
+  <circle cx="250" cy="150" r="2.5" class="pt"/>
+  <circle cx="170" cy="120" r="2.5" class="pt"/>
+  <circle cx="153" cy="108" r="2.5" class="pt"/>
+  <circle cx="170" cy="205" r="2.5" class="pt"/>
+  <circle cx="192" cy="306" r="2.5" class="pt"/>
+  <circle cx="119" cy="86" r="2.2" class="pt"/>
+  <circle cx="182" cy="78" r="2.2" class="pt"/>
+  <circle cx="151" cy="146" r="2.2" class="pt"/>
+  <circle cx="205" cy="75" r="2.2" class="pt"/>
+  <text x="137" y="32" class="lbl">A</text>
+  <text x="72" y="146" class="lbl">B</text>
+  <text x="256" y="152" class="lbl">C</text>
+  <text x="175" y="125" class="lbl">I</text>
+  <text x="139" y="110" class="lbl">J</text>
+  <text x="175" y="220" class="lbl">E</text>
+  <text x="188" y="324" class="lbl">K</text>
+  <text x="105" y="84" class="lbl">P</text>
+  <text x="177" y="70" class="lbl">N</text>
+  <text x="138" y="160" class="lbl">M</text>
+  <text x="209" y="72" class="lbl">H</text>
+  <text x="40" y="208" class="lbl">Q</text>
+  <text x="306" y="204" class="lbl">R</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 130" width="100%" style="max-width:420px;height:auto;display:block;margin:0 auto;">
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2b6cb0; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #4a5568; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .arc { stroke: #c53030; stroke-width: 1.3; fill: none; }
+    .pt { fill: #1a365d; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #1a202c; }
+    .vec { stroke: #c53030; stroke-width: 2; fill: none; }
+    .fill-box { fill: #edf2f7; stroke: #1a365d; stroke-width: 1.6; }
+  </style>
+  <rect x="35" y="35" width="32" height="22" class="fill-box"/>
+  <rect x="215" y="35" width="38" height="22" class="fill-box"/>
+  <path d="M 67,46 l 8,-8 10,16 10,-16 10,16 10,-16 10,16 10,-16 10,16 10,-16 10,16 10,-16 10,16 10,-16 12,8" class="aux"/>
+  <line x1="253" y1="46" x2="315" y2="46" class="vec"/>
+  <polyline points="307,42 315,46 307,50" class="vec"/>
+  <line x1="168.0" y1="30.0" x2="168.0" y2="95.0" class="dash"/>
+  <line x1="51.0" y1="60.0" x2="51.0" y2="95.0" class="dash"/>
+  <line x1="234.0" y1="60.0" x2="234.0" y2="95.0" class="dash"/>
+  <line x1="51.0" y1="85.0" x2="168.0" y2="85.0" class="aux"/>
+  <line x1="168.0" y1="85.0" x2="234.0" y2="85.0" class="aux"/>
+  <text x="45.0" y="28.0" class="lbl">m</text>
+  <text x="222.0" y="28.0" class="lbl">2m</text>
+  <text x="135.0" y="28.0" class="lbl">l₀</text>
+  <text x="158.0" y="72.0" class="lbl">G</text>
+  <text x="105.0" y="105.0" class="lbl">l₂</text>
+  <text x="198.0" y="105.0" class="lbl">l₁</text>
+  <text x="305.0" y="36.0" class="lbl">F</text>
+</svg>

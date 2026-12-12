@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.7; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style>
+<rect width="280" height="200" fill="#ffffff"/>
+<line x1="45" y1="168" x2="235" y2="168" class="line"/>
+<line x1="45" y1="168" x2="45" y2="118" class="line"/>
+<line x1="235" y1="168" x2="235" y2="24" class="line"/>
+<polyline points="45,118 93,168 235,24" class="accent"/>
+<rect x="45" y="160" width="8" height="8" class="thin"/>
+<rect x="227" y="160" width="8" height="8" class="thin"/>
+<circle cx="45" cy="118" r="2.4" class="pt"/>
+<circle cx="93" cy="168" r="2.4" class="pt"/>
+<circle cx="235" cy="24" r="2.4" class="pt"/>
+<text x="34" y="182" class="lbl">A</text>
+<text x="240" y="182" class="lbl">B</text>
+<text x="34" y="112" class="lbl">C</text>
+<text x="230" y="18" class="lbl">D</text>
+<text x="88" y="184" class="lbl">M</text>
+<text x="24" y="148" class="txt">10</text>
+<text x="243" y="102" class="txt">30</text>
+<text x="64" y="184" class="lbl">x</text>
+<text x="148" y="184" class="txt">24 &#8722; <tspan font-style="italic">x</tspan></text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 140" width="260" height="140">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .rm { font-style: normal; }
+    .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .cir { stroke: #0369a1; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e293b; }
+    .vec { stroke: #be123c; stroke-width: 1.7; fill: none; }
+  </style>
+
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <polygon points="0,0 8,3.5 0,7" fill="#be123c"/>
+    </marker>
+  </defs>
+  <polygon points="30,115 95,30 230,30 165,115" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+  <line x1="165" y1="115" x2="230" y2="115" stroke="#0369a1" stroke-width="1.5"/>
+  <line x1="230" y1="30" x2="230" y2="115" stroke="#0369a1" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <rect x="132" y="65" width="16" height="16" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="100" y1="73" x2="130" y2="73" class="vec" marker-end="url(#arr)"/>
+  <text x="86" y="77">F</text>
+  <path d="M 190 115 A 25 25 0 0 0 180 95" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="192" y="108">α</text>
+
+</svg>

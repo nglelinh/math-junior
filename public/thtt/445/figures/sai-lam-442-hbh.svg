@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" width="320" height="170">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.7; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.6; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <polygon points="80,28 280,28 230,142 30,142" class="line"/>
+  <line x1="80" y1="28" x2="230" y2="142" class="thin"/>
+  <line x1="280" y1="28" x2="30" y2="142" class="thin"/>
+  <!-- E on OD (closer to D), F on OB (closer to B) -->
+  <!-- O=(155,85), E=(92.5,113.5), F=(217.5,56.5) -->
+  <line x1="80" y1="28" x2="92.5" y2="113.5" class="accent"/>
+  <line x1="92.5" y1="113.5" x2="230" y2="142" class="accent"/>
+  <line x1="230" y1="142" x2="217.5" y2="56.5" class="accent"/>
+  <line x1="217.5" y1="56.5" x2="80" y2="28" class="accent"/>
+  <circle cx="155" cy="85" r="2.2" class="dot"/>
+  <circle cx="92.5" cy="113.5" r="2.2" class="dot"/>
+  <circle cx="217.5" cy="56.5" r="2.2" class="dot"/>
+  <text x="68" y="24" class="lbl">A</text>
+  <text x="284" y="30" class="lbl">B</text>
+  <text x="234" y="152" class="lbl">C</text>
+  <text x="16" y="150" class="lbl">D</text>
+  <text x="158" y="79" class="lbl">O</text>
+  <text x="84" y="130" class="lbl">E</text>
+  <text x="216" y="48" class="lbl">F</text>
+
+</svg>

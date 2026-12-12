@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 148" width="245" height="148">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1b2a4a; }
+  .roman { font-style: normal; }
+  .line { stroke: #1d6fa5; stroke-width: 1.5; fill: none; }
+  .aux { stroke: #5a9bd4; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #6b7b8c; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83254; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1b2a4a; }
+</style>
+<line x1="165.0" y1="25.0" x2="45.0" y2="120.0" class="red"/>
+<line x1="45.0" y1="120.0" x2="210.0" y2="120.0" class="red"/>
+<line x1="210.0" y1="120.0" x2="165.0" y2="25.0" class="red"/>
+<line x1="97.8" y1="120.0" x2="197.4" y2="93.4" class="red"/>
+<line x1="197.4" y1="93.4" x2="87.0" y2="86.8" class="red"/>
+<line x1="87.0" y1="86.8" x2="97.8" y2="120.0" class="red"/>
+<line x1="157.2" y1="120.0" x2="177.6" y2="51.6" class="red"/>
+<line x1="177.6" y1="51.6" x2="123.0" y2="58.2" class="red"/>
+<line x1="123.0" y1="58.2" x2="157.2" y2="120.0" class="red"/>
+<circle cx="165.0" cy="25.0" r="2.3" class="pt"/>
+<circle cx="45.0" cy="120.0" r="2.3" class="pt"/>
+<circle cx="210.0" cy="120.0" r="2.3" class="pt"/>
+<circle cx="97.8" cy="120.0" r="2.3" class="pt"/>
+<circle cx="157.2" cy="120.0" r="2.3" class="pt"/>
+<circle cx="197.4" cy="93.4" r="2.3" class="pt"/>
+<circle cx="177.6" cy="51.6" r="2.3" class="pt"/>
+<circle cx="87.0" cy="86.8" r="2.3" class="pt"/>
+<circle cx="123.0" cy="58.2" r="2.3" class="pt"/>
+<text x="161.0" y="18.0">A</text>
+<text x="31.0" y="125.0">B</text>
+<text x="216.0" y="125.0">C</text>
+<text x="91.8" y="135.0">A<tspan dy="3" font-size="10">1</tspan></text>
+<text x="152.2" y="135.0">A<tspan dy="3" font-size="10">2</tspan></text>
+<text x="203.4" y="95.4">B<tspan dy="3" font-size="10">1</tspan></text>
+<text x="183.6" y="49.6">B<tspan dy="3" font-size="10">2</tspan></text>
+<text x="71.0" y="84.8">C<tspan dy="3" font-size="10">1</tspan></text>
+<text x="107.0" y="56.2">C<tspan dy="3" font-size="10">2</tspan></text>
+</svg>

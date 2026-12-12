@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 230" width="270" height="230">
+<style>
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #3b6ea5; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #3b6ea5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; }
+  .blue { stroke: #1b6ca8; stroke-width: 1.6; fill: none; }
+  .fill-light { fill: #e8f2fc; stroke: #1b6ca8; stroke-width: 1.2; }
+  .dot { fill: #1e3a5f; }
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; font-style: italic; }
+  .roman { font-style: normal; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle class="blue" cx="135" cy="130" r="82"/>
+<polygon class="line" points="53.0,130.0 217.0,130.0 144.9,48.6"/>
+<line class="thin" x1="53.0" y1="130.0" x2="196.4" y2="75.6"/>
+<line class="thin" x1="53.0" y1="130.0" x2="175.8" y2="21.2"/>
+<line class="thin" x1="217.0" y1="130.0" x2="175.8" y2="21.2"/>
+<line class="thin" x1="217.0" y1="130.0" x2="142.0" y2="96.2"/>
+<polyline class="thin" points="189.8,78.1 192.3,84.7 198.9,82.2"/>
+<text x="38.0" y="135.0">A</text>
+<text x="223.0" y="135.0">B</text>
+<text x="136.9" y="40.6">C</text>
+<text x="202.4" y="77.6">D</text>
+<text x="179.8" y="17.2">B'</text>
+<text x="138.0" y="112.2">I</text>
+<text x="131.0" y="146.0">K</text>
+</svg>

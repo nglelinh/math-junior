@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 175" width="280" height="175">
+  <style>
+    .line { stroke: #1f2937; stroke-width: 1.5; fill: none; }
+    .circ { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #2563eb; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #111827; }
+  </style>
+  <!-- Right triangle at A(155,30), C(35,145), B(245,145) -->
+  <polygon points="155,30 35,145 245,145" class="line"/>
+  <circle cx="150" cy="100" r="45" class="circ"/>
+  <line x1="150" y1="100" x2="150" y2="145" class="aux"/>
+  <line x1="150" y1="100" x2="119" y2="67" class="aux"/>
+  <line x1="150" y1="100" x2="185" y2="71" class="aux"/>
+  <text x="151" y="22" class="lbl">A</text>
+  <text x="20" y="150" class="lbl">C</text>
+  <text x="250" y="150" class="lbl">B</text>
+  <text x="155" y="96" class="lbl">O</text>
+  <text x="145" y="162" class="lbl">M</text>
+  <text x="85" y="160" class="lbl">n</text>
+  <text x="195" y="160" class="lbl">m</text>
+  <text x="72" y="96" class="lbl">n</text>
+  <text x="210" y="92" class="lbl">m</text>
+</svg>

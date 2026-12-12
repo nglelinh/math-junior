@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <style>
+    .line { stroke: #1f2937; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #dc2626; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1f2937; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #111827; }
+  </style>
+  <!-- Circle (O,R=90) at (120,120) -->
+  <circle cx="120" cy="120" r="90" class="circ"/>
+  <!-- A(120,30), D(120,210), B(45,170), C(195,170), I(120,170) -->
+  <polygon points="120,30 45,170 195,170" class="line"/>
+  <line x1="120" y1="30" x2="120" y2="210" class="line"/>
+  <line x1="45" y1="170" x2="120" y2="210" class="line"/>
+  <line x1="195" y1="170" x2="120" y2="210" class="line"/>
+  <!-- Altitude BH to AC: H(161.4, 107.3), K midpoint HC (178.2, 138.6) -->
+  <line x1="45" y1="170" x2="161.4" y2="107.3" class="aux"/>
+  <line x1="120" y1="170" x2="178.2" y2="138.6" class="aux"/>
+  <circle cx="120" cy="120" r="2.4" class="pt"/>
+  <text x="116" y="21" class="lbl">A</text>
+  <text x="116" y="227" class="lbl">D</text>
+  <text x="29" y="175" class="lbl">B</text>
+  <text x="200" y="175" class="lbl">C</text>
+  <text x="106" y="122" class="lbl">O</text>
+  <text x="108" y="186" class="lbl">I</text>
+  <text x="167" y="106" class="lbl">H</text>
+  <text x="184" y="140" class="lbl">K</text>
+</svg>

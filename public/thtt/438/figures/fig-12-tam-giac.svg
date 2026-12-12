@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 175"><style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1e293b; font-style: italic; }
+  text.upright { font-style: normal; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .aux { stroke: #2563eb; stroke-width: 1.15; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.05; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<polygon points="120,28 42,148 198,148" class="red"/>
+<line x1="120" y1="28" x2="120" y2="148" class="red"/>
+<line x1="42" y1="148" x2="165" y2="88" class="red"/>
+<line x1="198" y1="148" x2="75" y2="88" class="red"/>
+<circle cx="120.0" cy="28.0" r="2.2" class="pt"/><circle cx="42.0" cy="148.0" r="2.2" class="pt"/><circle cx="198.0" cy="148.0" r="2.2" class="pt"/><circle cx="120.0" cy="108.0" r="2.2" class="pt"/>
+<text x="115" y="20">A</text>
+<text x="26" y="166">B(0; 1)</text>
+<text x="182" y="166">C(1; 0)</text>
+<text x="128" y="104">H(2; 1)</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 225" width="300" height="225">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a202c; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .sub { font-size: 10px; font-style: normal; }
+    .line { stroke: #1e3a5f; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #4a6b8a; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .circ { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .circ2 { stroke: #be185d; stroke-width: 1.3; fill: none; }
+    .accent { stroke: #be185d; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1e3a5f; }
+  </style>
+  <rect width="300" height="225" fill="#ffffff"/>
+  <line x1="130.0" y1="35.0" x2="45.0" y2="195.0" class="line"/>
+  <line x1="45.0" y1="195.0" x2="265.0" y2="195.0" class="line"/>
+  <line x1="265.0" y1="195.0" x2="130.0" y2="35.0" class="line"/>
+  <line x1="45.0" y1="195.0" x2="173.5" y2="86.6" class="thin"/>
+  <line x1="265.0" y1="195.0" x2="93.4" y2="103.8" class="thin"/>
+  <line x1="173.5" y1="86.6" x2="93.4" y2="103.8" class="accent"/>
+  <line x1="155.0" y1="195.0" x2="173.5" y2="86.6" class="accent"/>
+  <line x1="155.0" y1="195.0" x2="93.4" y2="103.8" class="accent"/>
+  <circle cx="130.0" cy="35.0" r="2.2" class="pt"/>
+  <text x="125.0" y="27.0" class="lbl">A</text>
+  <circle cx="45.0" cy="195.0" r="2.2" class="pt"/>
+  <text x="30.0" y="205.0" class="lbl">B</text>
+  <circle cx="265.0" cy="195.0" r="2.2" class="pt"/>
+  <text x="271.0" y="205.0" class="lbl">C</text>
+  <circle cx="173.5" cy="86.6" r="2.2" class="pt"/>
+  <text x="179.5" y="82.6" class="lbl">E</text>
+  <circle cx="93.4" cy="103.8" r="2.2" class="pt"/>
+  <text x="78.4" y="101.8" class="lbl">F</text>
+  <circle cx="155.0" cy="195.0" r="2.2" class="pt"/>
+  <text x="150.0" y="211.0" class="lbl">M</text>
+
+</svg>

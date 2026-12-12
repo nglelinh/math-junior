@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" width="300" height="250">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.5; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <circle cx="150" cy="125" r="92" class="red"/>
+  <polygon points="111.1,41.6 61.1,148.8 241.6,133.0" class="line"/>
+  <polygon points="111.1,41.6 142.0,216.6 79.5,184.1" class="thin"/>
+  <polygon points="61.1,148.8 235.3,90.5 84.9,59.9" class="thin"/>
+  <polygon points="241.6,133.0 106.8,206.2 216.2,61.1" class="thin"/>
+  <!-- Three incircles and triangle IA IB IC -->
+  <circle cx="114" cy="166" r="24" class="accent"/>
+  <circle cx="116" cy="96" r="24" class="accent"/>
+  <circle cx="192" cy="144" r="24" class="accent"/>
+  <polygon points="114,166 116,96 192,144" class="red"/>
+  <circle cx="150" cy="125" r="2.2" class="dot"/>
+  <text x="101.1" y="35.6" class="lbl">A</text>
+  <text x="45.1" y="156.8" class="lbl">B</text>
+  <text x="247.6" y="137.0" class="lbl">C</text>
+  <text x="70.9" y="55.9" class="lbl">R</text>
+  <text x="222.2" y="57.1" class="lbl">Q</text>
+  <text x="241.3" y="92.5" class="lbl">N</text>
+  <text x="65.5" y="194.1" class="lbl">S</text>
+  <text x="94.8" y="220.2" class="lbl">M</text>
+  <text x="140.0" y="232.6" class="lbl">P</text>
+  <text x="108" y="182" class="lbl">I&#8336;</text>
+  <text x="108" y="92" class="lbl">I&#7495;</text>
+  <text x="196" y="148" class="lbl">I&#8348;</text>
+  <text x="148" y="119" class="lbl">O</text>
+
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 210" width="290" height="210">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="290" height="210" fill="#ffffff"/>
+
+  <!-- A=(160,25), B=(115,175), C=(260,175), A2=(20,175) -->
+  <polygon points="160,25 115,175 260,175" class="line"/>
+  <line x1="20" y1="175" x2="115" y2="175" class="line"/>
+  <!-- P=(165,125) => A1=(167,175), B1=(202,88), C1=(138,98) -->
+  <line x1="160" y1="25" x2="167" y2="175" class="line"/>
+  <line x1="115" y1="175" x2="202" y2="88" class="line"/>
+  <line x1="260" y1="175" x2="138" y2="98" class="line"/>
+  <!-- B1C1 extended to A2=(20,175) -->
+  <line x1="20" y1="175" x2="202" y2="88" class="accent"/>
+  <line x1="167" y1="175" x2="202" y2="88" class="thin"/>
+  <line x1="167" y1="175" x2="138" y2="98" class="thin"/>
+  <line x1="20" y1="175" x2="160" y2="25" class="thin"/>
+  <!-- Line A2-B3-C3 -->
+  <line x1="20" y1="175" x2="190" y2="130" class="accent"/>
+  <text x="157" y="18" class="lbl">A</text>
+  <text x="108" y="192" class="lbl">B</text>
+  <text x="265" y="182" class="lbl">C</text>
+  <text x="160" y="192" class="lbl">A&#x2081;</text>
+  <text x="206" y="88" class="lbl">B&#x2081;</text>
+  <text x="120" y="96" class="lbl">C&#x2081;</text>
+  <text x="4" y="182" class="lbl">A&#x2082;</text>
+  <text x="170" y="122" class="lbl-sm">P</text>
+  <text x="150" y="92" class="lbl-sm">A&#x2083;</text>
+  <text x="136" y="150" class="lbl-sm">B&#x2083;</text>
+  <text x="190" y="138" class="lbl-sm">C&#x2083;</text>
+
+</svg>

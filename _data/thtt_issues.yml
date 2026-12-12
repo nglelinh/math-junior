@@ -8664,82 +8664,456 @@ issues:
   url: /thtt/424/
   cover: /public/thtt/424/photos/cover.webp
   articles: 13
-- issue: 471
+- issue: 425
+  volume: 49
+  month: '11'
+  year: 2012
+  pages: 36
+  title: Số 425 (Tháng 11/2012)
+  url: /thtt/425/
+  cover: /public/thtt/425/photos/cover.webp
+  articles: 13
+- issue: 426
+  volume: 49
+  month: '12'
+  year: 2012
+  pages: 35
+  title: Số 426 (Tháng 12/2012)
+  url: /thtt/426/
+  cover: /public/thtt/426/photos/cover.webp
+  articles: 14
+- issue: 427
+  volume: 50
+  month: '01'
+  year: 2013
+  pages: 35
+  title: Số 427 (Tháng 1/2013)
+  url: /thtt/427/
+  cover: /public/thtt/427/photos/cover.webp
+  articles: 14
+- issue: 428
+  volume: 50
+  month: '02'
+  year: 2013
+  pages: 36
+  title: Số 428 (Tháng 2/2013)
+  url: /thtt/428/
+  cover: /public/thtt/428/photos/cover.webp
+  articles: 14
+- issue: 429
+  volume: 50
+  month: '03'
+  year: 2013
+  pages: 32
+  title: Số 429 (Tháng 3/2013)
+  url: /thtt/429/
+  cover: /public/thtt/429/photos/cover.webp
+  articles: 11
+- issue: 430
+  volume: 50
+  month: '04'
+  year: 2013
+  pages: 34
+  title: Số 430 (Tháng 4/2013)
+  url: /thtt/430/
+  cover: /public/thtt/430/photos/cover.webp
+  articles: 13
+- issue: 431
+  volume: 50
+  month: '05'
+  year: 2013
+  pages: 36
+  title: Số 431 (Tháng 5/2013)
+  url: /thtt/431/
+  cover: /public/thtt/431/photos/cover.webp
+  articles: 13
+- issue: 432
+  volume: 50
+  month: '06'
+  year: 2013
+  pages: 35
+  title: Số 432 (Tháng 6/2013)
+  url: /thtt/432/
+  cover: /public/thtt/432/photos/cover.webp
+  articles: 14
+- issue: 433
+  volume: 50
+  month: '07'
+  year: 2013
+  pages: 30
+  title: Số 433 (Tháng 7/2013)
+  url: /thtt/433/
+  cover: /public/thtt/433/photos/cover.webp
+  articles: 10
+- issue: 434
+  volume: 50
+  month: 08
+  year: 2013
+  pages: 30
+  title: Số 434 (Tháng 8/2013)
+  url: /thtt/434/
+  cover: /public/thtt/434/photos/cover.webp
+  articles: 10
+- issue: 435
+  volume: 50
+  month: 09
+  year: 2013
+  pages: 36
+  title: Số 435 (Tháng 9/2013)
+  url: /thtt/435/
+  cover: /public/thtt/435/photos/cover.webp
+  articles: 14
+- issue: 436
+  volume: 50
+  month: '10'
+  year: 2013
+  pages: 34
+  title: Số 436 (Tháng 10/2013)
+  url: /thtt/436/
+  cover: /public/thtt/436/photos/cover.webp
+  articles: 14
+- issue: 437
+  volume: 50
+  month: '11'
+  year: 2013
+  pages: 36
+  title: Số 437 (Tháng 11/2013)
+  url: /thtt/437/
+  cover: /public/thtt/437/photos/cover.webp
+  articles: 14
+- issue: 438
+  volume: 50
+  month: '12'
+  year: 2013
+  pages: 34
+  title: Số 438 (Tháng 12/2013)
+  url: /thtt/438/
+  cover: /public/thtt/438/photos/cover.webp
+  articles: 13
+- issue: 439
+  volume: 51
+  month: '01'
+  year: 2014
+  pages: 36
+  title: Số 439 (Tháng 1/2014)
+  url: /thtt/439/
+  cover: /public/thtt/439/photos/cover.webp
+  articles: 15
+- issue: 440
+  volume: 51
+  month: '02'
+  year: 2014
+  pages: 32
+  title: Số 440 (Tháng 2/2014)
+  url: /thtt/440/
+  cover: /public/thtt/440/photos/cover.webp
+  articles: 12
+- issue: 441
+  volume: 51
+  month: '03'
+  year: 2014
+  pages: 36
+  title: Số 441 (Tháng 3/2014)
+  url: /thtt/441/
+  cover: /public/thtt/441/photos/cover.webp
+  articles: 15
+- issue: 442
+  volume: 51
+  month: '04'
+  year: 2014
+  pages: 36
+  title: Số 442 (Tháng 4/2014)
+  url: /thtt/442/
+  cover: /public/thtt/442/photos/cover.webp
+  articles: 16
+- issue: 443
+  volume: 51
+  month: '05'
+  year: 2014
+  pages: 36
+  title: Số 443 (Tháng 5/2014)
+  url: /thtt/443/
+  cover: /public/thtt/443/photos/cover.webp
+  articles: 17
+- issue: 444
+  volume: 51
+  month: '06'
+  year: 2014
+  pages: 36
+  title: Số 444 (Tháng 6/2014)
+  url: /thtt/444/
+  cover: /public/thtt/444/photos/cover.webp
+  articles: 13
+- issue: 445
+  volume: 51
+  month: '07'
+  year: 2014
+  pages: 36
+  title: Số 445 (Tháng 7/2014)
+  url: /thtt/445/
+  cover: /public/thtt/445/photos/cover.webp
+  articles: 12
+- issue: 446
+  volume: 51
+  month: 08
+  year: 2014
+  pages: 36
+  title: Số 446 (Tháng 8/2014)
+  url: /thtt/446/
+  cover: /public/thtt/446/photos/cover.webp
+  articles: 12
+- issue: 447
+  volume: 51
+  month: 09
+  year: 2014
+  pages: 36
+  title: Số 447 (Tháng 9/2014)
+  url: /thtt/447/
+  cover: /public/thtt/447/photos/cover.webp
+  articles: 10
+- issue: 448
+  volume: 51
+  month: '10'
+  year: 2014
+  pages: 36
+  title: Số 448 (Tháng 10/2014)
+  url: /thtt/448/
+  cover: /public/thtt/448/photos/cover.webp
+  articles: 12
+- issue: 449
+  volume: 51
+  month: '11'
+  year: 2014
+  pages: 36
+  title: Số 449 (Tháng 11/2014)
+  url: /thtt/449/
+  cover: /public/thtt/449/photos/cover.webp
+  articles: 10
+- issue: 450
+  volume: 51
+  month: '12'
+  year: 2014
+  pages: 36
+  title: Số 450 (Tháng 12/2014)
+  url: /thtt/450/
+  cover: /public/thtt/450/photos/cover.webp
+  articles: 12
+- issue: 451
+  volume: 52
+  month: '01'
+  year: 2015
+  pages: 36
+  title: Số 451 (Tháng 1/2015)
+  url: /thtt/451/
+  cover: /public/thtt/451/photos/cover.webp
+  articles: 12
+- issue: 452
+  volume: 52
+  month: '02'
+  year: 2015
+  pages: 36
+  title: Số 452 (Tháng 2/2015)
+  url: /thtt/452/
+  cover: /public/thtt/452/photos/cover.webp
+  articles: 11
+- issue: 453
+  volume: 52
+  month: '03'
+  year: 2015
+  pages: 36
+  title: Số 453 (Tháng 3/2015)
+  url: /thtt/453/
+  cover: /public/thtt/453/photos/cover.webp
+  articles: 12
+- issue: 454
+  volume: 52
+  month: '04'
+  year: 2015
+  pages: 36
+  title: Số 454 (Tháng 4/2015)
+  url: /thtt/454/
+  cover: /public/thtt/454/photos/cover.webp
+  articles: 12
+- issue: 455
+  volume: 52
+  month: '05'
+  year: 2015
+  pages: 36
+  title: Số 455 (Tháng 5/2015)
+  url: /thtt/455/
+  cover: /public/thtt/455/photos/cover.webp
+  articles: 14
+- issue: 456
+  volume: 52
+  month: '06'
+  year: 2015
+  pages: 36
+  title: Số 456 (Tháng 6/2015)
+  url: /thtt/456/
+  cover: /public/thtt/456/photos/cover.webp
+  articles: 14
+- issue: 457
+  volume: 52
+  month: '07'
+  year: 2015
+  pages: 36
+  title: Số 457 (Tháng 7/2015)
+  url: /thtt/457/
+  cover: /public/thtt/457/photos/cover.webp
+  articles: 11
+- issue: 458
+  volume: 52
+  month: 08
+  year: 2015
+  pages: 36
+  title: Số 458 (Tháng 8/2015)
+  url: /thtt/458/
+  cover: /public/thtt/458/photos/cover.webp
+  articles: 10
+- issue: 459
+  volume: 52
+  month: 09
+  year: 2015
+  pages: 36
+  title: Số 459 (Tháng 9/2015)
+  url: /thtt/459/
+  cover: /public/thtt/459/photos/cover.webp
+  articles: 13
+- issue: 460
+  volume: 52
+  month: '10'
+  year: 2015
+  pages: 44
+  title: Số 460 (Tháng 10/2015)
+  url: /thtt/460/
+  cover: /public/thtt/460/photos/cover.webp
+  articles: 14
+- issue: 461
+  volume: 52
+  month: '11'
+  year: 2015
+  pages: 44
+  title: Số 461 (Tháng 11/2015)
+  url: /thtt/461/
+  cover: /public/thtt/461/photos/cover.webp
+  articles: 12
+- issue: 462
+  volume: 52
+  month: '12'
+  year: 2015
+  pages: 44
+  title: Số 462 (Tháng 12/2015)
+  url: /thtt/462/
+  cover: /public/thtt/462/photos/cover.webp
+  articles: 15
+- issue: 463
   volume: 53
-  month: 9
+  month: '01'
   year: 2016
   pages: 44
-  title: Toán học và Tuổi trẻ — Số 471 (9/2016)
+  title: Số 463 (Tháng 1/2016)
+  url: /thtt/463/
+  cover: /public/thtt/463/photos/cover.webp
+  articles: 14
+- issue: 464
+  volume: 53
+  month: '02'
+  year: 2016
+  pages: 44
+  title: Số 464 (Tháng 2/2016)
+  url: /thtt/464/
+  cover: /public/thtt/464/photos/cover.webp
+  articles: 14
+- issue: 465
+  volume: 53
+  month: '03'
+  year: 2016
+  pages: 44
+  title: Số 465 (Tháng 3/2016)
+  url: /thtt/465/
+  cover: /public/thtt/465/photos/cover.webp
+  articles: 14
+- issue: 466
+  volume: 53
+  month: '04'
+  year: 2016
+  pages: 44
+  title: Số 466 (Tháng 4/2016)
+  url: /thtt/466/
+  cover: /public/thtt/466/photos/cover.webp
+  articles: 17
+- issue: 467
+  volume: 53
+  month: '05'
+  year: 2016
+  pages: 44
+  title: Số 467 (Tháng 5/2016)
+  url: /thtt/467/
+  cover: /public/thtt/467/photos/cover.webp
+  articles: 15
+- issue: 468
+  volume: 53
+  month: '06'
+  year: 2016
+  pages: 44
+  title: Số 468 (Tháng 6/2016)
+  url: /thtt/468/
+  cover: /public/thtt/468/photos/cover.webp
+  articles: 14
+- issue: 469
+  volume: 53
+  month: '07'
+  year: 2016
+  pages: 44
+  title: Số 469 (Tháng 7/2016)
+  url: /thtt/469/
+  cover: /public/thtt/469/photos/cover.webp
+  articles: 15
+- issue: 470
+  volume: 53
+  month: 08
+  year: 2016
+  pages: 44
+  title: Số 470 (Tháng 8/2016)
+  url: /thtt/470/
+  cover: /public/thtt/470/photos/cover.webp
+  articles: 12
+- issue: 471
+  volume: 53
+  month: 09
+  year: 2016
+  pages: 44
+  title: Số 471 (Tháng 9/2016)
   url: /thtt/471/
   cover: /public/thtt/471/photos/cover.webp
-  articles:
-  - slug: 01-ung-dung-ve-tinh-chat-cua-day-ti-so-bang-nhau
-    section: Dành cho Trung học cơ sở
-    title: Ứng dụng về tính chất của dãy tỉ số bằng nhau (Tiếp theo kỳ trước)
-    pages: Tr. 1–4
-    url: /thtt/471/01-ung-dung-ve-tinh-chat-cua-day-ti-so-bang-nhau/
-  - slug: 02-giai-dap-do-vui-ngay-he-2016-dot-1
-    section: Giải trí toán học
-    title: Giải đáp Đố vui ngày hè 2016 (Đợt 1)
-    pages: Tr. 5–6
-    url: /thtt/471/02-giai-dap-do-vui-ngay-he-2016-dot-1/
-  - slug: 03-de-thi-tuyen-sinh-vao-lop-10-thpt-chuyen-ha-noi-2016-2017
-    section: Đề thi tuyển sinh
-    title: Đề thi tuyển sinh vào lớp 10 THPT chuyên TP. Hà Nội năm học 2016–2017
-    pages: Tr. 6
-    url: /thtt/471/03-de-thi-tuyen-sinh-vao-lop-10-thpt-chuyen-ha-noi-2016-2017/
-  - slug: 04-huong-dan-giai-de-thi-tuyen-sinh-lop-10-chuyen-dhsp-ha-noi-2016-2017
-    section: Đề thi tuyển sinh
-    title: Hướng dẫn giải Đề thi tuyển sinh vào lớp 10 Trường THPT chuyên ĐHSP Hà
-      Nội năm học 2016–2017
-    pages: Tr. 7–9
-    url: /thtt/471/04-huong-dan-giai-de-thi-tuyen-sinh-lop-10-chuyen-dhsp-ha-noi-2016-2017/
-  - slug: 05-giai-bat-phuong-trinh-vo-ti-bang-nhung-phuong-phap-thong-dung
-    section: Chuẩn bị cho kỳ thi Trung học phổ thông Quốc gia
-    title: Giải bất phương trình vô tỉ bằng những phương pháp thông dụng
-    pages: Tr. 10–14
-    url: /thtt/471/05-giai-bat-phuong-trinh-vo-ti-bang-nhung-phuong-phap-thong-dung/
-  - slug: 06-thu-suc-truoc-ki-thi-de-so-1
-    section: Thử sức trước kì thi
-    title: Thử sức trước kì thi — Đề số 1
-    pages: Tr. 15
-    url: /thtt/471/06-thu-suc-truoc-ki-thi-de-so-1/
-  - slug: 07-de-ra-ky-nay-471
-    section: Đề ra kỳ này
-    title: Đề ra kỳ này (Bài T1/471 – T12/471, L1/471 – L2/471) & Problems in this
-      issue
-    pages: Tr. 16–17, 37
-    url: /thtt/471/07-de-ra-ky-nay-471/
-  - slug: 08-giai-bai-ky-truoc-467
-    section: Giải bài kỳ trước
-    title: Giải bài kỳ trước (Bài T1/467 – T12/467, L1/467 – L2/467)
-    pages: Tr. 18–26
-    url: /thtt/471/08-giai-bai-ky-truoc-467/
-  - slug: 09-mot-cach-phan-tich-bieu-thuc-dang-cap-bac-hai-hai-bien
-    section: Diễn đàn dạy học Toán
-    title: Một cách phân tích biểu thức đẳng cấp bậc hai hai biến và ứng dụng
-    pages: Tr. 27–30
-    url: /thtt/471/09-mot-cach-phan-tich-bieu-thuc-dang-cap-bac-hai-hai-bien/
-  - slug: 10-phep-doi-xung-truc-trong-thuc-hanh-giai-toan
-    section: Diễn đàn phương pháp giải toán
-    title: Phép đối xứng trục trong thực hành giải toán (Tiếp theo kỳ trước)
-    pages: Tr. 31–34
-    url: /thtt/471/10-phep-doi-xung-truc-trong-thuc-hanh-giai-toan/
-  - slug: 11-ky-thi-olympic-toan-hoc-quoc-te-imo-57-nam-2016
-    section: Olympic Toán học Quốc tế
-    title: Kỳ thi Olympic Toán học Quốc tế (IMO) lần thứ 57 năm 2016
-    pages: Tr. 35–37
-    url: /thtt/471/11-ky-thi-olympic-toan-hoc-quoc-te-imo-57-nam-2016/
-  - slug: 12-tieng-anh-qua-cac-bai-toan-12
-    section: Tiếng Anh qua các bài toán
-    title: Tiếng Anh qua các bài toán — Bài số 12 & Bài dịch số 9
-    pages: Tr. 38
-    url: /thtt/471/12-tieng-anh-qua-cac-bai-toan-12/
-  - slug: 13-sai-lam-o-dau-1-bang-0
-    section: Sai lầm ở đâu?
-    title: 'Sai lầm ở đâu? — Giải đáp: Sai ở đâu? (Số 467) & 1 = 0?'
-    pages: Tr. 39
-    url: /thtt/471/13-sai-lam-o-dau-1-bang-0/
+  articles: 13
+- issue: 472
+  volume: 53
+  month: '10'
+  year: 2016
+  pages: 44
+  title: Số 472 (Tháng 10/2016)
+  url: /thtt/472/
+  cover: /public/thtt/472/photos/cover.webp
+  articles: 15
+- issue: 473
+  volume: 53
+  month: '11'
+  year: 2016
+  pages: 44
+  title: Số 473 (Tháng 11/2016)
+  url: /thtt/473/
+  cover: /public/thtt/473/photos/cover.webp
+  articles: 13
+- issue: 474
+  volume: 53
+  month: '12'
+  year: 2016
+  pages: 44
+  title: Số 474 (Tháng 12/2016)
+  url: /thtt/474/
+  cover: /public/thtt/474/photos/cover.webp
+  articles: 18
 - issue: 475
   volume: 54
   month: 1

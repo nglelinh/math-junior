@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="260" height="220" fill="#ffffff"/>
+
+  <!-- S=(130,22), A=(130,110), B=(65,155), C=(175,155), D=(215,110), M=(110,195) -->
+  <line x1="130" y1="22" x2="130" y2="110" class="dash"/>
+  <line x1="130" y1="22" x2="65" y2="155" class="line"/>
+  <line x1="130" y1="22" x2="175" y2="155" class="line"/>
+  <line x1="130" y1="22" x2="215" y2="110" class="line"/>
+  <polyline points="65,155 175,155 215,110" class="line"/>
+  <polyline points="65,155 130,110 215,110" class="dash"/>
+  <line x1="130" y1="110" x2="175" y2="155" class="dash"/>
+  <!-- ABMC parallelogram: BM and CM -->
+  <polyline points="65,155 110,195 175,155" class="line"/>
+  <!-- H on BM extended=(52,143), SH, AK perp SH at K=(98,74) -->
+  <line x1="65" y1="155" x2="52" y2="143" class="line"/>
+  <line x1="130" y1="110" x2="52" y2="143" class="dash"/>
+  <line x1="130" y1="22" x2="52" y2="143" class="accent"/>
+  <line x1="130" y1="110" x2="98" y2="74" class="accent"/>
+  <text x="127" y="16" class="lbl">S</text>
+  <text x="135" y="106" class="lbl">A</text>
+  <text x="52" y="170" class="lbl">B</text>
+  <text x="178" y="170" class="lbl">C</text>
+  <text x="220" y="114" class="lbl">D</text>
+  <text x="106" y="212" class="lbl">M</text>
+  <text x="36" y="146" class="lbl">H</text>
+  <text x="82" y="74" class="lbl">K</text>
+
+</svg>

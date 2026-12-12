@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 215" width="330" height="215">
+  <style>
+    text { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #1a202c; }
+    .italic { font-style: italic; }
+    .small { font-size: 12px; }
+    .line { stroke: #1e3a5f; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b6ea5; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b6ea5; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .axis { stroke: #1a202c; stroke-width: 1.3; fill: none; }
+    .curve { stroke: #1e40af; stroke-width: 1.7; fill: none; }
+    .curve2 { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .dot { fill: #1e3a5f; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a202c"/>
+    </marker>
+  </defs>
+  <!-- Axes -->
+  <line x1="25" y1="180.0" x2="315" y2="180.0" class="axis" marker-end="url(#arr7)"/>
+  <line x1="110.0" y1="195.0" x2="110.0" y2="18" class="axis" marker-end="url(#arr7)"/>
+  <!-- Circle -->
+  <circle cx="110.0" cy="95.0" r="58.0" class="dash"/>
+  <line x1="42.0" y1="95.0" x2="183.0" y2="95.0" class="dash"/>
+  <!-- Radius OM -->
+  <line x1="110.0" y1="95.0" x2="148.8" y2="138.1" class="line"/>
+  <circle cx="148.8" cy="138.1" r="3.5" class="dot"/>
+  <circle cx="168.0" cy="95.0" r="2.5" class="dot"/>
+  <!-- Parabolic trajectory from M -->
+  <path d="M 148.8 138.1 Q 203.8 83.1, 275 180.0" class="curve"/>
+  <!-- Height h indicator -->
+  <line x1="65" y1="95.0" x2="65" y2="180.0" class="thin"/>
+  <text x="52" y="141.5" class="italic small">h</text>
+  <text x="96.0" y="127.0" class="italic small">r</text>
+  <!-- Angle theta arc -->
+  <path d="M 110.0 117.0 A 22 22 0 0 0 125.0 111.0" class="thin"/>
+  <text x="118.0" y="129.0" class="small">&#952;</text>
+  <!-- Labels -->
+  <text x="96.0" y="26" class="italic">y</text>
+  <text x="305" y="172.0" class="italic">x</text>
+  <text x="96.0" y="194.0" class="small">O</text>
+  <text x="176.0" y="99.0" class="italic">S</text>
+  <text x="144.8" y="154.1" class="italic">M</text>
+  <text x="174.8" y="112.1" class="italic small">v</text>
+  <line x1="110.0" y1="192.0" x2="275" y2="192.0" class="thin"/>
+  <text x="190" y="204.0" class="italic small">x</text>
+
+</svg>

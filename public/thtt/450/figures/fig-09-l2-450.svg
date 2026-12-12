@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180">
+  <style>
+    .w { stroke: #be185d; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+  </style>
+  <!-- Left branch: C1 top, C2 bottom -->
+  <line x1="60" y1="30" x2="60" y2="62" class="w"/>
+  <line x1="48" y1="62" x2="72" y2="62" class="w"/>
+  <line x1="48" y1="69" x2="72" y2="69" class="w"/>
+  <line x1="60" y1="69" x2="60" y2="112" class="w"/>
+  <line x1="48" y1="112" x2="72" y2="112" class="w"/>
+  <line x1="48" y1="119" x2="72" y2="119" class="w"/>
+  <line x1="60" y1="119" x2="60" y2="150" class="w"/>
+  <!-- Middle branch: C3 -->
+  <line x1="60" y1="90" x2="96" y2="90" class="w"/>
+  <line x1="96" y1="78" x2="96" y2="102" class="w"/>
+  <line x1="103" y1="78" x2="103" y2="102" class="w"/>
+  <line x1="103" y1="90" x2="140" y2="90" class="w"/>
+  <!-- Switch K1, K2 column -->
+  <line x1="140" y1="30" x2="140" y2="55" class="w"/>
+  <line x1="140" y1="55" x2="156" y2="75" class="w"/>
+  <line x1="140" y1="78" x2="140" y2="108" class="w"/>
+  <line x1="140" y1="108" x2="156" y2="128" class="w"/>
+  <line x1="140" y1="132" x2="140" y2="150" class="w"/>
+  <!-- Top & bottom rails + switch K -->
+  <line x1="60" y1="30" x2="140" y2="30" class="w"/>
+  <line x1="140" y1="30" x2="158" y2="16" class="w"/>
+  <line x1="164" y1="30" x2="210" y2="30" class="w"/>
+  <line x1="60" y1="150" x2="210" y2="150" class="w"/>
+  <!-- Right branch: Battery E, r=0 -->
+  <line x1="210" y1="30" x2="210" y2="85" class="w"/>
+  <line x1="196" y1="85" x2="224" y2="85" class="w"/>
+  <line x1="203" y1="93" x2="217" y2="93" class="w" stroke-width="2.5"/>
+  <line x1="210" y1="93" x2="210" y2="150" class="w"/>
+  <text x="26" y="70" class="lbl">C₁</text>
+  <text x="26" y="120" class="lbl">C₂</text>
+  <text x="94" y="72" class="lbl">C₃</text>
+  <text x="150" y="16" class="lbl">K</text>
+  <text x="160" y="72" class="lbl">K₁</text>
+  <text x="160" y="128" class="lbl">K₂</text>
+  <text x="232" y="88" class="lbl">E</text>
+  <text x="224" y="106" class="lbl">r = 0</text>
+</svg>

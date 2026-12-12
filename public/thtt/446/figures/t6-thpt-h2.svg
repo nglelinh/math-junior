@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.5; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <!-- A(232,20), B(118,200), C(278,200) -->
+  <polygon points="232,20 118,200 278,200" class="line"/>
+  <!-- Incircle (I): center (204,152), r=48 -->
+  <circle cx="204" cy="152" r="48" class="accent"/>
+  <!-- Tangency points A0(204,200), B0(250,140), C0(162,128) -->
+  <!-- Bisector feet A1(194,200), B1(246,120), C1(170,115) -->
+  <line x1="232" y1="20" x2="194" y2="200" class="thin"/>
+  <line x1="118" y1="200" x2="246" y2="120" class="thin"/>
+  <line x1="278" y1="200" x2="170" y2="115" class="thin"/>
+  <!-- A2(32,115), C2(168,242), B2(180,175) -->
+  <line x1="32" y1="115" x2="250" y2="140" class="thin"/>
+  <line x1="32" y1="115" x2="246" y2="120" class="thin"/>
+  <line x1="32" y1="115" x2="204" y2="200" class="red"/>
+  <line x1="168" y1="242" x2="250" y2="140" class="thin"/>
+  <line x1="168" y1="242" x2="246" y2="120" class="thin"/>
+  <line x1="168" y1="242" x2="162" y2="128" class="red"/>
+  <circle cx="204" cy="152" r="2.2" class="dot"/>
+  <circle cx="164" cy="176" r="2.5" fill="#b83232"/>
+  <text x="232" y="15" class="lbl">A</text>
+  <text x="104" y="210" class="lbl">B</text>
+  <text x="282" y="210" class="lbl">C</text>
+  <text x="208" y="150" class="lbl">I</text>
+  <text x="205" y="215" class="lbl">A&#8320;</text>
+  <text x="184" y="215" class="lbl">A&#8321;</text>
+  <text x="255" y="142" class="lbl">B&#8320;</text>
+  <text x="252" y="118" class="lbl">B&#8321;</text>
+  <text x="145" y="132" class="lbl">C&#8320;</text>
+  <text x="155" y="112" class="lbl">C&#8321;</text>
+  <text x="16" y="116" class="lbl">A&#8322;</text>
+  <text x="166" y="255" class="lbl">C&#8322;</text>
+  <text x="176" y="175" class="lbl">B&#8322;</text>
+  <text x="148" y="186" class="lbl">K</text>
+
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 175" width="360" height="175">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(198,40,40,0.12); stroke: #c62828; stroke-width: 1.5; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="360" height="175" fill="#ffffff"/>
+
+  <line x1="20" y1="20" x2="20" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="20" y1="20" x2="140" y2="20" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="44" y1="20" x2="44" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="20" y1="44" x2="140" y2="44" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="68" y1="20" x2="68" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="20" y1="68" x2="140" y2="68" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="92" y1="20" x2="92" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="20" y1="92" x2="140" y2="92" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="116" y1="20" x2="116" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="20" y1="116" x2="140" y2="116" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="140" y1="20" x2="140" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="20" y1="140" x2="140" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="20" y1="140" x2="140" y2="20" stroke="#1a237e" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="20" y1="116" x2="116" y2="20" stroke="#2e7d32" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <polyline points="20,140 44,140 44,116 44,92" fill="none" stroke="#1a237e" stroke-width="2.2"/>
+  <polyline points="44,92 68,92 92,92 92,68 116,68 140,68 140,44" fill="none" stroke="#c62828" stroke-width="2.2"/>
+  <line x1="160" y1="80" x2="195" y2="80" class="line"/>
+  <polygon points="195,80 187,76 187,84" fill="#1a237e"/>
+  <line x1="215" y1="20" x2="215" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="215" y1="20" x2="335" y2="20" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="239" y1="20" x2="239" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="215" y1="44" x2="335" y2="44" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="263" y1="20" x2="263" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="215" y1="68" x2="335" y2="68" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="287" y1="20" x2="287" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="215" y1="92" x2="335" y2="92" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="311" y1="20" x2="311" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="215" y1="116" x2="335" y2="116" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="335" y1="20" x2="335" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="215" y1="140" x2="335" y2="140" stroke="#cfd8dc" stroke-width="0.9"/>
+  <line x1="215" y1="140" x2="335" y2="20" stroke="#1a237e" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="215" y1="116" x2="311" y2="20" stroke="#2e7d32" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <polyline points="215,140 239,140 239,116 239,92" fill="none" stroke="#1a237e" stroke-width="2.2"/>
+  <polyline points="239,92 239,68 239,44 263,44 263,20 263,-4 263,-28" fill="none" stroke="#c62828" stroke-width="2.2"/>
+  <text x="15" y="158" class="txt">(0, 0)</text>
+  <text x="128" y="16" class="txt">(n, n)</text>
+  <text x="210" y="158" class="txt">(0, 0)</text>
+  <text x="295" y="16" class="txt">(n&#x2212;1, n+1)</text>
+
+</svg>

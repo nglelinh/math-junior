@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150" width="280" height="150">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(198,40,40,0.12); stroke: #c62828; stroke-width: 1.5; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="280" height="150" fill="#ffffff"/>
+
+  <line x1="25" y1="75" x2="60" y2="75" class="line"/>
+  <line x1="220" y1="75" x2="255" y2="75" class="line"/>
+  <rect x="60" y="30" width="160" height="90" class="line"/>
+  <line x1="140" y1="30" x2="140" y2="120" class="line"/>
+  <!-- Resistors -->
+  <rect x="82" y="24" width="32" height="12" fill="#fff" stroke="#1a237e" stroke-width="1.4"/>
+  <rect x="166" y="24" width="32" height="12" fill="#fff" stroke="#1a237e" stroke-width="1.4"/>
+  <rect x="82" y="114" width="32" height="12" fill="#fff" stroke="#1a237e" stroke-width="1.4"/>
+  <rect x="166" y="114" width="32" height="12" fill="#fff" stroke="#1a237e" stroke-width="1.4"/>
+  <rect x="134" y="58" width="12" height="34" fill="#fff" stroke="#1a237e" stroke-width="1.4"/>
+  <text x="12" y="80" class="lbl">A</text>
+  <text x="259" y="80" class="lbl">B</text>
+  <text x="135" y="18" class="lbl">C</text>
+  <text x="135" y="140" class="lbl">D</text>
+  <text x="90" y="50" class="lbl-sm">R&#x2081;</text>
+  <text x="174" y="50" class="lbl-sm">R&#x2082;</text>
+  <text x="90" y="110" class="lbl-sm">R&#x2083;</text>
+  <text x="174" y="110" class="lbl-sm">R&#x2084;</text>
+  <text x="150" y="80" class="lbl-sm">R&#x2085;</text>
+
+</svg>

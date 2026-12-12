@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 310" width="310" height="310">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a202c; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .sub { font-size: 10px; font-style: normal; }
+    .line { stroke: #1e3a5f; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #4a6b8a; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .circ { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .circ2 { stroke: #be185d; stroke-width: 1.3; fill: none; }
+    .accent { stroke: #be185d; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1e3a5f; }
+  </style>
+  <rect width="310" height="310" fill="#ffffff"/>
+  <line x1="15" y1="15" x2="295" y2="15" stroke="#be185d" stroke-width="1"/>
+  <line x1="15" y1="15" x2="15" y2="295" stroke="#be185d" stroke-width="1"/>
+  <line x1="15" y1="43" x2="295" y2="43" stroke="#be185d" stroke-width="1"/>
+  <line x1="43" y1="15" x2="43" y2="295" stroke="#be185d" stroke-width="1"/>
+  <line x1="15" y1="71" x2="295" y2="71" stroke="#be185d" stroke-width="1"/>
+  <line x1="71" y1="15" x2="71" y2="295" stroke="#be185d" stroke-width="1"/>
+  <line x1="15" y1="99" x2="295" y2="99" stroke="#be185d" stroke-width="1"/>
+  <line x1="99" y1="15" x2="99" y2="295" stroke="#be185d" stroke-width="1"/>
+  <line x1="15" y1="127" x2="295" y2="127" stroke="#be185d" stroke-width="1"/>
+  <line x1="127" y1="15" x2="127" y2="295" stroke="#be185d" stroke-width="1"/>
+  <line x1="15" y1="155" x2="295" y2="155" stroke="#be185d" stroke-width="1"/>
+  <line x1="155" y1="15" x2="155" y2="295" stroke="#be185d" stroke-width="1"/>
+  <line x1="15" y1="183" x2="295" y2="183" stroke="#be185d" stroke-width="1"/>
+  <line x1="183" y1="15" x2="183" y2="295" stroke="#be185d" stroke-width="1"/>
+  <line x1="15" y1="211" x2="295" y2="211" stroke="#be185d" stroke-width="1"/>
+  <line x1="211" y1="15" x2="211" y2="295" stroke="#be185d" stroke-width="1"/>
+  <line x1="15" y1="239" x2="295" y2="239" stroke="#be185d" stroke-width="1"/>
+  <line x1="239" y1="15" x2="239" y2="295" stroke="#be185d" stroke-width="1"/>
+  <line x1="15" y1="267" x2="295" y2="267" stroke="#be185d" stroke-width="1"/>
+  <line x1="267" y1="15" x2="267" y2="295" stroke="#be185d" stroke-width="1"/>
+  <line x1="15" y1="295" x2="295" y2="295" stroke="#be185d" stroke-width="1"/>
+  <line x1="295" y1="15" x2="295" y2="295" stroke="#be185d" stroke-width="1"/>
+  <text x="25" y="34">1</text>
+  <text x="53" y="34">2</text>
+  <text x="81" y="34">1</text>
+  <text x="109" y="34">2</text>
+  <text x="137" y="34">1</text>
+  <text x="165" y="34">2</text>
+  <text x="193" y="34">1</text>
+  <text x="221" y="34">2</text>
+  <text x="249" y="34">1</text>
+  <text x="277" y="34">2</text>
+  <text x="25" y="62">2</text>
+  <text x="53" y="62">1</text>
+  <text x="81" y="62">2</text>
+  <text x="109" y="62">1</text>
+  <text x="137" y="62">2</text>
+  <text x="165" y="62">1</text>
+  <text x="193" y="62">2</text>
+  <text x="221" y="62">1</text>
+  <text x="249" y="62">2</text>
+  <text x="277" y="62">1</text>
+  <text x="25" y="90">1</text>
+  <text x="53" y="90">2</text>
+  <text x="81" y="90">1</text>
+  <text x="109" y="90">2</text>
+  <text x="137" y="90">1</text>
+  <text x="165" y="90">2</text>
+  <text x="193" y="90">1</text>
+  <text x="221" y="90">2</text>
+  <text x="249" y="90">1</text>
+  <text x="277" y="90">2</text>
+  <text x="25" y="118">2</text>
+  <text x="53" y="118">1</text>
+  <text x="81" y="118">2</text>
+  <text x="109" y="118">1</text>
+  <text x="137" y="118">2</text>
+  <text x="165" y="118">1</text>
+  <text x="193" y="118">2</text>
+  <text x="221" y="118">1</text>
+  <text x="249" y="118">2</text>
+  <text x="277" y="118">1</text>
+  <text x="25" y="146">1</text>
+  <text x="53" y="146">2</text>
+  <text x="81" y="146">1</text>
+  <text x="109" y="146">2</text>
+  <text x="137" y="146">1</text>
+  <text x="165" y="146">2</text>
+  <text x="193" y="146">1</text>
+  <text x="221" y="146">2</text>
+  <text x="249" y="146">1</text>
+  <text x="277" y="146">2</text>
+  <text x="25" y="174">2</text>
+  <text x="53" y="174">1</text>
+  <text x="81" y="174">2</text>
+  <text x="109" y="174">1</text>
+  <text x="137" y="174">2</text>
+  <text x="165" y="174">1</text>
+  <text x="193" y="174">2</text>
+  <text x="221" y="174">1</text>
+  <text x="249" y="174">2</text>
+  <text x="277" y="174">1</text>
+  <text x="25" y="202">1</text>
+  <text x="53" y="202">2</text>
+  <text x="81" y="202">1</text>
+  <text x="109" y="202">2</text>
+  <text x="137" y="202">1</text>
+  <text x="165" y="202">2</text>
+  <text x="193" y="202">1</text>
+  <text x="221" y="202">2</text>
+  <text x="249" y="202">1</text>
+  <text x="277" y="202">2</text>
+  <text x="25" y="230">2</text>
+  <text x="53" y="230">1</text>
+  <text x="81" y="230">2</text>
+  <text x="109" y="230">1</text>
+  <text x="137" y="230">2</text>
+  <text x="165" y="230">1</text>
+  <text x="193" y="230">2</text>
+  <text x="221" y="230">1</text>
+  <text x="249" y="230">2</text>
+  <text x="277" y="230">1</text>
+  <text x="25" y="258">1</text>
+  <text x="53" y="258">2</text>
+  <text x="81" y="258">1</text>
+  <text x="109" y="258">2</text>
+  <text x="137" y="258">1</text>
+  <text x="165" y="258">2</text>
+  <text x="193" y="258">1</text>
+  <text x="221" y="258">2</text>
+  <text x="249" y="258">1</text>
+  <text x="277" y="258">2</text>
+  <text x="25" y="286">2</text>
+  <text x="53" y="286">1</text>
+  <text x="81" y="286">2</text>
+  <text x="109" y="286">1</text>
+  <text x="137" y="286">2</text>
+  <text x="165" y="286">1</text>
+  <text x="193" y="286">2</text>
+  <text x="221" y="286">1</text>
+  <text x="249" y="286">2</text>
+  <text x="277" y="286">1</text>
+
+</svg>

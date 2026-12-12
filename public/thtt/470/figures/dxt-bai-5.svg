@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="320" height="300">
+<rect width="100%" height="100%" fill="#ffffff"/>
+
+<circle cx="165.0" cy="145.0" r="95.0" stroke="#0284c7" fill="none" stroke-width="1.5"/>
+<circle cx="116.1" cy="167.9" r="25.5" stroke="#0284c7" fill="none" stroke-width="1.1" stroke-dasharray="4,3"/>
+<line x1="129.4" y1="56.9" x2="81.1" y2="189.6" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="81.1" y1="189.6" x2="248.9" y2="189.6" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="248.9" y1="189.6" x2="129.4" y2="56.9" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="129.4" y1="56.9" x2="129.4" y2="233.1" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="92.0" y1="159.7" x2="166.8" y2="219.5" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="129.4" y1="233.1" x2="248.9" y2="189.6" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="165.0" y1="145.0" x2="81.1" y2="189.6" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="165.0" y1="145.0" x2="129.4" y2="189.6" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="130.6" y1="233.6" x2="122.0" y2="183.7" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="81.1" y1="189.6" x2="129.4" y2="146.1" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="129.4" y1="189.6" x2="129.4" y2="146.1" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="92.0" y1="159.7" x2="129.4" y2="146.1" stroke="#0284c7" stroke-width="1.1"/>
+<line x1="130.6" y1="233.6" x2="129.4" y2="146.1" stroke="#0284c7" stroke-width="1.1"/>
+<circle cx="129.4" cy="56.9" r="2.2" fill="#111827"/>
+<text x="125.4" y="46.9" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">A</text>
+<circle cx="81.1" cy="189.6" r="2.2" fill="#111827"/>
+<text x="67.1" y="195.6" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">B</text>
+<circle cx="248.9" cy="189.6" r="2.2" fill="#111827"/>
+<text x="262.9" y="195.6" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">C</text>
+<circle cx="165.0" cy="145.0" r="2.2" fill="#111827"/>
+<text x="175.0" y="141.0" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">O</text>
+<circle cx="129.4" cy="146.1" r="2.2" fill="#111827"/>
+<text x="139.4" y="140.1" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">H</text>
+<circle cx="129.4" cy="189.6" r="2.2" fill="#111827"/>
+<text x="125.4" y="203.6" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">D</text>
+<circle cx="92.0" cy="159.7" r="2.2" fill="#111827"/>
+<text x="80.0" y="155.7" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">E</text>
+<circle cx="122.0" cy="183.7" r="2.2" fill="#111827"/>
+<text x="132.0" y="191.7" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">F</text>
+<circle cx="110.1" cy="174.2" r="2.2" fill="#111827"/>
+<text x="100.1" y="168.2" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">K</text>
+<circle cx="130.6" cy="233.6" r="2.2" fill="#111827"/>
+<text x="116.6" y="229.6" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">G</text>
+<circle cx="129.4" cy="233.1" r="2.2" fill="#111827"/>
+<text x="125.4" y="249.1" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">P</text>
+<circle cx="166.8" cy="219.5" r="2.2" fill="#111827"/>
+<text x="176.8" y="229.5" font-family="STIX Two Text, Times New Roman, serif" font-size="12" font-style="italic" fill="#111827" text-anchor="middle">Q</text>
+</svg>

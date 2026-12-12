@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 165" width="100" height="165">
+  <style>
+    .line { stroke: #1b3a57; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b6e8c; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #3b6e8c; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c0392b; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #8a3a5c; stroke-width: 1.1; fill: none; }
+    .teal { stroke: #008090; stroke-width: 1.3; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1b3a57; }
+  </style>
+
+  <rect width="100" height="165" fill="#ffffff"/>
+  <line x1="30.0" y1="14.0" x2="70.0" y2="14.0" class="line"/>
+  <line x1="34.0" y1="14.0" x2="38.0" y2="8.0" class="thin"/>
+  <line x1="42.0" y1="14.0" x2="46.0" y2="8.0" class="thin"/>
+  <line x1="50.0" y1="14.0" x2="54.0" y2="8.0" class="thin"/>
+  <line x1="58.0" y1="14.0" x2="62.0" y2="8.0" class="thin"/>
+  <line x1="66.0" y1="14.0" x2="70.0" y2="8.0" class="thin"/>
+  <path d="M 50,14 L 50,22 L 42,25 L 58,31 L 42,37 L 58,43 L 42,49 L 58,55 L 42,61 L 50,68 L 50,76" class="accent"/>
+  <line x1="50.0" y1="76.0" x2="50.0" y2="148.0" class="thin"/>
+  <circle cx="50.0" cy="76.0" r="2.8" class="pt"/>
+  <text x="62.0" y="80.0" class="lbl" text-anchor="start">A₀</text>
+  <circle cx="50.0" cy="96.0" r="2.8" class="pt"/>
+  <text x="62.0" y="100.0" class="lbl" text-anchor="start">D</text>
+  <circle cx="50.0" cy="126.0" r="2.8" class="pt"/>
+  <text x="62.0" y="130.0" class="lbl" text-anchor="start">B₀</text>
+  <circle cx="50.0" cy="148.0" r="2.8" class="pt"/>
+  <text x="62.0" y="152.0" class="lbl" text-anchor="start">B₁</text>
+  <text x="64.0" y="48.0" class="lbl" text-anchor="start">k</text>
+
+</svg>

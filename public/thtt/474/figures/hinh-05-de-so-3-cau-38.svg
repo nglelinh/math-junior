@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.7; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style>
+<rect width="320" height="170" fill="#ffffff"/>
+<ellipse cx="220" cy="128" rx="60" ry="16" class="blue"/>
+<line x1="220" y1="24" x2="160" y2="128" class="line"/>
+<line x1="220" y1="24" x2="280" y2="128" class="line"/>
+<line x1="220" y1="24" x2="36" y2="128" class="accent"/>
+<line x1="36" y1="128" x2="220" y2="128" class="line"/>
+<line x1="220" y1="24" x2="220" y2="128" class="dash"/>
+<circle cx="220" cy="24" r="2.4" class="pt"/>
+<circle cx="220" cy="128" r="2.4" class="pt"/>
+<circle cx="36" cy="128" r="2.4" class="pt"/>
+<text x="216" y="18" class="lbl">S</text>
+<text x="226" y="132" class="lbl">O</text>
+<text x="22" y="134" class="lbl">A</text>
+<text x="226" y="82" class="lbl">h</text>
+<text x="184" y="143" class="lbl">R</text>
+<text x="82" y="122" class="txt">207,5 m</text>
+</svg>

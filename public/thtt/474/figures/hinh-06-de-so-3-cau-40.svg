@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.7; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style>
+<rect width="220" height="210" fill="#ffffff"/>
+<!-- Back face -->
+<rect x="75" y="25" width="110" height="110" class="dash"/>
+<!-- Front face -->
+<rect x="35" y="65" width="110" height="110" class="line"/>
+<!-- Connecting edges -->
+<line x1="35" y1="65" x2="75" y2="25" class="line"/>
+<line x1="145" y1="65" x2="185" y2="25" class="line"/>
+<line x1="145" y1="175" x2="185" y2="135" class="line"/>
+<line x1="35" y1="175" x2="75" y2="135" class="dash"/>
+<!-- Sphere -->
+<circle cx="110" cy="100" r="55" fill="#fce7f3" fill-opacity="0.45" stroke="#be185d" stroke-width="1.6"/>
+<ellipse cx="110" cy="100" rx="55" ry="15" class="dash"/>
+<circle cx="110" cy="100" r="2.5" class="pt"/>
+<text x="116" y="104" class="lbl">O</text>
+</svg>

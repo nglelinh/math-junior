@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 190" width="210" height="190">
+  <style>
+    text { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; fill: #1a1a1a; }
+    .lbl { font-size: 15px; font-style: italic; }
+    .lbl-sm { font-size: 12px; font-style: italic; }
+    .num { font-size: 14px; font-style: normal; }
+    .num-sm { font-size: 11px; font-style: normal; }
+    .line { stroke: #1a2b4c; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a2b4c; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a2b4c; stroke-width: 1.15; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .fill-soft { fill: #e8f1fa; fill-opacity: 0.45; }
+    .dot { fill: #1a2b4c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="181.0,95.0 170.8,133.0 143.0,160.8 105.0,171.0 67.0,160.8 39.2,133.0 29.0,95.0 39.2,57.0 67.0,29.2 105.0,19.0 143.0,29.2 170.8,57.0" class="line fill-soft"/>
+  <line x1="29.0" y1="95.0" x2="181.0" y2="95.0" class="line"/>
+  <line x1="29.0" y1="95.0" x2="143.0" y2="29.2" class="line"/>
+  <line x1="29.0" y1="95.0" x2="105.0" y2="19.0" class="line"/>
+  <line x1="29.0" y1="95.0" x2="67.0" y2="29.2" class="line"/>
+  <line x1="143.0" y1="29.2" x2="181.0" y2="95.0" class="line"/>
+  <line x1="67.0" y1="29.2" x2="93.0" y2="63.0" class="line"/>
+  <line x1="105.0" y1="19.0" x2="93.0" y2="63.0" class="line"/>
+</svg>

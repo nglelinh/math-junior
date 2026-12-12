@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="320" height="160">
+  <style>
+    .line { stroke: #1f2937; stroke-width: 1.6; fill: none; }
+    .wedge { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.6; }
+    .block { fill: #fef3c7; stroke: #d97706; stroke-width: 1.6; }
+    .hatch { stroke: #64748b; stroke-width: 1; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 16px; font-style: italic; fill: #111827; }
+  </style>
+  <!-- Table -->
+  <line x1="25" y1="130" x2="295" y2="130" class="line"/>
+  <!-- Hatching -->
+  <g class="hatch">
+    <line x1="35" y1="130" x2="27" y2="140"/><line x1="50" y1="130" x2="42" y2="140"/>
+    <line x1="65" y1="130" x2="57" y2="140"/><line x1="80" y1="130" x2="72" y2="140"/>
+    <line x1="95" y1="130" x2="87" y2="140"/><line x1="110" y1="130" x2="102" y2="140"/>
+    <line x1="125" y1="130" x2="117" y2="140"/><line x1="140" y1="130" x2="132" y2="140"/>
+    <line x1="155" y1="130" x2="147" y2="140"/><line x1="170" y1="130" x2="162" y2="140"/>
+    <line x1="185" y1="130" x2="177" y2="140"/><line x1="200" y1="130" x2="192" y2="140"/>
+    <line x1="215" y1="130" x2="207" y2="140"/><line x1="230" y1="130" x2="222" y2="140"/>
+    <line x1="245" y1="130" x2="237" y2="140"/><line x1="260" y1="130" x2="252" y2="140"/>
+    <line x1="275" y1="130" x2="267" y2="140"/><line x1="290" y1="130" x2="282" y2="140"/>
+  </g>
+  <!-- Wedge M: (65,130), (65,35), (255,130) -->
+  <polygon points="65,130 65,35 255,130" class="wedge"/>
+  <!-- Block m on slope -->
+  <g transform="translate(125,65) rotate(26.565)">
+    <rect x="-20" y="-16" width="40" height="16" class="block"/>
+  </g>
+  <!-- Angle alpha arc -->
+  <path d="M 225 130 A 30 30 0 0 1 228 117" class="line"/>
+  <text x="105" y="108" class="lbl">M</text>
+  <text x="135" y="46" class="lbl">m</text>
+  <text x="210" y="125" class="lbl">α</text>
+</svg>

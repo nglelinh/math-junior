@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" font-family="serif" font-size="14">
+  <rect width="280" height="260" fill="#ffffff"/>
+  <g stroke="#b83b7a" stroke-width="1.4" fill="none">
+    <!-- S=(90,26), A=(90,175), B=(42,228), C=(178,228), D=(235,175) -->
+    <!-- O=(138.5,201.5), M on SC=(134,127) -->
+    <!-- Hidden dashed lines -->
+    <line x1="90" y1="26" x2="90" y2="175" stroke-dasharray="5,4"/>
+    <line x1="90" y1="175" x2="42" y2="228" stroke-dasharray="5,4"/>
+    <line x1="90" y1="175" x2="235" y2="175" stroke-dasharray="5,4"/>
+    <line x1="90" y1="175" x2="178" y2="228" stroke-dasharray="5,4"/>
+    <line x1="42" y1="228" x2="235" y2="175" stroke-dasharray="5,4"/>
+    <line x1="138.5" y1="201.5" x2="134" y2="127" stroke-dasharray="5,4"/>
+    <!-- Visible solid lines -->
+    <line x1="90" y1="26" x2="42" y2="228"/>
+    <line x1="90" y1="26" x2="178" y2="228"/>
+    <line x1="90" y1="26" x2="235" y2="175"/>
+    <line x1="42" y1="228" x2="178" y2="228"/>
+    <line x1="178" y1="228" x2="235" y2="175"/>
+    <!-- Triangle MBD -->
+    <line x1="134" y1="127" x2="42" y2="228"/>
+    <line x1="134" y1="127" x2="235" y2="175"/>
+    <!-- Right angle at M (OM perp SC) -->
+    <polyline points="126,133 131,141 139,136"/>
+  </g>
+  <g fill="#b83b7a" font-style="italic">
+    <text x="85" y="19">S</text>
+    <text x="76" y="182">A</text>
+    <text x="30" y="242">B</text>
+    <text x="176" y="245">C</text>
+    <text x="240" y="180">D</text>
+    <text x="136" y="218">O</text>
+    <text x="142" y="126">M</text>
+  </g>
+</svg>

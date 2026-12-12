@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+<defs><marker id="arrf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker></defs>
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1e293b; font-style: italic; }
+  text.upright { font-style: normal; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .aux { stroke: #2563eb; stroke-width: 1.15; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.05; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<line x1="35" y1="136" x2="210" y2="136" stroke="#1e293b" stroke-width="2"/>
+<circle cx="95" cy="110" r="26" class="aux"/>
+<circle cx="147" cy="110" r="26" class="aux"/>
+<circle cx="121.0" cy="65.0" r="26" class="aux"/>
+<circle cx="95.0" cy="110.0" r="2.2" class="pt"/><circle cx="147.0" cy="110.0" r="2.2" class="pt"/><circle cx="121.0" cy="65.0" r="2.2" class="pt"/>
+<line x1="32" y1="110" x2="67" y2="110" stroke="#2563eb" stroke-width="1.6" marker-end="url(#arrf)"/>
+<line x1="69" y1="110" x2="95" y2="110" class="dash"/>
+<text x="42" y="102">F⃗</text>
+</svg>

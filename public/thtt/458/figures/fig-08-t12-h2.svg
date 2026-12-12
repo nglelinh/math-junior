@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" width="300" height="230">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="300" height="230" fill="#ffffff"/>
+
+  <!-- A=(185,25), B=(35,195), C=(265,195), M=(135,195) -->
+  <polygon points="185,25 35,195 265,195" class="line"/>
+  <line x1="185" y1="25" x2="135" y2="195" class="line"/>
+  <!-- Incircle (I1) of ABM: center=(115,155), r=40 -->
+  <circle cx="115" cy="155" r="40" class="line"/>
+  <!-- Incircle (I2) of ACM: center=(188,148), r=47 -->
+  <circle cx="188" cy="148" r="47" class="line"/>
+  <!-- Incircle (I) of ABC: center=(165,130), r=65 -->
+  <circle cx="165" cy="130" r="65" class="thin"/>
+  <!-- Common tangent XY: X=(100,118), Y=(180,102), N on AM=(160,108) -->
+  <line x1="100" y1="118" x2="180" y2="102" class="accent"/>
+  <!-- Z on AM=(146,158), T on AM=(165,95), XT and YZ intersect at K -->
+  <line x1="100" y1="118" x2="165" y2="95" class="thin"/>
+  <line x1="180" y1="102" x2="146" y2="158" class="thin"/>
+  <line x1="160" y1="108" x2="165" y2="195" class="accent"/>
+  <text x="184" y="18" class="lbl">A</text>
+  <text x="20" y="202" class="lbl">B</text>
+  <text x="270" y="202" class="lbl">C</text>
+  <text x="130" y="212" class="lbl">M</text>
+  <text x="110" y="212" class="lbl-sm">P</text>
+  <text x="162" y="212" class="lbl-sm">D</text>
+  <text x="184" y="212" class="lbl-sm">Q</text>
+  <text x="90" y="114" class="lbl-sm">X</text>
+  <text x="182" y="96" class="lbl-sm">Y</text>
+  <text x="152" y="98" class="lbl-sm">N</text>
+  <text x="104" y="160" class="lbl-sm">I&#x2081;</text>
+  <text x="196" y="156" class="lbl-sm">I&#x2082;</text>
+  <text x="172" y="135" class="lbl-sm">I</text>
+  <text x="148" y="172" class="lbl-sm">Z</text>
+  <text x="166" y="118" class="lbl-sm">K</text>
+
+</svg>

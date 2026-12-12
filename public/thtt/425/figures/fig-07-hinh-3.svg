@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" font-family="serif" font-size="14">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <g stroke="#1b6b93" stroke-width="1.4" fill="none">
+    <!-- Parallelogram ABCD: A=(50,190), D=(180,190), C=(230,55), B=(100,55) -->
+    <polygon points="50,190 180,190 230,55 100,55"/>
+    <!-- Line BC extended to G=(300,55) -->
+    <line x1="230" y1="55" x2="300" y2="55"/>
+    <!-- Line l = AG cutting DC at F=(214,98) -->
+    <line x1="50" y1="190" x2="300" y2="55"/>
+    <!-- Diagonal BD -->
+    <line x1="100" y1="55" x2="180" y2="190"/>
+    <!-- Point E=(265,92) circumcenter of CFG -->
+    <line x1="100" y1="55" x2="265" y2="92"/>
+    <line x1="180" y1="190" x2="265" y2="92"/>
+    <line x1="230" y1="55" x2="265" y2="92"/>
+    <line x1="300" y1="55" x2="265" y2="92"/>
+    <line x1="214" y1="98" x2="265" y2="92"/>
+  </g>
+  <g fill="#1b6b93">
+    <circle cx="50" cy="190" r="2.3"/>
+    <circle cx="180" cy="190" r="2.3"/>
+    <circle cx="230" cy="55" r="2.3"/>
+    <circle cx="100" cy="55" r="2.3"/>
+    <circle cx="300" cy="55" r="2.3"/>
+    <circle cx="214" cy="98" r="2.3"/>
+    <circle cx="265" cy="92" r="2.3"/>
+  </g>
+  <g fill="#1b6b93" font-style="italic">
+    <text x="40" y="208">A</text>
+    <text x="184" y="206">D</text>
+    <text x="95" y="45">B</text>
+    <text x="225" y="45">C</text>
+    <text x="298" y="45">G</text>
+    <text x="198" y="102">F</text>
+    <text x="272" y="100">E</text>
+  </g>
+</svg>

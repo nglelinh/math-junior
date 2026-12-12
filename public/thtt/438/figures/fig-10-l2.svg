@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 115"><style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1e293b; font-style: italic; }
+  text.upright { font-style: normal; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .aux { stroke: #2563eb; stroke-width: 1.15; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.05; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<line x1="35" y1="30" x2="245" y2="30" class="red"/>
+<line x1="35" y1="85" x2="245" y2="85" class="red"/>
+<line x1="155" y1="30" x2="155" y2="46" class="red"/>
+<rect x="149" y="46" width="12" height="24" fill="#fff" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="155" y1="70" x2="155" y2="85" class="red"/>
+<circle cx="35.0" cy="30.0" r="2.2" class="pt"/><circle cx="155.0" cy="30.0" r="2.2" class="pt"/><circle cx="245.0" cy="30.0" r="2.2" class="pt"/><circle cx="35.0" cy="85.0" r="2.2" class="pt"/><circle cx="155.0" cy="85.0" r="2.2" class="pt"/><circle cx="245.0" cy="85.0" r="2.2" class="pt"/>
+<text x="30" y="22">M</text><text x="150" y="22">Q</text><text x="240" y="22">N</text>
+<text x="28" y="102">M'</text><text x="148" y="102">Q'</text><text x="238" y="102">N'</text>
+<text x="166" y="62">R</text>
+</svg>

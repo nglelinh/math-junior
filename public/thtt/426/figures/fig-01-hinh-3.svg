@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" font-family="serif" font-size="14">
+  <rect width="300" height="230" fill="#ffffff"/>
+  <g stroke="#b83b7a" stroke-width="1.4" fill="none">
+    <!-- A=(120,28), B=(45,200), C=(260,200) -->
+    <!-- F=(130,114) inside ABC -->
+    <polygon points="120,28 45,200 260,200"/>
+    <!-- MN // BC through F: y=114 -> M=(82.5,114), N=(190,114) -->
+    <line x1="82.5" y1="114" x2="190" y2="114"/>
+    <!-- PQ // AB through F: slope (200-28)/(45-120)=-2.293 -> Q on BC=(92.5,200), P on AC=(156,72) -->
+    <line x1="92.5" y1="200" x2="156" y2="72"/>
+    <!-- IK // AC through F: slope (200-28)/(260-120)=1.229 -> I on AB=(97,81), K on BC=(200,200) -->
+    <line x1="97" y1="81" x2="200" y2="200"/>
+  </g>
+  <g fill="#b83b7a" font-style="italic">
+    <text x="115" y="20">A</text>
+    <text x="36" y="216">B</text>
+    <text x="86" y="216">Q</text>
+    <text x="195" y="216">K</text>
+    <text x="262" y="216">C</text>
+    <text x="84" y="78">I</text>
+    <text x="64" y="118">M</text>
+    <text x="135" y="110">F</text>
+    <text x="196" y="116">N</text>
+    <text x="160" y="68">P</text>
+  </g>
+</svg>

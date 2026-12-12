@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 205"><style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1e293b; font-style: italic; }
+  text.upright { font-style: normal; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .aux { stroke: #2563eb; stroke-width: 1.15; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.05; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<line x1="120.0" y1="26.0" x2="90.0" y2="152.0" class="line"/><line x1="120.0" y1="26.0" x2="166.0" y2="114.0" class="line"/><line x1="120.0" y1="26.0" x2="120.0" y2="114.0" class="dash"/>
+<line x1="120.0" y1="114.0" x2="166.0" y2="114.0" class="dash"/><line x1="120.0" y1="114.0" x2="90.0" y2="152.0" class="dash"/><line x1="90.0" y1="152.0" x2="166.0" y2="114.0" class="dash"/>
+<line x1="90.0" y1="152.0" x2="70.0" y2="178.0" class="aux"/><line x1="166.0" y1="114.0" x2="224.0" y2="114.0" class="aux"/><line x1="70.0" y1="178.0" x2="174.0" y2="178.0" class="aux"/><line x1="224.0" y1="114.0" x2="174.0" y2="178.0" class="aux"/>
+<line x1="90.0" y1="152.0" x2="174.0" y2="178.0" class="red"/><line x1="166.0" y1="114.0" x2="174.0" y2="178.0" class="red"/>
+<circle cx="120.0" cy="26.0" r="2.2" class="pt"/><circle cx="120.0" cy="114.0" r="2.2" class="pt"/><circle cx="90.0" cy="152.0" r="2.2" class="pt"/><circle cx="166.0" cy="114.0" r="2.2" class="pt"/><circle cx="70.0" cy="178.0" r="2.2" class="pt"/><circle cx="224.0" cy="114.0" r="2.2" class="pt"/><circle cx="174.0" cy="178.0" r="2.2" class="pt"/>
+<text x="116.0" y="20.0">C</text><text x="106.0" y="116.0">O</text><text x="76.0" y="156.0">A</text><text x="170.0" y="108.0">B</text>
+<text x="58.0" y="190.0">E</text><text x="230.0" y="118.0">F</text><text x="178.0" y="190.0">I</text>
+</svg>

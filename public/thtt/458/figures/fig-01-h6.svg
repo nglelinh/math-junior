@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="320" height="210" fill="#ffffff"/>
+
+  <polygon points="80,175 135,145 240,175" class="line"/>
+  <polygon points="80,175 44,109 135,145" class="line"/>
+  <polygon points="240,175 276,49 135,145" class="line"/>
+  <line x1="44" y1="109" x2="276" y2="49" class="accent"/>
+  <line x1="240" y1="175" x2="171" y2="19" class="line"/>
+  <line x1="171" y1="19" x2="135" y2="145" class="thin"/>
+  <line x1="80" y1="175" x2="160" y2="79" class="thin"/>
+  <line x1="240" y1="175" x2="160" y2="79" class="thin"/>
+  <line x1="160" y1="79" x2="205.5" y2="97" class="thin"/>
+  <text x="72" y="192" class="lbl">A</text>
+  <text x="242" y="192" class="lbl">B</text>
+  <text x="132" y="162" class="lbl">C</text>
+  <text x="28" y="112" class="lbl">D</text>
+  <text x="280" y="52" class="lbl">E</text>
+  <text x="158" y="72" class="lbl">F</text>
+  <text x="176" y="20" class="lbl">B&#x2032;</text>
+  <text x="84" y="122" class="lbl-sm">J</text>
+  <text x="210" y="95" class="lbl-sm">K</text>
+
+</svg>

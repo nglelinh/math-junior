@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 265" width="390" height="265">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .rm { font-style: normal; }
+    .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .cir { stroke: #0369a1; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e293b; }
+    .vec { stroke: #be123c; stroke-width: 1.7; fill: none; }
+  </style>
+
+  <circle cx="207.5" cy="177.7" r="45.9" class="cir"/>
+  <circle cx="292.5" cy="167.1" r="50.8" class="cir"/>
+  <polygon points="230,35 165,195 335,195" class="line"/>
+  <line x1="-111.3" y1="195.0" x2="165" y2="195" class="line"/>
+  <line x1="-111.3" y1="195.0" x2="230" y2="35" class="line"/>
+  <line x1="-111.3" y1="195.0" x2="283.8" y2="117.0" class="aux"/>
+  <line x1="-111.3" y1="195.0" x2="335.0" y2="139.2" class="aux"/>
+  <line x1="250.0" y1="195.0" x2="184.9" y2="56.1" class="line"/>
+  <line x1="230" y1="35" x2="230.0" y2="195.0" class="aux"/>
+  <line x1="230" y1="35" x2="250.0" y2="195.0" class="aux"/>
+  <line x1="250.0" y1="195.0" x2="165.0" y2="160.5" class="aux"/>
+  <line x1="250.0" y1="195.0" x2="335.0" y2="139.2" class="aux"/>
+  <circle cx="184.9" cy="56.1" r="2.2" class="pt"/>
+  <text x="226" y="27">A</text>
+  <text x="153" y="211">B</text>
+  <text x="341" y="209">C</text>
+  <text x="224.0" y="211.0">D</text>
+  <text x="248.0" y="211.0">K</text>
+  <text x="288.8259385665529" y="112.02047781569966">E</text>
+  <text x="175.0821458507963" y="131.720871751886">F</text>
+  <text x="234.00000000000003" y="167.34374999999997">H</text>
+  <text x="249.44230769230768" y="164.53846153846152">L</text>
+  <text x="149.0" y="164.4687500000001">M</text>
+  <text x="339.9999999999998" y="135.21874999999994">N</text>
+  <text x="-123.2500000000005" y="211.0">S</text>
+  <text x="170.89687943418448" y="52.147250668221176">T</text>
+
+</svg>

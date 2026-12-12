@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" width="340" height="220">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .rm { font-style: normal; }
+    .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .cir { stroke: #0369a1; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e293b; }
+    .vec { stroke: #be123c; stroke-width: 1.7; fill: none; }
+  </style>
+
+  <path d="M 50 180 A 120 120 0 0 1 290 180" class="cir"/>
+  <circle cx="171.6" cy="118.4" r="79.4" class="aux"/>
+  <line x1="50" y1="180" x2="290" y2="180" class="line"/>
+  <line x1="50" y1="180" x2="101.2" y2="81.7" class="line"/>
+  <line x1="101.2" y1="81.7" x2="290" y2="180" class="line"/>
+  <line x1="101.2" y1="81.7" x2="101.2" y2="180.0" class="line"/>
+  <line x1="50" y1="180" x2="243.9" y2="85.4" class="line"/>
+  <line x1="243.9" y1="85.4" x2="290" y2="180" class="line"/>
+  <line x1="101.2" y1="81.7" x2="243.9" y2="85.4" class="aux"/>
+  <rect x="101.2" y="171.0" width="9" height="9" class="aux"/>
+  <circle cx="170" cy="180" r="2.2" class="pt"/>
+  <text x="36" y="196">B</text>
+  <text x="296" y="196">C</text>
+  <text x="165" y="198">O</text>
+  <text x="96.17082763787447" y="198">H</text>
+  <text x="89.17082763787447" y="73.70175468532099">A</text>
+  <text x="249.87937703907897" y="79.43870956719336">D</text>
+  <text x="87.17082763787448" y="167.042319777122">I</text>
+
+</svg>

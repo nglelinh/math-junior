@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #2563eb; stroke-width: 1.2; fill: none; }
+    .circ { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  </style>
+  <polygon points="60.0,210.0 60.0,40.0 340.0,210.0" class="line"/>
+  <line x1="60.0" y1="210.0" x2="135.4" y2="85.8" class="line"/>
+  <line x1="60.0" y1="210.0" x2="100.7" y2="64.7" class="aux"/>
+  <line x1="60.0" y1="210.0" x2="205.3" y2="128.2" class="aux"/>
+  <line x1="340.0" y1="210.0" x2="121.2" y2="148.8" class="aux"/>
+  <line x1="60.0" y1="40.0" x2="155.7" y2="210.0" class="aux"/>
+  <line x1="205.3" y1="128.2" x2="155.7" y2="210.0" class="aux"/>
+  <line x1="100.7" y1="64.7" x2="153.0" y2="157.7" class="aux"/>
+  <line x1="205.3" y1="128.2" x2="91.8" y2="96.5" class="aux"/>
+  <circle cx="153.0" cy="96.5" r="61.2" class="circ"/>
+  <circle cx="60.0" cy="210.0" r="2.5" class="pt"/><circle cx="60.0" cy="40.0" r="2.5" class="pt"/><circle cx="340.0" cy="210.0" r="2.5" class="pt"/><circle cx="135.4" cy="85.8" r="2.5" class="pt"/><circle cx="100.7" cy="64.7" r="2.5" class="pt"/><circle cx="205.3" cy="128.2" r="2.5" class="pt"/><circle cx="121.2" cy="148.8" r="2.5" class="pt"/><circle cx="91.8" cy="96.5" r="2.5" class="pt"/><circle cx="153.0" cy="157.7" r="2.5" class="pt"/><circle cx="155.7" cy="210.0" r="2.5" class="pt"/>
+  <text x="44.0" y="224.0" class="lbl">A</text>
+  <text x="44.0" y="36.0" class="lbl">B</text>
+  <text x="346.0" y="224.0" class="lbl">C</text>
+  <text x="139.4" y="77.8" class="lbl">H</text>
+  <text x="94.7" y="54.7" class="lbl">E</text>
+  <text x="211.3" y="124.2" class="lbl">F</text>
+  <text x="109.2" y="163.8" class="lbl">I</text>
+  <text x="73.8" y="100.5" class="lbl">I₁</text>
+  <text x="157.0" y="171.7" class="lbl">I₂</text>
+  <text x="151.7" y="228.0" class="lbl">M</text>
+</svg>

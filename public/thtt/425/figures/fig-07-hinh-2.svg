@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" font-family="serif" font-size="14">
+  <rect width="340" height="240" fill="#ffffff"/>
+  <g stroke="#b83b7a" stroke-width="1.4" fill="none">
+    <!-- Isosceles triangle ABC: A=(170,35), B=(40,205), C=(300,205) -->
+    <polygon points="170,35 40,205 300,205"/>
+    <!-- Bisector AD -->
+    <line x1="170" y1="35" x2="170" y2="205"/>
+    <!-- Bisector BE to AC: E=(230,113) -->
+    <line x1="40" y1="205" x2="230" y2="113"/>
+    <!-- I = AD cap BE = (170,142) -->
+    <!-- Incenter K of ADC approx (212,162) -->
+    <line x1="170" y1="205" x2="212" y2="162"/>
+    <line x1="300" y1="205" x2="212" y2="162"/>
+    <line x1="230" y1="113" x2="212" y2="162"/>
+    <line x1="170" y1="142" x2="212" y2="162"/>
+  </g>
+  <g fill="#b83b7a">
+    <circle cx="170" cy="35" r="2.3"/>
+    <circle cx="40" cy="205" r="2.3"/>
+    <circle cx="300" cy="205" r="2.3"/>
+    <circle cx="170" cy="205" r="2.3"/>
+    <circle cx="230" cy="113" r="2.3"/>
+    <circle cx="170" cy="142" r="2.3"/>
+    <circle cx="212" cy="162" r="2.3"/>
+  </g>
+  <g fill="#b83b7a" font-style="italic">
+    <text x="166" y="26">A</text>
+    <text x="32" y="224">B</text>
+    <text x="165" y="224">D</text>
+    <text x="304" y="222">C</text>
+    <text x="236" y="110">E</text>
+    <text x="157" y="138">I</text>
+    <text x="200" y="156">K</text>
+  </g>
+</svg>

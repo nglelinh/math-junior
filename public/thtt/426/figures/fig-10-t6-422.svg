@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" font-family="serif" font-size="14">
+  <rect width="320" height="240" fill="#ffffff"/>
+  <g stroke="#1b6b93" stroke-width="1.4" fill="none">
+    <!-- A=(105,30), B=(45,210), C=(275,210) -->
+    <polygon points="105,30 45,210 275,210"/>
+    <!-- Medians: A1=(160,210), B1=(190,120), C1=(75,120) -->
+    <line x1="105" y1="30" x2="160" y2="210"/>
+    <line x1="45" y1="210" x2="190" y2="120"/>
+    <line x1="275" y1="210" x2="75" y2="120"/>
+    <!-- Altitudes: A2=(105,210), B2=(174,103), C2=(66,147) -->
+    <line x1="105" y1="30" x2="105" y2="210"/>
+    <line x1="45" y1="210" x2="174" y2="103"/>
+    <line x1="275" y1="210" x2="66" y2="147"/>
+  </g>
+  <g fill="#1b6b93" font-style="italic">
+    <text x="100" y="22">A</text>
+    <text x="34" y="226">B</text>
+    <text x="278" y="226">C</text>
+    <text x="98" y="228">A<tspan dy="3" font-size="10">2</tspan></text>
+    <text x="155" y="228">A<tspan dy="3" font-size="10">1</tspan></text>
+    <text x="178" y="96">B<tspan dy="3" font-size="10">2</tspan></text>
+    <text x="196" y="118">B<tspan dy="3" font-size="10">1</tspan></text>
+    <text x="54" y="118">C<tspan dy="3" font-size="10">1</tspan></text>
+    <text x="45" y="148">C<tspan dy="3" font-size="10">2</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <style>
+    .line { stroke: #1f2937; stroke-width: 1.3; fill: none; }
+    .circ { stroke: #dc2626; stroke-width: 1.3; fill: none; }
+    .aux { stroke: #2563eb; stroke-width: 1.1; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; font-style: italic; fill: #111827; }
+  </style>
+  <!-- Triangle A(95,28), B(52,192), C(285,192), D(185,192) -->
+  <polygon points="95,28 52,192 285,192" class="line"/>
+  <line x1="95" y1="28" x2="185" y2="192" class="line"/>
+  <!-- Incircles of ABD and ACD -->
+  <circle cx="113" cy="148" r="44" class="circ"/>
+  <circle cx="187" cy="160" r="32" class="circ"/>
+  <!-- Circle through X, Y, Z, T centered at K -->
+  <circle cx="152" cy="170" r="46" class="aux" stroke-dasharray="4 3"/>
+  <line x1="95" y1="28" x2="122" y2="205" class="aux"/>
+  <line x1="95" y1="28" x2="210" y2="192" class="aux"/>
+  <text x="90" y="20" class="lbl">A</text>
+  <text x="36" y="196" class="lbl">B</text>
+  <text x="290" y="196" class="lbl">C</text>
+  <text x="180" y="208" class="lbl">D</text>
+  <text x="108" y="145" class="lbl">I₁</text>
+  <text x="185" y="156" class="lbl">I₂</text>
+  <text x="148" y="165" class="lbl">K</text>
+  <text x="108" y="208" class="lbl">X</text>
+  <text x="200" y="208" class="lbl">Y</text>
+  <text x="122" y="220" class="lbl">Z</text>
+  <text x="208" y="176" class="lbl">T</text>
+</svg>

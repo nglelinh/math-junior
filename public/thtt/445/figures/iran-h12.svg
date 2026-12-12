@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 195" width="360" height="195">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.7; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.6; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <line x1="25" y1="165" x2="340" y2="165" class="line"/>
+  <circle cx="105" cy="95" r="72" class="accent"/>
+  <circle cx="105" cy="128" r="40" class="accent"/>
+  <circle cx="182" cy="138" r="30" class="accent"/>
+  <circle cx="248" cy="126" r="42" class="accent"/>
+  <circle cx="248" cy="144" r="24" class="accent"/>
+  <!-- O1, O12, O23, O3 circles -->
+  <circle cx="122" cy="62" r="34" class="thin"/>
+  <circle cx="155" cy="146" r="18" class="thin"/>
+  <circle cx="208" cy="148" r="14" class="thin"/>
+  <circle cx="256" cy="108" r="16" class="thin"/>
+  <!-- Tangent lines from P(332,165) -->
+  <line x1="332" y1="165" x2="128" y2="27" class="thin"/>
+  <line x1="332" y1="165" x2="115" y2="88" class="thin"/>
+  <text x="132" y="24" class="lbl">E</text>
+  <text x="115" y="85" class="lbl">F</text>
+  <text x="264" y="84" class="lbl">M</text>
+  <text x="242" y="122" class="lbl">N</text>
+  <text x="336" y="169" class="lbl">P</text>
+  <text x="122" y="56" class="lbl">O&#8321;</text>
+  <text x="145" y="148" class="lbl">O&#8321;&#8322;</text>
+  <text x="200" y="150" class="lbl">O&#8322;&#8323;</text>
+  <text x="252" y="106" class="lbl">O&#8323;</text>
+  <text x="172" y="80" class="lbl">&#969;&#8321;</text>
+  <text x="72" y="128" class="lbl">&#947;&#8321;</text>
+  <text x="292" y="124" class="lbl">&#969;&#8323;</text>
+  <text x="256" y="152" class="lbl">&#947;&#8323;</text>
+  <text x="72" y="182" class="lbl">A&#8321;</text>
+  <text x="126" y="182" class="lbl">B&#8321;</text>
+  <text x="158" y="182" class="lbl">A&#8322;</text>
+  <text x="200" y="182" class="lbl">B&#8322;</text>
+  <text x="222" y="182" class="lbl">A&#8323;</text>
+  <text x="266" y="182" class="lbl">B&#8323;</text>
+
+</svg>

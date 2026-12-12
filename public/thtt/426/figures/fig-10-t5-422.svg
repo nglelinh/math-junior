@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="serif" font-size="14">
+  <rect width="320" height="200" fill="#ffffff"/>
+  <g stroke="#1b6b93" stroke-width="1.4" fill="none">
+    <polygon points="125,30 40,175 285,175"/>
+    <!-- Altitude AH -->
+    <line x1="125" y1="30" x2="125" y2="175"/>
+    <polyline points="114,175 114,164 125,164"/>
+    <!-- Segment AK -->
+    <line x1="125" y1="30" x2="146" y2="175"/>
+  </g>
+  <g fill="#1b6b93" font-style="italic">
+    <text x="120" y="22">A</text>
+    <text x="32" y="192">B</text>
+    <text x="118" y="192">H</text>
+    <text x="142" y="192">K</text>
+    <text x="285" y="192">C</text>
+  </g>
+</svg>

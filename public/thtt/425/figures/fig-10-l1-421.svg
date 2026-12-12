@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" font-family="serif" font-size="14">
+  <rect width="300" height="200" fill="#ffffff"/>
+  <g stroke="#1b6b93" stroke-width="1.5" fill="none">
+    <!-- 3 horizontal interfaces L', K', I' -->
+    <line x1="30" y1="45" x2="265" y2="45"/>
+    <line x1="30" y1="100" x2="265" y2="100"/>
+    <line x1="30" y1="145" x2="265" y2="145"/>
+    <!-- Vertical dashed line through A, I', K', D, L' -->
+    <line x1="215" y1="25" x2="215" y2="178" stroke-dasharray="4,3"/>
+    <!-- Depth arrows l3 and l2 -->
+    <line x1="120" y1="47" x2="120" y2="98"/>
+    <polyline points="116,53 120,46 124,53"/>
+    <polyline points="116,92 120,99 124,92"/>
+    <line x1="150" y1="102" x2="150" y2="143"/>
+    <polyline points="146,108 150,101 154,108"/>
+    <polyline points="146,137 150,144 154,137"/>
+  </g>
+  <g fill="#1b6b93">
+    <circle cx="215" cy="72" r="3"/>
+    <circle cx="215" cy="175" r="3"/>
+  </g>
+  <g fill="#1b6b93">
+    <text x="115" y="34">không khí</text>
+    <text x="45" y="36" font-style="italic">n<tspan dy="3" font-size="10">4</tspan></text>
+    <text x="45" y="76" font-style="italic">n<tspan dy="3" font-size="10">3</tspan></text>
+    <text x="45" y="128" font-style="italic">n<tspan dy="3" font-size="10">2</tspan></text>
+    <text x="45" y="176" font-style="italic">n<tspan dy="3" font-size="10">1</tspan></text>
+    <text x="126" y="76" font-style="italic">l<tspan dy="3" font-size="10">3</tspan></text>
+    <text x="156" y="128" font-style="italic">l<tspan dy="3" font-size="10">2</tspan></text>
+    <text x="225" y="38" font-style="italic">L'</text>
+    <text x="225" y="77" font-style="italic">D</text>
+    <text x="225" y="116" font-style="italic">K'</text>
+    <text x="225" y="160" font-style="italic">I'</text>
+    <text x="225" y="182" font-style="italic">A</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" font-family="serif" font-size="14">
+  <rect width="320" height="260" fill="#ffffff"/>
+  <g stroke="#1b6b93" stroke-width="1.4" fill="none">
+    <!-- Triangle ABC: A=(158,32), B=(55,220), C=(260,220), M=(157.5,220) -->
+    <polygon points="158,32 55,220 260,220"/>
+    <!-- Median AM -->
+    <line x1="158" y1="32" x2="157.5" y2="220"/>
+    <!-- D on AB=(106,127), CD intersects AM at E=(157.8,158) -->
+    <line x1="106" y1="127" x2="260" y2="220"/>
+    <!-- Ray Ex cutting AC at I=(214,135) -->
+    <line x1="157.8" y1="158" x2="268" y2="113"/>
+    <!-- Circle through B, M, E, D (center ~(106,182), r=62) -->
+    <circle cx="106" cy="182" r="62"/>
+    <!-- Circle through A, D, E, I (center ~(159,97), r=65) -->
+    <circle cx="159" cy="97" r="65"/>
+  </g>
+  <g fill="#1b6b93" font-style="italic">
+    <text x="154" y="24">A</text>
+    <text x="44" y="236">B</text>
+    <text x="152" y="238">M</text>
+    <text x="264" y="236">C</text>
+    <text x="90" y="124">D</text>
+    <text x="142" y="168">E</text>
+    <text x="220" y="148">I</text>
+    <text x="272" y="114">x</text>
+  </g>
+</svg>

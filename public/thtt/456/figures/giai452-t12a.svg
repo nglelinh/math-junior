@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 215" width="270" height="215">
+  <style>
+    .line { stroke: #1d3557; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1d3557; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .aux { stroke: #457b9d; stroke-width: 1.3; fill: none; }
+    .red { stroke: #c1121f; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1d3557; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 14px; fill: #111; }
+    .num { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #111; }
+    .cell { stroke: #1d3557; stroke-width: 1.4; fill: #ffffff; }
+    .empty { stroke: #1d3557; stroke-width: 1.4; fill: #f1faee; }
+  </style>
+  <polygon points="158.0,72.0 105.0,156.0 178.0,156.0" class="line"/>
+  <line x1="178.0" y1="156.0" x2="232.0" y2="156.0" class="line"/>
+  <line x1="66.0" y1="36.0" x2="140.0" y2="198.0" class="red"/>
+  <line x1="66.0" y1="36.0" x2="232.0" y2="156.0" class="aux"/>
+  <line x1="140.0" y1="198.0" x2="232.0" y2="156.0" class="aux"/>
+  <line x1="66.0" y1="36.0" x2="105.0" y2="156.0" class="aux"/>
+  <line x1="140.0" y1="198.0" x2="242.0" y2="108.0" class="aux"/>
+  <line x1="105.0" y1="156.0" x2="242.0" y2="108.0" class="dash"/>
+  <line x1="178.0" y1="156.0" x2="72.0" y2="82.0" class="dash"/>
+  <circle cx="158.0" cy="72.0" r="2.3" class="pt"/>
+  <circle cx="105.0" cy="156.0" r="2.3" class="pt"/>
+  <circle cx="178.0" cy="156.0" r="2.3" class="pt"/>
+  <circle cx="232.0" cy="156.0" r="2.3" class="pt"/>
+  <circle cx="66.0" cy="36.0" r="2.3" class="pt"/>
+  <circle cx="140.0" cy="198.0" r="2.3" class="pt"/>
+  <circle cx="103.0" cy="117.0" r="2.3" class="pt"/>
+  <circle cx="242.0" cy="108.0" r="2.3" class="pt"/>
+  <circle cx="72.0" cy="82.0" r="2.3" class="pt"/>
+  <text x="158.0" y="64.0" class="lbl">A</text>
+  <text x="90.0" y="166.0" class="lbl">B</text>
+  <text x="176.0" y="172.0" class="lbl">C</text>
+  <text x="236.0" y="162.0" class="num">A1</text>
+  <text x="56.0" y="28.0" class="num">Ab</text>
+  <text x="138.0" y="210.0" class="num">Ac</text>
+  <text x="88.0" y="120.0" class="num">Aa</text>
+  <text x="245.0" y="104.0" class="lbl">B'</text>
+  <text x="56.0" y="82.0" class="lbl">C'</text>
+  <text x="174.0" y="146.0" class="num">B0</text>
+  <text x="124.0" y="98.0" class="num">C0</text>
+</svg>

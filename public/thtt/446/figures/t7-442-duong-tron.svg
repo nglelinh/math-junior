@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300" height="210">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.5; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <!-- Circle (O): center(162,102), R=68 -->
+  <circle cx="162" cy="102" r="68" class="accent"/>
+  <!-- Circle (S) circumcircle of AOB: center(118,102), r=52 -->
+  <circle cx="118" cy="102" r="52" class="accent"/>
+  <!-- A(128,42), B(95,152), C(225,152) -->
+  <polygon points="128,42 95,152 225,152" class="line"/>
+  <!-- M on AC cap (S): (162,80), N on BC cap (S): (140,152) -->
+  <line x1="162" y1="80" x2="140" y2="152" class="thin"/>
+  <line x1="162" y1="102" x2="128" y2="42" class="thin"/>
+  <line x1="162" y1="102" x2="95" y2="152" class="thin"/>
+  <line x1="118" y1="102" x2="180" y2="132" class="red"/>
+  <line x1="162" y1="80" x2="180" y2="132" class="thin"/>
+  <circle cx="162" cy="102" r="2.2" class="dot"/>
+  <circle cx="118" cy="102" r="2.2" class="dot"/>
+  <circle cx="180" cy="132" r="2.2" class="dot"/>
+  <text x="122" y="34" class="lbl">A</text>
+  <text x="82" y="162" class="lbl">B</text>
+  <text x="230" y="160" class="lbl">C</text>
+  <text x="166" y="76" class="lbl">M</text>
+  <text x="136" y="168" class="lbl">N</text>
+  <text x="168" y="106" class="lbl">O</text>
+  <text x="106" y="114" class="lbl">S</text>
+  <text x="184" y="138" class="lbl">K</text>
+
+</svg>

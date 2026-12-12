@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 310" font-family="serif" font-size="13">
+  <rect width="350" height="310" fill="#ffffff"/>
+  <g stroke="#b83b7a" stroke-width="1.2" fill="none">
+    <circle cx="175.0" cy="155.0" r="120.0"/>
+    <!-- Main triangle ABC -->
+    <polygon points="137.9,40.9 57.6,179.9 289.1,192.1" stroke-width="1.6"/>
+    <!-- Triangles APS, BNR, CMQ -->
+    <polygon points="137.9,40.9 185.5,274.5 85.8,235.3" fill="#f8d7e8" fill-opacity="0.25"/>
+    <polygon points="57.6,179.9 287.8,114.0 80.4,81.1" fill="#f8d7e8" fill-opacity="0.25"/>
+    <polygon points="289.1,192.1 124.3,263.8 272.1,84.5" fill="#f8d7e8" fill-opacity="0.25"/>
+    <!-- Triangle IA IB IC -->
+    <polygon points="132.7,211.7 109.9,124.8 248.8,169.9" stroke="#1b6b93" stroke-width="1.5"/>
+  </g>
+  <g fill="#b83b7a">
+    <circle cx="175.0" cy="155.0" r="2.3"/>
+    <circle cx="132.7" cy="211.7" r="2.5" fill="#1b6b93"/>
+    <circle cx="109.9" cy="124.8" r="2.5" fill="#1b6b93"/>
+    <circle cx="248.8" cy="169.9" r="2.5" fill="#1b6b93"/>
+  </g>
+  <g fill="#b83b7a" font-style="italic">
+    <text x="132.9" y="32.9">A</text>
+    <text x="41.6" y="184.9">B</text>
+    <text x="297.1" y="198.1">C</text>
+    <text x="65.4" y="77.1">R</text>
+    <text x="70.8" y="245.3">S</text>
+    <text x="110.3" y="279.8">M</text>
+    <text x="181.5" y="290.5">P</text>
+    <text x="278.1" y="80.5">Q</text>
+    <text x="295.8" y="116.0">N</text>
+    <text x="180.0" y="151.0">O</text>
+    <text x="126.7" y="225.7" fill="#1b6b93">I<tspan dy="3" font-size="9">A</tspan></text>
+    <text x="99.9" y="118.8" fill="#1b6b93">I<tspan dy="3" font-size="9">B</tspan></text>
+    <text x="254.8" y="173.9" fill="#1b6b93">I<tspan dy="3" font-size="9">C</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(198,40,40,0.12); stroke: #c62828; stroke-width: 1.5; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="280" height="250" fill="#ffffff"/>
+
+  <polygon points="55,80 175,80 175,200 55,200" class="line"/>
+  <polyline points="55,80 105,35 225,35 225,155 175,200" class="line"/>
+  <line x1="175" y1="80" x2="225" y2="35" class="line"/>
+  <line x1="105" y1="35" x2="105" y2="155" class="dash"/>
+  <line x1="105" y1="155" x2="55" y2="200" class="dash"/>
+  <line x1="105" y1="155" x2="225" y2="155" class="dash"/>
+  <!-- A'B and AC -->
+  <line x1="55" y1="200" x2="105" y2="35" class="line"/>
+  <line x1="55" y1="80" x2="225" y2="35" class="line"/>
+  <!-- M on A'B (t=0.45 from A'): (77.5, 125.7), H on AB (t=0.45): (77.5, 59.7), N on AC (t=0.45): (131.5, 59.7) -->
+  <line x1="77.5" y1="125.7" x2="77.5" y2="59.7" class="dash"/>
+  <line x1="77.5" y1="59.7" x2="131.5" y2="59.7" class="line"/>
+  <line x1="77.5" y1="125.7" x2="131.5" y2="59.7" class="accent"/>
+  <text x="38" y="84" class="lbl">A</text>
+  <text x="95" y="28" class="lbl">B</text>
+  <text x="230" y="38" class="lbl">C</text>
+  <text x="180" y="92" class="lbl">D</text>
+  <text x="36" y="212" class="lbl">A&#x2032;</text>
+  <text x="112" y="152" class="lbl">B&#x2032;</text>
+  <text x="230" y="160" class="lbl">C&#x2032;</text>
+  <text x="176" y="216" class="lbl">D&#x2032;</text>
+  <text x="60" y="132" class="lbl">M</text>
+  <text x="60" y="58" class="lbl">H</text>
+  <text x="132" y="54" class="lbl">N</text>
+
+</svg>

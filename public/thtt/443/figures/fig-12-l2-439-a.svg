@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170" width="240" height="170">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .rm { font-style: normal; }
+    .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .cir { stroke: #0369a1; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e293b; }
+    .vec { stroke: #be123c; stroke-width: 1.7; fill: none; }
+  </style>
+
+  <defs>
+    <marker id="ar1" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <polygon points="0,0 8,3.5 0,7" fill="#be123c"/>
+    </marker>
+  </defs>
+  <circle cx="45" cy="85" r="3" class="pt"/>
+  <line x1="45" y1="85" x2="110" y2="30" class="vec" marker-end="url(#ar1)"/>
+  <line x1="45" y1="85" x2="110" y2="140" class="vec" marker-end="url(#ar1)"/>
+  <line x1="45" y1="85" x2="105" y2="85" class="vec" marker-end="url(#ar1)"/>
+  <line x1="45" y1="85" x2="190" y2="85" class="vec" marker-end="url(#ar1)"/>
+  <line x1="110" y1="30" x2="175" y2="85" class="dash"/>
+  <line x1="110" y1="140" x2="175" y2="85" class="dash"/>
+  <text x="28" y="90">C</text>
+  <text x="108" y="22">F⃗_B</text>
+  <text x="108" y="158">F⃗_D</text>
+  <text x="104" y="76">F⃗_A</text>
+  <text x="196" y="90">F⃗</text>
+
+</svg>

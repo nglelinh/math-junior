@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" width="100%" style="max-width:420px;height:auto;display:block;margin:0 auto;">
+  <style>
+    .line { stroke: #1a365d; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2b6cb0; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #4a5568; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .arc { stroke: #c53030; stroke-width: 1.3; fill: none; }
+    .pt { fill: #1a365d; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #1a202c; }
+    .vec { stroke: #c53030; stroke-width: 2; fill: none; }
+    .fill-box { fill: #edf2f7; stroke: #1a365d; stroke-width: 1.6; }
+  </style>
+  <line x1="30" y1="40" x2="310" y2="40" class="line"/>
+  <line x1="40" y1="55" x2="300" y2="55" class="dash"/>
+  <line x1="45" y1="75" x2="295" y2="75" class="dash"/>
+  <line x1="40" y1="100" x2="300" y2="100" class="dash"/>
+  <line x1="45" y1="130" x2="295" y2="130" class="dash"/>
+  <ellipse cx="185" cy="115" rx="18" ry="42" transform="rotate(-26 185 115)" class="fill-box"/>
+  <line x1="85.0" y1="165.0" x2="168.0" y2="77.0" class="line"/>
+  <line x1="85.0" y1="165.0" x2="202.0" y2="153.0" class="line"/>
+  <line x1="85.0" y1="165.0" x2="265.0" y2="40.0" class="aux"/>
+  <line x1="185.0" y1="40.0" x2="185.0" y2="115.0" class="vec"/>
+  <text x="192.0" y="85.0" class="lbl">h</text>
+  <text x="238.0" y="54.0" class="lbl">α</text>
+</svg>

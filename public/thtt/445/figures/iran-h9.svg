@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 175" width="380" height="175">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.7; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.6; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <line x1="15" y1="145" x2="365" y2="145" class="line"/>
+  <!-- Circles omega1, gamma1 (right), omega2, gamma2 (mid), omega3 (left) -->
+  <circle cx="290" cy="96" r="56" class="red"/>
+  <circle cx="290" cy="128" r="29" class="red"/>
+  <circle cx="195" cy="118" r="32" class="red"/>
+  <circle cx="195" cy="134" r="18" class="red"/>
+  <circle cx="122" cy="132" r="16" class="red"/>
+  <circle cx="122" cy="141" r="9" class="red"/>
+  <!-- Common external tangents meeting on l at X, Z, Y -->
+  <line x1="25" y1="145" x2="310" y2="35" class="thin"/>
+  <line x1="55" y1="145" x2="325" y2="38" class="thin"/>
+  <line x1="55" y1="145" x2="320" y2="96" class="thin"/>
+  <line x1="95" y1="145" x2="295" y2="41" class="thin"/>
+  <line x1="95" y1="145" x2="310" y2="100" class="thin"/>
+  <text x="22" y="162" class="lbl">Y</text>
+  <text x="52" y="162" class="lbl">Z</text>
+  <text x="90" y="162" class="lbl">X</text>
+  <text x="108" y="162" class="lbl">B&#8323;</text>
+  <text x="130" y="162" class="lbl">A&#8323;</text>
+  <text x="172" y="162" class="lbl">B&#8322;</text>
+  <text x="208" y="162" class="lbl">A&#8322;</text>
+  <text x="255" y="162" class="lbl">B&#8321;</text>
+  <text x="312" y="162" class="lbl">A&#8321;</text>
+  <text x="352" y="138" class="lbl">l</text>
+  <text x="345" y="68" class="lbl">&#969;&#8321;</text>
+  <text x="322" y="122" class="lbl">&#947;&#8321;</text>
+  <text x="225" y="92" class="lbl">&#969;&#8322;</text>
+  <text x="214" y="134" class="lbl">&#947;&#8322;</text>
+  <text x="104" y="114" class="lbl">&#969;&#8323;</text>
+
+</svg>

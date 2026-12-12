@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" font-family="serif" font-size="14">
+  <rect width="360" height="320" fill="#ffffff"/>
+  <g stroke="#1b6b93" stroke-width="1.4" fill="none">
+    <!-- Circle (O) diameter CD -->
+    <circle cx="115" cy="200" r="68"/>
+    <!-- Base AB -->
+    <line x1="40" y1="268" x2="310" y2="268"/>
+    <!-- Diameter CD -->
+    <line x1="115" y1="132" x2="115" y2="268"/>
+    <!-- Line AK through C -->
+    <line x1="40" y1="268" x2="178" y2="42"/>
+    <!-- Line KB -->
+    <line x1="178" y1="42" x2="310" y2="268"/>
+    <!-- Line CB -->
+    <line x1="115" y1="132" x2="310" y2="268"/>
+    <!-- Line EP perp KB -->
+    <line x1="60" y1="238" x2="234" y2="138"/>
+    <!-- Line KM through F -->
+    <line x1="178" y1="42" x2="152" y2="257"/>
+    <!-- Line EB -->
+    <line x1="60" y1="238" x2="310" y2="268"/>
+    <!-- Line EM -->
+    <line x1="60" y1="238" x2="152" y2="257"/>
+    <!-- Right angle marks at P and M -->
+    <polyline points="225,143 220,134 229,129"/>
+    <polyline points="145,250 153,246 157,254"/>
+  </g>
+  <g fill="#1b6b93">
+    <circle cx="115" cy="200" r="2.2"/>
+    <circle cx="115" cy="132" r="2.2"/>
+    <circle cx="115" cy="268" r="2.2"/>
+    <circle cx="40" cy="268" r="2.2"/>
+    <circle cx="310" cy="268" r="2.2"/>
+    <circle cx="178" cy="42" r="2.2"/>
+    <circle cx="60" cy="238" r="2.2"/>
+    <circle cx="164" cy="178" r="2.2"/>
+    <circle cx="152" cy="257" r="2.2"/>
+    <circle cx="234" cy="138" r="2.2"/>
+  </g>
+  <g fill="#1b6b93" font-style="italic">
+    <text x="172" y="34">K</text>
+    <text x="100" y="128">C</text>
+    <text x="121" y="205">O</text>
+    <text x="169" y="171">F</text>
+    <text x="239" y="135">P</text>
+    <text x="45" y="242">E</text>
+    <text x="30" y="284">A</text>
+    <text x="110" y="286">D</text>
+    <text x="157" y="264">M</text>
+    <text x="313" y="282">B</text>
+  </g>
+</svg>

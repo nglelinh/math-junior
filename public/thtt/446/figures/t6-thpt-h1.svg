@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 195" width="300" height="195">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.5; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <!-- B(35,165), C(175,165), A(152,42), B2(68,62), C2(275,24) -->
+  <polygon points="152,42 35,165 175,165" class="line"/>
+  <line x1="68" y1="62" x2="275" y2="24" class="red"/>
+  <!-- A0(80,165), A1(135,165), B0(164,108), B1(169,135), C0(82,115), C1(102,94) -->
+  <line x1="152" y1="42" x2="80" y2="165" class="thin"/>
+  <line x1="152" y1="42" x2="135" y2="165" class="thin"/>
+  <line x1="35" y1="165" x2="164" y2="108" class="thin"/>
+  <line x1="35" y1="165" x2="169" y2="135" class="thin"/>
+  <line x1="175" y1="165" x2="82" y2="115" class="thin"/>
+  <line x1="175" y1="165" x2="102" y2="94" class="thin"/>
+  <!-- A0B0 and A1B1 meet at C2; A0C0 and A1C1 meet at B2 -->
+  <line x1="80" y1="165" x2="275" y2="24" class="accent"/>
+  <line x1="135" y1="165" x2="275" y2="24" class="accent"/>
+  <line x1="80" y1="165" x2="68" y2="62" class="accent"/>
+  <line x1="135" y1="165" x2="68" y2="62" class="accent"/>
+  <text x="148" y="34" class="lbl">A</text>
+  <text x="22" y="176" class="lbl">B</text>
+  <text x="176" y="176" class="lbl">C</text>
+  <text x="72" y="182" class="lbl">A&#8320;</text>
+  <text x="128" y="182" class="lbl">A&#8321;</text>
+  <text x="170" y="106" class="lbl">B&#8320;</text>
+  <text x="176" y="138" class="lbl">B&#8321;</text>
+  <text x="64" y="114" class="lbl">C&#8320;</text>
+  <text x="86" y="92" class="lbl">C&#8321;</text>
+  <text x="50" y="64" class="lbl">B&#8322;</text>
+  <text x="275" y="18" class="lbl">C&#8322;</text>
+
+</svg>

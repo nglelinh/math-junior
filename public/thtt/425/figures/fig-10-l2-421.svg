@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" font-family="serif" font-size="14">
+  <rect width="240" height="240" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1b6b93"/>
+    </marker>
+  </defs>
+  <g stroke="#1b6b93" stroke-width="1.5" fill="none">
+    <!-- Ceiling -->
+    <line x1="35" y1="28" x2="120" y2="28"/>
+    <line x1="45" y1="28" x2="40" y2="20"/>
+    <line x1="60" y1="28" x2="55" y2="20"/>
+    <line x1="75" y1="28" x2="70" y2="20"/>
+    <line x1="90" y1="28" x2="85" y2="20"/>
+    <line x1="105" y1="28" x2="100" y2="20"/>
+    <!-- Vertical reference line -->
+    <line x1="75" y1="28" x2="75" y2="175" stroke-dasharray="4,3"/>
+    <!-- Pendulum string from (75,28) to bob (135,132) -->
+    <line x1="75" y1="28" x2="135" y2="132"/>
+    <!-- Vector T upward along string -->
+    <line x1="135" y1="132" x2="105" y2="80" stroke-width="2" marker-end="url(#arr)"/>
+    <!-- Vector F right -->
+    <line x1="135" y1="132" x2="195" y2="132" stroke-width="2" marker-end="url(#arr)"/>
+    <!-- Vector P down -->
+    <line x1="135" y1="132" x2="135" y2="205" stroke-width="2" marker-end="url(#arr)"/>
+    <!-- Vector P' diagonal -->
+    <line x1="135" y1="132" x2="195" y2="205" stroke-width="2" marker-end="url(#arr)"/>
+    <!-- Dashed parallelogram -->
+    <line x1="195" y1="132" x2="195" y2="205" stroke-dasharray="4,3"/>
+    <line x1="135" y1="205" x2="195" y2="205" stroke-dasharray="4,3"/>
+  </g>
+  <circle cx="135" cy="132" r="4" fill="#1b6b93"/>
+  <g fill="#1b6b93" font-style="italic">
+    <text x="115" y="84">T&#x20D7;</text>
+    <text x="202" y="136">F&#x20D7;</text>
+    <text x="128" y="224">P&#x20D7;</text>
+    <text x="198" y="224">P&#x20D7;'</text>
+  </g>
+</svg>

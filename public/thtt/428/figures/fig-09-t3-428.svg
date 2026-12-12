@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 192" width="200" height="192">
+
+  <style>
+    .line { stroke: #1a4b8c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a4b8c; stroke-width: 1.05; fill: none; }
+    .bold { stroke: #b8293d; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a4b8c; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b8293d; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a4b8c; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #1a2a44; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="48" y="18" width="26" height="26" class="line"/>
+  <rect x="74" y="18" width="26" height="26" class="line"/>
+  <rect x="100" y="18" width="26" height="26" class="line"/>
+  <rect x="126" y="18" width="26" height="26" class="line"/>
+  <rect x="22" y="44" width="26" height="26" class="line"/>
+  <rect x="48" y="44" width="26" height="26" class="line"/>
+  <rect x="74" y="44" width="26" height="26" class="line"/>
+  <rect x="100" y="44" width="26" height="26" class="line"/>
+  <rect x="126" y="44" width="26" height="26" class="line"/>
+  <rect x="152" y="44" width="26" height="26" class="line"/>
+  <rect x="22" y="70" width="26" height="26" class="line"/>
+  <rect x="48" y="70" width="26" height="26" class="line"/>
+  <rect x="74" y="70" width="26" height="26" class="line"/>
+  <rect x="100" y="70" width="26" height="26" class="line"/>
+  <rect x="126" y="70" width="26" height="26" class="line"/>
+  <rect x="152" y="70" width="26" height="26" class="line"/>
+  <rect x="22" y="96" width="26" height="26" class="line"/>
+  <rect x="48" y="96" width="26" height="26" class="line"/>
+  <rect x="74" y="96" width="26" height="26" class="line"/>
+  <rect x="100" y="96" width="26" height="26" class="line"/>
+  <rect x="126" y="96" width="26" height="26" class="line"/>
+  <rect x="152" y="96" width="26" height="26" class="line"/>
+  <rect x="22" y="122" width="26" height="26" class="line"/>
+  <rect x="48" y="122" width="26" height="26" class="line"/>
+  <rect x="74" y="122" width="26" height="26" class="line"/>
+  <rect x="100" y="122" width="26" height="26" class="line"/>
+  <rect x="126" y="122" width="26" height="26" class="line"/>
+  <rect x="152" y="122" width="26" height="26" class="line"/>
+  <rect x="48" y="148" width="26" height="26" class="line"/>
+  <rect x="74" y="148" width="26" height="26" class="line"/>
+  <rect x="100" y="148" width="26" height="26" class="line"/>
+  <rect x="126" y="148" width="26" height="26" class="line"/>
+
+</svg>

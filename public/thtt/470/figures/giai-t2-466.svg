@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+<rect width="100%" height="100%" fill="#ffffff"/>
+
+<polygon points="125.0,25.0 40.0,185.0 275.0,185.0" stroke="#0284c7" fill="none" stroke-width="1.5"/>
+<line x1="125.0" y1="25.0" x2="146.3" y2="185.0" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="40.0" y1="185.0" x2="210.0" y2="115.7" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="275.0" y1="185.0" x2="84.6" y2="101.1" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="84.6" y1="101.1" x2="210.0" y2="115.7" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="53.3" y1="159.9" x2="229.5" y2="136.4" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="147.3" y1="108.4" x2="125.0" y2="150.3" stroke="#0284c7" stroke-width="1.2"/>
+<line x1="147.3" y1="108.4" x2="179.8" y2="143.1" stroke="#0284c7" stroke-width="1.2"/>
+<circle cx="125.0" cy="25.0" r="2.2" fill="#111827"/>
+<text x="125.0" y="15.0" font-family="STIX Two Text, Times New Roman, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">A</text>
+<circle cx="40.0" cy="185.0" r="2.2" fill="#111827"/>
+<text x="28.0" y="191.0" font-family="STIX Two Text, Times New Roman, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">B</text>
+<circle cx="275.0" cy="185.0" r="2.2" fill="#111827"/>
+<text x="287.0" y="191.0" font-family="STIX Two Text, Times New Roman, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">C</text>
+<circle cx="146.3" cy="185.0" r="2.2" fill="#111827"/>
+<text x="146.3" y="201.0" font-family="STIX Two Text, Times New Roman, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">D</text>
+<circle cx="84.6" cy="101.1" r="2.2" fill="#111827"/>
+<text x="72.6" y="97.1" font-family="STIX Two Text, Times New Roman, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">E</text>
+<circle cx="210.0" cy="115.7" r="2.2" fill="#111827"/>
+<text x="222.0" y="111.7" font-family="STIX Two Text, Times New Roman, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">F</text>
+<circle cx="147.3" cy="108.4" r="2.2" fill="#111827"/>
+<text x="153.3" y="98.4" font-family="STIX Two Text, Times New Roman, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">M</text>
+<circle cx="125.0" cy="150.3" r="2.2" fill="#111827"/>
+<text x="117.0" y="164.3" font-family="STIX Two Text, Times New Roman, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">G</text>
+<circle cx="179.8" cy="143.1" r="2.2" fill="#111827"/>
+<text x="185.8" y="157.1" font-family="STIX Two Text, Times New Roman, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">H</text>
+<circle cx="53.3" cy="159.9" r="2.2" fill="#111827"/>
+<text x="41.3" y="159.9" font-family="STIX Two Text, Times New Roman, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">I</text>
+<circle cx="229.5" cy="136.4" r="2.2" fill="#111827"/>
+<text x="241.5" y="134.4" font-family="STIX Two Text, Times New Roman, serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">K</text>
+</svg>

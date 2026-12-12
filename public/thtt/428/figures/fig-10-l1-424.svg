@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 170" width="270" height="170">
+
+  <style>
+    .line { stroke: #1a4b8c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a4b8c; stroke-width: 1.05; fill: none; }
+    .bold { stroke: #b8293d; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a4b8c; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b8293d; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1a4b8c; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #1a2a44; }
+  </style>
+
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="45.0" y1="35.0" x2="235.0" y2="35.0" class="line"/>
+  <line x1="45.0" y1="135.0" x2="235.0" y2="135.0" class="line"/>
+  <line x1="45.0" y1="35.0" x2="45.0" y2="135.0" class="dash"/>
+  <line x1="120.0" y1="135.0" x2="205.0" y2="35.0" class="accent"/>
+<polyline points="45,45 55,45 55,35" class="thin"/><polyline points="45,125 55,125 55,135" class="thin"/><polyline points="118,31 126,35 118,39" class="line"/><polyline points="84,131 92,135 84,139" class="line"/><polyline points="158,83 166,80 163,89" class="accent"/>  <text x="38.0" y="28.0" class="lbl">A</text>
+  <text x="205.0" y="28.0" class="lbl">D</text>
+  <text x="38.0" y="152.0" class="lbl">B</text>
+  <text x="115.0" y="152.0" class="lbl">M</text>
+  <text x="30.0" y="88.0" class="lbl">c</text>
+  <text x="115.0" y="24.0" class="lbl">v</text>
+  <text x="80.0" y="152.0" class="lbl">v'</text>
+  <text x="168.0" y="98.0" class="lbl">v''</text>
+
+</svg>
