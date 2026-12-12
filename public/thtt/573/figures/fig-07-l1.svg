@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 210" width="310" height="210">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 2; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; }
+    .shade { fill: #cbd5e1; fill-opacity: 0.55; stroke: #334155; stroke-width: 1.4; }
+    .shade-blue { fill: #93c5fd; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .shade-warm { fill: #fca5a5; fill-opacity: 0.35; stroke: #b91c1c; stroke-width: 1.5; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12px; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="310" height="210" fill="#ffffff"/>
+  <line x1="35" y1="180" x2="290" y2="180" class="axis" marker-end="url(#arr)"/>
+  <line x1="50" y1="195" x2="50" y2="20" class="axis" marker-end="url(#arr)"/>
+  <line x1="50" y1="180" x2="170" y2="180" class="accent"/>
+  <line x1="170" y1="180" x2="240" y2="96" class="accent"/>
+  <line x1="50" y1="138" x2="205" y2="138" class="dash"/>
+  <line x1="205" y1="180" x2="205" y2="138" class="dash"/>
+  <line x1="50" y1="96" x2="240" y2="96" class="dash"/>
+  <line x1="240" y1="180" x2="240" y2="96" class="dash"/>
+  <circle cx="170.0" cy="180.0" r="2.6" class="pt"/>
+  <circle cx="205.0" cy="138.0" r="2.6" class="pt"/>
+  <circle cx="240.0" cy="96.0" r="2.6" class="pt"/>
+  <text x="68.0" y="28.0" class="sm it" text-anchor="middle">t °C</text>
+  <text x="265.0" y="196.0" class="sm it" text-anchor="middle">τ (ph)</text>
+  <text x="38.0" y="194.0" class="it" text-anchor="middle">O</text>
+  <text x="36.0" y="142.0" class="sm" text-anchor="middle">1</text>
+  <text x="36.0" y="100.0" class="sm" text-anchor="middle">2</text>
+  <text x="36.0" y="58.0" class="sm" text-anchor="middle">3</text>
+  <text x="170.0" y="196.0" class="sm" text-anchor="middle">50</text>
+  <text x="205.0" y="196.0" class="sm" text-anchor="middle">55</text>
+  <text x="240.0" y="196.0" class="sm" text-anchor="middle">60</text>
+</svg>

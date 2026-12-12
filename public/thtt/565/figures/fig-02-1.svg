@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 310" width="320" height="310">
+  <style>
+    text { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #111; }
+    .line { stroke: #111; stroke-width: 1.4; fill: none; }
+    .circle { stroke: #111; stroke-width: 1.6; fill: none; }
+    .dot { fill: #111; }
+  </style>
+  <!-- Center O=(160, 145), R=115 -->
+  <circle cx="160" cy="145" r="115" class="circle"/>
+  <!-- B=(-R*sqrt(3)/2, R/2)=(60.4, 202.5), C=(259.6, 202.5), H=(160, 202.5) -->
+  <!-- A at angle -120 deg -> (160 + 115*cos(-120), 145 + 115*sin(-120)) = (102.5, 45.4) -->
+  <!-- D on minor arc BC with DB=2DC: angle around 72 deg -> (160 + 115*cos(72), 145 + 115*sin(72)) = (195.5, 254.4) -->
+  <!-- E is foot of perpendicular from C to line BD -->
+  <!-- Line BD: B=(60.4,202.5), D=(195.5,254.4), dx=135.1, dy=51.9 -->
+  <!-- C=(259.6,202.5). Project C onto BD: t=((259.6-60.4)*135.1 + 0)/(135.1^2+51.9^2)=26911.9/20945.6=1.285 -->
+  <!-- E = (60.4 + 1.285*135.1, 202.5 + 1.285*51.9) = (234.0, 269.2) -->
+  <!-- K on AD: A=(102.5, 45.4), D=(195.5, 254.4), t=0.22 -> K=(123.0, 91.4) -->
+  <line x1="60.4" y1="202.5" x2="259.6" y2="202.5" class="line"/>
+  <line x1="160" y1="145" x2="60.4" y2="202.5" class="line"/>
+  <line x1="160" y1="145" x2="259.6" y2="202.5" class="line"/>
+  <line x1="160" y1="145" x2="160" y2="202.5" class="line"/>
+  <!-- Right angle at H -->
+  <polyline points="160,193 169,193 169,202.5" class="line"/>
+  <!-- Triangle ABC and AD, BK, BD, CD, CE, DE -->
+  <line x1="102.5" y1="45.4" x2="60.4" y2="202.5" class="line"/>
+  <line x1="102.5" y1="45.4" x2="259.6" y2="202.5" class="line"/>
+  <line x1="102.5" y1="45.4" x2="195.5" y2="254.4" class="line"/>
+  <line x1="60.4" y1="202.5" x2="123.0" y2="91.4" class="line"/>
+  <line x1="60.4" y1="202.5" x2="234.0" y2="269.2" class="line"/>
+  <line x1="195.5" y1="254.4" x2="259.6" y2="202.5" class="line"/>
+  <line x1="259.6" y1="202.5" x2="234.0" y2="269.2" class="line"/>
+  <!-- Right angle at E -->
+  <polyline points="226.5,266.3 229.4,258.8 236.9,261.7" class="line"/>
+  <!-- Points -->
+  <circle cx="160" cy="145" r="2.2" class="dot"/>
+  <circle cx="102.5" cy="45.4" r="2.2" class="dot"/>
+  <circle cx="60.4" cy="202.5" r="2.2" class="dot"/>
+  <circle cx="259.6" cy="202.5" r="2.2" class="dot"/>
+  <circle cx="160" cy="202.5" r="2.2" class="dot"/>
+  <circle cx="195.5" cy="254.4" r="2.2" class="dot"/>
+  <circle cx="234.0" cy="269.2" r="2.2" class="dot"/>
+  <circle cx="123.0" cy="91.4" r="2.2" class="dot"/>
+  <!-- Labels -->
+  <text x="95" y="37">A</text>
+  <text x="128" y="92">K</text>
+  <text x="163" y="137">O</text>
+  <text x="45" y="212">B</text>
+  <text x="155" y="220">H</text>
+  <text x="266" y="212">C</text>
+  <text x="188" y="272">D</text>
+  <text x="234" y="286">E</text>
+</svg>

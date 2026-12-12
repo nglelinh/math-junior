@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250">
+  <style>
+    text { font-family: 'Times New Roman', serif; font-size: 13px; fill: #111; }
+    .math { font-style: italic; font-size: 15px; }
+    .grid { stroke: #ccc; stroke-width: 0.7; }
+    .axis { stroke: #111; stroke-width: 1.6; }
+    .curve { stroke: #0a4b8f; stroke-width: 2; fill: none; }
+    .line { stroke: #222; stroke-width: 1.4; }
+  </style>
+  <!-- Origin O=(110, 125), scale: 50px per unit -->
+  <!-- Grid -->
+  <line x1="20" y1="25" x2="245" y2="25" class="grid"/>
+  <line x1="20" y1="75" x2="245" y2="75" class="grid"/>
+  <line x1="20" y1="175" x2="245" y2="175" class="grid"/>
+  <line x1="20" y1="225" x2="245" y2="225" class="grid"/>
+  <line x1="60" y1="15" x2="60" y2="235" class="grid"/>
+  <line x1="160" y1="15" x2="160" y2="235" class="grid"/>
+  <line x1="210" y1="15" x2="210" y2="235" class="grid"/>
+  <!-- Axes -->
+  <line x1="20" y1="125" x2="248" y2="125" class="axis"/>
+  <polygon points="248,125 240,121 240,129" fill="#111"/>
+  <line x1="110" y1="238" x2="110" y2="12" class="axis"/>
+  <polygon points="110,12 106,20 114,20" fill="#111"/>
+  <!-- Horizontal line f = m at y_val = 0.65 -> py = 125 - 32.5 = 92.5 -->
+  <line x1="20" y1="92.5" x2="245" y2="92.5" class="line"/>
+  <!-- Curve f(y) = 4y^3 - 3y for y in [-1.14, 1.14] -->
+  <!-- px = 110 + 50*y, py = 125 - 50*(4y^3 - 3y) -->
+  <path class="curve" d="
+    M 53,245.6
+    L 55,225.0
+    L 60,175.0
+    L 65,135.4
+    L 70,106.0
+    L 75,86.2
+    L 80,75.6
+    L 85,75.0
+    L 90,82.8
+    L 95,97.4
+    L 100,115.6
+    L 110,125.0
+    L 120,134.4
+    L 125,152.6
+    L 130,167.2
+    L 135,175.0
+    L 140,174.4
+    L 145,163.8
+    L 150,144.0
+    L 155,114.6
+    L 160,75.0
+    L 165,25.0
+    L 167,4.4"/>
+  <!-- Labels -->
+  <text x="97" y="139">0</text>
+  <text x="163" y="139">1</text>
+  <text x="213" y="139">2</text>
+  <text x="43" y="139">-1</text>
+  <text x="97" y="79">1</text>
+  <text x="97" y="29">2</text>
+  <text x="92" y="179">-1</text>
+  <text x="92" y="229">-2</text>
+  <text x="172" y="84" class="math">f = m</text>
+  <text x="122" y="205" class="math">f(y) = 4y³ − 3y</text>
+</svg>

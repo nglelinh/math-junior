@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+  <style>
+    text { font-family: 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #111; }
+    .line { stroke: #111; stroke-width: 1.15; fill: none; }
+    .circle { stroke: #111; stroke-width: 1.3; fill: none; }
+    .dot { fill: #111; }
+  </style>
+  <!-- Triangle ABC: A=(175, 25), B=(40, 225), C=(265, 225) -->
+  <!-- Midpoints: M=(152.5, 225), N=(220, 125), P=(107.5, 125) -->
+  <polygon points="175,25 40,225 265,225" class="line"/>
+  <polygon points="152.5,225 220,125 107.5,125" class="line"/>
+  <!-- Nine-point circle (MNP): center E approx (164, 165), r=62 -->
+  <circle cx="164" cy="165" r="62" class="circle"/>
+  <!-- B' on AC and (MNP): approx (225, 166) -->
+  <!-- C' on AB and (MNP): approx (102, 134) -->
+  <!-- Lines BB' and CC' -->
+  <line x1="40" y1="225" x2="225" y2="166" class="line"/>
+  <line x1="265" y1="225" x2="102" y2="134" class="line"/>
+  <!-- Y on (MNP) and BB': approx (120, 199) -->
+  <!-- Z on (MNP) and CC': approx (212, 196) -->
+  <line x1="152.5" y1="225" x2="120" y2="199" class="line"/>
+  <line x1="152.5" y1="225" x2="212" y2="196" class="line"/>
+  <!-- O (orthocenter of MNP), K, L, E -->
+  <line x1="107.5" y1="125" x2="212" y2="196" class="line"/>
+  <line x1="220" y1="125" x2="120" y2="199" class="line"/>
+  <line x1="107.5" y1="125" x2="164" y2="165" class="line"/>
+  <line x1="220" y1="125" x2="164" y2="165" class="line"/>
+  <!-- Dots -->
+  <circle cx="175" cy="25" r="2" class="dot"/>
+  <circle cx="40" cy="225" r="2" class="dot"/>
+  <circle cx="265" cy="225" r="2" class="dot"/>
+  <circle cx="152.5" cy="225" r="2" class="dot"/>
+  <circle cx="220" cy="125" r="2" class="dot"/>
+  <circle cx="107.5" cy="125" r="2" class="dot"/>
+  <circle cx="164" cy="165" r="2" class="dot"/>
+  <circle cx="225" cy="166" r="2" class="dot"/>
+  <circle cx="102" cy="134" r="2" class="dot"/>
+  <circle cx="120" cy="199" r="2" class="dot"/>
+  <circle cx="212" cy="196" r="2" class="dot"/>
+  <circle cx="156" cy="182" r="2" class="dot"/>
+  <circle cx="145" cy="144" r="2" class="dot"/>
+  <!-- Labels -->
+  <text x="174" y="18">A</text>
+  <text x="27" y="232">B</text>
+  <text x="270" y="232">C</text>
+  <text x="148" y="242">M</text>
+  <text x="225" y="124">N</text>
+  <text x="97" y="121">P</text>
+  <text x="168" y="160">E</text>
+  <text x="230" y="170">B'</text>
+  <text x="86" y="138">C'</text>
+  <text x="108" y="212">Y</text>
+  <text x="216" y="209">Z</text>
+  <text x="159" y="196">L</text>
+  <text x="146" y="139">O</text>
+  <text x="130" y="136">K</text>
+</svg>

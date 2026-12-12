@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200" width="350" height="200">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 2; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; }
+    .shade { fill: #cbd5e1; fill-opacity: 0.55; stroke: #334155; stroke-width: 1.4; }
+    .shade-blue { fill: #93c5fd; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .shade-warm { fill: #fca5a5; fill-opacity: 0.35; stroke: #b91c1c; stroke-width: 1.5; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12px; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="350" height="200" fill="#ffffff"/>
+  <line x1="30.0" y1="165" x2="320.0" y2="165" class="line"/>
+  <line x1="35.0" y1="165" x2="65.0" y2="60" class="line"/>
+  <line x1="315.0" y1="165" x2="285.0" y2="60" class="line"/>
+  <path d="M 65.0 60.0 L 68.7 65.6 L 72.3 71.0 L 76.0 76.1 L 79.7 81.2 L 83.3 86.0 L 87.0 90.6 L 90.7 95.0 L 94.3 99.3 L 98.0 103.4 L 101.7 107.2 L 105.3 110.9 L 109.0 114.4 L 112.7 117.7 L 116.3 120.8 L 120.0 123.8 L 123.7 126.5 L 127.3 129.0 L 131.0 131.4 L 134.7 133.6 L 138.3 135.6 L 142.0 137.3 L 145.7 139.0 L 149.3 140.4 L 153.0 141.6 L 156.7 142.6 L 160.3 143.5 L 164.0 144.2 L 167.7 144.6 L 171.3 144.9 L 175.0 145.0 L 178.7 144.9 L 182.3 144.6 L 186.0 144.2 L 189.7 143.5 L 193.3 142.6 L 197.0 141.6 L 200.7 140.4 L 204.3 139.0 L 208.0 137.3 L 211.7 135.6 L 215.3 133.6 L 219.0 131.4 L 222.7 129.0 L 226.3 126.5 L 230.0 123.8 L 233.7 120.8 L 237.3 117.7 L 241.0 114.4 L 244.7 110.9 L 248.3 107.2 L 252.0 103.4 L 255.7 99.3 L 259.3 95.0 L 263.0 90.6 L 266.7 86.0 L 270.3 81.2 L 274.0 76.1 L 277.7 71.0 L 281.3 65.6 L 285.0 60.0" class="accent"/>
+  <line x1="65.0" y1="165" x2="65.0" y2="60.0" class="thin"/>
+  <text x="65.0" y="52.0" class="sm it" text-anchor="middle">B</text>
+  <text x="65.0" y="180.0" class="sm it" text-anchor="middle">B'</text>
+  <line x1="92.5" y1="165" x2="92.5" y2="97.2" class="thin"/>
+  <text x="92.5" y="89.2" class="sm it" text-anchor="middle">Q</text>
+  <text x="92.5" y="180.0" class="sm it" text-anchor="middle">Q'</text>
+  <line x1="120.0" y1="165" x2="120.0" y2="123.8" class="thin"/>
+  <text x="120.0" y="115.8" class="sm it" text-anchor="middle">P</text>
+  <text x="120.0" y="180.0" class="sm it" text-anchor="middle">P'</text>
+  <line x1="147.5" y1="165" x2="147.5" y2="139.7" class="thin"/>
+  <text x="147.5" y="131.7" class="sm it" text-anchor="middle">H</text>
+  <text x="147.5" y="180.0" class="sm it" text-anchor="middle">H'</text>
+  <line x1="175.0" y1="165" x2="175.0" y2="145.0" class="thin"/>
+  <text x="175.0" y="137.0" class="sm it" text-anchor="middle">C</text>
+  <text x="175.0" y="180.0" class="sm it" text-anchor="middle">O</text>
+  <line x1="202.5" y1="165" x2="202.5" y2="139.7" class="thin"/>
+  <text x="202.5" y="131.7" class="sm it" text-anchor="middle">I</text>
+  <text x="202.5" y="180.0" class="sm it" text-anchor="middle">I'</text>
+  <line x1="230.0" y1="165" x2="230.0" y2="123.8" class="thin"/>
+  <text x="230.0" y="115.8" class="sm it" text-anchor="middle">J</text>
+  <text x="230.0" y="180.0" class="sm it" text-anchor="middle">J'</text>
+  <line x1="257.5" y1="165" x2="257.5" y2="97.2" class="thin"/>
+  <text x="257.5" y="89.2" class="sm it" text-anchor="middle">K</text>
+  <text x="257.5" y="180.0" class="sm it" text-anchor="middle">K'</text>
+  <line x1="285.0" y1="165" x2="285.0" y2="60.0" class="thin"/>
+  <text x="285.0" y="52.0" class="sm it" text-anchor="middle">A</text>
+  <text x="285.0" y="180.0" class="sm it" text-anchor="middle">A'</text>
+</svg>

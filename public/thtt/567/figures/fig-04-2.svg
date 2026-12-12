@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230" width="340" height="230">
+  <rect width="340" height="230" fill="#ffffff" rx="6"/>
+  <line x1="20.0" y1="185.0" x2="320.0" y2="185.0" stroke="#1e293b" stroke-width="1.4" stroke-linecap="round"/>
+  <polygon points="320.0,185.0 313.6,187.7 313.6,182.3" fill="#1e293b" stroke="#1e293b" stroke-width="0.8" stroke-linejoin="round"/>
+  <line x1="145.0" y1="215.0" x2="145.0" y2="18.0" stroke="#1e293b" stroke-width="1.4" stroke-linecap="round"/>
+  <polygon points="145.0,18.0 147.7,24.4 142.3,24.4" fill="#1e293b" stroke="#1e293b" stroke-width="0.8" stroke-linejoin="round"/>
+  <text x="312.0" y="200.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">x</text>
+  <text x="133.0" y="26.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">y</text>
+  <text x="155.0" y="179.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">O</text>
+  <polyline points="63.4,65.0 65.0,70.8 66.7,76.4 68.3,81.9 69.9,87.3 71.6,92.6 73.2,97.8 74.8,102.8 76.5,107.8 78.1,112.6 79.7,117.3 81.4,121.9 83.0,126.4 84.6,130.7 86.2,135.0 87.9,139.1 89.5,143.1 91.1,147.0 92.8,150.7 94.4,154.4 96.0,157.9 97.7,161.4 99.3,164.7 100.9,167.9 102.6,171.0 104.2,173.9 105.8,176.8 107.5,179.5 109.1,182.1 110.7,184.6 112.4,183.0 114.0,180.8 115.6,178.6 117.3,176.6 118.9,174.7 120.5,172.9 122.2,171.2 123.8,169.6 125.4,168.2 127.0,166.8 128.7,165.6 130.3,164.5 131.9,163.5 133.6,162.6 135.2,161.9 136.8,161.3 138.5,160.7 140.1,160.3 141.7,160.0 143.4,159.9 145.0,159.8 146.6,159.9 148.3,160.0 149.9,160.3 151.5,160.7 153.2,161.3 154.8,161.9 156.4,162.6 158.1,163.5 159.7,164.5 161.3,165.6 163.0,166.8 164.6,168.2 166.2,169.6 167.8,171.2 169.5,172.9 171.1,174.7 172.7,176.6 174.4,178.6 176.0,180.8 177.6,183.0 179.3,184.6 180.9,182.1 182.5,179.5 184.2,176.8 185.8,173.9 187.4,171.0 189.1,167.9 190.7,164.7 192.3,161.4 194.0,157.9 195.6,154.4 197.2,150.7 198.9,147.0 200.5,143.1 202.1,139.1 203.8,135.0 205.4,130.7 207.0,126.4 208.6,121.9 210.3,117.3 211.9,112.6 213.5,107.8 215.2,102.8 216.8,97.8 218.4,92.6 220.1,87.3 221.7,81.9 223.3,76.4 225.0,70.8 226.6,65.0" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="22.6,55.4 83.8,185.0 213.0,185.0 274.2,55.4" fill="none" stroke="#0f766e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="83.8" y="201.0" font-family="Georgia, 'Times New Roman', serif" font-size="10" font-style="italic" text-anchor="middle" fill="#0f172a">n−3</text>
+  <text x="114.4" y="201.0" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-style="italic" text-anchor="middle" fill="#0f172a">x₁</text>
+  <text x="175.6" y="201.0" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-style="italic" text-anchor="middle" fill="#0f172a">x₂</text>
+  <text x="213.0" y="201.0" font-family="Georgia, 'Times New Roman', serif" font-size="10" font-style="italic" text-anchor="middle" fill="#0f172a">n+2</text>
+</svg>

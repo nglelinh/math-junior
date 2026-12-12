@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+  <rect width="260" height="190" fill="#ffffff"/>
+  <polygon points="81.8,47.5 183.0,52.0 198.0,136.7 65.0,142.5" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="81.8" y1="47.5" x2="198.0" y2="136.7" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="183.0" y1="52.0" x2="65.0" y2="142.5" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="81.8" cy="47.5" r="2.0" fill="#0f172a"/>
+  <circle cx="183.0" cy="52.0" r="2.0" fill="#0f172a"/>
+  <circle cx="198.0" cy="136.7" r="2.0" fill="#0f172a"/>
+  <circle cx="65.0" cy="142.5" r="2.0" fill="#0f172a"/>
+  <text x="71.8" y="41.5" font-family="Georgia,serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="193.0" y="46.0" font-family="Georgia,serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">B</text>
+  <text x="209.0" y="144.7" font-family="Georgia,serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="54.0" y="150.5" font-family="Georgia,serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">D</text>
+</svg>

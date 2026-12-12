@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 2; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; }
+    .shade { fill: #cbd5e1; fill-opacity: 0.55; stroke: #334155; stroke-width: 1.4; }
+    .shade-blue { fill: #93c5fd; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .shade-warm { fill: #fca5a5; fill-opacity: 0.35; stroke: #b91c1c; stroke-width: 1.5; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12px; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="230" fill="#ffffff"/>
+  <rect x="60" y="40" width="176" height="160" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+  <path d="M 104.0 200.0 L 106.2 192.5 L 108.4 185.4 L 110.6 178.7 L 112.8 172.4 L 115.0 166.4 L 117.2 160.8 L 119.4 155.6 L 121.6 150.8 L 123.8 146.4 L 126.0 142.4 L 128.2 138.8 L 130.4 135.5 L 132.6 132.6 L 134.8 130.1 L 137.0 128.0 L 139.2 126.3 L 141.4 124.9 L 143.6 124.0 L 145.8 123.4 L 148.0 123.2 L 150.2 123.4 L 152.4 124.0 L 154.6 124.9 L 156.8 126.3 L 159.0 128.0 L 161.2 130.1 L 163.4 132.6 L 165.6 135.5 L 167.8 138.8 L 170.0 142.4 L 172.2 146.4 L 174.4 150.8 L 176.6 155.6 L 178.8 160.8 L 181.0 166.4 L 183.2 172.4 L 185.4 178.7 L 187.6 185.4 L 189.8 192.5 L 192.0 200.0 L 192 200 L 104 200 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="254" y1="200" x2="254" y2="40" class="axis" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <line x1="148" y1="200" x2="148" y2="123.2" class="axis" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="82.0" y="216.0" class="sm" text-anchor="middle">2 m</text>
+  <text x="148.0" y="216.0" class="sm" text-anchor="middle">4 m</text>
+  <text x="214.0" y="216.0" class="sm" text-anchor="middle">2 m</text>
+  <text x="276.0" y="120.0" class="sm" text-anchor="middle">10 m</text>
+  <text x="172.0" y="161.6" class="sm" text-anchor="middle">4,8 m</text>
+</svg>

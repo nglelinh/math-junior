@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 245" width="350" height="245">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 2; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; }
+    .shade { fill: #cbd5e1; fill-opacity: 0.55; stroke: #334155; stroke-width: 1.4; }
+    .shade-blue { fill: #93c5fd; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .shade-warm { fill: #fca5a5; fill-opacity: 0.35; stroke: #b91c1c; stroke-width: 1.5; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12px; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="350" height="245" fill="#ffffff"/>
+  <path d="M 63.0 200.0 L 66.7 190.6 L 70.5 181.4 L 74.2 172.6 L 77.9 164.2 L 81.7 156.0 L 85.4 148.2 L 89.1 140.6 L 92.9 133.4 L 96.6 126.6 L 100.3 120.0 L 104.1 113.8 L 107.8 107.8 L 111.5 102.2 L 115.3 97.0 L 119.0 92.0 L 122.7 87.4 L 126.5 83.0 L 130.2 79.0 L 133.9 75.4 L 137.7 72.0 L 141.4 69.0 L 145.1 66.2 L 148.9 63.8 L 152.6 61.8 L 156.3 60.0 L 160.1 58.6 L 163.8 57.4 L 167.5 56.6 L 171.3 56.2 L 175.0 56.0 L 178.7 56.2 L 182.5 56.6 L 186.2 57.4 L 189.9 58.6 L 193.7 60.0 L 197.4 61.8 L 201.1 63.8 L 204.9 66.2 L 208.6 69.0 L 212.3 72.0 L 216.1 75.4 L 219.8 79.0 L 223.5 83.0 L 227.3 87.4 L 231.0 92.0 L 234.7 97.0 L 238.5 102.2 L 242.2 107.8 L 245.9 113.8 L 249.7 120.0 L 253.4 126.6 L 257.1 133.4 L 260.9 140.6 L 264.6 148.2 L 268.3 156.0 L 272.1 164.2 L 275.8 172.6 L 279.5 181.4 L 283.3 190.6 L 287.0 200.0 L 287 200 L 63 200 Z" class="shade-warm"/>
+  <rect x="119" y="92" width="112" height="108" fill="#94a3b8" fill-opacity="0.65" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="30" y1="200" x2="325" y2="200" class="axis" marker-end="url(#arr)"/>
+  <line x1="175" y1="225" x2="175" y2="25" class="axis" marker-end="url(#arr)"/>
+  <circle cx="63.0" cy="200.0" r="2.6" class="pt"/>
+  <circle cx="287.0" cy="200.0" r="2.6" class="pt"/>
+  <circle cx="175.0" cy="56.0" r="2.6" class="pt"/>
+  <circle cx="119.0" cy="92.0" r="2.6" class="pt"/>
+  <circle cx="231.0" cy="92.0" r="2.6" class="pt"/>
+  <text x="330.0" y="205.0" class="it" text-anchor="middle">x</text>
+  <text x="163.0" y="32.0" class="it" text-anchor="middle">y</text>
+  <text x="165.0" y="216.0" class="it" text-anchor="middle">O</text>
+  <text x="53.0" y="216.0" class="it" text-anchor="middle">A</text>
+  <text x="297.0" y="216.0" class="it" text-anchor="middle">B</text>
+  <text x="119.0" y="216.0" class="it" text-anchor="middle">C</text>
+  <text x="231.0" y="216.0" class="it" text-anchor="middle">D</text>
+  <text x="189.0" y="52.0" class="it" text-anchor="middle">G</text>
+  <text x="107.0" y="88.0" class="it" text-anchor="middle">F</text>
+  <text x="243.0" y="88.0" class="it" text-anchor="middle">E</text>
+  <text x="175.0" y="232.0" class="sm" text-anchor="middle">4 m</text>
+  <text x="213.0" y="146.0" class="sm" text-anchor="middle">3 m</text>
+  <text x="157.0" y="120.8" class="sm" text-anchor="middle">4 m</text>
+</svg>

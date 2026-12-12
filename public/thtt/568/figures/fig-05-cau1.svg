@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 320" width="300" height="320">
+  <style>
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; font-weight: bold; }
+    .tk { font-family: Arial, sans-serif; font-size: 10px; fill: #1e293b; }
+  </style>
+  <rect x="24" y="24" width="252" height="272" fill="#cbd5e1"/>
+  <polygon points="78.0,246.8 150.0,246.8 114.0,148.5 78.0,115.8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="42.0" y1="24" x2="42.0" y2="296" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="78.0" y1="24" x2="78.0" y2="296" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="114.0" y1="24" x2="114.0" y2="296" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="150.0" y1="24" x2="150.0" y2="296" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="186.0" y1="24" x2="186.0" y2="296" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="222.0" y1="24" x2="222.0" y2="296" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="258.0" y1="24" x2="258.0" y2="296" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="24" y1="279.6" x2="276" y2="279.6" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="24" y1="246.8" x2="276" y2="246.8" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="24" y1="214.1" x2="276" y2="214.1" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="24" y1="181.3" x2="276" y2="181.3" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="24" y1="148.5" x2="276" y2="148.5" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="24" y1="115.8" x2="276" y2="115.8" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="24" y1="83.0" x2="276" y2="83.0" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="24" y1="50.2" x2="276" y2="50.2" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="24" y1="246.8" x2="284" y2="246.8" stroke="#0f172a" stroke-width="1.6"/>
+  <polygon points="286,246.8 279,243.3 279,250.3" fill="#0f172a"/>
+  <text x="280" y="239.8" class="lbl">x</text>
+  <line x1="78.0" y1="296" x2="78.0" y2="16" stroke="#0f172a" stroke-width="1.6"/>
+  <polygon points="78.0,14 74.5,21 81.5,21" fill="#0f172a"/>
+  <text x="85.0" y="22" class="lbl">y</text>
+  <clipPath id="box"><rect x="24" y="24" width="252" height="272"/></clipPath>
+  <g clip-path="url(#box)">
+    <line x1="78.0" y1="50.2" x2="168.0" y2="296.0" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="106.8" y="105.9" class="lbl">d₁</text>
+    <line x1="24.0" y1="66.6" x2="276.0" y2="296.0" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="38.4" y="96.1" class="lbl">d₂</text>
+  </g>
+  <text x="42.0" y="259.8" text-anchor="middle" class="tk">-1</text>
+  <text x="114.0" y="259.8" text-anchor="middle" class="tk">1</text>
+  <text x="150.0" y="259.8" text-anchor="middle" class="tk">2</text>
+  <text x="186.0" y="259.8" text-anchor="middle" class="tk">3</text>
+  <text x="222.0" y="259.8" text-anchor="middle" class="tk">4</text>
+  <text x="258.0" y="259.8" text-anchor="middle" class="tk">5</text>
+  <text x="72.0" y="283.6" text-anchor="end" class="tk">-1</text>
+  <text x="72.0" y="218.1" text-anchor="end" class="tk">1</text>
+  <text x="72.0" y="185.3" text-anchor="end" class="tk">2</text>
+  <text x="72.0" y="152.5" text-anchor="end" class="tk">3</text>
+  <text x="72.0" y="119.8" text-anchor="end" class="tk">4</text>
+  <text x="72.0" y="87.0" text-anchor="end" class="tk">5</text>
+  <text x="72.0" y="54.2" text-anchor="end" class="tk">6</text>
+  <text x="72.0" y="259.8" text-anchor="end" class="tk">0</text>
+  <circle cx="114.0" cy="214.1" r="3" fill="#b91c1c"/>
+  <text x="114.0" y="214.1" class="lbl"></text>
+</svg>

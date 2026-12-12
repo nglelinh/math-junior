@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" width="340" height="220">
+  <rect width="340" height="220" fill="#ffffff" rx="6"/>
+  <line x1="20.0" y1="130.0" x2="320.0" y2="130.0" stroke="#1e293b" stroke-width="1.4" stroke-linecap="round"/>
+  <polygon points="320.0,130.0 313.6,132.7 313.6,127.3" fill="#1e293b" stroke="#1e293b" stroke-width="0.8" stroke-linejoin="round"/>
+  <line x1="85.0" y1="205.0" x2="85.0" y2="18.0" stroke="#1e293b" stroke-width="1.4" stroke-linecap="round"/>
+  <polygon points="85.0,18.0 87.7,24.4 82.3,24.4" fill="#1e293b" stroke="#1e293b" stroke-width="0.8" stroke-linejoin="round"/>
+  <text x="312.0" y="145.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">x</text>
+  <text x="73.0" y="26.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">y</text>
+  <text x="75.0" y="145.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">O</text>
+  <path d="M 119.0 130.0 A 68.0 68.0 0 0 1 255.0 130.0" fill="none" stroke="#1d4ed8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="68.0" y1="229.7" x2="282.2" y2="115.5" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="34.0" y1="134.5" x2="272.0" y2="7.6" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="187.0" y1="130.0" x2="155.0" y2="70.0" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,3" stroke-linecap="round"/>
+  <circle cx="187.0" cy="130.0" r="2.8" fill="#0f172a"/>
+  <circle cx="255.0" cy="130.0" r="2.8" fill="#0f172a"/>
+  <text x="187.0" y="146.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">I(3; 0)</text>
+  <text x="259.0" y="146.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">A(5; 0)</text>
+  <text x="61.0" y="112.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" text-anchor="middle" fill="#dc2626">Δ₂</text>
+  <text x="69.0" y="192.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" text-anchor="middle" fill="#dc2626">Δ₁</text>
+</svg>

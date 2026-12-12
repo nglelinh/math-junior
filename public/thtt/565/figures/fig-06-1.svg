@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <style>
+    text { font-family: 'Times New Roman', serif; font-size: 13px; font-style: italic; fill: #111; }
+    .line { stroke: #111; stroke-width: 1.3; fill: none; }
+    .circle { stroke: #111; stroke-width: 1.4; fill: none; }
+    .dot { fill: #111; }
+  </style>
+  <!-- Triangle ABC: A=(115, 25), B=(45, 225), C=(245, 225) -->
+  <!-- Incenter O approx (125, 165), r = 60 -->
+  <polygon points="115,25 45,225 245,225" class="line"/>
+  <circle cx="125" cy="165" r="60" class="circle"/>
+  <!-- Contact points: D=(125, 225), E on AB approx (68, 159), F on AC approx (171, 126) -->
+  <!-- Actually let's compute exact tangency: AB vector (-70, 200), len=211.9, unit=(-0.330, 0.944), normal=(0.944,0.330) -->
+  <!-- Using clean geometric coordinates: D=(125,225), E=(68.4,145.2), F=(175.6,132.5) -->
+  <!-- Line AO: A(115,25) to O(125,165) -> slope dy/dx = 14 -->
+  <!-- Line EF: E(68,145) to F(176,132) -> I = AO cap EF approx (123, 138) -->
+  <!-- Line BO: B(45,225) to O(125,165) -> H = DE cap BO approx (96, 187) -->
+  <!-- Line DF: D(125,225) to F(176,132) -> J = DF cap AO approx (129, 218) -->
+  <!-- Line HI through H(96,187), I(123,138); EK || BC (y=145) meets HI at K(119, 145) -->
+  <line x1="115" y1="25" x2="129" y2="225" class="line"/>
+  <line x1="45" y1="225" x2="125" y2="165" class="line"/>
+  <line x1="68" y1="145" x2="176" y2="132" class="line"/>
+  <line x1="68" y1="145" x2="125" y2="225" class="line"/>
+  <line x1="125" y1="225" x2="176" y2="132" class="line"/>
+  <line x1="96" y1="187" x2="123" y2="138" class="line"/>
+  <line x1="68" y1="145" x2="119" y2="145" class="line"/>
+  <line x1="115" y1="25" x2="125" y2="225" class="line" stroke-dasharray="3,3"/>
+  <!-- Dots -->
+  <circle cx="115" cy="25" r="2" class="dot"/>
+  <circle cx="45" cy="225" r="2" class="dot"/>
+  <circle cx="245" cy="225" r="2" class="dot"/>
+  <circle cx="125" cy="165" r="2" class="dot"/>
+  <circle cx="125" cy="225" r="2" class="dot"/>
+  <circle cx="68" cy="145" r="2" class="dot"/>
+  <circle cx="176" cy="132" r="2" class="dot"/>
+  <circle cx="96" cy="187" r="2" class="dot"/>
+  <circle cx="123" cy="138" r="2" class="dot"/>
+  <circle cx="119" cy="145" r="2" class="dot"/>
+  <circle cx="129" cy="212" r="2" class="dot"/>
+  <!-- Labels -->
+  <text x="112" y="18">A</text>
+  <text x="32" y="232">B</text>
+  <text x="250" y="232">C</text>
+  <text x="122" y="242">D</text>
+  <text x="53" y="148">E</text>
+  <text x="182" y="132">F</text>
+  <text x="131" y="168">O</text>
+  <text x="82" y="190">H</text>
+  <text x="128" y="131">I</text>
+  <text x="103" y="156">K</text>
+  <text x="135" y="212">J</text>
+</svg>

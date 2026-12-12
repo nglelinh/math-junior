@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 225" width="315" height="225">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 2; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; }
+    .shade { fill: #cbd5e1; fill-opacity: 0.55; stroke: #334155; stroke-width: 1.4; }
+    .shade-blue { fill: #93c5fd; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .shade-warm { fill: #fca5a5; fill-opacity: 0.35; stroke: #b91c1c; stroke-width: 1.5; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12px; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="315" height="225" fill="#ffffff"/>
+  <path d="M 50.0 195.0 L 52.2 190.2 L 54.3 185.6 L 56.5 181.0 L 58.7 176.4 L 60.8 172.0 L 63.0 167.6 L 65.2 163.4 L 67.3 159.2 L 69.5 155.0 L 71.7 151.0 L 73.8 147.0 L 76.0 143.2 L 78.2 139.4 L 80.3 135.6 L 82.5 132.0 L 84.7 128.4 L 86.8 125.0 L 89.0 121.6 L 91.2 118.2 L 93.3 115.0 L 95.5 111.8 L 97.7 108.8 L 99.8 105.8 L 102.0 102.8 L 104.2 100.0 L 106.3 97.2 L 108.5 94.6 L 110.7 92.0 L 112.8 89.4 L 115.0 87.0 L 245.0 87.0" class="accent"/>
+  <path d="M 115.0 87.0 L 118.2 83.5 L 121.5 80.2 L 124.8 77.0 L 128.0 74.0 L 131.2 71.2 L 134.5 68.6 L 137.8 66.2 L 141.0 64.0 L 144.2 61.9 L 147.5 60.0 L 150.8 58.3 L 154.0 56.8 L 157.2 55.4 L 160.5 54.2 L 163.8 53.2 L 167.0 52.4 L 170.2 51.8 L 173.5 51.4 L 176.8 51.1 L 180.0 51.0" class="dash"/>
+  <line x1="30" y1="195" x2="285" y2="195" class="axis" marker-end="url(#arr)"/>
+  <line x1="50" y1="210" x2="50" y2="20" class="axis" marker-end="url(#arr)"/>
+  <line x1="115" y1="195" x2="115" y2="87.0" class="dash"/>
+  <line x1="180" y1="195" x2="180" y2="51" class="dash"/>
+  <line x1="50" y1="51" x2="180" y2="51" class="dash"/>
+  <line x1="245" y1="195" x2="245" y2="87.0" class="dash"/>
+  <circle cx="115.0" cy="87.0" r="2.6" class="pt"/>
+  <circle cx="180.0" cy="51.0" r="2.6" class="pt"/>
+  <circle cx="245.0" cy="87.0" r="2.6" class="pt"/>
+  <text x="292.0" y="199.0" class="it" text-anchor="middle">t</text>
+  <text x="38.0" y="26.0" class="it" text-anchor="middle">v</text>
+  <text x="40.0" y="209.0" class="it" text-anchor="middle">O</text>
+  <text x="36.0" y="55.0" class="sm" text-anchor="middle">9</text>
+  <text x="115.0" y="211.0" class="sm" text-anchor="middle">1</text>
+  <text x="180.0" y="211.0" class="sm" text-anchor="middle">2</text>
+  <text x="245.0" y="211.0" class="sm" text-anchor="middle">3</text>
+</svg>

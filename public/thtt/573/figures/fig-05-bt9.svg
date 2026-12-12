@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 225" width="280" height="225">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 2; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; }
+    .shade { fill: #cbd5e1; fill-opacity: 0.55; stroke: #334155; stroke-width: 1.4; }
+    .shade-blue { fill: #93c5fd; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .shade-warm { fill: #fca5a5; fill-opacity: 0.35; stroke: #b91c1c; stroke-width: 1.5; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12px; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="280" height="225" fill="#ffffff"/>
+  <path d="M 82.0 45.0 L 84.3 57.2 L 86.6 68.8 L 89.0 80.0 L 91.3 90.6 L 93.6 100.8 L 95.9 110.5 L 98.2 119.6 L 100.6 128.3 L 102.9 136.5 L 105.2 144.2 L 107.5 151.4 L 109.8 158.1 L 112.2 164.3 L 114.5 170.0 L 116.8 175.2 L 119.1 179.9 L 121.4 184.1 L 123.8 187.8 L 126.1 191.1 L 128.4 193.8 L 130.7 196.0 L 133.0 197.8 L 135.4 199.0 L 137.7 199.8 L 140.0 200.0 L 142.3 199.8 L 144.6 199.0 L 147.0 197.8 L 149.3 196.0 L 151.6 193.8 L 153.9 191.1 L 156.2 187.8 L 158.6 184.1 L 160.9 179.9 L 163.2 175.2 L 165.5 170.0 L 167.8 164.3 L 170.2 158.1 L 172.5 151.4 L 174.8 144.2 L 177.1 136.5 L 179.4 128.3 L 181.8 119.6 L 184.1 110.5 L 186.4 100.8 L 188.7 90.6 L 191.0 80.0 L 193.4 68.8 L 195.7 57.2 L 198.0 45.0" class="shade"/>
+  <ellipse cx="140" cy="45" rx="58" ry="14" fill="#3b82f6" fill-opacity="0.65" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="140" y1="45" x2="140" y2="200" class="dash"/>
+  <text x="140.0" y="27.0" class="sm" text-anchor="middle">4 cm</text>
+  <text x="162.0" y="122.5" class="sm" text-anchor="middle">6 cm</text>
+</svg>
