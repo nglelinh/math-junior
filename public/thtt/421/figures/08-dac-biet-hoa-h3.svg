@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .line-accent { stroke: #be123c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .line-blue { stroke: #0369a1; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dash { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .dash-blue { stroke: #0369a1; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .dash-accent { stroke: #be123c; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .thin { stroke: #64748b; stroke-width: 1.0; fill: none; }
+      .pt { fill: #1e293b; }
+      .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+      .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+      .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+      .txt-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #0f172a; }
+      .txt-bold { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-weight: bold; fill: #0f172a; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#be123c"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0369a1"/>
+    </marker>
+    
+  </defs>
+  <rect width="320" height="210" fill="#ffffff"/>
+  <line x1="187.1" y1="63.3" x2="45.0" y2="175.0" class="line-accent"/>
+  <line x1="187.1" y1="63.3" x2="275.0" y2="175.0" class="line-accent"/>
+  <line x1="45.0" y1="175.0" x2="275.0" y2="175.0" class="line-accent"/>
+  <line x1="187.1" y1="63.3" x2="187.1" y2="175.0" class="line-accent"/>
+  <line x1="45.0" y1="175.0" x2="231.1" y2="119.1" class="line-accent"/>
+  <line x1="275.0" y1="175.0" x2="132.9" y2="105.9" class="line-accent"/>
+  <polyline points="180.1,68.8 185.6,75.9 192.7,70.3" class="thin"/>
+  <polyline points="187.1,167.0 195.1,167.0 195.1,175.0" class="thin"/>
+  <circle cx="187.1" cy="63.3" r="2.4" class="pt"/>
+  <circle cx="45.0" cy="175.0" r="2.4" class="pt"/>
+  <circle cx="275.0" cy="175.0" r="2.4" class="pt"/>
+  <circle cx="187.1" cy="175.0" r="2.4" class="pt"/>
+  <circle cx="231.1" cy="119.1" r="2.4" class="pt"/>
+  <circle cx="132.9" cy="105.9" r="2.4" class="pt"/>
+  <circle cx="187.1" cy="132.3" r="2.4" class="pt"/>
+  <text x="182.14781741247583" y="55.250297495971495" class="lbl">A</text>
+  <text x="31" y="190" class="lbl">B</text>
+  <text x="281" y="190" class="lbl">C</text>
+  <text x="182.14781741247583" y="191" class="lbl">H</text>
+  <text x="238.07390870623792" y="117.12514874798575" class="lbl">M</text>
+  <text x="117.8521825875242" y="101.93488561982113" class="lbl">D</text>
+  <text x="192.14781741247583" y="127.31541187615034" class="lbl">G</text>
+</svg>

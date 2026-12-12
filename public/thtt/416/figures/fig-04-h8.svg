@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 255" width="275" height="255">
+  <rect width="275" height="255" fill="#ffffff"/>
+  <defs>
+    <style>
+      .solid { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .dashed { stroke: #1a237e; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; stroke-linecap: round; }
+      .aux { stroke: #c62828; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+      .aux-dash { stroke: #c62828; stroke-width: 1.3; stroke-dasharray: 4,3; fill: none; }
+      .axis { stroke: #37474f; stroke-width: 1.4; fill: none; }
+      .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #111; }
+      .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; font-style: italic; fill: #111; }
+      .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #111; }
+      .pt { fill: #1a237e; }
+      .ra { stroke: #1a237e; stroke-width: 1.2; fill: none; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#37474f"/>
+    </marker>
+    <marker id="arrow-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a237e"/>
+    </marker>
+  </defs>
+  <line x1="55.0" y1="25.0" x2="55.0" y2="170.0" class="solid"/>
+  <line x1="55.0" y1="25.0" x2="140.0" y2="225.0" class="solid"/>
+  <line x1="55.0" y1="25.0" x2="225.0" y2="225.0" class="solid"/>
+  <line x1="55.0" y1="25.0" x2="245.0" y2="170.0" class="solid"/>
+  <line x1="55.0" y1="170.0" x2="140.0" y2="225.0" class="solid"/>
+  <line x1="140.0" y1="225.0" x2="225.0" y2="225.0" class="solid"/>
+  <line x1="225.0" y1="225.0" x2="245.0" y2="170.0" class="solid"/>
+  <line x1="55.0" y1="170.0" x2="245.0" y2="170.0" class="dashed"/>
+  <line x1="55.0" y1="170.0" x2="225.0" y2="225.0" class="dashed"/>
+  <line x1="140.0" y1="225.0" x2="150.0" y2="170.0" class="dashed"/>
+  <line x1="225.0" y1="225.0" x2="150.0" y2="170.0" class="dashed"/>
+  <line x1="55.0" y1="170.0" x2="93.2" y2="115.0" class="solid"/>
+  <line x1="150.0" y1="170.0" x2="178.5" y2="119.2" class="aux-dash"/>
+  <line x1="225.0" y1="225.0" x2="178.5" y2="119.2" class="aux"/>
+  <line x1="150.0" y1="170.0" x2="199.4" y2="166.8" class="aux-dash"/>
+  <circle cx="55.0" cy="25.0" r="2.5" class="pt"/>
+  <circle cx="55.0" cy="170.0" r="2.5" class="pt"/>
+  <circle cx="140.0" cy="225.0" r="2.5" class="pt"/>
+  <circle cx="225.0" cy="225.0" r="2.5" class="pt"/>
+  <circle cx="245.0" cy="170.0" r="2.5" class="pt"/>
+  <circle cx="150.0" cy="170.0" r="2.5" class="pt"/>
+  <circle cx="93.2" cy="115.0" r="2.5" class="pt"/>
+  <circle cx="178.5" cy="119.2" r="2.5" class="pt"/>
+  <circle cx="199.4" cy="166.8" r="2.5" class="pt"/>
+  <text x="50.0" y="19.0" class="lbl" text-anchor="start">S</text>
+  <text x="38.0" y="176.0" class="lbl" text-anchor="start">A</text>
+  <text x="134.0" y="244.0" class="lbl" text-anchor="start">B</text>
+  <text x="228.0" y="242.0" class="lbl" text-anchor="start">C</text>
+  <text x="252.0" y="175.0" class="lbl" text-anchor="start">D</text>
+  <text x="152.0" y="190.0" class="lbl" text-anchor="start">F</text>
+  <text x="100.0" y="115.0" class="lbl" text-anchor="start">H</text>
+  <text x="185.0" y="114.0" class="lbl" text-anchor="start">K</text>
+  <text x="206.0" y="166.0" class="lbl" text-anchor="start">I</text>
+</svg>

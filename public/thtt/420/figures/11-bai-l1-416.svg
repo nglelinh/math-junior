@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 110" width="400" height="110">
+  <style>
+    .line { stroke: #1a2b4c; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5998; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5a6d8c; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circle { stroke: #2c5282; stroke-width: 1.3; fill: none; }
+    .circle-light { stroke: #7a9cc6; stroke-width: 1.1; fill: none; }
+    .pt { fill: #1a2b4c; }
+    .pt-red { fill: #c0392b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #1a2b4c; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #1a2b4c; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #1a2b4c; }
+  </style>
+  <!-- Floor and walls -->
+  <line x1="35" y1="90" x2="365" y2="90" class="line"/>
+  <line x1="45" y1="45" x2="45" y2="90" stroke="#1a2b4c" stroke-width="2.5"/>
+  <line x1="355" y1="45" x2="355" y2="90" stroke="#1a2b4c" stroke-width="2.5"/>
+  <!-- Hatching on walls -->
+  <line x1="38" y1="55" x2="45" y2="50" class="thin"/>
+  <line x1="355" y1="50" x2="362" y2="55" class="thin"/>
+  <line x1="38" y1="63" x2="45" y2="58" class="thin"/>
+  <line x1="355" y1="58" x2="362" y2="63" class="thin"/>
+  <line x1="38" y1="71" x2="45" y2="66" class="thin"/>
+  <line x1="355" y1="66" x2="362" y2="71" class="thin"/>
+  <line x1="38" y1="79" x2="45" y2="74" class="thin"/>
+  <line x1="355" y1="74" x2="362" y2="79" class="thin"/>
+  <line x1="38" y1="87" x2="45" y2="82" class="thin"/>
+  <line x1="355" y1="82" x2="362" y2="87" class="thin"/>
+  <path d="M 45.0,72.0 L 51.0,72.0 L 54.0,65.0 L 60.0,79.0 L 66.0,65.0 L 72.0,79.0 L 78.0,65.0 L 84.0,79.0 L 90.0,65.0 L 96.0,79.0 L 102.0,65.0 L 108.0,79.0 L 114.0,65.0 L 120.0,79.0 L 126.0,65.0 L 132.0,79.0 L 138.0,65.0 L 144.0,79.0 L 150.0,65.0 L 156.0,79.0 L 159.0,72.0 L 165.0,72.0" class="line"/>
+  <path d="M 235.0,72.0 L 241.0,72.0 L 244.0,65.0 L 250.0,79.0 L 256.0,65.0 L 262.0,79.0 L 268.0,65.0 L 274.0,79.0 L 280.0,65.0 L 286.0,79.0 L 292.0,65.0 L 298.0,79.0 L 304.0,65.0 L 310.0,79.0 L 316.0,65.0 L 322.0,79.0 L 328.0,65.0 L 334.0,79.0 L 340.0,65.0 L 346.0,79.0 L 349.0,72.0 L 355.0,72.0" class="line"/>
+  <!-- Blocks (1) and (2) -->
+  <rect x="165" y="54" width="22" height="36" fill="#2c5282" stroke="#1a2b4c" stroke-width="1.4"/>
+  <rect x="213" y="54" width="22" height="36" fill="#2c5282" stroke="#1a2b4c" stroke-width="1.4"/>
+  <text x="176" y="45" text-anchor="middle" class="txt">(1)</text>
+  <text x="224" y="45" text-anchor="middle" class="txt">(2)</text>
+  <text x="105" y="48" text-anchor="middle" class="lbl">L<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="295" y="48" text-anchor="middle" class="lbl">L<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="24" y="76" class="lbl">M</text>
+  <text x="366" y="76" class="lbl">N</text>
+
+</svg>

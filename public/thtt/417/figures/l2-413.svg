@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355 168" width="355" height="168" font-family="DejaVu Serif, Georgia, serif" font-size="14">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ar19" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9b2c2c"/>
+    </marker>
+  </defs>
+  <circle cx="35.00" cy="95.00" r="2.8" fill="#9b2c2c"/>
+  <line x1="35.00" y1="95.00" x2="65.00" y2="95.00" stroke="#9b2c2c" stroke-width="1.5"/>
+  <circle cx="80" cy="95" r="15" fill="#ffffff" stroke="#9b2c2c" stroke-width="1.5"/>
+  <text x="80.00" y="100.00" font-size="14" fill="#9b2c2c" text-anchor="middle">A</text>
+  <line x1="95.00" y1="95.00" x2="120.00" y2="95.00" stroke="#9b2c2c" stroke-width="1.5"/>
+  <rect x="120" y="87" width="44" height="16" fill="#ffffff" stroke="#9b2c2c" stroke-width="1.5"/>
+  <line x1="128" y1="112" x2="158" y2="78" stroke="#9b2c2c" stroke-width="1.3" marker-end="url(#ar19)"/>
+  <text x="142.00" y="122.00" font-size="14" font-style="italic" fill="#9b2c2c" text-anchor="middle">R</text>
+  <line x1="164.00" y1="95.00" x2="195.00" y2="95.00" stroke="#9b2c2c" stroke-width="1.5"/>
+  <circle cx="195.00" cy="95.00" r="2.5" fill="#9b2c2c"/>
+  <line x1="195.00" y1="95.00" x2="218.00" y2="65.00" stroke="#9b2c2c" stroke-width="1.6"/>
+  <text x="215.00" y="95.00" font-size="14" font-style="italic" fill="#9b2c2c" text-anchor="middle">K</text>
+  <circle cx="202.00" cy="55.00" r="2.8" fill="#9b2c2c"/>
+  <text x="188.00" y="59.00" font-size="13" fill="#9b2c2c" text-anchor="middle">1</text>
+  <line x1="202.00" y1="55.00" x2="242.00" y2="55.00" stroke="#9b2c2c" stroke-width="1.5"/>
+  <line x1="242.00" y1="41.00" x2="242.00" y2="69.00" stroke="#9b2c2c" stroke-width="1.8"/>
+  <line x1="250.00" y1="41.00" x2="250.00" y2="69.00" stroke="#9b2c2c" stroke-width="1.8"/>
+  <text x="246.00" y="33.00" font-size="14" font-style="italic" fill="#9b2c2c" text-anchor="middle">C</text>
+  <line x1="250.00" y1="55.00" x2="295.00" y2="55.00" stroke="#9b2c2c" stroke-width="1.5"/>
+  <circle cx="202.00" cy="130.00" r="2.8" fill="#9b2c2c"/>
+  <text x="188.00" y="134.00" font-size="13" fill="#9b2c2c" text-anchor="middle">2</text>
+  <line x1="202.00" y1="130.00" x2="222.00" y2="130.00" stroke="#9b2c2c" stroke-width="1.5"/>
+  <path d="M 222 130 A 4.5 9 0 1 1 231 130 A 4.5 9 0 1 1 240 130 A 4.5 9 0 1 1 249 130 A 4.5 9 0 1 1 258 130 A 4.5 9 0 1 1 267 130 A 4.5 9 0 1 1 276 130 " fill="none" stroke="#9b2c2c" stroke-width="1.5"/>
+  <text x="249.00" y="152.00" font-size="14" font-style="italic" fill="#9b2c2c" text-anchor="middle">L</text>
+  <line x1="276.00" y1="130.00" x2="295.00" y2="130.00" stroke="#9b2c2c" stroke-width="1.5"/>
+  <line x1="295.00" y1="55.00" x2="295.00" y2="130.00" stroke="#9b2c2c" stroke-width="1.5"/>
+  <line x1="295.00" y1="95.00" x2="325.00" y2="95.00" stroke="#9b2c2c" stroke-width="1.5"/>
+  <circle cx="325.00" cy="95.00" r="2.8" fill="#9b2c2c"/>
+  <text x="35.00" y="114.00" font-size="14" font-style="italic" fill="#9b2c2c" text-anchor="middle">A</text>
+  <text x="325.00" y="114.00" font-size="14" font-style="italic" fill="#9b2c2c" text-anchor="middle">B</text>
+
+</svg>

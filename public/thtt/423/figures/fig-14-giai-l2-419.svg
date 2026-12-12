@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 195" width="400" height="195">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-red { stroke: #c2185b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-blue { stroke: #0277bd; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke-dasharray: 5,4; }
+    .thin { stroke-width: 1.0; }
+    .bold { stroke-width: 2.0; }
+    .pt { fill: #1a237e; }
+    .pt-red { fill: #c2185b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-style: normal; font-size: 14px; fill: #111; }
+    .fill-pink { fill: #f8bbd0; fill-opacity: 0.45; }
+  </style>
+  <defs>
+    <marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0277bd"/>
+    </marker>
+  </defs>
+  <!-- Main wire M-a-A and B-N -->
+  <line x1="20" y1="100" x2="50" y2="100" class="line-blue"/>
+  <circle cx="62" cy="100" r="12" class="line-blue" fill="#fff"/>
+  <text x="58" y="104" class="lbl">a</text>
+  <line x1="74" y1="100" x2="105" y2="100" class="line-blue"/>
+  <line x1="335" y1="100" x2="380" y2="100" class="line-blue"/>
+  <!-- Bridge branches -->
+  <!-- Top: A -> (105,35) -> R1 -> C(220,35) -> R3 -> (335,35) -> B -->
+  <polyline points="105,100 105,35 135,35" class="line-blue"/>
+  <rect x="135" y="25" width="48" height="20" class="line-blue" fill="#fff"/>
+  <text x="150" y="40" class="lbl">R₁</text>
+  <line x1="183" y1="35" x2="257" y2="35" class="line-blue"/>
+  <rect x="257" y="25" width="48" height="20" class="line-blue" fill="#fff"/>
+  <text x="272" y="40" class="lbl">R₃</text>
+  <polyline points="305,35 335,35 335,100" class="line-blue"/>
+  <!-- Bottom: A -> (105,165) -> R2 -> D(220,165) -> R4 -> (335,165) -> B -->
+  <polyline points="105,100 105,165 135,165" class="line-blue"/>
+  <rect x="135" y="155" width="48" height="20" class="line-blue" fill="#fff"/>
+  <text x="150" y="170" class="lbl">R₂</text>
+  <line x1="183" y1="165" x2="257" y2="165" class="line-blue"/>
+  <rect x="257" y="155" width="48" height="20" class="line-blue" fill="#fff"/>
+  <text x="272" y="170" class="lbl">R₄</text>
+  <polyline points="305,165 335,165 335,100" class="line-blue"/>
+  <!-- Middle bridge CD: ammeter a' and R5 -->
+  <line x1="220" y1="35" x2="220" y2="62" class="line-blue"/>
+  <circle cx="220" cy="74" r="12" class="line-blue" fill="#fff"/>
+  <text x="215" y="79" class="lbl">a'</text>
+  <line x1="220" y1="86" x2="220" y2="106" class="line-blue"/>
+  <rect x="210" y="106" width="20" height="42" class="line-blue" fill="#fff"/>
+  <text x="212" y="132" class="lbl">R₅</text>
+  <line x1="220" y1="148" x2="220" y2="165" class="line-blue"/>
+  <!-- Nodes & labels -->
+  <circle cx="20" cy="100" r="3" class="pt"/>
+  <circle cx="380" cy="100" r="3" class="pt"/>
+  <circle cx="105" cy="100" r="3" class="pt"/>
+  <circle cx="335" cy="100" r="3" class="pt"/>
+  <circle cx="220" cy="35" r="3" class="pt"/>
+  <circle cx="220" cy="165" r="3" class="pt"/>
+  <text x="14" y="88" class="lbl">M</text>
+  <text x="374" y="88" class="lbl">N</text>
+  <text x="90" y="118" class="lbl">A</text>
+  <text x="342" y="118" class="lbl">B</text>
+  <text x="215" y="24" class="lbl">C</text>
+  <text x="215" y="185" class="lbl">D</text>
+  <!-- Current labels -->
+  <text x="86" y="92" class="lbl">I</text>
+  <text x="112" y="72" class="lbl">I₁</text>
+  <text x="112" y="142" class="lbl">I₂</text>
+  <text x="314" y="72" class="lbl">I₃</text>
+  <text x="314" y="142" class="lbl">I₄</text>
+  <text x="226" y="55" class="lbl">I₅</text>
+  <text x="350" y="92" class="lbl">I</text>
+
+</svg>

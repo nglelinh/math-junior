@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 75" width="350" height="75">
+<defs>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="35.0" y1="45.0" x2="85.0" y2="45.0" class="line"/>
+<rect x="85" y="36" width="44" height="18" class="line"/>
+<line x1="129.0" y1="45.0" x2="195.0" y2="45.0" class="line"/>
+<path d="M 195 45 C 195 28, 211 28, 211 45 C 211 28, 227 28, 227 45 C 227 28, 243 28, 243 45 C 243 28, 259 28, 259 45 C 259 28, 275 28, 275 45" class="line"/>
+<line x1="275.0" y1="45.0" x2="315.0" y2="45.0" class="line"/>
+<circle cx="35.0" cy="45.0" r="3.5" class="dot"/>
+<circle cx="162.0" cy="45.0" r="3.5" class="dot"/>
+<circle cx="315.0" cy="45.0" r="3.5" class="dot"/>
+<text x="22.0" y="50.0" class="lbl" text-anchor="middle">A</text>
+<text x="107.0" y="26.0" class="lbl" text-anchor="middle">R</text>
+<text x="162.0" y="26.0" class="lbl" text-anchor="middle">M</text>
+<text x="235.0" y="22.0" class="lbl" text-anchor="middle">L, r</text>
+<text x="328.0" y="50.0" class="lbl" text-anchor="middle">B</text>
+</svg>

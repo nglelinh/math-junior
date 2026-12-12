@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425 92" width="425" height="92">
+  <style>
+    .line { stroke: #1a2b4c; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b5998; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5a6d8c; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circle { stroke: #2c5282; stroke-width: 1.3; fill: none; }
+    .circle-light { stroke: #7a9cc6; stroke-width: 1.1; fill: none; }
+    .pt { fill: #1a2b4c; }
+    .pt-red { fill: #c0392b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #1a2b4c; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #1a2b4c; }
+    .txt { font-family: Arial, sans-serif; font-size: 13px; fill: #1a2b4c; }
+  </style>
+  <!-- Main wire segments -->
+  <line x1="30" y1="45" x2="65" y2="45" class="line"/>
+    <path d="M 65,45 C 67.0,29.0 73.0,29.0 75.0,45 C 77.0,29.0 83.0,29.0 85.0,45 C 87.0,29.0 93.0,29.0 95.0,45 C 97.0,29.0 103.0,29.0 105.0,45 C 107.0,29.0 113.0,29.0 115.0,45 " class="line"/>
+
+  <line x1="115" y1="45" x2="140" y2="45" class="line"/>
+  <!-- Resistor R1 -->
+  <rect x="140" y="36" width="44" height="18" fill="#ffffff" stroke="#1a2b4c" stroke-width="1.5"/>
+  <line x1="184" y1="45" x2="210" y2="45" class="line"/>
+  <!-- Capacitor C1 -->
+  <line x1="210" y1="32" x2="210" y2="58" stroke="#1a2b4c" stroke-width="1.8"/>
+  <line x1="219" y1="32" x2="219" y2="58" stroke="#1a2b4c" stroke-width="1.8"/>
+  <line x1="219" y1="45" x2="275" y2="45" class="line"/>
+  <!-- Inductor L2 -->
+    <path d="M 275,45 C 277.0,29.0 283.0,29.0 285.0,45 C 287.0,29.0 293.0,29.0 295.0,45 C 297.0,29.0 303.0,29.0 305.0,45 C 307.0,29.0 313.0,29.0 315.0,45 C 317.0,29.0 323.0,29.0 325.0,45 " class="line"/>
+
+  <line x1="325" y1="45" x2="352" y2="45" class="line"/>
+  <!-- Capacitor C2 -->
+  <line x1="352" y1="32" x2="352" y2="58" stroke="#1a2b4c" stroke-width="1.8"/>
+  <line x1="361" y1="32" x2="361" y2="58" stroke="#1a2b4c" stroke-width="1.8"/>
+  <line x1="361" y1="45" x2="395" y2="45" class="line"/>
+  <!-- Terminals A, B, D -->
+  <circle cx="30" cy="45" r="3.2" fill="#ffffff" stroke="#1a2b4c" stroke-width="1.5"/>
+  <circle cx="248" cy="45" r="3.2" fill="#1a2b4c"/>
+  <circle cx="395" cy="45" r="3.2" fill="#ffffff" stroke="#1a2b4c" stroke-width="1.5"/>
+  <text x="15" y="50" class="lbl">A</text>
+  <text x="243" y="33" class="lbl">B</text>
+  <text x="403" y="50" class="lbl">D</text>
+  <text x="90" y="69" text-anchor="middle" class="lbl">L<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="162" y="69" text-anchor="middle" class="lbl">R<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="215" y="73" text-anchor="middle" class="lbl">C<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="300" y="69" text-anchor="middle" class="lbl">L<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="357" y="73" text-anchor="middle" class="lbl">C<tspan dy="3" font-size="10">2</tspan></text>
+
+</svg>

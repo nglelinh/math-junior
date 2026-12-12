@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 265" width="340" height="265">
+<defs>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #b91c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .dot { fill: #0f172a; }
+  </style>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b91c1c"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="230.0" cy="165.0" r="75" class="line"/>
+<line x1="55.0" y1="110.0" x2="304.2" y2="153.9" class="line"/>
+<line x1="271.1" y1="-68.0" x2="164.1" y2="129.2" class="line"/>
+<line x1="271.1" y1="-68.0" x2="304.2" y2="153.9" class="line"/>
+<line x1="271.1" y1="-68.0" x2="180.2" y2="221.1" class="line"/>
+<line x1="230.0" y1="165.0" x2="55.0" y2="110.0" class="line"/>
+<line x1="230.0" y1="165.0" x2="271.1" y2="-68.0" class="line"/>
+<line x1="230.0" y1="165.0" x2="221.3" y2="90.5" class="thin"/>
+<line x1="230.0" y1="165.0" x2="180.2" y2="221.1" class="thin"/>
+<line x1="230.0" y1="165.0" x2="304.2" y2="153.9" class="thin"/>
+<line x1="55.0" y1="110.0" x2="221.3" y2="90.5" class="thin"/>
+<line x1="55.0" y1="110.0" x2="180.2" y2="221.1" class="thin"/>
+<line x1="221.3" y1="90.5" x2="234.1" y2="141.6" class="thin"/>
+<line x1="180.2" y1="221.1" x2="304.2" y2="153.9" class="thin"/>
+<line x1="221.3" y1="90.5" x2="304.2" y2="153.9" class="thin"/>
+<polyline points="193.1,153.4 195.5,145.8 203.1,148.2" class="thin"/>
+<polyline points="232.7,149.5 240.6,150.9 242.0,143.0" class="thin"/>
+<circle cx="230.0" cy="165.0" r="2.6" class="dot"/>
+<circle cx="55.0" cy="110.0" r="2.6" class="dot"/>
+<circle cx="164.1" cy="129.2" r="2.6" class="dot"/>
+<circle cx="304.2" cy="153.9" r="2.6" class="dot"/>
+<circle cx="271.1" cy="-68.0" r="2.6" class="dot"/>
+<circle cx="200.7" cy="155.8" r="2.6" class="dot"/>
+<circle cx="221.3" cy="90.5" r="2.6" class="dot"/>
+<circle cx="180.2" cy="221.1" r="2.6" class="dot"/>
+<circle cx="234.1" cy="141.6" r="2.6" class="dot"/>
+<text x="240.0" y="179.0" class="lbl" text-anchor="middle">O</text>
+<text x="43.0" y="106.0" class="lbl" text-anchor="middle">P</text>
+<text x="154.1" y="121.2" class="lbl" text-anchor="middle">M</text>
+<text x="316.2" y="157.9" class="lbl" text-anchor="middle">N</text>
+<text x="275.1" y="-78.0" class="lbl" text-anchor="middle">Q</text>
+<text x="188.7" y="169.8" class="lbl" text-anchor="middle">E</text>
+<text x="211.3" y="82.5" class="lbl" text-anchor="middle">I</text>
+<text x="168.2" y="235.1" class="lbl" text-anchor="middle">K</text>
+<text x="244.1" y="155.6" class="lbl" text-anchor="middle">F</text>
+</svg>

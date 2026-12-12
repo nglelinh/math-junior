@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 225" width="310" height="225" font-family="DejaVu Serif, Georgia, serif" font-size="14">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="70,195 70,55 169.59,112.50 217.22,195.00" fill="#edf2f7" stroke="#1a365d" stroke-width="1.6"/>
+  <line x1="45.00" y1="195.00" x2="285.00" y2="195.00" stroke="#1a365d" stroke-width="1.2"/>
+  <line x1="169.59" y1="112.50" x2="169.59" y2="177.50" stroke="#2b6cb0" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <polygon points="75.2,58.0 90.8,67.0 95.8,58.3 80.2,49.3" fill="#bee3f8" stroke="#1a365d" stroke-width="1.3"/>
+  <path d="M 70 81 A 26 26 0 0 0 92.5 68.0" fill="none" stroke="#2b6cb0" stroke-width="1.1"/>
+  <path d="M 169.6 138.5 A 26 26 0 0 0 182.6 135.0" fill="none" stroke="#2b6cb0" stroke-width="1.1"/>
+  <text x="90.00" y="90.00" font-size="12" fill="#1a202c" text-anchor="middle">60°</text>
+  <text x="187.59" y="154.50" font-size="12" fill="#1a202c" text-anchor="middle">30°</text>
+  <text x="58.00" y="59.00" font-size="14" font-style="italic" fill="#1a202c" text-anchor="middle">A</text>
+  <text x="179.59" y="104.50" font-size="14" font-style="italic" fill="#1a202c" text-anchor="middle">B</text>
+  <text x="227.22" y="207.00" font-size="14" font-style="italic" fill="#1a202c" text-anchor="middle">C</text>
+  <text x="58.00" y="207.00" font-size="14" font-style="italic" fill="#1a202c" text-anchor="middle">H</text>
+
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 185">
+
+  <style>
+    .line { stroke: #0f4c5c; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #0f4c5c; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .thin { stroke: #0f4c5c; stroke-width: 1.05; fill: none; }
+    .axis { stroke: #2c3e50; stroke-width: 1.3; fill: none; }
+    .curve1 { stroke: #b83260; stroke-width: 1.8; fill: none; }
+    .curve2 { stroke: #0f4c5c; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 15px; fill: #1a202c; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #1a202c; }
+    .num { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #2c3e50; }
+    .pt { fill: #0f4c5c; }
+  </style>
+
+  <!-- Top rail: A(45,45), B(95,45) -> capacitor C -> N(275,45) -->
+  <line x1="45" y1="45" x2="25" y2="45" class="line"/>
+  <line x1="25" y1="45" x2="25" y2="145" class="line"/>
+  <line x1="25" y1="145" x2="80" y2="145" class="line"/>
+  <!-- Resistor R -->
+  <rect x="80" y="135" width="46" height="20" fill="#ffffff" stroke="#0f4c5c" stroke-width="1.5"/>
+  <line x1="126" y1="145" x2="275" y2="145" class="line"/>
+  <!-- Voltmeter branch B(95,45) to M(165,145) -->
+  <line x1="95" y1="45" x2="188" y2="45" class="line"/>
+  <line x1="196" y1="45" x2="275" y2="45" class="line"/>
+  <!-- Capacitor C plates + tuning arrow -->
+  <line x1="188" y1="30" x2="188" y2="60" class="line"/>
+  <line x1="196" y1="30" x2="196" y2="60" class="line"/>
+  <line x1="178" y1="62" x2="208" y2="28" class="thin"/>
+  <polyline points="202,28 208,28 207,34" class="thin"/>
+  <!-- Switch K in parallel with C (from x=145 to x=275 at y=88) -->
+  <line x1="145" y1="45" x2="145" y2="145" class="line"/>
+  <circle cx="145" cy="95" r="14" fill="#ffffff" stroke="#0f4c5c" stroke-width="1.5"/>
+  <text x="139" y="100" class="lbl" style="font-style:normal;">V</text>
+  <!-- Branch from B to K to N -->
+  <line x1="145" y1="45" x2="188" y2="85" class="thin"/>
+  <line x1="188" y1="85" x2="215" y2="75" class="line"/>
+  <line x1="222" y1="85" x2="275" y2="45" class="thin"/>
+  <circle cx="188" cy="85" r="2.2" class="pt"/>
+  <circle cx="222" cy="85" r="2.2" class="pt"/>
+  <!-- Coil (L, R0) on right vertical from N(275,45) to (275,145) -->
+  <line x1="275" y1="45" x2="275" y2="67" class="line"/>
+  <path d="M 275,67 C 287,67 287,80 275,80 C 287,80 287,93 275,93 C 287,93 287,106 275,106 C 287,106 287,119 275,119" class="line"/>
+  <line x1="275" y1="119" x2="275" y2="145" class="line"/>
+  <!-- Terminals A, B -->
+  <circle cx="45" cy="45" r="3.5" fill="#ffffff" stroke="#0f4c5c" stroke-width="1.5"/>
+  <circle cx="95" cy="45" r="3.5" fill="#ffffff" stroke="#0f4c5c" stroke-width="1.5"/>
+  <text x="40" y="34" class="lbl">A</text>
+  <text x="90" y="34" class="lbl">B</text>
+  <text x="98" y="172" class="lbl">R</text>
+  <text x="139" y="168" class="lbl">M</text>
+  <text x="187" y="23" class="lbl">C</text>
+  <text x="200" y="106" class="lbl">K</text>
+  <text x="275" y="35" class="lbl">N</text>
+  <text x="295" y="100" class="lbl">L, R<tspan dy="3" font-size="10">0</tspan></text>
+</svg>
