@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="320" height="240" fill="#ffffff"/>
+  <!-- S(160,30), A(55,155), B(150,205), C(270,155) -->
+  <!-- M=mid(BC)=(210,180), N=mid(CA)=(162.5,155), P=mid(AB)=(102.5,180) -->
+  <g fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round">
+    <line x1="160" y1="30" x2="55" y2="155"/>
+    <line x1="160" y1="30" x2="150" y2="205"/>
+    <line x1="160" y1="30" x2="270" y2="155"/>
+    <line x1="55" y1="155" x2="150" y2="205"/>
+    <line x1="150" y1="205" x2="270" y2="155"/>
+    <line x1="160" y1="30" x2="102.5" y2="180" stroke="#2563eb"/>
+    <line x1="160" y1="30" x2="210" y2="180" stroke="#2563eb"/>
+    <!-- Hidden -->
+    <line x1="55" y1="155" x2="270" y2="155" stroke-dasharray="5,4"/>
+    <line x1="160" y1="30" x2="162.5" y2="155" stroke-dasharray="5,4" stroke="#2563eb"/>
+    <polygon points="210,180 162.5,155 102.5,180" stroke="#2563eb" stroke-dasharray="5,4" fill="#dbeafe" fill-opacity="0.35"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="160" cy="30" r="2.6"/><circle cx="55" cy="155" r="2.6"/><circle cx="150" cy="205" r="2.6"/><circle cx="270" cy="155" r="2.6"/>
+    <circle cx="210" cy="180" r="2.5"/><circle cx="162.5" cy="155" r="2.5"/><circle cx="102.5" cy="180" r="2.5"/>
+  </g>
+  <g font-family="serif" font-size="16" font-style="italic" fill="#0f172a">
+    <text x="155" y="20">S</text>
+    <text x="36" y="160">A</text>
+    <text x="145" y="225">B</text>
+    <text x="278" y="160">C</text>
+    <text x="215" y="198">M</text>
+    <text x="168" y="148">N</text>
+    <text x="86" y="196">P</text>
+  </g>
+</svg>

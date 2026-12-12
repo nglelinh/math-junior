@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" width="340" height="80">
+  <rect width="340" height="80" fill="#ffffff"/>
+  <line x1="25.0" y1="45.0" x2="65.0" y2="45.0" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="65" y="36" width="45" height="18" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="87.5" y="29.0" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" fill="#0f172a">R</text>
+  <line x1="110.0" y1="45.0" x2="165.0" y2="45.0" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="138.0" cy="45.0" r="2.3" fill="#1e293b"/>
+  <text x="138.0" y="33.0" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" fill="#0f172a">M</text>
+  <path d="M 165 45 C 167 31, 174 31, 176 45 C 178 31, 185 31, 187 45 C 189 31, 196 31, 198 45 C 200 31, 207 31, 209 45 C 211 31, 218 31, 220 45" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="192.0" y="27.0" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" fill="#0f172a">L, r</text>
+  <line x1="220.0" y1="45.0" x2="275.0" y2="45.0" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="248.0" cy="45.0" r="2.3" fill="#1e293b"/>
+  <text x="248.0" y="33.0" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" fill="#0f172a">N</text>
+  <line x1="275.0" y1="32.0" x2="275.0" y2="58.0" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="284.0" y1="32.0" x2="284.0" y2="58.0" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="279.5" y="27.0" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" fill="#0f172a">C</text>
+  <line x1="284.0" y1="45.0" x2="315.0" y2="45.0" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="25.0" cy="45.0" r="2.8" fill="#1e293b"/>
+  <circle cx="315.0" cy="45.0" r="2.8" fill="#1e293b"/>
+  <text x="25.0" y="63.0" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="315.0" y="63.0" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" fill="#0f172a">B</text>
+</svg>

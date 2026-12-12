@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255 220" width="255" height="220">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; font-style: normal; }
+  .line { stroke: #111; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #333; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #333; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #1a56db; stroke-width: 1.4; fill: none; }
+  .dot { fill: #111; }
+</style>
+
+<rect width="255" height="220" fill="#ffffff"/>
+<line x1="105.0" y1="28.0" x2="40.0" y2="190.0" class="line"/>
+<line x1="105.0" y1="28.0" x2="155.0" y2="190.0" class="line"/>
+<line x1="105.0" y1="28.0" x2="220.0" y2="150.0" class="line"/>
+<line x1="105.0" y1="28.0" x2="105.0" y2="150.0" class="dash"/>
+<line x1="40.0" y1="190.0" x2="155.0" y2="190.0" class="line"/>
+<line x1="155.0" y1="190.0" x2="220.0" y2="150.0" class="line"/>
+<line x1="40.0" y1="190.0" x2="105.0" y2="150.0" class="dash"/>
+<line x1="105.0" y1="150.0" x2="220.0" y2="150.0" class="dash"/>
+<line x1="40.0" y1="190.0" x2="220.0" y2="150.0" class="dash"/>
+<line x1="105.0" y1="150.0" x2="155.0" y2="190.0" class="dash"/>
+<line x1="105.0" y1="28.0" x2="130.0" y2="170.0" class="dash"/>
+<line x1="61.7" y1="136.0" x2="142.5" y2="149.5" class="line"/>
+<line x1="142.5" y1="149.5" x2="181.7" y2="109.3" class="line"/>
+<line x1="61.7" y1="136.0" x2="105.0" y2="101.2" class="dash"/>
+<line x1="105.0" y1="101.2" x2="181.7" y2="109.3" class="dash"/>
+<line x1="61.7" y1="136.0" x2="181.7" y2="109.3" class="dash"/>
+<circle cx="121.7" cy="122.7" r="2" class="dot"/>
+<circle cx="130.0" cy="170.0" r="2" class="dot"/>
+<circle cx="105.0" cy="101.2" r="2" class="dot"/>
+<circle cx="61.7" cy="136.0" r="2" class="dot"/>
+<circle cx="181.7" cy="109.3" r="2" class="dot"/>
+<circle cx="142.5" cy="149.5" r="2" class="dot"/>
+<text x="101.0" y="20.0">S</text>
+<text x="91.0" y="152.0">A</text>
+<text x="26.0" y="196.0">B</text>
+<text x="159.0" y="204.0">C</text>
+<text x="226.0" y="155.0">D</text>
+<text x="126.0" y="184.0">O</text>
+<text x="125.7" y="134.7">G</text>
+<text x="87.0" y="99.2">A'</text>
+<text x="43.7" y="140.0">B'</text>
+<text x="187.7" y="105.3">D'</text>
+<text x="148.5" y="157.5">N</text>
+</svg>

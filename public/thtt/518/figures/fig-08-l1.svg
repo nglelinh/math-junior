@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180">
+  <rect width="280" height="180" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .ln-blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .ln-green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #1e293b; }
+    .txt-sm { font-family: system-ui, -apple-system, sans-serif; font-size: 10.5px; fill: #334155; }
+  </style>
+
+
+  <polygon points="35.00,150.00 245.00,150.00 110.60,49.20" class="ln" style="fill:none"/>
+  <line x1="110.60" y1="49.20" x2="110.60" y2="150.00" class="ln"/>
+  <line x1="110.60" y1="49.20" x2="72.80" y2="150.00" class="ln-blue"/>
+  <polyline points="110.60,143.00 117.60,143.00 117.60,150.00" class="ln-thin"/>
+  <circle cx="35.00" cy="150.00" r="2.3" class="pt"/>
+  <circle cx="245.00" cy="150.00" r="2.3" class="pt"/>
+  <circle cx="110.60" cy="49.20" r="2.3" class="pt"/>
+  <circle cx="110.60" cy="150.00" r="2.3" class="pt"/>
+  <circle cx="72.80" cy="150.00" r="2.3" class="pt"/>
+  <text x="27.00" y="164.00" class="lbl" text-anchor="middle">A</text>
+  <text x="253.00" y="164.00" class="lbl" text-anchor="middle">B</text>
+  <text x="110.60" y="39.20" class="lbl" text-anchor="middle">O</text>
+  <text x="110.60" y="165.00" class="lbl" text-anchor="middle">H</text>
+  <text x="72.80" y="165.00" class="lbl" text-anchor="middle">P</text>
+  <text x="56.80" y="95.60" class="txt-sm" text-anchor="middle">9 cm</text>
+  <text x="193.80" y="95.60" class="txt-sm" text-anchor="middle">12 cm</text>
+  <text x="132.60" y="103.60" class="txt-sm" text-anchor="middle">7,2 cm</text>
+
+</svg>

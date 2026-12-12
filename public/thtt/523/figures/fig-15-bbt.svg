@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" width="400" height="170">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; font-style: normal; }
+  .line { stroke: #111; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #333; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #333; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #1a56db; stroke-width: 1.4; fill: none; }
+  .dot { fill: #111; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
+  </marker>
+</defs>
+<rect width="400" height="170" fill="#ffffff"/>
+
+<rect x="12" y="12" width="376" height="145" class="line"/>
+<line x1="12" y1="44" x2="388" y2="44" class="thin"/>
+<line x1="12" y1="70" x2="388" y2="70" class="thin"/>
+<line x1="65" y1="12" x2="65" y2="157" class="thin"/>
+<line x1="195" y1="44" x2="195" y2="157" class="dash"/>
+<line x1="305" y1="44" x2="305" y2="157" class="dash"/>
+<text x="35" y="33">t</text>
+<text x="23" y="62">f'(t)</text>
+<text x="25" y="118">f(t)</text>
+<text x="76" y="33" class="rm">&#8722;&#8734;</text>
+<text x="135" y="33" class="rm">&#8722;1</text>
+<text x="191" y="33" class="rm">0</text>
+<text x="248" y="33" class="rm">1</text>
+<text x="298" y="33" class="rm">20</text>
+<text x="352" y="33" class="rm">+&#8734;</text>
+<text x="108" y="62" class="rm">&#8722;</text>
+<text x="140" y="62" class="rm">0</text>
+<text x="168" y="62" class="rm">+</text>
+<text x="220" y="62" class="rm">+</text>
+<text x="248" y="62" class="rm">0</text>
+<text x="275" y="62" class="rm">&#8722;</text>
+<text x="330" y="62" class="rm">&#8722;</text>
+<text x="80" y="92" class="rm">1</text>
+<text x="140" y="138" class="rm" style="font-size:12px">1</text>
+<line x1="136" y1="141" x2="150" y2="141" class="thin"/>
+<text x="140" y="153" class="rm" style="font-size:12px">3</text>
+<text x="184" y="122" class="rm" style="font-size:12px">1</text>
+<text x="248" y="88" class="rm">3</text>
+<text x="298" y="116" class="rm" style="font-size:11px">41</text>
+<line x1="296" y1="119" x2="314" y2="119" class="thin"/>
+<text x="298" y="131" class="rm" style="font-size:11px">39</text>
+<text x="364" y="148" class="rm">1</text>
+<line x1="92" y1="96" x2="132" y2="138" class="line" marker-end="url(#arr)"/>
+<line x1="156" y1="138" x2="242" y2="92" class="line" marker-end="url(#arr)"/>
+<line x1="262" y1="92" x2="358" y2="142" class="line" marker-end="url(#arr)"/>
+
+</svg>

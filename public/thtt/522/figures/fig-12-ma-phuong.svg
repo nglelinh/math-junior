@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 190" width="420" height="190">
+  <rect width="420" height="190" fill="#ffffff"/>
+  <line x1="30.0" y1="30.0" x2="30.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="30.0" y1="30.0" x2="166.0" y2="30.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="64.0" y1="30.0" x2="64.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="30.0" y1="64.0" x2="166.0" y2="64.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="98.0" y1="30.0" x2="98.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="30.0" y1="98.0" x2="166.0" y2="98.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="132.0" y1="30.0" x2="132.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="30.0" y1="132.0" x2="166.0" y2="132.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="166.0" y1="30.0" x2="166.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="30.0" y1="166.0" x2="166.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="20.0" y="26.0" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="176.0" y="26.0" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">B</text>
+  <text x="176.0" y="178.0" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="20.0" y="178.0" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">D</text>
+  <text x="47.0" y="52.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">346</text>
+  <text x="81.0" y="86.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">464</text>
+  <text x="115.0" y="120.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">545</text>
+  <text x="149.0" y="154.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">664</text>
+  <text x="98.0" y="186.0" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">Đề bài</text>
+  <line x1="190" y1="98" x2="225" y2="98" stroke="#2563eb" stroke-width="1.8"/>
+  <polygon points="225,93 235,98 225,103" fill="#2563eb"/>
+  <line x1="250.0" y1="30.0" x2="250.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="250.0" y1="30.0" x2="386.0" y2="30.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="284.0" y1="30.0" x2="284.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="250.0" y1="64.0" x2="386.0" y2="64.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="318.0" y1="30.0" x2="318.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="250.0" y1="98.0" x2="386.0" y2="98.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="352.0" y1="30.0" x2="352.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="250.0" y1="132.0" x2="386.0" y2="132.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="386.0" y1="30.0" x2="386.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="250.0" y1="166.0" x2="386.0" y2="166.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="267.0" y="52.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#2563eb">346</text>
+  <text x="301.0" y="52.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">564</text>
+  <text x="335.0" y="52.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">663</text>
+  <text x="369.0" y="52.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">446</text>
+  <text x="267.0" y="86.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">645</text>
+  <text x="301.0" y="86.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#2563eb">464</text>
+  <text x="335.0" y="86.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">355</text>
+  <text x="369.0" y="86.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">555</text>
+  <text x="267.0" y="120.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">465</text>
+  <text x="301.0" y="120.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">665</text>
+  <text x="335.0" y="120.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#2563eb">545</text>
+  <text x="369.0" y="120.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">354</text>
+  <text x="267.0" y="154.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">563</text>
+  <text x="301.0" y="154.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">336</text>
+  <text x="335.0" y="154.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">456</text>
+  <text x="369.0" y="154.1" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#2563eb">664</text>
+  <text x="318.0" y="186.0" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="middle" fill="#0f172a">Đáp án (tổng = 2019)</text>
+</svg>

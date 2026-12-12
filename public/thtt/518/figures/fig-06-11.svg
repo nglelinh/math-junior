@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 230" width="250" height="230">
+  <rect width="250" height="230" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .ln-blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .ln-green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #1e293b; }
+    .txt-sm { font-family: system-ui, -apple-system, sans-serif; font-size: 10.5px; fill: #334155; }
+  </style>
+
+
+  <line x1="30.00" y1="175.00" x2="230.00" y2="175.00" class="ln-thin"/>
+  <line x1="165.00" y1="20.00" x2="165.00" y2="215.00" class="ln-thin"/>
+  <line x1="69.00" y1="175.00" x2="117.00" y2="91.86" class="ln"/>
+  <line x1="117.00" y1="91.86" x2="165.00" y2="175.00" class="ln"/>
+  <line x1="69.00" y1="175.00" x2="165.00" y2="47.00" class="ln"/>
+  <line x1="117.00" y1="91.86" x2="165.00" y2="47.00" class="ln-blue"/>
+  <circle cx="165.00" cy="175.00" r="2.3" class="pt"/>
+  <circle cx="69.00" cy="175.00" r="2.3" class="pt"/>
+  <circle cx="117.00" cy="91.86" r="2.3" class="pt"/>
+  <circle cx="165.00" cy="47.00" r="2.3" class="pt"/>
+  <text x="187.00" y="190.00" class="lbl" text-anchor="middle">O≡M'</text>
+  <text x="63.00" y="190.00" class="lbl" text-anchor="middle">M</text>
+  <text x="107.00" y="85.86" class="lbl" text-anchor="middle">A</text>
+  <text x="177.00" y="51.00" class="lbl" text-anchor="middle">C</text>
+  <text x="117.00" y="190.00" class="lbl-sm" text-anchor="middle">3</text>
+  <text x="177.00" y="111.00" class="lbl-sm" text-anchor="middle">4</text>
+  <text x="83.00" y="133.43" class="lbl-sm" text-anchor="middle">3</text>
+  <text x="107.00" y="121.00" class="lbl-sm" text-anchor="middle">5</text>
+
+</svg>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 465 232" width="465" height="232">
+  <rect width="465" height="232" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+      .accent { stroke: #2563eb; stroke-width: 1.7; fill: none; }
+      .accent2 { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+      .pt { fill: #1e293b; }
+      .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+      .cap { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; text-anchor: middle; }
+    </style>
+  </defs>
+  <line x1="105.0" y1="40.0" x2="170.0" y2="155.0" class="line"/>
+  <line x1="170.0" y1="155.0" x2="50.0" y2="155.0" class="line"/>
+  <line x1="50.0" y1="155.0" x2="105.0" y2="40.0" class="line"/>
+  <line x1="137.5" y1="97.5" x2="77.5" y2="97.5" class="thin"/>
+  <circle cx="107.5" cy="76.5" r="36.6" class="accent"/>
+  <circle cx="110.0" cy="148.4" r="60.4" class="thin"/>
+  <circle cx="110.0" cy="151.0" r="60.1" class="dash"/>
+  <circle cx="105.0" cy="40.0" r="2.3" class="pt"/>
+  <circle cx="170.0" cy="155.0" r="2.3" class="pt"/>
+  <circle cx="50.0" cy="155.0" r="2.3" class="pt"/>
+  <circle cx="137.5" cy="97.5" r="2.3" class="pt"/>
+  <circle cx="77.5" cy="97.5" r="2.3" class="pt"/>
+  <circle cx="138.9" cy="95.4" r="2.3" class="pt"/>
+  <circle cx="79.0" cy="99.5" r="2.3" class="pt"/>
+  <text x="101.0" y="32.0" class="lbl">A</text>
+  <text x="176.0" y="165.0" class="lbl">B</text>
+  <text x="35.0" y="165.0" class="lbl">C</text>
+  <text x="143.5" y="99.5" class="lbl">D</text>
+  <text x="62.5" y="99.5" class="lbl">E</text>
+  <text x="144.9" y="91.4" class="lbl">P</text>
+  <text x="65.0" y="111.5" class="lbl">Q</text>
+  <text x="110" y="218" class="cap">Hình ban đầu</text>
+  <line x1="200" y1="110" x2="245" y2="110" class="line" marker-end="url(#arr)"/>
+  <text x="222" y="102" class="cap">nghịch đảo</text>
+  <line x1="340.0" y1="50.0" x2="300.0" y2="155.0" class="line"/>
+  <line x1="340.0" y1="50.0" x2="400.0" y2="155.0" class="line"/>
+  <line x1="290.0" y1="155.0" x2="400.0" y2="155.0" class="accent"/>
+  <line x1="320.0" y1="102.5" x2="370.0" y2="102.5" class="thin"/>
+  <line x1="340.0" y1="50.0" x2="290.0" y2="155.0" class="dash"/>
+  <line x1="340.0" y1="50.0" x2="390.0" y2="155.0" class="dash"/>
+  <circle cx="345.0" cy="151.6" r="55.1" class="thin"/>
+  <circle cx="345.0" cy="142.1" r="46.8" class="dash"/>
+  <circle cx="340.0" cy="50.0" r="2.3" class="pt"/>
+  <circle cx="300.0" cy="155.0" r="2.3" class="pt"/>
+  <circle cx="400.0" cy="155.0" r="2.3" class="pt"/>
+  <circle cx="320.0" cy="102.5" r="2.3" class="pt"/>
+  <circle cx="370.0" cy="102.5" r="2.3" class="pt"/>
+  <circle cx="290.0" cy="155.0" r="2.3" class="pt"/>
+  <circle cx="390.0" cy="155.0" r="2.3" class="pt"/>
+  <text x="336.0" y="42.0" class="lbl">A</text>
+  <text x="290.0" y="170.0" class="lbl">E</text>
+  <text x="406.0" y="169.0" class="lbl">D</text>
+  <text x="302.0" y="102.5" class="lbl">B&#8242;</text>
+  <text x="376.0" y="102.5" class="lbl">C&#8242;</text>
+  <text x="274.0" y="167.0" class="lbl">P&#8242;</text>
+  <text x="394.0" y="170.0" class="lbl">Q&#8242;</text>
+  <text x="345" y="218" class="cap">Ảnh qua nghịch đảo đối xứng</text>
+</svg>

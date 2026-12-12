@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 190" width="270" height="190">
+  <rect width="270" height="190" fill="#ffffff"/>
+  <polygon points="135.0,32.0 45.0,160.0 235.0,160.0" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="235.0" y1="160.0" x2="94.5" y2="89.6" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="45.0" y1="160.0" x2="190.0" y2="102.4" stroke="#2563eb" stroke-width="1.5"/>
+  <circle cx="135.0" cy="32.0" r="2.3" fill="#1e293b"/>
+  <circle cx="45.0" cy="160.0" r="2.3" fill="#1e293b"/>
+  <circle cx="235.0" cy="160.0" r="2.3" fill="#1e293b"/>
+  <circle cx="94.5" cy="89.6" r="2.3" fill="#1e293b"/>
+  <circle cx="190.0" cy="102.4" r="2.3" fill="#1e293b"/>
+  <circle cx="151.0" cy="117.9" r="2.3" fill="#1e293b"/>
+  <text x="135.0" y="22.0" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="33.0" y="168.0" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">B</text>
+  <text x="247.0" y="168.0" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="80.5" y="87.6" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">I</text>
+  <text x="202.0" y="98.4" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">J</text>
+  <text x="151.0" y="133.9" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">K</text>
+</svg>

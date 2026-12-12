@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 290" width="330" height="290">
+  <rect width="330" height="290" fill="#ffffff"/>
+  <g fill="none" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round">
+    <circle cx="165.0" cy="145.0" r="105.0"/>
+    <circle cx="155.7" cy="125.1" r="69.5" stroke="#2563eb"/>
+    <polygon points="90.8,70.8 191.3,43.3 263.6,181.1 78.9,205.1"/>
+    <line x1="90.8" y1="70.8" x2="263.6" y2="181.1" stroke-dasharray="4,3"/>
+    <line x1="191.3" y1="43.3" x2="78.9" y2="205.1" stroke-dasharray="4,3"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="165.0" cy="145.0" r="2.5"/>
+    <circle cx="155.7" cy="125.1" r="2.5" fill="#2563eb"/>
+    <circle cx="90.8" cy="70.8" r="2.8"/>
+    <circle cx="191.3" cy="43.3" r="2.8"/>
+    <circle cx="263.6" cy="181.1" r="2.8"/>
+    <circle cx="78.9" cy="205.1" r="2.8"/>
+  </g>
+  <g font-family="serif" font-size="16" font-style="italic" fill="#0f172a">
+    <text x="72.8" y="66.8">A</text>
+    <text x="173.3" y="59.3">B</text>
+    <text x="271.6" y="195.1">C</text>
+    <text x="82.9" y="197.1">D</text>
+    <text x="171.0" y="159.0">O</text>
+    <text x="141.7" y="129.1" fill="#2563eb">I</text>
+  </g>
+</svg>

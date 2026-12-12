@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 175" style="background:#ffffff;font-family:Georgia,serif">
+<circle cx="95" cy="82" r="48" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="67.5" cy="121.3" r="2.8" fill="#111827"/>
+<text x="58.3" y="139.4" font-size="14" font-style="italic" text-anchor="middle" fill="#111827">A</text>
+<circle cx="122.5" cy="121.3" r="2.8" fill="#111827"/>
+<text x="131.7" y="139.4" font-size="14" font-style="italic" text-anchor="middle" fill="#111827">B</text>
+<circle cx="122.5" cy="42.7" r="2.8" fill="#111827"/>
+<text x="131.7" y="34.6" font-size="14" font-style="italic" text-anchor="middle" fill="#111827">A'</text>
+<circle cx="67.5" cy="42.7" r="2.8" fill="#111827"/>
+<text x="58.3" y="34.6" font-size="14" font-style="italic" text-anchor="middle" fill="#111827">B'</text>
+<text x="95.0" y="160.0" font-size="13" font-style="normal" text-anchor="middle" fill="#111827">Hình 1</text>
+<circle cx="275" cy="82" r="48" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="247.5" cy="121.3" r="2.8" fill="#111827"/>
+<text x="238.3" y="139.4" font-size="14" font-style="italic" text-anchor="middle" fill="#111827">A</text>
+<circle cx="302.5" cy="121.3" r="2.8" fill="#111827"/>
+<text x="311.7" y="139.4" font-size="14" font-style="italic" text-anchor="middle" fill="#111827">A'</text>
+<circle cx="302.5" cy="42.7" r="2.8" fill="#111827"/>
+<text x="311.7" y="34.6" font-size="14" font-style="italic" text-anchor="middle" fill="#111827">B</text>
+<circle cx="247.5" cy="42.7" r="2.8" fill="#111827"/>
+<text x="238.3" y="34.6" font-size="14" font-style="italic" text-anchor="middle" fill="#111827">B'</text>
+<text x="275.0" y="160.0" font-size="13" font-style="normal" text-anchor="middle" fill="#111827">Hình 2</text>
+</svg>

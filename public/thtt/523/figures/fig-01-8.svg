@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 260" width="350" height="260">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; font-style: normal; }
+  .line { stroke: #111; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #333; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #333; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #1a56db; stroke-width: 1.4; fill: none; }
+  .dot { fill: #111; }
+</style>
+
+<rect width="350" height="260" fill="#ffffff"/>
+<circle cx="175.0" cy="145.0" r="88.0" class="line"/>
+<circle cx="112.6" cy="81.3" r="49.5" class="thin"/>
+<circle cx="223.5" cy="154.5" r="89.2" class="thin"/>
+<circle cx="175.0" cy="145.0" r="2" class="dot"/>
+<line x1="64.1" y1="90.8" x2="285.9" y2="90.8" class="line"/>
+<line x1="156.7" y1="58.9" x2="180.8" y2="232.8" class="line"/>
+<line x1="213.6" y1="65.9" x2="89.3" y2="124.9" class="line"/>
+<line x1="156.7" y1="58.9" x2="89.3" y2="124.9" class="line"/>
+<line x1="213.6" y1="65.9" x2="180.8" y2="232.8" class="line"/>
+<line x1="89.3" y1="124.9" x2="64.1" y2="90.8" class="line"/>
+<line x1="180.8" y1="232.8" x2="285.9" y2="90.8" class="line"/>
+<line x1="89.3" y1="124.9" x2="260.7" y2="124.9" class="line"/>
+<line x1="244.3" y1="90.8" x2="260.7" y2="124.9" class="line"/>
+<text x="92.7" y="85.8">A</text>
+<text x="250.3" y="85.8">B</text>
+<text x="152.7" y="50.9">C</text>
+<text x="217.6" y="57.9">E</text>
+<text x="168.8" y="246.8">D</text>
+<text x="74.3" y="130.9">F</text>
+<text x="164.1" y="104.8">I</text>
+<text x="114.1" y="83.8">M</text>
+<text x="212.7" y="104.8">N</text>
+<text x="50.1" y="94.8">R</text>
+<text x="291.9" y="94.8">S</text>
+<text x="267.7" y="130.9">K</text>
+</svg>

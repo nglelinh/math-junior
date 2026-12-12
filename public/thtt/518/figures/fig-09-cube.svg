@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 175" width="220" height="175">
+  <rect width="220" height="175" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .ln-blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .ln-green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #1e293b; }
+    .txt-sm { font-family: system-ui, -apple-system, sans-serif; font-size: 10.5px; fill: #334155; }
+  </style>
+
+
+  <polygon points="110.00,87.00 136.00,101.00 110.00,115.00 84.00,101.00" class="ln-thin" style="fill:#e2e8f0"/>
+  <polygon points="84.00,129.00 110.00,143.00 110.00,115.00 84.00,101.00" class="ln-thin" style="fill:#cbd5e1"/>
+  <polygon points="136.00,129.00 110.00,143.00 110.00,115.00 136.00,101.00" class="ln-thin" style="fill:#94a3b8"/>
+  <polygon points="110.00,59.00 136.00,73.00 110.00,87.00 84.00,73.00" class="ln-thin" style="fill:#e2e8f0"/>
+  <polygon points="84.00,101.00 110.00,115.00 110.00,87.00 84.00,73.00" class="ln-thin" style="fill:#cbd5e1"/>
+  <polygon points="136.00,101.00 110.00,115.00 110.00,87.00 136.00,73.00" class="ln-thin" style="fill:#94a3b8"/>
+  <polygon points="84.00,101.00 110.00,115.00 84.00,129.00 58.00,115.00" class="ln-thin" style="fill:#e2e8f0"/>
+  <polygon points="58.00,143.00 84.00,157.00 84.00,129.00 58.00,115.00" class="ln-thin" style="fill:#cbd5e1"/>
+  <polygon points="110.00,143.00 84.00,157.00 84.00,129.00 110.00,115.00" class="ln-thin" style="fill:#94a3b8"/>
+  <polygon points="136.00,101.00 162.00,115.00 136.00,129.00 110.00,115.00" class="ln-thin" style="fill:#e2e8f0"/>
+  <polygon points="110.00,143.00 136.00,157.00 136.00,129.00 110.00,115.00" class="ln-thin" style="fill:#cbd5e1"/>
+  <polygon points="162.00,143.00 136.00,157.00 136.00,129.00 162.00,115.00" class="ln-thin" style="fill:#94a3b8"/>
+  <polygon points="84.00,73.00 110.00,87.00 84.00,101.00 58.00,87.00" class="ln-thin" style="fill:#e2e8f0"/>
+  <polygon points="58.00,115.00 84.00,129.00 84.00,101.00 58.00,87.00" class="ln-thin" style="fill:#cbd5e1"/>
+  <polygon points="110.00,115.00 84.00,129.00 84.00,101.00 110.00,87.00" class="ln-thin" style="fill:#94a3b8"/>
+  <polygon points="136.00,73.00 162.00,87.00 136.00,101.00 110.00,87.00" class="ln-thin" style="fill:#e2e8f0"/>
+  <polygon points="110.00,115.00 136.00,129.00 136.00,101.00 110.00,87.00" class="ln-thin" style="fill:#cbd5e1"/>
+  <polygon points="162.00,115.00 136.00,129.00 136.00,101.00 162.00,87.00" class="ln-thin" style="fill:#94a3b8"/>
+  <polygon points="110.00,115.00 136.00,129.00 110.00,143.00 84.00,129.00" class="ln-thin" style="fill:#e2e8f0"/>
+  <polygon points="84.00,157.00 110.00,171.00 110.00,143.00 84.00,129.00" class="ln-thin" style="fill:#cbd5e1"/>
+  <polygon points="136.00,157.00 110.00,171.00 110.00,143.00 136.00,129.00" class="ln-thin" style="fill:#94a3b8"/>
+
+</svg>

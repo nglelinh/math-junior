@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 235" width="305" height="235">
+  <rect width="305" height="235" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+      .accent { stroke: #2563eb; stroke-width: 1.8; fill: none; }
+      .accent2 { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+      .pt { fill: #1e293b; }
+      .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+      .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .cap { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1e293b; text-anchor: middle; }
+    </style>
+  </defs>
+  <line x1="130" y1="145" x2="130" y2="25" class="line" marker-end="url(#arr)"/>
+  <line x1="130" y1="145" x2="55" y2="215" class="line" marker-end="url(#arr)"/>
+  <line x1="130" y1="145" x2="275" y2="145" class="line" marker-end="url(#arr)"/>
+  <line x1="130.0" y1="145.0" x2="225.0" y2="60.0" class="accent"/>
+  <line x1="130.0" y1="145.0" x2="225.0" y2="185.0" class="thin"/>
+  <line x1="225.0" y1="60.0" x2="225.0" y2="185.0" class="dash"/>
+  <line x1="225.0" y1="185.0" x2="225.0" y2="145.0" class="dash"/>
+  <circle cx="130.0" cy="145.0" r="2.5" class="pt"/>
+  <circle cx="225.0" cy="60.0" r="2.5" class="pt"/>
+  <circle cx="225.0" cy="185.0" r="2.5" class="pt"/>
+  <text x="114.0" y="149.0" class="lbl">O</text>
+  <text x="116.0" y="30.0" class="lbl">z</text>
+  <text x="48.0" y="224.0" class="lbl">x</text>
+  <text x="270.0" y="161.0" class="lbl">y</text>
+  <text x="231.0" y="56.0" class="lbl">M</text>
+  <text x="231.0" y="197.0" class="lbl">P</text>
+  <text x="172.0" y="95.0" class="lbl">r</text>
+  <text x="138.0" y="174.0" class="lbl">&#966;</text>
+  <text x="162.0" y="138.0" class="lbl">&#952;</text>
+</svg>

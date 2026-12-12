@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 185" width="495" height="185">
+  <rect width="495" height="185" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+      .accent { stroke: #2563eb; stroke-width: 1.8; fill: none; }
+      .accent2 { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+      .pt { fill: #1e293b; }
+      .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+      .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .cap { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1e293b; text-anchor: middle; }
+    </style>
+  </defs>
+  <line x1="20" y1="85" x2="160" y2="85" class="thin" marker-end="url(#arr)"/>
+  <line x1="90" y1="145" x2="90" y2="25" class="thin" marker-end="url(#arr)"/>
+  <ellipse cx="90" cy="85" rx="52" ry="34" class="accent"/>
+  <circle cx="51.0" cy="85.0" r="2.2" class="pt"/>
+  <circle cx="129.0" cy="85.0" r="2.2" class="pt"/>
+  <circle cx="116.0" cy="55.6" r="2.2" class="pt"/>
+  <line x1="51.0" y1="85.0" x2="116.0" y2="55.6" class="dash"/>
+  <line x1="129.0" y1="85.0" x2="116.0" y2="55.6" class="dash"/>
+  <text x="46.0" y="99.0" class="lbl-sm">F&#8322;</text>
+  <text x="125.0" y="99.0" class="lbl-sm">F&#8321;</text>
+  <text x="118.0" y="51.0" class="lbl-sm">M</text>
+  <text x="90" y="168" class="cap">Elip</text>
+  <line x1="185" y1="85" x2="325" y2="85" class="thin" marker-end="url(#arr)"/>
+  <line x1="255" y1="145" x2="255" y2="25" class="thin" marker-end="url(#arr)"/>
+  <line x1="200" y1="30" x2="310" y2="140" class="dash"/>
+  <line x1="200" y1="140" x2="310" y2="30" class="dash"/>
+  <polyline points="306.8,131.8 300.3,124.6 294.8,118.2 290.3,112.6 286.5,107.6 283.5,103.1 281.1,99.0 279.3,95.2 278.0,91.7 277.2,88.3 277.0,85.0 277.2,81.7 278.0,78.3 279.3,74.8 281.1,71.0 283.5,66.9 286.5,62.4 290.3,57.4 294.8,51.8 300.3,45.4 306.8,38.2" class="accent"/>
+  <polyline points="203.2,131.8 209.7,124.6 215.2,118.2 219.7,112.6 223.5,107.6 226.5,103.1 228.9,99.0 230.7,95.2 232.0,91.7 232.8,88.3 233.0,85.0 232.8,81.7 232.0,78.3 230.7,74.8 228.9,71.0 226.5,66.9 223.5,62.4 219.7,57.4 215.2,51.8 209.7,45.4 203.2,38.2" class="accent"/>
+  <circle cx="221.0" cy="85.0" r="2.2" class="pt"/>
+  <circle cx="289.0" cy="85.0" r="2.2" class="pt"/>
+  <text x="213.0" y="99.0" class="lbl-sm">F&#8322;</text>
+  <text x="285.0" y="99.0" class="lbl-sm">F&#8321;</text>
+  <text x="255" y="168" class="cap">Hypebol</text>
+  <line x1="360" y1="85" x2="475" y2="85" class="thin" marker-end="url(#arr)"/>
+  <line x1="405" y1="145" x2="405" y2="25" class="thin" marker-end="url(#arr)"/>
+  <line x1="391" y1="35" x2="391" y2="135" class="dash"/>
+  <polyline points="470.6,123.0 463.9,121.0 457.5,119.0 451.5,117.0 445.9,115.0 440.6,113.0 435.7,111.0 431.2,109.0 427.0,107.0 423.2,105.0 419.7,103.0 416.6,101.0 413.9,99.0 411.5,97.0 409.5,95.0 407.9,93.0 406.6,91.0 405.7,89.0 405.2,87.0 405.0,85.0 405.2,83.0 405.7,81.0 406.6,79.0 407.9,77.0 409.5,75.0 411.5,73.0 413.9,71.0 416.6,69.0 419.7,67.0 423.2,65.0 427.0,63.0 431.2,61.0 435.7,59.0 440.6,57.0 445.9,55.0 451.5,53.0 457.5,51.0 463.9,49.0 470.6,47.0" class="accent"/>
+  <circle cx="419.0" cy="85.0" r="2.2" class="pt"/>
+  <text x="417.0" y="99.0" class="lbl-sm">F</text>
+  <text x="418" y="168" class="cap">Parabol</text>
+</svg>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 102" width="450" height="102">
+  <rect width="450" height="102" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .ln-blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .ln-green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #1e293b; }
+    .txt-sm { font-family: system-ui, -apple-system, sans-serif; font-size: 10.5px; fill: #334155; }
+  </style>
+
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <text x="55.00" y="24.00" class="txt-sm" text-anchor="middle">P(2, 0) đúng</text>
+  <text x="55.00" y="86.00" class="txt-sm" text-anchor="middle">P(2, 1) đúng</text>
+  <line x1="55" y1="32" x2="55" y2="70" class="ln-blue" marker-end="url(#ar)"/>
+  <line x1="73" y1="70" x2="137" y2="32" class="ln-blue" marker-end="url(#ar)"/>
+  <text x="155.00" y="24.00" class="txt-sm" text-anchor="middle">P(3, 0) đúng</text>
+  <text x="155.00" y="86.00" class="txt-sm" text-anchor="middle">P(3, 1) đúng</text>
+  <line x1="155" y1="32" x2="155" y2="70" class="ln-blue" marker-end="url(#ar)"/>
+  <line x1="173" y1="70" x2="237" y2="32" class="ln-blue" marker-end="url(#ar)"/>
+  <text x="255.00" y="24.00" class="txt-sm" text-anchor="middle">P(k, 0) đúng</text>
+  <text x="255.00" y="86.00" class="txt-sm" text-anchor="middle">P(k, 1) đúng</text>
+  <line x1="255" y1="32" x2="255" y2="70" class="ln-blue" marker-end="url(#ar)"/>
+  <line x1="273" y1="70" x2="347" y2="32" class="ln-blue" marker-end="url(#ar)"/>
+  <text x="365.00" y="24.00" class="txt-sm" text-anchor="middle">P(k+1, 0) đúng</text>
+  <text x="365.00" y="86.00" class="txt-sm" text-anchor="middle">P(k+1, 1) đúng</text>
+  <line x1="365" y1="32" x2="365" y2="70" class="ln-blue" marker-end="url(#ar)"/>
+  <text x="425.00" y="24.00" class="txt" text-anchor="middle">...</text>
+  <text x="425.00" y="86.00" class="txt" text-anchor="middle">...</text>
+
+</svg>

@@ -1,34 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 350" width="380" height="350" role="img" aria-label="Hình Câu 3 Đề chuyên Lê Hồng Phong Nam Định 2019-2020">
-  <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
-    </marker>
-    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#be123c"/>
-    </marker>
-    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
-    </marker>
-  </defs>
-  <style>
-    .bg { fill: #ffffff; }
-    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
-    .main { stroke: #0f766e; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
-    .main-fill { stroke: #0f766e; stroke-width: 1.8; fill: rgba(15, 118, 110, 0.05); stroke-linejoin: round; }
-    .accent { stroke: #be123c; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
-    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
-    .aux { stroke: #475569; stroke-width: 1.25; fill: none; stroke-linejoin: round; }
-    .dashed { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4.5,3.5; fill: none; }
-    .ra { stroke: #475569; stroke-width: 1.0; fill: none; }
-    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.0; }
-    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.0; }
-    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.0; }
-    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f172a; font-style: italic; }
-    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13.5px; fill: #0f172a; font-style: normal; }
-    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #be123c; font-style: italic; font-weight: 600; }
-    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14.5px; fill: #0f766e; font-style: italic; font-weight: 600; }
-    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #1d4ed8; font-style: italic; font-weight: 600; }
-    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #334155; font-style: italic; }
-  </style>
-  <rect class="bg" width="380" height="350" rx="8"/>
-<circle class="main" cx="195" cy="185" r="115"/><polygon class="main-fill" points="152.4,78.2 102.9,253.8 287.1,253.8"/><line class="aux" x1="195.0" y1="70.0" x2="195.0" y2="300.0"/><line class="aux" x1="152.4" y1="78.2" x2="195.0" y2="300.0"/><line class="blue" x1="152.4" y1="78.2" x2="195.0" y2="70.0"/><line class="blue" x1="102.9" y1="253.8" x2="72.1" y2="93.6"/><line class="blue" x1="195.0" y1="70.0" x2="72.1" y2="93.6"/><line class="accent" x1="164.2" y1="93.6" x2="195.0" y2="253.8"/><line class="aux" x1="195.0" y1="70.0" x2="287.1" y2="253.8"/><line class="aux" x1="195.0" y1="70.0" x2="102.9" y2="253.8"/><line class="dashed" x1="102.9" y1="253.8" x2="48.2" y2="182.6"/><line class="dashed" x1="127.6" y1="166.0" x2="195.0" y2="70.0"/><line class="dashed" x1="179.6" y1="173.7" x2="195.0" y2="70.0"/><line class="accent" x1="127.6" y1="166.0" x2="179.6" y2="173.7"/><circle class="pt" cx="152.4" cy="78.2" r="2.7"/><circle class="pt" cx="102.9" cy="253.8" r="2.7"/><circle class="pt" cx="287.1" cy="253.8" r="2.7"/><circle class="pt" cx="195.0" cy="300.0" r="2.7"/><circle class="pt" cx="195.0" cy="70.0" r="2.7"/><circle class="pt" cx="195.0" cy="253.8" r="2.7"/><circle class="pt" cx="127.6" cy="166.0" r="2.7"/><circle class="pt" cx="72.1" cy="93.6" r="2.7"/><circle class="pt" cx="164.2" cy="93.6" r="2.7"/><circle class="pt" cx="48.2" cy="182.6" r="2.7"/><circle class="pt" cx="179.6" cy="173.7" r="2.7"/><circle class="pt" cx="195.0" cy="185.0" r="2.7"/><text class="lbl-teal" x="138.4" y="72.2">A</text><text class="lbl-teal" x="86.9" y="267.8">B</text><text class="lbl-teal" x="293.1" y="267.8">C</text><text class="lbl" x="190.0" y="316.0">D</text><text class="lbl" x="199.0" y="62.0">E</text><text class="lbl" x="201.0" y="189.0">O</text><text class="lbl" x="200.0" y="267.8">M</text><text class="lbl" x="113.6" y="168.0">N</text><text class="lbl-blue" x="57.1" y="95.6">F</text><text class="lbl-red" x="170.2" y="89.6">G</text><text class="lbl" x="36.2" y="176.6">H</text><text class="lbl-red" x="184.6" y="177.7">K</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 310" width="300" height="310">
+
+<circle cx="150.00" cy="155.00" r="105.00" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<polygon points="105.63,59.84 59.07,207.50 240.93,207.50" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<line x1="150.00" y1="260.00" x2="150.00" y2="50.00" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+<line x1="105.63" y1="59.84" x2="150.00" y2="260.00" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="30.05" y1="76.59" x2="150.00" y2="50.00" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="30.05" y1="76.59" x2="150.00" y2="207.50" stroke="#0f766e" stroke-width="1.2"/>
+<line x1="59.07" y1="207.50" x2="30.05" y2="76.59" stroke="#0f766e" stroke-width="1.2"/>
+<line x1="116.72" y1="57.38" x2="150.00" y2="207.50" stroke="#0f766e" stroke-width="1.2"/>
+<line x1="150.00" y1="50.00" x2="120.98" y2="76.59" stroke="#dc2626" stroke-width="1.2"/>
+<line x1="120.98" y1="76.59" x2="150.00" y2="207.50" stroke="#dc2626" stroke-width="1.2"/>
+<line x1="116.72" y1="57.38" x2="150.00" y2="50.00" stroke="#64748b" stroke-width="1.1"/>
+<line x1="150.00" y1="50.00" x2="135.49" y2="142.05" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="3,2"/>
+<line x1="82.35" y1="133.67" x2="135.49" y2="142.05" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="3,2"/>
+<circle cx="105.63" cy="59.84" r="2.2" fill="#1e293b"/>
+<text x="97.63" y="51.84" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">A</text>
+<circle cx="59.07" cy="207.50" r="2.2" fill="#1e293b"/>
+<text x="47.07" y="213.50" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">B</text>
+<circle cx="240.93" cy="207.50" r="2.2" fill="#1e293b"/>
+<text x="252.93" y="213.50" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+<circle cx="150.00" cy="260.00" r="2.2" fill="#1e293b"/>
+<text x="150.00" y="275.00" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">D</text>
+<circle cx="150.00" cy="50.00" r="2.2" fill="#1e293b"/>
+<text x="155.00" y="40.00" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">E</text>
+<circle cx="150.00" cy="155.00" r="2.2" fill="#1e293b"/>
+<text x="160.00" y="159.00" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">O</text>
+<circle cx="150.00" cy="207.50" r="2.2" fill="#1e293b"/>
+<text x="156.00" y="220.50" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">M</text>
+<circle cx="82.35" cy="133.67" r="2.2" fill="#1e293b"/>
+<text x="70.35" y="133.67" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">N</text>
+<circle cx="30.05" cy="76.59" r="2.2" fill="#1e293b"/>
+<text x="18.05" y="74.59" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">F</text>
+<circle cx="116.72" cy="57.38" r="2.2" fill="#1e293b"/>
+<text x="112.72" y="47.38" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">H</text>
+<circle cx="135.49" cy="142.05" r="2.2" fill="#1e293b"/>
+<text x="143.49" y="146.05" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">K</text>
+<circle cx="120.98" cy="76.59" r="2.2" fill="#1e293b"/>
+<text x="130.98" y="72.59" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">G</text>
+</svg>

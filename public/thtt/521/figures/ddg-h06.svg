@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+  <rect width="280" height="200" fill="#ffffff"/>
+  <polygon points="145.00,35.00 45.00,165.00 155.00,168.00" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="145.00,35.00 242.53,63.76 188.45,105.36" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="145.00" y1="35.00" x2="113.20" y2="166.86" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="145.00" y1="35.00" x2="209.00" y2="89.55" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="145.00" y1="35.00" x2="188.26" y2="168.15" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <circle cx="145.00" cy="35.00" r="2.3" fill="#0f172a"/>
+  <circle cx="45.00" cy="165.00" r="2.3" fill="#0f172a"/>
+  <circle cx="155.00" cy="168.00" r="2.3" fill="#0f172a"/>
+  <circle cx="113.20" cy="166.86" r="2.3" fill="#0f172a"/>
+  <circle cx="242.53" cy="63.76" r="2.3" fill="#0f172a"/>
+  <circle cx="188.45" cy="105.36" r="2.3" fill="#0f172a"/>
+  <circle cx="209.00" cy="89.55" r="2.3" fill="#0f172a"/>
+  <text x="145.00" y="25.00" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="32.00" y="171.00" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">B</text>
+  <text x="157.00" y="184.00" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="111.20" y="182.86" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">D</text>
+  <text x="255.53" y="67.76" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">B'</text>
+  <text x="184.45" y="120.36" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">C'</text>
+  <text x="218.00" y="102.55" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">D'</text>
+  <text x="199.26" y="170.15" font-family="Times New Roman, Georgia, serif" font-size="14" text-anchor="middle" fill="#2563eb">Δ</text>
+</svg>
