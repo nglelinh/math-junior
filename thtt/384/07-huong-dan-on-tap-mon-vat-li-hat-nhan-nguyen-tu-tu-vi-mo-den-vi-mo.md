@@ -54,7 +54,7 @@ $$\frac{m}{m_0} = 2^{-\frac{t}{T}} \Rightarrow m_0 = m\cdot 2^{\frac{t}{T}} = 2{
 
 ### Thí dụ 4
 
-*Xét một phản ứng hạt nhân ${}^{2}_{1}\text{H} + {}^{2}_{1}\text{H} \to {}^{3}_{2}\text{He} + {}^{1}_{0}n$. Biết khối lượng của các hạt nhân $m_{{}^{2}_{1}\text{H}} = 2{,}0135\text{u}$; $m_{{}^{3}_{2}\text{He}} = 3{,}0149\text{u}$; $m_{{}^{1}_{0}n} = 1{,}0087\text{u}$; $1\text{u} = 931\,\text{MeV}/c^2$. Năng lượng phản ứng trên tỏa ra là*
+*Xét một phản ứng hạt nhân ${}^{2}_{1}\text{H} + {}^{2}_{1}\text{H} \to {}^{3}_{2}\text{He} + {}^{1}_{0}n$. Biết khối lượng của các hạt nhân $m_{ {}^{2}_{1}\text{H}} = 2{,}0135\text{u}$; $m_{ {}^{3}_{2}\text{He}} = 3{,}0149\text{u}$; $m_{ {}^{1}_{0}n} = 1{,}0087\text{u}$; $1\text{u} = 931\,\text{MeV}/c^2$. Năng lượng phản ứng trên tỏa ra là*
 - **A.** $2{,}5425\,\text{MeV}$. &nbsp;&nbsp; **B.** $4{,}2765\,\text{MeV}$. &nbsp;&nbsp; **C.** $3{,}1654\,\text{MeV}$. &nbsp;&nbsp; **D.** $1{,}4728\,\text{MeV}$.
 
 **Hướng dẫn.** Năng lượng của phản ứng hạt nhân:
