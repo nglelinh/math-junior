@@ -47,11 +47,11 @@ c) The die was then thrown twice more. The mean score of all $30$ throws was exa
 **(a)**
 (i) Their total monthly expenses
 
-$= \text{&#36;}(640 + 110 + 40 + 180 + 360 + 75 + 165 + 350) = \text{&#36;}1920.$
+$= \$(640 + 110 + 40 + 180 + 360 + 75 + 165 + 350) = \$1920.$
 
 (ii) Monthly savings
 
-$= \text{&#36;}(3000 - 1920) = \text{&#36;}1080.$
+$= \$(3000 - 1920) = \$1080.$
 
 Therefore percentage of monthly savings
 
@@ -60,15 +60,15 @@ $= \frac{1080}{3000} \times 100\% = 36\%.$
 **(b)**
 Increase in their monthly income
 
-$= \frac{8}{100} \times \text{&#36;}3000 = \text{&#36;}240.$
+$= \frac{8}{100} \times \$3000 = \$240.$
 
 Increase in their monthly expenses
 
-$= \frac{3}{100} \times \text{&#36;}640 + \frac{6}{100} \times \text{&#36;}110 + \frac{9}{100} \times \text{&#36;}165 = \text{&#36;}(19.20 + 6.60 + 14.85) = \text{&#36;}40.65.$
+$= \frac{3}{100} \times \$640 + \frac{6}{100} \times \$110 + \frac{9}{100} \times \$165 = \$(19.20 + 6.60 + 14.85) = \$40.65.$
 
 (i) Their new monthly savings
 
-$= \text{&#36;}1080 + \text{&#36;}240 - \text{&#36;}40.65 = \text{&#36;}1279.35.$
+$= \$1080 + \$240 - \$40.65 = \$1279.35.$
 
 (ii) Percentage increase in their monthly savings
 

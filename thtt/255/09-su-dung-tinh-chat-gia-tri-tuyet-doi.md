@@ -49,7 +49,9 @@ $$\sqrt{x - 2\sqrt{x - 1}} + \sqrt{x + 3 - 4\sqrt{x - 1}} = 1 \quad (1)$$
 
 **Lời giải.**
 $$(1) \Leftrightarrow \sqrt{(\sqrt{x - 1} - 1)^2} + \sqrt{(\sqrt{x - 1} - 2)^2} = 1 \quad (2)$$
+
 $$\Leftrightarrow |\sqrt{x - 1} - 1| + |2 - \sqrt{x - 1}| = |(\sqrt{x - 1} - 1) + (2 - \sqrt{x - 1})|$$
+
 $$\Leftrightarrow (\sqrt{x - 1} - 1)(2 - \sqrt{x - 1}) \ge 0 \Leftrightarrow 1 \le \sqrt{x - 1} \le 2 \Leftrightarrow 2 \le x \le 5.$$
 
 *Kết luận:* Nghiệm của phương trình là $2 \le x \le 5$.
@@ -64,6 +66,7 @@ $$\left|\frac{\operatorname{tg} x}{\operatorname{tg} x - 1}\right| + |\operatorn
 **Lời giải.** *(Sử dụng 1-1)*
 
 $$(1) \Leftrightarrow \left|\frac{\operatorname{tg} x}{\operatorname{tg} x - 1}\right| + |\operatorname{tg} x| > \left|\frac{\operatorname{tg} x}{\operatorname{tg} x - 1} + \operatorname{tg} x\right| \Leftrightarrow \frac{\operatorname{tg}^2 x}{\operatorname{tg} x - 1} < 0$$
+
 $$\Leftrightarrow \begin{cases} \operatorname{tg} x \ne 0 \\ \operatorname{tg} x < 1 \end{cases} \Leftrightarrow \begin{cases} x \ne k\pi \\ -\dfrac{\pi}{2} + k\pi < x < \dfrac{\pi}{4} + k\pi \end{cases} \Leftrightarrow \left[\begin{aligned} &-\frac{\pi}{2} + k\pi < x < k\pi \\ &k\pi < x < \frac{\pi}{4} + k\pi \end{aligned}\right. \quad (k \in \mathbb{Z}).$$
 
 <figure class="thtt-fig">
@@ -82,6 +85,7 @@ $$|\operatorname{cotg}^2 x - \operatorname{cotg} x| < |\operatorname{cotg}^2 x -
 **Lời giải.** *(Sử dụng 2-2)*
 
 $$(1) \Leftrightarrow |(\operatorname{cotg}^2 x - \operatorname{cotg} x) - (m - \operatorname{cotg} x)| > |\operatorname{cotg}^2 x - \operatorname{cotg} x| - |m - \operatorname{cotg} x|$$
+
 $$\Leftrightarrow (m - \operatorname{cotg} x)(\operatorname{cotg}^2 x - m) < 0 \Leftrightarrow (\operatorname{cotg} x - m)(\operatorname{cotg}^2 x - m) > 0 \quad (2)$$
 
 - Khi $m = 0$: $(2) \Leftrightarrow \operatorname{cotg} x > 0$ (H.1) $\Leftrightarrow k\pi < x < \dfrac{\pi}{2} + k\pi$ ($k \in \mathbb{Z}$) (3).
@@ -108,6 +112,7 @@ $$\sqrt{x - 4a + 16} = 2\sqrt{x - 2a + 4} - \sqrt{x} \quad (1)$$
 $$(1) \Leftrightarrow \sqrt{x - 4a + 16} + \sqrt{x} = 2\sqrt{x - 2a + 4}.$$
 Bình phương hai vế thu được $\sqrt{x}\sqrt{x - 4a + 16} = x - 2a$; bình phương tiếp hai vế cho $x = \dfrac{a^2}{4}$ (2) là nghiệm duy nhất có thể có. Thay (2) vào (1):
 $$\sqrt{a^2 - 16a + 64} = 2\sqrt{a^2 - 8a + 16} - \sqrt{a^2} \Leftrightarrow |a - 8| = 2|a - 4| - |a|$$
+
 $$\Leftrightarrow |(2a - 8) - a| = |2a - 8| - |a| \Leftrightarrow a(a - 8) \ge 0 \Leftrightarrow a \le 0 \text{ hoặc } a \ge 8.$$
 
 *Kết luận:* Khi $a \le 0$ hoặc $a \ge 8$, phương trình có nghiệm duy nhất $x = \dfrac{a^2}{4}$.
@@ -123,7 +128,9 @@ $$\sqrt{\log_a\sqrt[4]{ax} + \log_x\sqrt[4]{ax}} + \sqrt{\log_a\sqrt[4]{\frac{x}
 Điều kiện: $0 < a \ne 1$ và $\log_a x > 0$ (2). Khi đó:
 $$(1) \Leftrightarrow \sqrt{\log_a x + \log_x a + 2} + \sqrt{\log_a x + \log_x a - 2} = 2\sqrt{\log_a x}$$
 $$\Leftrightarrow \sqrt{\frac{(\log_a x + 1)^2}{\log_a x}} + \sqrt{\frac{(\log_a x - 1)^2}{\log_a x}} = 2\sqrt{\log_a x} \quad (3)$$
+
 $$\Leftrightarrow |\log_a x + 1| + |\log_a x - 1| = 2\log_a x = (\log_a x + 1) + (\log_a x - 1)$$
+
 $$\Leftrightarrow \begin{cases} \log_a x + 1 \ge 0 \\ \log_a x - 1 \ge 0 \end{cases} \Leftrightarrow \log_a x \ge 1 = \log_a a \Leftrightarrow \left[\begin{aligned} &x \ge a && \text{nếu } a > 1 \\ &0 < x \le a && \text{nếu } 0 < a < 1. \end{aligned}\right.$$
 
 *Kết luận:* Nếu $a > 1$ nghiệm là $x \ge a$; nếu $0 < a < 1$ nghiệm là $0 < x \le a$; nếu $a \le 0$ hoặc $a = 1$ phương trình vô nghiệm.
@@ -137,10 +144,12 @@ $$\sqrt{2(x^2 - x\sqrt{x^2 - a^2}) - a^2} + \sqrt{2(x^2 + x\sqrt{x^2 - a^2}) - a
 **Lời giải.** *(Sử dụng hai chiều tính chất 1-2)*
 
 $$(1) \Leftrightarrow \begin{cases} x^2 \ge a^2 \\ \sqrt{(x - \sqrt{x^2 - a^2})^2} + \sqrt{(x + \sqrt{x^2 - a^2})^2} = |x - b| + |x + b| \end{cases}$$
+
 $$\Leftrightarrow \begin{cases} x^2 \ge a^2 \\ |x - \sqrt{x^2 - a^2}| + |x + \sqrt{x^2 - a^2}| = |x - b| + |x + b|. \end{cases}$$
 
 Vì $(x - \sqrt{x^2 - a^2})(x + \sqrt{x^2 - a^2}) = a^2 \ge 0$ với mọi $x^2 \ge a^2$, hệ tương đương với:
 $$\begin{cases} x^2 \ge a^2 \\ |2x| = |x - b| + |x + b| \end{cases} \Leftrightarrow \begin{cases} x^2 \ge a^2 \\ |(x - b) + (x + b)| = |x - b| + |x + b| \end{cases}$$
+
 $$\Leftrightarrow \begin{cases} x^2 \ge a^2 \\ (x - b)(x + b) \ge 0 \end{cases} \Leftrightarrow \begin{cases} x^2 \ge a^2 \\ x^2 \ge b^2. \end{cases}$$
 
 *Kết luận:*

@@ -28,7 +28,7 @@ $$C = \frac{1}{3 \cdot 4} + \frac{1}{4 \cdot 5} + \dots + \frac{1}{49 \cdot 50} 
 Áp dụng $(*)$ để xét $A$ và $B$:
 
 - Xét $B = \dfrac{1}{2^2} + \dfrac{1}{3^2} + \dfrac{1}{4^2} + \dots + \dfrac{1}{49^2} + \dfrac{1}{50^2} > \dfrac{1}{4} + \dfrac{1}{3 \cdot 4} + \dfrac{1}{4 \cdot 5} + \dots + \dfrac{1}{49 \cdot 50} + \dfrac{1}{50^2} = \dfrac{1}{4} + \dfrac{1}{3} - \dfrac{1}{50} + \dfrac{1}{50^2} = \dfrac{1}{4} + \dfrac{1}{4} + \dfrac{1}{12} - \dfrac{1}{50} + \dfrac{1}{50^2} > \dfrac{1}{2}$.
-- Xét $A = \dfrac{1}{1 \cdot 2^2} + \dfrac{1}{2 \cdot 3^2} + \dfrac{1}{3 \cdot 4^2} + \dots + \dfrac{1}{49 \cdot 50^2} < \dfrac{1}{2^2} + \dfrac{1}{2 \cdot 3^2} + \dfrac{1}{3}\left(\dfrac{1}{3 \cdot 4} + \dfrac{1}{4 \cdot 5} + \dots + \dfrac{1}{49 \cdot 50}\right) = \dfrac{1}{4} + \dfrac{1}{18} + \dfrac{1}{3}\left(\dfrac{1}{3} - \dfrac{1}{50}\right) < \dfrac{1}{4} + \dfrac{1}{18} + \dfrac{1}{9} = \dfrac{15}{36} < \dfrac{1}{2}$.
+- Xét $$A = \dfrac{1}{1 \cdot 2^2} + \dfrac{1}{2 \cdot 3^2} + \dfrac{1}{3 \cdot 4^2} + \dots + \dfrac{1}{49 \cdot 50^2} < \dfrac{1}{2^2} + \dfrac{1}{2 \cdot 3^2} + \dfrac{1}{3}\left(\dfrac{1}{3 \cdot 4} + \dfrac{1}{4 \cdot 5} + \dots + \dfrac{1}{49 \cdot 50}\right) = \dfrac{1}{4} + \dfrac{1}{18} + \dfrac{1}{3}\left(\dfrac{1}{3} - \dfrac{1}{50}\right) < \dfrac{1}{4} + \dfrac{1}{18} + \dfrac{1}{9} = \dfrac{15}{36} < \dfrac{1}{2}$$.
 
 Vậy $A < \dfrac{1}{2} < B$. $\blacksquare$
 

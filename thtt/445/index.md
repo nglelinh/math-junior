@@ -20,7 +20,7 @@ summary: "Số 7 năm 2014 (Năm thứ 51). Gồm Giải trí toán học «Gi�
 
 ## Mục lục trong số này
 
-- **Giải trí Toán học** — [Giải đáp «Giải nhất được thưởng $\sqrt[n]{n}\times 10^3\$$» &amp; Bài toán xâu dây giày]({{ '/thtt/445/01-giai-tri-toan-hoc-bai-toan-xau-day-giay-va-giai-dap-441/' | relative_url }}) *(Hoàng Chi, Phi Phi, Bìa 2)*
+- **Giải trí Toán học** — [Giải đáp «Giải nhất được thưởng $\sqrt[n]{n}\times 10^3\text{\$}$» &amp; Bài toán xâu dây giày]({{ '/thtt/445/01-giai-tri-toan-hoc-bai-toan-xau-day-giay-va-giai-dap-441/' | relative_url }}) *(Hoàng Chi, Phi Phi, Bìa 2)*
 - **Dành cho Trung học cơ sở** — [Bàn thêm về cách giải một dạng phương trình vô tỉ]({{ '/thtt/445/02-ban-them-ve-cach-giai-mot-dang-phuong-trinh-vo-ti/' | relative_url }}) *(Lý Văn Công, tr. 1–2, tiếp tr. 6)*
 - **Dành cho Trung học cơ sở** — [Đưa một số phương trình, hệ phương trình chứa căn thức về dạng đơn giản nhờ tính chất đơn điệu của hàm số]({{ '/thtt/445/03-dua-mot-so-phuong-trinh-he-phuong-trinh-chua-can-thuc-ve-dang-don-gian/' | relative_url }}) *(Chu Tuấn, tr. 3–6)*
 - **Tuyển sinh vào lớp 10** — [Đề thi tuyển sinh vào lớp 10 THPT chuyên ĐHSP Hà Nội năm học 2014 – 2015]({{ '/thtt/445/04-de-thi-tuyen-sinh-vao-lop-10-thpt-chuyen-dhsp-ha-noi-2014-2015/' | relative_url }}) *(Nguyễn Thanh Hồng giới thiệu, tr. 7)*

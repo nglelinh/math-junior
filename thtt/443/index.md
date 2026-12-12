@@ -34,7 +34,7 @@ summary: "Số 5 năm 2014 (Năm thứ 51) — Kỉ niệm 60 năm chiến thắ
 - **Giải bài kì trước** — [Giải bài kì trước (Các bài của Số 439)]({{ '/thtt/443/12-giai-bai-ky-truoc-439/' | relative_url }}) *(tr. 18–26)*
 - **Thi học sinh giỏi** — [Kì thi chọn học sinh vào Đội tuyển Quốc gia dự thi IMO 2014]({{ '/thtt/443/13-ki-thi-chon-hoc-sinh-vao-doi-tuyen-quoc-gia-du-thi-imo-2014/' | relative_url }}) *(Nguyễn Khắc Minh, tr. 27–28)*
 - **Diễn đàn dạy học toán** — [Vì sao cần có thống kê trong chương trình toán THPT]({{ '/thtt/443/14-vi-sao-can-co-thong-ke-trong-chuong-trinh-toan-thpt/' | relative_url }}) *(Đặng Hùng Thắng, tr. 29–31)*
-- **Giải trí Toán học** — [Giải Nhất được thưởng $\sqrt[n]{n} \times 10^3\$$ ($n$ tự chọn)]({{ '/thtt/443/15-giai-tri-toan-hoc-giai-nhat-duoc-thuong/' | relative_url }}) *(Phan Thanh Quang, tr. 31)*
+- **Giải trí Toán học** — [Giải Nhất được thưởng $\sqrt[n]{n} \times 10^3\text{\$}$ ($n$ tự chọn)]({{ '/thtt/443/15-giai-tri-toan-hoc-giai-nhat-duoc-thuong/' | relative_url }}) *(Phan Thanh Quang, tr. 31)*
 - **Câu lạc bộ** — [Một số yếu tố tạo nên thắng lợi Điện Biên Phủ]({{ '/thtt/443/16-cau-lac-bo-mot-so-yeu-to-tao-nen-thang-loi-dien-bien-phu/' | relative_url }}) *(Vân Khanh, Bìa 2)*
 - **Bìa 4** — [THPT Vĩnh Long: Tự hào mang tên một vùng đất]({{ '/thtt/443/17-truong-thpt-vinh-long-tu-hao-mang-ten-mot-vung-dat/' | relative_url }}) *(Bìa 4)*
 {% endunless %}
