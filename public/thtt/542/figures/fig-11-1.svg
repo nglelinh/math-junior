@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 255" width="385" height="255">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a4a63; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5a73; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #1a56db; stroke-width: 1.8; fill: none; }
+    .circle-node { fill: #ffffff; stroke: #1a2332; stroke-width: 1.5; }
+    .pt { fill: #1a2332; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2332; }
+    .lbl-reg { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2332; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <ellipse class="line" cx="95" cy="130" rx="52" ry="92"/>
+  <line class="line" x1="15" y1="165" x2="175" y2="165"/>
+  <polygon class="pt" points="178,165 171,161.5 171,168.5"/>
+  <line class="line" x1="75" y1="242" x2="75" y2="20"/>
+  <polygon class="pt" points="75,16 71.5,23 78.5,23"/>
+  <text class="lbl" x="168" y="180">x</text>
+  <text class="lbl" x="60" y="28">y</text>
+  <text class="lbl" x="102" y="135">R<tspan dy="3" font-size="10">1</tspan></text>
+  <text class="lbl" x="50" y="135">R<tspan dy="3" font-size="10">2</tspan></text>
+  <text class="lbl" x="54" y="186">R<tspan dy="3" font-size="10">3</tspan></text>
+  <text class="lbl" x="102" y="186">R<tspan dy="3" font-size="10">4</tspan></text>
+  <ellipse class="line" cx="285" cy="130" rx="52" ry="92"/>
+  <line class="line" x1="205" y1="165" x2="365" y2="165"/>
+  <polygon class="pt" points="368,165 361,161.5 361,168.5"/>
+  <line class="line" x1="265" y1="242" x2="265" y2="20"/>
+  <polygon class="pt" points="265,16 261.5,23 268.5,23"/>
+  <line class="dash" x1="285" y1="26" x2="285" y2="236"/>
+  <line class="dash" x1="220" y1="130" x2="352" y2="130"/>
+  <text class="lbl" x="358" y="180">x</text>
+  <text class="lbl" x="250" y="28">y</text>
+  <text class="lbl" x="270" y="96">A</text>
+  <text class="lbl" x="242" y="152">B</text>
+  <text class="lbl" x="270" y="152">C</text>
+  <text class="lbl" x="304" y="152">D</text>
+  <text class="lbl" x="270" y="196">E</text>
+</svg>

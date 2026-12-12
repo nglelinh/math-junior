@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 185" style="background:#ffffff;font-family:Georgia,serif">
+<line x1="175.0" y1="35.0" x2="244.3" y2="75.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="175.0" y1="35.0" x2="244.3" y2="155.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="175.0" y1="35.0" x2="175.0" y2="115.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="175.0" y1="35.0" x2="61.9" y2="115.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="175.0" y1="35.0" x2="357.4" y2="75.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="244.3" y1="75.0" x2="244.3" y2="155.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="244.3" y1="75.0" x2="175.0" y2="115.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="244.3" y1="75.0" x2="61.9" y2="115.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="244.3" y1="75.0" x2="357.4" y2="75.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="244.3" y1="155.0" x2="175.0" y2="115.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="244.3" y1="155.0" x2="61.9" y2="115.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="244.3" y1="155.0" x2="357.4" y2="75.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="175.0" y1="115.0" x2="61.9" y2="115.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="175.0" y1="115.0" x2="357.4" y2="75.0" stroke="#334155" stroke-width="1.15"/>
+<line x1="61.9" y1="115.0" x2="357.4" y2="75.0" stroke="#334155" stroke-width="1.15"/>
+<circle cx="175.0" cy="35.0" r="2.6" fill="#111827"/>
+<text x="175.0" y="25.0" font-size="13" font-style="italic" text-anchor="middle" fill="#111827">A</text>
+<circle cx="244.3" cy="75.0" r="2.6" fill="#111827"/>
+<text x="248.3" y="65.0" font-size="13" font-style="italic" text-anchor="middle" fill="#111827">B</text>
+<circle cx="244.3" cy="155.0" r="2.6" fill="#111827"/>
+<text x="248.3" y="171.0" font-size="13" font-style="italic" text-anchor="middle" fill="#111827">C</text>
+<circle cx="175.0" cy="115.0" r="2.6" fill="#111827"/>
+<text x="171.0" y="131.0" font-size="13" font-style="italic" text-anchor="middle" fill="#111827">D</text>
+<circle cx="61.9" cy="115.0" r="2.6" fill="#111827"/>
+<text x="47.9" y="119.0" font-size="13" font-style="italic" text-anchor="middle" fill="#111827">E</text>
+<circle cx="357.4" cy="75.0" r="2.6" fill="#111827"/>
+<text x="371.4" y="79.0" font-size="13" font-style="italic" text-anchor="middle" fill="#111827">F</text>
+</svg>

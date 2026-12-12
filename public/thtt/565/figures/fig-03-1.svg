@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <style>
+    .circle { stroke: #111; stroke-width: 1.8; fill: none; }
+    .hex { stroke: #111; stroke-width: 1.2; fill: none; }
+    .star { fill: #222; stroke: #111; stroke-width: 1.4; }
+  </style>
+  <!-- Center (110,110), R=90 -->
+  <!-- Vertices at -90, -30, 30, 90, 150, 210 deg -->
+  <!-- V0=(110, 20), V1=(187.94, 65), V2=(187.94, 155), V3=(110, 200), V4=(32.06, 155), V5=(32.06, 65) -->
+  <circle cx="110" cy="110" r="90" class="circle"/>
+  <!-- Regular hexagon -->
+  <polygon points="110,20 187.94,65 187.94,155 110,200 32.06,155 32.06,65" class="hex"/>
+  <!-- 6-pointed star formed by inward arcs of radius 90 between consecutive vertices -->
+  <path class="star" d="
+    M 110,20
+    A 90,90 0 0,0 187.94,65
+    A 90,90 0 0,0 187.94,155
+    A 90,90 0 0,0 110,200
+    A 90,90 0 0,0 32.06,155
+    A 90,90 0 0,0 32.06,65
+    A 90,90 0 0,0 110,20
+    Z"/>
+</svg>

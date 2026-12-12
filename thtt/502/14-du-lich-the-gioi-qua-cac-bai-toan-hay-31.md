@@ -5,7 +5,7 @@ slug: "14-du-lich-the-gioi-qua-cac-bai-toan-hay-31"
 section: "Du lịch thế giới qua các bài toán hay"
 author: "Như Hoàng – Khánh Hữu (Hà Nội)"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "46"
 lang: vi

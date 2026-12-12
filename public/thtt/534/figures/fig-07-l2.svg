@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 205" width="290" height="205">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#333"/>
+    </marker>
+    <marker id="arrb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a365d"/>
+    </marker>
+  </defs>
+  <style>
+    .axis { stroke: #333; stroke-width: 1.4; fill: none; }
+    .curve { stroke: #1a365d; stroke-width: 2.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line { stroke: #1a365d; stroke-width: 1.6; fill: none; }
+    .aux { stroke: #555; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .hl { stroke: #c53030; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #1a365d; stroke-width: 1.6; fill: none; }
+    .shade { fill: #cbd5e0; fill-opacity: 0.65; stroke: #1a365d; stroke-width: 1.4; }
+    .pt { fill: #1a365d; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 13px; font-style: italic; fill: #111; }
+    .num { font-family: 'Times New Roman', serif; font-size: 12px; fill: #222; }
+  </style>
+  <rect width="290" height="205" fill="#ffffff"/>
+  <line class="line" x1="40" y1="165" x2="150" y2="165" marker-end="url(#arrb)"/>
+  <line class="line" x1="150" y1="165" x2="225" y2="165" marker-end="url(#arrb)"/>
+  <line class="line" x1="40" y1="165" x2="225" y2="55" marker-end="url(#arrb)"/>
+  <line class="line" x1="150" y1="165" x2="225" y2="120" marker-end="url(#arrb)"/>
+  <line class="line" x1="225" y1="55" x2="225" y2="120" marker-end="url(#arrb)"/>
+  <line class="aux" x1="225" y1="120" x2="225" y2="165"/>
+  <line class="aux" x1="225" y1="55" x2="265" y2="31"/>
+  <text class="lbl" x="26" y="170">A</text>
+  <text class="lbl" x="145" y="182">M</text>
+  <text class="lbl" x="216" y="47">N</text>
+  <text class="lbl" x="232" y="124">B</text>
+  <text class="lbl" x="88" y="183">U_R</text>
+  <text class="lbl" x="182" y="183">U_r</text>
+  <text class="lbl" x="108" y="102">U_AN</text>
+  <text class="lbl" x="172" y="132">U_MB</text>
+  <text class="lbl" x="233" y="92">U_NB</text>
+  <text class="num" x="230" y="67">120°</text>
+</svg>

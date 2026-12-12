@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 260" width="330" height="260">
+  <rect width="330" height="260" fill="#ffffff"/>
+
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .aux  { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .hi   { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; }
+    .circ { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .pt   { fill: #0f172a; }
+    .lbl  { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt  { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+
+  <circle cx="205.0" cy="130.0" r="80.0" class="circ"/>
+  <line x1="42.0" y1="130.0" x2="165.7" y2="60.3" class="hi"/>
+  <line x1="42.0" y1="130.0" x2="165.7" y2="199.7" class="hi"/>
+  <line x1="165.7" y1="60.3" x2="165.7" y2="199.7" class="blue"/>
+  <line x1="165.7" y1="60.3" x2="277.5" y2="96.2" class="line"/>
+  <line x1="165.7" y1="199.7" x2="277.5" y2="96.2" class="line"/>
+  <line x1="42.0" y1="130.0" x2="277.5" y2="96.2" class="aux"/>
+  <line x1="277.5" y1="96.2" x2="256.4" y2="191.3" class="line"/>
+  <line x1="42.0" y1="130.0" x2="205.0" y2="130.0" class="aux"/>
+  <circle cx="205.0" cy="130.0" r="2.6" class="pt"/>
+  <text x="211.0" y="145.0" class="lbl">O</text>
+  <circle cx="42.0" cy="130.0" r="2.6" class="pt"/>
+  <text x="24.0" y="135.0" class="lbl">M</text>
+  <circle cx="165.7" cy="60.3" r="2.6" class="pt"/>
+  <text x="161.7" y="50.3" class="lbl">A</text>
+  <circle cx="165.7" cy="199.7" r="2.6" class="pt"/>
+  <text x="161.7" y="217.7" class="lbl">B</text>
+  <circle cx="277.5" cy="96.2" r="2.6" class="pt"/>
+  <text x="285.5" y="92.2" class="lbl">C</text>
+  <circle cx="256.4" cy="191.3" r="2.6" class="pt"/>
+  <text x="264.4" y="205.3" class="lbl">N</text>
+  <circle cx="165.7" cy="130.0" r="2.6" class="pt"/>
+  <text x="171.7" y="124.0" class="lbl">K</text>
+
+</svg>

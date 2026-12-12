@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230">
+  <rect width="320" height="230" fill="#ffffff"/>
+  <!-- Bottom: D(55,150), A(85,195), B(215,195), C(185,150) -->
+  <!-- Top (+40,-95): D'(95,55), A'(125,100), B'(255,100), C'(225,55) -->
+  <g fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round">
+    <polygon points="95,55 125,100 255,100 225,55"/>
+    <line x1="55" y1="150" x2="85" y2="195"/>
+    <line x1="85" y1="195" x2="215" y2="195"/>
+    <line x1="55" y1="150" x2="95" y2="55"/>
+    <line x1="85" y1="195" x2="125" y2="100"/>
+    <line x1="215" y1="195" x2="255" y2="100"/>
+    <!-- Hidden edges -->
+    <line x1="55" y1="150" x2="185" y2="150" stroke-dasharray="5,4"/>
+    <line x1="185" y1="150" x2="215" y2="195" stroke-dasharray="5,4"/>
+    <line x1="185" y1="150" x2="225" y2="55" stroke-dasharray="5,4"/>
+    <!-- Pyramid B'.ABC diagonals -->
+    <line x1="255" y1="100" x2="85" y2="195" stroke="#2563eb" stroke-dasharray="5,4"/>
+    <line x1="255" y1="100" x2="185" y2="150" stroke="#2563eb" stroke-dasharray="5,4"/>
+    <line x1="85" y1="195" x2="185" y2="150" stroke="#2563eb" stroke-dasharray="5,4"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="55" cy="150" r="2.5"/><circle cx="85" cy="195" r="2.5"/><circle cx="215" cy="195" r="2.5"/><circle cx="185" cy="150" r="2.5"/>
+    <circle cx="95" cy="55" r="2.5"/><circle cx="125" cy="100" r="2.5"/><circle cx="255" cy="100" r="2.5"/><circle cx="225" cy="55" r="2.5"/>
+  </g>
+  <g font-family="serif" font-size="16" font-style="italic" fill="#0f172a">
+    <text x="36" y="156">D</text>
+    <text x="72" y="214">A</text>
+    <text x="215" y="214">B</text>
+    <text x="172" y="170">C</text>
+    <text x="85" y="45">D'</text>
+    <text x="129" y="118">A'</text>
+    <text x="262" y="105">B'</text>
+    <text x="228" y="45">C'</text>
+  </g>
+</svg>

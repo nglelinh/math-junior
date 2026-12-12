@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 10px; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .accent { stroke: #2563eb; stroke-width: 1.6; fill: none; }
+  .dot { fill: #1e293b; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="45.0,170.0 45.0,35.0 180.0,170.0" class="line"/>
+<line x1="180.0" y1="170.0" x2="45.0" y2="102.5" class="thin"/>
+<line x1="112.5" y1="170.0" x2="126.0" y2="143.0" class="accent"/>
+<line x1="45.0" y1="170.0" x2="72.0" y2="116.0" class="thin"/>
+<line x1="45.0" y1="35.0" x2="126.0" y2="143.0" class="accent"/>
+<line x1="45.0" y1="170.0" x2="126.0" y2="143.0" class="thin"/>
+<line x1="45.0" y1="35.0" x2="72.0" y2="116.0" class="thin"/>
+<text x="37.0" y="182.0" class="it" text-anchor="middle">A</text>
+<text x="37.0" y="29.0" class="it" text-anchor="middle">B</text>
+<text x="188.0" y="182.0" class="it" text-anchor="middle">C</text>
+<text x="33.0" y="106.5" class="it" text-anchor="middle">M</text>
+<text x="112.5" y="185.0" class="it" text-anchor="middle">N</text>
+<text x="134.0" y="139.0" class="it" text-anchor="middle">H</text>
+<text x="64.0" y="128.0" class="it" text-anchor="middle">K</text>
+</svg>

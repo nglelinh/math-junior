@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 185" width="340" height="185">
+  <rect width="340" height="185" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c2185b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-thin { stroke: #c2185b; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-green { fill: #16a34a; fill-opacity: 0.85; stroke: #14532d; stroke-width: 1.2; }
+    .fill-pink { fill: #fce7f3; fill-opacity: 0.55; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+    .wtxt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #ffffff; font-weight: bold; }
+    .sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+
+
+  <!-- Left: upright S.ABC -->
+  <polygon points="85,22 25,112 95,155 150,112" class="accent"/>
+  <line x1="85" y1="22" x2="95" y2="155" class="accent"/>
+  <line x1="25" y1="112" x2="150" y2="112" class="dash"/>
+  <!-- Water surface PQR -->
+  <polygon points="48,78 125,78 91,104" class="fill-pink accent"/>
+  <line x1="85" y1="22" x2="88" y2="128" class="accent-thin"/>
+  <text x="81" y="16" class="lbl">S</text>
+  <text x="12" y="117" class="lbl">A</text>
+  <text x="90" y="172" class="lbl">B</text>
+  <text x="154" y="117" class="lbl">C</text>
+  <text x="34" y="78" class="sm">P</text>
+  <text x="129" y="78" class="sm">Q</text>
+  <text x="94" y="116" class="sm">R</text>
+  <text x="72" y="88" class="sm">O'</text>
+  <text x="72" y="132" class="sm">O</text>
+  <!-- Right: inverted S.ABC -->
+  <polygon points="255,160 195,30 320,30" class="accent"/>
+  <line x1="255" y1="160" x2="265" y2="75" class="accent"/>
+  <line x1="195" y1="30" x2="265" y2="75" class="accent"/>
+  <line x1="320" y1="30" x2="265" y2="75" class="accent"/>
+  <polygon points="218,80 296,80 261,106" class="fill-pink accent"/>
+  <line x1="255" y1="160" x2="258" y2="48" class="accent-thin"/>
+  <text x="250" y="176" class="lbl">S</text>
+  <text x="182" y="34" class="lbl">A</text>
+  <text x="324" y="34" class="lbl">C</text>
+  <text x="268" y="82" class="lbl">B</text>
+  <text x="204" y="82" class="sm">P</text>
+  <text x="300" y="82" class="sm">Q</text>
+  <text x="265" y="118" class="sm">R</text>
+  <text x="242" y="45" class="sm">O</text>
+  <text x="242" y="92" class="sm">O'</text>
+
+</svg>

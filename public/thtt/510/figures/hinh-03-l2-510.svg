@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 120" width="540" height="120">
+  <style>
+    .wire { stroke: #1a1a1a; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .comp { stroke: #1a1a1a; stroke-width: 2; fill: #ffffff; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1a1a1a; font-style: italic; text-anchor: middle; }
+    .node-lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #1a1a1a; font-weight: bold; text-anchor: middle; }
+  </style>
+  <!-- Left terminal A -->
+  <circle cx="30" cy="60" r="3.5" fill="#1a1a1a"/>
+  <text x="30" y="84" class="node-lbl">A</text>
+  <line x1="30" y1="60" x2="65" y2="60" class="wire"/>
+  <!-- R1 -->
+  <rect x="65" y="48" width="60" height="24" class="comp"/>
+  <text x="95" y="38" class="lbl">R<tspan dy="4" font-size="11" font-style="normal">1</tspan></text>
+  <line x1="125" y1="60" x2="165" y2="60" class="wire"/>
+  <!-- Node M -->
+  <circle cx="155" cy="60" r="3" fill="#1a1a1a"/>
+  <text x="155" y="84" class="node-lbl">M</text>
+  <!-- Capacitor C -->
+  <line x1="165" y1="60" x2="200" y2="60" class="wire"/>
+  <line x1="200" y1="40" x2="200" y2="80" class="wire"/>
+  <line x1="212" y1="40" x2="212" y2="80" class="wire"/>
+  <text x="206" y="32" class="lbl">C</text>
+  <line x1="212" y1="60" x2="265" y2="60" class="wire"/>
+  <!-- Node N -->
+  <circle cx="245" cy="60" r="3" fill="#1a1a1a"/>
+  <text x="245" y="84" class="node-lbl">N</text>
+  <!-- R2 -->
+  <rect x="265" y="48" width="60" height="24" class="comp"/>
+  <text x="295" y="38" class="lbl">R<tspan dy="4" font-size="11" font-style="normal">2</tspan></text>
+  <line x1="325" y1="60" x2="380" y2="60" class="wire"/>
+  <!-- Node O -->
+  <circle cx="355" cy="60" r="3" fill="#1a1a1a"/>
+  <text x="355" y="84" class="node-lbl">O</text>
+  <!-- Inductor L (4 loops) -->
+  <path d="M 380 60 C 380 42, 400 42, 400 60 C 400 42, 420 42, 420 60 C 420 42, 440 42, 440 60 C 440 42, 460 42, 460 60" class="wire"/>
+  <text x="420" y="34" class="lbl">L</text>
+  <line x1="460" y1="60" x2="510" y2="60" class="wire"/>
+  <!-- Right terminal B -->
+  <circle cx="510" cy="60" r="3.5" fill="#1a1a1a"/>
+  <text x="510" y="84" class="node-lbl">B</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 185" width="285" height="185">
+  <rect width="285" height="185" fill="#ffffff"/>
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; }
+    .it { font-style: italic; }
+    .sm { font-size: 11.5px; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.15; fill: none; stroke-dasharray: 5,4; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+  <line x1="130.0" y1="155.0" x2="225.0" y2="155.0" class="line"/>
+  <line x1="130.0" y1="155.0" x2="57.2" y2="93.9" class="line"/>
+  <line x1="225.0" y1="155.0" x2="241.5" y2="61.4" class="line"/>
+  <line x1="57.2" y1="93.9" x2="241.5" y2="61.4" class="blue"/>
+  <line x1="130.0" y1="155.0" x2="158.7" y2="76.0" class="red"/>
+  <line x1="225.0" y1="155.0" x2="158.7" y2="76.0" class="red"/>
+  <line x1="225.0" y1="155.0" x2="57.2" y2="93.9" class="dash"/>
+  <circle cx="130.0" cy="155.0" r="2.3" class="pt"/>
+  <circle cx="225.0" cy="155.0" r="2.3" class="pt"/>
+  <circle cx="57.2" cy="93.9" r="2.3" class="pt"/>
+  <circle cx="241.5" cy="61.4" r="2.3" class="pt"/>
+  <circle cx="158.7" cy="76.0" r="2.3" class="pt"/>
+  <text x="126.0" y="171.0" text-anchor="middle" class="it">A</text>
+  <text x="229.0" y="171.0" text-anchor="middle" class="it">B</text>
+  <text x="45.2" y="97.9" text-anchor="middle" class="it">C</text>
+  <text x="253.5" y="65.4" text-anchor="middle" class="it">D</text>
+  <text x="158.7" y="66.0" text-anchor="middle" class="it">E</text>
+  <text x="126.0" y="131.0" text-anchor="middle" class="sm">70°</text>
+  <text x="152.0" y="141.0" text-anchor="middle" class="sm">70°</text>
+  <text x="199.0" y="145.0" text-anchor="middle" class="sm">50°</text>
+  <text x="219.0" y="131.0" text-anchor="middle" class="sm">50°</text>
+</svg>

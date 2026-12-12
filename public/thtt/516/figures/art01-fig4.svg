@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 215" width="285" height="215">
+
+  <style>
+    .ln { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #3949ab; stroke-width: 1.1; fill: none; }
+    .ln-dash { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .ln-red { stroke: #c62828; stroke-width: 1.7; fill: none; }
+    .axis { stroke: #222; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; }
+  </style>
+
+  <rect width="285" height="215" fill="#ffffff"/>
+  <line x1="40.0" y1="110.0" x2="255.0" y2="30.0" class="ln"/>
+  <line x1="40.0" y1="110.0" x2="255.0" y2="190.0" class="ln"/>
+  <line x1="40.0" y1="110.0" x2="260.0" y2="110.0" class="ln"/>
+  <line x1="194.8" y1="52.4" x2="179.8" y2="162.0" class="ln"/>
+  <line x1="186.9" y1="110.0" x2="113.4" y2="137.3" class="ln"/>
+  <circle cx="40.0" cy="110.0" r="2.3" class="pt"/>
+  <circle cx="194.8" cy="52.4" r="2.3" class="pt"/>
+  <circle cx="179.8" cy="162.0" r="2.3" class="pt"/>
+  <circle cx="186.9" cy="110.0" r="2.3" class="pt"/>
+  <circle cx="113.4" cy="137.3" r="2.3" class="pt"/>
+  <text x="24.0" y="115.0" class="lbl">A</text>
+  <text x="245.0" y="26.0" class="lbl">x</text>
+  <text x="245.0" y="204.0" class="lbl">y</text>
+  <text x="255.0" y="103.0" class="lbl">z</text>
+  <text x="188.8" y="42.4" class="lbl">B</text>
+  <text x="171.8" y="180.0" class="lbl">C</text>
+  <text x="193.9" y="125.0" class="lbl">D</text>
+  <text x="101.4" y="155.3" class="lbl">E</text>
+
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240">
+  <rect width="260" height="240" fill="#ffffff"/>
+  <circle cx="130.0" cy="100.0" r="68.0" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="108.7" cy="68.9" r="31.4" fill="none" stroke="#2563eb" stroke-width="1.1"/>
+  <circle cx="133.0" cy="167.9" r="70.6" fill="none" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <polygon points="101.3,38.4 71.1,134.0 191.6,128.7" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="101.3" y1="38.4" x2="149.7" y2="236.5" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="83.0" y1="50.9" x2="142.0" y2="166.9" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="127.0" y1="32.1" x2="149.7" y2="236.5" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="101.3" y1="38.4" x2="127.0" y2="32.1" stroke="#64748b" stroke-width="1.1"/>
+  <circle cx="101.3" cy="38.4" r="2.0" fill="#1e293b"/>
+  <circle cx="71.1" cy="134.0" r="2.0" fill="#1e293b"/>
+  <circle cx="191.6" cy="128.7" r="2.0" fill="#1e293b"/>
+  <circle cx="116.2" cy="99.4" r="2.0" fill="#1e293b"/>
+  <circle cx="149.7" cy="236.5" r="2.0" fill="#1e293b"/>
+  <circle cx="124.1" cy="131.7" r="2.0" fill="#1e293b"/>
+  <circle cx="83.0" cy="50.9" r="2.0" fill="#1e293b"/>
+  <circle cx="127.0" cy="32.1" r="2.0" fill="#1e293b"/>
+  <circle cx="142.0" cy="166.9" r="2.0" fill="#1e293b"/>
+  <text x="93.3" y="30.4" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="59.1" y="142.0" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">B</text>
+  <text x="205.6" y="134.7" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="126.2" y="95.4" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">I</text>
+  <text x="159.7" y="248.5" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">J</text>
+  <text x="134.1" y="133.7" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">E</text>
+  <text x="69.0" y="52.9" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">D</text>
+  <text x="135.0" y="22.1" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">P</text>
+  <text x="152.0" y="178.9" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">Q</text>
+</svg>

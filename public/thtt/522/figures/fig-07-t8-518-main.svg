@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" width="280" height="240">
+  <rect width="280" height="240" fill="#ffffff"/>
+  <circle cx="145.0" cy="120.0" r="82.0" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="119.7,42.0 75.5,163.5 223.0,145.3" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  <polygon points="139.3,201.8 188.5,50.5 69.0,89.3" fill="none" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <polygon points="210.6,70.8 110.2,194.2 77.9,72.8" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="119.7" y1="42.0" x2="139.3" y2="201.8" stroke="#94a3b8" stroke-width="1.0"/>
+  <line x1="75.5" y1="163.5" x2="188.5" y2="50.5" stroke="#94a3b8" stroke-width="1.0"/>
+  <line x1="223.0" y1="145.3" x2="69.0" y2="89.3" stroke="#94a3b8" stroke-width="1.0"/>
+  <line x1="158.5" y1="127.4" x2="114.6" y2="103.5" stroke="#dc2626" stroke-width="1.3"/>
+  <circle cx="145.0" cy="120.0" r="2.0" fill="#1e293b"/>
+  <circle cx="119.7" cy="42.0" r="2.0" fill="#1e293b"/>
+  <circle cx="75.5" cy="163.5" r="2.0" fill="#1e293b"/>
+  <circle cx="223.0" cy="145.3" r="2.0" fill="#1e293b"/>
+  <circle cx="128.1" cy="110.8" r="2.0" fill="#1e293b"/>
+  <circle cx="139.3" cy="201.8" r="2.0" fill="#1e293b"/>
+  <circle cx="188.5" cy="50.5" r="2.0" fill="#1e293b"/>
+  <circle cx="69.0" cy="89.3" r="2.0" fill="#1e293b"/>
+  <circle cx="210.6" cy="70.8" r="2.0" fill="#1e293b"/>
+  <circle cx="110.2" cy="194.2" r="2.0" fill="#1e293b"/>
+  <circle cx="77.9" cy="72.8" r="2.0" fill="#1e293b"/>
+  <text x="115.7" y="32.0" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="61.5" y="169.5" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">B</text>
+  <text x="237.0" y="151.3" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="155.0" y="114.0" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">O</text>
+  <text x="132.1" y="124.8" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">H</text>
+  <text x="137.3" y="216.8" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">D</text>
+  <text x="198.5" y="40.5" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">E</text>
+  <text x="55.0" y="85.3" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">F</text>
+  <text x="218.6" y="60.8" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">X</text>
+  <text x="120.2" y="208.2" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">Y</text>
+  <text x="63.9" y="80.8" font-family="Georgia, Times New Roman, serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">Z</text>
+</svg>

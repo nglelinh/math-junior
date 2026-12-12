@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .ln-blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .ln-green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #1e293b; }
+    .txt-sm { font-family: system-ui, -apple-system, sans-serif; font-size: 10.5px; fill: #334155; }
+  </style>
+
+
+  <polygon points="105.00,107.06 163.92,125.00 150.00,65.00" class="ln-blue" style="fill:none"/>
+  <line x1="60.00" y1="185.00" x2="105.00" y2="107.06" class="ln"/>
+  <line x1="60.00" y1="185.00" x2="163.92" y2="125.00" class="ln"/>
+  <line x1="60.00" y1="185.00" x2="150.00" y2="65.00" class="ln"/>
+  <circle cx="60.00" cy="185.00" r="2.3" class="pt"/>
+  <circle cx="105.00" cy="107.06" r="2.3" class="pt"/>
+  <circle cx="163.92" cy="125.00" r="2.3" class="pt"/>
+  <circle cx="150.00" cy="65.00" r="2.3" class="pt"/>
+  <text x="50.00" y="197.00" class="lbl" text-anchor="middle">M</text>
+  <text x="93.00" y="105.06" class="lbl" text-anchor="middle">A</text>
+  <text x="175.92" y="127.00" class="lbl" text-anchor="middle">B</text>
+  <text x="156.00" y="55.00" class="lbl" text-anchor="middle">C</text>
+  <text x="72.50" y="146.03" class="lbl-sm" text-anchor="middle">3</text>
+  <text x="121.96" y="163.00" class="lbl-sm" text-anchor="middle">4</text>
+  <text x="97.00" y="119.00" class="lbl-sm" text-anchor="middle">5</text>
+
+</svg>

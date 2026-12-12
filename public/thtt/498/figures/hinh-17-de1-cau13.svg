@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 185 215" width="185" height="215">
+  <rect width="185" height="215" fill="#ffffff"/>
+  <g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,3">
+    <line x1="136" y1="76" x2="136" y2="20"/><line x1="52" y1="20" x2="136" y2="20"/>
+    <line x1="80" y1="76" x2="80" y2="188"/><line x1="52" y1="188" x2="80" y2="188"/>
+  </g>
+  <g stroke="#1e293b" stroke-width="1.5">
+    <line x1="20" y1="76" x2="170" y2="76"/><polygon points="175,76 167,72.5 167,79.5" fill="#1e293b"/>
+    <line x1="52" y1="205" x2="52" y2="14"/><polygon points="52,9 48.5,17 55.5,17" fill="#1e293b"/>
+  </g>
+  <circle cx="136" cy="20" r="3.2" fill="#b9384a"/><circle cx="80" cy="188" r="3.2" fill="#b9384a"/>
+  <text x="38" y="90" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">O</text>
+  <text x="166" y="92" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">x</text>
+  <text x="38" y="20" font-family="serif" font-style="italic" font-size="13" fill="#1e293b">y</text>
+  <text x="36" y="24" font-family="sans-serif" font-size="12" fill="#334155">2</text>
+  <text x="30" y="192" font-family="sans-serif" font-size="12" fill="#334155">-4</text>
+  <text x="77" y="70" font-family="sans-serif" font-size="12" fill="#334155">1</text>
+  <text x="133" y="91" font-family="sans-serif" font-size="12" fill="#334155">3</text>
+  <text x="142" y="16" font-family="serif" font-style="italic" font-size="13" fill="#b9384a">M</text>
+  <text x="86" y="200" font-family="serif" font-style="italic" font-size="13" fill="#b9384a">N</text>
+</svg>

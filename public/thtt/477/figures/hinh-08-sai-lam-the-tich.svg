@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 265" width="100%" style="max-width:420px;display:block;margin:0 auto;">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .accent { stroke: #0f766e; stroke-width: 1.6; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .pt { fill: #1e293b; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .upright { font-style: normal; }
+  </style>
+
+  <line x1="60" y1="235" x2="235" y2="235" class="line"/>
+  <line x1="235" y1="235" x2="295" y2="175" class="line"/>
+  <line x1="120" y1="175" x2="60" y2="235" class="dash"/>
+  <line x1="120" y1="175" x2="295" y2="175" class="dash"/>
+  <line x1="120" y1="175" x2="235" y2="235" class="dash"/>
+  <line x1="120" y1="35" x2="120" y2="175" class="dash"/>
+  <line x1="120" y1="35" x2="60" y2="235" class="line"/>
+  <line x1="120" y1="35" x2="235" y2="235" class="line"/>
+  <line x1="120" y1="35" x2="295" y2="175" class="line"/>
+  <line x1="120.0" y1="128.3" x2="236.7" y2="128.3" class="dash"/>
+  <line x1="120.0" y1="128.3" x2="60" y2="235" class="accent"/>
+  <line x1="120.0" y1="128.3" x2="235" y2="235" class="dash"/>
+  <line x1="236.7" y1="128.3" x2="235" y2="235" class="accent"/>
+  <text x="116" y="27">S</text>
+  <text x="106" y="179">A</text>
+  <text x="46" y="243">B</text>
+  <text x="240" y="245">C</text>
+  <text x="301" y="180">D</text>
+  <text x="125.0" y="124.3">M</text>
+  <text x="242.7" y="124.3">N</text>
+
+</svg>

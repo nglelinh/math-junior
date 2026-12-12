@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="95.0,30.0 35.0,145.0 245.0,145.0" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="95.0" y1="30.0" x2="95.0" y2="145.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="95.0" y1="30.0" x2="155.0" y2="145.0" stroke="#1e293b" stroke-width="1.4"/>
+<polyline points="95.0,138.0 102.0,138.0 102.0,145.0" fill="none" stroke="#475569" stroke-width="1"/>
+<text x="95.0" y="22.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<text x="23.0" y="151.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<text x="257.0" y="151.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+<text x="95.0" y="160.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">H</text>
+<text x="155.0" y="160.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">D</text>
+<text x="53.0" y="85.5" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">c</text>
+<text x="180.0" y="81.5" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">b</text>
+<text x="135.0" y="85.5" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">d</text>
+<text x="110.0" y="139.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">m</text>
+<text x="200.0" y="139.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">n</text>
+<text x="140.0" y="173.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">a</text>
+</svg>

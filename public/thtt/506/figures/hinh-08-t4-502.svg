@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 280" width="340" height="280">
+  <defs>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+      .aux { stroke: #475569; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+      .circ { stroke: #2563eb; stroke-width: 1.4; fill: none; }
+      .lbl { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+  <!-- Circle through A, D, C, E, F: center (180, 140), R = 108 -->
+  <circle cx="180" cy="140" r="108" class="circ"/>
+  <!-- Points on circle:
+       D: angle -80 deg -> (198.7, 33.6)
+       A: angle -140 deg -> (97.3, 70.6)
+       F: angle 135 deg -> (103.6, 216.4)
+       E: angle 60 deg -> (234.0, 233.5)
+       C: angle 15 deg -> (284.3, 168.0)
+  -->
+  <!-- B outside on line EF extended past F: E=(234,233.5), F=(103.6,216.4), B=(55,210) -->
+  <!-- M inside triangle ABC, I on AC & BM & DF -->
+  <!-- AC: A(97.3,70.6) to C(284.3,168.0) -->
+  <!-- DF: D(198.7,33.6) to F(103.6,216.4) -> intersection I with AC: approx (155, 117) -->
+  <!-- Line BI: B(55,210) through I(155,117) -> M on BI between B and I: approx (100, 168) -->
+  <!-- Triangle ABC -->
+  <polygon points="97.3,70.6 55,210 284.3,168.0" class="line"/>
+  <!-- Parallelogram BMCE: B-M, M-C, C-E, E-B -->
+  <line x1="55" y1="210" x2="234" y2="233.5" class="line"/>
+  <line x1="234" y1="233.5" x2="284.3" y2="168.0" class="line"/>
+  <line x1="100" y1="168" x2="284.3" y2="168.0" class="line"/>
+  <!-- BM extended to I -->
+  <line x1="55" y1="210" x2="155" y2="117" class="line"/>
+  <!-- DF passing through I -->
+  <line x1="198.7" y1="33.6" x2="103.6" y2="216.4" class="line"/>
+  <!-- DA, DC, AF, FC -->
+  <line x1="198.7" y1="33.6" x2="97.3" y2="70.6" class="line"/>
+  <line x1="198.7" y1="33.6" x2="284.3" y2="168.0" class="line"/>
+  <line x1="97.3" y1="70.6" x2="103.6" y2="216.4" class="aux"/>
+  <line x1="103.6" y1="216.4" x2="284.3" y2="168.0" class="aux"/>
+  <!-- DM reflection across AC -->
+  <line x1="198.7" y1="33.6" x2="100" y2="168" class="aux"/>
+  <!-- Points -->
+  <circle cx="97.3" cy="70.6" r="2.5" class="pt"/>
+  <circle cx="55" cy="210" r="2.5" class="pt"/>
+  <circle cx="284.3" cy="168.0" r="2.5" class="pt"/>
+  <circle cx="198.7" cy="33.6" r="2.5" class="pt"/>
+  <circle cx="234" cy="233.5" r="2.5" class="pt"/>
+  <circle cx="103.6" cy="216.4" r="2.5" class="pt"/>
+  <circle cx="155" cy="117" r="2.5" class="pt"/>
+  <circle cx="100" cy="168" r="2.5" class="pt"/>
+  <!-- Labels -->
+  <text x="84" y="66" class="lbl">A</text>
+  <text x="41" y="216" class="lbl">B</text>
+  <text x="291" y="172" class="lbl">C</text>
+  <text x="198" y="25" class="lbl">D</text>
+  <text x="236" y="250" class="lbl">E</text>
+  <text x="95" y="233" class="lbl">F</text>
+  <text x="163" y="116" class="lbl">I</text>
+  <text x="84" y="176" class="lbl">M</text>
+</svg>

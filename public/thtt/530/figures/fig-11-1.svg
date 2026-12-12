@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 225" width="320" height="225">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="85.0" cy="141.3" r="43.7" fill="none" stroke="#2563eb" stroke-width="1.3"/>
+  <circle cx="205.0" cy="100.1" r="84.9" fill="none" stroke="#2563eb" stroke-width="1.3"/>
+  <circle cx="135.1" cy="170.6" r="14.4" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+  <line x1="85.0" y1="185.0" x2="205.0" y2="185.0" stroke="#334155" stroke-width="1.1"/>
+  <line x1="205.0" y1="185.0" x2="122.0" y2="118.0" stroke="#334155" stroke-width="1.1"/>
+  <line x1="122.0" y1="118.0" x2="85.0" y2="185.0" stroke="#334155" stroke-width="1.1"/>
+  <line x1="85.0" y1="141.3" x2="85.0" y2="185.0" stroke="#334155" stroke-width="1.1"/>
+  <line x1="205.0" y1="100.1" x2="205.0" y2="185.0" stroke="#334155" stroke-width="1.1"/>
+  <line x1="135.1" y1="170.6" x2="135.1" y2="185.0" stroke="#334155" stroke-width="1.1"/>
+  <line x1="85.0" y1="141.3" x2="135.1" y2="170.6" stroke="#334155" stroke-width="1.1"/>
+  <line x1="205.0" y1="100.1" x2="135.1" y2="170.6" stroke="#334155" stroke-width="1.1"/>
+  <line x1="85.0" y1="141.3" x2="103.5" y2="151.5" stroke="#334155" stroke-width="1.1"/>
+  <circle cx="85.0" cy="185.0" r="2.4" fill="#0f172a"/>
+  <text x="73.0" y="199.0" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">A</text>
+  <circle cx="205.0" cy="185.0" r="2.4" fill="#0f172a"/>
+  <text x="210.0" y="199.0" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">B</text>
+  <circle cx="122.0" cy="118.0" r="2.4" fill="#0f172a"/>
+  <text x="118.0" y="110.0" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">C</text>
+  <circle cx="85.0" cy="141.3" r="2.4" fill="#0f172a"/>
+  <text x="67.0" y="145.3" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">O₁</text>
+  <circle cx="205.0" cy="100.1" r="2.4" fill="#0f172a"/>
+  <text x="211.0" y="96.1" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">O₂</text>
+  <circle cx="135.1" cy="170.6" r="2.4" fill="#0f172a"/>
+  <text x="140.1" y="166.6" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">O</text>
+  <circle cx="135.1" cy="185.0" r="2.4" fill="#0f172a"/>
+  <text x="131.1" y="200.0" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">T</text>
+  <circle cx="103.5" cy="151.5" r="2.4" fill="#0f172a"/>
+  <text x="109.5" y="155.5" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">M</text>
+  <text x="22" y="155" font-family="serif" font-style="italic" font-size="12" fill="#2563eb">(k₁)</text>
+  <text x="276" y="155" font-family="serif" font-style="italic" font-size="12" fill="#2563eb">(k₂)</text>
+</svg>

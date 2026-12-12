@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 205" width="285" height="205">
+  <style>
+    .c { fill: none; stroke: #222; stroke-width: 1.4; }
+    .l { stroke: #222; stroke-width: 1.3; fill: none; }
+    .t { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .p { fill: #111; }
+  </style>
+  <line class="l" x1="118.0" y1="28.0" x2="36.0" y2="178.0"/>
+  <line class="l" x1="36.0" y1="178.0" x2="250.0" y2="178.0"/>
+  <line class="l" x1="250.0" y1="178.0" x2="118.0" y2="28.0"/>
+  <line class="l" x1="118.0" y1="28.0" x2="151.3" y2="178.0"/>
+  <line class="l" x1="36.0" y1="178.0" x2="138.0" y2="118.0"/>
+  <line class="l" x1="250.0" y1="178.0" x2="138.0" y2="118.0"/>
+  <circle class="p" cx="118.0" cy="28.0" r="2.2"/>
+  <circle class="p" cx="36.0" cy="178.0" r="2.2"/>
+  <circle class="p" cx="250.0" cy="178.0" r="2.2"/>
+  <circle class="p" cx="138.0" cy="118.0" r="2.2"/>
+  <circle class="p" cx="151.3" cy="178.0" r="2.2"/>
+  <text class="t" x="114.0" y="20.0">A</text>
+  <text class="t" x="22.0" y="184.0">B</text>
+  <text class="t" x="256.0" y="184.0">C</text>
+  <text class="t" x="143.0" y="114.0">M</text>
+  <text class="t" x="147.3" y="194.0">A'</text>
+</svg>

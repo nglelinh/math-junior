@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+  </style>
+  <circle cx="140.0" cy="140.0" r="95.0" class="line"/>
+  <circle cx="158.0" cy="140.0" r="63.6" class="line"/>
+  <polygon points="72.8,72.8 212.4,78.5 228.2,175.2 118.1,232.4" class="line"/>
+  <line x1="158.0" y1="140.0" x2="72.8" y2="72.8" class="thin"/>
+  <line x1="158.0" y1="140.0" x2="212.4" y2="78.5" class="thin"/>
+  <line x1="158.0" y1="140.0" x2="228.2" y2="175.2" class="thin"/>
+  <line x1="158.0" y1="140.0" x2="118.1" y2="232.4" class="thin"/>
+  <line x1="158.0" y1="140.0" x2="96.8" y2="157.4" class="thin"/>
+  <circle cx="140.0" cy="140.0" r="2.4" fill="#1e293b"/>
+  <circle cx="158.0" cy="140.0" r="2.4" fill="#1e293b"/>
+  <text x="57.8" y="67.8" class="lbl">A</text>
+  <text x="204.4" y="94.5" class="lbl">B</text>
+  <text x="234.2" y="179.2" class="lbl">C</text>
+  <text x="122.1" y="226.4" class="lbl">D</text>
+  <text x="144.6" y="81.4" class="lbl">M</text>
+  <text x="226.8" y="143.8" class="lbl">N</text>
+  <text x="193.3" y="192.5" class="lbl">P</text>
+  <text x="92.8" y="149.4" class="lbl">Q</text>
+  <text x="126.0" y="152.0" class="lbl">O</text>
+  <text x="162.0" y="154.0" class="lbl">I</text>
+</svg>

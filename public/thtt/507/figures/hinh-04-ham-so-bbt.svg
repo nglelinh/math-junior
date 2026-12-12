@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.45; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.35; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .grid { stroke: #94a3b8; stroke-width: 0.7; stroke-dasharray: 3,3; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style>
+<rect width="320" height="140" fill="#ffffff"/>
+<rect x="15" y="15" width="290" height="110" class="line"/>
+<line x1="75" y1="15" x2="75" y2="125" class="line"/>
+<line x1="15" y1="42" x2="305" y2="42" class="line"/>
+<line x1="15" y1="68" x2="305" y2="68" class="line"/>
+<text x="40" y="33" class="lbl">z</text>
+<text x="32" y="60" class="lbl">f'(z)</text>
+<text x="34" y="100" class="lbl">f(z)</text>
+<text x="90" y="33" class="txt">0</text>
+<text x="182" y="33" class="txt">1</text>
+<text x="270" y="33" class="txt">+∞</text>
+<text x="135" y="60" class="txt">−</text>
+<text x="182" y="60" class="txt">0</text>
+<text x="235" y="60" class="txt">+</text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>
+<line x1="96" y1="78" x2="170" y2="108" class="line" marker-end="url(#arr)"/>
+<line x1="202" y1="108" x2="278" y2="78" class="line" marker-end="url(#arr)"/>
+<text x="182" y="102" class="txt">2</text>
+<line x1="179" y1="106" x2="193" y2="106" class="line"/>
+<text x="182" y="119" class="txt">3</text>
+</svg>

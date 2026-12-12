@@ -5,7 +5,7 @@ slug: "15-sai-lam-o-dau-loi-giai-nao-dung"
 section: "Sai lầm ở đâu?"
 author: "KIHIVI – Trần Minh Hiền (GV THPT chuyên Quang Trung, Bình Phước)"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "47"
 lang: vi

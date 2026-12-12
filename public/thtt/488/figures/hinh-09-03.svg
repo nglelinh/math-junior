@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <style>
+    .c { stroke: #c2185b; stroke-width: 1.4; fill: none; }
+    .l { stroke: #1e293b; stroke-width: 1.1; fill: none; }
+    .d { stroke: #0284c7; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-style: italic; font-size: 11px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- O=(95,100), R=68; A=(120,37), B=(36,134), C=(152,138) -->
+  <circle cx="95" cy="100" r="68" class="c"/>
+  <polygon points="120,37 36,134 152,138" class="l"/>
+  <!-- I=(105, 110) -->
+  <!-- A2=(90,168), B2=(155,68), C2=(48,51) -->
+  <line x1="120" y1="37" x2="90" y2="168" class="l"/>
+  <line x1="36" y1="134" x2="155" y2="68" class="l"/>
+  <line x1="152" y1="138" x2="48" y2="51" class="l"/>
+  <line x1="48" y1="51" x2="210" y2="112" class="d"/>
+  <line x1="155" y1="68" x2="210" y2="112" class="d"/>
+  <line x1="90" y1="168" x2="112" y2="205" class="d"/>
+  <line x1="155" y1="68" x2="112" y2="205" class="d"/>
+  <circle cx="95" cy="100" r="2" class="pt"/>
+  <circle cx="105" cy="110" r="2" class="pt"/>
+  <circle cx="120" cy="37" r="2" class="pt"/>
+  <circle cx="36" cy="134" r="2" class="pt"/>
+  <circle cx="152" cy="138" r="2" class="pt"/>
+  <circle cx="90" cy="168" r="2" class="pt"/>
+  <circle cx="155" cy="68" r="2" class="pt"/>
+  <circle cx="48" cy="51" r="2" class="pt"/>
+  <circle cx="210" cy="112" r="2" class="pt"/>
+  <circle cx="112" cy="205" r="2" class="pt"/>
+  <text x="83" y="102" class="lbl">O</text>
+  <text x="108" y="107" class="lbl">I</text>
+  <text x="120" y="30" class="lbl">A</text>
+  <text x="23" y="141" class="lbl">B</text>
+  <text x="157" y="144" class="lbl">C</text>
+  <text x="76" y="178" class="lbl">A₂</text>
+  <text x="160" y="67" class="lbl">B₂</text>
+  <text x="34" y="48" class="lbl">C₂</text>
+  <text x="214" y="116" class="lbl">A₃</text>
+  <text x="116" y="212" class="lbl">B₃</text>
+</svg>

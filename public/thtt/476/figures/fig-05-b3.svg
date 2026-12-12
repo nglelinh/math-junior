@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 175" width="210" height="175">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .hi   { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .blue { stroke: #2563eb; stroke-width: 1.5; fill: none; }
+    .fill-water { fill: #bfdbfe; fill-opacity: 0.45; stroke: #2563eb; stroke-width: 1.3; }
+    .lbl  { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .txt  { font-family: Arial, sans-serif; font-size: 11px; fill: #0f172a; }
+  </style>
+
+  <polygon class="line" points="48,24 48,148 172,148"/>
+  <line class="hi" x1="48" y1="98" x2="122" y2="98"/>
+  <line class="blue" x1="48" y1="148" x2="122" y2="98"/>
+  <rect class="line" x="48" y="139" width="9" height="9"/>
+  <rect class="line" x="48" y="98" width="8" height="8"/>
+  <text class="lbl" x="44" y="18">A</text>
+  <text class="lbl" x="32" y="154">O</text>
+  <text class="lbl" x="177" y="154">B</text>
+  <text class="lbl" x="31" y="102">H</text>
+  <text class="lbl" x="128" y="96">M</text>
+  <text class="txt" x="14" y="66">4−x</text>
+  <text class="txt" x="34" y="128">x</text>
+  <text class="txt" x="76" y="92">4−x</text>
+</svg>

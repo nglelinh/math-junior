@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .dim { font-size: 12px; fill: #334155; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+  <rect width="280" height="180" fill="#ffffff"/>
+
+  <line x1="55" y1="25" x2="55" y2="145" class="line"/>
+  <line x1="55" y1="145" x2="255" y2="145" class="line"/>
+  <line x1="55" y1="45" x2="215" y2="145" class="accent"/>
+  <line x1="55" y1="95" x2="135" y2="95" class="dash"/>
+  <line x1="135" y1="95" x2="135" y2="145" class="dash"/>
+  <rect x="55" y="137" width="8" height="8" class="line"/>
+  <circle cx="55" cy="45" r="2.5" class="pt"/><text x="38" y="48" class="lbl">C</text>
+  <circle cx="55" cy="95" r="2.5" class="pt"/><text x="38" y="99" class="lbl">J</text>
+  <circle cx="55" cy="145" r="2.5" class="pt"/><text x="40" y="158" class="lbl">I</text>
+  <circle cx="135" cy="95" r="2.5" class="pt"/><text x="140" y="90" class="lbl">A</text>
+  <circle cx="135" cy="145" r="2.5" class="pt"/><text x="131" y="162" class="lbl">K</text>
+  <circle cx="215" cy="145" r="2.5" class="pt"/><text x="212" y="162" class="lbl">B</text>
+  <text x="40" y="74" class="lbl">x</text>
+  <text x="90" y="90" class="dim">12</text>
+  <text x="120" y="124" class="dim">5</text>
+  <text x="65" y="130" class="dim">Khu nuôi cá riêng</text>
+
+</svg>

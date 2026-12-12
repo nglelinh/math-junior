@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+  </style>
+  <rect width="220" height="200" fill="#ffffff"/>
+
+  <circle cx="110" cy="100" r="78" class="line" fill="#f8fafc"/>
+  <polygon points="88,25 42,138 184,128" class="line"/>
+  <line x1="88" y1="25" x2="132" y2="175" class="blue"/>
+  <line x1="88" y1="25" x2="88" y2="135" class="accent"/>
+  <line x1="42" y1="138" x2="132" y2="175" class="dash"/>
+  <line x1="184" y1="128" x2="132" y2="175" class="dash"/>
+  <text x="84" y="18" class="lbl">A</text><text x="28" y="144" class="lbl">B</text>
+  <text x="188" y="134" class="lbl">C</text><text x="130" y="192" class="lbl">D</text>
+  <text x="114" y="98" class="lbl">O</text><text x="84" y="150" class="lbl">H</text>
+  <text x="112" y="148" class="lbl">M</text>
+
+</svg>

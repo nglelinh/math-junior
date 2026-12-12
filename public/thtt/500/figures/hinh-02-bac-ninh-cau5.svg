@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 190" width="245" height="190">
+<style>
+  text { font-family: "Times New Roman", Times, serif; font-size: 12.5px; fill: #111; font-style: italic; }
+  .line { stroke: #1a237e; stroke-width: 1.3; fill: none; }
+  .thin { stroke: #555; stroke-width: 0.9; fill: none; }
+  .circ { stroke: #1a237e; stroke-width: 1.1; fill: none; }
+  .pt { fill: #1a237e; }
+</style>
+
+<polygon points="45,165 215,165 95,80" class="line"/>
+<line x1="95" y1="22" x2="95" y2="165" class="line"/>
+<line x1="95" y1="22" x2="45" y2="165" class="thin"/>
+<line x1="95" y1="22" x2="215" y2="165" class="thin"/>
+<line x1="45" y1="165" x2="95" y2="122" class="thin"/>
+<line x1="215" y1="165" x2="95" y2="122" class="thin"/>
+<line x1="45" y1="165" x2="145" y2="140" class="thin"/>
+<line x1="215" y1="165" x2="78" y2="136" class="thin"/>
+<line x1="95" y1="22" x2="108" y2="152" class="thin"/>
+<text x="90" y="16">H</text>
+<text x="82" y="80">C</text>
+<text x="82" y="118">X</text>
+<text x="34" y="176">A</text>
+<text x="92" y="178">D</text>
+<text x="218" y="176">B</text>
+<text x="68" y="148">K</text>
+<text x="142" y="135">T</text>
+<text x="108" y="160">M</text>
+
+</svg>

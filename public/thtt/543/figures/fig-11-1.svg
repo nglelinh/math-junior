@@ -1,71 +1,41 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="360" height="280">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 240" width="310" height="240">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .sm { font-size: 12px; }
+    .axis { stroke: #333; stroke-width: 1.3; fill: none; }
+    .grid { stroke: #ddd; stroke-width: 0.7; fill: none; }
+    .line { stroke: #1a1a1a; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #555; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+    .curve { stroke: #1d4ed8; stroke-width: 2; fill: none; }
+    .curve2 { stroke: #b91c1c; stroke-width: 2; fill: none; }
+    .shade { fill: #93c5fd; fill-opacity: 0.35; stroke: none; }
+    .shade2 { fill: #fca5a5; fill-opacity: 0.3; stroke: none; }
+    .pt { fill: #1a1a1a; }
+  </style>
   <rect width="100%" height="100%" fill="#ffffff"/>
 
-  <style>
-    .axis { stroke: #222; stroke-width: 1.4; fill: none; }
-    .grid { stroke: #dcdcdc; stroke-width: 0.7; fill: none; }
-    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-    .line-sec { stroke: #b71c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-    .line-aux { stroke: #444; stroke-width: 1.25; fill: none; }
-    .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
-    .circle { stroke: #1a237e; stroke-width: 1.7; fill: none; }
-    .circle-aux { stroke: #555; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
-    .shade { fill: #90caf9; fill-opacity: 0.35; stroke: none; }
-    .shade2 { fill: #ffcc80; fill-opacity: 0.35; stroke: none; }
-    .pt { fill: #111; }
-    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
-    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
-    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11.5px; fill: #222; }
-    .ang { stroke: #333; stroke-width: 1.1; fill: none; }
-  </style>
-
-  <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#222"/>
-    </marker>
-    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b71c1c"/>
-    </marker>
-  </defs>
-
-  <circle cx="200" cy="145" r="95" class="circle"/>
-  <line x1="105.00" y1="240.00" x2="105.00" y2="145.00" class="line"/>
-  <line x1="105.00" y1="145.00" x2="200.00" y2="145.00" class="line"/>
-  <line x1="200.00" y1="145.00" x2="200.00" y2="240.00" class="line"/>
-  <line x1="200.00" y1="240.00" x2="105.00" y2="240.00" class="line"/>
-  <line x1="200.00" y1="145.00" x2="200.00" y2="50.00" class="line-aux"/>
-  <line x1="124.00" y1="202.00" x2="124.00" y2="88.00" class="line-sec"/>
-  <line x1="124.00" y1="88.00" x2="276.00" y2="88.00" class="line-sec"/>
-  <line x1="276.00" y1="88.00" x2="276.00" y2="202.00" class="line-sec"/>
-  <line x1="276.00" y1="202.00" x2="124.00" y2="202.00" class="line-sec"/>
-  <line x1="105.00" y1="240.00" x2="200.00" y2="50.00" class="line-aux"/>
-  <line x1="105.00" y1="240.00" x2="124.00" y2="88.00" class="line-aux"/>
-  <line x1="105.00" y1="240.00" x2="276.00" y2="88.00" class="line-aux"/>
-  <line x1="105.00" y1="240.00" x2="276.00" y2="202.00" class="line-aux"/>
-  <circle cx="105.00" cy="240.00" r="2.3" class="pt"/>
-  <circle cx="105.00" cy="145.00" r="2.3" class="pt"/>
-  <circle cx="200.00" cy="145.00" r="2.3" class="pt"/>
-  <circle cx="200.00" cy="240.00" r="2.3" class="pt"/>
-  <circle cx="200.00" cy="50.00" r="2.3" class="pt"/>
-  <circle cx="124.00" cy="202.00" r="2.3" class="pt"/>
-  <circle cx="124.00" cy="88.00" r="2.3" class="pt"/>
-  <circle cx="276.00" cy="88.00" r="2.3" class="pt"/>
-  <circle cx="276.00" cy="202.00" r="2.3" class="pt"/>
-  <circle cx="112.31" cy="181.54" r="2.3" class="pt"/>
-  <circle cx="134.48" cy="213.79" r="2.3" class="pt"/>
-  <circle cx="155.29" cy="228.82" r="2.3" class="pt"/>
-  <text x="95.00" y="250.00" class="lbl" text-anchor="middle">A</text>
-  <text x="93.00" y="149.00" class="lbl" text-anchor="middle">B</text>
-  <text x="190.00" y="137.00" class="lbl" text-anchor="middle">C</text>
-  <text x="200.00" y="256.00" class="lbl" text-anchor="middle">D</text>
-  <text x="200.00" y="40.00" class="lbl" text-anchor="middle">E</text>
-  <text x="114.00" y="214.00" class="lbl" text-anchor="middle">P</text>
-  <text x="114.00" y="82.00" class="lbl" text-anchor="middle">Q</text>
-  <text x="288.00" y="84.00" class="lbl" text-anchor="middle">M</text>
-  <text x="288.00" y="210.00" class="lbl" text-anchor="middle">N</text>
-  <text x="102.31" y="175.54" class="lbl" text-anchor="middle">G</text>
-  <text x="138.48" y="227.79" class="lbl" text-anchor="middle">H</text>
-  <text x="165.29" y="242.82" class="lbl" text-anchor="middle">K</text>
+  <circle cx="180" cy="120" r="85" class="line"/>
+  <rect x="95" y="120" width="85" height="85" class="line"/>
+  <rect x="112.0" y="69.0" width="136.0" height="102.0" class="line"/>
+  <line x1="180" y1="205" x2="180" y2="35" class="line"/>
+  <line x1="95" y1="120" x2="265" y2="120" class="line"/>
+  <line x1="95" y1="205" x2="180" y2="35" class="line"/>
+  <line x1="95" y1="205" x2="112.0" y2="69.0" class="line"/>
+  <line x1="95" y1="205" x2="248.0" y2="69.0" class="line"/>
+  <line x1="95" y1="205" x2="248.0" y2="171.0" class="line"/>
+  <circle cx="180" cy="120" r="2.2" class="pt"/>
+  <text x="81" y="215" class="lbl">A</text>
+  <text x="81" y="124" class="lbl">B</text>
+  <text x="168" y="114" class="lbl">C</text>
+  <text x="176" y="221" class="lbl">D</text>
+  <text x="176" y="27" class="lbl">E</text>
+  <text x="100.0" y="65.0" class="lbl">Q</text>
+  <text x="252.0" y="65.0" class="lbl">M</text>
+  <text x="253.0" y="181.0" class="lbl">N</text>
+  <text x="100.0" y="183.0" class="lbl">P</text>
+  <text x="87.5" y="150.7" class="lbl">G</text>
+  <text x="117.4" y="195.6" class="lbl">H</text>
+  <text x="142.0" y="209.0" class="lbl">K</text>
 
 </svg>

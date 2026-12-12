@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="320" height="300">
+  <defs>
+    <style>
+      .tri { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+      .nine { stroke: #2563eb; stroke-width: 1.5; fill: none; }
+      .inc { stroke: #059669; stroke-width: 1.4; fill: none; }
+      .exc { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+      .aux { stroke: #64748b; stroke-width: 1; stroke-dasharray: 4 3; fill: none; }
+      .lbl { font-family: 'Times New Roman', serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+      .pt { fill: #0f172a; }
+    </style>
+  </defs>
+  <line x1="45" y1="145" x2="295" y2="145" class="aux"/>
+  <line x1="75" y1="45" x2="165" y2="245" class="aux"/>
+  <line x1="75" y1="45" x2="310" y2="175" class="aux"/>
+  <polygon points="75,45 120,145 255,145" class="tri"/>
+  <line x1="75" y1="45" x2="75" y2="145" class="aux"/>
+  <circle cx="131.2" cy="140.2" r="56.5" class="nine"/>
+  <circle cx="139.4" cy="115.0" r="30.0" class="inc"/>
+  <circle cx="235.6" cy="219.8" r="74.8" class="exc"/>
+  <circle cx="131.2" cy="140.2" r="2.2" class="pt"/>
+  <circle cx="139.4" cy="115.0" r="2.2" class="pt"/>
+  <circle cx="235.6" cy="219.8" r="2.2" class="pt"/>
+  <circle cx="176.2" cy="174.5" r="2.5" fill="#dc2626"/>
+  <text x="71" y="37" class="lbl">A</text>
+  <text x="108" y="159" class="lbl">B</text>
+  <text x="260" y="140" class="lbl">C</text>
+  <text x="61" y="158" class="lbl">A'</text>
+  <text x="85.5" y="99.0" class="lbl">P</text>
+  <text x="169.0" y="90.0" class="lbl">N</text>
+  <text x="185.5" y="139.0" class="lbl">M</text>
+  <text x="144.37297908878327" y="117.03802931897869" class="lbl">I</text>
+  <text x="117.25" y="142.25" class="lbl">w</text>
+  <text x="240.6270209112167" y="223.76276784524745" class="lbl">J</text>
+  <text x="162.15488829297064" y="186.45783546785484" class="lbl">T<tspan dy="2" font-size="8">a</tspan></text>
+</svg>

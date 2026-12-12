@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 255" width="320" height="255">
+  <style>
+    .line { stroke: #1a202c; stroke-width: 1.4; fill: none; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; }
+    .pt { fill: #1a202c; }
+    text { font-family: "Times New Roman", serif; font-style: italic; font-size: 13px; fill: #1a202c; }
+  </style>
+  <circle cx="165" cy="130" r="88" class="line"/>
+  <circle cx="75.5" cy="101.8" r="80.6" class="thin"/>
+  <polygon points="134.9,47.3 92.9,180.5 237.1,180.5" class="line"/>
+  <line x1="134.9" y1="47.3" x2="165.0" y2="218.0" class="line"/>
+  <line x1="92.9" y1="180.5" x2="165.0" y2="218.0" class="thin"/>
+  <line x1="92.9" y1="180.5" x2="150.0" y2="132.7" class="thin"/>
+  <line x1="92.9" y1="180.5" x2="143.5" y2="58.5" class="thin"/>
+  <line x1="143.5" y1="58.5" x2="165.0" y2="180.5" class="line"/>
+  <line x1="129.0" y1="199.2" x2="150.0" y2="132.7" class="thin"/>
+  <circle cx="165" cy="130" r="2.0" class="pt"/>
+  <text x="128.9" y="40.3">M</text>
+  <text x="78.9" y="190.5">A</text>
+  <text x="243.1" y="190.5">B</text>
+  <text x="161.0" y="233.0">E</text>
+  <text x="137.0" y="136.7">N</text>
+  <text x="148.5" y="54.5">K</text>
+  <text x="168.0" y="194.5">F</text>
+  <text x="117.0" y="211.2">P</text>
+  <text x="171" y="134">O</text>
+</svg>

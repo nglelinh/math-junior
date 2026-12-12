@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 170" width="250" height="170">
+  <style>
+    .line { stroke: #1a2433; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4b5563; stroke-width: 1.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #4b5563; stroke-width: 1.0; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #9ca3af; stroke-width: 0.7; fill: none; }
+    .dot { fill: #1a2433; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13.5px; font-style: italic; fill: #111827; }
+    .num { font-family: "Times New Roman", Georgia, serif; font-size: 12.5px; fill: #111827; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="45.0" y1="145.0" x2="45.0" y2="30.0" class="line"/>
+  <line x1="45.0" y1="145.0" x2="215.0" y2="145.0" class="line"/>
+  <line x1="45.0" y1="30.0" x2="215.0" y2="145.0" class="line"/>
+  <line x1="130.0" y1="145.0" x2="130.0" y2="87.5" class="thin"/>
+  <line x1="130.0" y1="145.0" x2="172.5" y2="116.2" class="red"/>
+  <polyline points="45,135 55,135 55,145" class="thin"/>
+  <circle cx="45.0" cy="30.0" r="2.1" class="dot"/>
+  <text x="41.0" y="22.0" class="lbl">S</text>
+  <circle cx="45.0" cy="145.0" r="2.1" class="dot"/>
+  <text x="33.0" y="157.0" class="lbl">A</text>
+  <circle cx="130.0" cy="145.0" r="2.1" class="dot"/>
+  <text x="126.0" y="160.0" class="lbl">D</text>
+  <circle cx="215.0" cy="145.0" r="2.1" class="dot"/>
+  <text x="221.0" y="157.0" class="lbl">M</text>
+  <circle cx="130.0" cy="87.5" r="2.1" class="dot"/>
+  <text x="135.0" y="81.5" class="lbl">J</text>
+  <circle cx="172.5" cy="116.2" r="2.1" class="dot"/>
+  <text x="178.5" y="110.2" class="lbl">K</text>
+</svg>

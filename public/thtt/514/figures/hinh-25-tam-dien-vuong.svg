@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 215">
+<rect width="320" height="215" fill="#ffffff"/>
+<line x1="145.00" y1="38.00" x2="55.00" y2="130.00" stroke="#1e293b" stroke-width="1.35"/>
+<line x1="145.00" y1="38.00" x2="165.00" y2="185.00" stroke="#1e293b" stroke-width="1.35"/>
+<line x1="145.00" y1="38.00" x2="265.00" y2="130.00" stroke="#1e293b" stroke-width="1.35"/>
+<line x1="55.00" y1="130.00" x2="165.00" y2="185.00" stroke="#1e293b" stroke-width="1.35"/>
+<line x1="165.00" y1="185.00" x2="265.00" y2="130.00" stroke="#1e293b" stroke-width="1.35"/>
+<line x1="55.00" y1="130.00" x2="265.00" y2="130.00" stroke="#475569" stroke-width="1.2" stroke-dasharray="5,4"/>
+<circle cx="145.00" cy="38.00" r="2.6" fill="#1e293b"/>
+<text x="145.00" y="28.00" font-family="Georgia,serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">O</text>
+<circle cx="55.00" cy="130.00" r="2.6" fill="#1e293b"/>
+<text x="43.00" y="134.00" font-family="Georgia,serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<circle cx="165.00" cy="185.00" r="2.6" fill="#1e293b"/>
+<text x="165.00" y="201.00" font-family="Georgia,serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<circle cx="265.00" cy="130.00" r="2.6" fill="#1e293b"/>
+<text x="277.00" y="134.00" font-family="Georgia,serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+<text x="88.00" y="84.00" font-family="Georgia,serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">a</text>
+<text x="165.00" y="117.50" font-family="Georgia,serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">b</text>
+<text x="217.00" y="82.00" font-family="Georgia,serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">c</text>
+</svg>

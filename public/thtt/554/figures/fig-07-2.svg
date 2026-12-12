@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 235" width="330" height="235" style="background:#ffffff;font-family:serif">
+<style>text{font-size:14px;fill:#111;font-style:italic}.rm{font-style:normal;font-size:13px}.s{stroke:#1b3a5c;stroke-width:1.6;fill:none}.thin{stroke:#4a6b8a;stroke-width:1.1;fill:none}.dash{stroke:#4a6b8a;stroke-width:1.2;stroke-dasharray:5,4;fill:none}.accent{stroke:#c0392b;stroke-width:1.8;fill:none}.dot{fill:#1b3a5c}</style>
+<polygon points="135.0,30.0 50.0,200.0 280.0,200.0" class="s" style="fill:none"/>
+<line x1="135.0" y1="30.0" x2="135.0" y2="200.0" class="thin"/>
+<line x1="50.0" y1="200.0" x2="195.0" y2="99.0" class="thin"/>
+<line x1="280.0" y1="200.0" x2="100.0" y2="100.0" class="thin"/>
+<circle cx="135.0" cy="30.0" r="2.6" class="dot"/><text x="131.0" y="20.0">A</text>
+<circle cx="50.0" cy="200.0" r="2.6" class="dot"/><text x="35.0" y="210.0">B</text>
+<circle cx="280.0" cy="200.0" r="2.6" class="dot"/><text x="288.0" y="210.0">C</text>
+<circle cx="135.0" cy="200.0" r="2.6" class="dot"/><text x="131.0" y="216.0">I</text>
+<circle cx="195.0" cy="99.0" r="2.6" class="dot"/><text x="203.0" y="95.0">J</text>
+<circle cx="100.0" cy="100.0" r="2.6" class="dot"/><text x="85.0" y="96.0">K</text>
+<circle cx="135.0" cy="138.0" r="2.6" class="dot"/><text x="143.0" y="134.0">H</text>
+</svg>

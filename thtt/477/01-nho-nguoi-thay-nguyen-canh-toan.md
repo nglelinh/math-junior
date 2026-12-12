@@ -1,0 +1,33 @@
+---
+layout: thtt_article
+title: "Nhớ người thầy với những ý tưởng sâu sắc về giáo dục"
+slug: 01-nho-nguoi-thay-nguyen-canh-toan
+section: "Tưởng niệm"
+author: "Nguyễn Việt Hải (Nguyên Trưởng ban Biên tập Tạp chí Toán học và Tuổi trẻ)"
+issue: 477
+month: "03"
+year: 2017
+magazine_pages: "Bìa 2"
+pages: [2]
+lang: vi
+permalink: /thtt/477/01-nho-nguoi-thay-nguyen-canh-toan/
+---
+
+GS.TSKH. **Nguyễn Cảnh Toàn**, nguyên Tổng biên tập Tạp chí *Toán học và Tuổi trẻ* đã từ trần ngày 8.2.2017, hưởng thọ 92 tuổi. Thầy đã đi xa nhưng những kí ức, hình ảnh về người thầy nhiệt huyết với khoa học, với giáo dục, với thế hệ trẻ yêu toán vẫn còn in đậm mãi trong tâm trí các học trò.
+
+<figure class="thtt-fig">
+  <img src="{{ '/public/thtt/477/photos/nguyen-canh-toan.webp' | relative_url }}" alt="GS.TSKH. Nguyễn Cảnh Toàn (1926 – 2017)">
+  <figcaption>GS. Nguyễn Cảnh Toàn (1926 – 2017)</figcaption>
+</figure>
+
+Lần đầu tiên tôi được tiếp xúc với Thầy là ở giảng đường Trường ĐHSP Hà Nội năm 1961, thời đó Thầy đang làm Chủ nhiệm Khoa Toán. Thầy thuyết trình môn *Cơ sở hình học* như đã thuộc lòng, viết và biến đổi công thức mà không cần giáo án, giọng Thầy vang xa, rõ ràng, mạch lạc. Quyển sách *Cơ sở hình học* của Thầy đã giúp chúng tôi lần đầu hiểu rõ hơn về Tiên đề đường thẳng song song, về Hình học Euclid và phi Euclid,...
+
+Năm 1964 trong hoàn cảnh máy bay Mỹ ném bom miền Bắc, mọi thứ đều khan hiếm, đặc biệt là sách báo, thì tờ báo *Toán học và Tuổi trẻ* do thầy Nguyễn Cảnh Toàn làm Tổng biên tập, ra số đầu tiên (tháng 10.1964) là tài liệu quý đối với giáo viên toán. Những bài viết mở rộng hơn toán học phổ thông của Thầy Toàn và các nhà toán học khác trên báo Toán là cánh cửa mở ra cho giáo viên toán chúng tôi tiếp cận với bao kiến thức mới, giúp nâng cao hiệu quả giảng dạy. Từ năm 1992 tôi được nhiều lần làm việc cùng với thầy Toàn khi ở Hội đồng biên tập Tạp chí TH&TT, và sau đó từ năm 1998 khi tôi về làm việc thường xuyên ở Tạp chí TH&TT.
+
+Tôi đã học hỏi thầy Toàn nhiều điều đáng quý, trước hết là tinh thần say mê toán, say sưa làm việc. Thầy đã công bố 8 bài báo về Hình học trên các tạp chí toán có uy tín quốc tế của Việt Nam và Hungari. Thầy đã viết hoặc chủ biên 26 cuốn sách và khoảng 650 bài báo về giáo dục, quyển Tuyển tập các công trình toán học và giáo dục của *Nguyễn Cảnh Toàn* dày 900 trang. Thầy làm việc không ngừng đến khi mắt mờ chân chậm ở tuổi ngoài tám mươi. Thầy quan tâm nhiều nhất đến việc đổi mới phương pháp dạy và học trong và ngoài nhà trường. Qua báo TH&TT và báo chí, hoặc trên cương vị là người quản lí giáo dục (Hiệu trưởng Trường ĐHSP Hà Nội, Thứ trưởng Bộ Giáo dục) Thầy phát động phong trào tự học, tự nghiên cứu không chỉ cho giáo viên mà cả học sinh. Thầy yêu cầu học sinh tự mò mẫm, dự đoán, nhìn các khái niệm toán học dưới các góc độ khác nhau, nâng cao năng lực phát hiện vấn đề. Thầy Toàn đã tổng kết thành 5 cách học: *Học mọi nơi, Học mọi lúc, Học mọi người, Học bằng mọi cách, Học qua mọi nội dung*.
+
+Bản thân Thầy là một điển hình của người tự học, tự nghiên cứu mà thành tài trong điều kiện những năm 1954 – 1970 thiếu thầy, thiếu tài liệu. GS. Lê Văn Thiêm kể lại: *"Hồi ở Pháp, tôi cũng nghĩ như anh, cứ tưởng phải đọc thiên kinh vạn quyển rồi mới nghiên cứu được. Nhưng rồi, ông thầy tôi bảo rằng, nếu bố anh chờ tìm hiểu hết con gái trên đời mới lấy vợ thì chẳng bao giờ sinh ra anh"*. Nghe GS. Thiêm nói vậy, thầy Toàn lại yên tâm miệt mài với các đề tài nghiên cứu của mình trong thư viện nghèo nàn,... để rồi ông gửi báo cáo sang Liên Xô, là một trong hai người Việt Nam đầu tiên bảo vệ thành công luận án Phó tiến sĩ Toán – Lý vào tháng 6.1958 với đề tài *Các đường và mặt bậc hai trong không gian eliptic*. Tiếp tục tự nghiên cứu thầy Toàn lại bảo vệ thành công luận án Tiến sĩ Toán – Lý vào năm 1963 (các học vị Phó tiến sĩ, Tiến sĩ sau năm 1998 theo Luật GD được gọi tương ứng là Tiến sĩ, Tiến sĩ khoa học) với đề tài *Lí thuyết đối hợp bộ $n$*. Đến năm 1969 không gian trong đề tài này đã được khái quát hóa thành *Các không gian có cái tuyệt đối di động*, sau đổi tên là *Hình học siêu phi Euclid* (Sách *Ultra non Euclidean Geometry*, tác giả Nguyễn Cảnh Toàn, được xuất bản năm 1999, dày 270 trang).
+
+Thầy Toàn luôn trăn trở và phát động phong trào cải tiến phương pháp dạy học theo hướng biến quá trình đào tạo thành quá trình tự đào tạo. Thầy cho rằng: Thầy giáo không hẳn quyết định chất lượng giáo dục, mà sự nỗ lực cố gắng của người học mới quyết định chất lượng giáo dục. Thầy viết: *"Trao cho người khác kiến thức thì không bằng trao cho họ cách tìm ra kiến thức"*, *"Người thầy dở là người chỉ đem lại kiến thức cho học trò, người thầy giỏi là người biết đem đến cho họ cách tự tìm ra kiến thức"*. Những năm 1960 – 1970 trong điều kiện nước ta có quá ít người có học vị Tiến sĩ (chỉ bảo vệ luận án ở nước ngoài) thầy Nguyễn Cảnh Toàn, Hiệu trưởng Trường ĐHSP Hà Nội (1966 – 1976), đã tổ chức nhiều hội thảo khoa học, động viên các đồng nghiệp nghiên cứu, và đề xuất cho phép bảo vệ luận án Tiến sĩ trong nước. Đến tháng 4 năm 1970 ba giảng viên Khoa Sinh Trường ĐHSP Hà Nội đã bảo vệ thành công luận án Phó tiến sĩ đầu tiên ở Việt Nam. Trên cương vị Thứ trưởng Bộ Giáo dục (1976 – 1989), GS. Nguyễn Cảnh Toàn đã đề nghị và xây dựng phương pháp giáo dục từ xa nhằm kịp thời đào tạo cán bộ, giáo viên cho ngành giáo dục. Thầy mong muốn xây dựng một *"xã hội học tập"*, đồng thời với việc thanh tra, kiểm tra chất lượng của các trung tâm đào tạo để tránh việc học chạy theo thành tích, học không thực chất mà chỉ nhằm lấy bằng cấp để có địa vị xã hội. Là Tổng biên tập của Tạp chí TH&TT hơn 40 năm, từ số báo đầu tiên đến số 336, sau đó tiếp tục làm Cố vấn khoa học cho Tạp chí, Thầy Toàn thường chỉ đạo, nhắc nhở các cán bộ Tòa soạn luôn đổi mới để nội dung Tạp chí phong phú, hình thức trình bày đẹp, hấp dẫn hơn. Thầy Toàn đề xuất mục *Tiếng Anh qua các bài toán*, mong muốn có sự giao lưu với các tạp chí toán sơ cấp của nước ngoài, giới thiệu Tạp chí TH&TT với các nước. Trải qua hơn 50 năm, Tạp chí TH&TT đã được Đảng và Nhà nước tặng thưởng nhiều danh hiệu cao quý: Nhiều Bằng khen của Bộ trưởng Bộ GD&ĐT và của Thủ tướng Chính phủ, hai Huân chương Lao động hạng Nhì năm 1984, 1995, Huân chương Lao động hạng Nhất năm 2004, trong đó có công lao đóng góp to lớn của GS. Nguyễn Cảnh Toàn.
+
+Bây giờ Thầy đã đi xa, vài nét nêu trên chưa thể nói hết những đóng góp, những công lao của Thầy, nhiều điều đã làm được theo ý tưởng của Thầy và còn nhiều điều chưa thực hiện được, nhưng những lời dặn dò của Thầy về sự phát triển của Tạp chí TH&TT, những quan điểm sâu sắc của Thầy về đổi mới phương pháp dạy và học, về giáo dục vẫn còn giữ mãi trong tâm khảm bao học trò của Thầy, các thế hệ sau sẽ phải cố gắng tiếp bước trên con đường Thầy đã khai phá, mở mang.

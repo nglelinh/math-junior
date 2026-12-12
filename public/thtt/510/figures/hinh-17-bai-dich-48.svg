@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <style>
+    .vec { stroke: #1a1a1a; stroke-width: 1.8; fill: none; }
+    .dash { stroke: #666; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #1a1a1a; }
+    .txt { font-family: "Times New Roman", serif; font-size: 13px; fill: #1a1a1a; }
+  </style>
+  <!-- Origin (100,90) -->
+  <line x1="25" y1="90" x2="100" y2="90" class="dash"/>
+  <!-- 7N right -->
+  <line x1="100" y1="90" x2="205" y2="90" class="vec"/>
+  <polygon points="205,90 196,86 196,94" fill="#1a1a1a"/>
+  <text x="195" y="108" class="txt">7 N</text>
+  <!-- 4N up -->
+  <line x1="100" y1="90" x2="100" y2="25" class="vec"/>
+  <polygon points="100,25 96,34 104,34" fill="#1a1a1a"/>
+  <text x="108" y="34" class="txt">4 N</text>
+  <!-- FN down-left -->
+  <line x1="100" y1="90" x2="35" y2="132" class="vec"/>
+  <polygon points="35,132 45,130 40,123" fill="#1a1a1a"/>
+  <text x="42" y="148" class="lbl">F <tspan font-style="normal">N</tspan></text>
+  <!-- Angle theta -->
+  <path d="M 74 90 A 26 26 0 0 0 78 104" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="61" y="104" class="lbl">θ</text>
+  <circle cx="100" cy="90" r="3" fill="#1a1a1a"/>
+</svg>

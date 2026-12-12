@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 140">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.2; fill: none; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.7; fill: none; }
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.6; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.4; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style><defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+  </marker>
+</defs>
+<rect width="260" height="140" fill="#ffffff"/>
+
+<polygon points="100,22 35,115 235,115" class="line"/>
+<line x1="100" y1="22" x2="100" y2="115" class="blue"/>
+<line x1="35" y1="115" x2="167.5" y2="68.5" class="accent"/>
+<line x1="100" y1="115" x2="167.5" y2="68.5" class="blue"/>
+<polyline points="100,107 108,107 108,115" class="line"/>
+<text x="96" y="16" class="lbl">A</text>
+<text x="22" y="122" class="lbl">B</text>
+<text x="96" y="130" class="lbl">H</text>
+<text x="239" y="122" class="lbl">C</text>
+<text x="171" y="66" class="lbl">M</text>
+
+</svg>

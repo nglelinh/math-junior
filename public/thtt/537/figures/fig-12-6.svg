@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 130" width="240" height="130">
+  <style>
+    .line { stroke: #1a202c; stroke-width: 1.4; fill: none; }
+    text { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #1a202c; }
+  </style>
+  <polygon points="118,22 35,105 205,105" class="line"/>
+  <line x1="35" y1="105" x2="158" y2="60" class="line"/>
+  <line x1="82" y1="58" x2="158" y2="60" class="line"/>
+  <text x="114" y="16">D</text>
+  <text x="64" y="60">M</text>
+  <text x="164" y="60">A</text>
+  <text x="20" y="112">C</text>
+  <text x="210" y="112">B</text>
+</svg>

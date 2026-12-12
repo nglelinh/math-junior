@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 190" width="220" height="190">
+  <style>
+    .l { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .d { stroke: #0284c7; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <line x1="40" y1="25" x2="40" y2="135" class="l"/>
+  <line x1="40" y1="25" x2="195" y2="135" class="l"/>
+  <line x1="40" y1="25" x2="150" y2="175" class="l"/>
+  <line x1="40" y1="135" x2="150" y2="175" class="l"/>
+  <line x1="150" y1="175" x2="195" y2="135" class="l"/>
+  <line x1="40" y1="135" x2="195" y2="135" class="d"/>
+  <line x1="40" y1="135" x2="172.5" y2="155" class="d"/>
+  <line x1="135" y1="149" x2="135" y2="95" class="d"/>
+  <line x1="40" y1="135" x2="135" y2="95" class="l"/>
+  <line x1="40" y1="25" x2="135" y2="95" class="l"/>
+  <circle cx="40" cy="25" r="2" class="pt"/>
+  <circle cx="40" cy="135" r="2" class="pt"/>
+  <circle cx="195" cy="135" r="2" class="pt"/>
+  <circle cx="150" cy="175" r="2" class="pt"/>
+  <circle cx="172.5" cy="155" r="2" class="pt"/>
+  <circle cx="135" cy="149" r="2" class="pt"/>
+  <circle cx="135" cy="95" r="2" class="pt"/>
+  <text x="26" y="29" class="lbl">S</text>
+  <text x="25" y="139" class="lbl">A</text>
+  <text x="199" y="139" class="lbl">B</text>
+  <text x="150" y="188" class="lbl">C</text>
+  <text x="179" y="162" class="lbl">M</text>
+  <text x="139" y="152" class="lbl">I</text>
+  <text x="140" y="96" class="lbl">O</text>
+</svg>

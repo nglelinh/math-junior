@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 160" width="230" height="160">
+  <style>
+    .c { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .l { stroke: #1e293b; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- Incircle center I=(135, 92), r=38 -> D=(135, 130) on BC: y=130 -->
+  <!-- B=(25,130), C=(200,130), A=(168,20) -->
+  <polygon points="168,20 25,130 200,130" class="l"/>
+  <circle cx="135" cy="92" r="38" class="c"/>
+  <!-- Tangency points approx: D=(135,130), E=(171,81), F=(112,62), M=opposite F=(158,122) -->
+  <line x1="112" y1="62" x2="171" y2="81" class="l"/>
+  <line x1="112" y1="62" x2="158" y2="122" class="c"/>
+  <line x1="135" y1="130" x2="150" y2="74" class="l"/>
+  <line x1="171" y1="81" x2="118" y2="126" class="l"/>
+  <line x1="25" y1="130" x2="158" y2="122" class="c"/>
+  <circle cx="135" cy="92" r="2" class="pt"/>
+  <circle cx="135" cy="130" r="2" class="pt"/>
+  <circle cx="171" cy="81" r="2" class="pt"/>
+  <circle cx="112" cy="62" r="2" class="pt"/>
+  <circle cx="158" cy="122" r="2" class="pt"/>
+  <circle cx="150" cy="74" r="2" class="pt"/>
+  <circle cx="142.5" cy="102" r="2" class="pt"/>
+  <circle cx="118" cy="126" r="2" class="pt"/>
+  <text x="171" y="18" class="lbl">A</text>
+  <text x="14" y="142" class="lbl">B</text>
+  <text x="204" y="142" class="lbl">C</text>
+  <text x="132" y="144" class="lbl">D</text>
+  <text x="177" y="83" class="lbl">E</text>
+  <text x="100" y="61" class="lbl">F</text>
+  <text x="152" y="70" class="lbl">G</text>
+  <text x="125" y="94" class="lbl">I</text>
+  <text x="146" y="106" class="lbl">J</text>
+  <text x="162" y="124" class="lbl">M</text>
+  <text x="110" y="142" class="lbl">H</text>
+</svg>

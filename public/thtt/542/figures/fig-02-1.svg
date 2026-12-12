@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 215" width="310" height="215">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a4a63; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a5a73; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #1a56db; stroke-width: 1.8; fill: none; }
+    .circle-node { fill: #ffffff; stroke: #1a2332; stroke-width: 1.5; }
+    .pt { fill: #1a2332; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2332; }
+    .lbl-reg { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2332; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line class="line" x1="110" y1="26" x2="40" y2="178"/>
+  <line class="line" x1="110" y1="26" x2="275" y2="186"/>
+  <line class="line" x1="110" y1="26" x2="165" y2="132"/>
+  <line class="line" x1="40" y1="178" x2="275" y2="186"/>
+  <line class="line" x1="40" y1="178" x2="165" y2="132"/>
+  <line class="line" x1="275" y1="186" x2="165" y2="132"/>
+  <circle class="circle-node" cx="110.0" cy="26.0" r="8"/>
+  <circle class="circle-node" cx="40.0" cy="178.0" r="8"/>
+  <circle class="circle-node" cx="275.0" cy="186.0" r="8"/>
+  <circle class="circle-node" cx="165.0" cy="132.0" r="8"/>
+  <circle class="circle-node" cx="75.0" cy="102.0" r="8"/>
+  <circle class="circle-node" cx="192.5" cy="106.0" r="8"/>
+  <circle class="circle-node" cx="137.5" cy="79.0" r="8"/>
+  <circle class="circle-node" cx="157.5" cy="182.0" r="8"/>
+  <circle class="circle-node" cx="102.5" cy="155.0" r="8"/>
+  <circle class="circle-node" cx="220.0" cy="159.0" r="8"/>
+</svg>

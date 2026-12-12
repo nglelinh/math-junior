@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 120" width="260" height="120">
+  <style>
+    .line { stroke: #1a202c; stroke-width: 1.5; fill: none; }
+    text { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #1a202c; }
+    .num { font-style: normal; font-size: 11px; }
+  </style>
+  <polygon points="88,25 32,95 232,95" class="line"/>
+  <line x1="88" y1="25" x2="108" y2="95" class="line"/>
+  <text x="84" y="18">A</text>
+  <text x="18" y="102">B</text>
+  <text x="236" y="102">C</text>
+  <text x="104" y="112">D</text>
+  <text x="80" y="45" class="num">1</text>
+  <text x="98" y="45" class="num">2</text>
+</svg>

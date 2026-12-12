@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
+  <style>
+    .wire { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #1a252f; }
+    .sgn { font-family: 'Times New Roman', serif; font-size: 13px; fill: #1a252f; }
+  </style>
+  <!-- Top wire with switch K -->
+  <polyline points="45,45 45,25 90,25" class="wire"/>
+  <circle cx="90" cy="25" r="2.5" fill="#c0392b"/>
+  <line x1="90" y1="25" x2="122" y2="12" class="wire"/>
+  <circle cx="125" cy="25" r="2.5" fill="#c0392b"/>
+  <polyline points="125,25 170,25 170,68" class="wire"/>
+  <!-- Capacitor plates -->
+  <line x1="152" y1="68" x2="188" y2="68" class="wire" stroke-width="2.2"/>
+  <line x1="152" y1="80" x2="188" y2="80" class="wire" stroke-width="2.2"/>
+  <polyline points="170,80 170,125 45,125 45,105" class="wire"/>
+  <!-- Inductor L coils on left -->
+  <path d="M 45,45 C 58,45 58,57 45,57 C 58,57 58,69 45,69 C 58,69 58,81 45,81 C 58,81 58,93 45,93 C 58,93 58,105 45,105" class="wire"/>
+  <text x="100" y="16" class="lbl">K</text>
+  <text x="68" y="80" class="lbl">L</text>
+  <text x="186" y="63" class="sgn">−</text>
+  <text x="186" y="94" class="sgn">+</text>
+</svg>

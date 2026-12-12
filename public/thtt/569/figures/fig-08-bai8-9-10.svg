@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200">
+  <rect width="640" height="200" fill="#ffffff"/>
+  <!-- Bai 8 -->
+  <g transform="translate(15,10)">
+    <circle cx="95" cy="90" r="65" fill="none" stroke="#1d4ed8" stroke-width="1.4"/>
+    <polygon points="88,26 35,112 155,120" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="88" y1="26" x2="82" y2="115" stroke="#dc2626" stroke-width="1.2"/>
+    <line x1="35" y1="112" x2="122" y2="73" stroke="#dc2626" stroke-width="1.2"/>
+    <line x1="155" y1="120" x2="64" y2="65" stroke="#dc2626" stroke-width="1.2"/>
+    <text x="85" y="19" font-family="serif" font-style="italic" font-size="13">A</text>
+    <text x="20" y="118" font-family="serif" font-style="italic" font-size="13">B</text>
+    <text x="160" y="126" font-family="serif" font-style="italic" font-size="13">C</text>
+    <text x="76" y="130" font-family="serif" font-style="italic" font-size="12">D</text>
+    <text x="128" y="72" font-family="serif" font-style="italic" font-size="12">E</text>
+    <text x="52" y="64" font-family="serif" font-style="italic" font-size="12">F</text>
+    <text x="95" y="180" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Bài 8</text>
+  </g>
+  <!-- Bai 9 -->
+  <g transform="translate(210,15)">
+    <!-- Parallelogram ABCD: A(45,45), B(155,45), C(125,135), D(15,135); M(70,105); N(180,105) -->
+    <polygon points="45,45 155,45 125,135 15,135" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="45" y1="45" x2="70" y2="105" stroke="#dc2626" stroke-width="1.3"/>
+    <line x1="155" y1="45" x2="70" y2="105" stroke="#dc2626" stroke-width="1.3"/>
+    <line x1="125" y1="135" x2="70" y2="105" stroke="#dc2626" stroke-width="1.3"/>
+    <line x1="15" y1="135" x2="70" y2="105" stroke="#dc2626" stroke-width="1.3"/>
+    <line x1="155" y1="45" x2="180" y2="105" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="4,3"/>
+    <line x1="70" y1="105" x2="180" y2="105" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="4,3"/>
+    <line x1="125" y1="135" x2="180" y2="105" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="4,3"/>
+    <text x="40" y="38" font-family="serif" font-style="italic" font-size="13">A</text>
+    <text x="155" y="38" font-family="serif" font-style="italic" font-size="13">B</text>
+    <text x="124" y="150" font-family="serif" font-style="italic" font-size="13">C</text>
+    <text x="4" y="142" font-family="serif" font-style="italic" font-size="13">D</text>
+    <text x="62" y="122" font-family="serif" font-style="italic" font-size="13">M</text>
+    <text x="184" y="110" font-family="serif" font-style="italic" font-size="13">N</text>
+    <text x="100" y="175" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Bài 9</text>
+  </g>
+  <!-- Bai 10 -->
+  <g transform="translate(440,15)">
+    <!-- Parallelogram ABCM: A(50,35), B(150,35), C(125,105), M(25,105), D(85,145) -->
+    <polygon points="50,35 150,35 125,105 25,105" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="85" y1="145" x2="50" y2="35" stroke="#dc2626" stroke-width="1.3"/>
+    <line x1="85" y1="145" x2="150" y2="35" stroke="#dc2626" stroke-width="1.3"/>
+    <line x1="85" y1="145" x2="125" y2="105" stroke="#dc2626" stroke-width="1.3"/>
+    <line x1="85" y1="145" x2="25" y2="105" stroke="#dc2626" stroke-width="1.3"/>
+    <text x="45" y="28" font-family="serif" font-style="italic" font-size="13">A</text>
+    <text x="154" y="38" font-family="serif" font-style="italic" font-size="13">B</text>
+    <text x="130" y="112" font-family="serif" font-style="italic" font-size="13">C</text>
+    <text x="8" y="110" font-family="serif" font-style="italic" font-size="13">M</text>
+    <text x="82" y="160" font-family="serif" font-style="italic" font-size="13">D</text>
+    <text x="90" y="175" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Bài 10</text>
+  </g>
+</svg>

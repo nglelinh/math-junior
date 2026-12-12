@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 145" width="275" height="145">
+
+  <style>
+    .ln { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #3949ab; stroke-width: 1.1; fill: none; }
+    .ln-dash { stroke: #3949ab; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .ln-red { stroke: #c62828; stroke-width: 1.7; fill: none; }
+    .axis { stroke: #222; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 15px; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 13px; fill: #111; }
+    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; }
+  </style>
+
+  <rect width="275" height="145" fill="#ffffff"/>
+  <line x1="20.0" y1="115.0" x2="255.0" y2="115.0" class="ln"/>
+  <line x1="135.0" y1="115.0" x2="185.0" y2="28.4" class="ln"/>
+  <line x1="45.0" y1="115.0" x2="167.5" y2="58.7" class="ln"/>
+  <line x1="225.0" y1="115.0" x2="167.5" y2="58.7" class="ln"/>
+  <path d="M 157.0,115.0 A 22,22 0 0,0 146.0,95.9" class="ln-thin"/>
+  <circle cx="135.0" cy="115.0" r="2.3" class="pt"/>
+  <circle cx="225.0" cy="115.0" r="2.3" class="pt"/>
+  <circle cx="45.0" cy="115.0" r="2.3" class="pt"/>
+  <circle cx="167.5" cy="58.7" r="2.3" class="pt"/>
+  <text x="39.0" y="132.0" class="lbl">B</text>
+  <text x="130.0" y="132.0" class="lbl">O</text>
+  <text x="220.0" y="132.0" class="lbl">A</text>
+  <text x="248.0" y="130.0" class="lbl">x</text>
+  <text x="189.0" y="32.4" class="lbl">t</text>
+  <text x="151.5" y="54.7" class="lbl">M</text>
+  <text x="86.0" y="130.0" class="lbl-rm">1</text>
+  <text x="176.0" y="130.0" class="lbl-rm">1</text>
+  <text x="138.0" y="86.0" class="lbl-sm">x</text>
+  <text x="155.0" y="107.0" class="lbl-sm">60°</text>
+
+</svg>

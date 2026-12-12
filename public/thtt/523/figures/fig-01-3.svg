@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 265" width="350" height="265">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; font-style: normal; }
+  .line { stroke: #111; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #333; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #333; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #1a56db; stroke-width: 1.4; fill: none; }
+  .dot { fill: #111; }
+</style>
+
+<rect width="350" height="265" fill="#ffffff"/>
+<circle cx="175.0" cy="145.0" r="95.0" class="line"/>
+<circle cx="100.9" cy="106.2" r="76.7" class="thin"/>
+<circle cx="249.1" cy="125.4" r="83.7" class="thin"/>
+<circle cx="175.0" cy="145.0" r="2" class="dot"/>
+<line x1="26.7" y1="86.5" x2="323.3" y2="86.5" class="line"/>
+<line x1="155.2" y1="52.1" x2="245.2" y2="209.0" class="line"/>
+<line x1="87.4" y1="181.6" x2="204.4" y2="54.6" class="line"/>
+<line x1="155.2" y1="52.1" x2="87.4" y2="181.6" class="line"/>
+<line x1="204.4" y1="54.6" x2="245.2" y2="209.0" class="line"/>
+<line x1="87.4" y1="181.6" x2="26.7" y2="86.5" class="line"/>
+<line x1="245.2" y1="209.0" x2="323.3" y2="86.5" class="line"/>
+<line x1="87.4" y1="181.6" x2="262.6" y2="181.6" class="line"/>
+<line x1="249.9" y1="86.5" x2="262.6" y2="181.6" class="line"/>
+<line x1="100.1" y1="86.5" x2="87.4" y2="181.6" class="line"/>
+<text x="171.0" y="160.0">O</text>
+<text x="86.1" y="80.5">A</text>
+<text x="255.9" y="80.5">B</text>
+<text x="150.2" y="44.1">C</text>
+<text x="208.4" y="46.6">E</text>
+<text x="72.4" y="187.6">D</text>
+<text x="242.2" y="224.0">F</text>
+<text x="178.0" y="80.5">I</text>
+<text x="127.2" y="79.5">M</text>
+<text x="216.8" y="79.5">N</text>
+<text x="12.7" y="91.5">R</text>
+<text x="330.3" y="91.5">S</text>
+<text x="270.6" y="187.6">K</text>
+</svg>

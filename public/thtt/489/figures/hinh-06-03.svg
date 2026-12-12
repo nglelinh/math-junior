@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 210">
+<style>
+  .ln{stroke:#1d4ed8;stroke-width:1.6;fill:none}
+  .aux{stroke:#0f766e;stroke-width:1.3;fill:none}
+  .circ{stroke:#0284c7;stroke-width:1.4;fill:none}
+  .dash{stroke:#64748b;stroke-width:1.1;stroke-dasharray:4,3;fill:none}
+  .axis{stroke:#334155;stroke-width:1.3;fill:none}
+  .curve{stroke:#be123c;stroke-width:2;fill:none}
+  .pt{fill:#0f172a}
+  text{font-family:Georgia,serif;font-size:13px;font-style:italic;fill:#0f172a}
+  .rm{font-style:normal}
+</style>
+<line x1="15" y1="120" x2="245" y2="120" class="axis"/>
+<line x1="110" y1="195" x2="110" y2="15" class="axis"/>
+<polygon points="245,120 238,117 238,123" fill="#334155"/>
+<polygon points="110,15 107,22 113,22" fill="#334155"/>
+<line x1="15" y1="100" x2="245" y2="100" class="dash"/>
+<line x1="128" y1="15" x2="128" y2="195" class="dash"/>
+<path d="M 131 20 C 132 72, 145 96, 240 98" class="curve"/>
+<path d="M 20 103 C 105 105, 123 125, 126 190" class="curve"/>
+<text x="114" y="134">O</text>
+<text x="96" y="24">y</text>
+<text x="235" y="135">x</text>
+</svg>

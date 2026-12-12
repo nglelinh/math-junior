@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180">
+  <style>
+    .wall { stroke: #1a202c; stroke-width: 1.5; fill: #edf2f7; }
+    .pt { fill: #c53030; }
+    text { font-family: "Times New Roman", serif; font-style: italic; font-size: 13px; fill: #1a202c; }
+  </style>
+  <path d="M 40 90 A 100 68 0 0 1 240 90 L 210 90 Q 200 72 185 88 L 195 90 Q 200 108 210 90 L 240 90 A 100 68 0 0 1 40 90 L 70 90 Q 80 72 95 88 L 85 90 Q 80 108 70 90 Z" class="wall"/>
+  <circle cx="88" cy="74" r="2.2" class="pt"/><text x="84" y="68">F</text>
+  <circle cx="88" cy="106" r="2.2" class="pt"/><text x="84" y="120">F</text>
+  <circle cx="192" cy="74" r="2.2" class="pt"/><text x="188" y="68">F</text>
+  <circle cx="192" cy="106" r="2.2" class="pt"/><text x="188" y="120">F</text>
+  <text x="135" y="94">X</text>
+  <text x="58" y="83">Y</text>
+  <text x="58" y="106">Y</text>
+  <text x="214" y="83">Y</text>
+  <text x="214" y="106">Y</text>
+</svg>

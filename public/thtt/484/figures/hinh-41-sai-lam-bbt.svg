@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 155" width="340" height="155">
+<rect width="340" height="155" fill="#ffffff"/>
+<rect x="10.0" y="10.0" width="320.0" height="135.0" fill="none" stroke="#334155" stroke-width="1.4"/>
+<line x1="55.0" y1="10.0" x2="55.0" y2="145.0" stroke="#334155" stroke-width="1.4"/>
+<line x1="10.0" y1="42.0" x2="330.0" y2="42.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="10.0" y1="74.0" x2="330.0" y2="74.0" stroke="#334155" stroke-width="1.2"/>
+<text x="32.0" y="31.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">x</text>
+<text x="32.0" y="63.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">f'</text>
+<text x="32.0" y="114.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">f</text>
+<text x="78.0" y="31.0" font-family="Georgia,serif" font-size="13" fill="#0f172a" text-anchor="middle">-∞</text>
+<text x="192.0" y="31.0" font-family="Georgia,serif" font-size="13" fill="#0f172a" text-anchor="middle">0</text>
+<text x="308.0" y="31.0" font-family="Georgia,serif" font-size="13" fill="#0f172a" text-anchor="middle">+∞</text>
+<text x="132.0" y="63.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle">+</text>
+<text x="192.0" y="63.0" font-family="Georgia,serif" font-size="13" fill="#0f172a" text-anchor="middle">0</text>
+<text x="252.0" y="63.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle">-</text>
+<text x="192.0" y="92.0" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle">11</text>
+<line x1="82.0" y1="134.0" x2="178.0" y2="94.0" stroke="#0f172a" stroke-width="1.4"/>
+<polygon points="178.0,94.0 172.8,100.1 170.0,93.4" fill="#0f172a" stroke="none" stroke-width="0"/>
+<line x1="206.0" y1="94.0" x2="302.0" y2="134.0" stroke="#0f172a" stroke-width="1.4"/>
+<polygon points="302.0,134.0 294.0,134.6 296.8,127.9" fill="#0f172a" stroke="none" stroke-width="0"/>
+</svg>

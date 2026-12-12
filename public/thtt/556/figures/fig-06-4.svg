@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 255" width="320" height="255">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect width="320" height="255" fill="#ffffff"/>
+<g font-family="serif" font-size="14" fill="#1e293b" stroke="#1e293b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<line x1="140.0" y1="40.0" x2="225.0" y2="40.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="225.0" y1="40.0" x2="185.0" y2="78.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="185.0" y1="78.0" x2="100.0" y2="78.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="100.0" y1="78.0" x2="140.0" y2="40.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="100.0" y1="78.0" x2="90.0" y2="153.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="185.0" y1="78.0" x2="175.0" y2="153.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="225.0" y1="40.0" x2="215.0" y2="115.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="90.0" y1="153.0" x2="175.0" y2="153.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="175.0" y1="153.0" x2="215.0" y2="115.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="140.0" y1="40.0" x2="130.0" y2="115.0" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="130.0" y1="115.0" x2="215.0" y2="115.0" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="130.0" y1="115.0" x2="90.0" y2="153.0" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="140.0" y1="40.0" x2="230.0" y2="116.0" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="140.0" y1="40.0" x2="290.0" y2="190.0" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="140.0" y1="40.0" x2="40.0" y2="235.0" stroke="#1e293b" stroke-width="1.2"/>
+<text x="140.0" y="30.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">A</text>
+<text x="235.0" y="40.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">B</text>
+<text x="193.0" y="72.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">C</text>
+<text x="88.0" y="78.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">D</text>
+<text x="118.0" y="119.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">A'</text>
+<text x="223.0" y="129.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">B'</text>
+<text x="179.0" y="169.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">C'</text>
+<text x="78.0" y="157.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">D'</text>
+<text x="242.0" y="120.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">M</text>
+<text x="300.0" y="198.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">N</text>
+<text x="30.0" y="241.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">K</text>
+</g>
+</svg>

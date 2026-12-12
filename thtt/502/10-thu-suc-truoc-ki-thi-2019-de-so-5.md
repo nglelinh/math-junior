@@ -5,7 +5,7 @@ slug: "10-thu-suc-truoc-ki-thi-2019-de-so-5"
 section: "Thử sức trước kì thi 2019"
 author: "Nguyễn Khải và Ban quản trị nhóm Toán VD – VDC"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "33–36"
 lang: vi

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 2; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; }
+    .shade { fill: #cbd5e1; fill-opacity: 0.55; stroke: #334155; stroke-width: 1.4; }
+    .shade-blue { fill: #93c5fd; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .shade-warm { fill: #fca5a5; fill-opacity: 0.35; stroke: #b91c1c; stroke-width: 1.5; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12px; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="280" height="260" fill="#ffffff"/>
+  <circle cx="140" cy="130" r="95" class="thin"/>
+  <line x1="140" y1="130" x2="140.0" y2="35.0" class="thin"/>
+  <line x1="140" y1="130" x2="195.8" y2="53.1" class="thin"/>
+  <line x1="140" y1="130" x2="230.4" y2="100.6" class="thin"/>
+  <line x1="140" y1="130" x2="230.4" y2="159.4" class="thin"/>
+  <line x1="140" y1="130" x2="195.8" y2="206.9" class="thin"/>
+  <line x1="140" y1="130" x2="140.0" y2="225.0" class="thin"/>
+  <line x1="140" y1="130" x2="84.2" y2="206.9" class="thin"/>
+  <line x1="140" y1="130" x2="49.6" y2="159.4" class="thin"/>
+  <line x1="140" y1="130" x2="49.6" y2="100.6" class="thin"/>
+  <line x1="140" y1="130" x2="84.2" y2="53.1" class="thin"/>
+  <path d="M 140.0 35.0 L 195.8 53.1 L 230.4 100.6 L 230.4 159.4 L 195.8 206.9 L 140.0 225.0 L 84.2 206.9 L 49.6 159.4 L 49.6 100.6 L 84.2 53.1 Z" class="line"/>
+  <circle cx="140.0" cy="35.0" r="2.5" class="pt"/>
+  <circle cx="195.8" cy="53.1" r="2.5" class="pt"/>
+  <circle cx="230.4" cy="100.6" r="2.5" class="pt"/>
+  <circle cx="230.4" cy="159.4" r="2.5" class="pt"/>
+  <circle cx="195.8" cy="206.9" r="2.5" class="pt"/>
+  <circle cx="140.0" cy="225.0" r="2.5" class="pt"/>
+  <circle cx="84.2" cy="206.9" r="2.5" class="pt"/>
+  <circle cx="49.6" cy="159.4" r="2.5" class="pt"/>
+  <circle cx="49.6" cy="100.6" r="2.5" class="pt"/>
+  <circle cx="84.2" cy="53.1" r="2.5" class="pt"/>
+  <text x="140.0" y="57.0" class="sm" text-anchor="middle">144°</text>
+  <text x="154.0" y="108.0" class="sm" text-anchor="middle">36°</text>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 236" width="310" height="236">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .cap { font-style: normal; font-size: 12px; fill: #4a5568; text-anchor: middle; }
+  .main { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #2b6cb0; stroke-width: 1.15; fill: none; stroke-linejoin: round; }
+  .dash { stroke: #4a5568; stroke-width: 1.05; fill: none; stroke-dasharray: 4,3; }
+  .accent { stroke: #c53030; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #2d3748; stroke-width: 1.1; fill: none; }
+  .grid { stroke: #cbd5e0; stroke-width: 0.7; fill: none; }
+  .pt { fill: #1e3a5f; }
+  .bg { fill: #ffffff; }
+</style>
+<rect class="bg" x="0" y="0" width="310" height="236"/>
+<circle class="aux" cx="155.0" cy="115.0" r="82.0"/>
+<line class="main" x1="84.0" y1="74.0" x2="202.0" y2="182.2"/>
+<line class="main" x1="196.0" y1="44.0" x2="108.0" y2="182.2"/>
+<line class="main" x1="84.0" y1="74.0" x2="196.0" y2="44.0"/>
+<line class="main" x1="202.0" y1="182.2" x2="108.0" y2="182.2"/>
+<line class="accent" x1="155.0" y1="182.2" x2="127.8" y2="62.3"/>
+<circle class="pt" cx="155.0" cy="115.0" r="2.3"/>
+<circle class="pt" cx="84.0" cy="74.0" r="2.3"/>
+<circle class="pt" cx="202.0" cy="182.2" r="2.3"/>
+<circle class="pt" cx="196.0" cy="44.0" r="2.3"/>
+<circle class="pt" cx="108.0" cy="182.2" r="2.3"/>
+<circle class="pt" cx="142.6" cy="127.7" r="2.3"/>
+<circle class="pt" cx="155.0" cy="182.2" r="2.3"/>
+<circle class="pt" cx="127.8" cy="62.3" r="2.3"/>
+<text class="lbl" x="165.0" y="119.0" text-anchor="middle">O</text>
+<text class="lbl" x="72.0" y="70.0" text-anchor="middle">A</text>
+<text class="lbl" x="212.0" y="194.2" text-anchor="middle">B</text>
+<text class="lbl" x="204.0" y="36.0" text-anchor="middle">E</text>
+<text class="lbl" x="97.0" y="192.2" text-anchor="middle">F</text>
+<text class="lbl" x="131.6" y="130.7" text-anchor="middle">I</text>
+<text class="lbl" x="159.0" y="197.2" text-anchor="middle">M</text>
+<text class="lbl" x="121.8" y="53.3" text-anchor="middle">N</text>
+<text class="cap" x="155.0" y="224.0" text-anchor="middle">Hình 10</text>
+</svg>

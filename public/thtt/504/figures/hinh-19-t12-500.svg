@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230">
+  <style>
+    .solid { stroke: #1e293b; stroke-width: 1.7; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #2563eb; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- S(165,30), A'(45,165), C'(285,165), H=(165,165), B(210,205) -->
+  <!-- A on SA' (SA=2, SA'=9 -> near S, visually 0.35): (123,77) -->
+  <!-- C on SC' (SC=4, SC'=9 -> 0.44): (218,90) -->
+  <line x1="45" y1="165" x2="285" y2="165" class="dash"/>
+  <line x1="165" y1="30" x2="165" y2="165" class="dash"/>
+  <line x1="165" y1="165" x2="210" y2="205" class="dash"/>
+  <line x1="123" y1="77" x2="218" y2="90" class="dash"/>
+  <!-- Solid edges -->
+  <line x1="165" y1="30" x2="45" y2="165" class="solid"/>
+  <line x1="165" y1="30" x2="285" y2="165" class="solid"/>
+  <line x1="165" y1="30" x2="210" y2="205" class="solid"/>
+  <line x1="45" y1="165" x2="210" y2="205" class="solid"/>
+  <line x1="285" y1="165" x2="210" y2="205" class="solid"/>
+  <line x1="123" y1="77" x2="210" y2="205" class="accent"/>
+  <line x1="218" y1="90" x2="210" y2="205" class="accent"/>
+  <!-- Points -->
+  <circle cx="165" cy="30" r="2.6" class="pt"/>
+  <circle cx="45" cy="165" r="2.6" class="pt"/>
+  <circle cx="285" cy="165" r="2.6" class="pt"/>
+  <circle cx="165" cy="165" r="2.6" class="pt"/>
+  <circle cx="210" cy="205" r="2.6" class="pt"/>
+  <circle cx="123" cy="77" r="2.6" class="pt"/>
+  <circle cx="218" cy="90" r="2.6" class="pt"/>
+  <!-- Labels -->
+  <text x="161" y="21" class="lbl">S</text>
+  <text x="24" y="172" class="lbl">A'</text>
+  <text x="291" y="172" class="lbl">C'</text>
+  <text x="157" y="183" class="lbl">H</text>
+  <text x="208" y="223" class="lbl">B</text>
+  <text x="106" y="76" class="lbl">A</text>
+  <text x="225" y="88" class="lbl">C</text>
+</svg>

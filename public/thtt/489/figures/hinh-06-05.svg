@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190">
+<style>
+  .ln{stroke:#1d4ed8;stroke-width:1.6;fill:none}
+  .aux{stroke:#0f766e;stroke-width:1.3;fill:none}
+  .circ{stroke:#0284c7;stroke-width:1.4;fill:none}
+  .dash{stroke:#64748b;stroke-width:1.1;stroke-dasharray:4,3;fill:none}
+  .axis{stroke:#334155;stroke-width:1.3;fill:none}
+  .curve{stroke:#be123c;stroke-width:2;fill:none}
+  .pt{fill:#0f172a}
+  text{font-family:Georgia,serif;font-size:13px;font-style:italic;fill:#0f172a}
+  .rm{font-style:normal}
+</style>
+<line x1="20" y1="95" x2="245" y2="95" class="axis"/>
+<line x1="130" y1="175" x2="130" y2="15" class="axis"/>
+<polygon points="245,95 238,92 238,98" fill="#334155"/>
+<polygon points="130,15 127,22 133,22" fill="#334155"/>
+<path d="M 25 97 C 70 100, 82 155, 95 155 C 110 155, 122 115, 130 95 C 138 75, 150 35, 165 35 C 178 35, 190 90, 235 93" class="curve"/>
+<line x1="95" y1="95" x2="95" y2="155" class="dash"/>
+<line x1="95" y1="155" x2="130" y2="155" class="dash"/>
+<line x1="165" y1="95" x2="165" y2="35" class="dash"/>
+<line x1="130" y1="35" x2="165" y2="35" class="dash"/>
+<text x="134" y="110">O</text>
+<text x="86" y="88" class="rm">-1</text>
+<text x="163" y="110" class="rm">1</text>
+<text x="116" y="40" class="rm">2</text>
+<text x="135" y="160" class="rm">-2</text>
+<text x="116" y="24">y</text>
+<text x="236" y="110">x</text>
+</svg>

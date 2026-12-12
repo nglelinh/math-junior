@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 125" width="340" height="125">
+  <style>
+    .poly { stroke: #1a202c; stroke-width: 1.5; fill: #edf2f7; }
+  </style>
+  <polygon points="30,85 55,35 90,52 75,18 130,18 150,55 115,65 130,98 85,78 75,108" class="poly"/>
+  <polygon points="195,55 225,55 225,30 258,30 258,42 238,42 238,65 292,65 292,25 308,25 308,95 280,95 280,82 292,82 292,76 250,76 250,108 232,108 232,76 195,76" class="poly"/>
+</svg>

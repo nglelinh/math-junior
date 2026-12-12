@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 210">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.45; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.35; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .grid { stroke: #94a3b8; stroke-width: 0.7; stroke-dasharray: 3,3; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style>
+<rect width="260" height="210" fill="#ffffff"/>
+<circle cx="130" cy="105" r="72" class="accent"/>
+<line x1="67.6" y1="141.0" x2="130.0" y2="33.0" class="line"/>
+<line x1="130.0" y1="33.0" x2="192.4" y2="141.0" class="line"/>
+<line x1="192.4" y1="141.0" x2="67.6" y2="141.0" class="line"/>
+<line x1="130.0" y1="33.0" x2="130.0" y2="177.0" class="accent"/>
+<line x1="62.3" y1="80.4" x2="197.7" y2="80.4" class="accent"/>
+<line x1="67.6" y1="141.0" x2="197.7" y2="80.4" class="blue"/>
+<line x1="192.4" y1="141.0" x2="62.3" y2="80.4" class="blue"/>
+<line x1="67.6" y1="141.0" x2="130.0" y2="177.0" class="blue"/>
+<line x1="192.4" y1="141.0" x2="130.0" y2="177.0" class="blue"/>
+<line x1="130.0" y1="33.0" x2="62.3" y2="80.4" class="dash"/>
+<line x1="130.0" y1="33.0" x2="197.7" y2="80.4" class="dash"/>
+<circle cx="67.6" cy="141.0" r="2.1" class="pt"/>
+<circle cx="130.0" cy="33.0" r="2.1" class="pt"/>
+<circle cx="192.4" cy="141.0" r="2.1" class="pt"/>
+<circle cx="130.0" cy="177.0" r="2.1" class="pt"/>
+<circle cx="130.0" cy="105.0" r="2.1" class="pt"/>
+<circle cx="130.0" cy="80.4" r="2.1" class="pt"/>
+<circle cx="130.0" cy="141.0" r="2.1" class="pt"/>
+<circle cx="161.2" cy="87.0" r="2.1" class="pt"/>
+<circle cx="98.8" cy="87.0" r="2.1" class="pt"/>
+<circle cx="197.7" cy="80.4" r="2.1" class="pt"/>
+<circle cx="62.3" cy="80.4" r="2.1" class="pt"/>
+<text x="126.0" y="25.0" class="lbl">B</text>
+<text x="126.0" y="192.0" class="lbl">D</text>
+<text x="52.6" y="149.0" class="lbl">A</text>
+<text x="198.4" y="149.0" class="lbl">C</text>
+<text x="136.0" y="109.0" class="lbl">O≡H</text>
+<text x="135.0" y="76.4" class="lbl">I</text>
+<text x="135.0" y="154.0" class="lbl">B₁</text>
+<text x="165.2" y="82.0" class="lbl">A₁</text>
+<text x="80.8" y="84.0" class="lbl">C₁</text>
+<text x="203.7" y="82.4" class="lbl">A'</text>
+<text x="44.3" y="82.4" class="lbl">C'</text>
+</svg>

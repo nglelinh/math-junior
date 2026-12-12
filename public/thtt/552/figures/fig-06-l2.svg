@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <line x1="30" y1="90" x2="295" y2="90" stroke="#1e293b" stroke-width="1.3"/>
+  <polygon points="295,90 288,87 288,93" fill="#1e293b"/>
+  <line x1="45" y1="165" x2="45" y2="18" stroke="#1e293b" stroke-width="1.3"/>
+  <polygon points="45,18 42,25 48,25" fill="#1e293b"/>
+  <!-- Grid dashed lines -->
+  <line x1="45" y1="30" x2="265" y2="30" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="45" y1="60" x2="265" y2="60" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="45" y1="120" x2="265" y2="120" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="45" y1="150" x2="265" y2="150" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <!-- u_AN: amplitude 2 (60px), starts at (45, 30) cos curve period=150px -->
+  <path d="M 45,30 C 70,30 82.5,90 82.5,90 C 82.5,90 95,150 120,150 C 145,150 157.5,90 157.5,90 C 157.5,90 170,30 195,30 C 220,30 232.5,90 232.5,90 C 232.5,90 245,150 270,150" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <!-- u_MB: amplitude 1 (30px), phase shifted -->
+  <path d="M 45,120 C 65,120 75,90 95,60 C 115,30 135,90 157.5,120 C 180,150 200,90 220,60 C 240,30 255,65 270,90" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="12" y="14" font-family="serif" font-size="12">u (×100√2 V)</text>
+  <text x="30" y="34" font-family="serif" font-size="12">2</text>
+  <text x="30" y="64" font-family="serif" font-size="12">1</text>
+  <text x="30" y="94" font-family="serif" font-size="12">0</text>
+  <text x="24" y="124" font-family="serif" font-size="12">−1</text>
+  <text x="24" y="154" font-family="serif" font-size="12">−2</text>
+  <text x="58" y="106" font-family="serif" font-size="11">5/3</text>
+  <text x="190" y="106" font-family="serif" font-size="11">20</text>
+  <text x="275" y="106" font-family="serif" font-size="12">t (ms)</text>
+  <text x="268" y="138" font-family="serif" font-style="italic" font-size="12" fill="#2563eb">u<tspan dy="3" font-size="9">AN</tspan></text>
+  <text x="258" y="72" font-family="serif" font-style="italic" font-size="12" fill="#dc2626">u<tspan dy="3" font-size="9">MB</tspan></text>
+</svg>

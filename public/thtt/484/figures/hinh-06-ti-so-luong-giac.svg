@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 200" width="290" height="200">
+<rect width="290" height="200" fill="#ffffff"/>
+<polygon points="110.0,35.0 210.0,35.0 210.0,135.0 110.0,135.0" fill="none" stroke="#1d4ed8" stroke-width="1.6"/>
+<line x1="110.0" y1="35.0" x2="263.8" y2="135.0" stroke="#be185d" stroke-width="1.6"/>
+<line x1="110.0" y1="35.0" x2="45.0" y2="135.0" stroke="#be185d" stroke-width="1.6"/>
+<line x1="45.0" y1="135.0" x2="263.8" y2="135.0" stroke="#1d4ed8" stroke-width="1.6"/>
+<line x1="210.0" y1="100.0" x2="45.0" y2="135.0" stroke="#0f766e" stroke-width="1.6"/>
+<path d="M 116.7 39.4 L 112.3 46.1 L 105.6 41.7" fill="none" stroke="#475569" stroke-width="1.1"/>
+<circle cx="110.0" cy="35.0" r="2.6" fill="#0f172a"/>
+<text x="104.0" y="25.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">D</text>
+<circle cx="210.0" cy="35.0" r="2.6" fill="#0f172a"/>
+<text x="216.0" y="25.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">A</text>
+<circle cx="210.0" cy="135.0" r="2.6" fill="#0f172a"/>
+<text x="210.0" y="151.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">B</text>
+<circle cx="110.0" cy="135.0" r="2.6" fill="#0f172a"/>
+<text x="110.0" y="151.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">C</text>
+<circle cx="210.0" cy="100.0" r="2.6" fill="#0f172a"/>
+<text x="222.0" y="98.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">I</text>
+<circle cx="263.8" cy="135.0" r="2.6" fill="#0f172a"/>
+<text x="271.8" y="149.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">K</text>
+<circle cx="45.0" cy="135.0" r="2.6" fill="#0f172a"/>
+<text x="33.0" y="149.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">L</text>
+</svg>

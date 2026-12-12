@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 205" width="330" height="205">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-aux { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+    .ln-hi { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .ra { stroke: #64748b; stroke-width: 1; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .tk { font-family: Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+  </style>
+  <line x1="93.3" y1="72.6" x2="40.0" y2="175.0" class="ln"/>
+  <line x1="40.0" y1="175.0" x2="290.0" y2="175.0" class="ln"/>
+  <line x1="290.0" y1="175.0" x2="93.3" y2="72.6" class="ln"/>
+  <line x1="93.3" y1="72.6" x2="93.3" y2="175.0" class="ln"/>
+  <circle cx="73.2" cy="154.9" r="20.1" class="ln-hi"/>
+  <circle cx="132.0" cy="136.3" r="38.7" class="ln-hi"/>
+  <line x1="73.2" y1="154.9" x2="59.1" y2="140.8" class="ln-aux"/>
+  <line x1="132.0" y1="136.3" x2="159.0" y2="109.3" class="ln-aux"/>
+  <polyline points="93.3,167.0 101.3,167.0 101.3,175.0" class="ra"/>
+  <circle cx="93.3" cy="72.6" r="2.2" class="pt"/>
+  <circle cx="40.0" cy="175.0" r="2.2" class="pt"/>
+  <circle cx="290.0" cy="175.0" r="2.2" class="pt"/>
+  <circle cx="93.3" cy="175.0" r="2.2" class="pt"/>
+  <circle cx="73.2" cy="154.9" r="1.8" class="pt"/>
+  <circle cx="132.0" cy="136.3" r="1.8" class="pt"/>
+  <text x="89.3" y="64.6" class="lbl">A</text>
+  <text x="25.0" y="181.0" class="lbl">B</text>
+  <text x="296.0" y="181.0" class="lbl">C</text>
+  <text x="88.3" y="191.0" class="lbl">H</text>
+  <text x="67.2" y="150.9" class="lbl">r₁</text>
+  <text x="134.0" y="132.3" class="lbl">r₂</text>
+</svg>

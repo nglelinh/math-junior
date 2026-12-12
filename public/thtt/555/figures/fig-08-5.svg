@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 215" width="280" height="215">
+  <line x1="105.0" y1="30.0" x2="105.0" y2="135.0" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="105.0" y1="135.0" x2="45.0" y2="185.0" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="105.0" y1="135.0" x2="235.0" y2="135.0" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="105.0" y1="135.0" x2="175.0" y2="185.0" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="72.0" y1="115.3" x2="133.0" y2="155.0" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="105.0" y1="30.0" x2="45.0" y2="185.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="105.0" y1="30.0" x2="175.0" y2="185.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="105.0" y1="30.0" x2="235.0" y2="135.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="45.0" y1="185.0" x2="175.0" y2="185.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="175.0" y1="185.0" x2="235.0" y2="135.0" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="105.0" cy="30.0" r="2.2" fill="#0f172a"/>
+  <circle cx="105.0" cy="135.0" r="2.2" fill="#0f172a"/>
+  <circle cx="45.0" cy="185.0" r="2.2" fill="#0f172a"/>
+  <circle cx="175.0" cy="185.0" r="2.2" fill="#0f172a"/>
+  <circle cx="235.0" cy="135.0" r="2.2" fill="#0f172a"/>
+  <circle cx="72.0" cy="115.3" r="2.2" fill="#0f172a"/>
+  <circle cx="133.0" cy="155.0" r="2.2" fill="#0f172a"/>
+  <text x="101.0" y="22.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">S</text>
+  <text x="91.0" y="133.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">A</text>
+  <text x="31.0" y="193.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">B</text>
+  <text x="179.0" y="199.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">C</text>
+  <text x="241.0" y="139.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">D</text>
+  <text x="56.0" y="115.3" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">M</text>
+  <text x="129.0" y="169.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">N</text>
+</svg>

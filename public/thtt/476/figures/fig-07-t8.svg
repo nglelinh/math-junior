@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 208" width="315" height="208">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux  { stroke: #2563eb; stroke-width: 1.25; fill: none; stroke-dasharray: 4,3; }
+    .hi   { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt   { fill: #1e293b; }
+    .lbl  { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .txt  { font-family: Arial, sans-serif; font-size: 11px; fill: #0f172a; }
+  </style>
+<line class="line" x1="156.0" y1="26.0" x2="32.0" y2="185.0"/>
+<line class="line" x1="32.0" y1="185.0" x2="218.0" y2="185.0"/>
+<line class="line" x1="218.0" y1="185.0" x2="156.0" y2="26.0"/>
+<circle class="line" cx="140.5" cy="132.0" r="53.0"/>
+<line class="line" x1="156.0" y1="26.0" x2="156.0" y2="185.0"/>
+<line class="hi" x1="98.7" y1="99.5" x2="321.4" y2="132.0"/>
+<line class="hi" x1="140.5" y1="132.0" x2="321.4" y2="132.0"/>
+<line class="aux" x1="140.5" y1="132.0" x2="140.5" y2="185.0"/>
+<line class="aux" x1="140.5" y1="132.0" x2="189.8" y2="112.8"/>
+<line class="aux" x1="140.5" y1="132.0" x2="98.7" y2="99.5"/>
+<line class="aux" x1="140.5" y1="132.0" x2="156.0" y2="136.6"/>
+<line class="aux" x1="98.7" y1="99.5" x2="156.0" y2="132.0"/>
+<circle class="pt" cx="156.0" cy="26.0" r="2.2"/>
+<circle class="pt" cx="32.0" cy="185.0" r="2.2"/>
+<circle class="pt" cx="218.0" cy="185.0" r="2.2"/>
+<circle class="pt" cx="140.5" cy="132.0" r="2.2"/>
+<circle class="pt" cx="156.0" cy="136.6" r="2.2"/>
+<circle class="pt" cx="156.0" cy="185.0" r="2.2"/>
+<circle class="pt" cx="140.5" cy="185.0" r="2.2"/>
+<circle class="pt" cx="189.8" cy="112.8" r="2.2"/>
+<circle class="pt" cx="98.7" cy="99.5" r="2.2"/>
+<circle class="pt" cx="156.0" cy="132.0" r="2.2"/>
+<circle class="pt" cx="321.4" cy="132.0" r="2.2"/>
+<text class="lbl" x="152.0" y="19.0">A</text>
+<text class="lbl" x="17.0" y="190.0">B</text>
+<text class="lbl" x="223.0" y="190.0">C</text>
+<text class="lbl" x="128.5" y="145.0">I</text>
+<text class="lbl" x="160.0" y="149.6">H</text>
+<text class="lbl" x="160.0" y="200.0">D</text>
+<text class="lbl" x="130.5" y="200.0">A₁</text>
+<text class="lbl" x="195.8" y="109.8">B₁</text>
+<text class="lbl" x="80.7" y="96.5">C₁</text>
+<text class="lbl" x="159.0" y="127.0">A₂*</text>
+<text class="lbl" x="325.4" y="136.0">A₂</text></svg>

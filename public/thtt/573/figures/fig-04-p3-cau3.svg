@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 305" width="300" height="305">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 2; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; }
+    .shade { fill: #cbd5e1; fill-opacity: 0.55; stroke: #334155; stroke-width: 1.4; }
+    .shade-blue { fill: #93c5fd; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .shade-warm { fill: #fca5a5; fill-opacity: 0.35; stroke: #b91c1c; stroke-width: 1.5; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12px; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="300" height="305" fill="#ffffff"/>
+  <path d="M 75 115 L 150 275 L 225 115 Z" class="shade"/>
+  <rect x="75" y="70" width="150" height="45" fill="#93c5fd" fill-opacity="0.35" stroke="none"/>
+  <line x1="75" y1="40" x2="75" y2="115" class="line"/>
+  <line x1="225" y1="40" x2="225" y2="115" class="line"/>
+  <ellipse cx="150" cy="40" rx="75" ry="16" class="line"/>
+  <ellipse cx="150" cy="115" rx="75" ry="16" class="dash"/>
+  <circle cx="150" cy="162.7" r="47.7" class="blue"/>
+  <line x1="75" y1="115" x2="225" y2="115" class="line"/>
+  <line x1="150" y1="115" x2="150" y2="275" class="dash"/>
+  <circle cx="150.0" cy="115.0" r="2.6" class="pt"/>
+  <circle cx="150.0" cy="162.7" r="2.6" class="pt"/>
+  <circle cx="150.0" cy="275.0" r="2.6" class="pt"/>
+  <circle cx="75.0" cy="115.0" r="2.6" class="pt"/>
+  <circle cx="225.0" cy="115.0" r="2.6" class="pt"/>
+  <text x="150.0" y="107.0" class="it" text-anchor="middle">O</text>
+  <text x="162.0" y="166.7" class="it" text-anchor="middle">I</text>
+  <text x="150.0" y="291.0" class="it" text-anchor="middle">S</text>
+  <text x="61.0" y="119.0" class="it" text-anchor="middle">B</text>
+  <text x="239.0" y="119.0" class="it" text-anchor="middle">A</text>
+</svg>

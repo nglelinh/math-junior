@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 195" width="520" height="195">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a202c; }
+    .it { font-style: italic; }
+    .sm { font-size: 12px; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+    .green { stroke: #15803d; stroke-width: 1.4; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #1e293b; }
+    .pt-r { fill: #dc2626; }
+  </style>
+  <rect width="520" height="195" fill="#ffffff"/>
+  <rect x="15" y="15" width="490" height="165" class="line"/>
+  <line x1="15.0" y1="50.0" x2="505.0" y2="50.0" class="line"/>
+  <line x1="15.0" y1="85.0" x2="505.0" y2="85.0" class="line"/>
+  <line x1="75.0" y1="15.0" x2="75.0" y2="180.0" class="line"/>
+  <rect x="245" y="50" width="40" height="130" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="245.0" y1="15.0" x2="245.0" y2="180.0" class="line"/>
+  <line x1="285.0" y1="15.0" x2="285.0" y2="180.0" class="line"/>
+  <text x="40.0" y="38.0" class="it">x</text>
+  <text x="32.0" y="72.0" class="it">f'(x)</text>
+  <text x="32.0" y="135.0" class="it">f(x)</text>
+  <text x="85.0" y="38.0">−∞</text>
+  <text x="150.0" y="38.0">−√2</text>
+  <text x="232.0" y="38.0">−1</text>
+  <text x="290.0" y="38.0">1</text>
+  <text x="385.0" y="38.0">√2</text>
+  <text x="475.0" y="38.0">+∞</text>
+  <text x="118.0" y="72.0">+</text>
+  <text x="158.0" y="72.0">0</text>
+  <text x="202.0" y="72.0">−</text>
+  <text x="335.0" y="72.0">−</text>
+  <text x="390.0" y="72.0">0</text>
+  <text x="440.0" y="72.0">+</text>
+  <text x="82.0" y="168.0">−∞</text>
+  <text x="145.0" y="106.0">−2√2</text>
+  <text x="218.0" y="168.0">−∞</text>
+  <text x="292.0" y="106.0">+∞</text>
+  <text x="378.0" y="168.0">2√2</text>
+  <text x="472.0" y="106.0">+∞</text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker></defs>
+  <line x1="104" y1="158" x2="148" y2="112" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="172" y1="112" x2="218" y2="158" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="312" y1="112" x2="376" y2="158" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="408" y1="158" x2="470" y2="112" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr)"/>
+
+</svg>

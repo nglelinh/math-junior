@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 340 245" width="100%" style="max-width:420px;font-family:serif;">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1='130.0' y1='30.0' x2='40.0' y2='210.0' stroke='#1e293b' stroke-width='1.5'/>
+<line x1='40.0' y1='210.0' x2='270.0' y2='210.0' stroke='#1e293b' stroke-width='1.5'/>
+<line x1='270.0' y1='210.0' x2='130.0' y2='30.0' stroke='#1e293b' stroke-width='1.5'/>
+<line x1='130.0' y1='30.0' x2='130.0' y2='210.0' stroke='#2563eb' stroke-width='1.2'/>
+<line x1='40.0' y1='210.0' x2='183.3' y2='98.5' stroke='#2563eb' stroke-width='1.2'/>
+<line x1='270.0' y1='210.0' x2='86.0' y2='118.0' stroke='#2563eb' stroke-width='1.2'/>
+<line x1='183.3' y1='98.5' x2='86.0' y2='118.0' stroke='#dc2626' stroke-width='1.4'/>
+<line x1='130.0' y1='210.0' x2='58.0' y2='174.0' stroke='#059669' stroke-width='1.2' stroke-dasharray='4,2'/>
+<line x1='130.0' y1='210.0' x2='217.2' y2='142.2' stroke='#059669' stroke-width='1.2' stroke-dasharray='4,2'/>
+<line x1='58.0' y1='174.0' x2='217.2' y2='142.2' stroke='#dc2626' stroke-width='1.4'/>
+<circle cx='130.0' cy='30.0' r='2.3' fill='#0f172a'/><text x='126.0' y='22.0' font-size='13' font-style='italic' fill='#0f172a'>A</text>
+<circle cx='40.0' cy='210.0' r='2.3' fill='#0f172a'/><text x='26.0' y='222.0' font-size='13' font-style='italic' fill='#0f172a'>B</text>
+<circle cx='270.0' cy='210.0' r='2.3' fill='#0f172a'/><text x='275.0' y='222.0' font-size='13' font-style='italic' fill='#0f172a'>C</text>
+<circle cx='130.0' cy='210.0' r='2.3' fill='#0f172a'/><text x='126.0' y='225.0' font-size='13' font-style='italic' fill='#0f172a'>D</text>
+<circle cx='183.3' cy='98.5' r='2.3' fill='#0f172a'/><text x='190.3' y='94.5' font-size='13' font-style='italic' fill='#0f172a'>E</text>
+<circle cx='86.0' cy='118.0' r='2.3' fill='#0f172a'/><text x='70.0' y='116.0' font-size='13' font-style='italic' fill='#0f172a'>F</text>
+<circle cx='130.0' cy='140.0' r='2.3' fill='#0f172a'/><text x='114.0' y='134.0' font-size='13' font-style='italic' fill='#0f172a'>H</text>
+<circle cx='58.0' cy='174.0' r='2.3' fill='#0f172a'/><text x='43.0' y='178.0' font-size='13' font-style='italic' fill='#0f172a'>I</text>
+<circle cx='217.2' cy='142.2' r='2.3' fill='#0f172a'/><text x='224.2' y='140.2' font-size='13' font-style='italic' fill='#0f172a'>K</text>
+<line x1='130.0' y1='210.0' x2='96.1' y2='166.4' stroke='#7c3aed' stroke-width='1.1'/>
+<line x1='130.0' y1='210.0' x2='158.0' y2='154.0' stroke='#7c3aed' stroke-width='1.1'/>
+<circle cx='96.1' cy='166.4' r='2.3' fill='#0f172a'/><text x='80.1' y='176.4' font-size='13' font-style='italic' fill='#0f172a'>M</text>
+<circle cx='158.0' cy='154.0' r='2.3' fill='#0f172a'/><text x='162.0' y='148.0' font-size='13' font-style='italic' fill='#0f172a'>N</text>
+<line x1='130.0' y1='210.0' x2='86.0' y2='118.0' stroke='#0f172a' stroke-width='1.2'/>
+<line x1='130.0' y1='210.0' x2='183.3' y2='98.5' stroke='#0f172a' stroke-width='1.2'/>
+<circle cx='108.0' cy='164.0' r='2.3' fill='#0f172a'/><text x='96.0' y='176.0' font-size='13' font-style='italic' fill='#0f172a'>P</text>
+<circle cx='130.0' cy='109.2' r='2.3' fill='#0f172a'/><text x='135.0' y='104.2' font-size='13' font-style='italic' fill='#0f172a'>Q</text>
+<circle cx='130.0' cy='159.6' r='2.3' fill='#0f172a'/><text x='136.0' y='171.6' font-size='13' font-style='italic' fill='#0f172a'>L</text>
+<line x1='-14.0' y1='138.0' x2='304.5' y2='74.3' stroke='#dc2626' stroke-width='1.4'/>
+<line x1='130.0' y1='210.0' x2='-14.0' y2='138.0' stroke='#059669' stroke-width='1.2'/>
+<line x1='130.0' y1='210.0' x2='304.5' y2='74.3' stroke='#059669' stroke-width='1.2'/>
+<circle cx='-14.0' cy='138.0' r='2.3' fill='#0f172a'/><text x='-29.0' y='144.0' font-size='13' font-style='italic' fill='#0f172a'>G</text>
+<circle cx='304.5' cy='74.3' r='2.3' fill='#0f172a'/><text x='309.5' y='70.3' font-size='13' font-style='italic' fill='#0f172a'>U</text>
+</svg>

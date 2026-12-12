@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 105" width="340" height="105">
+  <style>
+    .comb { stroke: #1a202c; stroke-width: 1.4; fill: #edf2f7; }
+    .tooth { fill: #a0aec0; stroke: #1a202c; stroke-width: 1.1; }
+  </style>
+  <polygon points="20,85 20,70 48,20 76,70 104,20 132,70 160,20 188,70 216,20 244,70 272,20 300,70 300,85" class="comb"/>
+  <polygon points="20,70 48,20 76,70" class="tooth"/>
+  <polygon points="76,70 104,20 132,70" class="tooth"/>
+  <polygon points="132,70 160,20 188,70" class="tooth"/>
+  <polygon points="188,70 216,20 244,70" class="tooth"/>
+  <polygon points="244,70 272,20 300,70" class="tooth"/>
+</svg>

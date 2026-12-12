@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 200" width="290" height="200">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Georgia,serif;font-size:13px;fill:#111;} .lbl{font-style:italic;font-size:13px;fill:#111;} .box{fill:#f8fafc;stroke:#1e293b;stroke-width:1.4;} .main{stroke:#111;stroke-width:1.4;fill:none;} .aux{stroke:#9f1239;stroke-width:1.1;fill:none;} .blue{stroke:#1d4ed8;stroke-width:1.2;fill:none;} .dash{stroke:#475569;stroke-width:1.1;stroke-dasharray:4,3;fill:none;}</style>
+<line x1="155.0" y1="25.0" x2="45.0" y2="175.0" class="main"/>
+<line x1="45.0" y1="175.0" x2="245.0" y2="175.0" class="main"/>
+<line x1="245.0" y1="175.0" x2="155.0" y2="25.0" class="main"/>
+<line x1="45.0" y1="175.0" x2="213.5" y2="122.5" class="blue"/>
+<line x1="245.0" y1="175.0" x2="111.0" y2="85.0" class="blue"/>
+<circle cx="155.0" cy="25.0" r="2.2" fill="#111"/><text x="151.0" y="17.0" class="lbl">A</text>
+<circle cx="45.0" cy="175.0" r="2.2" fill="#111"/><text x="31.0" y="185.0" class="lbl">B</text>
+<circle cx="245.0" cy="175.0" r="2.2" fill="#111"/><text x="251.0" y="185.0" class="lbl">C</text>
+<circle cx="111.0" cy="85.0" r="2.2" fill="#111"/><text x="97.0" y="83.0" class="lbl">D</text>
+<circle cx="213.5" cy="122.5" r="2.2" fill="#111"/><text x="220.5" y="120.5" class="lbl">E</text>
+<circle cx="181.6" cy="132.4" r="2.2" fill="#111"/><text x="177.6" y="147.4" class="lbl">O</text>
+</svg>

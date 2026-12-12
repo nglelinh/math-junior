@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 220" width="330" height="220">
+  <circle cx="157.1" cy="100.2" r="49.2" stroke="#0f766e" stroke-width="1.4" fill="none"/>
+  <line x1="128.9" y1="59.9" x2="165.6" y2="148.7" stroke="#475569" stroke-width="1.1"/>
+  <line x1="107.9" y1="100.2" x2="165.6" y2="148.7" stroke="#475569" stroke-width="1.1"/>
+  <line x1="206.3" y1="100.2" x2="165.6" y2="148.7" stroke="#475569" stroke-width="1.1"/>
+  <line x1="128.9" y1="59.9" x2="62.5" y2="187.5" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="128.9" y1="59.9" x2="293.6" y2="145.6" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="62.5" y1="187.5" x2="293.6" y2="145.6" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="107.9" y1="100.2" x2="206.3" y2="100.2" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="128.9" cy="59.9" r="2.2" fill="#0f172a"/>
+  <circle cx="107.9" cy="100.2" r="2.2" fill="#0f172a"/>
+  <circle cx="206.3" cy="100.2" r="2.2" fill="#0f172a"/>
+  <circle cx="157.1" cy="100.2" r="2.2" fill="#0f172a"/>
+  <circle cx="165.6" cy="148.7" r="2.2" fill="#0f172a"/>
+  <circle cx="62.5" cy="187.5" r="2.2" fill="#0f172a"/>
+  <circle cx="293.6" cy="145.6" r="2.2" fill="#0f172a"/>
+  <text x="124.9" y="51.9" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">A</text>
+  <text x="93.9" y="98.2" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">B</text>
+  <text x="212.3" y="98.2" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">C</text>
+  <text x="162.1" y="112.2" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">O</text>
+  <text x="161.6" y="163.7" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">M</text>
+  <text x="48.5" y="193.5" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">E</text>
+  <text x="299.6" y="151.6" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">F</text>
+</svg>

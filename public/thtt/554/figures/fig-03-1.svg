@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210" style="background:#ffffff;font-family:serif">
+<style>text{font-size:14px;fill:#111;font-style:italic}.rm{font-style:normal;font-size:13px}.s{stroke:#1b3a5c;stroke-width:1.6;fill:none}.thin{stroke:#4a6b8a;stroke-width:1.1;fill:none}.dash{stroke:#4a6b8a;stroke-width:1.2;stroke-dasharray:5,4;fill:none}.accent{stroke:#c0392b;stroke-width:1.8;fill:none}.dot{fill:#1b3a5c}</style>
+<polygon points="134.2,109.0 110.0,123.0 85.8,109.0 85.8,81.0 110.0,67.0 134.2,81.0" class="s" style="fill:#222222"/>
+<polygon points="182.7,109.0 158.5,123.0 134.2,109.0 134.2,81.0 158.5,67.0 182.7,81.0" class="s" style="fill:#ffffff"/>
+<polygon points="158.5,151.0 134.2,165.0 110.0,151.0 110.0,123.0 134.2,109.0 158.5,123.0" class="s" style="fill:#ffffff"/>
+<polygon points="110.0,151.0 85.8,165.0 61.5,151.0 61.5,123.0 85.8,109.0 110.0,123.0" class="s" style="fill:#ffffff"/>
+<polygon points="85.8,109.0 61.5,123.0 37.3,109.0 37.3,81.0 61.5,67.0 85.8,81.0" class="s" style="fill:#ffffff"/>
+<polygon points="110.0,67.0 85.8,81.0 61.5,67.0 61.5,39.0 85.8,25.0 110.0,39.0" class="s" style="fill:#ffffff"/>
+<polygon points="158.5,67.0 134.2,81.0 110.0,67.0 110.0,39.0 134.2,25.0 158.5,39.0" class="s" style="fill:#ffffff"/>
+<text x="110" y="181.8" text-anchor="middle" class="rm">Hình 1</text>
+<polygon points="354.2,109.0 330.0,123.0 305.8,109.0 305.8,81.0 330.0,67.0 354.2,81.0" class="s" style="fill:#ffffff"/>
+<polygon points="402.7,109.0 378.5,123.0 354.2,109.0 354.2,81.0 378.5,67.0 402.7,81.0" class="s" style="fill:#222222"/>
+<polygon points="378.5,151.0 354.2,165.0 330.0,151.0 330.0,123.0 354.2,109.0 378.5,123.0" class="s" style="fill:#ffffff"/>
+<polygon points="330.0,151.0 305.8,165.0 281.5,151.0 281.5,123.0 305.8,109.0 330.0,123.0" class="s" style="fill:#ffffff"/>
+<polygon points="305.8,109.0 281.5,123.0 257.3,109.0 257.3,81.0 281.5,67.0 305.8,81.0" class="s" style="fill:#ffffff"/>
+<polygon points="330.0,67.0 305.8,81.0 281.5,67.0 281.5,39.0 305.8,25.0 330.0,39.0" class="s" style="fill:#ffffff"/>
+<polygon points="378.5,67.0 354.2,81.0 330.0,67.0 330.0,39.0 354.2,25.0 378.5,39.0" class="s" style="fill:#ffffff"/>
+<text x="330" y="181.8" text-anchor="middle" class="rm">Hình 2</text>
+</svg>

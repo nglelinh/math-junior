@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 245" width="270" height="245" font-family="Times New Roman, serif" font-size="14">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="45.0" y1="30.0" x2="225.0" y2="30.0" stroke="#1a2a4a" stroke-width="1.5"/>
+  <line x1="225.0" y1="30.0" x2="225.0" y2="210.0" stroke="#1a2a4a" stroke-width="1.5"/>
+  <line x1="225.0" y1="210.0" x2="45.0" y2="210.0" stroke="#1a2a4a" stroke-width="1.5"/>
+  <line x1="45.0" y1="210.0" x2="45.0" y2="30.0" stroke="#1a2a4a" stroke-width="1.5"/>
+  <line x1="225.0" y1="30.0" x2="135.0" y2="210.0" stroke="#b91c1c" stroke-width="1.5"/>
+  <line x1="45.0" y1="30.0" x2="225.0" y2="120.0" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="225.0" y1="210.0" x2="45.0" y2="120.0" stroke="#b91c1c" stroke-width="1.5"/>
+  <line x1="45.0" y1="210.0" x2="225.0" y2="150.0" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="45.0" y1="30.0" x2="180.0" y2="210.0" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="189.0" y1="102.0" x2="225.0" y2="210.0" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="225.0" y1="120.0" x2="135.0" y2="210.0" stroke="#6b7280" stroke-width="1.1"/>
+  <polyline points="156.1,167.7 162.4,170.9 159.3,177.1" fill="none" stroke="#1a2a4a" stroke-width="1"/>
+  <polyline points="192.1,95.7 185.9,92.6 182.7,98.9" fill="none" stroke="#1a2a4a" stroke-width="1"/>
+  <circle cx="135.0" cy="210.0" r="2.3" fill="#1a2a4a"/>
+  <circle cx="225.0" cy="120.0" r="2.3" fill="#1a2a4a"/>
+  <circle cx="153.0" cy="174.0" r="2.3" fill="#1a2a4a"/>
+  <circle cx="189.0" cy="102.0" r="2.3" fill="#1a2a4a"/>
+  <circle cx="45.0" cy="120.0" r="2.3" fill="#1a2a4a"/>
+  <circle cx="225.0" cy="150.0" r="2.3" fill="#1a2a4a"/>
+  <circle cx="180.0" cy="210.0" r="2.3" fill="#1a2a4a"/>
+  <circle cx="180.0" cy="165.0" r="2.3" fill="#1a2a4a"/>
+  <circle cx="207.0" cy="156.0" r="2.3" fill="#1a2a4a"/>
+  <text x="31.0" y="26.0" font-size="14" font-style="italic" fill="#111">A</text>
+  <text x="231.0" y="26.0" font-size="14" font-style="italic" fill="#111">B</text>
+  <text x="231.0" y="222.0" font-size="14" font-style="italic" fill="#111">C</text>
+  <text x="31.0" y="222.0" font-size="14" font-style="italic" fill="#111">D</text>
+  <text x="130.0" y="226.0" font-size="14" font-style="italic" fill="#111">E</text>
+  <text x="231.0" y="124.0" font-size="14" font-style="italic" fill="#111">M</text>
+  <text x="138.0" y="168.0" font-size="14" font-style="italic" fill="#111">H</text>
+  <text x="175.0" y="98.0" font-size="14" font-style="italic" fill="#111">F</text>
+  <text x="29.0" y="124.0" font-size="14" font-style="italic" fill="#111">G</text>
+  <text x="231.0" y="154.0" font-size="14" font-style="italic" fill="#111">K</text>
+  <text x="177.0" y="226.0" font-size="14" font-style="italic" fill="#111">I</text>
+  <text x="182.0" y="159.0" font-size="14" font-style="italic" fill="#111">N</text>
+  <text x="212.0" y="152.0" font-size="14" font-style="italic" fill="#111">L</text>
+</svg>

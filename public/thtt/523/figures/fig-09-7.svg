@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 160" width="350" height="160">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; font-style: normal; }
+  .line { stroke: #111; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #333; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #333; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #1a56db; stroke-width: 1.4; fill: none; }
+  .dot { fill: #111; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
+  </marker>
+</defs>
+<rect width="350" height="160" fill="#ffffff"/>
+
+<rect x="15" y="15" width="320" height="130" class="line"/>
+<line x1="15" y1="55" x2="335" y2="55" class="thin"/>
+<line x1="15" y1="80" x2="335" y2="80" class="thin"/>
+<line x1="75" y1="15" x2="75" y2="145" class="thin"/>
+<line x1="160" y1="55" x2="160" y2="145" class="thin"/>
+<line x1="255" y1="55" x2="255" y2="145" class="thin"/>
+<text x="40" y="40">x</text>
+<text x="28" y="72">f'(x)</text>
+<text x="28" y="118">f(x)</text>
+<text x="85" y="40" class="rm">&#8722;&#8734;</text>
+<text x="156" y="40" class="rm">0</text>
+<text x="251" y="32" class="rm" style="font-size:12px">2</text>
+<line x1="248" y1="36" x2="262" y2="36" class="thin"/>
+<text x="251" y="50" class="rm" style="font-size:12px">3</text>
+<text x="302" y="40" class="rm">+&#8734;</text>
+<text x="204" y="72" class="rm">+</text>
+<line x1="175" y1="132" x2="242" y2="92" class="line" marker-end="url(#arr)"/>
+
+</svg>

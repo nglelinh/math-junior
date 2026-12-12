@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" width="220" height="210">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #0369a1; stroke-width: 1.6; fill: none; }
+    text { font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .lbl { font-style: normal; font-size: 11px; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <circle class="line" cx="110" cy="105" r="78"/>
+  <polygon class="line" points="92,29 44,148 176,148"/>
+  <line class="line" x1="92" y1="29" x2="92" y2="148"/>
+  <line class="accent" x1="176" y1="148" x2="44" y2="62"/>
+  <line class="line" x1="44" y1="62" x2="92" y2="29"/>
+  <line class="line" x1="44" y1="62" x2="44" y2="148"/>
+  <line class="dash" x1="110" y1="105" x2="110" y2="148"/>
+  <line class="dash" x1="44" y1="148" x2="128" y2="90"/>
+  <text x="88" y="22">A</text><text x="29" y="154">B</text><text x="180" y="154">C</text>
+  <text x="29" y="64">K</text><text x="114" y="102">O</text>
+  <text x="106" y="164">I</text><text x="80" y="114">H</text>
+
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <rect width="280" height="220" fill="#ffffff"/>
+  <polygon points="135.00,28.00 52.00,108.00 86.00,188.00 242.00,138.00" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="135.00" y1="28.00" x2="86.00" y2="188.00" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="52.00" y1="108.00" x2="242.00" y2="138.00" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="107.80" y1="116.81" x2="76.53" y2="84.36" stroke="#2563eb" stroke-width="1.2"/>
+  <line x1="107.80" y1="116.81" x2="63.71" y2="135.55" stroke="#2563eb" stroke-width="1.2"/>
+  <line x1="107.80" y1="116.81" x2="126.46" y2="175.03" stroke="#2563eb" stroke-width="1.2"/>
+  <line x1="107.80" y1="116.81" x2="166.17" y2="60.04" stroke="#2563eb" stroke-width="1.2"/>
+  <polyline points="80.69,88.68 85.01,84.52 80.85,80.20" fill="none" stroke="#475569" stroke-width="1.1"/>
+  <polyline points="69.23,133.20 66.88,127.68 61.36,130.03" fill="none" stroke="#475569" stroke-width="1.1"/>
+  <polyline points="124.63,169.32 118.92,171.15 120.75,176.86" fill="none" stroke="#475569" stroke-width="1.1"/>
+  <polyline points="161.86,64.22 166.05,68.52 170.35,64.34" fill="none" stroke="#475569" stroke-width="1.1"/>
+  <circle cx="135.00" cy="28.00" r="2.3" fill="#0f172a"/>
+  <circle cx="52.00" cy="108.00" r="2.3" fill="#0f172a"/>
+  <circle cx="86.00" cy="188.00" r="2.3" fill="#0f172a"/>
+  <circle cx="242.00" cy="138.00" r="2.3" fill="#0f172a"/>
+  <circle cx="107.80" cy="116.81" r="2.3" fill="#0f172a"/>
+  <circle cx="76.53" cy="84.36" r="2.3" fill="#0f172a"/>
+  <circle cx="63.71" cy="135.55" r="2.3" fill="#0f172a"/>
+  <circle cx="126.46" cy="175.03" r="2.3" fill="#0f172a"/>
+  <circle cx="166.17" cy="60.04" r="2.3" fill="#0f172a"/>
+  <text x="135.00" y="19.00" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="39.00" y="112.00" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">B</text>
+  <text x="82.00" y="204.00" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="255.00" y="144.00" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">D</text>
+  <text x="118.80" y="110.81" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">O</text>
+  <text x="64.53" y="79.36" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">M</text>
+  <text x="50.71" y="141.55" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">N</text>
+  <text x="130.46" y="191.03" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">P</text>
+  <text x="177.17" y="54.04" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">Q</text>
+  <text x="129.40" y="74.41" font-family="Times New Roman, Georgia, serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">a</text>
+  <text x="75.90" y="106.41" font-family="Times New Roman, Georgia, serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">b</text>
+  <text x="88.90" y="154.41" font-family="Times New Roman, Georgia, serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">c</text>
+  <text x="178.90" y="120.41" font-family="Times New Roman, Georgia, serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">d</text>
+</svg>

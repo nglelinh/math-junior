@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="320" height="140">
+  <style>
+    .poly { stroke: #1a202c; stroke-width: 1.4; fill: #f7fafc; }
+    .diag { stroke: #4a5568; stroke-width: 1.1; }
+    text { font-family: "Times New Roman", serif; font-size: 12px; font-weight: bold; }
+  </style>
+  <polygon points="65,45 90,65 110,30 165,15 185,48 220,52 245,88 210,120 160,98 115,125 80,100" class="poly"/>
+  <line x1="90" y1="65" x2="165" y2="15" class="diag"/>
+  <line x1="90" y1="65" x2="185" y2="48" class="diag"/>
+  <line x1="90" y1="65" x2="160" y2="98" class="diag"/>
+  <line x1="90" y1="65" x2="80" y2="100" class="diag"/>
+  <line x1="185" y1="48" x2="160" y2="98" class="diag"/>
+  <line x1="185" y1="48" x2="245" y2="88" class="diag"/>
+  <line x1="160" y1="98" x2="245" y2="88" class="diag"/>
+  <line x1="80" y1="100" x2="160" y2="98" class="diag"/>
+  <!-- 3-coloring vertices: 1=red, 2=blue, 3=green -->
+  <circle cx="65" cy="45" r="4" fill="#e53e3e"/><text x="53" y="45" fill="#e53e3e">1</text>
+  <circle cx="90" cy="65" r="4" fill="#38a169"/><text x="78" y="68" fill="#38a169">3</text>
+  <circle cx="110" cy="30" r="4" fill="#3182ce"/><text x="103" y="24" fill="#3182ce">2</text>
+  <circle cx="165" cy="15" r="4" fill="#e53e3e"/><text x="163" y="11" fill="#e53e3e">1</text>
+  <circle cx="185" cy="48" r="4" fill="#3182ce"/><text x="188" y="42" fill="#3182ce">2</text>
+  <circle cx="220" cy="52" r="4" fill="#38a169"/><text x="224" y="48" fill="#38a169">3</text>
+  <circle cx="245" cy="88" r="4" fill="#e53e3e"/><text x="252" y="92" fill="#e53e3e">1</text>
+  <circle cx="210" cy="120" r="4" fill="#3182ce"/><text x="215" y="130" fill="#3182ce">2</text>
+  <circle cx="160" cy="98" r="4" fill="#e53e3e"/><text x="158" y="114" fill="#e53e3e">1</text>
+  <circle cx="115" cy="125" r="4" fill="#38a169"/><text x="112" y="138" fill="#38a169">3</text>
+  <circle cx="80" cy="100" r="4" fill="#3182ce"/><text x="68" y="106" fill="#3182ce">2</text>
+</svg>

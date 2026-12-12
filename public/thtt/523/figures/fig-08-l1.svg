@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; font-style: italic; }
+  text.rm { font-style: normal; }
+  text.sm { font-size: 11px; font-style: normal; }
+  .line { stroke: #111; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #333; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #333; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #1a56db; stroke-width: 1.4; fill: none; }
+  .dot { fill: #111; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
+  </marker>
+</defs>
+<rect width="240" height="200" fill="#ffffff"/>
+<circle cx="120.0" cy="105.0" r="70.0" class="line"/>
+<line x1="30" y1="105" x2="215" y2="105" class="line" marker-end="url(#arr)"/>
+<line x1="180.6" y1="70.0" x2="59.4" y2="140.0" class="line"/>
+<line x1="169.5" y1="55.5" x2="70.5" y2="154.5" class="line"/>
+<circle cx="120.0" cy="105.0" r="2" class="dot"/>
+<circle cx="180.6" cy="70.0" r="2.2" class="dot"/>
+<circle cx="169.5" cy="55.5" r="2.2" class="dot"/>
+<circle cx="59.4" cy="140.0" r="2.2" class="dot"/>
+<circle cx="70.5" cy="154.5" r="2.2" class="dot"/>
+<text x="117.0" y="120.0">O</text>
+<text x="187.6" y="72.0">M</text>
+<text x="174.5" y="49.5">M'</text>
+<text x="43.4" y="144.0">N</text>
+<text x="56.5" y="168.5">N'</text>
+<text x="155" y="98" class="sm">&#960;/6</text>
+<text x="78" y="122" class="sm">&#960;/4</text>
+</svg>

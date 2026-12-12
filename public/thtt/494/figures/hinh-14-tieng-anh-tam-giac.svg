@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 140" width="260" height="140">
+  <rect width="260" height="140" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="45,25 45,110 225,110"/>
+    <polyline points="45,100 55,100 55,110" stroke-width="1.1"/>
+    <path d="M 193 110 A 32 32 0 0 1 196.4 96.5" stroke="#2563eb" stroke-width="1.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#111827">
+    <text x="130" y="128">x</text>
+    <text x="142" y="60" font-style="normal">1</text>
+    <text x="5" y="72" font-size="13">√(1 − x²)</text>
+    <text x="180" y="105" font-size="13" fill="#2563eb">a</text>
+  </g>
+</svg>

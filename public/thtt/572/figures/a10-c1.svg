@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 195" width="190" height="195">
+  <rect width="190" height="195" fill="#ffffff"/>
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; }
+    .it { font-style: italic; }
+    .sm { font-size: 11.5px; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.15; fill: none; stroke-dasharray: 5,4; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+  <line x1="50.0" y1="165.0" x2="50.0" y2="25.0" class="line"/>
+  <line x1="50.0" y1="165.0" x2="140.0" y2="165.0" class="line"/>
+  <line x1="50.0" y1="25.0" x2="140.0" y2="165.0" class="line"/>
+  <line x1="50.0" y1="25.0" x2="91.8" y2="165.0" class="red"/>
+  <polyline points="50.0,157.0 58.0,157.0 58.0,165.0" class="thin"/>
+  <text x="38.0" y="171.0" text-anchor="middle" class="it">A</text>
+  <text x="40.0" y="21.0" text-anchor="middle" class="it">B</text>
+  <text x="152.0" y="171.0" text-anchor="middle" class="it">C</text>
+  <text x="91.8" y="181.0" text-anchor="middle" class="it">D</text>
+</svg>

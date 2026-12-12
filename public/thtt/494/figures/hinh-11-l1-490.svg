@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 160" width="340" height="160">
+  <rect width="340" height="160" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Wall and floor -->
+    <line x1="35" y1="25" x2="35" y2="95" stroke-width="2"/>
+    <line x1="35" y1="95" x2="310" y2="95" stroke-width="1.6"/>
+    <!-- Spring coils from x=35 to x=195, y=68 -->
+    <path d="M 35 68 L 50 68 C 53 48, 63 48, 65 68 C 67 84, 73 84, 75 68 C 77 48, 87 48, 89 68 C 91 84, 97 84, 99 68 C 101 48, 111 48, 113 68 C 115 84, 121 84, 123 68 C 125 48, 135 48, 137 68 C 139 84, 145 84, 147 68 C 149 48, 159 48, 161 68 C 163 84, 169 84, 171 68 C 173 48, 183 48, 185 68 L 195 68"/>
+    <!-- Block at initial stretched position x=195..235 -->
+    <rect x="195" y="48" width="40" height="47" fill="#e2e8f0" stroke="#1f2937" stroke-width="1.5"/>
+    <!-- x-axis below -->
+    <line x1="115" y1="132" x2="295" y2="132" stroke="#1f2937" stroke-width="1.3"/>
+    <polyline points="289,128 296,132 289,136" fill="none"/>
+    <!-- Vertical reference lines for N(135), O(175), initial(215) -->
+    <line x1="135" y1="95" x2="135" y2="136" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+    <line x1="175" y1="95" x2="175" y2="136" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+    <line x1="215" y1="95" x2="215" y2="136" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,2"/>
+    <!-- Dimension arrows -->
+    <line x1="135" y1="114" x2="175" y2="114" stroke="#2563eb" stroke-width="1.2"/>
+    <line x1="135" y1="125" x2="215" y2="125" stroke="#dc2626" stroke-width="1.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#111827">
+    <text x="129" y="150">N</text>
+    <text x="170" y="150">O</text>
+    <text x="292" y="150">x</text>
+    <text x="148" y="110" font-size="12" fill="#2563eb">Δl</text>
+    <text x="182" y="122" font-size="12" fill="#dc2626">Δl₀</text>
+  </g>
+</svg>

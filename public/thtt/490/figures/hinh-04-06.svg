@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 140" width="280" height="140">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .circle { stroke: #c2185b; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <circle cx="95" cy="75" r="50" class="circle"/>
+  <line x1="45" y1="75" x2="245" y2="75" class="line"/>
+  <line x1="95" y1="75" x2="128" y2="37" class="line"/>
+  <line x1="128" y1="37" x2="145" y2="75" class="line"/>
+  <line x1="128" y1="37" x2="245" y2="75" class="line"/>
+  <circle cx="45" cy="75" r="2.2" class="pt"/>
+  <circle cx="95" cy="75" r="2.2" class="pt"/>
+  <circle cx="145" cy="75" r="2.2" class="pt"/>
+  <circle cx="245" cy="75" r="2.2" class="pt"/>
+  <circle cx="128" cy="37" r="2.2" class="pt"/>
+  <text x="31" y="80" class="lbl">F</text>
+  <text x="90" y="93" class="lbl">I</text>
+  <text x="142" y="93" class="lbl">E</text>
+  <text x="242" y="93" class="lbl">K</text>
+  <text x="126" y="29" class="lbl">M</text>
+</svg>

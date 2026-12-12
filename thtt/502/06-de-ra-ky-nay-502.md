@@ -5,7 +5,7 @@ slug: "06-de-ra-ky-nay-502"
 section: "Đề ra kỳ này"
 author: "Tòa soạn Toán học và Tuổi trẻ (Dịch tiếng Anh: Nguyễn Phú Hoàng Lan)"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "14–15"
 lang: vi

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 165" width="360" height="165">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+  </marker>
+</defs>
+<rect width="360" height="165" fill="#ffffff"/>
+<g font-family="serif" font-size="14" fill="#1e293b" stroke="#1e293b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="20" y="20" width="320" height="125" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+<line x1="20.0" y1="52.0" x2="340.0" y2="52.0" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="20.0" y1="82.0" x2="340.0" y2="82.0" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="95.0" y1="20.0" x2="95.0" y2="145.0" stroke="#1e293b" stroke-width="1.2"/>
+<text x="58.0" y="41.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">t</text>
+<text x="58.0" y="71.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">f'(t)</text>
+<text x="58.0" y="118.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none" font-style="italic">f(t)</text>
+<text x="115.0" y="41.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none">1</text>
+<text x="215.0" y="41.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none">8</text>
+<text x="315.0" y="41.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none">+∞</text>
+<text x="165.0" y="71.0" font-size="16" text-anchor="middle" fill="#1e293b" stroke="none">−</text>
+<text x="215.0" y="71.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none">0</text>
+<text x="265.0" y="71.0" font-size="16" text-anchor="middle" fill="#1e293b" stroke="none">+</text>
+<text x="118.0" y="100.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none">−2</text>
+<text x="215.0" y="137.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none">−57</text>
+<text x="315.0" y="100.0" font-size="14" text-anchor="middle" fill="#1e293b" stroke="none">+∞</text>
+<line x1="132.0" y1="102.0" x2="196.0" y2="129.0" stroke="#1e293b" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="234.0" y1="129.0" x2="298.0" y2="102.0" stroke="#1e293b" stroke-width="1.3" marker-end="url(#arr)"/>
+</g>
+</svg>

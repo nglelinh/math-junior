@@ -5,7 +5,7 @@ slug: "08-chung-minh-bat-dang-thuc-bang-bieu-thuc-lien-ket"
 section: "Phương pháp giải toán"
 author: "Nguyễn Văn Nho (GV THPT Nguyễn Duy Trinh, Nghi Lộc, Nghệ An)"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "24–27"
 lang: vi

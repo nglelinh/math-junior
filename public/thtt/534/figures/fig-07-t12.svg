@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 230" width="270" height="230">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#333"/>
+    </marker>
+    <marker id="arrb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a365d"/>
+    </marker>
+  </defs>
+  <style>
+    .axis { stroke: #333; stroke-width: 1.4; fill: none; }
+    .curve { stroke: #1a365d; stroke-width: 2.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line { stroke: #1a365d; stroke-width: 1.6; fill: none; }
+    .aux { stroke: #555; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .hl { stroke: #c53030; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #1a365d; stroke-width: 1.6; fill: none; }
+    .shade { fill: #cbd5e0; fill-opacity: 0.65; stroke: #1a365d; stroke-width: 1.4; }
+    .pt { fill: #1a365d; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 13px; font-style: italic; fill: #111; }
+    .num { font-family: 'Times New Roman', serif; font-size: 12px; fill: #222; }
+  </style>
+  <rect width="270" height="230" fill="#ffffff"/>
+  <rect class="line" x="55" y="35" width="160" height="160"/>
+  <line class="line" x1="55" y1="35" x2="215" y2="195"/>
+  <line class="line" x1="215" y1="35" x2="55" y2="195"/>
+  <line class="line" x1="55" y1="195" x2="115.8" y2="35.0"/>
+  <line class="line" x1="215" y1="195" x2="115.8" y2="35.0"/>
+  <line class="line" x1="55" y1="195" x2="84.4" y2="35.0"/>
+  <line class="line" x1="215" y1="195" x2="169.4" y2="35.0"/>
+  <line class="line" x1="169.4" y1="35.0" x2="112.2" y2="92.2"/>
+  <line class="hl" x1="55.0" y1="92.2" x2="112.2" y2="92.2"/>
+  <text class="lbl" x="41" y="31">A</text>
+  <text class="lbl" x="220" y="31">B</text>
+  <text class="lbl" x="220" y="207">C</text>
+  <text class="lbl" x="41" y="207">D</text>
+  <text class="lbl" x="80.4" y="29.0">E</text>
+  <text class="lbl" x="111.8" y="29.0">K</text>
+  <text class="lbl" x="165.4" y="29.0">F</text>
+  <text class="lbl" x="41.0" y="96.2">P</text>
+  <text class="lbl" x="62.9" y="105.2">N</text>
+  <text class="lbl" x="116.2" y="105.2">M</text>
+</svg>

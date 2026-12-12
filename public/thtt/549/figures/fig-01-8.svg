@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 225" width="280" height="225" style="background:#fff;font-family:Georgia,serif;font-size:13px;">
+  <line x1="120.0" y1="35.0" x2="55.0" y2="200.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="55.0" y1="200.0" x2="235.0" y2="200.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="235.0" y1="200.0" x2="120.0" y2="35.0" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="133.1" cy="146.8" r="53.2" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+  <line x1="120.0" y1="35.0" x2="133.1" y2="200.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="133.1" y1="200.0" x2="219.2" y2="35.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="120.0" y1="35.0" x2="219.2" y2="35.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="83.6" y1="127.3" x2="171.0" y2="127.3" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="133.1" cy="146.8" r="2.5" fill="#1e293b"/>
+  <text x="120.0" y="27.0" text-anchor="middle" fill="#0f172a" font-style="italic">A</text>
+  <text x="43.0" y="205.0" text-anchor="middle" fill="#0f172a" font-style="italic">B</text>
+  <text x="247.0" y="205.0" text-anchor="middle" fill="#0f172a" font-style="italic">C</text>
+  <text x="133.1" y="216.0" text-anchor="middle" fill="#0f172a" font-style="italic">D</text>
+  <text x="71.6" y="127.3" text-anchor="middle" fill="#0f172a" font-style="italic">E</text>
+  <text x="188.7" y="114.4" text-anchor="middle" fill="#0f172a" font-style="italic">F</text>
+  <text x="229.2" y="31.0" text-anchor="middle" fill="#0f172a" font-style="italic">G</text>
+  <text x="119.3" y="141.3" text-anchor="middle" fill="#0f172a" font-style="italic">M</text>
+  <text x="179.0" y="141.3" text-anchor="middle" fill="#0f172a" font-style="italic">N</text>
+  <text x="143.1" y="150.8" text-anchor="middle" fill="#0f172a" font-style="italic">I</text>
+</svg>

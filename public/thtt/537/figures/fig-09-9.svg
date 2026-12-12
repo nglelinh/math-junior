@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <style>
+    .poly { stroke: #1a202c; stroke-width: 1.4; fill: #e2e8f0; }
+    text { font-family: "Times New Roman", serif; font-size: 14px; font-weight: bold; fill: #1a202c; }
+  </style>
+  <polygon points="40,58 75,58 75,18 110,18 110,40 132,40 132,58 188,58 188,40 210,40 210,18 245,18 245,58 280,58 245,58 245,84 210,104 210,84 185,84 160,104 135,84 110,84 110,104 75,84 75,58" class="poly"/>
+  <text x="90" y="64">A</text>
+  <text x="218" y="64">B</text>
+</svg>

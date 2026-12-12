@@ -5,31 +5,33 @@ issue: 543
 volume: 59
 month: 9
 year: 2022
+pages: 53
+cover: /public/thtt/543/photos/cover.webp
 lang: vi
 permalink: /thtt/543/
-summary: "Tạp chí ra hằng tháng, Năm thứ 59 (Số 543, tháng 9/2022, 48 trang nội dung) với chuyên đề hệ thức về cạnh tam giác có góc đặc biệt, hướng dẫn giải đề thi vào lớp 10 chuyên Lê Hồng Phong (Nam Định) & đề thi chuyên Bắc Ninh 2022–2023, ứng dụng GeoGebra sáng tác bài toán giải tích, Đề ra kỳ 543 & Giải bài kỳ 539, bổ đề chứng minh bất đẳng thức, lịch sử nhà toán học Apollonius và các chuyên mục Tiếng Anh qua các bài toán, Nhiều cách giải, Đố vui, Du lịch thế giới và Sai lầm ở đâu?."
+summary: "Tạp chí ra hằng tháng, Năm thứ 59 (Số 543, tháng 9/2022) với chuyên đề hệ thức về cạnh của tam giác có các góc đặc biệt, hướng dẫn giải đề thi vào lớp 10 chuyên Lê Hồng Phong (Nam Định) & đề thi chuyên Bắc Ninh 2022–2023, ứng dụng phần mềm GeoGebra sáng tác bài toán giải tích, Đề ra kỳ 543 & Giải bài kì 539, một số bổ đề chứng minh bất đẳng thức, lịch sử nhà toán học cổ đại Apollonius cùng các chuyên mục Tiếng Anh qua các bài toán, Nhiều cách giải, Đố vui, Du lịch thế giới và Sai lầm ở đâu?."
 ---
 
 <figure class="thtt-fig thtt-cover">
   <img src="{{ '/public/thtt/543/photos/cover.webp' | relative_url }}" alt="Ảnh bìa Tạp chí Toán học và Tuổi trẻ Số 543 (9/2022) — Apollonius, Nhà Toán học Hy Lạp cổ đại">
-  <figcaption>Bìa Tạp chí Toán học và Tuổi trẻ Số 543 (Tháng 9/2022) — Chân dung Apollonius và đền Parthenon (Hy Lạp)</figcaption>
+  <figcaption>Bìa Tạp chí Toán học và Tuổi trẻ Số 543 (Tháng 9/2022) — Apollonius, Nhà Toán học Hy Lạp cổ đại</figcaption>
 </figure>
 
 ## Mục lục bài viết
 
 1. [Những hệ thức về cạnh của tam giác có các góc đặc biệt]({{ '/thtt/543/01-nhung-he-thuc-ve-canh-cua-tam-giac-co-cac-goc-dac-biet/' | relative_url }}) — *Lục Bình* (Tr. 1–4)
-2. [Hướng dẫn giải đề thi vào lớp 10 THPT chuyên Lê Hồng Phong, Nam Định, năm học 2021–2022]({{ '/thtt/543/02-huong-dan-giai-de-thi-vao-lop-10-chuyen-le-hong-phong-nam-dinh-2021-2022/' | relative_url }}) — *Trần Xuân Đáng giới thiệu* (Tr. 5–10)
-3. [Đề thi tuyển sinh vào lớp 10 THPT chuyên Bắc Ninh, năm học 2022–2023]({{ '/thtt/543/03-de-thi-tuyen-sinh-vao-lop-10-chuyen-bac-ninh-2022-2023/' | relative_url }}) — *Nguyễn Văn Xá giới thiệu* (Tr. 11)
+2. [Hướng dẫn giải đề thi vào lớp 10 THPT chuyên Lê Hồng Phong, Nam Định, năm học 2022–2023]({{ '/thtt/543/02-huong-dan-giai-de-thi-lop-10-chuyen-le-hong-phong-nam-dinh-2022-2023/' | relative_url }}) — *Trần Xuân Đáng giới thiệu* (Tr. 5–10)
+3. [Đề thi tuyển sinh vào lớp 10 THPT chuyên Bắc Ninh, năm học 2022–2023]({{ '/thtt/543/03-de-thi-tuyen-sinh-lop-10-chuyen-bac-ninh-2022-2023/' | relative_url }}) — *Nguyễn Văn Xá giới thiệu* (Tr. 11)
 4. [Ứng dụng phần mềm GeoGebra sáng tác một số bài toán giải tích]({{ '/thtt/543/04-ung-dung-phan-mem-geogebra-sang-tac-mot-so-bai-toan-giai-tich/' | relative_url }}) — *Dương Thị Xuân An* (Tr. 12–20)
-5. [Đề ra kỳ này (Bài T1/543 – T12/543, L1/543 – L2/543) & Problems in this issue]({{ '/thtt/543/05-de-ra-ky-nay-543/' | relative_url }}) — *Tòa soạn & Nguyễn Phú Hoàng Lan* (Tr. 21–22, 31)
+5. [Đề ra kỳ này (Bài T1/543 – T12/543, L1/543 – L2/543) & Problems in This Issue]({{ '/thtt/543/05-de-ra-ky-nay-543/' | relative_url }}) — *Tòa soạn & Nguyễn Phú Hoàng Lan* (Tr. 21–22, 31)
 6. [Giải bài kỳ trước (Bài T1/539 – T12/539, L1/539 – L2/539)]({{ '/thtt/543/06-giai-bai-ky-truoc-539/' | relative_url }}) — *Nhiều tác giả* (Tr. 23–31)
 7. [Một số bổ đề và ứng dụng trong chứng minh bất đẳng thức]({{ '/thtt/543/07-mot-so-bo-de-va-ung-dung-trong-chung-minh-bat-dang-thuc/' | relative_url }}) — *Hoàng Lê Nhật Tùng* (Tr. 32–38)
 8. [Apollonius, một thiên tài vĩ đại]({{ '/thtt/543/08-apollonius-mot-thien-tai-vi-dai/' | relative_url }}) — *Nguyễn Thủy Thanh* (Tr. 39–42)
 9. [Tiếng Anh qua các bài toán — Bài số 84 & Bài dịch số 82]({{ '/thtt/543/09-tieng-anh-qua-cac-bai-toan-84/' | relative_url }}) — *Nguyễn Phú Hoàng Lan & Hồ Hải* (Tr. 43)
 10. [Nhiều cách giải cho một bài toán — Giải bài toán 63 & Đề bài toán 65]({{ '/thtt/543/10-nhieu-cach-giai-cho-mot-bai-toan-63/' | relative_url }}) — *Nguyễn Văn Xá, Lê Mai & Trần Văn Hạnh* (Tr. 44–45)
-11. [Đố vui — Các tam giác vuông cạnh hữu tỉ]({{ '/thtt/543/11-do-vui-cac-tam-giac-vuong-canh-huu-ti/' | relative_url }}) — *Việt Hải* (Tr. 45)
+11. [Đố vui — Các tam giác vuông cạnh hữu tỷ]({{ '/thtt/543/11-do-vui-cac-tam-giac-vuong-canh-huu-ty/' | relative_url }}) — *Việt Hải* (Tr. 45)
 12. [Du lịch thế giới qua các bài toán hay — Giải bài toán 72 & Đề bài toán 74]({{ '/thtt/543/12-du-lich-the-gioi-qua-cac-bai-toan-hay-72/' | relative_url }}) — *Như Hoàng & Khánh Hữu* (Tr. 46)
-13. [Sai lầm ở đâu? — Giải đáp số 539 (Giá trị nào?) & Lời giải có đúng không?]({{ '/thtt/543/13-sai-lam-o-dau-gia-tri-nao/' | relative_url }}) — *KIHIVI & Trần Đức Phương* (Tr. 47)
+13. [Sai lầm ở đâu? — Giải đáp số 539 (Giá trị nào?) & Lời giải có đúng không?]({{ '/thtt/543/13-sai-lam-o-dau-loi-giai-co-dung-khong/' | relative_url }}) — *KIHIVI & Trần Đức Phương* (Tr. 47)
 
 ## Tòa soạn & Thông tin xuất bản
 

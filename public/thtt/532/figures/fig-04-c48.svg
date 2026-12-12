@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <style>.ln{stroke:#1e293b;stroke-width:1.4;fill:none}.dash{stroke:#475569;stroke-width:1.2;stroke-dasharray:4,3;fill:none}.hl{stroke:#1d4ed8;stroke-width:1.7;fill:none}.lbl{font-family:serif;font-style:italic;font-size:14px;fill:#0f172a}.num{font-family:serif;font-size:11px;fill:#dc2626}</style>
+  <!-- Bottom: A(90,150), B(50,190), C(190,190), D(230,150); O(140,170) -->
+  <!-- Top: A'(90,55), B'(50,95), C'(190,95), D'(230,55) -->
+  <polygon points="50,95 190,95 230,55 90,55" class="ln"/>
+  <line x1="50" y1="190" x2="190" y2="190" class="ln"/>
+  <line x1="190" y1="190" x2="230" y2="150" class="ln"/>
+  <line x1="50" y1="95" x2="50" y2="190" class="ln"/>
+  <line x1="190" y1="95" x2="190" y2="190" class="ln"/>
+  <line x1="230" y1="55" x2="230" y2="150" class="ln"/>
+  <line x1="90" y1="55" x2="90" y2="150" class="dash"/>
+  <line x1="90" y1="150" x2="50" y2="190" class="dash"/>
+  <line x1="90" y1="150" x2="230" y2="150" class="dash"/>
+  <!-- Diagonals AC, BD and A'B, A'D, A'O -->
+  <line x1="90" y1="150" x2="190" y2="190" class="dash"/>
+  <line x1="50" y1="190" x2="230" y2="150" class="dash"/>
+  <line x1="90" y1="55" x2="50" y2="190" class="hl" stroke-dasharray="4,3"/>
+  <line x1="90" y1="55" x2="230" y2="150" class="hl" stroke-dasharray="4,3"/>
+  <line x1="90" y1="55" x2="140" y2="170" class="hl" stroke-dasharray="4,3"/>
+  <text x="74" y="148" class="lbl">A</text><text x="36" y="196" class="lbl">B</text>
+  <text x="195" y="198" class="lbl">C</text><text x="236" y="155" class="lbl">D</text>
+  <text x="85" y="47" class="lbl">A'</text><text x="34" y="95" class="lbl">B'</text>
+  <text x="195" y="92" class="lbl">C'</text><text x="234" y="50" class="lbl">D'</text>
+  <text x="135" y="185" class="lbl">O</text><text x="115" y="160" class="num">30°</text>
+</svg>

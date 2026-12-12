@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 215" width="270" height="215">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-aux { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+    .ln-hi { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .ra { stroke: #64748b; stroke-width: 1; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .tk { font-family: Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+  </style>
+  <circle cx="130.0" cy="110.0" r="76.0" class="ln"/>
+  <line x1="25" y1="110.0" x2="250" y2="110.0" class="ln"/>
+  <polygon points="254,110.0 246,106.0 246,114.0" fill="#1e293b"/>
+  <line x1="130.0" y1="22" x2="130.0" y2="198" class="ln-aux"/>
+  <line x1="92.0" y1="44.2" x2="92.0" y2="175.8" class="ln-aux"/>
+  <line x1="130.0" y1="110.0" x2="92.0" y2="44.2" class="ln-hi"/>
+  <line x1="130.0" y1="110.0" x2="92.0" y2="175.8" class="ln"/>
+  <path d="M 158.0 110.0 A 28.0 28.0 0 0 0 116.0 85.8" class="ln-hi"/>
+  <circle cx="130.0" cy="110.0" r="2.2" class="pt"/>
+  <circle cx="206.0" cy="110.0" r="2.2" class="pt"/>
+  <circle cx="92.0" cy="44.2" r="2.2" class="pt"/>
+  <circle cx="92.0" cy="175.8" r="2.2" class="pt"/>
+  <text x="134.0" y="125.0" class="lbl">O</text>
+  <text x="38.0" y="105.0" class="tk">-4</text>
+  <text x="95.0" y="105.0" class="tk">-2</text>
+  <text x="210.0" y="105.0" class="tk">4</text>
+  <text x="210.0" y="126.0" class="lbl">M₀</text>
+  <text x="76.0" y="38.2" class="lbl">M₁</text>
+  <text x="76.0" y="191.8" class="lbl">M₂</text>
+  <text x="244.0" y="102.0" class="lbl">x</text>
+  <text x="144.0" y="84.0" class="lbl">Δφ</text>
+</svg>

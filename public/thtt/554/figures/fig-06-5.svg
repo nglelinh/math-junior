@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="360" height="270" style="background:#ffffff;font-family:serif">
+<style>text{font-size:14px;fill:#111;font-style:italic}.rm{font-style:normal;font-size:13px}.s{stroke:#1b3a5c;stroke-width:1.6;fill:none}.thin{stroke:#4a6b8a;stroke-width:1.1;fill:none}.dash{stroke:#4a6b8a;stroke-width:1.2;stroke-dasharray:5,4;fill:none}.accent{stroke:#c0392b;stroke-width:1.8;fill:none}.dot{fill:#1b3a5c}</style>
+<text x="15" y="45" class="rm">a)</text>
+<line x1="45.0" y1="42.0" x2="85.0" y2="42.0" class="s"/>
+<rect x="85" y="32" width="44" height="20" class="s"/>
+<line x1="88.0" y1="56.0" x2="126.0" y2="28.0" class="thin"/>
+<text x="102" y="25">R</text>
+<line x1="129.0" y1="42.0" x2="165.0" y2="42.0" class="s"/>
+<path d="M165,42 C165,28 177,28 177,42 C177,28 189,28 189,42 C189,28 201,28 201,42 C201,28 213,28 213,42" class="s"/>
+<text x="184" y="25">L</text>
+<line x1="213.0" y1="42.0" x2="265.0" y2="42.0" class="s"/>
+<circle cx="242.0" cy="42.0" r="2.6" class="dot"/><text x="237.0" y="32.0">M</text>
+<line x1="265.0" y1="28.0" x2="265.0" y2="56.0" class="s"/>
+<line x1="275.0" y1="28.0" x2="275.0" y2="56.0" class="s"/>
+<text x="266" y="24">C</text>
+<line x1="275.0" y1="42.0" x2="320.0" y2="42.0" class="s"/>
+<circle cx="45.0" cy="42.0" r="2.6" class="dot"/><text x="31.0" y="47.0">A</text>
+<circle cx="320.0" cy="42.0" r="2.6" class="dot"/><text x="328.0" y="47.0">B</text>
+<text x="15" y="170" class="rm">b)</text>
+<line x1="75.0" y1="165.0" x2="210.0" y2="165.0" class="s"/>
+<line x1="75.0" y1="165.0" x2="210.0" y2="95.0" class="accent"/>
+<line x1="75.0" y1="165.0" x2="210.0" y2="240.0" class="accent"/>
+<line x1="210.0" y1="95.0" x2="210.0" y2="240.0" class="s"/>
+<circle cx="75.0" cy="165.0" r="2.6" class="dot"/><text x="60.0" y="170.0">A</text>
+<circle cx="210.0" cy="95.0" r="2.6" class="dot"/><text x="218.0" y="99.0">M</text>
+<circle cx="210.0" cy="165.0" r="2.6" class="dot"/><text x="218.0" y="169.0">N</text>
+<circle cx="210.0" cy="240.0" r="2.6" class="dot"/><text x="218.0" y="248.0">B</text>
+<text x="135" y="158">U_R</text>
+<text x="115" y="122">U_AM</text>
+<text x="115" y="218">U_AB</text>
+<text x="218" y="132">U_L</text>
+<text x="218" y="205">U_C</text>
+</svg>

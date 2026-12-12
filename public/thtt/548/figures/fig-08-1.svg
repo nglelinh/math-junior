@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 310" width="340" height="310">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .hi { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .circ-aux { stroke: #2563eb; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <circle cx="170.00" cy="155.00" r="105.00" class="circ"/>
+  <polygon points="142.82,53.58 77.29,204.29 265.92,197.71" class="ln"/>
+  <line x1="142.82" y1="53.58" x2="173.66" y2="259.94" class="aux"/>
+  <line x1="77.29" y1="204.29" x2="249.84" y2="86.81" class="aux"/>
+  <line x1="265.92" y1="197.71" x2="73.71" y2="113.13" class="aux"/>
+  <circle cx="142.82" cy="53.58" r="2.4" class="pt"/>
+  <text x="136.82" y="43.58" class="lbl">A</text>
+  <circle cx="77.29" cy="204.29" r="2.4" class="pt"/>
+  <text x="61.29" y="214.29" class="lbl">B</text>
+  <circle cx="265.92" cy="197.71" r="2.4" class="pt"/>
+  <text x="271.92" y="207.71" class="lbl">C</text>
+  <circle cx="157.22" cy="149.88" r="2.4" class="pt"/>
+  <text x="145.22" y="163.88" class="lbl">I</text>
+  <circle cx="164.89" cy="201.24" r="2.4" class="pt"/>
+  <text x="146.89" y="213.24" class="lbl">A₁</text>
+  <circle cx="200.12" cy="120.66" r="2.4" class="pt"/>
+  <text x="206.12" y="116.66" class="lbl">B₁</text>
+  <circle cx="109.99" cy="129.09" r="2.4" class="pt"/>
+  <text x="89.99" y="127.09" class="lbl">C₁</text>
+  <circle cx="173.66" cy="259.94" r="2.4" class="pt"/>
+  <text x="177.66" y="274.94" class="lbl">A₂</text>
+  <circle cx="249.84" cy="86.81" r="2.4" class="pt"/>
+  <text x="255.84" y="80.81" class="lbl">B₂</text>
+  <circle cx="73.71" cy="113.13" r="2.4" class="pt"/>
+  <text x="51.71" y="111.13" class="lbl">C₂</text>
+</svg>

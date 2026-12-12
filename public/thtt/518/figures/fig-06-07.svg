@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 260" width="285" height="260">
+  <rect width="285" height="260" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .ln-blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .ln-green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #1e293b; }
+    .txt-sm { font-family: system-ui, -apple-system, sans-serif; font-size: 10.5px; fill: #334155; }
+  </style>
+
+
+  <circle cx="140.00" cy="140.00" r="48.00" class="ln-thin"/>
+  <circle cx="140.00" cy="140.00" r="64.00" class="ln-thin"/>
+  <circle cx="140.00" cy="140.00" r="80.00" class="ln-thin"/>
+  <circle cx="188.00" cy="140.00" r="64.00" class="ln-red"/>
+  <polygon points="164.00,98.43 195.43,108.00 188.00,76.00" class="ln-blue" style="fill:none"/>
+  <line x1="140.00" y1="140.00" x2="164.00" y2="98.43" class="ln"/>
+  <line x1="140.00" y1="140.00" x2="195.43" y2="108.00" class="ln"/>
+  <line x1="140.00" y1="140.00" x2="188.00" y2="76.00" class="ln"/>
+  <circle cx="140.00" cy="140.00" r="2.3" class="pt"/>
+  <circle cx="164.00" cy="98.43" r="2.3" class="pt"/>
+  <circle cx="188.00" cy="140.00" r="2.3" class="pt"/>
+  <circle cx="188.00" cy="76.00" r="2.3" class="pt"/>
+  <circle cx="195.43" cy="108.00" r="2.3" class="pt"/>
+  <text x="130.00" y="154.00" class="lbl" text-anchor="middle">M</text>
+  <text x="154.00" y="108.43" class="lbl" text-anchor="middle">A</text>
+  <text x="200.00" y="144.00" class="lbl" text-anchor="middle">M'</text>
+  <text x="188.00" y="66.00" class="lbl" text-anchor="middle">B'≡C</text>
+  <text x="183.43" y="104.00" class="lbl" text-anchor="middle">B</text>
+
+</svg>

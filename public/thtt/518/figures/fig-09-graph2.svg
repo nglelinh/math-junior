@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 155" width="300" height="155">
+  <rect width="300" height="155" fill="#ffffff"/>
+
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #475569; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dash { stroke: #64748b; stroke-width: 1.1; fill: none; stroke-dasharray: 4 3; }
+    .ln-blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .ln-red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .ln-green { stroke: #15803d; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #1e293b; }
+    .txt-sm { font-family: system-ui, -apple-system, sans-serif; font-size: 10.5px; fill: #334155; }
+  </style>
+
+
+  <ellipse cx="75" cy="95" rx="34" ry="48" class="ln-thin"/>
+  <ellipse cx="225" cy="95" rx="34" ry="48" class="ln-thin"/>
+  <line x1="150.00" y1="34.00" x2="75.00" y2="90.00" class="ln-red"/>
+  <line x1="75.00" y1="90.00" x2="225.00" y2="72.00" class="ln-red"/>
+  <line x1="75.00" y1="90.00" x2="225.00" y2="118.00" class="ln-red"/>
+  <line x1="225.00" y1="72.00" x2="225.00" y2="118.00" class="ln-red"/>
+  <line x1="150.00" y1="34.00" x2="225.00" y2="72.00" class="ln-blue"/>
+  <circle cx="150.00" cy="34.00" r="2.3" class="pt"/>
+  <circle cx="75.00" cy="90.00" r="2.3" class="pt"/>
+  <circle cx="225.00" cy="72.00" r="2.3" class="pt"/>
+  <circle cx="225.00" cy="118.00" r="2.3" class="pt"/>
+  <text x="150.00" y="24.00" class="lbl" text-anchor="middle">X₀</text>
+  <text x="61.00" y="94.00" class="lbl" text-anchor="middle">Y</text>
+  <text x="239.00" y="76.00" class="lbl" text-anchor="middle">Z</text>
+  <text x="239.00" y="122.00" class="lbl" text-anchor="middle">X</text>
+  <text x="26.00" y="98.00" class="lbl" text-anchor="middle">V₁</text>
+  <text x="274.00" y="98.00" class="lbl" text-anchor="middle">V₂</text>
+
+</svg>

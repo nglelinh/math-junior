@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 290" width="320" height="290">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: system-ui, sans-serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <circle cx="160" cy="145" r="110" class="line"/>
+  <line x1="160" y1="35" x2="160" y2="255" class="line"/>
+  <line x1="72" y1="78" x2="248" y2="78" class="line"/>
+  <line x1="72" y1="78" x2="160" y2="35" class="line"/>
+  <line x1="72" y1="78" x2="160" y2="255" class="line"/>
+  <polyline points="160,68 150,68 150,78" class="line"/>
+  <circle cx="160" cy="145" r="2.8" fill="#1e293b"/>
+  <text x="153" y="26" class="lbl">M</text>
+  <text x="154" y="275" class="lbl">N</text>
+  <text x="55" y="83" class="lbl">A</text>
+  <text x="253" y="83" class="lbl">B</text>
+  <text x="166" y="95" class="lbl">K</text>
+  <text x="144" y="150" class="lbl">O</text>
+  <text x="165" y="63" class="txt">3 m</text>
+  <text x="102" y="94" class="txt">20 m</text>
+</svg>

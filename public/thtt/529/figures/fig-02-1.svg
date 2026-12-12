@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360">
+  <rect width="360" height="360" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Circle (O) center (195, 175), R=130 -->
+    <circle cx="195" cy="175" r="130"/>
+    <!-- Triangle ABC inscribed in (O):
+         A at angle -115 deg -> (195 + 130*cos(-115), 175 + 130*sin(-115)) = (140, 57)
+         B at angle 155 deg -> (195 + 130*cos(155), 175 + 130*sin(155)) = (77, 230)
+         C at angle 22 deg -> (195 + 130*cos(22), 175 + 130*sin(22)) = (315, 224) -->
+    <polygon points="140,57 77,230 315,224"/>
+    <!-- M = midpoint of AB = (108.5, 143.5) -->
+    <!-- D on AB closer to B (DA > BD): t = 0.72 -> (140 + 0.72*(77-140), 57 + 0.72*(230-57)) = (94.6, 181.6) -->
+    <!-- E on AC such that OE = OD: let's place E near A on AC: t=0.14 -> (140 + 0.14*175, 57 + 0.14*167) = (164.5, 80.4) -->
+    <!-- K on segment BE or AD? Wait: in diagram K is on AE/BE? Let's trace:
+         G is intersection of DE and OM? No, in diagram:
+         Segments: OA, OD, OE, OM, OC, DC, BE, MH?
+         Actually H is on DC (midpoint of DC), G is on BD/BE (midpoint of BD? No, KG // AB, KH // AC => K is midpoint of DE? Let's check: KG = BD/2, KH = CE/2 -> K is midpoint of BC? No, if G is midpoint of BE and H is midpoint of DC, K is midpoint of DE!).
+         Yes! Look at the diagram:
+         D is on AB, E is on AC.
+         M is midpoint of AB. Line OM.
+         Segment DC, segment BE.
+         H is midpoint of DC, G is midpoint of BE, K is midpoint of DE.
+         Segments: MK, MO, KO, OD, OE, OA, DE, GH, KG, KH, DH-HC, BG-GE. -->
+    <line x1="195" y1="175" x2="140" y2="57"/> <!-- OA -->
+    <line x1="195" y1="175" x2="95" y2="182"/> <!-- OD -->
+    <line x1="195" y1="175" x2="108.5" y2="143.5"/> <!-- OM -->
+    <line x1="95" y1="182" x2="164" y2="80"/> <!-- DE -->
+    <line x1="77" y1="230" x2="164" y2="80"/> <!-- BE -->
+    <line x1="95" y1="182" x2="315" y2="224"/> <!-- DC -->
+    <!-- K = midpoint of DE = (129.5, 131) -->
+    <!-- G = midpoint of BE = (120.5, 155) -->
+    <!-- H = midpoint of DC = (205, 203) -->
+    <line x1="129.5" y1="131" x2="195" y2="175"/> <!-- KO -->
+    <line x1="129.5" y1="131" x2="120.5" y2="155"/> <!-- KG -->
+    <line x1="129.5" y1="131" x2="205" y2="203"/> <!-- KH -->
+    <line x1="120.5" y1="155" x2="205" y2="203"/> <!-- GH -->
+    <line x1="108.5" y1="143.5" x2="205" y2="203"/> <!-- MH -->
+  </g>
+  <g fill="#111111">
+    <circle cx="195" cy="175" r="2.5"/>
+    <circle cx="140" cy="57" r="2.2"/>
+    <circle cx="77" cy="230" r="2.2"/>
+    <circle cx="315" cy="224" r="2.2"/>
+    <circle cx="108.5" cy="143.5" r="2.2"/>
+    <circle cx="95" cy="182" r="2.2"/>
+    <circle cx="164" cy="80" r="2.2"/>
+    <circle cx="129.5" cy="131" r="2.2"/>
+    <circle cx="120.5" cy="155" r="2.2"/>
+    <circle cx="205" cy="203" r="2.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="16" fill="#111111">
+    <text x="134" y="47">A</text>
+    <text x="61" y="238">B</text>
+    <text x="321" y="232">C</text>
+    <text x="203" y="177">O</text>
+    <text x="90" y="145">M</text>
+    <text x="77" y="185">D</text>
+    <text x="170" y="77">E</text>
+    <text x="135" y="128">K</text>
+    <text x="122" y="171">G</text>
+    <text x="200" y="220">H</text>
+  </g>
+</svg>

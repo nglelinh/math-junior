@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+  <rect width="300" height="260" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c2185b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-thin { stroke: #c2185b; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-pink { fill: #fce7f3; fill-opacity: 0.5; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+    .sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+
+
+  <polygon points="55,210 245,210 150,45" class="accent"/>
+  <!-- Symmetry line Ax from A through midpoint of BC=(197.5, 127.5) -->
+  <line x1="55" y1="210" x2="265" y2="88" class="accent-thin"/>
+  <!-- P inside, P' symmetric across Ax -->
+  <circle cx="170" cy="175" r="2.5" class="pt"/>
+  <circle cx="145" cy="130" r="2.5" class="pt"/>
+  <!-- Line PP' meets AB at M=(122,93) and AC at N=(190,210) -->
+  <line x1="100" y1="55" x2="205" y2="232" class="accent-thin"/>
+  <!-- B' symmetric of B=(150,45) across MN -->
+  <circle cx="95" cy="100" r="2.5" class="pt"/>
+  <line x1="150" y1="45" x2="95" y2="100" class="accent-thin"/>
+  <line x1="95" y1="100" x2="145" y2="130" class="accent-thin"/>
+  <line x1="95" y1="100" x2="170" y2="175" class="accent-thin"/>
+  <line x1="150" y1="45" x2="170" y2="175" class="accent-thin"/>
+  <line x1="150" y1="45" x2="145" y2="130" class="accent-thin"/>
+  <line x1="55" y1="210" x2="170" y2="175" class="accent-thin"/>
+  <line x1="55" y1="210" x2="145" y2="130" class="accent-thin"/>
+  <!-- Circumcircles (O) of AMN and (O') of APP' -->
+  <circle cx="122" cy="171" r="78" class="accent-thin"/>
+  <circle cx="124" cy="172" r="68" class="thin"/>
+  <text x="40" y="216" class="lbl">A</text>
+  <text x="145" y="38" class="lbl">B</text>
+  <text x="250" y="216" class="lbl">C</text>
+  <text x="266" y="84" class="lbl">x</text>
+  <text x="176" y="176" class="lbl">P</text>
+  <text x="150" y="128" class="lbl">P'</text>
+  <text x="80" y="100" class="lbl">B'</text>
+  <text x="128" y="96" class="lbl">M</text>
+  <text x="184" y="226" class="lbl">N</text>
+
+</svg>

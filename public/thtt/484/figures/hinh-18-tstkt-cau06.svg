@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 210" width="250" height="210">
+<rect width="250" height="210" fill="#ffffff"/>
+<line x1="15.0" y1="95.0" x2="235.0" y2="95.0" stroke="#334155" stroke-width="1.5"/>
+<polygon points="235.0,95.0 227.9,98.6 227.9,91.4" fill="#334155" stroke="none" stroke-width="0"/>
+<line x1="110.0" y1="195.0" x2="110.0" y2="15.0" stroke="#334155" stroke-width="1.5"/>
+<polygon points="110.0,15.0 113.6,22.1 106.4,22.1" fill="#334155" stroke="none" stroke-width="0"/>
+<text x="230.0" y="109.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">x</text>
+<text x="98.0" y="24.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">y</text>
+<text x="100.0" y="109.0" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle" font-style="italic">O</text>
+<line x1="138.0" y1="18.0" x2="138.0" y2="195.0" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4,3"/>
+<line x1="18.0" y1="121.0" x2="232.0" y2="121.0" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="146.0" y="109.0" font-family="Georgia,serif" font-size="11" fill="#0f172a" text-anchor="middle">1</text>
+<text x="96.0" y="125.0" font-family="Georgia,serif" font-size="11" fill="#0f172a" text-anchor="middle">-1</text>
+<path d="M 147.0 43.2 L 149.0 57.4 L 151.0 67.2 L 153.0 74.3 L 155.0 79.8 L 157.0 84.2 L 159.0 87.7 L 161.0 90.6 L 163.0 93.0 L 165.0 95.1 L 167.0 96.9 L 169.0 98.4 L 171.0 99.8 L 173.0 101.0 L 175.0 102.1 L 177.0 103.1 L 179.0 103.9 L 181.0 104.7 L 183.0 105.4 L 185.0 106.1 L 187.0 106.7 L 189.0 107.3 L 191.0 107.8 L 193.0 108.3 L 195.0 108.7 L 197.0 109.1 L 199.0 109.5 L 201.0 109.9 L 203.0 110.2 L 205.0 110.6 L 207.0 110.9 L 209.0 111.1 L 211.0 111.4 L 213.0 111.7 L 215.0 111.9 L 217.0 112.1 L 219.0 112.4 L 221.0 112.6 L 223.0 112.8 L 225.0 113.0 L 227.0 113.1 L 229.0 113.3 L 231.0 113.5" fill="none" stroke="#0284c7" stroke-width="2.0"/>
+<path d="M 28.0 127.4 L 30.0 127.5 L 32.0 127.6 L 34.0 127.7 L 36.0 127.9 L 38.0 128.0 L 40.0 128.1 L 42.0 128.3 L 44.0 128.4 L 46.0 128.6 L 48.0 128.8 L 50.0 129.0 L 52.0 129.1 L 54.0 129.3 L 56.0 129.5 L 58.0 129.8 L 60.0 130.0 L 62.0 130.2 L 64.0 130.5 L 66.0 130.7 L 68.0 131.0 L 70.0 131.3 L 72.0 131.6 L 74.0 131.9 L 76.0 132.3 L 78.0 132.7 L 80.0 133.1 L 82.0 133.5 L 84.0 134.0 L 86.0 134.5 L 88.0 135.0 L 90.0 135.6 L 92.0 136.2 L 94.0 136.9 L 96.0 137.7 L 98.0 138.5 L 100.0 139.4 L 102.0 140.4 L 104.0 141.6 L 106.0 142.9 L 108.0 144.3 L 110.0 146.0 L 112.0 147.9 L 114.0 150.2 L 116.0 152.8 L 118.0 156.0 L 120.0 159.9 L 122.0 164.8 L 124.0 171.0 L 126.0 179.3 L 128.0 191.0" fill="none" stroke="#0284c7" stroke-width="2.0"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 145">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.45; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.35; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+  .grid { stroke: #94a3b8; stroke-width: 0.7; stroke-dasharray: 3,3; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style>
+<rect width="260" height="145" fill="#ffffff"/>
+<path d="M 103 115 A 62 62 0 0 1 227 115" class="blue"/>
+<line x1="41.0" y1="115.0" x2="227.0" y2="115.0" class="blue"/>
+<line x1="41.0" y1="115.0" x2="168.4" y2="53.1" class="blue"/>
+<line x1="103.0" y1="115.0" x2="168.4" y2="53.1" class="line"/>
+<line x1="227.0" y1="115.0" x2="114.2" y2="79.4" class="line"/>
+<line x1="134.0" y1="85.7" x2="134.0" y2="115.0" class="accent"/>
+<line x1="134.0" y1="85.7" x2="165.0" y2="115.0" class="accent"/>
+<line x1="103.0" y1="115.0" x2="114.2" y2="79.4" class="dash"/>
+<circle cx="41.0" cy="115.0" r="2.1" class="pt"/>
+<circle cx="103.0" cy="115.0" r="2.1" class="pt"/>
+<circle cx="134.0" cy="115.0" r="2.1" class="pt"/>
+<circle cx="165.0" cy="115.0" r="2.1" class="pt"/>
+<circle cx="227.0" cy="115.0" r="2.1" class="pt"/>
+<circle cx="114.2" cy="79.4" r="2.1" class="pt"/>
+<circle cx="168.4" cy="53.1" r="2.1" class="pt"/>
+<circle cx="134.0" cy="85.7" r="2.1" class="pt"/>
+<text x="31.0" y="129.0" class="lbl">M</text>
+<text x="95.0" y="129.0" class="lbl">A</text>
+<text x="130.0" y="129.0" class="lbl">E</text>
+<text x="161.0" y="129.0" class="lbl">O</text>
+<text x="233.0" y="119.0" class="lbl">B</text>
+<text x="100.2" y="75.4" class="lbl">C</text>
+<text x="172.4" y="48.1" class="lbl">D</text>
+<text x="138.0" y="79.7" class="lbl">I</text>
+</svg>

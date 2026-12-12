@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 270" width="330" height="270">
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.8; fill: none; stroke-linecap: round; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .curve { stroke: #0f4c81; stroke-width: 2.2; fill: none; stroke-linecap: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #1e3a5f; stroke-width: 1.6; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-style: italic; font-size: 16px; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect width="330" height="270" fill="#ffffff"/>
+  <circle cx="155.0" cy="157.9" r="92.9" class="aux"/>
+  <circle cx="137.7" cy="129.6" r="66.9" class="aux"/>
+  <polygon points="155.0,65.0 75.0,205.0 235.0,205.0" class="line"/>
+  <polygon points="155.0,65.0 73.3,147.5 184.5,177.3" class="line"/>
+  <line x1="75.0" y1="205.0" x2="184.5" y2="177.3" class="accent"/>
+  <line x1="235.0" y1="205.0" x2="73.3" y2="147.5" class="accent"/>
+  <line x1="168.5" y1="181.3" x2="155.0" y2="65.0" class="aux"/>
+  <line x1="168.5" y1="181.3" x2="72.3" y2="115.6" class="aux"/>
+  <circle cx="155.0" cy="65.0" r="2.7" class="pt"/>
+  <text x="159.0" y="57.0" class="lbl">A</text>
+  <circle cx="75.0" cy="205.0" r="2.7" class="pt"/>
+  <text x="59.0" y="217.0" class="lbl">B</text>
+  <circle cx="235.0" cy="205.0" r="2.7" class="pt"/>
+  <text x="243.0" y="217.0" class="lbl">C</text>
+  <circle cx="73.3" cy="147.5" r="2.7" class="pt"/>
+  <text x="53.3" y="151.5" class="lbl">B'</text>
+  <circle cx="184.5" cy="177.3" r="2.7" class="pt"/>
+  <text x="192.5" y="181.3" class="lbl">C'</text>
+  <circle cx="72.3" cy="115.6" r="2.7" class="pt"/>
+  <text x="54.3" y="111.6" class="lbl">K</text>
+  <circle cx="168.5" cy="181.3" r="2.7" class="pt"/>
+  <text x="172.5" y="197.3" class="lbl">M</text>
+
+</svg>

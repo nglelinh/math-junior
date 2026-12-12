@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 245" width="320" height="245">
+<rect width="320" height="245" fill="#ffffff"/>
+<style>text{font-family:serif;font-size:13px;fill:#111;font-style:italic;}text.rm{font-style:normal;font-size:12px;}.axis{stroke:#222;stroke-width:1.2;fill:none;}.curve{stroke:#1d4ed8;stroke-width:2;fill:none;}.curve2{stroke:#dc2626;stroke-width:1.6;fill:none;stroke-dasharray:5,3;}.geo{stroke:#111;stroke-width:1.4;fill:none;}.aux{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4,3;}.pt{fill:#111;}</style>
+<polyline points="125.0,30.0 80.0,155.0 220.0,155.0 125.0,30.0" class="geo"/>
+<circle cx="137.9" cy="114.3" r="40.7" class="geo"/>
+<polyline points="137.9,155.0 170.3,89.7 99.6,100.5 137.9,155.0" class="geo"/>
+<line x1="80.0" y1="155.0" x2="60.4" y2="209.5" class="geo"/>
+<line x1="220.0" y1="155.0" x2="269.7" y2="220.3" class="geo"/>
+<line x1="60.4" y1="209.5" x2="269.7" y2="220.3" class="geo"/>
+<line x1="137.9" y1="155.0" x2="60.4" y2="209.5" class="aux"/>
+<line x1="137.9" y1="155.0" x2="269.7" y2="220.3" class="aux"/>
+<line x1="128.9" y1="96.0" x2="147.0" y2="214.0" class="geo"/>
+<circle cx="125.0" cy="30.0" r="2.3" class="pt"/>
+<circle cx="80.0" cy="155.0" r="2.3" class="pt"/>
+<circle cx="220.0" cy="155.0" r="2.3" class="pt"/>
+<circle cx="137.9" cy="155.0" r="2.3" class="pt"/>
+<circle cx="170.3" cy="89.7" r="2.3" class="pt"/>
+<circle cx="99.6" cy="100.5" r="2.3" class="pt"/>
+<circle cx="60.4" cy="209.5" r="2.3" class="pt"/>
+<circle cx="269.7" cy="220.3" r="2.3" class="pt"/>
+<circle cx="128.9" cy="96.0" r="2.3" class="pt"/>
+<circle cx="147.0" cy="214.0" r="2.3" class="pt"/>
+<text x="122.0" y="22.0">A</text>
+<text x="66.0" y="159.0">B</text>
+<text x="226.0" y="153.0">C</text>
+<text x="127.9" y="168.0">D</text>
+<text x="176.3" y="86.7">E</text>
+<text x="86.6" y="98.5">F</text>
+<text x="46.4" y="221.5">M</text>
+<text x="275.7" y="232.3">N</text>
+<text x="120.9" y="90.0">H</text>
+<text x="144.0" y="228.0">G</text>
+</svg>

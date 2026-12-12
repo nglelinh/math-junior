@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 240" width="330" height="240">
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 2; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; }
+    .shade { fill: #cbd5e1; fill-opacity: 0.55; stroke: #334155; stroke-width: 1.4; }
+    .shade-blue { fill: #93c5fd; fill-opacity: 0.45; stroke: #1d4ed8; stroke-width: 1.5; }
+    .shade-warm { fill: #fca5a5; fill-opacity: 0.35; stroke: #b91c1c; stroke-width: 1.5; }
+    .pt { fill: #0f172a; }
+    text { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+    .it { font-style: italic; }
+    .sm { font-size: 12px; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="330" height="240" fill="#ffffff"/>
+  <path d="M 85.0 72.5 L 89.0 70.8 L 93.0 69.2 L 97.0 67.6 L 101.0 66.2 L 105.0 64.8 L 109.0 63.6 L 113.0 62.4 L 117.0 61.3 L 121.0 60.3 L 125.0 59.4 L 129.0 58.5 L 133.0 57.8 L 137.0 57.1 L 141.0 56.6 L 145.0 56.1 L 149.0 55.7 L 153.0 55.4 L 157.0 55.2 L 161.0 55.0 L 165.0 55.0 L 169.0 55.0 L 173.0 55.2 L 177.0 55.4 L 181.0 55.7 L 185.0 56.1 L 189.0 56.6 L 193.0 57.1 L 197.0 57.8 L 201.0 58.5 L 205.0 59.4 L 209.0 60.3 L 213.0 61.3 L 217.0 62.4 L 221.0 63.6 L 225.0 64.8 L 229.0 66.2 L 233.0 67.6 L 237.0 69.2 L 241.0 70.8 L 245.0 72.5 L 245.0 177.5 L 241.0 179.2 L 237.0 180.8 L 233.0 182.4 L 229.0 183.8 L 225.0 185.2 L 221.0 186.4 L 217.0 187.6 L 213.0 188.7 L 209.0 189.7 L 205.0 190.6 L 201.0 191.5 L 197.0 192.2 L 193.0 192.9 L 189.0 193.4 L 185.0 193.9 L 181.0 194.3 L 177.0 194.6 L 173.0 194.8 L 169.0 195.0 L 165.0 195.0 L 161.0 195.0 L 157.0 194.8 L 153.0 194.6 L 149.0 194.3 L 145.0 193.9 L 141.0 193.4 L 137.0 192.9 L 133.0 192.2 L 129.0 191.5 L 125.0 190.6 L 121.0 189.7 L 117.0 188.7 L 113.0 187.6 L 109.0 186.4 L 105.0 185.2 L 101.0 183.8 L 97.0 182.4 L 93.0 180.8 L 89.0 179.2 L 85.0 177.5 Z" class="shade"/>
+  <line x1="40" y1="125" x2="295" y2="125" class="axis" marker-end="url(#arr)"/>
+  <line x1="165" y1="225" x2="165" y2="25" class="axis" marker-end="url(#arr)"/>
+  <circle cx="165.0" cy="55.0" r="2.6" class="pt"/>
+  <circle cx="245.0" cy="72.5" r="2.6" class="pt"/>
+  <text x="302.0" y="129.0" class="it" text-anchor="middle">x</text>
+  <text x="153.0" y="32.0" class="it" text-anchor="middle">y</text>
+  <text x="155.0" y="141.0" class="it" text-anchor="middle">O</text>
+  <text x="177.0" y="49.0" class="it" text-anchor="middle">S</text>
+  <text x="257.0" y="68.5" class="it" text-anchor="middle">A</text>
+  <text x="143.0" y="90.0" class="sm" text-anchor="middle">0,4 m</text>
+  <text x="205.0" y="141.0" class="sm" text-anchor="middle">0,5 m</text>
+  <text x="269.0" y="98.8" class="sm" text-anchor="middle">0,3 m</text>
+</svg>

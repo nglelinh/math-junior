@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" width="280" height="240">
+  <rect width="280" height="240" fill="#ffffff"/>
+  <!-- Vertices: Top(140,38), BL(42,202), BR(238,202), MidL(91,120), MidR(189,120), MidB(140,202), Center(140,120) -->
+  <g stroke="#1e293b" stroke-width="1.6" fill="none">
+    <line x1="140" y1="38" x2="42" y2="202"/>
+    <line x1="140" y1="38" x2="238" y2="202"/>
+    <line x1="42" y1="202" x2="238" y2="202"/>
+    <line x1="140" y1="38" x2="140" y2="202"/>
+    <line x1="91" y1="120" x2="189" y2="120"/>
+  </g>
+  <g fill="#f8fafc" stroke="#1e293b" stroke-width="1.8">
+    <circle cx="140" cy="38" r="20"/>
+    <circle cx="91" cy="120" r="20"/>
+    <circle cx="140" cy="120" r="20" fill="#eff6ff" stroke="#2563eb"/>
+    <circle cx="189" cy="120" r="20"/>
+    <circle cx="42" cy="202" r="20"/>
+    <circle cx="140" cy="202" r="20"/>
+    <circle cx="238" cy="202" r="20"/>
+  </g>
+</svg>

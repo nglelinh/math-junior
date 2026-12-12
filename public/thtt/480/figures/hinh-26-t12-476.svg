@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 215" width="290" height="215">
+  <rect width="290" height="215" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c2185b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-thin { stroke: #c2185b; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-green { fill: #16a34a; fill-opacity: 0.85; stroke: #14532d; stroke-width: 1.2; }
+    .fill-pink { fill: #fce7f3; fill-opacity: 0.55; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+    .wtxt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #ffffff; font-weight: bold; }
+    .sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+
+
+  <!-- G=(35,185), B=(110,185), D=(138,185), C=(250,185), A=(138,85), H=(138,32) -->
+  <line x1="35" y1="185" x2="250" y2="185" class="accent"/>
+  <polygon points="110,185 250,185 138,85" class="accent"/>
+  <line x1="138" y1="32" x2="138" y2="185" class="accent"/>
+  <!-- Line AG extended to K=(175,52) -->
+  <line x1="35" y1="185" x2="175" y2="52" class="accent"/>
+  <!-- Line CK through H=(138,32) -->
+  <line x1="250" y1="185" x2="138" y2="32" class="accent"/>
+  <!-- F on AB=(120,145), E on AC=(160,105) approx, line EF to G=(35,185) -->
+  <line x1="35" y1="185" x2="165" y2="112" class="accent-thin"/>
+  <line x1="110" y1="185" x2="165" y2="112" class="accent-thin"/>
+  <line x1="250" y1="185" x2="120" y2="145" class="accent-thin"/>
+  <line x1="138" y1="32" x2="120" y2="145" class="accent-thin"/>
+  <text x="22" y="190" class="lbl">G</text>
+  <text x="104" y="201" class="lbl">B</text>
+  <text x="134" y="201" class="lbl">D</text>
+  <text x="255" y="190" class="lbl">C</text>
+  <text x="142" y="92" class="lbl">A</text>
+  <text x="134" y="25" class="lbl">H</text>
+  <text x="176" y="48" class="lbl">K</text>
+  <text x="166" y="106" class="lbl">E</text>
+  <text x="106" y="148" class="lbl">F</text>
+  <text x="122" y="76" class="sm">L</text>
+  <text x="115" y="112" class="sm">M</text>
+  <text x="152" y="42" class="sm">N</text>
+
+</svg>

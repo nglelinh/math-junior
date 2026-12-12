@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <style>
+    text { font-family: 'Times New Roman', serif; font-size: 11px; fill: #111; }
+    .math { font-style: italic; font-size: 13px; }
+    .grid { stroke: #ccc; stroke-width: 0.7; }
+    .axis { stroke: #111; stroke-width: 1.5; }
+    .graph { stroke: #0a4b8f; stroke-width: 2; fill: none; }
+    .graph2 { stroke: #b02a2a; stroke-width: 2; fill: none; }
+  </style>
+  <!-- Origin O=(160, 155), scale: 16px per unit -->
+  <!-- x from -8 to +6, y from -6 to +7 -->
+  <!-- Grid lines -->
+  <g class="grid">
+    <!-- vertical x=-8..6 -->
+    <line x1="32" y1="35" x2="32" y2="251"/>
+    <line x1="64" y1="35" x2="64" y2="251"/>
+    <line x1="96" y1="35" x2="96" y2="251"/>
+    <line x1="128" y1="35" x2="128" y2="251"/>
+    <line x1="192" y1="35" x2="192" y2="251"/>
+    <line x1="224" y1="35" x2="224" y2="251"/>
+    <line x1="256" y1="35" x2="256" y2="251"/>
+    <!-- horizontal y=-6..6 -->
+    <line x1="32" y1="59" x2="256" y2="59"/>
+    <line x1="32" y1="91" x2="256" y2="91"/>
+    <line x1="32" y1="123" x2="256" y2="123"/>
+    <line x1="32" y1="187" x2="256" y2="187"/>
+    <line x1="32" y1="219" x2="256" y2="219"/>
+    <line x1="32" y1="251" x2="256" y2="251"/>
+  </g>
+  <!-- Axes -->
+  <line x1="28" y1="155" x2="266" y2="155" class="axis"/>
+  <polygon points="266,155 258,151 258,159" fill="#111"/>
+  <line x1="160" y1="254" x2="160" y2="26" class="axis"/>
+  <polygon points="160,26 156,34 164,34" fill="#111"/>
+  <!-- y = f(x): (-1,-3)->(144,203), (1,-1)->(176,171), (3,3)->(208,107), (5,3)->(240,107) -->
+  <polyline points="144,203 176,171 208,107 240,107" class="graph"/>
+  <!-- y = g(x) = 2f(x+6): (-7,-6)->(48,251), (-5,-2)->(80,187), (-3,6)->(112,59), (-1,6)->(144,59) -->
+  <polyline points="48,251 80,187 112,59 144,59" class="graph2"/>
+  <!-- Labels -->
+  <text x="164" y="24" class="math">y</text>
+  <text x="268" y="159" class="math">x</text>
+  <text x="150" y="167">0</text>
+  <text x="188" y="167">2</text>
+  <text x="220" y="167">4</text>
+  <text x="252" y="167">6</text>
+  <text x="122" y="167">-2</text>
+  <text x="90" y="167">-4</text>
+  <text x="58" y="167">-6</text>
+  <text x="26" y="167">-8</text>
+  <text x="164" y="126">2</text>
+  <text x="164" y="94">4</text>
+  <text x="164" y="62">6</text>
+  <text x="164" y="190">-2</text>
+  <text x="164" y="222">-4</text>
+  <text x="164" y="254">-6</text>
+  <text x="64" y="114" class="math">y = g(x)</text>
+  <text x="200" y="143" class="math">y = f(x)</text>
+</svg>

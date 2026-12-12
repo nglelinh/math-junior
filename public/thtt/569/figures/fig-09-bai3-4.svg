@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250">
+  <rect width="560" height="250" fill="#ffffff"/>
+  <!-- Bai 3 -->
+  <g transform="translate(15,10)">
+    <polygon points="100,18 45,135 215,135" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="115" cy="96" r="39" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+    <circle cx="130" cy="140" r="85" fill="none" stroke="#1d4ed8" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <line x1="100" y1="18" x2="175" y2="215" stroke="#059669" stroke-width="1.2"/>
+    <line x1="45" y1="135" x2="175" y2="215" stroke="#94a3b8" stroke-width="1.1"/>
+    <line x1="215" y1="135" x2="175" y2="215" stroke="#94a3b8" stroke-width="1.1"/>
+    <circle cx="115" cy="96" r="2.2" fill="#0f172a"/>
+    <circle cx="145" cy="175" r="2.4" fill="#dc2626"/>
+    <text x="96" y="13" font-family="serif" font-style="italic" font-size="13">A</text>
+    <text x="30" y="140" font-family="serif" font-style="italic" font-size="13">B</text>
+    <text x="220" y="140" font-family="serif" font-style="italic" font-size="13">C</text>
+    <text x="108" y="92" font-family="serif" font-style="italic" font-size="12">I</text>
+    <text x="110" y="149" font-family="serif" font-style="italic" font-size="12">D</text>
+    <text x="150" y="182" font-family="serif" font-style="italic" font-size="12">P</text>
+    <text x="178" y="224" font-family="serif" font-style="italic" font-size="12">J</text>
+    <text x="130" y="238" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Bài 3 (Sơn La 2021–2022)</text>
+  </g>
+  <!-- Bai 4 -->
+  <g transform="translate(295,10)">
+    <circle cx="120" cy="108" r="88" fill="none" stroke="#1d4ed8" stroke-width="1.4"/>
+    <polygon points="82,28 42,148 202,148" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="82" y1="28" x2="82" y2="148" stroke="#059669" stroke-width="1.2"/>
+    <line x1="82" y1="28" x2="155" y2="215" stroke="#dc2626" stroke-width="1.2"/>
+    <line x1="120" y1="108" x2="120" y2="196" stroke="#94a3b8" stroke-width="1.1"/>
+    <circle cx="120" cy="158" r="38" fill="none" stroke="#7c3aed" stroke-width="1.2"/>
+    <text x="76" y="22" font-family="serif" font-style="italic" font-size="13">A</text>
+    <text x="27" y="154" font-family="serif" font-style="italic" font-size="13">B</text>
+    <text x="207" y="154" font-family="serif" font-style="italic" font-size="13">C</text>
+    <text x="76" y="162" font-family="serif" font-style="italic" font-size="12">H</text>
+    <text x="124" y="106" font-family="serif" font-style="italic" font-size="12">O</text>
+    <text x="122" y="208" font-family="serif" font-style="italic" font-size="12">J</text>
+    <text x="158" y="222" font-family="serif" font-style="italic" font-size="12">Ia</text>
+    <text x="120" y="238" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Bài 4 (Kiên Giang 2024–2025)</text>
+  </g>
+</svg>

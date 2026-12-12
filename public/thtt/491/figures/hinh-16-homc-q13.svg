@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170" width="240" height="170">
+  <rect width="240" height="170" rx="8" fill="#ffffff"/>
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+    .lbl { font-style: italic; font-weight: 600; }
+    .num { font-style: normal; font-size: 12px; }
+    .line { stroke: #0f4c81; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .acc { stroke: #be123c; stroke-width: 1.6; fill: none; }
+    .axis { stroke: #334155; stroke-width: 1.3; fill: none; }
+    .pt { fill: #0f4c81; }
+  </style>
+  <line x1="30.0" y1="25.0" x2="30.0" y2="145.0" class="aux"/>
+  <line x1="66.0" y1="25.0" x2="66.0" y2="145.0" class="aux"/>
+  <line x1="102.0" y1="25.0" x2="102.0" y2="145.0" class="aux"/>
+  <line x1="138.0" y1="25.0" x2="138.0" y2="145.0" class="aux"/>
+  <line x1="174.0" y1="25.0" x2="174.0" y2="145.0" class="aux"/>
+  <line x1="210.0" y1="25.0" x2="210.0" y2="145.0" class="aux"/>
+  <line x1="30.0" y1="25.0" x2="210.0" y2="25.0" class="aux"/>
+  <line x1="30.0" y1="55.0" x2="210.0" y2="55.0" class="aux"/>
+  <line x1="30.0" y1="85.0" x2="210.0" y2="85.0" class="aux"/>
+  <line x1="30.0" y1="115.0" x2="210.0" y2="115.0" class="aux"/>
+  <line x1="30.0" y1="145.0" x2="210.0" y2="145.0" class="aux"/>
+  <text x="110" y="45" class="num">...</text>
+  <text x="110" y="135" class="num">...</text>
+
+</svg>

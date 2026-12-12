@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <style>
+    .solid { stroke: #1e293b; stroke-width: 1.7; fill: none; }
+    .accent { stroke: #2563eb; stroke-width: 1.4; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: serif; font-style: italic; font-size: 15px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- B(45,185), C(325,185), A(115,35), D(200,185) -->
+  <!-- I on angle bisector of B and DI||AC: slope AC = (185-35)/(325-115)=150/210=5/7 -->
+  <!-- Place I(135,138), M = AI cap BC = (145,185) (roughly midpoint of BD=(122.5,185)) -->
+  <!-- Let's compute exact clean geometry: B(40,185), A(105,35), C(320,185). AB = sqrt(65^2+150^2)=163.5. D = C - (163.5,0) = (156.5, 185). M = midpoint BD = (98.25, 185). -->
+  <!-- Line AM: A(105,35) to M(98.25,185). Line DI || AC through D(156.5,185), dir AC = (215,150) => I = AM cap DI -->
+  <!-- Wait: t from A to M: x = 105 - 6.75t, y = 35 + 150t. Line DI: (y-185)/(x-156.5) = 150/215 = 30/43 => 43(150t-150) = 30(105-6.75t-156.5) => 6450t - 6450 = -1545 - 202.5t => 6652.5t = 4905 => t = 0.7373 -->
+  <!-- I = (100.0, 145.6). H = (100.0, 185). PQ || BC at y=145.6: P on AB: t_ab = (145.6-35)/150 = 0.7373 => P = (57.1, 145.6). Q on AD: t_ad = 0.7373 => Q = (105 + 0.7373*51.5, 145.6) = (143.0, 145.6). -->
+  <!-- E = foot of H(100,185) on AB: vec AB=(-65,150), len2=26725. vec BH=(60,0). proj = (60*65)/26725? vec BA=(65,-150), BH.BA=3900 => E = B + (3900/26725)*(65,-150) = (49.5, 163.1) -->
+  <!-- F = foot of H(100,185) on AD: vec DA=(-51.5,-150), len2=25152. vec DH=(-56.5,0). DH.DA=2909.75 => F = D + (2909.75/25152)*(-51.5,-150) = (150.5, 167.6) -->
+  <!-- Main triangle ABC -->
+  <polygon points="105,35 40,185 320,185" class="solid"/>
+  <!-- AD, AM, DI, BI -->
+  <line x1="105" y1="35" x2="156.5" y2="185" class="solid"/>
+  <line x1="105" y1="35" x2="98.3" y2="185" class="solid"/>
+  <line x1="156.5" y1="185" x2="100" y2="145.6" class="solid"/>
+  <line x1="40" y1="185" x2="100" y2="145.6" class="solid"/>
+  <!-- PQ || BC, IH, HE, HF, EI, FI -->
+  <line x1="57.1" y1="145.6" x2="143.0" y2="145.6" class="accent"/>
+  <line x1="100" y1="145.6" x2="100" y2="185" class="accent"/>
+  <line x1="100" y1="185" x2="49.5" y2="163.1" class="red"/>
+  <line x1="100" y1="185" x2="150.5" y2="167.6" class="red"/>
+  <line x1="100" y1="145.6" x2="49.5" y2="163.1" class="red"/>
+  <line x1="100" y1="145.6" x2="150.5" y2="167.6" class="red"/>
+  <!-- Points -->
+  <circle cx="105" cy="35" r="2.6" class="pt"/>
+  <circle cx="40" cy="185" r="2.6" class="pt"/>
+  <circle cx="320" cy="185" r="2.6" class="pt"/>
+  <circle cx="156.5" cy="185" r="2.6" class="pt"/>
+  <circle cx="98.3" cy="185" r="2.6" class="pt"/>
+  <circle cx="100" cy="145.6" r="2.6" class="pt"/>
+  <circle cx="100" cy="185" r="2.6" class="pt"/>
+  <circle cx="57.1" cy="145.6" r="2.6" class="pt"/>
+  <circle cx="143.0" cy="145.6" r="2.6" class="pt"/>
+  <circle cx="49.5" cy="163.1" r="2.6" class="pt"/>
+  <circle cx="150.5" cy="167.6" r="2.6" class="pt"/>
+  <!-- Labels -->
+  <text x="102" y="25" class="lbl">A</text>
+  <text x="24" y="198" class="lbl">B</text>
+  <text x="325" y="198" class="lbl">C</text>
+  <text x="155" y="203" class="lbl">D</text>
+  <text x="80" y="203" class="lbl">M</text>
+  <text x="103" y="203" class="lbl">H</text>
+  <text x="104" y="138" class="lbl">I</text>
+  <text x="41" y="146" class="lbl">P</text>
+  <text x="148" y="144" class="lbl">Q</text>
+  <text x="32" y="166" class="lbl">E</text>
+  <text x="157" y="172" class="lbl">F</text>
+</svg>

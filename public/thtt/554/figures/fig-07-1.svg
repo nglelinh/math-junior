@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 230" width="330" height="230" style="background:#ffffff;font-family:serif">
+<style>text{font-size:14px;fill:#111;font-style:italic}.rm{font-style:normal;font-size:13px}.s{stroke:#1b3a5c;stroke-width:1.6;fill:none}.thin{stroke:#4a6b8a;stroke-width:1.1;fill:none}.dash{stroke:#4a6b8a;stroke-width:1.2;stroke-dasharray:5,4;fill:none}.accent{stroke:#c0392b;stroke-width:1.8;fill:none}.dot{fill:#1b3a5c}</style>
+<circle cx="225" cy="130" r="75" class="s"/>
+<polygon points="60.0,118.0 200.0,59.0 225.0,130.0" class="s" style="fill:none"/>
+<line x1="150.2" y1="124.6" x2="200.0" y2="59.0" class="accent"/>
+<line x1="150.2" y1="124.6" x2="118.0" y2="92.0" class="thin"/>
+<line x1="150.2" y1="124.6" x2="212.0" y2="93.0" class="thin"/>
+<circle cx="225.0" cy="130.0" r="2.6" class="dot"/><text x="233.0" y="136.0">O</text>
+<circle cx="60.0" cy="118.0" r="2.6" class="dot"/><text x="44.0" y="122.0">A</text>
+<circle cx="200.0" cy="59.0" r="2.6" class="dot"/><text x="198.0" y="49.0">B</text>
+<circle cx="150.2" cy="124.6" r="2.6" class="dot"/><text x="140.2" y="140.6">I</text>
+<circle cx="118.0" cy="92.0" r="2.6" class="dot"/><text x="108.0" y="84.0">E</text>
+<circle cx="212.0" cy="93.0" r="2.6" class="dot"/><text x="220.0" y="89.0">F</text>
+<text x="95" y="135" class="rm">√5</text>
+<text x="174" y="102" class="rm">3</text>
+</svg>

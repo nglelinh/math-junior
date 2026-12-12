@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290" width="360" height="290" font-family="serif" font-size="14">
+<rect width="360" height="290" fill="#ffffff"/>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+  </marker>
+  <pattern id="hatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#64748b" stroke-width="1"/>
+  </pattern>
+</defs>
+<line x1="180.0" y1="45.0" x2="140.0" y2="175.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="140.0" y1="175.0" x2="225.0" y2="200.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="225.0" y1="200.0" x2="180.0" y2="45.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="180.0" y1="45.0" x2="283.4" y2="133.4" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="180.0" y1="45.0" x2="55.6" y2="147.9" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="283.4" y1="133.4" x2="55.6" y2="147.9" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="180.0" y1="45.0" x2="163.5" y2="252.2" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="140.0" y1="175.0" x2="163.5" y2="252.2" stroke="#64748b" stroke-width="1.1"/>
+<line x1="140.0" y1="175.0" x2="283.4" y2="133.4" stroke="#64748b" stroke-width="1.0" stroke-dasharray="3,3"/>
+<circle cx="180.0" cy="45.0" r="2.6" fill="#0f172a"/><text x="184.0" y="37.0" fill="#0f172a" font-style="italic">A</text>
+<circle cx="140.0" cy="175.0" r="2.6" fill="#0f172a"/><text x="125.0" y="181.0" fill="#0f172a" font-style="italic">B</text>
+<circle cx="225.0" cy="200.0" r="2.6" fill="#0f172a"/><text x="231.0" y="210.0" fill="#0f172a" font-style="italic">C</text>
+<circle cx="201.5" cy="122.8" r="2.6" fill="#0f172a"/><text x="207.5" y="120.8" fill="#0f172a" font-style="italic">O</text>
+<circle cx="163.5" cy="252.2" r="2.6" fill="#0f172a"/><text x="167.5" y="266.2" fill="#0f172a" font-style="italic">O_a</text>
+<circle cx="283.4" cy="133.4" r="2.6" fill="#0f172a"/><text x="289.4" y="137.4" fill="#0f172a" font-style="italic">B₁</text>
+<circle cx="55.6" cy="147.9" r="2.6" fill="#0f172a"/><text x="37.6" y="151.9" fill="#0f172a" font-style="italic">C₁</text>
+<circle cx="170.8" cy="160.5" r="2.6" fill="#0f172a"/><text x="176.8" y="156.5" fill="#0f172a" font-style="italic">K</text>
+</svg>

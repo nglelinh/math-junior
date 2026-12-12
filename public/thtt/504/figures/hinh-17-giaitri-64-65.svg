@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200">
+  <style>
+    .grid { stroke: #cbd5e1; stroke-width: 0.7; fill: none; }
+    .box { stroke: #1e293b; stroke-width: 1.8; fill: none; }
+    .p1 { fill: #bfdbfe; stroke: #1d4ed8; stroke-width: 1.5; }
+    .p2 { fill: #bbf7d0; stroke: #15803d; stroke-width: 1.5; }
+    .p3 { fill: #fde68a; stroke: #b45309; stroke-width: 1.5; }
+    .p4 { fill: #fecdd3; stroke: #be123c; stroke-width: 1.5; }
+    .num { font-family: serif; font-size: 13px; fill: #0f172a; }
+    .cap { font-family: serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+  </style>
+  <!-- Panel a): 8x8 square, unit = 14px -> 112x112 at (30, 35) -->
+  <rect x="30" y="35" width="112" height="112" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- 8x8 grid -->
+  <path d="M44,35 v112 M58,35 v112 M72,35 v112 M86,35 v112 M100,35 v112 M114,35 v112 M128,35 v112 M30,49 h112 M30,63 h112 M30,77 h112 M30,91 h112 M30,105 h112 M30,119 h112 M30,133 h112" class="grid"/>
+  <text x="16" y="95" class="num">8</text>
+  <text x="82" y="164" class="num">8</text>
+  <text x="80" y="186" class="cap">a)</text>
+
+  <!-- Panel b): 8x8 square cut into 2 right triangles (3x8) and 2 right trapezoids (5x(3,5)) at (185, 35) -->
+  <!-- Top 3 rows: two 3x8 triangles split along diagonal (185,35)-(297,77) -->
+  <polygon points="185,35 297,35 297,77" class="p1"/>
+  <polygon points="185,35 185,77 297,77" class="p2"/>
+  <!-- Bottom 5 rows: y=77..147, split along line from (227,147) to (255,77) => bases 3 & 5 -->
+  <polygon points="185,77 255,77 227,147 185,147" class="p3"/>
+  <polygon points="255,77 297,77 297,147 227,147" class="p4"/>
+  <rect x="185" y="35" width="112" height="112" class="box"/>
+  <text x="238" y="28" class="num">8</text>
+  <text x="303" y="60" class="num">3</text>
+  <text x="303" y="116" class="num">5</text>
+  <text x="203" y="164" class="num">3</text>
+  <text x="260" y="164" class="num">5</text>
+  <text x="235" y="186" class="cap">b)</text>
+
+  <!-- Panel c): 5x13 rectangle at (375, 56), unit=16px => 208x80 -->
+  <!-- Top-left triangle 8x3: (375,56)-(503,56)-(503,104) -> wait: 8x3 slopes 3/8, trapezoid slopes 2/5 -->
+  <!-- Draw apparent 13x5 rectangle: width=208 (13*16), height=80 (5*16) -->
+  <!-- Top-left triangle (8x3): (375,56), (503,56), (503,104) -->
+  <polygon points="375,56 503,56 503,104" class="p1"/>
+  <!-- Top-right trapezoid (bases 3 and 5, height 5): (503,56), (583,56), (583,136), (503,104) -->
+  <polygon points="503,56 583,56 583,136 503,104" class="p4"/>
+  <!-- Bottom-left trapezoid (bases 5 and 3, height 5): (375,56), (455,88), (455,136), (375,136) -->
+  <polygon points="375,56 455,88 455,136 375,136" class="p3"/>
+  <!-- Bottom-right triangle (8x3): (455,88), (583,136), (455,136) -->
+  <polygon points="455,88 583,136 455,136" class="p2"/>
+  <!-- Tiny gap rhombus in the middle highlighted -->
+  <polygon points="375,56 503,104 583,136 455,88" fill="#ffffff" stroke="#dc2626" stroke-width="0.9"/>
+  <rect x="375" y="56" width="208" height="80" class="box"/>
+  <text x="435" y="48" class="num">8</text>
+  <text x="539" y="48" class="num">5</text>
+  <text x="412" y="154" class="num">5</text>
+  <text x="515" y="154" class="num">8</text>
+  <text x="360" y="100" class="num">5</text>
+  <text x="590" y="100" class="num">5</text>
+  <text x="472" y="186" class="cap">c)</text>
+</svg>

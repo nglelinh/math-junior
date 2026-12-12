@@ -5,7 +5,7 @@ slug: "13-nhieu-cach-giai-cho-mot-bai-toan-23"
 section: "Nhiều cách giải cho một bài toán"
 author: "Đậu Công Nho – Lê Mai – Phan Đình Ánh"
 issue: 502
-month: 4
+month: "04"
 year: 2019
 magazine_pages: "44–45"
 lang: vi

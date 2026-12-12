@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" width="220" height="210">
+  <rect width="220" height="210" fill="#ffffff"/>
+  <line x1="133.35" y1="28.79" x2="40.44" y2="161.49" stroke="#1e293b" stroke-width="1.35"/>
+  <text x="36.32" y="153.66" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">a</text>
+  <line x1="126.99" y1="25.33" x2="66.30" y2="175.53" stroke="#1e293b" stroke-width="1.35"/>
+  <text x="59.80" y="166.41" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">c</text>
+  <line x1="112.21" y1="23.12" x2="126.33" y2="184.51" stroke="#1e293b" stroke-width="1.35"/>
+  <text x="114.28" y="174.55" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">d</text>
+  <line x1="105.11" y1="24.57" x2="155.17" y2="178.64" stroke="#1e293b" stroke-width="1.35"/>
+  <text x="162.46" y="169.22" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">b</text>
+  <circle cx="115.00" cy="55.00" r="2.5" fill="#0f172a"/>
+  <text x="102.00" y="52.00" font-family="Times New Roman, Georgia, serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">O</text>
+</svg>

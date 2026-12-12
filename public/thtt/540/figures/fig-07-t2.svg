@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 260" width="370" height="260">
+  <rect width="370" height="260" fill="#ffffff"/>
+
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .aux  { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .hi   { stroke: #b91c1c; stroke-width: 1.8; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.7; fill: none; }
+    .circ { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .pt   { fill: #0f172a; }
+    .lbl  { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt  { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+
+  <line x1="111.7" y1="175.0" x2="70.0" y2="210.0" class="line"/>
+  <line x1="70.0" y1="210.0" x2="310.0" y2="210.0" class="line"/>
+  <line x1="310.0" y1="210.0" x2="111.7" y2="175.0" class="line"/>
+  <line x1="90.8" y1="192.5" x2="190.0" y2="310.7" class="blue"/>
+  <line x1="310.0" y1="210.0" x2="190.0" y2="310.7" class="blue"/>
+  <line x1="111.7" y1="175.0" x2="190.0" y2="310.7" class="hi"/>
+  <line x1="70.0" y1="210.0" x2="190.0" y2="310.7" class="hi"/>
+  <circle cx="111.7" cy="175.0" r="2.6" class="pt"/>
+  <text x="107.7" y="165.0" class="lbl">A</text>
+  <circle cx="70.0" cy="210.0" r="2.6" class="pt"/>
+  <text x="54.0" y="224.0" class="lbl">B</text>
+  <circle cx="310.0" cy="210.0" r="2.6" class="pt"/>
+  <text x="318.0" y="222.0" class="lbl">C</text>
+  <circle cx="190.0" cy="310.7" r="2.6" class="pt"/>
+  <text x="198.0" y="302.7" class="lbl">D</text>
+  <circle cx="90.8" cy="192.5" r="2.6" class="pt"/>
+  <text x="74.8" y="186.5" class="lbl">M</text>
+  <text x="94.0" y="204.0" class="txt">40°</text>
+  <text x="262.0" y="204.0" class="txt">10°</text>
+
+</svg>

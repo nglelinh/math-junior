@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>
+  <style>.ax{stroke:#1e293b;stroke-width:1.2;fill:none}.par{stroke:#1e293b;stroke-width:1.6;fill:#f1f5f9}.strip{fill:#e11d48;fill-opacity:0.45;stroke:#be123c;stroke-width:1}.lbl{font-family:serif;font-style:italic;font-size:13px;fill:#0f172a}</style>
+  <path d="M 50.0,30.0 L 52.0,38.2 L 54.0,46.1 L 56.0,53.8 L 58.0,61.2 L 60.0,68.5 L 62.0,75.5 L 64.0,82.2 L 66.0,88.7 L 68.0,95.0 L 70.0,101.0 L 72.0,106.8 L 74.0,112.4 L 76.0,117.7 L 78.0,122.8 L 80.0,127.7 L 82.0,132.3 L 84.0,136.6 L 86.0,140.8 L 88.0,144.7 L 90.0,148.4 L 92.0,151.8 L 94.0,155.0 L 96.0,158.0 L 98.0,160.7 L 100.0,163.2 L 102.0,165.4 L 104.0,167.4 L 106.0,169.2 L 108.0,170.7 L 110.0,172.0 L 112.0,173.1 L 114.0,173.9 L 116.0,174.5 L 118.0,174.9 L 120.0,175.0 L 122.0,174.9 L 124.0,174.5 L 126.0,173.9 L 128.0,173.1 L 130.0,172.0 L 132.0,170.7 L 134.0,169.2 L 136.0,167.4 L 138.0,165.4 L 140.0,163.2 L 142.0,160.7 L 144.0,158.0 L 146.0,155.0 L 148.0,151.8 L 150.0,148.4 L 152.0,144.7 L 154.0,140.8 L 156.0,136.6 L 158.0,132.3 L 160.0,127.7 L 162.0,122.8 L 164.0,117.7 L 166.0,112.4 L 168.0,106.8 L 170.0,101.0 L 172.0,95.0 L 174.0,88.7 L 176.0,82.2 L 178.0,75.5 L 180.0,68.5 L 182.0,61.2 L 184.0,53.8 L 186.0,46.1 L 188.0,38.2 L 190.0,30.0 Z" class="par"/>
+  <!-- Strip at x=55 -> y = 70*sqrt(1-55/145) = 55.1 -->
+  <rect x="64.9" y="82" width="110.2" height="7" class="strip"/>
+  <line x1="25" y1="30" x2="215" y2="30" class="ax" marker-end="url(#arr)"/>
+  <line x1="120" y1="15" x2="120" y2="198" class="ax" marker-end="url(#arr)"/>
+  <text x="42" y="22" class="lbl">-a</text><text x="188" y="22" class="lbl">a</text>
+  <text x="210" y="45" class="lbl">y</text><text x="106" y="198" class="lbl">x</text>
+  <text x="108" y="76" class="lbl">l</text><text x="128" y="178" class="lbl">h</text>
+</svg>

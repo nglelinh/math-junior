@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 290" width="320" height="290">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4,4; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: system-ui, sans-serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <circle cx="150" cy="145" r="110" class="line"/>
+  <circle cx="150" cy="145" r="85" class="line"/>
+  <line x1="150" y1="35" x2="150" y2="255" class="line"/>
+  <line x1="150" y1="35" x2="290" y2="35" class="dash"/>
+  <line x1="150" y1="60" x2="220" y2="60" class="line"/>
+  <line x1="150" y1="35" x2="220" y2="60" class="line"/>
+  <line x1="220" y1="60" x2="150" y2="255" class="line"/>
+  <polyline points="150,70 160,70 160,60" class="line"/>
+  <circle cx="150" cy="145" r="2.8" fill="#1e293b"/>
+  <text x="145" y="27" class="lbl">A</text>
+  <text x="133" y="72" class="lbl">B</text>
+  <text x="225" y="58" class="lbl">C</text>
+  <text x="145" y="274" class="lbl">D</text>
+  <text x="133" y="150" class="lbl">O</text>
+  <text x="294" y="39" class="lbl">x</text>
+  <text x="112" y="53" class="txt">1,1 m</text>
+  <text x="168" y="75" class="txt">28,4 m</text>
+</svg>

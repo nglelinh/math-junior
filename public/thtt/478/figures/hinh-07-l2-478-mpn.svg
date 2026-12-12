@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" width="340" height="200">
+<rect width="340" height="200" fill="#ffffff"/>
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-weight: 600; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #0284c7; stroke-width: 2; fill: none; }
+  .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.4; }
+  .pt { fill: #1e293b; }
+</style>
+
+  <polygon points="45,165 295,165 295,65" class="line"/>
+  <rect x="283" y="153" width="12" height="12" class="thin"/>
+  <path d="M90,165 A45,45 0 0,0 86,148" class="thin"/>
+  <text x="97" y="158" class="lbl">α</text>
+  <g transform="translate(175,113) rotate(-21.8)">
+    <rect x="-22" y="-22" width="44" height="22" class="fill-soft"/>
+    <text x="-7" y="-6" class="lbl sm">m</text>
+  </g>
+  <circle cx="295" cy="57" r="9" class="line"/>
+  <line x1="194" y1="95" x2="291" y2="49" class="accent"/>
+  <line x1="304" y1="57" x2="304" y2="120" class="accent"/>
+  <rect x="292" y="120" width="24" height="24" class="fill-soft"/>
+  <text x="297" y="137" class="lbl sm">M</text>
+
+</svg>

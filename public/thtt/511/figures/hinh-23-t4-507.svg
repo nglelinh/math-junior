@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 210" width="270" height="210">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .accent { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+  <rect width="270" height="210" fill="#ffffff"/>
+
+  <polygon points="105,85 85,175 215,175" class="line" fill="#f8fafc"/>
+  <polygon points="105,85 85,175 30,105" class="line"/>
+  <polygon points="105,85 215,175 235,35" class="line"/>
+  <line x1="80" y1="92" x2="222" y2="128" class="accent"/>
+  <line x1="172" y1="175" x2="235" y2="35" class="blue"/>
+  <line x1="178" y1="145" x2="172" y2="175" class="dash"/>
+  <line x1="178" y1="145" x2="235" y2="35" class="dash"/>
+  <circle cx="105" cy="85" r="2.2" class="pt"/><text x="103" y="76" class="lbl">A</text>
+  <circle cx="85" cy="175" r="2.2" class="pt"/><text x="80" y="192" class="lbl">B</text>
+  <circle cx="215" cy="175" r="2.2" class="pt"/><text x="218" y="192" class="lbl">C</text>
+  <circle cx="30" cy="105" r="2.2" class="pt"/><text x="15" y="109" class="lbl">D</text>
+  <circle cx="235" cy="35" r="2.2" class="pt"/><text x="238" y="30" class="lbl">E</text>
+  <circle cx="80" cy="92" r="2.2" class="pt"/><text x="72" y="84" class="lbl">M</text>
+  <circle cx="222" cy="128" r="2.2" class="pt"/><text x="228" y="132" class="lbl">N</text>
+  <circle cx="172" cy="175" r="2.2" class="pt"/><text x="168" y="192" class="lbl">F</text>
+  <circle cx="178" cy="145" r="2.2" class="pt"/><text x="184" y="152" class="lbl">I</text>
+  <circle cx="160" cy="130" r="2.2" class="pt"/><text x="148" y="142" class="lbl">H</text>
+
+</svg>

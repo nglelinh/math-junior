@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210">
+  <style>
+    .ln { stroke: #1a1a1a; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #1a1a1a; stroke-width: 1.3; stroke-dasharray: 4,3; fill: none; }
+    .aux { stroke: #8b2635; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #1a1a1a; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <!-- S(140,25), A(35,135), B(175,135), C(245,180), D(105,180), O(140,157.5), M(105,135), N(175,180) -->
+  <line x1="35" y1="135" x2="105" y2="180" class="ln"/>
+  <line x1="105" y1="180" x2="245" y2="180" class="ln"/>
+  <line x1="245" y1="180" x2="175" y2="135" class="dash"/>
+  <line x1="175" y1="135" x2="35" y2="135" class="dash"/>
+  <!-- Diagonals AC, BD -->
+  <line x1="35" y1="135" x2="245" y2="180" class="dash"/>
+  <line x1="175" y1="135" x2="105" y2="180" class="dash"/>
+  <!-- Pyramid edges -->
+  <line x1="140" y1="25" x2="35" y2="135" class="ln"/>
+  <line x1="140" y1="25" x2="105" y2="180" class="ln"/>
+  <line x1="140" y1="25" x2="245" y2="180" class="ln"/>
+  <line x1="140" y1="25" x2="175" y2="135" class="dash"/>
+  <!-- SO, SM, SN, MN -->
+  <line x1="140" y1="25" x2="140" y2="157.5" class="dash"/>
+  <line x1="140" y1="25" x2="105" y2="135" class="aux" stroke-dasharray="4,3"/>
+  <line x1="140" y1="25" x2="175" y2="180" class="aux"/>
+  <line x1="105" y1="135" x2="175" y2="180" class="aux" stroke-dasharray="4,3"/>
+  <circle cx="140" cy="25" r="2.5" class="pt"/><text x="136" y="18" class="lbl">S</text>
+  <circle cx="35" cy="135" r="2.5" class="pt"/><text x="20" y="140" class="lbl">A</text>
+  <circle cx="175" cy="135" r="2.5" class="pt"/><text x="181" y="133" class="lbl">B</text>
+  <circle cx="245" cy="180" r="2.5" class="pt"/><text x="251" y="185" class="lbl">C</text>
+  <circle cx="105" cy="180" r="2.5" class="pt"/><text x="95" y="196" class="lbl">D</text>
+  <circle cx="140" cy="157.5" r="2.3" class="pt"/><text x="135" y="172" class="lbl">O</text>
+  <circle cx="105" cy="135" r="2.3" class="pt"/><text x="94" y="130" class="lbl">M</text>
+  <circle cx="175" cy="180" r="2.3" class="pt"/><text x="172" y="196" class="lbl">N</text>
+</svg>

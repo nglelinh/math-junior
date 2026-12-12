@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 235" width="330" height="235">
+  <style>
+    .line { stroke: #1a2433; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4b5563; stroke-width: 1.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #4b5563; stroke-width: 1.0; fill: none; stroke-dasharray: 4,3; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .red { stroke: #b91c1c; stroke-width: 1.4; fill: none; }
+    .dot { fill: #1a2433; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111827; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111827; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="136.7" cy="140.0" r="55.0" class="accent"/>
+  <circle cx="83.1" cy="148.5" r="54.3" class="thin"/>
+  <circle cx="214.3" cy="127.7" r="78.6" class="thin"/>
+  <polygon points="120.0,35.0 55.0,195.0 255.0,195.0" class="line"/>
+  <line x1="120.0" y1="35.0" x2="136.7" y2="140.0" class="thin"/>
+  <line x1="55.0" y1="195.0" x2="136.7" y2="140.0" class="thin"/>
+  <line x1="255.0" y1="195.0" x2="136.7" y2="140.0" class="thin"/>
+  <line x1="95.4" y1="95.7" x2="154.8" y2="76.3" class="red"/>
+  <line x1="95.4" y1="95.7" x2="136.7" y2="140.0" class="dash"/>
+  <line x1="154.8" y1="76.3" x2="136.7" y2="140.0" class="dash"/>
+  <circle cx="120.0" cy="35.0" r="2.2" class="dot"/>
+  <text x="116.0" y="27.0" class="lbl">A</text>
+  <circle cx="55.0" cy="195.0" r="2.2" class="dot"/>
+  <text x="41.0" y="207.0" class="lbl">B</text>
+  <circle cx="255.0" cy="195.0" r="2.2" class="dot"/>
+  <text x="261.0" y="207.0" class="lbl">C</text>
+  <circle cx="136.7" cy="140.0" r="2.2" class="dot"/>
+  <text x="141.7" y="150.0" class="lbl">I</text>
+  <circle cx="95.4" cy="95.7" r="2.2" class="dot"/>
+  <text x="79.4" y="93.7" class="lbl">P</text>
+  <circle cx="154.8" cy="76.3" r="2.2" class="dot"/>
+  <text x="160.8" y="72.3" class="lbl">Q</text>
+</svg>

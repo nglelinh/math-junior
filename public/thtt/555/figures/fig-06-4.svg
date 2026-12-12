@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 75" width="380" height="75">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .brace { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .it { font-family: Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <line x1="25" y1="35" x2="355" y2="35" class="line"/>
+  <polygon points="355,35 347,31 347,39" fill="#1e293b"/>
+  <circle cx="25" cy="35" r="3" class="pt"/>
+  <circle cx="115" cy="35" r="3" class="pt"/>
+  <circle cx="145" cy="35" r="3" class="pt"/>
+  <circle cx="265" cy="35" r="3" class="pt"/>
+  <circle cx="295" cy="35" r="3" class="pt"/>
+  <text x="20" y="55" class="lbl">O</text>
+  <text x="110" y="23" class="lbl">B</text>
+  <text x="140" y="23" class="lbl">B'</text>
+  <text x="259" y="23" class="lbl">C'</text>
+  <text x="291" y="23" class="lbl">C</text>
+  <text x="348" y="54" class="it">x</text>
+  <path d="M 115 41 Q 115 47 130 47 Q 145 47 145 41" class="brace"/>
+  <text x="123" y="63" class="it">u₁</text>
+  <path d="M 265 41 Q 265 47 280 47 Q 295 47 295 41" class="brace"/>
+  <text x="273" y="63" class="it">u₂</text>
+</svg>

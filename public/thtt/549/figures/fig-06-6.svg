@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 220" width="315" height="220" style="background:#fff;font-family:Georgia,serif;font-size:13px;">
+  <circle cx="115" cy="45" r="22" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="55" cy="160" r="22" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="265" cy="175" r="22" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="115,45 55,160 265,175" fill="none" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="96" y1="35" x2="36" y2="150" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="130" y1="29" x2="280" y2="159" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="54" y1="182" x2="264" y2="197" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="118" y="49" font-style="italic">A</text>
+  <text x="49" y="164" font-style="italic">B</text>
+  <text x="268" y="179" font-style="italic">C</text>
+  <text x="86" y="28" font-style="italic">E</text><text x="134" y="22" font-style="italic">H</text>
+  <text x="24" y="152" font-style="italic">G</text><text x="48" y="196" font-style="italic">J</text>
+  <text x="285" y="158" font-style="italic">I</text><text x="266" y="212" font-style="italic">K</text>
+</svg>

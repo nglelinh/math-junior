@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 245" width="460" height="245">
+  <rect width="460" height="245" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <style>
+      .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+      .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+      .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+      .accent { stroke: #2563eb; stroke-width: 1.7; fill: none; }
+      .accent2 { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+      .pt { fill: #1e293b; }
+      .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+      .cap { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #334155; text-anchor: middle; }
+    </style>
+  </defs>
+  <line x1="105.0" y1="35.0" x2="45.0" y2="165.0" class="line"/>
+  <line x1="45.0" y1="165.0" x2="215.0" y2="165.0" class="line"/>
+  <line x1="215.0" y1="165.0" x2="105.0" y2="35.0" class="line"/>
+  <circle cx="116.4" cy="119.3" r="45.7" class="accent"/>
+  <circle cx="122.8" cy="166.0" r="11.4" class="dash"/>
+  <line x1="105.0" y1="35.0" x2="124.3" y2="177.3" class="thin"/>
+  <line x1="116.4" y1="165.0" x2="151.3" y2="89.8" class="thin"/>
+  <line x1="116.4" y1="165.0" x2="74.9" y2="100.1" class="thin"/>
+  <line x1="45.0" y1="165.0" x2="121.2" y2="154.7" class="dash"/>
+  <line x1="215.0" y1="165.0" x2="124.3" y2="177.3" class="dash"/>
+  <circle cx="105.0" cy="35.0" r="2.3" class="pt"/>
+  <circle cx="45.0" cy="165.0" r="2.3" class="pt"/>
+  <circle cx="215.0" cy="165.0" r="2.3" class="pt"/>
+  <circle cx="116.4" cy="119.3" r="2.3" class="pt"/>
+  <circle cx="116.4" cy="165.0" r="2.3" class="pt"/>
+  <circle cx="151.3" cy="89.8" r="2.3" class="pt"/>
+  <circle cx="74.9" cy="100.1" r="2.3" class="pt"/>
+  <circle cx="121.2" cy="154.7" r="2.3" class="pt"/>
+  <circle cx="124.3" cy="177.3" r="2.3" class="pt"/>
+  <circle cx="111.4" cy="165.0" r="2.3" class="pt"/>
+  <circle cx="134.2" cy="165.0" r="2.3" class="pt"/>
+  <circle cx="122.8" cy="166.0" r="2.3" class="pt"/>
+  <text x="101.0" y="27.0" class="lbl">A</text>
+  <text x="31.0" y="177.0" class="lbl">B</text>
+  <text x="221.0" y="177.0" class="lbl">C</text>
+  <text x="104.4" y="121.3" class="lbl">I</text>
+  <text x="106.4" y="179.0" class="lbl">D</text>
+  <text x="157.3" y="85.8" class="lbl">E</text>
+  <text x="60.9" y="100.1" class="lbl">F</text>
+  <text x="127.2" y="156.7" class="lbl">X</text>
+  <text x="128.3" y="191.3" class="lbl">Y</text>
+  <text x="101.4" y="179.0" class="lbl">S</text>
+  <text x="138.2" y="179.0" class="lbl">T</text>
+  <text x="110.8" y="178.0" class="lbl">J</text>
+  <text x="125" y="230" class="cap">Hình ban đầu (đường tròn nội tiếp (I))</text>
+  <circle cx="355.0" cy="115.0" r="65.0" class="line"/>
+  <line x1="319.4" y1="60.6" x2="297.7" y2="145.7" class="line"/>
+  <line x1="297.7" y1="145.7" x2="413.5" y2="143.3" class="line"/>
+  <line x1="413.5" y1="143.3" x2="319.4" y2="60.6" class="line"/>
+  <line x1="319.4" y1="60.6" x2="362.8" y2="201.0" class="accent"/>
+  <line x1="413.5" y1="143.3" x2="362.8" y2="201.0" class="thin"/>
+  <line x1="297.7" y1="145.7" x2="349.9" y2="159.0" class="thin"/>
+  <line x1="390.6" y1="169.4" x2="362.8" y2="201.0" class="dash"/>
+  <line x1="390.6" y1="169.4" x2="349.9" y2="159.0" class="dash"/>
+  <circle cx="319.4" cy="60.6" r="2.3" class="pt"/>
+  <circle cx="297.7" cy="145.7" r="2.3" class="pt"/>
+  <circle cx="413.5" cy="143.3" r="2.3" class="pt"/>
+  <circle cx="355.0" cy="115.0" r="2.3" class="pt"/>
+  <circle cx="356.4" cy="180.0" r="2.3" class="pt"/>
+  <circle cx="390.6" cy="169.4" r="2.3" class="pt"/>
+  <circle cx="362.8" cy="201.0" r="2.3" class="pt"/>
+  <circle cx="349.9" cy="159.0" r="2.3" class="pt"/>
+  <text x="311.4" y="52.6" class="lbl">A</text>
+  <text x="282.7" y="155.7" class="lbl">B</text>
+  <text x="419.5" y="153.3" class="lbl">C</text>
+  <text x="360.0" y="119.0" class="lbl">O</text>
+  <text x="342.4" y="192.0" class="lbl">Q</text>
+  <text x="396.6" y="179.4" class="lbl">M</text>
+  <text x="366.8" y="215.0" class="lbl">X&#8242;</text>
+  <text x="333.9" y="171.0" class="lbl">Y&#8242;</text>
+  <text x="355" y="230" class="cap">Ảnh qua nghịch đảo đối xứng</text>
+</svg>

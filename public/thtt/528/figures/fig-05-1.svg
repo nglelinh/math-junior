@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 170" width="450" height="170" font-family="serif" font-size="14">
+<rect width="450" height="170" fill="#ffffff"/>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+  </marker>
+  <pattern id="hatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#64748b" stroke-width="1"/>
+  </pattern>
+</defs>
+<line x1="15.0" y1="130.0" x2="195.0" y2="130.0" stroke="#1e293b" stroke-width="1.8"/>
+<path d="M 35 130 A 55 55 0 0 1 145 130" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="170.0" y1="130.0" x2="170.0" y2="45.0" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="47.0" cy="94.0" r="2.6" fill="#0f172a"/><text x="33.0" y="90.0" fill="#0f172a" font-style="italic">A</text>
+<circle cx="90.0" cy="75.0" r="2.6" fill="#0f172a"/><text x="86.0" y="65.0" fill="#0f172a" font-style="italic">B</text>
+<circle cx="170.0" cy="95.0" r="2.6" fill="#0f172a"/><text x="177.0" y="99.0" fill="#0f172a" font-style="italic">A</text>
+<circle cx="170.0" cy="60.0" r="2.6" fill="#0f172a"/><text x="177.0" y="64.0" fill="#0f172a" font-style="italic">B</text>
+<text x="16" y="122" font-size="11" font-style="italic">x'</text><text x="188" y="122" font-size="11" font-style="italic">x</text>
+<text x="85" y="155" font-style="italic" font-size="13">Hình 1</text>
+<line x1="225.0" y1="130.0" x2="435.0" y2="130.0" stroke="#1e293b" stroke-width="1.8"/>
+<path d="M 295 130 A 35 35 0 0 1 365 130" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+<path d="M 235 130 A 65 65 0 0 1 365 130" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+<path d="M 295 130 A 55 55 0 0 1 405 130" fill="none" stroke="#2563eb" stroke-width="1.4"/>
+<path d="M 265 130 A 52 52 0 0 1 369 130" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+<circle cx="340.0" cy="82.0" r="2.6" fill="#0f172a"/><text x="346.0" y="76.0" fill="#0f172a" font-style="italic">O</text>
+<text x="325" y="112" font-style="italic" font-size="12">a</text>
+<text x="315" y="75" font-style="italic" font-size="12" fill="#dc2626">a'</text>
+<text x="235" y="85" font-style="italic" font-size="12">K</text>
+<text x="385" y="95" font-style="italic" font-size="12">K'</text>
+<text x="280" y="112" font-style="italic" font-size="12">L'</text>
+<text x="366" y="122" font-style="italic" font-size="12">L</text>
+<text x="226" y="122" font-size="11" font-style="italic">x'</text><text x="425" y="122" font-size="11" font-style="italic">x</text>
+<text x="310" y="155" font-style="italic" font-size="13">Hình 2</text>
+</svg>
