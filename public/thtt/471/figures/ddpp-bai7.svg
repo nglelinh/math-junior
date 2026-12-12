@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 295" width="300" height="295">
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1a365d; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 0.95; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent { stroke: #c53030; stroke-width: 1.25; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circle { stroke: #2b6cb0; stroke-width: 1.25; fill: none; }
+    .circle2 { stroke: #c53030; stroke-width: 1.15; fill: none; }
+    .pt { fill: #1a365d; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-style: italic; font-size: 14px; fill: #1a202c; }
+  </style>
+  <rect class="bg" width="300" height="295"/>
+  <circle class="circle" cx="175.00" cy="165.00" r="92.00"/>
+  <line class="line" x1="126.25" y1="86.98" x2="77.62" y2="251.13"/>
+  <line class="line" x1="91.62" y1="203.88" x2="263.87" y2="188.81"/>
+  <line class="line" x1="126.25" y1="86.98" x2="263.87" y2="188.81"/>
+  <line class="line" x1="126.25" y1="86.98" x2="183.02" y2="256.65"/>
+  <line class="line" x1="183.02" y1="256.65" x2="166.98" y2="73.35"/>
+  <line class="line" x1="96.15" y1="64.71" x2="77.62" y2="251.13"/>
+  <line class="line" x1="96.15" y1="64.71" x2="136.88" y2="51.08"/>
+  <line class="line" x1="136.88" y1="51.08" x2="263.87" y2="188.81"/>
+  <line class="line" x1="136.88" y1="51.08" x2="166.98" y2="73.35"/>
+  <line class="line" x1="77.62" y1="251.13" x2="224.26" y2="159.50"/>
+  <line class="line" x1="126.25" y1="86.98" x2="224.26" y2="159.50"/>
+  <line class="line" x1="126.25" y1="86.98" x2="175.00" y2="165.00"/>
+  <line class="thin" x1="175.00" y1="165.00" x2="136.88" y2="51.08"/>
+  <line class="thin" x1="96.15" y1="64.71" x2="171.31" y2="198.50"/>
+  <line class="thin" x1="77.62" y1="251.13" x2="171.31" y2="198.50"/>
+  <line class="thin" x1="136.88" y1="51.08" x2="157.38" y2="203.16"/>
+  <line class="thin" x1="157.38" y1="203.16" x2="263.87" y2="188.81"/>
+  <line class="thin" x1="126.25" y1="86.98" x2="166.98" y2="73.35"/>
+  <line class="thin" x1="263.87" y1="188.81" x2="109.62" y2="143.12"/>
+  <line class="thin" x1="175.00" y1="165.00" x2="177.74" y2="196.35"/>
+  <line class="thin" x1="157.38" y1="203.16" x2="154.63" y2="171.81"/>
+  <line class="thin" x1="77.62" y1="251.13" x2="159.60" y2="140.35"/>
+  <line class="thin" x1="183.02" y1="256.65" x2="159.60" y2="140.35"/>
+  <line class="thin" x1="183.02" y1="256.65" x2="131.73" y2="149.67"/>
+  <line class="thin" x1="126.25" y1="86.98" x2="131.73" y2="149.67"/>
+  <circle class="pt" cx="126.25" cy="86.98" r="2.0"/>
+  <circle class="pt" cx="91.62" cy="203.88" r="2.0"/>
+  <circle class="pt" cx="263.87" cy="188.81" r="2.0"/>
+  <circle class="pt" cx="183.02" cy="256.65" r="2.0"/>
+  <circle class="pt" cx="136.88" cy="51.08" r="2.0"/>
+  <circle class="pt" cx="157.38" cy="203.16" r="2.0"/>
+  <circle class="pt" cx="166.98" cy="73.35" r="2.0"/>
+  <circle class="pt" cx="131.73" cy="149.67" r="2.0"/>
+  <circle class="pt" cx="109.62" cy="143.12" r="2.0"/>
+  <circle class="pt" cx="154.63" cy="171.81" r="2.0"/>
+  <circle class="pt" cx="177.74" cy="196.35" r="2.0"/>
+  <circle class="pt" cx="108.93" cy="145.43" r="2.0"/>
+  <circle class="pt" cx="175.00" cy="165.00" r="2.0"/>
+  <circle class="pt" cx="158.47" cy="74.50" r="2.0"/>
+  <circle class="pt" cx="159.67" cy="75.80" r="2.0"/>
+  <circle class="pt" cx="171.31" cy="198.50" r="2.0"/>
+  <circle class="pt" cx="159.60" cy="140.35" r="2.0"/>
+  <circle class="pt" cx="224.26" cy="159.50" r="2.0"/>
+  <circle class="pt" cx="156.35" cy="109.25" r="2.0"/>
+  <circle class="pt" cx="96.15" cy="64.71" r="2.0"/>
+  <circle class="pt" cx="77.62" cy="251.13" r="2.0"/>
+  <text class="lbl" x="112.25" y="90.98">A</text>
+  <text class="lbl" x="76.62" y="209.88">B</text>
+  <text class="lbl" x="269.87" y="192.81">C</text>
+  <text class="lbl" x="179.02" y="271.65">D</text>
+  <text class="lbl" x="131.88" y="43.08">E</text>
+  <text class="lbl" x="145.38" y="215.16">F</text>
+  <text class="lbl" x="171.98" y="68.35">G</text>
+  <text class="lbl" x="117.73" y="151.67">H</text>
+  <text class="lbl" x="94.62" y="141.12">K</text>
+  <text class="lbl" x="142.63" y="181.81">L</text>
+  <text class="lbl" x="183.74" y="192.35">M</text>
+  <text class="lbl" x="94.93" y="141.43">N</text>
+  <text class="lbl" x="181.00" y="162.00">O</text>
+  <text class="lbl" x="147.47" y="67.50">P</text>
+  <text class="lbl" x="163.67" y="87.80">Q</text>
+  <text class="lbl" x="176.31" y="211.50">S</text>
+  <text class="lbl" x="147.60" y="136.35">T</text>
+  <text class="lbl" x="230.26" y="154.50">W</text>
+  <text class="lbl" x="144.35" y="113.25">X</text>
+  <text class="lbl" x="82.15" y="62.71">Y</text>
+  <text class="lbl" x="63.62" y="257.13">Z</text>
+
+</svg>

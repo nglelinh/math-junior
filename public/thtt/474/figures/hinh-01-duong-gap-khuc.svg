@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.7; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style><defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+  </marker>
+  <marker id="arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#be185d"/>
+  </marker>
+</defs>
+<rect width="360" height="220" fill="#ffffff"/>
+<line x1="25" y1="190" x2="340" y2="190" class="axis" marker-end="url(#arr)"/>
+<line x1="50" y1="205" x2="50" y2="15" class="axis" marker-end="url(#arr)"/>
+<text x="332" y="208" class="lbl">x</text>
+<text x="34" y="24" class="lbl">y</text>
+<text x="34" y="206" class="lbl">O</text>
+<!-- Points A1..An -->
+<line x1="72" y1="175" x2="310" y2="48" class="blue"/>
+<polyline points="72,175 100,152 172,138 250,82 285,80 310,48" class="accent"/>
+<!-- Dashed projections -->
+<line x1="72" y1="175" x2="72" y2="190" class="dash"/>
+<line x1="72" y1="175" x2="50" y2="175" class="dash"/>
+<line x1="172" y1="138" x2="172" y2="190" class="dash"/>
+<line x1="285" y1="80" x2="285" y2="190" class="dash"/>
+<line x1="310" y1="48" x2="310" y2="190" class="dash"/>
+<line x1="310" y1="48" x2="50" y2="48" class="dash"/>
+<line x1="285" y1="80" x2="50" y2="80" class="dash"/>
+<!-- Dots -->
+<circle cx="72" cy="175" r="2.6" class="pt"/>
+<circle cx="100" cy="152" r="2.6" class="pt"/>
+<circle cx="172" cy="138" r="2.6" class="pt"/>
+<circle cx="285" cy="80" r="2.6" class="pt"/>
+<circle cx="310" cy="48" r="2.6" class="pt"/>
+<text x="56" y="168" class="lbl">A<tspan dy="4" font-size="10">1</tspan></text>
+<text x="90" y="144" class="lbl">A<tspan dy="4" font-size="10">2</tspan></text>
+<text x="176" y="152" class="lbl">A<tspan dy="4" font-size="10">3</tspan></text>
+<text x="256" y="102" class="lbl">A<tspan dy="4" font-size="10">n&#8722;1</tspan></text>
+<text x="312" y="42" class="lbl">A<tspan dy="4" font-size="10">n</tspan></text>
+</svg>

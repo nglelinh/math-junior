@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.7; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style>
+<rect width="260" height="64" fill="#ffffff"/>
+<rect x="20" y="14" width="220" height="36" class="line"/>
+<line x1="56" y1="14" x2="56" y2="50" class="line"/>
+<line x1="92" y1="14" x2="92" y2="50" class="line"/>
+<line x1="128" y1="14" x2="128" y2="50" class="line"/>
+<line x1="164" y1="14" x2="164" y2="50" class="line"/>
+<line x1="204" y1="14" x2="204" y2="50" class="line"/>
+<text x="176" y="36" class="txt">...</text>
+</svg>

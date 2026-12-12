@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <style>
+    text { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #1a202c; }
+    .italic { font-style: italic; }
+    .small { font-size: 12px; }
+    .line { stroke: #1e3a5f; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b6ea5; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #3b6ea5; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .axis { stroke: #1a202c; stroke-width: 1.3; fill: none; }
+    .curve { stroke: #1e40af; stroke-width: 1.7; fill: none; }
+    .curve2 { stroke: #b91c1c; stroke-width: 1.5; fill: none; }
+    .dot { fill: #1e3a5f; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+  </defs>
+  <!-- Top & bottom rails -->
+  <line x1="65" y1="45" x2="295" y2="45" class="line"/>
+  <line x1="65" y1="145" x2="295" y2="145" class="line"/>
+  <!-- Left wire with inductor L -->
+  <line x1="65" y1="45" x2="65" y2="65" class="line"/>
+  <path d="M 65 65 C 52 65, 52 79, 65 79 C 52 79, 52 93, 65 93 C 52 93, 52 107, 65 107 C 52 107, 52 121, 65 121" class="line"/>
+  <line x1="65" y1="121" x2="65" y2="145" class="line"/>
+  <text x="74" y="98" class="italic">L</text>
+  <!-- Magnetic field B pointing into page -->
+  <circle cx="130" cy="95" r="12" class="line"/>
+  <line x1="124" y1="95" x2="136" y2="95" class="line"/>
+  <line x1="130" y1="89" x2="130" y2="101" class="line"/>
+  <text x="125" y="126" class="italic">B</text>
+  <line x1="125" y1="112" x2="135" y2="112" stroke="#1a202c" stroke-width="1" marker-end="url(#arr3)"/>
+  <!-- Conducting rod MN -->
+  <rect x="208" y="40" width="10" height="110" fill="#e2e8f0" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="207" y="32" class="italic">M</text>
+  <text x="208" y="166" class="italic">N</text>
+  <text x="193" y="100" class="italic">l</text>
+  <!-- Velocity vector v0 -->
+  <line x1="218" y1="95" x2="280" y2="95" class="line" marker-end="url(#arr3)"/>
+  <text x="272" y="84" class="italic">v<tspan dy="4" font-size="10">0</tspan></text>
+  <line x1="272" y1="71" x2="283" y2="71" stroke="#1a202c" stroke-width="1" marker-end="url(#arr3)"/>
+
+</svg>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 192" width="264" height="192">
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1a365d; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #4a5568; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+    .accent { stroke: #c53030; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circle { stroke: #2b6cb0; stroke-width: 1.3; fill: none; }
+    .circle2 { stroke: #c53030; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1a365d; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-style: italic; font-size: 15px; fill: #1a202c; }
+    .lbl-sm { font-family: "Times New Roman", Times, serif; font-style: italic; font-size: 13px; fill: #1a202c; }
+    .txt { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #1a202c; }
+    .txt-bold { font-family: "Times New Roman", Times, serif; font-weight: bold; font-size: 14px; fill: #1a202c; }
+    .grid-line { stroke: #2d3748; stroke-width: 1.1; fill: none; }
+    .grid-cell { fill: #ffffff; stroke: #4a5568; stroke-width: 1; }
+    .grid-hl { fill: #edf2f7; stroke: #4a5568; stroke-width: 1; }
+  </style>
+  <rect class="bg" width="264" height="192"/>
+  <rect class="grid-cell" x="12" y="12" width="30" height="28"/>
+  <rect class="grid-cell" x="42" y="12" width="30" height="28"/>
+  <text class="txt" x="57.0" y="31.0" text-anchor="middle">*</text>
+  <rect class="grid-cell" x="72" y="12" width="30" height="28"/>
+  <rect class="grid-cell" x="102" y="12" width="30" height="28"/>
+  <rect class="grid-cell" x="132" y="12" width="30" height="28"/>
+  <rect class="grid-cell" x="162" y="12" width="30" height="28"/>
+  <rect class="grid-cell" x="192" y="12" width="30" height="28"/>
+  <rect class="grid-cell" x="222" y="12" width="30" height="28"/>
+  <rect class="grid-cell" x="12" y="40" width="30" height="28"/>
+  <rect class="grid-cell" x="42" y="40" width="30" height="28"/>
+  <rect class="grid-cell" x="72" y="40" width="30" height="28"/>
+  <rect class="grid-cell" x="102" y="40" width="30" height="28"/>
+  <rect class="grid-cell" x="132" y="40" width="30" height="28"/>
+  <rect class="grid-cell" x="162" y="40" width="30" height="28"/>
+  <rect class="grid-cell" x="192" y="40" width="30" height="28"/>
+  <rect class="grid-cell" x="222" y="40" width="30" height="28"/>
+  <rect class="grid-cell" x="12" y="68" width="30" height="28"/>
+  <rect class="grid-cell" x="42" y="68" width="30" height="28"/>
+  <rect class="grid-cell" x="72" y="68" width="30" height="28"/>
+  <rect class="grid-cell" x="102" y="68" width="30" height="28"/>
+  <rect class="grid-cell" x="132" y="68" width="30" height="28"/>
+  <rect class="grid-cell" x="162" y="68" width="30" height="28"/>
+  <rect class="grid-cell" x="192" y="68" width="30" height="28"/>
+  <rect class="grid-cell" x="222" y="68" width="30" height="28"/>
+  <rect class="grid-cell" x="12" y="96" width="30" height="28"/>
+  <rect class="grid-cell" x="42" y="96" width="30" height="28"/>
+  <rect class="grid-cell" x="72" y="96" width="30" height="28"/>
+  <rect class="grid-cell" x="102" y="96" width="30" height="28"/>
+  <rect class="grid-cell" x="132" y="96" width="30" height="28"/>
+  <rect class="grid-cell" x="162" y="96" width="30" height="28"/>
+  <rect class="grid-cell" x="192" y="96" width="30" height="28"/>
+  <rect class="grid-cell" x="222" y="96" width="30" height="28"/>
+  <rect class="grid-cell" x="12" y="124" width="30" height="28"/>
+  <rect class="grid-cell" x="42" y="124" width="30" height="28"/>
+  <rect class="grid-cell" x="72" y="124" width="30" height="28"/>
+  <rect class="grid-cell" x="102" y="124" width="30" height="28"/>
+  <rect class="grid-cell" x="132" y="124" width="30" height="28"/>
+  <rect class="grid-cell" x="162" y="124" width="30" height="28"/>
+  <rect class="grid-cell" x="192" y="124" width="30" height="28"/>
+  <rect class="grid-cell" x="222" y="124" width="30" height="28"/>
+  <rect class="grid-cell" x="12" y="152" width="30" height="28"/>
+  <rect class="grid-cell" x="42" y="152" width="30" height="28"/>
+  <rect class="grid-cell" x="72" y="152" width="30" height="28"/>
+  <rect class="grid-cell" x="102" y="152" width="30" height="28"/>
+  <rect class="grid-cell" x="132" y="152" width="30" height="28"/>
+  <rect class="grid-cell" x="162" y="152" width="30" height="28"/>
+  <rect class="grid-cell" x="192" y="152" width="30" height="28"/>
+  <rect class="grid-cell" x="222" y="152" width="30" height="28"/>
+
+</svg>

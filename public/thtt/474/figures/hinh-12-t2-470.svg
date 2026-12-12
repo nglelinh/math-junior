@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.7; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style>
+<rect width="420" height="210" fill="#ffffff"/>
+<!-- Hinh 1 -->
+<g transform="translate(0,0)">
+  <polygon points="105,24 35,170 175,170" class="line"/>
+  <line x1="105" y1="24" x2="105" y2="170" class="blue"/>
+  <!-- M(132,118) in HAC, P = BM cap AH -->
+  <line x1="105" y1="24" x2="132" y2="118" class="accent"/>
+  <line x1="35" y1="170" x2="132" y2="118" class="accent"/>
+  <line x1="175" y1="170" x2="132" y2="118" class="accent"/>
+  <circle cx="132" cy="118" r="2.4" class="pt"/>
+  <circle cx="105" cy="132.5" r="2.4" class="pt"/>
+  <text x="100" y="18" class="lbl">A</text>
+  <text x="22" y="176" class="lbl">B</text>
+  <text x="180" y="176" class="lbl">C</text>
+  <text x="99" y="186" class="lbl">H</text>
+  <text x="136" y="114" class="lbl">M</text>
+  <text x="90" y="131" class="lbl">P</text>
+  <text x="86" y="203" class="txt">Hình 1</text>
+</g>
+<!-- Hinh 2 -->
+<g transform="translate(210,0)">
+  <polygon points="105,24 35,170 175,170" class="line"/>
+  <line x1="105" y1="24" x2="105" y2="170" class="blue"/>
+  <!-- M(80,136), N(91,96), Q(119,96) -->
+  <line x1="105" y1="24" x2="80" y2="136" class="thin"/>
+  <line x1="35" y1="170" x2="80" y2="136" class="thin"/>
+  <line x1="175" y1="170" x2="80" y2="136" class="thin"/>
+  <line x1="35" y1="170" x2="91" y2="96" class="accent"/>
+  <line x1="175" y1="170" x2="91" y2="96" class="accent"/>
+  <line x1="105" y1="24" x2="119" y2="96" class="blue"/>
+  <line x1="35" y1="170" x2="119" y2="96" class="blue"/>
+  <line x1="91" y1="96" x2="119" y2="96" class="dash"/>
+  <circle cx="80" cy="136" r="2.4" class="pt"/>
+  <circle cx="91" cy="96" r="2.4" class="pt"/>
+  <circle cx="119" cy="96" r="2.4" class="pt"/>
+  <text x="100" y="18" class="lbl">A</text>
+  <text x="22" y="176" class="lbl">B</text>
+  <text x="180" y="176" class="lbl">C</text>
+  <text x="99" y="186" class="lbl">H</text>
+  <text x="64" y="142" class="lbl">M</text>
+  <text x="76" y="92" class="lbl">N</text>
+  <text x="124" y="94" class="lbl">Q</text>
+  <text x="86" y="203" class="txt">Hình 2</text>
+</g>
+</svg>

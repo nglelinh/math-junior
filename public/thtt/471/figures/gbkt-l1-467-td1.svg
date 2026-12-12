@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 148" width="350" height="148">
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1a365d; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #4a5568; stroke-width: 1.0; stroke-dasharray: 4,3; fill: none; }
+    .accent { stroke: #c53030; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circle { stroke: #2b6cb0; stroke-width: 1.3; fill: none; }
+    .circle2 { stroke: #c53030; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1a365d; }
+    .lbl { font-family: "Times New Roman", Times, serif; font-style: italic; font-size: 15px; fill: #1a202c; }
+    .lbl-sm { font-family: "Times New Roman", Times, serif; font-style: italic; font-size: 13px; fill: #1a202c; }
+    .txt { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #1a202c; }
+    .txt-bold { font-family: "Times New Roman", Times, serif; font-weight: bold; font-size: 14px; fill: #1a202c; }
+    .grid-line { stroke: #2d3748; stroke-width: 1.1; fill: none; }
+    .grid-cell { fill: #ffffff; stroke: #4a5568; stroke-width: 1; }
+    .grid-hl { fill: #edf2f7; stroke: #4a5568; stroke-width: 1; }
+  </style>
+  <rect class="bg" width="350" height="148"/>
+  <line class="dash" x1="25" y1="45" x2="55" y2="45"/>
+  <line class="dash" x1="25" y1="115" x2="55" y2="115"/>
+  <line class="dash" x1="295" y1="45" x2="325" y2="45"/>
+  <line class="dash" x1="295" y1="115" x2="325" y2="115"/>
+  <line class="dash" x1="55" y1="45" x2="115" y2="45"/>
+  <line class="dash" x1="55" y1="115" x2="115" y2="115"/>
+  <line class="dash" x1="235" y1="45" x2="295" y2="45"/>
+  <line class="dash" x1="235" y1="115" x2="295" y2="115"/>
+  <line class="line" x1="115" y1="45" x2="235" y2="45"/>
+  <line class="line" x1="115" y1="115" x2="235" y2="115"/>
+  <line class="line" x1="55" y1="45" x2="55" y2="115"/>
+  <circle cx="55" cy="45" r="2.8" fill="#ffffff" stroke="#1a365d" stroke-width="1.3"/>
+  <circle cx="55" cy="115" r="2.8" fill="#ffffff" stroke="#1a365d" stroke-width="1.3"/>
+  <text class="lbl-sm" x="55" y="35" text-anchor="middle">Aₙ</text>
+  <text class="lbl-sm" x="55" y="133" text-anchor="middle">Bₙ</text>
+  <text class="txt" x="31" y="84.0" font-size="11">2r/3</text>
+  <line class="line" x1="115" y1="45" x2="115" y2="115"/>
+  <circle cx="115" cy="45" r="2.8" fill="#ffffff" stroke="#1a365d" stroke-width="1.3"/>
+  <circle cx="115" cy="115" r="2.8" fill="#ffffff" stroke="#1a365d" stroke-width="1.3"/>
+  <text class="lbl-sm" x="115" y="35" text-anchor="middle">A₁</text>
+  <text class="lbl-sm" x="115" y="133" text-anchor="middle">B₁</text>
+  <text class="txt" x="91" y="84.0" font-size="11">2r/3</text>
+  <line class="line" x1="175" y1="45" x2="175" y2="115"/>
+  <circle cx="175" cy="45" r="2.8" fill="#ffffff" stroke="#1a365d" stroke-width="1.3"/>
+  <circle cx="175" cy="115" r="2.8" fill="#ffffff" stroke="#1a365d" stroke-width="1.3"/>
+  <text class="lbl-sm" x="175" y="35" text-anchor="middle">A</text>
+  <text class="lbl-sm" x="175" y="133" text-anchor="middle">B</text>
+  <text class="txt" x="151" y="84.0" font-size="11">2r/3</text>
+  <line class="line" x1="235" y1="45" x2="235" y2="115"/>
+  <circle cx="235" cy="45" r="2.8" fill="#ffffff" stroke="#1a365d" stroke-width="1.3"/>
+  <circle cx="235" cy="115" r="2.8" fill="#ffffff" stroke="#1a365d" stroke-width="1.3"/>
+  <text class="lbl-sm" x="235" y="35" text-anchor="middle">A₁'</text>
+  <text class="lbl-sm" x="235" y="133" text-anchor="middle">B₁'</text>
+  <text class="txt" x="211" y="84.0" font-size="11">2r/3</text>
+  <line class="line" x1="295" y1="45" x2="295" y2="115"/>
+  <circle cx="295" cy="45" r="2.8" fill="#ffffff" stroke="#1a365d" stroke-width="1.3"/>
+  <circle cx="295" cy="115" r="2.8" fill="#ffffff" stroke="#1a365d" stroke-width="1.3"/>
+  <text class="lbl-sm" x="295" y="35" text-anchor="middle">Aₙ'</text>
+  <text class="lbl-sm" x="295" y="133" text-anchor="middle">Bₙ'</text>
+  <text class="txt" x="271" y="84.0" font-size="11">2r/3</text>
+  <text class="lbl-sm" x="145" y="39" text-anchor="middle">r</text>
+  <text class="lbl-sm" x="145" y="129" text-anchor="middle">r</text>
+  <text class="lbl-sm" x="205" y="39" text-anchor="middle">r</text>
+  <text class="lbl-sm" x="205" y="129" text-anchor="middle">r</text>
+
+</svg>

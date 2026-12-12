@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" width="300" height="180">
+  <style>
+    text { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; fill: #1a1a1a; }
+    .lbl { font-size: 15px; font-style: italic; }
+    .lbl-sm { font-size: 12px; font-style: italic; }
+    .num { font-size: 14px; font-style: normal; }
+    .num-sm { font-size: 11px; font-style: normal; }
+    .line { stroke: #1a2b4c; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a2b4c; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a2b4c; stroke-width: 1.15; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .fill-soft { fill: #e8f1fa; fill-opacity: 0.45; }
+    .dot { fill: #1a2b4c; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a2b4c"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polyline points="30.0,85.8 34.0,91.0 38.0,96.0 42.0,100.8 46.0,105.5 50.0,110.0 54.0,114.3 58.0,118.4 62.0,122.4 66.0,126.2 70.0,129.8 74.0,133.2 78.0,136.5 82.0,139.6 86.0,142.5 90.0,145.2 94.0,147.8 98.0,150.1 102.0,152.3 106.0,154.4 110.0,156.2 114.0,157.9 118.0,159.4 122.0,160.7 126.0,161.8 130.0,162.8 134.0,163.6 138.0,164.2 142.0,164.6 146.0,164.9 150.0,165.0 154.0,164.9 158.0,164.6 162.0,164.2 166.0,163.6 170.0,162.8 174.0,161.8 178.0,160.7 182.0,159.4 186.0,157.9 190.0,156.2 194.0,154.4 198.0,152.3 202.0,150.1 206.0,147.8 210.0,145.2 214.0,142.5 218.0,139.6 222.0,136.5 226.0,133.2 230.0,129.8 234.0,126.2 238.0,122.4 242.0,118.4 246.0,114.3 250.0,110.0 254.0,105.5 258.0,100.8 262.0,96.0 266.0,91.0 270.0,85.8" class="line"/>
+  <polyline points="50.0,110.0 54.0,103.6 58.0,97.4 62.0,91.5 66.0,85.9 70.0,80.5 74.0,75.4 78.0,70.5 82.0,65.9 86.0,61.6 90.0,57.5 94.0,53.7 98.0,50.2 102.0,46.9 106.0,43.9 110.0,41.1 114.0,38.6 118.0,36.4 122.0,34.4 126.0,32.7 130.0,31.3 134.0,30.1 138.0,29.2 142.0,28.5 146.0,28.1 150.0,28.0 154.0,28.1 158.0,28.5 162.0,29.2 166.0,30.1 170.0,31.3 174.0,32.7 178.0,34.4 182.0,36.4 186.0,38.6 190.0,41.1 194.0,43.9 198.0,46.9 202.0,50.2 206.0,53.7 210.0,57.5 214.0,61.6 218.0,65.9 222.0,70.5 226.0,75.4 230.0,80.5 234.0,85.9 238.0,91.5 242.0,97.4 246.0,103.6 250.0,110.0" class="line"/>
+  <polyline points="50.0,110.0 54.0,106.7 58.0,103.5 62.0,100.5 66.0,97.6 70.0,94.9 74.0,92.3 78.0,89.8 82.0,87.4 86.0,85.2 90.0,83.1 94.0,81.2 98.0,79.4 102.0,77.7 106.0,76.1 110.0,74.7 114.0,73.4 118.0,72.3 122.0,71.3 126.0,70.4 130.0,69.7 134.0,69.1 138.0,68.6 142.0,68.3 146.0,68.1 150.0,68.0 154.0,68.1 158.0,68.3 162.0,68.6 166.0,69.1 170.0,69.7 174.0,70.4 178.0,71.3 182.0,72.3 186.0,73.4 190.0,74.7 194.0,76.1 198.0,77.7 202.0,79.4 206.0,81.2 210.0,83.1 214.0,85.2 218.0,87.4 222.0,89.8 226.0,92.3 230.0,94.9 234.0,97.6 238.0,100.5 242.0,103.5 246.0,106.7 250.0,110.0" class="line"/>
+  <line x1="50.0" y1="110.0" x2="250.0" y2="110.0" class="thin"/>
+  <line x1="150.0" y1="165.0" x2="150.0" y2="114.0" class="thin"/>
+  <line x1="150" y1="165" x2="150" y2="112" class="thin" marker-end="url(#arr)"/>
+  <line x1="92" y1="82" x2="104" y2="77" class="line" marker-end="url(#arr)"/>
+  <line x1="212" y1="58" x2="202" y2="50" class="line" marker-end="url(#arr)"/>
+  <circle cx="50.0" cy="110.0" r="2.3" class="dot"/>
+  <circle cx="250.0" cy="110.0" r="2.3" class="dot"/>
+  <text x="37.0" y="118.0" class="lbl" text-anchor="middle">O</text>
+  <text x="262.0" y="118.0" class="lbl" text-anchor="middle">A</text>
+  <text x="150.0" y="21.0" class="lbl" text-anchor="middle">n</text>
+  <text x="150.0" y="61.0" class="lbl" text-anchor="middle">m</text>
+  <text x="104.0" y="100.0" class="lbl-sm" text-anchor="middle">t₁</text>
+  <text x="223.0" y="62.0" class="lbl-sm" text-anchor="middle">t₂</text>
+  <text x="160.0" y="145.0" class="lbl" text-anchor="middle">h</text>
+</svg>

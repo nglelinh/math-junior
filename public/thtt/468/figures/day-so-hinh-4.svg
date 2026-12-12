@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 170" width="200" height="170">
+  <style>
+    .line { stroke: #1b3a57; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b6e8c; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #3b6e8c; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c0392b; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #8a3a5c; stroke-width: 1.1; fill: none; }
+    .teal { stroke: #008090; stroke-width: 1.3; fill: none; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
+    .pt { fill: #1b3a57; }
+  </style>
+
+  <rect width="200" height="170" fill="#ffffff"/>
+  <polygon points="56.0,120.0 40.0,68.0 72.0,32.0 125.0,28.0 155.0,65.0 145.0,118.0 98.0,145.0" class="line"/>
+  <line x1="84.0" y1="52.0" x2="145.0" y2="118.0" class="teal"/>
+  <line x1="84.0" y1="52.0" x2="98.0" y2="145.0" class="teal"/>
+  <line x1="91.7" y1="103.2" x2="117.6" y2="88.3" class="teal"/>
+  <line x1="145.0" y1="118.0" x2="91.7" y2="103.2" class="thin"/>
+  <line x1="98.0" y1="145.0" x2="117.6" y2="88.3" class="thin"/>
+  <circle cx="56.0" cy="120.0" r="1.8" class="pt"/>
+  <text x="44.0" y="124.0" class="lbl" text-anchor="middle">A₁</text>
+  <circle cx="40.0" cy="68.0" r="1.8" class="pt"/>
+  <text x="26.0" y="72.0" class="lbl" text-anchor="middle">A₂</text>
+  <circle cx="72.0" cy="32.0" r="1.8" class="pt"/>
+  <text x="62.0" y="26.0" class="lbl" text-anchor="middle">A₃</text>
+  <circle cx="155.0" cy="65.0" r="1.8" class="pt"/>
+  <text x="173.0" y="69.0" class="lbl" text-anchor="middle">Aₖ₋₂</text>
+  <circle cx="145.0" cy="118.0" r="1.8" class="pt"/>
+  <text x="163.0" y="126.0" class="lbl" text-anchor="middle">Aₖ₋₁</text>
+  <circle cx="98.0" cy="145.0" r="1.8" class="pt"/>
+  <text x="98.0" y="160.0" class="lbl" text-anchor="middle">Aₖ</text>
+  <circle cx="84.0" cy="52.0" r="1.8" class="pt"/>
+  <text x="80.0" y="44.0" class="lbl" text-anchor="middle">S</text>
+  <circle cx="91.7" cy="103.2" r="1.8" class="pt"/>
+  <text x="73.7" y="107.2" class="lbl" text-anchor="middle">Oₖ₋₁</text>
+  <circle cx="117.6" cy="88.3" r="1.8" class="pt"/>
+  <text x="129.6" y="84.3" class="lbl" text-anchor="middle">Oₖ</text>
+  <circle cx="110.6" cy="108.4" r="1.8" class="pt"/>
+  <text x="112.6" y="122.4" class="lbl" text-anchor="middle">O</text>
+
+</svg>

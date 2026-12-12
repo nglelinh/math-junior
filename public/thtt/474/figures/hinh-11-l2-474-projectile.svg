@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 175">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.7; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style><defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+  </marker>
+  <marker id="arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#be185d"/>
+  </marker>
+</defs>
+<rect width="320" height="175" fill="#ffffff"/>
+<line x1="40" y1="145" x2="285" y2="145" class="dash"/>
+<line x1="40" y1="145" x2="40" y2="35" class="line"/>
+<line x1="40" y1="35" x2="270" y2="145" class="line"/>
+<!-- Parabolic path from A(40,145) to B(270,145) -->
+<path d="M 40,145 Q 155,-45 270,145" class="accent"/>
+<!-- Initial velocity tangent -->
+<line x1="40" y1="145" x2="105" y2="38" class="blue" marker-end="url(#arr)"/>
+<!-- Angles -->
+<path d="M 65,145 A 25,25 0 0,0 53,124" class="thin"/>
+<path d="M 236,145 A 34,34 0 0,1 239,130" class="thin"/>
+<text x="64" y="138" class="lbl">&#945;</text>
+<text x="220" y="140" class="lbl">&#946;</text>
+<text x="24" y="150" class="lbl">A</text>
+<text x="275" y="150" class="lbl">B</text>
+<text x="24" y="38" class="lbl">C</text>
+</svg>

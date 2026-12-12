@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 120">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.7; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style><defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+  </marker>
+  <marker id="arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#be185d"/>
+  </marker>
+</defs>
+<rect width="380" height="120" fill="#ffffff"/>
+<line x1="30" y1="45" x2="70" y2="45" class="line"/>
+<rect x="70" y="34" width="52" height="22" class="line"/>
+<line x1="122" y1="45" x2="180" y2="45" class="line"/>
+<!-- Inductor L -->
+<path d="M180,45 C180,32 192,32 192,45 C192,32 204,32 204,45 C204,32 216,32 216,45 C216,32 228,32 228,45" class="line"/>
+<line x1="228" y1="45" x2="262" y2="45" class="line"/>
+<!-- Variable capacitor C -->
+<line x1="262" y1="30" x2="262" y2="60" class="line"/>
+<line x1="274" y1="30" x2="274" y2="60" class="line"/>
+<line x1="254" y1="60" x2="282" y2="28" class="accent" marker-end="url(#arr-p)"/>
+<line x1="274" y1="45" x2="345" y2="45" class="line"/>
+<!-- Voltmeter across M(152) and N(310) -->
+<polyline points="152,45 152,95 218,95" class="blue"/>
+<polyline points="244,95 310,95 310,45" class="blue"/>
+<circle cx="231" cy="95" r="13" fill="#ffffff" stroke="#0369a1" stroke-width="1.5"/>
+<text x="226" y="100" class="txt">V</text>
+<!-- Terminals -->
+<circle cx="30" cy="45" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="345" cy="45" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="152" cy="45" r="2.6" class="pt"/>
+<circle cx="310" cy="45" r="2.6" class="pt"/>
+<text x="14" y="50" class="lbl">A</text>
+<text x="354" y="50" class="lbl">B</text>
+<text x="90" y="25" class="lbl">R</text>
+<text x="146" y="34" class="lbl">M</text>
+<text x="200" y="25" class="lbl">L</text>
+<text x="264" y="22" class="lbl">C</text>
+<text x="305" y="34" class="lbl">N</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 240" width="140" height="240">
+  <line x1="45.0" y1="20.0" x2="95.0" y2="20.0" stroke="#1b7a99" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="50.0" y1="20.0" x2="55.0" y2="13.0" stroke="#1b7a99" stroke-width="1.0" stroke-linecap="round"/>
+  <line x1="58.0" y1="20.0" x2="63.0" y2="13.0" stroke="#1b7a99" stroke-width="1.0" stroke-linecap="round"/>
+  <line x1="66.0" y1="20.0" x2="71.0" y2="13.0" stroke="#1b7a99" stroke-width="1.0" stroke-linecap="round"/>
+  <line x1="74.0" y1="20.0" x2="79.0" y2="13.0" stroke="#1b7a99" stroke-width="1.0" stroke-linecap="round"/>
+  <line x1="82.0" y1="20.0" x2="87.0" y2="13.0" stroke="#1b7a99" stroke-width="1.0" stroke-linecap="round"/>
+  <line x1="90.0" y1="20.0" x2="95.0" y2="13.0" stroke="#1b7a99" stroke-width="1.0" stroke-linecap="round"/>
+  <polyline points="70,20 70,30 60,34 80,42 60,50 80,58 60,66 80,74 60,82 80,90 70,95" fill="none" stroke="#1b7a99" stroke-width="1.5"/>
+  <line x1="70.0" y1="95.0" x2="70.0" y2="225.0" stroke="#1b7a99" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="70.0" cy="102.0" r="3.0" fill="#1b7a99"/>
+  <text x="88.0" y="107.0" font-family="Times New Roman, Georgia, serif" font-size="14" fill="#1a2a3a" text-anchor="middle" font-style="italic">A₀</text>
+  <circle cx="70.0" cy="130.0" r="3.0" fill="#1b7a99"/>
+  <text x="88.0" y="135.0" font-family="Times New Roman, Georgia, serif" font-size="14" fill="#1a2a3a" text-anchor="middle" font-style="italic">D</text>
+  <circle cx="70.0" cy="175.0" r="3.0" fill="#1b7a99"/>
+  <text x="88.0" y="180.0" font-family="Times New Roman, Georgia, serif" font-size="14" fill="#1a2a3a" text-anchor="middle" font-style="italic">B₀</text>
+  <circle cx="70.0" cy="210.0" r="3.0" fill="#1b7a99"/>
+  <text x="88.0" y="215.0" font-family="Times New Roman, Georgia, serif" font-size="14" fill="#1a2a3a" text-anchor="middle" font-style="italic">B₁</text>
+  <text x="92.0" y="65.0" font-family="Times New Roman, Georgia, serif" font-size="14" fill="#1a2a3a" text-anchor="middle" font-style="italic">k</text>
+</svg>

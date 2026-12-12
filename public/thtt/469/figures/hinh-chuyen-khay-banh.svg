@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 215" width="225" height="215">
+<style>
+  .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #3b6ea5; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #3b6ea5; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+  .accent { stroke: #c0392b; stroke-width: 1.8; fill: none; }
+  .blue { stroke: #1b6ca8; stroke-width: 1.6; fill: none; }
+  .fill-light { fill: #e8f2fc; stroke: #1b6ca8; stroke-width: 1.2; }
+  .dot { fill: #1e3a5f; }
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; font-style: italic; }
+  .roman { font-style: normal; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="35" y="18" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="63" y="18" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="91" y="18" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="119" y="18" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="133.0" cy="32.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="147" y="18" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="161.0" cy="32.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="175" y="18" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="189.0" cy="32.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<text x="19" y="37">g</text>
+<rect x="35" y="46" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="63" y="46" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="91" y="46" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="119" y="46" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="133.0" cy="60.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="147" y="46" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="161.0" cy="60.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="175" y="46" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="189.0" cy="60.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<text x="19" y="65">e</text>
+<rect x="35" y="74" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="63" y="74" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="91" y="74" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="119" y="74" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="133.0" cy="88.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="147" y="74" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="161.0" cy="88.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="175" y="74" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="189.0" cy="88.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<text x="19" y="93">d</text>
+<rect x="35" y="102" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="49.0" cy="116.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="63" y="102" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="77.0" cy="116.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="91" y="102" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="105.0" cy="116.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="119" y="102" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="147" y="102" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="175" y="102" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<text x="19" y="121">c</text>
+<rect x="35" y="130" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="49.0" cy="144.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="63" y="130" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="77.0" cy="144.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="91" y="130" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="105.0" cy="144.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="119" y="130" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="147" y="130" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="175" y="130" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<text x="19" y="149">b</text>
+<rect x="35" y="158" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="49.0" cy="172.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="63" y="158" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="77.0" cy="172.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="91" y="158" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<circle cx="105.0" cy="172.0" r="7.5" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+<rect x="119" y="158" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="147" y="158" width="28" height="28" fill="#d6eaf8" stroke="#1b6ca8" stroke-width="1"/>
+<rect x="175" y="158" width="28" height="28" fill="#ffffff" stroke="#1b6ca8" stroke-width="1"/>
+<text x="19" y="177">a</text>
+<text class="roman" x="45" y="204">1</text>
+<text class="roman" x="73" y="204">2</text>
+<text class="roman" x="101" y="204">3</text>
+<text class="roman" x="129" y="204">4</text>
+<text class="roman" x="157" y="204">5</text>
+<text class="roman" x="185" y="204">6</text>
+</svg>

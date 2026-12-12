@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 250">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.7; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style><defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+  </marker>
+  <marker id="arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#be185d"/>
+  </marker>
+</defs>
+<rect width="368" height="250" fill="#ffffff"/>
+<line x1="28.0" y1="22" x2="340.0" y2="22" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="166.0" y="16" class="txt">13 cm</text><rect x="28.0" y="34" width="312.0" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/><line x1="28.0" y1="34" x2="28.0" y2="58" stroke="#be185d" stroke-width="1.5"/><line x1="28.0" y1="58" x2="28.0" y2="236" class="dash"/><line x1="52.0" y1="34" x2="52.0" y2="58" stroke="#be185d" stroke-width="1.5"/><line x1="52.0" y1="58" x2="52.0" y2="236" class="dash"/><text x="48.0" y="51" class="sm">1</text><line x1="76.0" y1="34" x2="76.0" y2="58" stroke="#be185d" stroke-width="1.5"/><line x1="76.0" y1="58" x2="76.0" y2="236" class="dash"/><text x="72.0" y="51" class="sm">2</text><line x1="172.0" y1="34" x2="172.0" y2="58" stroke="#be185d" stroke-width="1.5"/><line x1="172.0" y1="58" x2="172.0" y2="236" class="dash"/><text x="168.0" y="51" class="sm">6</text><line x1="268.0" y1="34" x2="268.0" y2="58" stroke="#be185d" stroke-width="1.5"/><line x1="268.0" y1="58" x2="268.0" y2="236" class="dash"/><text x="264.0" y="51" class="sm">10</text><line x1="340.0" y1="34" x2="340.0" y2="58" stroke="#be185d" stroke-width="1.5"/><line x1="340.0" y1="58" x2="340.0" y2="236" class="dash"/><line x1="30.0" y1="74" x2="50.0" y2="74" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="36.0" y="70" class="sm">1</text><line x1="54.0" y1="74" x2="170.0" y2="74" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="108.0" y="70" class="sm">5</text><line x1="174.0" y1="74" x2="266.0" y2="74" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="216.0" y="70" class="sm">4</text><line x1="270.0" y1="74" x2="338.0" y2="74" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="300.0" y="70" class="sm">3</text><line x1="30.0" y1="96" x2="74.0" y2="96" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="48.0" y="92" class="sm">2</text><line x1="78.0" y1="96" x2="266.0" y2="96" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="168.0" y="92" class="sm">8</text><line x1="30.0" y1="118" x2="170.0" y2="118" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="96.0" y="114" class="sm">6</text><line x1="174.0" y1="118" x2="338.0" y2="118" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="252.0" y="114" class="sm">7</text><line x1="54.0" y1="140" x2="266.0" y2="140" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="156.0" y="136" class="sm">9</text><line x1="30.0" y1="162" x2="266.0" y2="162" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="144.0" y="158" class="sm">10</text><line x1="78.0" y1="184" x2="338.0" y2="184" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="204.0" y="180" class="sm">11</text><line x1="54.0" y1="206" x2="338.0" y2="206" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="192.0" y="202" class="sm">12</text><line x1="30.0" y1="228" x2="338.0" y2="228" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="180.0" y="224" class="sm">13</text>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 215" width="245" height="215">
+  <style>
+    text { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; fill: #1a1a1a; }
+    .lbl { font-size: 15px; font-style: italic; }
+    .lbl-sm { font-size: 12px; font-style: italic; }
+    .num { font-size: 14px; font-style: normal; }
+    .num-sm { font-size: 11px; font-style: normal; }
+    .line { stroke: #1a2b4c; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a2b4c; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a2b4c; stroke-width: 1.15; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .fill-soft { fill: #e8f1fa; fill-opacity: 0.45; }
+    .dot { fill: #1a2b4c; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a2b4c"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="30.0" y1="110.0" x2="222.0" y2="110.0" class="line"/>
+  <rect x="120" y="65" width="90" height="90" class="line"/>
+  <circle cx="165" cy="110" r="45" class="line"/>
+  <polygon points="120,110 210,20 210,200" class="line"/>
+  <line x1="165.0" y1="65.0" x2="165.0" y2="155.0" class="thin"/>
+  <rect x="188" y="42" width="4" height="136" fill="#c0392b" fill-opacity="0.45" stroke="#c0392b" stroke-width="0.8"/>
+  <line x1="120" y1="88" x2="188" y2="88" class="thin" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <rect x="148" y="80" width="14" height="14" fill="#ffffff"/>
+  <text x="155.0" y="92.0" class="lbl-sm" text-anchor="middle">x</text>
+  <circle cx="30.0" cy="110.0" r="2.3" class="dot"/>
+  <circle cx="120.0" cy="110.0" r="2.3" class="dot"/>
+  <circle cx="210.0" cy="110.0" r="2.3" class="dot"/>
+  <text x="18.0" y="114.0" class="lbl" text-anchor="middle">T</text>
+  <text x="110.0" y="125.0" class="lbl" text-anchor="middle">N</text>
+  <text x="223.0" y="114.0" class="lbl" text-anchor="middle">S</text>
+  <text x="110.0" y="65.0" class="lbl" text-anchor="middle">A</text>
+  <text x="223.0" y="68.0" class="lbl" text-anchor="middle">B</text>
+  <text x="220.0" y="22.0" class="lbl" text-anchor="middle">C</text>
+</svg>

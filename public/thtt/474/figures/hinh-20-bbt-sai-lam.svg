@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+  .accent { stroke: #be185d; stroke-width: 1.7; fill: none; }
+  .blue { stroke: #0369a1; stroke-width: 1.5; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  .sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #0f172a; }
+  .pt { fill: #0f172a; }
+</style><defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+  </marker>
+  <marker id="arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#be185d"/>
+  </marker>
+</defs>
+<rect width="360" height="150" fill="#ffffff"/>
+<rect x="10" y="10" width="340" height="130" class="blue"/>
+<line x1="55" y1="10" x2="55" y2="140" class="blue"/>
+<line x1="10" y1="42" x2="350" y2="42" class="blue"/>
+<line x1="10" y1="74" x2="350" y2="74" class="blue"/>
+<text x="27" y="31" class="lbl">x</text>
+<text x="24" y="63" class="lbl">y&#8242;</text>
+<text x="27" y="112" class="lbl">y</text>
+<text x="66" y="31" class="txt">&#8722;&#8734;</text>
+<text x="196" y="31" class="txt">0</text>
+<text x="318" y="31" class="txt">+&#8734;</text>
+<text x="128" y="63" class="txt">&#8722;</text>
+<text x="196" y="63" class="txt">0</text>
+<text x="266" y="63" class="txt">+</text>
+<text x="72" y="92" class="txt">1</text>
+<text x="190" y="132" class="txt">&#8722;1</text>
+<text x="322" y="92" class="txt">1</text>
+<line x1="88" y1="90" x2="184" y2="124" class="blue" marker-end="url(#arr)"/>
+<line x1="214" y1="124" x2="314" y2="90" class="blue" marker-end="url(#arr)"/>
+</svg>

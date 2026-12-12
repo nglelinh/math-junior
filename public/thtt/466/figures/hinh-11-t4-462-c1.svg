@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 198" width="150" height="198">
+  <style>
+    text { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; fill: #1a1a1a; }
+    .lbl { font-size: 15px; font-style: italic; }
+    .lbl-sm { font-size: 12px; font-style: italic; }
+    .num { font-size: 14px; font-style: normal; }
+    .num-sm { font-size: 11px; font-style: normal; }
+    .line { stroke: #1a2b4c; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a2b4c; stroke-width: 1.05; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a2b4c; stroke-width: 1.15; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+    .fill-soft { fill: #e8f1fa; fill-opacity: 0.45; }
+    .dot { fill: #1a2b4c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="45,175 45,25 105,175" class="line fill-soft"/>
+  <line x1="45.0" y1="175.0" x2="75.0" y2="100.0" class="line"/>
+  <line x1="45.0" y1="175.0" x2="92.2" y2="143.0" class="line"/>
+  <polyline points="45.0,167.0 53.0,167.0 53.0,175.0" class="thin"/>
+  <circle cx="45.0" cy="175.0" r="2.3" class="dot"/>
+  <circle cx="45.0" cy="25.0" r="2.3" class="dot"/>
+  <circle cx="105.0" cy="175.0" r="2.3" class="dot"/>
+  <circle cx="75.0" cy="100.0" r="2.3" class="dot"/>
+  <circle cx="92.2" cy="143.0" r="2.3" class="dot"/>
+  <text x="34.0" y="180.0" class="lbl" text-anchor="middle">A</text>
+  <text x="34.0" y="28.0" class="lbl" text-anchor="middle">B</text>
+  <text x="116.0" y="180.0" class="lbl" text-anchor="middle">C</text>
+  <text x="87.0" y="98.0" class="lbl" text-anchor="middle">D</text>
+  <text x="104.2" y="142.0" class="lbl" text-anchor="middle">E</text>
+</svg>
