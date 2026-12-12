@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <line x1="20" y1="95" x2="220" y2="95" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="220,95 212,91 212,99" fill="#1e293b"/>
+  <line x1="115" y1="175" x2="115" y2="15" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="115,15 111,23 119,23" fill="#1e293b"/>
+  <!-- (-1,1)->(65,45), (0,0)->(115,95), (1,-1)->(165,145) -->
+  <path d="M 35,130 C 48,65 55,45 65,45 C 85,45 100,80 115,95 C 130,110 145,145 165,145 C 180,145 192,115 205,60" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <line x1="65" y1="45" x2="65" y2="95" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="65" y1="45" x2="115" y2="45" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="165" y1="95" x2="165" y2="145" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="115" y1="145" x2="165" y2="145" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="100" y="112" font-family="serif" font-style="italic" font-size="14">O</text>
+  <text x="56" y="112" font-family="serif" font-size="13">−1</text>
+  <text x="120" y="49" font-family="serif" font-size="13">1</text>
+  <text x="162" y="88" font-family="serif" font-size="13">1</text>
+  <text x="96" y="149" font-family="serif" font-size="13">−1</text>
+  <text x="210" y="112" font-family="serif" font-style="italic" font-size="14">x</text>
+  <text x="100" y="24" font-family="serif" font-style="italic" font-size="14">y</text>
+</svg>

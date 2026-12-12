@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a202c; }
+    .it { font-style: italic; }
+    .sm { font-size: 12px; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+    .green { stroke: #15803d; stroke-width: 1.4; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .pt { fill: #1e293b; }
+    .pt-r { fill: #dc2626; }
+  </style>
+  <rect width="300" height="220" fill="#ffffff"/>
+  <line x1="150.0" y1="70.0" x2="50.0" y2="170.0" class="line"/>
+  <line x1="50.0" y1="170.0" x2="250.0" y2="170.0" class="line"/>
+  <line x1="250.0" y1="170.0" x2="150.0" y2="70.0" class="line"/>
+  <line x1="150.0" y1="170.0" x2="105.0" y2="115.0" class="blue"/>
+  <line x1="150.0" y1="170.0" x2="205.0" y2="125.0" class="blue"/>
+  <line x1="105.0" y1="115.0" x2="205.0" y2="125.0" class="red"/>
+  <circle cx="150.0" cy="70.0" r="2.6" class="pt"/>
+  <text x="146.0" y="62.0" class="it">A</text>
+  <circle cx="50.0" cy="170.0" r="2.6" class="pt"/>
+  <text x="34.0" y="180.0" class="it">B</text>
+  <circle cx="250.0" cy="170.0" r="2.6" class="pt"/>
+  <text x="258.0" y="180.0" class="it">C</text>
+  <circle cx="150.0" cy="170.0" r="2.6" class="pt"/>
+  <text x="145.0" y="188.0" class="it">O</text>
+  <circle cx="105.0" cy="115.0" r="2.6" class="pt"/>
+  <text x="89.0" y="115.0" class="it">E</text>
+  <circle cx="205.0" cy="125.0" r="2.6" class="pt"/>
+  <text x="213.0" y="125.0" class="it">F</text>
+
+</svg>

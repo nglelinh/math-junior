@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210">
+  <line x1="115.0" y1="30.0" x2="131.3" y2="185.0" stroke="#475569" stroke-width="1.1"/>
+  <line x1="45.0" y1="185.0" x2="167.8" y2="92.9" stroke="#475569" stroke-width="1.1"/>
+  <line x1="245.0" y1="185.0" x2="81.8" y2="103.4" stroke="#475569" stroke-width="1.1"/>
+  <line x1="115.0" y1="30.0" x2="45.0" y2="185.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="45.0" y1="185.0" x2="245.0" y2="185.0" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="245.0" y1="185.0" x2="115.0" y2="30.0" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="115.0" cy="30.0" r="2.2" fill="#0f172a"/>
+  <circle cx="45.0" cy="185.0" r="2.2" fill="#0f172a"/>
+  <circle cx="245.0" cy="185.0" r="2.2" fill="#0f172a"/>
+  <circle cx="125.0" cy="125.0" r="2.2" fill="#0f172a"/>
+  <circle cx="131.3" cy="185.0" r="2.2" fill="#0f172a"/>
+  <circle cx="167.8" cy="92.9" r="2.2" fill="#0f172a"/>
+  <circle cx="81.8" cy="103.4" r="2.2" fill="#0f172a"/>
+  <text x="111.0" y="22.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">A</text>
+  <text x="31.0" y="191.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">B</text>
+  <text x="251.0" y="191.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">C</text>
+  <text x="111.0" y="137.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">M</text>
+  <text x="126.3" y="201.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">A₁</text>
+  <text x="173.8" y="90.9" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">B₁</text>
+  <text x="63.8" y="103.4" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">C₁</text>
+</svg>

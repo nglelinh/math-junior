@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 150" width="470" height="150" style="background:#ffffff;font-family:serif">
+<style>text{font-size:14px;fill:#111;font-style:italic}.rm{font-style:normal;font-size:13px}.s{stroke:#1b3a5c;stroke-width:1.6;fill:none}.thin{stroke:#4a6b8a;stroke-width:1.1;fill:none}.dash{stroke:#4a6b8a;stroke-width:1.2;stroke-dasharray:5,4;fill:none}.accent{stroke:#c0392b;stroke-width:1.8;fill:none}.dot{fill:#1b3a5c}</style>
+<polygon points="55.0,25.0 20.0,120.0 140.0,120.0" class="s" style="fill:none"/>
+<polygon points="56.0,62.0 94.0,62.0 100.0,120.0 62.0,120.0" class="thin" style="fill:none"/>
+<polygon points="40.0,62.0 78.0,62.0 84.0,120.0 46.0,120.0" class="accent" style="fill:none"/>
+<circle cx="55.0" cy="25.0" r="2.6" class="dot"/><text x="51.0" y="19.0">A</text>
+<circle cx="20.0" cy="120.0" r="2.6" class="dot"/><text x="8.0" y="132.0">B</text>
+<circle cx="140.0" cy="120.0" r="2.6" class="dot"/><text x="144.0" y="132.0">C</text>
+<circle cx="40.0" cy="62.0" r="2.6" class="dot"/><text x="24.0" y="66.0">P₁</text>
+<circle cx="46.0" cy="120.0" r="2.6" class="dot"/><text x="40.0" y="135.0">Q₁</text>
+<circle cx="94.0" cy="62.0" r="2.6" class="dot"/><text x="99.0" y="58.0">S</text>
+<circle cx="100.0" cy="120.0" r="2.6" class="dot"/><text x="102.0" y="135.0">R</text>
+<polygon points="210.0,25.0 175.0,120.0 295.0,120.0" class="s" style="fill:none"/>
+<polygon points="192.0,72.0 252.0,72.0 235.0,120.0 175.0,120.0" class="accent" style="fill:none"/>
+<circle cx="210.0" cy="25.0" r="2.6" class="dot"/><text x="206.0" y="19.0">A</text>
+<circle cx="175.0" cy="120.0" r="2.6" class="dot"/><text x="159.0" y="134.0">B≡Q</text>
+<circle cx="295.0" cy="120.0" r="2.6" class="dot"/><text x="299.0" y="132.0">C</text>
+<circle cx="192.0" cy="72.0" r="2.6" class="dot"/><text x="178.0" y="74.0">P</text>
+<circle cx="252.0" cy="72.0" r="2.6" class="dot"/><text x="258.0" y="70.0">S</text>
+<circle cx="235.0" cy="120.0" r="2.6" class="dot"/><text x="231.0" y="135.0">R</text>
+<polygon points="365.0,25.0 330.0,120.0 450.0,120.0" class="s" style="fill:none"/>
+<polygon points="360.0,70.0 398.0,68.0 412.0,110.0 348.0,108.0" class="thin" style="fill:none"/>
+<polygon points="360.0,70.0 398.0,68.0 386.0,106.0 348.0,108.0" class="accent" style="fill:none"/>
+<circle cx="365.0" cy="25.0" r="2.6" class="dot"/><text x="361.0" y="19.0">A</text>
+<circle cx="330.0" cy="120.0" r="2.6" class="dot"/><text x="318.0" y="132.0">B</text>
+<circle cx="450.0" cy="120.0" r="2.6" class="dot"/><text x="454.0" y="132.0">C</text>
+<circle cx="360.0" cy="70.0" r="2.6" class="dot"/><text x="348.0" y="66.0">P</text>
+<circle cx="398.0" cy="68.0" r="2.6" class="dot"/><text x="404.0" y="64.0">S</text>
+<circle cx="348.0" cy="108.0" r="2.6" class="dot"/><text x="336.0" y="116.0">Q</text>
+<circle cx="412.0" cy="110.0" r="2.6" class="dot"/><text x="418.0" y="118.0">R</text>
+<circle cx="386.0" cy="106.0" r="2.6" class="dot"/><text x="388.0" y="120.0">X</text>
+</svg>

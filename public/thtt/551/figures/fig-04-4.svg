@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210">
+  <line x1="20" y1="95" x2="260" y2="95" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="260,95 252,91 252,99" fill="#1e293b"/>
+  <line x1="105" y1="195" x2="105" y2="15" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="105,15 101,23 109,23" fill="#1e293b"/>
+  <!-- scale: x: 25px/unit, y: 30px/unit. (-2,1)->(55,65), (0,0)->(105,95), (4,-2)->(205,155) -->
+  <path d="M 35,140 C 50,80 65,45 80,45 C 100,45 130,175 162,175 C 192,175 212,130 232,60" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <!-- Line y = -t/2 -->
+  <line x1="30" y1="50" x2="235" y2="173" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="55" y1="65" x2="55" y2="95" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="55" y1="65" x2="105" y2="65" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="205" y1="95" x2="205" y2="155" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="105" y1="155" x2="205" y2="155" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="55" cy="65" r="2.5" fill="#dc2626"/>
+  <circle cx="105" cy="95" r="2.5" fill="#dc2626"/>
+  <circle cx="205" cy="155" r="2.5" fill="#dc2626"/>
+  <text x="90" y="112" font-family="serif" font-style="italic" font-size="14">O</text>
+  <text x="46" y="112" font-family="serif" font-size="13">−2</text>
+  <text x="110" y="69" font-family="serif" font-size="13">1</text>
+  <text x="200" y="88" font-family="serif" font-size="13">4</text>
+  <text x="86" y="159" font-family="serif" font-size="13">−2</text>
+  <text x="250" y="112" font-family="serif" font-style="italic" font-size="14">x</text>
+  <text x="90" y="24" font-family="serif" font-style="italic" font-size="14">y</text>
+  <text x="42" y="36" font-family="serif" font-style="italic" font-size="13" fill="#2563eb">y = f'(t)</text>
+  <text x="210" y="180" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">y = −t/2</text>
+</svg>

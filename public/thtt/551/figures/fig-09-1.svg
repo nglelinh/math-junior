@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250">
+  <!-- Triangle ABC: A(125,30), C(45,215), B(215,215) -->
+  <!-- Incenter approx I(127, 160), inradius r = 55 -->
+  <polygon points="125,30 45,215 215,215" fill="none" stroke="#1e293b" stroke-width="1.7"/>
+  <circle cx="127" cy="160" r="55" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <!-- Angle bisectors AI, BI, CI -->
+  <line x1="125" y1="30" x2="127" y2="160" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="45" y1="215" x2="127" y2="160" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="215" y1="215" x2="127" y2="160" stroke="#64748b" stroke-width="1.2"/>
+  <!-- Radii IM, IN, IP -->
+  <line x1="127" y1="160" x2="77" y2="141" stroke="#dc2626" stroke-width="1.3"/>
+  <line x1="127" y1="160" x2="177" y2="137" stroke="#dc2626" stroke-width="1.3"/>
+  <line x1="127" y1="160" x2="127" y2="215" stroke="#dc2626" stroke-width="1.3"/>
+  <circle cx="127" cy="160" r="2.3" fill="#1e293b"/>
+  <text x="120" y="22" font-family="serif" font-style="italic" font-size="15">A</text>
+  <text x="220" y="222" font-family="serif" font-style="italic" font-size="15">B</text>
+  <text x="28" y="222" font-family="serif" font-style="italic" font-size="15">C</text>
+  <text x="58" y="142" font-family="serif" font-style="italic" font-size="14">M</text>
+  <text x="183" y="138" font-family="serif" font-style="italic" font-size="14">N</text>
+  <text x="123" y="233" font-family="serif" font-style="italic" font-size="14">P</text>
+  <text x="114" y="176" font-family="serif" font-style="italic" font-size="14">I</text>
+  <!-- Labels x, y, z, r -->
+  <text x="86" y="85" font-family="serif" font-style="italic" font-size="13">x</text>
+  <text x="160" y="85" font-family="serif" font-style="italic" font-size="13">x</text>
+  <text x="48" y="182" font-family="serif" font-style="italic" font-size="13">z</text>
+  <text x="84" y="230" font-family="serif" font-style="italic" font-size="13">z</text>
+  <text x="200" y="176" font-family="serif" font-style="italic" font-size="13">y</text>
+  <text x="170" y="230" font-family="serif" font-style="italic" font-size="13">y</text>
+  <text x="98" y="144" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">r</text>
+  <text x="148" y="142" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">r</text>
+  <text x="132" y="196" font-family="serif" font-style="italic" font-size="13" fill="#dc2626">r</text>
+</svg>

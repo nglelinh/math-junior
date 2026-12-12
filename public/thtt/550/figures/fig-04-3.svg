@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+  </style>
+  <circle cx="140" cy="95" r="70" class="line"/>
+  <line x1="140" y1="95" x2="140" y2="255" class="line"/>
+  <line x1="140" y1="255" x2="77" y2="125" class="line"/>
+  <line x1="140" y1="255" x2="203" y2="125" class="line"/>
+  <line x1="140" y1="95" x2="77" y2="125" class="line"/>
+  <line x1="140" y1="95" x2="203" y2="125" class="line"/>
+  <circle cx="140" cy="95" r="2.8" fill="#1e293b"/>
+  <circle cx="140" cy="165" r="2.8" fill="#1e293b"/>
+  <circle cx="140" cy="255" r="2.8" fill="#1e293b"/>
+  <text x="145" y="88" class="lbl">O</text>
+  <text x="60" y="130" class="lbl">B</text>
+  <text x="208" y="130" class="lbl">C</text>
+  <text x="146" y="178" class="lbl">D</text>
+  <text x="135" y="272" class="lbl">A</text>
+</svg>

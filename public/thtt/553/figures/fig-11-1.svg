@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 175">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #2563eb; stroke-width: 1.7; fill: none; }
+    .accent2 { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+    .fill-water { fill: #bae6fd; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <g transform="translate(5,5)">
+    <circle cx="85" cy="85" r="72" class="line"/>
+    <rect x="48" y="40" width="68" height="82" class="line"/>
+    <rect x="64" y="56" width="68" height="82" class="dash"/>
+    <line x1="48" y1="40" x2="64" y2="56" class="line"/>
+    <line x1="116" y1="40" x2="132" y2="56" class="line"/>
+    <line x1="48" y1="122" x2="64" y2="138" class="line"/>
+    <line x1="116" y1="122" x2="132" y2="138" class="line"/>
+    <line x1="48" y1="40" x2="132" y2="138" class="accent"/>
+    <text x="36" y="38" class="lbl">P</text><text x="118" y="36" class="lbl">A</text>
+    <text x="135" y="148" class="lbl">Q</text><text x="86" y="88" class="lbl">O</text>
+  </g>
+  <g transform="translate(185,5)">
+    <circle cx="85" cy="85" r="68" class="line"/>
+    <polygon points="85,17 26,118 144,118" class="line"/>
+    <line x1="85" y1="17" x2="85" y2="118" class="dash"/>
+    <line x1="65" y1="78" x2="105" y2="92" class="accent"/>
+    <text x="81" y="13" class="lbl">A</text><text x="14" y="128" class="lbl">B</text>
+    <text x="148" y="128" class="lbl">C</text><text x="58" y="75" class="lbl">H</text>
+    <text x="88" y="79" class="lbl">G</text><text x="106" y="102" class="lbl">W</text>
+    <text x="136" y="156" class="lbl">(C)</text>
+  </g>
+</svg>

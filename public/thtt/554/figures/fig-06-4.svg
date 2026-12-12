@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 290" width="340" height="290" style="background:#ffffff;font-family:serif">
+<style>text{font-size:14px;fill:#111;font-style:italic}.rm{font-style:normal;font-size:13px}.s{stroke:#1b3a5c;stroke-width:1.6;fill:none}.thin{stroke:#4a6b8a;stroke-width:1.1;fill:none}.dash{stroke:#4a6b8a;stroke-width:1.2;stroke-dasharray:5,4;fill:none}.accent{stroke:#c0392b;stroke-width:1.8;fill:none}.dot{fill:#1b3a5c}</style>
+<circle cx="165" cy="145" r="62" class="s"/>
+<circle cx="178" cy="148" r="115" class="thin"/>
+<polygon points="143.0,87.0 109.0,171.0 223.0,171.0" class="s" style="fill:none"/>
+<polygon points="165.0,253.0 270.0,80.0 85.0,155.0" class="thin" style="fill:none"/>
+<polygon points="143.0,171.0 177.0,121.0 129.0,135.0" class="accent" style="fill:none"/>
+<line x1="143.0" y1="87.0" x2="143.0" y2="171.0" class="thin"/>
+<line x1="109.0" y1="171.0" x2="177.0" y2="121.0" class="thin"/>
+<line x1="223.0" y1="171.0" x2="129.0" y2="135.0" class="thin"/>
+<line x1="143.0" y1="141.0" x2="253.0" y2="241.0" class="accent"/>
+<circle cx="165.0" cy="145.0" r="2.6" class="dot"/><text x="171.0" y="141.0">O</text>
+<circle cx="143.0" cy="87.0" r="2.6" class="dot"/><text x="137.0" y="79.0">A</text>
+<circle cx="109.0" cy="171.0" r="2.6" class="dot"/><text x="94.0" y="181.0">B</text>
+<circle cx="223.0" cy="171.0" r="2.6" class="dot"/><text x="231.0" y="181.0">C</text>
+<circle cx="143.0" cy="171.0" r="2.6" class="dot"/><text x="137.0" y="186.0">D</text>
+<circle cx="177.0" cy="121.0" r="2.6" class="dot"/><text x="183.0" y="115.0">E</text>
+<circle cx="129.0" cy="135.0" r="2.6" class="dot"/><text x="115.0" y="131.0">F</text>
+<circle cx="143.0" cy="141.0" r="2.6" class="dot"/><text x="148.0" y="136.0">H</text>
+<circle cx="166.0" cy="171.0" r="2.6" class="dot"/><text x="162.0" y="187.0">M</text>
+<circle cx="165.0" cy="253.0" r="2.6" class="dot"/><text x="161.0" y="269.0">X</text>
+<circle cx="270.0" cy="80.0" r="2.6" class="dot"/><text x="278.0" y="76.0">Y</text>
+<circle cx="85.0" cy="155.0" r="2.6" class="dot"/><text x="71.0" y="159.0">Z</text>
+<circle cx="253.0" cy="241.0" r="2.6" class="dot"/><text x="259.0" y="253.0">T</text>
+</svg>

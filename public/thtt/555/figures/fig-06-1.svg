@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 300" width="390" height="300">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .lbl { font-family: Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <polygon points="147.8,57.5 50.0,270.0 339.0,270.0" class="line"/>
+  <line x1="50.0" y1="270.0" x2="209.7" y2="126.3" class="thin"/>
+  <line x1="339.0" y1="270.0" x2="100.5" y2="160.3" class="thin"/>
+  <line x1="147.8" y1="57.5" x2="147.8" y2="270.0" class="thin"/>
+  <line x1="147.8" y1="57.5" x2="194.5" y2="270.0" class="thin"/>
+  <line x1="147.8" y1="182.0" x2="173.9" y2="176.3" class="thin"/>
+  <line x1="50.0" y1="270.0" x2="173.9" y2="176.3" class="thin"/>
+  <line x1="100.5" y1="160.3" x2="147.8" y2="196.0" class="thin"/>
+  <line x1="100.5" y1="160.3" x2="194.5" y2="270.0" class="thin"/>
+  <line x1="100.5" y1="160.3" x2="209.7" y2="126.3" class="thin"/>
+  <circle cx="147.8" cy="57.5" r="2.2" class="pt"/><circle cx="50.0" cy="270.0" r="2.2" class="pt"/><circle cx="339.0" cy="270.0" r="2.2" class="pt"/><circle cx="147.8" cy="270.0" r="2.2" class="pt"/><circle cx="209.7" cy="126.3" r="2.2" class="pt"/><circle cx="100.5" cy="160.3" r="2.2" class="pt"/><circle cx="147.8" cy="182.0" r="2.2" class="pt"/><circle cx="173.9" cy="176.3" r="2.2" class="pt"/><circle cx="194.5" cy="270.0" r="2.2" class="pt"/><circle cx="147.8" cy="196.0" r="2.2" class="pt"/><circle cx="178.2" cy="196.0" r="2.2" class="pt"/>
+  <text x="143.8" y="49.5" class="lbl">A</text>
+  <text x="36.0" y="276.0" class="lbl">B</text>
+  <text x="345.0" y="276.0" class="lbl">C</text>
+  <text x="142.8" y="286.0" class="lbl">D</text>
+  <text x="190.5" y="286.0" class="lbl">M</text>
+  <text x="215.7" y="124.3" class="lbl">E</text>
+  <text x="86.5" y="158.3" class="lbl">F</text>
+  <text x="133.8" y="178.0" class="lbl">H</text>
+  <text x="178.9" y="173.3" class="lbl">K</text>
+  <text x="150.8" y="209.0" class="lbl">I</text>
+  <text x="182.2" y="209.0" class="lbl">P</text>
+</svg>

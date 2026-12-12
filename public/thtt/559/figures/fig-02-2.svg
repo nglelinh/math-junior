@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="40.0,35.0 275.0,35.0 275.0,165.0 40.0,165.0" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,3"/>
+<polygon points="95.0,35.0 230.0,35.0 275.0,80.0 275.0,115.0 225.0,165.0 75.0,165.0 40.0,130.0 40.0,90.0" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="40.0" cy="35.0" r="2.1" fill="#1e293b"/>
+<text x="28.0" y="31.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<circle cx="275.0" cy="35.0" r="2.1" fill="#1e293b"/>
+<text x="287.0" y="31.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<circle cx="275.0" cy="165.0" r="2.1" fill="#1e293b"/>
+<text x="287.0" y="175.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+<circle cx="40.0" cy="165.0" r="2.1" fill="#1e293b"/>
+<text x="28.0" y="175.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">D</text>
+<circle cx="95.0" cy="35.0" r="2.1" fill="#1e293b"/>
+<text x="95.0" y="27.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">E</text>
+<circle cx="230.0" cy="35.0" r="2.1" fill="#1e293b"/>
+<text x="230.0" y="27.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">F</text>
+<circle cx="275.0" cy="80.0" r="2.1" fill="#1e293b"/>
+<text x="287.0" y="84.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">G</text>
+<circle cx="275.0" cy="115.0" r="2.1" fill="#1e293b"/>
+<text x="287.0" y="119.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">H</text>
+<circle cx="225.0" cy="165.0" r="2.1" fill="#1e293b"/>
+<text x="225.0" y="180.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">I</text>
+<circle cx="75.0" cy="165.0" r="2.1" fill="#1e293b"/>
+<text x="75.0" y="180.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">J</text>
+<circle cx="40.0" cy="130.0" r="2.1" fill="#1e293b"/>
+<text x="28.0" y="134.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">K</text>
+<circle cx="40.0" cy="90.0" r="2.1" fill="#1e293b"/>
+<text x="28.0" y="94.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">M</text>
+<text x="162.5" y="28.0" font-family="serif" font-size="12" font-style="italic" fill="#0f172a" text-anchor="middle">a</text>
+<text x="242.5" y="65.5" font-family="serif" font-size="12" font-style="italic" fill="#0f172a" text-anchor="middle">b</text>
+<text x="265.0" y="101.5" font-family="serif" font-size="12" font-style="italic" fill="#0f172a" text-anchor="middle">c</text>
+<text x="240.0" y="134.0" font-family="serif" font-size="12" font-style="italic" fill="#0f172a" text-anchor="middle">d</text>
+<text x="150.0" y="158.0" font-family="serif" font-size="12" font-style="italic" fill="#0f172a" text-anchor="middle">e</text>
+<text x="65.5" y="141.5" font-family="serif" font-size="12" font-style="italic" fill="#0f172a" text-anchor="middle">f</text>
+<text x="50.0" y="114.0" font-family="serif" font-size="12" font-style="italic" fill="#0f172a" text-anchor="middle">g</text>
+<text x="77.5" y="70.5" font-family="serif" font-size="12" font-style="italic" fill="#0f172a" text-anchor="middle">h</text>
+</svg>

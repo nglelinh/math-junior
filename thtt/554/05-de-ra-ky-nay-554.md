@@ -1,13 +1,14 @@
 ---
 layout: thtt_article
-title: "Đề ra kỳ này (T1/554 – T12/554, L1/554 – L2/554) & Problems in This Issue"
+title: "Đề ra kỳ này (Số 554)"
 slug: "05-de-ra-ky-nay-554"
 section: "Đề ra kỳ này"
-author: "Tòa soạn & nhiều tác giả"
+author: "Ban Biên tập THTT"
 issue: 554
 month: 8
 year: 2023
 magazine_pages: "20–21, 30"
+pages: "20–21, 30"
 lang: vi
 permalink: /thtt/554/05-de-ra-ky-nay-554/
 ---
@@ -16,75 +17,146 @@ permalink: /thtt/554/05-de-ra-ky-nay-554/
   <img src="{{ '/public/thtt/554/photos/sec-de-ra-ky-nay.webp' | relative_url }}" alt="Chuyên mục Đề ra kỳ này">
 </figure>
 
-### Các lớp THCS
+## CÁC LỚP THCS
 
-**Bài T1/554 (Lớp 6).** Tìm tất cả các cặp số nguyên $(m; n)$ sao cho
-$$n^4 + 2n^3 + 16n^2 + 30n + 15 = m^2.$$
-*Nguyễn Đức Tưởng (Pleiku, Gia Lai)*
+**T1/554 (Lớp 6).** Tìm tất cả các cặp số nguyên $(m; n)$ sao cho:
 
-**Bài T2/554 (Lớp 7).** Tìm số $x$ sao cho
-$$|x - 2021| + |x - 2022| + |x - 2023| = 2(2022x + 1) - (x^2 + 2022^2).$$
-*Cao Ngọc Toàn (GV THCS Tam Giang, Phong Điền, Thừa Thiên Huế)*
+$$
+n^4 + 2n^3 + 16n^2 + 30n + 15 = m^2.
+$$
 
-**Bài T3/554.** Xét số nguyên dương $a = 2^n p$ với $n$ là số nguyên dương và $p$ là số nguyên tố lẻ. Gọi $S$ là tổng các ước số dương của $a$ mà các ước số này nhỏ hơn $a$. Hãy so sánh giá trị của $S$ và $a$.
-*Nguyễn Việt Hải (Hà Nội)*
+*Nguyễn Đức Tưởng*
 
-**Bài T4/554.** Cho hình thang $ABCD$ có $AB \parallel CD$, $\dfrac{CD}{2} < AB < CD$. Gọi $E$ và $F$ lần lượt là trung điểm của các đường chéo $AC, BD$. Qua $E$ vẽ đường thẳng $d_1$ vuông góc với $AD$, qua $F$ vẽ đường thẳng $d_2$ vuông góc với $BC$. Hai đường thẳng $d_1$ và $d_2$ cắt nhau tại $O$. Chứng minh $OA = OB$.
-*Bùi Văn Chi (Nhà 21/2 đường Lê Hồng Phong, TP. Quy Nhơn, Bình Định)*
+**T2/554 (Lớp 7).** Tìm số thực $x$ thỏa mãn đẳng thức:
 
-**Bài T5/554.** Cho $a, b, c$ là các số thực dương. Chứng minh rằng ta luôn có
-$$\sqrt{\frac{a^3}{a^3 + (b + c)^3}} + \sqrt{\frac{b^3}{b^3 + (c + a)^3}} + \sqrt{\frac{c^3}{c^3 + (a + b)^3}} \ge 1.$$
-*Nguyễn Hùng Cường (GV THCS Nhơn An, TX. An Nhơn, Bình Định)*
+$$
+|x - 2021| + |x - 2022| + |x - 2023| = 2(2022x + 1) - (x^2 + 2022^2).
+$$
 
-### Các lớp THPT
+*Cao Ngọc Toàn*
 
-**Bài T6/554.** Với $x, y$ là các số thực thay đổi thỏa mãn $13x^2 + y^2 + 36x + y \le 0$. Tìm giá trị nhỏ nhất của biểu thức $P = y(y + 4x - 9)$.
-*Châu Hòa Nhân (HV Cao học khóa 29, Toán ứng dụng, ĐHKHTN, ĐHQG TP. Hồ Chí Minh)*
+**T3/554.** Cho số tự nhiên $a = 2^n p$, trong đó $n$ là số nguyên dương và $p$ là số nguyên tố lẻ. Gọi $S$ là tổng tất cả các ước dương của $a$ nhỏ hơn $a$. Hãy so sánh $S$ và $a$.
 
-**Bài T7/554.** Giải phương trình
-$$x^3(x^6 - 27) = (9x^4 + x + 2)\sqrt{x + 2}.$$
-*Nguyễn Việt Hùng (GV THPT chuyên KHTN, ĐHQG Hà Nội)*
+*Nguyễn Việt Hải*
 
-**Bài T8/554.** Cho hình vuông $ABCD$. Trên cạnh $BC$ lấy điểm $E$. Gọi $F$ là chân đường vuông góc hạ từ $D$ xuống $AE$. Tia $BF$ cắt $AD$ tại $G$, $CG$ cắt $DF$ tại $H$. Chứng minh $HE \parallel AB$.
-*Lục Bình (GV Trường Trưng Vương, TP. Đông Hà, Quảng Trị)*
+**T4/554.** Cho hình thang $ABCD$ có $AB \parallel CD$ và $\dfrac{CD}{2} < AB < CD$. Gọi $E, F$ lần lượt là trung điểm của các đường chéo $AC, BD$. Đường thẳng $d_1$ đi qua $E$ và vuông góc với $AD$, đường thẳng $d_2$ đi qua $F$ và vuông góc với $BC$. Giả sử $d_1$ và $d_2$ cắt nhau tại $O$. Chứng minh rằng $OA = OB$.
 
-**Bài T9/554.** Cho $a, b, c \in \left[\dfrac{1}{2}; 2\right]$. Hãy tìm giá trị lớn nhất của biểu thức
-$$\frac{|ab(a - b) + bc(b - c) + ca(c - a)|}{abc}.$$
-*Kiều Đình Minh (GV THPT chuyên Hùng Vương, Phú Thọ)*
+*Bùi Văn Chi*
 
-### Tiến tới Olympic Toán
+**T5/554.** Cho $a, b, c$ là các số thực dương. Chứng minh rằng:
 
-**Bài T10/554.** Tìm giá trị nhỏ nhất của biểu thức $E = a^2 + b^2$ trong đó $a, b$ là các số nguyên dương sao cho $a^2 + b^2$ chia hết cho $2023$.
-*Trần Xuân Đáng (5/7/136 Phan Đình Phùng, TP. Nam Định, Nam Định)*
+$$
+\sqrt{\dfrac{a^3}{a^3 + (b + c)^3} } + \sqrt{\dfrac{b^3}{b^3 + (c + a)^3} } + \sqrt{\dfrac{c^3}{c^3 + (a + b)^3} } \ge 1.
+$$
 
-**Bài T11/554.** Tìm tất cả các hàm số $f : \mathbb{Q} \to \mathbb{Q}$ thỏa mãn $f(1) = 3$ và
-$$f(xy) + 2f(x + y) = f(x)f(y) + 2, \quad \forall x, y \in \mathbb{Q}.$$
-*Hồ Thanh Lai (GV THPT chuyên Lê Quý Đôn, Bình Định)*
+*Nguyễn Hùng Cường*
 
-**Bài T12/554.** Cho tam giác nhọn không cân $ABC$ ngoại tiếp đường tròn $(I)$. $D, E, F$ lần lượt là tiếp điểm của $(I)$ và $BC, CA, AB$. $P$ là hình chiếu vuông góc của $D$ trên $EF$. $DP$ cắt $(I)$ tại điểm thứ hai $K$, $L$ là hình chiếu vuông góc của $A$ trên $IK$. Đường tròn ngoại tiếp các tam giác $LEC, LFB$ cắt $(I)$ lần thứ hai tương ứng tại $M, N$. Chứng minh rằng $M, N, P$ thẳng hàng.
-*Lưu Công Đông (GV THPT chuyên ĐHSP Hà Nội)*
+## CÁC LỚP THPT
 
-### Đề Vật lý kỳ này
+**T6/554.** Cho hai số thực $x, y$ thỏa mãn $13x^2 + y^2 + 36x + y \le 0$. Tìm giá trị nhỏ nhất của biểu thức $P = y(y + 4x - 9)$.
 
-**Bài L1/554.** Một vật dao động điều hoà có đồ thị của vận tốc theo thời gian như hình dưới. Hãy viết phương trình của gia tốc của vật.
+*Châu Hòa Nhân*
+
+**T7/554.** Giải phương trình:
+
+$$
+x^3(x^6 - 27) = (9x^4 + x + 2)\sqrt{x + 2}.
+$$
+
+*Nguyễn Việt Hùng*
+
+**T8/554.** Cho hình vuông $ABCD$. Lấy điểm $E$ thuộc cạnh $BC$. Gọi $F$ là hình chiếu vuông góc của $D$ lên $AE$. Tia $BF$ cắt $AD$ tại $G$, đường thẳng $CG$ cắt $DF$ tại $H$. Chứng minh rằng $HE \parallel AB$.
+
+*Lục Bình*
+
+**T9/554.** Cho các số thực $a, b, c \in \left[\dfrac{1}{2}; 2\right]$. Tìm giá trị lớn nhất của biểu thức:
+
+$$
+M = \dfrac{|ab(a - b) + bc(b - c) + ca(c - a)|}{abc}.
+$$
+
+*Kiều Đình Minh*
+
+## TIẾN TỚI OLYMPIC TOÁN
+
+**T10/554.** Tìm giá trị nhỏ nhất của biểu thức $E = a^2 + b^2$, trong đó $a, b$ là các số nguyên dương sao cho $a^2 + b^2$ chia hết cho $2023$.
+
+*Trần Xuân Đáng*
+
+**T11/554.** Tìm tất cả các hàm số $f: \mathbb{Q} \to \mathbb{Q}$ thỏa mãn $f(1) = 3$ và
+
+$$
+f(xy) + 2f(x + y) = f(x)f(y) + 2, \quad \forall x, y \in \mathbb{Q}.
+$$
+
+*Hồ Thanh Lai*
+
+**T12/554.** Cho tam giác nhọn không cân $ABC$ ngoại tiếp đường tròn $(I)$. Gọi $D, E, F$ lần lượt là các tiếp điểm của $(I)$ với các cạnh $BC, CA, AB$. Gọi $P$ là hình chiếu vuông góc của $D$ lên $EF$; đường thẳng $DP$ cắt $(I)$ tại điểm thứ hai $K$; gọi $L$ là hình chiếu vuông góc của $A$ lên $IK$. Đường tròn ngoại tiếp các tam giác $LEC$ và $LFB$ lần lượt cắt $(I)$ tại các điểm thứ hai $M$ và $N$. Chứng minh rằng ba điểm $M, N, P$ thẳng hàng.
+
+*Lưu Công Đông*
+
+## ĐỀ RA KỲ NÀY MÔN VẬT LÝ
+
+**L1/554.** Một vật dao động điều hòa có đồ thị vận tốc $v$ theo thời gian $t$ như hình vẽ. Hãy viết phương trình gia tốc của vật.
 
 <figure class="thtt-fig">
-  <img src="{{ '/public/thtt/554/figures/fig-05-l1.svg' | relative_url }}" alt="Đồ thị vận tốc v(t) theo thời gian của Bài L1/554">
-  <figcaption>Đồ thị $v(t)$ — Bài L1/554</figcaption>
+  <img src="{{ '/public/thtt/554/figures/fig-05-1.svg' | relative_url }}" alt="Đồ thị vận tốc v(t) của vật dao động điều hòa trong bài L1/554">
+  <figcaption>Đồ thị vận tốc $v(t)$ trong bài L1/554.</figcaption>
 </figure>
 
-*Việt Cường (Hà Nội)*
+*Việt Cương*
 
-**Bài L2/554.** Cho mạch điện xoay chiều như hình dưới.
+**L2/554.** Cho đoạn mạch xoay chiều $AB$ gồm điện trở thuần $R = 120\sqrt{3}\;\Omega$, cuộn dây có độ tự cảm $L$ và điện trở trong $r = 30\sqrt{3}\;\Omega$, tụ điện có điện dung $C$ mắc nối tiếp như hình vẽ. Đặt vào hai đầu $A, B$ điện áp xoay chiều $u_{AB} = U_0 \cos(100\pi t)$ (V). Biết điện áp hiệu dụng $U_{AN} = 300\text{ V}$, $U_{MB} = 60\sqrt{3}\text{ V}$ và $u_{AN}$ vuông pha với $u_{MB}$. Hãy viết biểu thức của điện áp $u_{AB}$.
 
 <figure class="thtt-fig">
-  <img src="{{ '/public/thtt/554/figures/fig-05-l2.svg' | relative_url }}" alt="Sơ đồ mạch điện xoay chiều A-R-M-(L,r)-N-C-B của Bài L2/554">
-  <figcaption>Sơ đồ mạch điện — Bài L2/554</figcaption>
+  <img src="{{ '/public/thtt/554/figures/fig-05-2.svg' | relative_url }}" alt="Sơ đồ mạch điện xoay chiều R - (L,r) - C trong bài L2/554">
+  <figcaption>Sơ đồ mạch điện trong bài L2/554.</figcaption>
 </figure>
 
-Biết điện trở thuần $R = 120\sqrt{3}\ \Omega$, điện trở thuần của cuộn dây $r = 30\sqrt{3}\ \Omega$. Điện áp hai đầu đoạn mạch có biểu thức $U_{AB} = U_0 \cos 100\pi t \text{ (V)}$, hiệu điện thế hiệu dụng giữa hai điểm $A, N$ là $U_{AN} = 300\text{ V}$, và giữa hai điểm $M, B$ là $U_{MB} = 60\sqrt{3}\text{ V}$. Điện áp tức thời $U_{AN}$ lệch pha $\dfrac{\pi}{2}$ so với $U_{MB}$. Viết biểu thức điện áp giữa hai đầu mạch.
-*Thanh Lâm (Hà Nội)*
+*Thanh Lâm*
 
-### Problems in This Issue (Tóm tắt)
+## PROBLEMS IN THIS ISSUE
 
-Mục *Problems in This Issue* (Tr. 21 và tiếp theo ở Tr. 30) giới thiệu bản dịch tiếng Anh tương ứng cho toàn bộ 12 bài toán từ **Problem T1/554** đến **Problem T12/554** (chia theo ba nhóm *For Secondary School*, *For High School* và *Preparing for the Math Olympiad*).
+### Junior High School
+
+**Problem T1/554.** Find all pairs of integers $(m; n)$ such that $n^4 + 2n^3 + 16n^2 + 30n + 15 = m^2$.
+
+**Problem T2/554.** Find real number $x$ such that $|x - 2021| + |x - 2022| + |x - 2023| = 2(2022x + 1) - (x^2 + 2022^2)$.
+
+**Problem T3/554.** Let $a = 2^n p$, where $n$ is a positive integer and $p$ is an odd prime. Let $S$ be the sum of all positive divisors of $a$ which are less than $a$. Compare $S$ and $a$.
+
+**Problem T4/554.** Let $ABCD$ be a trapezoid with $AB \parallel CD$ and $\dfrac{CD}{2} < AB < CD$. Let $E, F$ be the midpoints of diagonals $AC, BD$, respectively. Let $d_1$ be the line passing through $E$ and perpendicular to $AD$, and $d_2$ be the line passing through $F$ and perpendicular to $BC$. Suppose $d_1$ and $d_2$ intersect at $O$. Prove that $OA = OB$.
+
+**Problem T5/554.** Let $a, b, c$ be positive real numbers. Prove that
+
+$$
+\sqrt{\dfrac{a^3}{a^3 + (b + c)^3} } + \sqrt{\dfrac{b^3}{b^3 + (c + a)^3} } + \sqrt{\dfrac{c^3}{c^3 + (a + b)^3} } \ge 1.
+$$
+
+### Senior High School
+
+**Problem T6/554.** Let $x, y$ be real numbers satisfying $13x^2 + y^2 + 36x + y \le 0$. Find the minimum value of $P = y(y + 4x - 9)$.
+
+**Problem T7/554.** Solve the equation $x^3(x^6 - 27) = (9x^4 + x + 2)\sqrt{x + 2}$.
+
+**Problem T8/554.** Given a square $ABCD$. Let $E$ be a point on the side $BC$. Let $F$ be the perpendicular projection of $D$ on $AE$. The ray $BF$ intersects $AD$ at $G$, $CG$ intersects $DF$ at $H$. Prove that $HE \parallel AB$.
+
+**Problem T9/554.** Given $a, b, c \in \left[\dfrac{1}{2}; 2\right]$. Find the maximum value of the expression
+
+$$
+\dfrac{|ab(a - b) + bc(b - c) + ca(c - a)|}{abc}.
+$$
+
+### Towards Mathematical Olympiad
+
+**Problem T10/554.** Find the minimum value of the expression $E = a^2 + b^2$, where $a, b$ are positive integers so that $a^2 + b^2$ is divisible by $2023$.
+
+**Problem T11/554.** Find all functions $f: \mathbb{Q} \to \mathbb{Q}$ satisfying $f(1) = 3$ and
+
+$$
+f(xy) + 2f(x + y) = f(x)f(y) + 2, \quad \forall x, y \in \mathbb{Q}.
+$$
+
+**Problem T12/554.** Given an acute scalene triangle $ABC$ circumscribing the circle $(I)$. Let $D, E, F$ respectively be the tangent points of $(I)$ with $BC, CA, AB$. Assume that $P$ is the perpendicular projection of $D$ on $EF$. $DP$ intersects $(I)$ at the second point $K$, and $L$ is the perpendicular projection of $A$ on $IK$. The circumcircles of $LEC$, $LFB$ intersect $(I)$ at the second points $M, N$ respectively. Show that $M, N, P$ are collinear.
+
+*Translated by Nguyen Phu Hoang Lan (College of Science – Vietnam National University, Hanoi)*

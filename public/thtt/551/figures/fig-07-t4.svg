@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 300" width="250" height="300">
+  <!-- Isosceles triangle ABC with C at top (125,30), A(50,270), B(200,270) -->
+  <polygon points="125,30 50,270 200,270" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- M midpoint of BC = (162.5, 150) -->
+  <!-- Line MN perp BC intersects AC at N(85, 158) -->
+  <line x1="85" y1="158" x2="162.5" y2="150" stroke="#2563eb" stroke-width="1.3"/>
+  <!-- Altitude AH to BC: H(182, 212) -->
+  <line x1="50" y1="270" x2="182" y2="212" stroke="#1e293b" stroke-width="1.3"/>
+  <!-- Angle bisector of CAH meets BC at Q(170, 174) -->
+  <line x1="50" y1="270" x2="170" y2="174" stroke="#059669" stroke-width="1.3"/>
+  <!-- P on MN: P(125, 154) -->
+  <line x1="125" y1="30" x2="125" y2="154" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="50" y1="270" x2="125" y2="154" stroke="#2563eb" stroke-width="1.3"/>
+  <line x1="200" y1="270" x2="125" y2="154" stroke="#2563eb" stroke-width="1.3"/>
+  <line x1="85" y1="158" x2="200" y2="270" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="125" y1="154" x2="170" y2="174" stroke="#dc2626" stroke-width="1.3"/>
+  <text x="120" y="22" font-family="serif" font-style="italic" font-size="15">C</text>
+  <text x="34" y="278" font-family="serif" font-style="italic" font-size="15">A</text>
+  <text x="206" y="278" font-family="serif" font-style="italic" font-size="15">B</text>
+  <text x="68" y="162" font-family="serif" font-style="italic" font-size="15">N</text>
+  <text x="130" y="146" font-family="serif" font-style="italic" font-size="15">P</text>
+  <text x="168" y="150" font-family="serif" font-style="italic" font-size="15">M</text>
+  <text x="176" y="178" font-family="serif" font-style="italic" font-size="15">Q</text>
+  <text x="190" y="218" font-family="serif" font-style="italic" font-size="15">H</text>
+</svg>

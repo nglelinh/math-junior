@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 310" width="380" height="310">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .aux { stroke: #2563eb; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .hi { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .circ-aux { stroke: #2563eb; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <circle cx="190.00" cy="155.00" r="115.00" class="circ"/>
+  <circle cx="179.46" cy="194.35" r="74.26" class="circ-aux"/>
+  <polygon points="92.47,94.06 92.47,215.94 287.53,215.94 287.53,94.06" class="ln"/>
+  <line x1="92.47" y1="215.94" x2="160.24" y2="43.92" class="ln"/>
+  <line x1="287.53" y1="215.94" x2="160.24" y2="43.92" class="ln"/>
+  <line x1="116.48" y1="155.00" x2="242.43" y2="155.00" class="aux"/>
+  <line x1="116.48" y1="155.00" x2="160.24" y2="266.08" class="dash"/>
+  <line x1="242.43" y1="155.00" x2="160.24" y2="266.08" class="dash"/>
+  <circle cx="190.00" cy="155.00" r="2.4" class="pt"/>
+  <text x="196.00" y="159.00" class="lbl">O</text>
+  <circle cx="92.47" cy="94.06" r="2.4" class="pt"/>
+  <text x="76.47" y="90.06" class="lbl">A</text>
+  <circle cx="92.47" cy="215.94" r="2.4" class="pt"/>
+  <text x="76.47" y="227.94" class="lbl">B</text>
+  <circle cx="287.53" cy="215.94" r="2.4" class="pt"/>
+  <text x="293.53" y="227.94" class="lbl">C</text>
+  <circle cx="287.53" cy="94.06" r="2.4" class="pt"/>
+  <text x="293.53" y="90.06" class="lbl">D</text>
+  <circle cx="160.24" cy="43.92" r="2.4" class="pt"/>
+  <text x="156.24" y="33.92" class="lbl">S</text>
+  <circle cx="140.48" cy="94.06" r="2.4" class="pt"/>
+  <text x="134.48" y="86.06" class="lbl">E</text>
+  <circle cx="197.34" cy="94.06" r="2.4" class="pt"/>
+  <text x="202.34" y="86.06" class="lbl">F</text>
+  <circle cx="116.48" cy="155.00" r="2.4" class="pt"/>
+  <text x="100.48" y="159.00" class="lbl">M</text>
+  <circle cx="242.43" cy="155.00" r="2.4" class="pt"/>
+  <text x="249.43" y="159.00" class="lbl">N</text>
+  <circle cx="160.24" cy="266.08" r="2.4" class="pt"/>
+  <text x="164.24" y="281.08" class="lbl">T</text>
+  <circle cx="179.46" cy="194.35" r="2.4" class="pt"/>
+  <text x="184.46" y="198.35" class="lbl">I</text>
+</svg>

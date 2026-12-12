@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 265" width="280" height="265">
+  <style>
+    .ax { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #0f766e; stroke-width: 1.6; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.0; stroke-dasharray: 3,3; fill: none; }
+    .lbl { font-family: Georgia, serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .num { font-family: Georgia, serif; font-size: 11px; fill: #0f172a; }
+  </style>
+  <line x1="25" y1="115" x2="265" y2="115" class="ax"/>
+  <polygon points="265,115 257,111 257,119" fill="#1e293b"/>
+  <line x1="105" y1="255" x2="105" y2="15" class="ax"/>
+  <polygon points="105,15 101,23 109,23" fill="#1e293b"/>
+  <circle cx="131" cy="193" r="52" class="circ"/>
+  <circle cx="183" cy="89" r="52" class="circ"/>
+  <line x1="105" y1="89" x2="183" y2="89" class="dash"/>
+  <line x1="183" y1="115" x2="183" y2="89" class="dash"/>
+  <line x1="105" y1="193" x2="131" y2="193" class="dash"/>
+  <line x1="131" y1="115" x2="131" y2="193" class="dash"/>
+  <circle cx="131" cy="193" r="2.5" fill="#0f172a"/>
+  <circle cx="183" cy="89" r="2.5" fill="#0f172a"/>
+  <text x="91" y="129" class="lbl">O</text>
+  <text x="255" y="131" class="lbl">x</text>
+  <text x="89" y="22" class="lbl">y</text>
+  <text x="189" y="85" class="lbl">J</text>
+  <text x="137" y="197" class="lbl">I</text>
+  <text x="93" y="93" class="num">1</text>
+  <text x="180" y="129" class="num">3</text>
+  <text x="128" y="129" class="num">1</text>
+  <text x="87" y="197" class="num">-3</text>
+</svg>

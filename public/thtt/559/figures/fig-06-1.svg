@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="110.7,105.3 65.0,195.0 195.0,93.4" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="65.0,195.0 145.4,255.6 195.0,93.4" fill="none" stroke="#334155" stroke-width="1.2"/>
+<line x1="110.7" y1="105.3" x2="145.4" y2="255.6" stroke="#475569" stroke-width="1.05"/>
+<line x1="110.7" y1="105.3" x2="163.1" y2="172.3" stroke="#475569" stroke-width="1.05"/>
+<line x1="163.1" y1="172.3" x2="195.0" y2="93.4" stroke="#475569" stroke-width="1.05"/>
+<line x1="163.1" y1="172.3" x2="145.4" y2="255.6" stroke="#475569" stroke-width="1.05"/>
+<line x1="145.4" y1="255.6" x2="180.8" y2="89.1" stroke="#475569" stroke-width="1.05"/>
+<line x1="110.7" y1="105.3" x2="180.8" y2="89.1" stroke="#475569" stroke-width="1.05"/>
+<line x1="195.0" y1="93.4" x2="180.8" y2="89.1" stroke="#475569" stroke-width="1.05"/>
+<line x1="65.0" y1="195.0" x2="163.1" y2="172.3" stroke="#475569" stroke-width="1.05"/>
+<circle cx="110.7" cy="105.3" r="2.2" fill="#1e293b"/>
+<text x="102.7" y="97.3" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<circle cx="65.0" cy="195.0" r="2.2" fill="#1e293b"/>
+<text x="53.0" y="201.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<circle cx="195.0" cy="93.4" r="2.2" fill="#1e293b"/>
+<text x="207.0" y="93.4" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+<circle cx="145.4" cy="255.6" r="2.2" fill="#1e293b"/>
+<text x="155.4" y="263.6" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">D</text>
+<circle cx="163.1" cy="172.3" r="2.2" fill="#1e293b"/>
+<text x="173.1" y="176.3" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">I</text>
+<circle cx="180.8" cy="89.1" r="2.2" fill="#1e293b"/>
+<text x="184.8" y="81.1" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">D'</text>
+</svg>

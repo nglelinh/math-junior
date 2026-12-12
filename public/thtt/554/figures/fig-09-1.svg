@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 230" width="260" height="230" style="background:#ffffff;font-family:serif">
+<style>text{font-size:14px;fill:#111;font-style:italic}.rm{font-style:normal;font-size:13px}.s{stroke:#1b3a5c;stroke-width:1.6;fill:none}.thin{stroke:#4a6b8a;stroke-width:1.1;fill:none}.dash{stroke:#4a6b8a;stroke-width:1.2;stroke-dasharray:5,4;fill:none}.accent{stroke:#c0392b;stroke-width:1.8;fill:none}.dot{fill:#1b3a5c}</style>
+<polygon points="130.0,25.0 65.0,90.0 130.0,205.0 195.0,90.0" class="s" style="fill:none"/>
+<line x1="130.0" y1="25.0" x2="130.0" y2="205.0" class="thin"/>
+<line x1="65.0" y1="90.0" x2="195.0" y2="90.0" class="thin"/>
+<polyline points="130,80 140,80 140,90" class="thin"/>
+<circle cx="130.0" cy="25.0" r="2.6" class="dot"/><text x="126.0" y="15.0">A</text>
+<circle cx="65.0" cy="90.0" r="2.6" class="dot"/><text x="49.0" y="94.0">B</text>
+<circle cx="130.0" cy="205.0" r="2.6" class="dot"/><text x="126.0" y="221.0">C</text>
+<circle cx="195.0" cy="90.0" r="2.6" class="dot"/><text x="203.0" y="94.0">D</text>
+<circle cx="130.0" cy="90.0" r="2.6" class="dot"/><text x="136.0" y="104.0">O</text>
+</svg>

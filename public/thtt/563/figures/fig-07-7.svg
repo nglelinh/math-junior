@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  
+  <line x1="90" y1="150" x2="235" y2="150" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="90" y1="150" x2="90" y2="20" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="90" y1="35" x2="195" y2="150" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="90" cy="150" r="68" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+  <line x1="90" y1="150" x2="140" y2="90" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="78" y="164" font-family="serif" font-style="italic" font-size="13">O</text>
+  <text x="78" y="38" font-family="serif" font-style="italic" font-size="13">A</text>
+  <text x="195" y="166" font-family="serif" font-style="italic" font-size="13">B</text>
+  <text x="230" y="166" font-family="serif" font-style="italic" font-size="13">x</text>
+  <text x="78" y="22" font-family="serif" font-style="italic" font-size="13">y</text>
+  <text x="148" y="88" font-family="serif" font-style="italic" font-size="13" fill="#2563eb">H</text>
+  <text x="118" y="130" font-family="serif" font-size="11" fill="#2563eb">9,6λ</text>
+  <text x="64" y="98" font-family="serif" font-size="11">16λ</text>
+  <text x="138" y="166" font-family="serif" font-size="11">12λ</text>
+
+</svg>

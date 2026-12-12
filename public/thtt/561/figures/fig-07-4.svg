@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="360" height="180">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Georgia,serif;font-size:13px;fill:#111;} .lbl{font-style:italic;font-size:13px;fill:#111;} .box{fill:#f8fafc;stroke:#1e293b;stroke-width:1.4;} .main{stroke:#111;stroke-width:1.4;fill:none;} .aux{stroke:#9f1239;stroke-width:1.1;fill:none;} .blue{stroke:#1d4ed8;stroke-width:1.2;fill:none;} .dash{stroke:#475569;stroke-width:1.1;stroke-dasharray:4,3;fill:none;}</style>
+<defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/></marker></defs>
+<rect x="15" y="15" width="330" height="150" class="main"/>
+<line x1="80" y1="15" x2="80" y2="165" class="main"/>
+<line x1="15" y1="52" x2="345" y2="52" class="main"/>
+<line x1="15" y1="88" x2="345" y2="88" class="main"/>
+<text x="48" y="38" text-anchor="middle" class="lbl">x</text>
+<text x="95" y="38" text-anchor="middle">0</text>
+<text x="208" y="38" text-anchor="middle">1/√2</text>
+<text x="322" y="38" text-anchor="middle">+∞</text>
+<text x="48" y="75" text-anchor="middle" class="lbl">f'(x)</text>
+<text x="150" y="75" text-anchor="middle">−</text>
+<text x="208" y="75" text-anchor="middle">0</text>
+<text x="268" y="75" text-anchor="middle">+</text>
+<text x="48" y="130" text-anchor="middle" class="lbl">f(x)</text>
+<text x="96" y="108" text-anchor="middle">1</text>
+<text x="322" y="108" text-anchor="middle">1</text>
+<text x="208" y="152" text-anchor="middle">1/√2</text>
+<line x1="108" y1="108" x2="188" y2="144" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arr2)"/>
+<line x1="228" y1="144" x2="308" y2="108" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arr2)"/>
+</svg>

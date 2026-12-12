@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 60">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #2563eb; stroke-width: 1.7; fill: none; }
+    .accent2 { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+    .fill-water { fill: #bae6fd; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.4; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <rect x="20" y="12" width="44" height="36" class="line"/>
+  <rect x="64" y="12" width="44" height="36" class="line"/>
+  <rect x="108" y="12" width="44" height="36" class="line"/>
+  <rect x="152" y="12" width="44" height="36" class="line"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 210">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #546e7a; stroke-width: 1.0; fill: none; }
+    .dash { stroke: #546e7a; stroke-width: 1.0; stroke-dasharray: 4 3; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 1.5; fill: none; }
+    .fill-soft { fill: #e3f2fd; fill-opacity: 0.45; stroke: none; }
+    .fill-pink { fill: #fce4ec; fill-opacity: 0.5; stroke: none; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", serif; font-style: italic; font-size: 13px; fill: #111; }
+    .lbl-n { font-family: "Times New Roman", serif; font-size: 12px; fill: #111; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a237e"/>
+    </marker>
+  </defs>
+
+  <circle cx="205" cy="75" r="45" class="accent"/>
+  <line x1="30" y1="135" x2="275" y2="135" class="line"/>
+  <line x1="58" y1="82" x2="58" y2="188" class="thin"/>
+  <line x1="58" y1="82" x2="85" y2="135" class="thin"/>
+  <line x1="58" y1="188" x2="85" y2="135" class="thin"/>
+  <line x1="85" y1="135" x2="164.2" y2="56.0" class="thin"/>
+  <line x1="85" y1="135" x2="205" y2="75" class="dash"/>
+  <line x1="58" y1="188" x2="205" y2="75" class="accent"/>
+  <circle cx="58" cy="82" r="2.2" class="pt"/>
+  <circle cx="58" cy="188" r="2.2" class="pt"/>
+  <circle cx="85" cy="135" r="2.2" class="pt"/>
+  <circle cx="126.9" cy="135.0" r="2.2" class="pt"/>
+  <circle cx="205" cy="75" r="2.2" class="pt"/>
+  <circle cx="164.2" cy="56.0" r="2.2" class="pt"/>
+  <circle cx="169.3" cy="102.4" r="2.2" class="pt"/>
+  <text x="53" y="75" class="lbl">A</text>
+  <text x="52" y="203" class="lbl">A'</text>
+  <text x="81" y="128" class="lbl">M</text>
+  <text x="124.9" y="150.0" class="lbl">M'</text>
+  <text x="152.2" y="52.0" class="lbl">B</text>
+  <text x="159.3" y="96.4" class="lbl">B'</text>
+  <text x="211" y="79" class="lbl">I</text>
+  <text x="248" y="42" class="lbl">(C)</text>
+  <text x="262" y="128" class="lbl">d</text>
+
+</svg>

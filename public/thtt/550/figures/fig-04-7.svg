@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.3; stroke-dasharray: 4,3; fill: none; }
+    .txt { font-family: Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <!-- Net of open box -->
+  <rect x="65" y="60" width="80" height="80" class="line"/>
+  <rect x="65" y="28" width="80" height="32" class="line"/>
+  <rect x="65" y="140" width="80" height="32" class="line"/>
+  <rect x="33" y="60" width="32" height="80" class="line"/>
+  <rect x="145" y="60" width="32" height="80" class="line"/>
+  <text x="148" y="22" class="txt" font-style="italic">h cm</text>
+  <text x="183" y="48" class="txt" font-style="italic">h cm</text>
+  <text x="183" y="104" class="txt" font-style="italic">x cm</text>
+  <!-- Arrow -->
+  <line x1="225" y1="100" x2="275" y2="100" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="275,95 286,100 275,105" fill="#dc2626"/>
+  <!-- 3D Open Box -->
+  <polygon points="315,95 405,95 405,135 315,135" class="line"/>
+  <polygon points="315,95 340,70 430,70 405,95" class="line"/>
+  <line x1="430" y1="70" x2="430" y2="110" class="line"/>
+  <line x1="405" y1="135" x2="430" y2="110" class="line"/>
+  <line x1="340" y1="70" x2="340" y2="110" class="dash"/>
+  <line x1="315" y1="135" x2="340" y2="110" class="dash"/>
+  <line x1="340" y1="110" x2="430" y2="110" class="dash"/>
+</svg>

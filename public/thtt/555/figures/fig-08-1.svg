@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <line x1="45.0" y1="135.0" x2="255.0" y2="140.0" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="45.0" y1="135.0" x2="180.0" y2="167.5" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="92.5" y1="80.0" x2="180.0" y2="167.5" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="140.0" y1="25.0" x2="135.0" y2="156.7" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="140.0" y1="25.0" x2="45.0" y2="135.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="140.0" y1="25.0" x2="105.0" y2="195.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="140.0" y1="25.0" x2="255.0" y2="140.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="45.0" y1="135.0" x2="105.0" y2="195.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="105.0" y1="195.0" x2="255.0" y2="140.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="140.0" y1="25.0" x2="180.0" y2="167.5" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="140.0" cy="25.0" r="2.2" fill="#0f172a"/>
+  <circle cx="45.0" cy="135.0" r="2.2" fill="#0f172a"/>
+  <circle cx="105.0" cy="195.0" r="2.2" fill="#0f172a"/>
+  <circle cx="255.0" cy="140.0" r="2.2" fill="#0f172a"/>
+  <circle cx="92.5" cy="80.0" r="2.2" fill="#0f172a"/>
+  <circle cx="180.0" cy="167.5" r="2.2" fill="#0f172a"/>
+  <circle cx="136.2" cy="123.8" r="2.2" fill="#0f172a"/>
+  <circle cx="135.0" cy="156.7" r="2.2" fill="#0f172a"/>
+  <text x="136.0" y="17.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">A</text>
+  <text x="31.0" y="139.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">B</text>
+  <text x="99.0" y="210.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">C</text>
+  <text x="261.0" y="144.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">D</text>
+  <text x="76.5" y="78.0" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">M</text>
+  <text x="184.0" y="181.5" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">N</text>
+  <text x="141.2" y="119.8" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">O</text>
+  <text x="123.0" y="170.7" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#0f172a">A'</text>
+</svg>

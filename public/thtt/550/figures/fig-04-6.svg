@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" width="340" height="240">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; }
+    .dim { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .txt { font-family: system-ui, sans-serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <ellipse cx="160" cy="45" rx="50" ry="18" class="line"/>
+  <line x1="110" y1="45" x2="110" y2="145" class="line"/>
+  <line x1="210" y1="45" x2="210" y2="145" class="line"/>
+  <path d="M 110 145 A 50 18 0 0 0 210 145" class="line"/>
+  <path d="M 110 145 A 50 18 0 0 1 210 145" class="dim"/>
+  <ellipse cx="160" cy="145" rx="100" ry="42" class="line"/>
+  <!-- Dimensions -->
+  <line x1="60" y1="145" x2="110" y2="145" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="68" y="139" class="txt">10 cm</text>
+  <line x1="260" y1="45" x2="260" y2="145" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="210" y1="45" x2="265" y2="45" class="dim"/>
+  <text x="268" y="100" class="txt">30 cm</text>
+  <line x1="60" y1="205" x2="260" y2="205" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="60" y1="145" x2="60" y2="210" class="dim"/>
+  <line x1="260" y1="145" x2="260" y2="210" class="dim"/>
+  <text x="142" y="222" class="txt">35 cm</text>
+</svg>
