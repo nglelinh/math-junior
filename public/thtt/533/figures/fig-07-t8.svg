@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 270" width="300" height="270">
+
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .curve { stroke: #0f172a; stroke-width: 1.9; fill: none; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+
+  <rect width="300" height="270" fill="#ffffff"/>
+<circle cx="150" cy="135" r="95" class="line"/>
+  <polygon points="150.0,40.0 67.7,182.5 232.3,182.5" class="line"/>
+  <line x1="150.0" y1="40.0" x2="236.1" y2="94.9" class="thin"/>
+  <line x1="67.7" y1="182.5" x2="236.1" y2="94.9" class="thin"/>
+  <line x1="232.3" y1="182.5" x2="236.1" y2="94.9" class="thin"/>
+  <line x1="150.0" y1="40.0" x2="158.3" y2="229.6" class="thin"/>
+  <line x1="67.7" y1="182.5" x2="158.3" y2="229.6" class="thin"/>
+  <line x1="232.3" y1="182.5" x2="158.3" y2="229.6" class="thin"/>
+  <line x1="236.1" y1="94.9" x2="158.3" y2="229.6" class="dash"/>
+  <line x1="150" y1="135" x2="232.3" y2="182.5" class="accent"/>
+  <circle cx="150.0" cy="40.0" r="2.2" class="pt"/>
+  <text x="146.0" y="30.0" class="lbl">A</text>
+  <circle cx="67.7" cy="182.5" r="2.2" class="pt"/>
+  <text x="51.7" y="194.5" class="lbl">B</text>
+  <circle cx="232.3" cy="182.5" r="2.2" class="pt"/>
+  <text x="240.3" y="194.5" class="lbl">C</text>
+  <circle cx="150.0" cy="135.0" r="2.2" class="pt"/>
+  <text x="136.0" y="133.0" class="lbl">O</text>
+  <circle cx="236.1" cy="94.9" r="2.2" class="pt"/>
+  <text x="244.1" y="92.9" class="lbl">M</text>
+  <circle cx="158.3" cy="229.6" r="2.2" class="pt"/>
+  <text x="154.3" y="245.6" class="lbl">M₁</text>
+</svg>

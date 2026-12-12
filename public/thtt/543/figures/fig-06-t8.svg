@@ -1,59 +1,34 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 260" width="370" height="260">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .sm { font-size: 12px; }
+    .axis { stroke: #333; stroke-width: 1.3; fill: none; }
+    .grid { stroke: #ddd; stroke-width: 0.7; fill: none; }
+    .line { stroke: #1a1a1a; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #555; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+    .curve { stroke: #1d4ed8; stroke-width: 2; fill: none; }
+    .curve2 { stroke: #b91c1c; stroke-width: 2; fill: none; }
+    .shade { fill: #93c5fd; fill-opacity: 0.35; stroke: none; }
+    .shade2 { fill: #fca5a5; fill-opacity: 0.3; stroke: none; }
+    .pt { fill: #1a1a1a; }
+  </style>
   <rect width="100%" height="100%" fill="#ffffff"/>
 
-  <style>
-    .axis { stroke: #222; stroke-width: 1.4; fill: none; }
-    .grid { stroke: #dcdcdc; stroke-width: 0.7; fill: none; }
-    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-    .line-sec { stroke: #b71c1c; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-    .line-aux { stroke: #444; stroke-width: 1.25; fill: none; }
-    .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
-    .circle { stroke: #1a237e; stroke-width: 1.7; fill: none; }
-    .circle-aux { stroke: #555; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
-    .shade { fill: #90caf9; fill-opacity: 0.35; stroke: none; }
-    .shade2 { fill: #ffcc80; fill-opacity: 0.35; stroke: none; }
-    .pt { fill: #111; }
-    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
-    .lbl-rm { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #111; }
-    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 11.5px; fill: #222; }
-    .ang { stroke: #333; stroke-width: 1.1; fill: none; }
-  </style>
-
-  <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#222"/>
-    </marker>
-    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b71c1c"/>
-    </marker>
-  </defs>
-
-  <line x1="65.00" y1="225.00" x2="255.00" y2="225.00" class="line"/>
-  <line x1="255.00" y1="225.00" x2="325.00" y2="140.00" class="line"/>
-  <line x1="325.00" y1="140.00" x2="210.00" y2="45.00" class="line"/>
-  <line x1="210.00" y1="45.00" x2="55.00" y2="95.00" class="line"/>
-  <line x1="55.00" y1="95.00" x2="65.00" y2="225.00" class="line"/>
-  <line x1="65.00" y1="225.00" x2="211.25" y2="126.25" class="line-sec"/>
-  <line x1="255.00" y1="225.00" x2="163.75" y2="126.25" class="line-sec"/>
-  <line x1="325.00" y1="140.00" x2="146.25" y2="147.50" class="line-sec"/>
-  <circle cx="65.00" cy="225.00" r="2.5" class="pt"/>
-  <circle cx="255.00" cy="225.00" r="2.5" class="pt"/>
-  <circle cx="325.00" cy="140.00" r="2.5" class="pt"/>
-  <circle cx="210.00" cy="45.00" r="2.5" class="pt"/>
-  <circle cx="55.00" cy="95.00" r="2.5" class="pt"/>
-  <circle cx="211.25" cy="126.25" r="2.5" class="pt"/>
-  <circle cx="163.75" cy="126.25" r="2.5" class="pt"/>
-  <circle cx="146.25" cy="147.50" r="2.5" class="pt"/>
-  <circle cx="182.00" cy="146.00" r="2.5" class="pt"/>
-  <text x="53.00" y="233.00" class="lbl" text-anchor="middle">A</text>
-  <text x="263.00" y="239.00" class="lbl" text-anchor="middle">B</text>
-  <text x="337.00" y="144.00" class="lbl" text-anchor="middle">C</text>
-  <text x="210.00" y="35.00" class="lbl" text-anchor="middle">D</text>
-  <text x="43.00" y="95.00" class="lbl" text-anchor="middle">E</text>
-  <text x="223.25" y="120.25" class="lbl" text-anchor="middle">M</text>
-  <text x="153.75" y="118.25" class="lbl" text-anchor="middle">N</text>
-  <text x="134.25" y="155.50" class="lbl" text-anchor="middle">P</text>
-  <text x="184.00" y="162.00" class="lbl" text-anchor="middle">G</text>
+  <polygon points="45,175 215,175 275,110 190,32 40,65" class="line"/>
+  <line x1="45" y1="175" x2="190" y2="32" class="dash"/>
+  <line x1="215" y1="175" x2="115" y2="48" class="dash"/>
+  <line x1="275" y1="110" x2="42" y2="120" class="dash"/>
+  <line x1="190" y1="32" x2="130" y2="175" class="dash"/>
+  <circle cx="152" cy="112" r="2.5" class="pt"/>
+  <text x="32" y="182" class="lbl">A</text>
+  <text x="218" y="184" class="lbl">B</text>
+  <text x="282" y="114" class="lbl">C</text>
+  <text x="188" y="25" class="lbl">D</text>
+  <text x="24" y="68" class="lbl">E</text>
+  <text x="185" y="100" class="lbl">M</text>
+  <text x="132" y="96" class="lbl">N</text>
+  <text x="112" y="126" class="lbl">P</text>
+  <text x="152" y="130" class="lbl">G</text>
 
 </svg>

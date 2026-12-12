@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+<rect width="240" height="200" fill="#ffffff"/>
+<line x1="100.0" y1="175.0" x2="205.0" y2="105.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="100.0" y1="175.0" x2="125.0" y2="85.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="205.0" y1="105.0" x2="125.0" y2="85.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="100.0" y1="175.0" x2="80.9" y2="50.3" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="100.0" y1="175.0" x2="29.0" y2="114.3" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="80.9" y1="50.3" x2="29.0" y2="114.3" stroke="#1e293b" stroke-width="1.5"/>
+<text x="100.0" y="190.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">O</text>
+<text x="215.0" y="109.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">M</text>
+<text x="131.0" y="79.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">N</text>
+<text x="88.9" y="44.3" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">M'</text>
+<text x="17.0" y="118.3" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">N'</text>
+<text x="112.0" y="148.0" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">α</text>
+<text x="88.0" y="148.0" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">α</text>
+</svg>

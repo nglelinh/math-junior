@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 160" width="340" height="160">
+  <style>.ln{stroke:#1e293b;stroke-width:1.4;fill:none}.hl{stroke:#1d4ed8;stroke-width:1.7;fill:none}.lbl{font-family:serif;font-style:italic;font-size:14px;fill:#0f172a}</style>
+  <!-- I1=(70,95) r=34; I2=(255,95) r=58 -->
+  <circle cx="70" cy="95" r="34" class="ln"/>
+  <circle cx="255" cy="95" r="58" class="ln"/>
+  <line x1="70" y1="95" x2="255" y2="95" class="ln"/>
+  <!-- M on C1 (92,69), N on C2 (222,47) -->
+  <line x1="70" y1="95" x2="92" y2="69" class="ln"/>
+  <line x1="255" y1="95" x2="222" y2="47" class="ln"/>
+  <line x1="92" y1="69" x2="222" y2="47" class="hl"/>
+  <circle cx="70" cy="95" r="2.2" fill="#0f172a"/><circle cx="255" cy="95" r="2.2" fill="#0f172a"/>
+  <circle cx="104" cy="95" r="2.5" fill="#dc2626"/><circle cx="197" cy="95" r="2.5" fill="#dc2626"/>
+  <circle cx="92" cy="69" r="2.2" fill="#1d4ed8"/><circle cx="222" cy="47" r="2.2" fill="#1d4ed8"/>
+  <text x="54" y="102" class="lbl">I₁</text><text x="261" y="102" class="lbl">I₂</text>
+  <text x="106" y="112" class="lbl">M₁</text><text x="180" y="112" class="lbl">N₁</text>
+  <text x="88" y="60" class="lbl">M</text><text x="218" y="38" class="lbl">N</text>
+</svg>

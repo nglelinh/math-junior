@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" width="280" height="240">
+
+  <style>
+    .axis { stroke: #334155; stroke-width: 1.4; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .curve { stroke: #0f172a; stroke-width: 1.9; fill: none; }
+    .accent { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; }
+  </style>
+
+  <rect width="280" height="240" fill="#ffffff"/>
+
+  <circle cx="140" cy="120" r="85" fill="#94a3b8" fill-opacity="0.45" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="61.5,87.5 218.5,87.5 140,120" fill="#ffffff" stroke="none"/>
+  <polygon points="61.5,152.5 218.5,152.5 140,120" fill="#ffffff" stroke="none"/>
+  <polygon points="61.5,87.5 218.5,87.5 218.5,152.5 61.5,152.5" class="line"/>
+  <line x1="61.5" y1="87.5" x2="218.5" y2="152.5" class="line"/>
+  <line x1="218.5" y1="87.5" x2="61.5" y2="152.5" class="line"/>
+  <circle cx="140" cy="120" r="2.2" class="pt"/>
+  <text x="45.5" y="83.5" class="lbl">A</text>
+  <text x="224.5" y="83.5" class="lbl">B</text>
+  <text x="224.5" y="164.5" class="lbl">C</text>
+  <text x="45.5" y="164.5" class="lbl">D</text>
+  <text x="136" y="136" class="lbl">O</text>
+
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="20.0" y1="140.0" x2="302.0" y2="140.0" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="160.0" y1="242.0" x2="160.0" y2="18.0" stroke="#64748b" stroke-width="1.1"/>
+  <text x="306.0" y="144.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">x</text>
+  <text x="166.0" y="22.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">y</text>
+  <text x="146.0" y="154.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">O</text>
+  <ellipse cx="160" cy="140" rx="105" ry="68" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="210.0,82.0 80.0,140.0 240.0,140.0" fill="none" stroke="#0f766e" stroke-width="1.2"/>
+  <line x1="210.0" y1="82.0" x2="160.0" y2="140.0" stroke="#dc2626" stroke-width="1.4"/>
+  <circle cx="80.0" cy="140.0" r="2.6" fill="#0f172a"/>
+  <text x="74.0" y="156.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">A</text>
+  <circle cx="240.0" cy="140.0" r="2.6" fill="#0f172a"/>
+  <text x="236.0" y="156.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">B</text>
+  <circle cx="210.0" cy="82.0" r="2.6" fill="#0f172a"/>
+  <text x="216.0" y="76.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">M</text>
+</svg>

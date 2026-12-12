@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 195" width="250" height="195">
+<rect width="250" height="195" fill="#ffffff"/>
+<polygon points="40.0,165.0 195.0,165.0 210.0,70.0" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="40.0,165.0 195.0,165.0 117.5,31.0" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="117.5" y1="31.0" x2="210.0" y2="70.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="210.0" y1="70.0" x2="90.0" y2="165.0" stroke="#1e293b" stroke-width="1.5"/>
+<text x="30.0" y="173.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">A</text>
+<text x="205.0" y="173.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">B</text>
+<text x="220.0" y="68.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+<text x="117.5" y="23.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">E</text>
+<text x="90.0" y="179.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">D'</text>
+<text x="66.0" y="160.0" font-family="serif" font-size="11" text-anchor="middle" fill="#0f172a">30°</text>
+<text x="178.0" y="154.0" font-family="serif" font-size="11" text-anchor="middle" fill="#0f172a">100°</text>
+</svg>

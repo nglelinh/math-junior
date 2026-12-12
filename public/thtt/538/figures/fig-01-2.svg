@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 295" width="380" height="295">
+  <style>
+    .c { fill: none; stroke: #222; stroke-width: 1.5; }
+    .l { stroke: #222; stroke-width: 1.3; fill: none; }
+    .d { stroke: #555; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .t { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .p { fill: #111; }
+  </style>
+  <circle class="c" cx="230.0" cy="155.0" r="105.0"/>
+  <line class="l" x1="197.6" y1="55.1" x2="137.3" y2="204.3"/>
+  <line class="l" x1="137.3" y1="204.3" x2="327.4" y2="194.3"/>
+  <line class="l" x1="327.4" y1="194.3" x2="197.6" y2="55.1"/>
+  <line class="l" x1="-100.5" y1="216.8" x2="327.4" y2="194.3"/>
+  <line class="l" x1="-100.5" y1="216.8" x2="197.6" y2="55.1"/>
+  <line class="l" x1="164.0" y1="73.3" x2="232.3" y2="199.3"/>
+  <line class="l" x1="197.6" y1="55.1" x2="208.2" y2="257.7"/>
+  <line class="l" x1="164.0" y1="73.3" x2="224.3" y2="259.8"/>
+  <line class="l" x1="224.3" y1="259.8" x2="218.0" y2="140.0"/>
+  <line class="l" x1="197.6" y1="55.1" x2="232.3" y2="199.3"/>
+  <line class="l" x1="-100.5" y1="216.8" x2="224.3" y2="259.8"/>
+  <line class="l" x1="137.3" y1="204.3" x2="208.2" y2="257.7"/>
+  <line class="l" x1="232.3" y1="199.3" x2="208.2" y2="257.7"/>
+  <circle class="p" cx="197.6" cy="55.1" r="2.2"/>
+  <circle class="p" cx="137.3" cy="204.3" r="2.2"/>
+  <circle class="p" cx="327.4" cy="194.3" r="2.2"/>
+  <circle class="p" cx="230.0" cy="155.0" r="2.2"/>
+  <circle class="p" cx="232.3" cy="199.3" r="2.2"/>
+  <circle class="p" cx="202.2" cy="143.8" r="2.2"/>
+  <circle class="p" cx="205.2" cy="200.7" r="2.2"/>
+  <circle class="p" cx="164.0" cy="73.3" r="2.2"/>
+  <circle class="p" cx="224.3" cy="259.8" r="2.2"/>
+  <circle class="p" cx="218.0" cy="140.0" r="2.2"/>
+  <circle class="p" cx="208.2" cy="257.7" r="2.2"/>
+  <circle class="p" cx="-100.5" cy="216.8" r="2.2"/>
+  <text class="t" x="192.6" y="47.1">A</text>
+  <text class="t" x="125.3" y="218.3">B</text>
+  <text class="t" x="333.4" y="200.3">C</text>
+  <text class="t" x="235.0" y="151.0">O</text>
+  <text class="t" x="236.3" y="213.3">I</text>
+  <text class="t" x="190.2" y="139.8">H</text>
+  <text class="t" x="192.2" y="213.7">D</text>
+  <text class="t" x="150.0" y="71.3">K</text>
+  <text class="t" x="228.3" y="273.8">M</text>
+  <text class="t" x="222.0" y="135.0">N</text>
+  <text class="t" x="196.2" y="271.7">L</text>
+  <text class="t" x="-112.5" y="221.8">S</text>
+</svg>

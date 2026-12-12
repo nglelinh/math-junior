@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <style>.lbl{font-family:"Times New Roman",serif;font-style:italic;font-size:13px;fill:#111;}</style>
+  <line x1="20" y1="95" x2="300" y2="95" stroke="#37474f" stroke-width="1.2"/>
+  <polygon points="300,95 292,91 292,99" fill="#37474f"/>
+  <line x1="160" y1="165" x2="160" y2="15" stroke="#37474f" stroke-width="1.2"/>
+  <polygon points="160,15 156,23 164,23" fill="#37474f"/>
+  <ellipse cx="160" cy="95" rx="105" ry="50" fill="none" stroke="#1565c0" stroke-width="1.6"/>
+  <line x1="80" y1="95" x2="225" y2="56" stroke="#0d47a1" stroke-width="1.2"/>
+  <line x1="240" y1="95" x2="225" y2="56" stroke="#0d47a1" stroke-width="1.2"/>
+  <line x1="225" y1="56" x2="225" y2="95" stroke="#546e7a" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="225" y1="56" x2="160" y2="56" stroke="#546e7a" stroke-width="1" stroke-dasharray="3,2"/>
+  <circle cx="80" cy="95" r="2.5" fill="#0d47a1"/><text x="72" y="112" class="lbl">F₁</text>
+  <circle cx="240" cy="95" r="2.5" fill="#0d47a1"/><text x="236" y="112" class="lbl">F₂</text>
+  <circle cx="225" cy="56" r="2.5" fill="#0d47a1"/><text x="228" y="49" class="lbl">M</text>
+  <text x="164" y="110" class="lbl">O</text>
+  <text x="292" y="88" class="lbl">x</text>
+  <text x="145" y="25" class="lbl">y</text>
+  <text x="221" y="110" class="lbl">x</text>
+  <text x="146" y="61" class="lbl">y</text>
+</svg>

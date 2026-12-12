@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>
+  <style>.ax{stroke:#1e293b;stroke-width:1.2;fill:none}.tri{stroke:#1e293b;stroke-width:1.6;fill:#f1f5f9}.strip{fill:#e11d48;fill-opacity:0.45;stroke:#be123c;stroke-width:1}.lbl{font-family:serif;font-style:italic;font-size:13px;fill:#0f172a}</style>
+  <polygon points="35,30 185,30 110,175" class="tri"/>
+  <!-- Strip at y=95 (x=65, h=145 -> width = 150*(1-65/145)=82.8) -->
+  <rect x="68.6" y="92" width="82.8" height="7" class="strip"/>
+  <line x1="20" y1="30" x2="220" y2="30" class="ax" marker-end="url(#arr)"/>
+  <line x1="110" y1="30" x2="110" y2="198" class="ax" marker-end="url(#arr)"/>
+  <text x="95" y="20" class="lbl">a</text><text x="215" y="45" class="lbl">y</text>
+  <text x="96" y="198" class="lbl">x</text><text x="116" y="70" class="lbl">x</text>
+  <text x="106" y="114" class="lbl">l</text><text x="118" y="178" class="lbl">h</text>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 235" width="320" height="235">
+<rect width="320" height="235" fill="#ffffff"/>
+<style>text{font-family:serif;font-size:13px;fill:#111;font-style:italic;}text.rm{font-style:normal;font-size:12px;}.axis{stroke:#222;stroke-width:1.2;fill:none;}.curve{stroke:#1d4ed8;stroke-width:2;fill:none;}.curve2{stroke:#dc2626;stroke-width:1.6;fill:none;stroke-dasharray:5,3;}.geo{stroke:#111;stroke-width:1.4;fill:none;}.aux{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4,3;}.pt{fill:#111;}</style>
+<circle cx="150.0" cy="119.4" r="84.4" class="geo"/>
+<polyline points="150.0,35.0 65.0,200.0 265.0,200.0 150.0,35.0" class="geo"/>
+<line x1="150.0" y1="35.0" x2="125.0" y2="200.0" class="geo"/>
+<line x1="150.0" y1="35.0" x2="175.0" y2="200.0" class="geo"/>
+<line x1="81.3" y1="168.4" x2="229.2" y2="148.6" class="geo"/>
+<line x1="81.3" y1="168.4" x2="125.0" y2="200.0" class="aux"/>
+<line x1="229.2" y1="148.6" x2="175.0" y2="200.0" class="aux"/>
+<circle cx="150.0" cy="35.0" r="2.3" class="pt"/>
+<circle cx="65.0" cy="200.0" r="2.3" class="pt"/>
+<circle cx="265.0" cy="200.0" r="2.3" class="pt"/>
+<circle cx="125.0" cy="200.0" r="2.3" class="pt"/>
+<circle cx="175.0" cy="200.0" r="2.3" class="pt"/>
+<circle cx="81.3" cy="168.4" r="2.3" class="pt"/>
+<circle cx="229.2" cy="148.6" r="2.3" class="pt"/>
+<text x="146.0" y="26.0">A</text>
+<text x="51.0" y="208.0">B</text>
+<text x="271.0" y="208.0">C</text>
+<text x="120.0" y="215.0">M</text>
+<text x="172.0" y="215.0">N</text>
+<text x="67.3" y="168.4">E</text>
+<text x="235.2" y="148.6">F</text>
+</svg>

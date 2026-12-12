@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" width="300" height="150">
+  <style>.lbl{font-family:"Times New Roman",serif;font-style:italic;font-size:13px;fill:#111;}</style>
+  <ellipse cx="150" cy="80" rx="115" ry="52" fill="none" stroke="#1565c0" stroke-width="1.6"/>
+  <line x1="65" y1="80" x2="235" y2="80" stroke="#1565c0" stroke-width="1.2"/>
+  <line x1="65" y1="80" x2="220" y2="38" stroke="#0d47a1" stroke-width="1.4"/>
+  <line x1="235" y1="80" x2="220" y2="38" stroke="#0d47a1" stroke-width="1.4"/>
+  <circle cx="65" cy="80" r="2.8" fill="#0d47a1"/><text x="53" y="97" class="lbl">F₁</text>
+  <circle cx="235" cy="80" r="2.8" fill="#0d47a1"/><text x="234" y="97" class="lbl">F₂</text>
+  <circle cx="220" cy="38" r="2.8" fill="#0d47a1"/><text x="223" y="32" class="lbl">M</text>
+  <text x="142" y="97" class="lbl">2c</text>
+</svg>

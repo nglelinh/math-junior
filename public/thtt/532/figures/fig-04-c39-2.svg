@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 170" width="340" height="170">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>
+  <style>.ax{stroke:#1e293b;stroke-width:1.2;fill:none}.dash{stroke:#64748b;stroke-width:1;stroke-dasharray:4,3;fill:none}.curve{stroke:#1d4ed8;stroke-width:2.2;fill:none}.lbl{font-family:serif;font-style:italic;font-size:13px;fill:#0f172a}.num{font-family:serif;font-size:12px;fill:#0f172a}</style>
+  <!-- Origin O at (80, 95), scale x: 35px/unit, y: 40px/unit -->
+  <line x1="25" y1="95" x2="315" y2="95" class="ax" marker-end="url(#arr)"/>
+  <line x1="80" y1="155" x2="80" y2="20" class="ax" marker-end="url(#arr)"/>
+  <text x="318" y="100" class="lbl">x</text>
+  <text x="66" y="25" class="lbl">y</text>
+  <text x="65" y="110" class="lbl">O</text>
+  <!-- A(-1,1)=(45,55), B(2,1)=(150,55), (4,0)=(220,95), C(6,-1)=(290,135) -->
+  <polyline points="45,55 150,55 290,135" class="curve"/>
+  <line x1="45" y1="55" x2="45" y2="95" class="dash"/>
+  <line x1="150" y1="55" x2="150" y2="95" class="dash"/>
+  <line x1="290" y1="135" x2="290" y2="95" class="dash"/>
+  <line x1="80" y1="135" x2="290" y2="135" class="dash"/>
+  <circle cx="45" cy="55" r="2.5" fill="#1d4ed8"/><circle cx="150" cy="55" r="2.5" fill="#1d4ed8"/><circle cx="290" cy="135" r="2.5" fill="#1d4ed8"/>
+  <text x="34" y="48" class="lbl">A</text><text x="154" y="48" class="lbl">B</text><text x="295" y="142" class="lbl">C</text>
+  <text x="36" y="110" class="num">-1</text><text x="86" y="50" class="num">1</text>
+  <text x="146" y="110" class="num">2</text><text x="216" y="112" class="num">4</text>
+  <text x="286" y="90" class="num">6</text><text x="62" y="139" class="num">-1</text>
+</svg>

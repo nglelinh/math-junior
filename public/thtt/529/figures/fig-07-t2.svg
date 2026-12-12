@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 350" width="320" height="350">
+  <rect width="320" height="350" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1.5" fill="none" stroke-linejoin="round">
+    <polygon points="160.0,59.8 115.0,315.0 205.0,315.0"/>
+    <polygon points="115.0,315.0 205.0,315.0 160.0,237.1"/>
+    <line x1="160.0" y1="59.8" x2="160.0" y2="237.1"/>
+    <line x1="115.0" y1="315.0" x2="175.6" y2="148.4"/>
+    <line x1="115.0" y1="315.0" x2="189.4" y2="226.4"/>
+    <line x1="160.0" y1="237.1" x2="175.6" y2="148.4"/>
+  </g>
+  <g fill="#111111">
+    <circle cx="160.0" cy="59.8" r="2.2"/>
+    <circle cx="115.0" cy="315.0" r="2.2"/>
+    <circle cx="205.0" cy="315.0" r="2.2"/>
+    <circle cx="160.0" cy="237.1" r="2.2"/>
+    <circle cx="175.6" cy="148.4" r="2.2"/>
+    <circle cx="189.4" cy="226.4" r="2.2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="16" fill="#111111">
+    <text x="155.0" y="49.8">A</text>
+    <text x="99.0" y="323.0">B</text>
+    <text x="213.0" y="323.0">C</text>
+    <text x="145.0" y="233.1">K</text>
+    <text x="183.6" y="150.4">D</text>
+    <text x="197.4" y="230.4">E</text>
+  </g>
+</svg>

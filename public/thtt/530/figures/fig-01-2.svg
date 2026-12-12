@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 235" width="300" height="235">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="152.0" cy="134.3" r="106.9" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <circle cx="140.0" cy="85.7" r="57.7" fill="none" stroke="#2563eb" stroke-width="1.2"/>
+  <polygon points="140.0,28.0 62.0,192.0 242.0,192.0" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="140.0" y1="28.0" x2="140.0" y2="192.0" stroke="#334155" stroke-width="1.1"/>
+  <line x1="62.0" y1="192.0" x2="191.8" y2="111.3" stroke="#334155" stroke-width="1.1"/>
+  <line x1="242.0" y1="192.0" x2="95.2" y2="122.2" stroke="#334155" stroke-width="1.1"/>
+  <line x1="191.8" y1="111.3" x2="95.2" y2="122.2" stroke="#334155" stroke-width="1.1"/>
+  <line x1="140.0" y1="117.1" x2="188.5" y2="117.1" stroke="#334155" stroke-width="1.1"/>
+  <line x1="140.0" y1="192.0" x2="188.5" y2="117.1" stroke="#334155" stroke-width="1.1"/>
+  <line x1="140.0" y1="85.7" x2="188.5" y2="117.1" stroke="#334155" stroke-width="1.1"/>
+  <line x1="140.0" y1="85.7" x2="62.0" y2="192.0" stroke="#334155" stroke-width="1.1"/>
+  <line x1="140.0" y1="85.7" x2="242.0" y2="192.0" stroke="#334155" stroke-width="1.1"/>
+  <line x1="62.0" y1="192.0" x2="140.0" y2="117.1" stroke="#334155" stroke-width="1.1"/>
+  <line x1="242.0" y1="192.0" x2="140.0" y2="117.1" stroke="#334155" stroke-width="1.1"/>
+  <line x1="140.0" y1="192.0" x2="188.5" y2="117.1" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="140.0" cy="28.0" r="2.6" fill="#0f172a"/>
+  <text x="136.0" y="20.0" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">A</text>
+  <circle cx="62.0" cy="192.0" r="2.6" fill="#0f172a"/>
+  <text x="48.0" y="204.0" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">B</text>
+  <circle cx="242.0" cy="192.0" r="2.6" fill="#0f172a"/>
+  <text x="248.0" y="204.0" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">C</text>
+  <circle cx="140.0" cy="192.0" r="2.6" fill="#0f172a"/>
+  <text x="136.0" y="207.0" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">D</text>
+  <circle cx="191.8" cy="111.3" r="2.6" fill="#0f172a"/>
+  <text x="199.8" y="109.3" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">E</text>
+  <circle cx="95.2" cy="122.2" r="2.6" fill="#0f172a"/>
+  <text x="81.2" y="120.2" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">F</text>
+  <circle cx="140.0" cy="143.5" r="2.6" fill="#0f172a"/>
+  <text x="146.0" y="155.5" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">H</text>
+  <circle cx="140.0" cy="85.7" r="2.6" fill="#0f172a"/>
+  <text x="127.0" y="83.7" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">I</text>
+  <circle cx="140.0" cy="117.1" r="2.6" fill="#0f172a"/>
+  <text x="126.0" y="121.1" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">K</text>
+  <circle cx="188.5" cy="117.1" r="2.6" fill="#0f172a"/>
+  <text x="195.5" y="121.1" font-family="serif" font-style="italic" font-size="13" fill="#0f172a">X</text>
+</svg>

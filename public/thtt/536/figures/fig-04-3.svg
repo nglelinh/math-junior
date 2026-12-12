@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="20.0" y1="175.0" x2="302.0" y2="175.0" stroke="#64748b" stroke-width="1.1"/>
+  <line x1="95.0" y1="242.0" x2="95.0" y2="18.0" stroke="#64748b" stroke-width="1.1"/>
+  <text x="306.0" y="179.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">x</text>
+  <text x="101.0" y="22.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">y</text>
+  <text x="81.0" y="189.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">O</text>
+  <circle cx="195.0" cy="110.0" r="52.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="55.0" y1="225.0" x2="275.0" y2="55.0" stroke="#0f766e" stroke-width="1.4"/>
+  <line x1="195.0" y1="110.0" x2="198.3" y2="114.3" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <circle cx="195.0" cy="110.0" r="2.6" fill="#0f172a"/>
+  <text x="201.0" y="114.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">I</text>
+  <circle cx="198.3" cy="114.3" r="2.6" fill="#0f172a"/>
+  <text x="184.3" y="108.3" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">H</text>
+  <circle cx="226.8" cy="151.1" r="2.6" fill="#0f172a"/>
+  <text x="232.8" y="147.1" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">M</text>
+  <text x="268.0" y="66.0" font-family="serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">d</text>
+</svg>

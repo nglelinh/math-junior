@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 325" width="340" height="325">
+  <style>
+    .line { stroke: #1a202c; stroke-width: 1.4; fill: none; }
+    .dash { stroke: #4a5568; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .thin { stroke: #4a5568; stroke-width: 1.0; fill: none; }
+    .pt { fill: #1a202c; }
+    text { font-family: "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #1a202c; }
+  </style>
+  <line x1="175" y1="45" x2="65" y2="200" class="line"/>
+  <line x1="175" y1="45" x2="205" y2="290" class="line"/>
+  <line x1="175" y1="45" x2="280" y2="205" class="line"/>
+  <line x1="65" y1="200" x2="205" y2="290" class="line"/>
+  <line x1="205" y1="290" x2="280" y2="205" class="line"/>
+  <line x1="65" y1="200" x2="280" y2="205" class="dash"/>
+  <line x1="175" y1="45" x2="183.3" y2="231.7" class="dash"/>
+  <line x1="280" y1="205" x2="135.0" y2="245.0" class="dash"/>
+  <line x1="131.0" y1="107.0" x2="199.6" y2="245.9" class="line"/>
+  <line x1="199.6" y1="245.9" x2="222.2" y2="117.0" class="line"/>
+  <line x1="131.0" y1="107.0" x2="222.2" y2="117.0" class="dash"/>
+  <line x1="65" y1="200" x2="65" y2="25" class="thin"/>
+  <line x1="205" y1="290" x2="205" y2="45" class="thin"/>
+  <line x1="280" y1="205" x2="280" y2="45" class="thin"/>
+  <line x1="55.6" y1="-10.0" x2="203.6" y2="259.3" class="thin"/>
+  <line x1="55.6" y1="-10.0" x2="181.2" y2="185.0" class="dash"/>
+  <line x1="272.4" y1="33.9" x2="171.6" y2="201.0" class="dash"/>
+  <line x1="171.6" y1="201.0" x2="135.0" y2="245.0" class="thin"/>
+  <circle cx="181.2" cy="185.0" r="2.2" class="pt"/>
+  <circle cx="183.3" cy="231.7" r="2.0" class="pt"/>
+  <text x="170" y="37">A</text>
+  <text x="49" y="208">B</text>
+  <text x="201" y="306">C</text>
+  <text x="286" y="211">D</text>
+  <text x="167.2" y="181.0">G</text>
+  <text x="179.3" y="246.7">G₁</text>
+  <text x="121.0" y="259.0">M</text>
+  <text x="156.6" y="211.0">N</text>
+  <text x="121.0" y="99.0">P</text>
+  <text x="185.6" y="249.9">Q</text>
+  <text x="227.2" y="111.0">R</text>
+  <text x="35.6" y="-6.0">B₁</text>
+  <text x="208.6" y="263.3">C₁</text>
+  <text x="277.4" y="37.9">D₁</text>
+  <text x="53" y="30">x</text>
+  <text x="210" y="52">y</text>
+  <text x="286" y="52">z</text>
+</svg>

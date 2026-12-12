@@ -9564,83 +9564,186 @@ issues:
   url: /thtt/524/
   cover: /public/thtt/524/photos/cover.webp
   articles: 13
+- issue: 525
+  volume: 58
+  month: 3
+  year: 2021
+  pages: 52
+  title: Số 525 (Tháng 3/2021)
+  url: /thtt/525/
+  cover: /public/thtt/525/photos/cover.webp
+  articles: 12
+- issue: 526
+  volume: 58
+  month: 4
+  year: 2021
+  pages: 52
+  title: Số 526 (Tháng 4/2021)
+  url: /thtt/526/
+  cover: /public/thtt/526/photos/cover.webp
+  articles: 13
+- issue: 527
+  volume: 58
+  month: 5
+  year: 2021
+  pages: 52
+  title: Số 527 (Tháng 5/2021)
+  url: /thtt/527/
+  cover: /public/thtt/527/photos/cover.webp
+  articles: 13
+- issue: 528
+  volume: 58
+  month: 6
+  year: 2021
+  pages: 52
+  title: Số 528 (Tháng 6/2021)
+  url: /thtt/528/
+  cover: /public/thtt/528/photos/cover.webp
+  articles: 13
+- issue: 529
+  volume: 58
+  month: 7
+  year: 2021
+  pages: 52
+  title: Số 529 (Tháng 7/2021)
+  url: /thtt/529/
+  cover: /public/thtt/529/photos/cover.webp
+  articles: 14
+- issue: 530
+  volume: 58
+  month: 8
+  year: 2021
+  pages: 52
+  title: Số 530 (Tháng 8/2021)
+  url: /thtt/530/
+  cover: /public/thtt/530/photos/cover.webp
+  articles: 12
+- issue: 531
+  volume: 58
+  month: 9
+  year: 2021
+  pages: 52
+  title: Số 531 (Tháng 9/2021)
+  url: /thtt/531/
+  cover: /public/thtt/531/photos/cover.webp
+  articles: 12
+- issue: 532
+  volume: 58
+  month: 10
+  year: 2021
+  pages: 52
+  title: Số 532 (Tháng 10/2021)
+  url: /thtt/532/
+  cover: /public/thtt/532/photos/cover.webp
+  articles: 11
+- issue: 533
+  volume: 58
+  month: 11
+  year: 2021
+  pages: 55
+  title: Số 533 (Tháng 11/2021)
+  url: /thtt/533/
+  cover: /public/thtt/533/photos/cover.webp
+  articles: 13
+- issue: 534
+  volume: 58
+  month: 12
+  year: 2021
+  pages: 53
+  title: Số 534 (Tháng 12/2021)
+  url: /thtt/534/
+  cover: /public/thtt/534/photos/cover.webp
+  articles: 15
+- issue: 535
+  volume: 59
+  month: 1
+  year: 2022
+  pages: 50
+  title: Số 535 (Tháng 1/2022)
+  url: /thtt/535/
+  cover: /public/thtt/535/photos/cover.webp
+  articles: 13
+- issue: 536
+  volume: 59
+  month: 2
+  year: 2022
+  pages: 52
+  title: Số 536 (Tháng 2/2022)
+  url: /thtt/536/
+  cover: /public/thtt/536/photos/cover.webp
+  articles: 13
+- issue: 537
+  volume: 59
+  month: 3
+  year: 2022
+  pages: 53
+  title: Số 537 (Tháng 3/2022)
+  url: /thtt/537/
+  cover: /public/thtt/537/photos/cover.webp
+  articles: 14
+- issue: 538
+  volume: 59
+  month: 4
+  year: 2022
+  pages: 52
+  title: Số 538 (Tháng 4/2022)
+  url: /thtt/538/
+  cover: /public/thtt/538/photos/cover.webp
+  articles: 13
+- issue: 539
+  volume: 59
+  month: 5
+  year: 2022
+  pages: 52
+  title: Số 539 (Tháng 5/2022)
+  url: /thtt/539/
+  cover: /public/thtt/539/photos/cover.webp
+  articles: 12
+- issue: 540
+  volume: 59
+  month: 6
+  year: 2022
+  pages: 52
+  title: Số 540 (Tháng 6/2022)
+  url: /thtt/540/
+  cover: /public/thtt/540/photos/cover.webp
+  articles: 12
+- issue: 541
+  volume: 59
+  month: 7
+  year: 2022
+  pages: 52
+  title: Số 541 (Tháng 7/2022)
+  url: /thtt/541/
+  cover: /public/thtt/541/photos/cover.webp
+  articles: 12
+- issue: 542
+  volume: 59
+  month: 8
+  year: 2022
+  pages: 52
+  title: Số 542 (Tháng 8/2022)
+  url: /thtt/542/
+  cover: /public/thtt/542/photos/cover.webp
+  articles: 12
 - issue: 543
   volume: 59
   month: 9
   year: 2022
   pages: 53
-  title: Toán học và Tuổi trẻ — Số 543 (9/2022)
+  title: Số 543 (Tháng 9/2022)
   url: /thtt/543/
   cover: /public/thtt/543/photos/cover.webp
-  articles:
-  - slug: 01-nhung-he-thuc-ve-canh-cua-tam-giac-co-cac-goc-dac-biet
-    section: Dành cho Trung học cơ sở
-    title: Những hệ thức về cạnh của tam giác có các góc đặc biệt
-    pages: Tr. 1–4
-    url: /thtt/543/01-nhung-he-thuc-ve-canh-cua-tam-giac-co-cac-goc-dac-biet/
-  - slug: 02-huong-dan-giai-de-thi-vao-lop-10-chuyen-le-hong-phong-nam-dinh-2021-2022
-    section: Đề thi và Hướng dẫn giải
-    title: Hướng dẫn giải đề thi vào lớp 10 THPT chuyên Lê Hồng Phong, Nam Định, năm
-      học 2021–2022
-    pages: Tr. 5–10
-    url: /thtt/543/02-huong-dan-giai-de-thi-vao-lop-10-chuyen-le-hong-phong-nam-dinh-2021-2022/
-  - slug: 03-de-thi-tuyen-sinh-vao-lop-10-chuyen-bac-ninh-2022-2023
-    section: Đề thi và Hướng dẫn giải
-    title: Đề thi tuyển sinh vào lớp 10 THPT chuyên Bắc Ninh, năm học 2022–2023
-    pages: Tr. 11
-    url: /thtt/543/03-de-thi-tuyen-sinh-vao-lop-10-chuyen-bac-ninh-2022-2023/
-  - slug: 04-ung-dung-phan-mem-geogebra-sang-tac-mot-so-bai-toan-giai-tich
-    section: Diễn đàn dạy học toán
-    title: Ứng dụng phần mềm GeoGebra sáng tác một số bài toán giải tích
-    pages: Tr. 12–20
-    url: /thtt/543/04-ung-dung-phan-mem-geogebra-sang-tac-mot-so-bai-toan-giai-tich/
-  - slug: 05-de-ra-ky-nay-543
-    section: Đề ra kỳ này
-    title: Đề ra kỳ này (Bài T1/543 – T12/543, L1/543 – L2/543) & Problems in this
-      issue
-    pages: Tr. 21–22, 31
-    url: /thtt/543/05-de-ra-ky-nay-543/
-  - slug: 06-giai-bai-ky-truoc-539
-    section: Giải bài kỳ trước
-    title: Giải bài kỳ trước (Bài T1/539 – T12/539, L1/539 – L2/539)
-    pages: Tr. 23–31
-    url: /thtt/543/06-giai-bai-ky-truoc-539/
-  - slug: 07-mot-so-bo-de-va-ung-dung-trong-chung-minh-bat-dang-thuc
-    section: Phương pháp giải toán
-    title: Một số bổ đề và ứng dụng trong chứng minh bất đẳng thức
-    pages: Tr. 32–38
-    url: /thtt/543/07-mot-so-bo-de-va-ung-dung-trong-chung-minh-bat-dang-thuc/
-  - slug: 08-apollonius-mot-thien-tai-vi-dai
-    section: Lịch sử toán học
-    title: Apollonius, một thiên tài vĩ đại
-    pages: Tr. 39–42
-    url: /thtt/543/08-apollonius-mot-thien-tai-vi-dai/
-  - slug: 09-tieng-anh-qua-cac-bai-toan-84
-    section: Tiếng Anh qua các bài toán
-    title: Tiếng Anh qua các bài toán — Bài số 84 & Bài dịch số 82
-    pages: Tr. 43
-    url: /thtt/543/09-tieng-anh-qua-cac-bai-toan-84/
-  - slug: 10-nhieu-cach-giai-cho-mot-bai-toan-63
-    section: Nhiều cách giải cho một bài toán
-    title: Nhiều cách giải cho một bài toán — Giải bài toán 63 & Đề bài toán 65
-    pages: Tr. 44–45
-    url: /thtt/543/10-nhieu-cach-giai-cho-mot-bai-toan-63/
-  - slug: 11-do-vui-cac-tam-giac-vuong-canh-huu-ti
-    section: Đố vui
-    title: Đố vui — Các tam giác vuông cạnh hữu tỉ
-    pages: Tr. 45
-    url: /thtt/543/11-do-vui-cac-tam-giac-vuong-canh-huu-ti/
-  - slug: 12-du-lich-the-gioi-qua-cac-bai-toan-hay-72
-    section: Du lịch thế giới qua các bài toán hay
-    title: Du lịch thế giới qua các bài toán hay — Giải bài toán 72 & Đề bài toán
-      74
-    pages: Tr. 46
-    url: /thtt/543/12-du-lich-the-gioi-qua-cac-bai-toan-hay-72/
-  - slug: 13-sai-lam-o-dau-gia-tri-nao
-    section: Sai lầm ở đâu?
-    title: Sai lầm ở đâu? — Giải đáp số 539 (Giá trị nào?) & Lời giải có đúng không?
-    pages: Tr. 47
-    url: /thtt/543/13-sai-lam-o-dau-gia-tri-nao/
+  articles: 13
+- issue: 544
+  volume: 59
+  month: 10
+  year: 2022
+  pages: 54
+  title: Số 544 (Tháng 10/2022)
+  url: /thtt/544/
+  cover: /public/thtt/544/photos/cover.webp
+  articles: 14
 - issue: 545
   volume: 59
   month: 11

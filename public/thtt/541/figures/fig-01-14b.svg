@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 200" width="250" height="200">
+<rect width="250" height="200" fill="#ffffff"/>
+<line x1="125.0" y1="35.0" x2="55.0" y2="165.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="125.0" y1="35.0" x2="205.0" y2="175.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="55.0" y1="165.0" x2="175.0" y2="130.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="85.0" y1="109.0" x2="205.0" y2="175.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="85.0" y1="109.0" x2="155.0" y2="90.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="125.0" y1="35.0" x2="125.0" y2="120.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="125.0" y1="120.0" x2="175.0" y2="130.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="125.0" y1="120.0" x2="55.0" y2="165.0" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="85.0" y1="109.0" x2="175.0" y2="130.0" stroke="#1e293b" stroke-width="1.5"/>
+<text x="125.0" y="27.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">A</text>
+<text x="73.0" y="109.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">B</text>
+<text x="215.0" y="181.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+<text x="45.0" y="173.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">D</text>
+<text x="185.0" y="134.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">E</text>
+<text x="133.0" y="114.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">P</text>
+<text x="165.0" y="86.0" font-family="serif" font-size="13" font-style="italic" text-anchor="middle" fill="#0f172a">Q</text>
+</svg>

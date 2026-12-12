@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 210" width="260" height="210">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>
+  <style>.ax{stroke:#1e293b;stroke-width:1.2;fill:none}.curve{stroke:#1e293b;stroke-width:1.6;fill:#f1f5f9}.strip{fill:#e11d48;fill-opacity:0.45;stroke:#be123c;stroke-width:1}.dash{stroke:#64748b;stroke-width:1;stroke-dasharray:3,3}.lbl{font-family:serif;font-style:italic;font-size:13px;fill:#0f172a}</style>
+  <!-- Curve plate -->
+  <path d="M 45,30 C 75,35 72,110 85,155 C 95,185 135,185 145,155 C 158,110 155,35 195,30 Z" class="curve"/>
+  <!-- Strip at x=98, width l from 75 to 156, height dx=8 -->
+  <rect x="75" y="96" width="81" height="8" class="strip"/>
+  <!-- Axes -->
+  <line x1="25" y1="30" x2="235" y2="30" class="ax" marker-end="url(#arr)"/>
+  <line x1="115" y1="30" x2="115" y2="195" class="ax" marker-end="url(#arr)"/>
+  <!-- Guides -->
+  <line x1="75" y1="22" x2="156" y2="22" class="dash"/>
+  <line x1="75" y1="22" x2="75" y2="96" class="dash"/>
+  <line x1="156" y1="22" x2="156" y2="96" class="dash"/>
+  <line x1="115" y1="178" x2="155" y2="178" class="dash"/>
+  <text x="112" y="17" class="lbl">l</text><text x="230" y="45" class="lbl">y</text>
+  <text x="102" y="196" class="lbl">x</text><text x="102" y="72" class="lbl">x</text>
+  <text x="166" y="104" class="lbl">dx</text><text x="148" y="175" class="lbl">h</text>
+</svg>

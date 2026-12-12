@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 763 504" width="763" height="504">
+  <style>
+    .c { fill: none; stroke: #222; stroke-width: 1.4; }
+    .l { stroke: #222; stroke-width: 1.25; fill: none; }
+    .d { stroke: #555; stroke-width: 1.05; stroke-dasharray: 4 3; fill: none; }
+    .t { font-family: "Times New Roman", Georgia, serif; font-size: 13px; font-style: italic; fill: #111; }
+    .p { fill: #111; }
+  </style>
+  <circle class="c" cx="511.3" cy="419.5" r="52.0"/>
+  <circle class="c" cx="563.7" cy="199.6" r="179.6"/>
+  <line class="l" x1="502.3" y1="368.3" x2="466.3" y2="445.5"/>
+  <line class="l" x1="466.3" y1="445.5" x2="560.2" y2="437.3"/>
+  <line class="l" x1="560.2" y1="437.3" x2="502.3" y2="368.3"/>
+  <line class="l" x1="502.3" y1="368.3" x2="508.7" y2="441.8"/>
+  <line class="l" x1="466.3" y1="445.5" x2="525.4" y2="395.9"/>
+  <line class="l" x1="560.2" y1="437.3" x2="486.2" y2="402.8"/>
+  <line class="l" x1="25.0" y1="484.1" x2="560.2" y2="437.3"/>
+  <line class="l" x1="25.0" y1="484.1" x2="525.4" y2="395.9"/>
+  <line class="l" x1="25.0" y1="484.1" x2="386.8" y2="230.7"/>
+  <line class="l" x1="502.3" y1="368.3" x2="386.8" y2="230.7"/>
+  <line class="l" x1="502.3" y1="368.3" x2="653.5" y2="44.1"/>
+  <line class="d" x1="502.3" y1="368.3" x2="542.4" y2="377.9"/>
+  <line class="d" x1="506.1" y1="360.1" x2="490.7" y2="354.5"/>
+  <circle class="p" cx="502.3" cy="368.3" r="2.1"/>
+  <circle class="p" cx="466.3" cy="445.5" r="2.1"/>
+  <circle class="p" cx="560.2" cy="437.3" r="2.1"/>
+  <circle class="p" cx="508.7" cy="441.8" r="2.1"/>
+  <circle class="p" cx="525.4" cy="395.9" r="2.1"/>
+  <circle class="p" cx="486.2" cy="402.8" r="2.1"/>
+  <circle class="p" cx="506.1" cy="412.1" r="2.1"/>
+  <circle class="p" cx="511.3" cy="419.5" r="2.1"/>
+  <circle class="p" cx="25.0" cy="484.1" r="2.1"/>
+  <circle class="p" cx="386.8" cy="230.7" r="2.1"/>
+  <circle class="p" cx="653.5" cy="44.1" r="2.1"/>
+  <circle class="p" cx="542.4" cy="377.9" r="2.1"/>
+  <circle class="p" cx="578.6" cy="386.5" r="2.1"/>
+  <text class="t" x="498.3" y="360.3">A</text>
+  <text class="t" x="453.3" y="455.5">B</text>
+  <text class="t" x="566.2" y="443.3">C</text>
+  <text class="t" x="504.7" y="455.8">D</text>
+  <text class="t" x="531.4" y="393.9">E</text>
+  <text class="t" x="473.2" y="400.8">F</text>
+  <text class="t" x="510.1" y="418.1">H</text>
+  <text class="t" x="515.3" y="417.5">O</text>
+  <text class="t" x="11.0" y="488.1">X</text>
+  <text class="t" x="391.8" y="242.7">Y</text>
+  <text class="t" x="640.5" y="54.1">Z</text>
+  <text class="t" x="530.4" y="373.9">S</text>
+  <text class="t" x="562.6" y="384.5">Aₐ</text>
+</svg>

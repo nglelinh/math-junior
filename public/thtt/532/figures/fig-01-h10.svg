@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="340" height="250">
+<style>line,polygon{stroke:#1e293b;stroke-width:1.4;fill:none;stroke-linecap:round;stroke-linejoin:round}.dash{stroke-dasharray:4,3;stroke:#475569;stroke-width:1.1}.hl{stroke:#1d4ed8;stroke-width:1.7}.lbl{font-family:serif;font-style:italic;font-size:14px;fill:#0f172a}</style>
+<line x1="105.5" y1="163.3" x2="137.0" y2="75.2"/>
+<line x1="137.0" y1="75.2" x2="218.8" y2="59.5"/>
+<line x1="218.8" y1="59.5" x2="250.2" y2="147.6"/>
+<line x1="250.2" y1="147.6" x2="105.5" y2="163.3"/>
+<line x1="105.5" y1="163.3" x2="75.2" y2="127.6"/>
+<line x1="75.2" y1="127.6" x2="137.0" y2="75.2"/>
+<line x1="137.0" y1="75.2" x2="191.5" y2="28.0"/>
+<line x1="191.5" y1="28.0" x2="218.8" y2="59.5"/>
+<line x1="218.8" y1="59.5" x2="264.8" y2="67.9"/>
+<line x1="264.8" y1="67.9" x2="250.2" y2="147.6"/>
+<line x1="250.2" y1="147.6" x2="148.5" y2="222.0"/>
+<line x1="148.5" y1="222.0" x2="105.5" y2="163.3"/>
+<line x1="75.2" y1="127.6" x2="264.8" y2="67.9" class="hl"/>
+<line x1="191.5" y1="28.0" x2="148.5" y2="222.0" class="hl"/>
+<circle cx="105.5" cy="163.3" r="2" fill="#0f172a"/>
+<text x="91.5" y="173.3" class="lbl">A</text>
+<circle cx="137.0" cy="75.2" r="2" fill="#0f172a"/>
+<text x="125.0" y="69.2" class="lbl">B</text>
+<circle cx="218.8" cy="59.5" r="2" fill="#0f172a"/>
+<text x="222.8" y="51.5" class="lbl">C</text>
+<circle cx="250.2" cy="147.6" r="2" fill="#0f172a"/>
+<text x="258.2" y="155.6" class="lbl">D</text>
+<circle cx="75.2" cy="127.6" r="2" fill="#0f172a"/>
+<text x="59.2" y="131.6" class="lbl">E</text>
+<circle cx="191.5" cy="28.0" r="2" fill="#0f172a"/>
+<text x="187.5" y="18.0" class="lbl">F</text>
+<circle cx="264.8" cy="67.9" r="2" fill="#0f172a"/>
+<text x="272.8" y="65.9" class="lbl">M</text>
+<circle cx="148.5" cy="222.0" r="2" fill="#0f172a"/>
+<text x="144.5" y="238.0" class="lbl">N</text>
+</svg>
