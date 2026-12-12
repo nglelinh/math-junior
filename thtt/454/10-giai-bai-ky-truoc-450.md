@@ -293,7 +293,7 @@ Vậy nếu tăng khoảng cách $S_1S_2$ thêm $2\Delta a$ thì tại $M$ là v
 - *Ngắt $K$, đóng $K_1$:* Tụ $C_2$ giữ nguyên điện tích. Tụ $C_1$ trao đổi điện tích với tụ $C_3$. Gọi $q'_1$ và $q'_3$ là điện tích trên các tụ $C_1$ và $C_3$ khi cân bằng tĩnh điện được thiết lập, ta có:
   $$q'_1 + q'_3 = q_1 \quad (1), \qquad \frac{q'_1}{C_1} = \frac{q'_3}{C_3} \quad (2).$$
   Giải hệ (1) và (2) ta được: $q'_1 = \dfrac{CE}{6}$; $q'_3 = \dfrac{CE}{3}$. Nhiệt lượng tỏa ra trong quá trình này là:
-  $$Q_2 = \frac{q_1^2}{2C_1} - \left(\frac{{q'_1}^2}{2C_1} + \frac{{q'_3}^2}{2C_3}\right) = \frac{CE^2}{12}.$$
+  $$Q_2 = \frac{q_1^2}{2C_1} - \left(\frac{ {q'_1}^2}{2C_1} + \frac{ {q'_3}^2}{2C_3}\right) = \frac{CE^2}{12}.$$
 - *Ngắt $K_1$, đóng $K_2$:* Tụ $C_1$ giữ nguyên điện tích. Tụ $C_2$ trao đổi điện tích với tụ $C_3$. Gọi $q'_2$ và $q''_3$ là điện tích trên các tụ $C_2$ và $C_3$ khi cân bằng tĩnh điện được thiết lập, ta có:
   $$q'_2 + q''_3 = q_2 - q'_3 \quad (3), \qquad \frac{q'_2}{C_2} = \frac{q''_3}{C_3} \quad (4).$$
   Giải hệ phương trình này ta được: $q'_2 = \dfrac{CE}{18}$; $q''_3 = \dfrac{CE}{9}$. Áp dụng định luật bảo toàn năng lượng ta tìm được nhiệt lượng tỏa ra trong quá trình này: $Q_3 = \dfrac{4CE^2}{27}$.
