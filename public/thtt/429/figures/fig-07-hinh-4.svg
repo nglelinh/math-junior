@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 230" font-family="serif" font-size="14">
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a237e; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; }
+    .aux { stroke: #c62828; stroke-width: 1.4; fill: none; }
+    .aux-dash { stroke: #c62828; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .arc { stroke: #2e7d32; stroke-width: 1.2; fill: none; }
+    .lbl { fill: #111; font-style: italic; font-size: 14px; }
+    .txt { fill: #111; font-size: 13px; }
+    .pt { fill: #1a237e; }
+  </style>
+
+  <circle cx="135" cy="128" r="82" class="line"/>
+  <polygon points="82,22 60,162 216,155" class="line"/>
+  <line x1="60" y1="162" x2="178" y2="57" class="line"/>
+  <line x1="216" y1="155" x2="66" y2="86" class="line"/>
+  <line x1="66" y1="86" x2="178" y2="57" class="aux"/>
+  <line x1="46" y1="169" x2="158" y2="140" class="aux"/>
+  <line x1="82" y1="22" x2="127" y2="158" class="line"/>
+  <line x1="135" y1="128" x2="114" y2="72" class="aux-dash"/>
+  <line x1="108" y1="186" x2="96" y2="156" class="aux-dash"/>
+  <circle cx="135" cy="128" r="2.5" class="pt"/>
+  <text x="78" y="16" class="lbl">A</text>
+  <text x="45" y="159" class="lbl">B</text>
+  <text x="221" y="159" class="lbl">C</text>
+  <text x="181" y="52" class="lbl">K</text>
+  <text x="52" y="88" class="lbl">L</text>
+  <text x="132" y="64" class="lbl">E</text>
+  <text x="64" y="74" class="lbl">F</text>
+  <text x="108" y="72" class="lbl">J</text>
+  <text x="114" y="102" class="lbl">I</text>
+  <text x="128" y="138" class="lbl">M</text>
+  <text x="129" y="173" class="lbl">D</text>
+  <text x="99" y="199" class="lbl">N</text>
+  <text x="35" y="179" class="lbl">P</text>
+  <text x="159" y="128" class="lbl">Q</text>
+  <text x="86" y="151" class="lbl">G</text>
+  <text x="150" y="155" class="lbl">H</text>
+
+</svg>

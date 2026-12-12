@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" width="340" height="210">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a1a1a; }
+    .rm { font-style: normal; }
+    .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .cir { stroke: #0369a1; stroke-width: 1.4; fill: none; }
+    .cir2 { stroke: #be123c; stroke-width: 1.3; fill: none; }
+    .pt { fill: #1e293b; }
+    .vec { stroke: #be123c; stroke-width: 1.6; fill: none; }
+  </style>
+
+  <line x1="20" y1="165" x2="310" y2="165" class="cir2"/>
+  <!-- Two arcs gamma1, gamma2 on chord AC (A=115, C=295) -->
+  <path d="M 115 165 A 120 120 0 0 1 295 165" class="cir2"/>
+  <path d="M 115 165 A 95 95 0 0 1 295 165" class="cir2"/>
+  <!-- Two circles C1, C2 tangent to both arcs -->
+  <circle cx="145" cy="112" r="24" class="cir2"/>
+  <circle cx="195" cy="96" r="34" class="cir2"/>
+  <!-- Homothetic center I=(25,165) lines -->
+  <line x1="25" y1="165" x2="188" y2="62" class="aux"/>
+  <line x1="25" y1="165" x2="215" y2="112" class="aux"/>
+  <line x1="25" y1="165" x2="205" y2="95" class="dash"/>
+  <text x="16" y="182">I</text>
+  <text x="110" y="182">A</text>
+  <text x="292" y="182">C</text>
+  <text x="135" y="116">I₁</text>
+  <text x="192" y="96">I₂</text>
+  <text x="122" y="84">Z</text>
+  <text x="180" y="54">T</text>
+  <text x="148" y="142">X</text>
+  <text x="195" y="132">Y</text>
+  <text x="275" y="75">γ₂</text>
+  <text x="262" y="118">γ₁</text>
+
+</svg>

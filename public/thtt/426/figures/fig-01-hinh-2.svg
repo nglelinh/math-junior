@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" font-family="serif" font-size="14">
+  <rect width="300" height="220" fill="#ffffff"/>
+  <g stroke="#b83b7a" stroke-width="1.4" fill="none">
+    <!-- A=(115,30), B=(65,145), C=(200,145), E=(45,191), F=(234,191), P=(254,145) -->
+    <polygon points="115,30 45,191 234,191"/>
+    <line x1="65" y1="145" x2="254" y2="145"/>
+    <line x1="234" y1="191" x2="254" y2="145"/>
+  </g>
+  <g fill="#b83b7a" font-style="italic">
+    <text x="110" y="22">A</text>
+    <text x="48" y="142">B</text>
+    <text x="206" y="138">C</text>
+    <text x="258" y="140">P</text>
+    <text x="36" y="208">E</text>
+    <text x="230" y="208">F</text>
+  </g>
+</svg>

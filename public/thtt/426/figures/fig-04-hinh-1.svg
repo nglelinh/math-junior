@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230" font-family="serif" font-size="14">
+  <rect width="340" height="230" fill="#ffffff"/>
+  <g stroke="#b83b7a" stroke-width="1.4" fill="none">
+    <polygon points="210,55.8 30,190 310,190"/>
+    <!-- Altitude AH -->
+    <line x1="210" y1="55.8" x2="210" y2="190"/>
+    <polyline points="210,179 221,179 221,190"/>
+    <!-- Incircles (I) and (K) -->
+    <circle cx="165.2" cy="145.2" r="44.8"/>
+    <circle cx="243.4" cy="156.6" r="33.4"/>
+    <!-- Line MN through I and K: slope (156.6-145.2)/(243.4-165.2)=0.1458 -->
+    <!-- M on AB=(104, 136), N on AC=(290, 163) -->
+    <line x1="102" y1="136" x2="291" y2="163.5"/>
+    <!-- Segments IH, KH, BI, AK -->
+    <line x1="165.2" y1="145.2" x2="210" y2="190"/>
+    <line x1="243.4" y1="156.6" x2="210" y2="190"/>
+    <line x1="30" y1="190" x2="165.2" y2="145.2"/>
+    <line x1="210" y1="55.8" x2="243.4" y2="156.6"/>
+  </g>
+  <g fill="#b83b7a">
+    <circle cx="165.2" cy="145.2" r="2.2"/>
+    <circle cx="243.4" cy="156.6" r="2.2"/>
+  </g>
+  <g fill="#b83b7a" font-style="italic">
+    <text x="205" y="47">A</text>
+    <text x="22" y="206">B</text>
+    <text x="206" y="208">H</text>
+    <text x="313" y="204">C</text>
+    <text x="88" y="132">M</text>
+    <text x="295" y="164">N</text>
+    <text x="155" y="160">I</text>
+    <text x="245" y="150">K</text>
+  </g>
+</svg>

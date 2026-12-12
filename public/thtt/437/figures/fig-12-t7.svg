@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 195"><style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1e293b; font-style: italic; }
+  text.upright { font-style: normal; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .aux { stroke: #2563eb; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.0; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<circle cx="205.0" cy="115.0" r="52.0" class="red"/>
+<line x1="42.0" y1="167.0" x2="205.0" y2="167.0" class="line"/><line x1="42.0" y1="167.0" x2="174.9" y2="72.6" class="line"/><line x1="133.3" y1="167.0" x2="155.6" y2="98.8" class="line"/><line x1="111.1" y1="117.9" x2="177.6" y2="159.2" class="line"/>
+<line x1="42.0" y1="167.0" x2="142.9" y2="137.6" class="aux"/><line x1="133.3" y1="167.0" x2="111.1" y2="117.9" class="aux"/>
+<line x1="205.0" y1="115.0" x2="205.0" y2="167.0" class="dash"/><line x1="205.0" y1="115.0" x2="174.9" y2="72.6" class="dash"/><line x1="205.0" y1="115.0" x2="155.6" y2="98.8" class="dash"/><line x1="205.0" y1="115.0" x2="177.6" y2="159.2" class="dash"/>
+<circle cx="42.0" cy="167.0" r="2.2" class="pt"/><circle cx="133.3" cy="167.0" r="2.2" class="pt"/><circle cx="142.9" cy="137.6" r="2.2" class="pt"/><circle cx="111.1" cy="117.9" r="2.2" class="pt"/><circle cx="205.0" cy="115.0" r="2.2" class="pt"/><circle cx="205.0" cy="167.0" r="2.2" class="pt"/><circle cx="177.6" cy="159.2" r="2.2" class="pt"/><circle cx="155.6" cy="98.8" r="2.2" class="pt"/><circle cx="174.9" cy="72.6" r="2.2" class="pt"/>
+<text x="28.0" y="173.0">A</text><text x="129.3" y="182.0">B</text><text x="146.9" y="139.6">C</text><text x="97.1" y="113.9">D</text>
+<text x="210.0" y="119.0">O</text><text x="201.0" y="182.0">M</text><text x="166.9" y="64.6">Q</text><text x="159.6" y="94.8">P</text><text x="183.6" y="167.2">N</text>
+<text x="84.6" y="181.0">a</text><text x="64.6" y="138.5">d</text><text x="83.4" y="148.8">e</text>
+</svg>

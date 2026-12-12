@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200"><style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1e293b; font-style: italic; }
+  text.upright { font-style: normal; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .aux { stroke: #2563eb; stroke-width: 1.15; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.05; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<line x1="68.0" y1="151.0" x2="68.0" y2="14.0" class="aux"/><line x1="68.0" y1="151.0" x2="42.4" y2="187.8" class="aux"/><line x1="68.0" y1="151.0" x2="220.1" y2="151.0" class="aux"/>
+<line x1="68.0" y1="34.0" x2="52.0" y2="174.0" class="line"/><line x1="68.0" y1="34.0" x2="138.0" y2="174.0" class="line"/><line x1="68.0" y1="34.0" x2="232.0" y2="128.0" class="line"/><line x1="52.0" y1="174.0" x2="138.0" y2="174.0" class="line"/><line x1="138.0" y1="174.0" x2="232.0" y2="128.0" class="line"/>
+<line x1="68.0" y1="34.0" x2="84.0" y2="128.0" class="dash"/><line x1="84.0" y1="128.0" x2="52.0" y2="174.0" class="dash"/><line x1="84.0" y1="128.0" x2="232.0" y2="128.0" class="dash"/><line x1="68.0" y1="34.0" x2="68.0" y2="151.0" class="red"/><line x1="68.0" y1="151.0" x2="232.0" y2="128.0" class="dash"/><line x1="68.0" y1="151.0" x2="138.0" y2="174.0" class="dash"/>
+<circle cx="68.0" cy="34.0" r="2.2" class="pt"/><circle cx="84.0" cy="128.0" r="2.2" class="pt"/><circle cx="232.0" cy="128.0" r="2.2" class="pt"/><circle cx="138.0" cy="174.0" r="2.2" class="pt"/><circle cx="52.0" cy="174.0" r="2.2" class="pt"/><circle cx="68.0" cy="151.0" r="2.2" class="pt"/><circle cx="185.0" cy="151.0" r="2.2" class="pt"/>
+<text x="56.0" y="38.0">S</text><text x="80.0" y="122.0">A</text><text x="237.0" y="132.0">B</text><text x="134.0" y="189.0">C</text><text x="54.0" y="188.0">D</text>
+<text x="56.0" y="153.0">I</text><text x="189.0" y="163.0">T</text>
+<text x="73.0" y="22.0">z</text><text x="30.4" y="191.8">x</text><text x="216.1" y="166.0">y</text>
+</svg>

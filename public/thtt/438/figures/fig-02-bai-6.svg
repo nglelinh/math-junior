@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 205"><style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1e293b; font-style: italic; }
+  text.upright { font-style: normal; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .aux { stroke: #2563eb; stroke-width: 1.15; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.05; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<circle cx="135" cy="102" r="74" class="line"/>
+<polygon points="109.7,32.5 160.3,171.5 87.4,158.7 61.7,91.7" class="line"/>
+<line x1="109.7" y1="32.5" x2="87.4" y2="158.7" class="aux"/><line x1="160.3" y1="171.5" x2="61.7" y2="91.7" class="red"/>
+<circle cx="109.7" cy="32.5" r="2.2" class="pt"/><circle cx="160.3" cy="171.5" r="2.2" class="pt"/><circle cx="87.4" cy="158.7" r="2.2" class="pt"/><circle cx="61.7" cy="91.7" r="2.2" class="pt"/>
+<text x="105.7" y="24.5">A</text><text x="165.3" y="183.5">B</text><text x="77.4" y="172.7">C</text><text x="46.7" y="95.7">D</text>
+<text x="138.5" y="93.0">2R</text><text x="90.7" y="68.1">x</text><text x="60.6" y="129.2">y</text>
+<text x="111.7" y="56.5" class="upright">30°</text>
+</svg>

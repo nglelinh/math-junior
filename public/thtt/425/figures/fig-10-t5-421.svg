@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" font-family="serif" font-size="14">
+  <rect width="360" height="280" fill="#ffffff"/>
+  <g stroke="#b83b7a" stroke-width="1.4" fill="none">
+    <!-- Circle O=(135,125), R=82 -->
+    <circle cx="135" cy="125" r="82"/>
+    <!-- External point A=(310,125) -->
+    <!-- Tangents AM, AN: cos(theta)=82/175=0.4686, x=135+82*0.4686=173.4, y=125+-72.4 -->
+    <line x1="310" y1="125" x2="173.4" y2="52.6"/>
+    <line x1="310" y1="125" x2="173.4" y2="197.4"/>
+    <!-- Chord MN extended to E=(173.4,262) -->
+    <line x1="173.4" y1="52.6" x2="173.4" y2="262"/>
+    <!-- Secant ACB: B=(56,149), C=(212,135) -->
+    <line x1="56" y1="149" x2="310" y2="125"/>
+    <!-- H midpoint of BC: (134,142) -->
+    <line x1="135" y1="125" x2="134" y2="142"/>
+    <!-- OM, ON -->
+    <line x1="135" y1="125" x2="173.4" y2="52.6"/>
+    <line x1="135" y1="125" x2="173.4" y2="197.4"/>
+    <!-- BE parallel to AM -->
+    <line x1="56" y1="149" x2="173.4" y2="262"/>
+    <!-- BN, HN -->
+    <line x1="56" y1="149" x2="173.4" y2="197.4"/>
+    <line x1="134" y1="142" x2="173.4" y2="197.4"/>
+  </g>
+  <g fill="#b83b7a">
+    <circle cx="135" cy="125" r="2.3"/>
+    <circle cx="310" cy="125" r="2.3"/>
+    <circle cx="173.4" cy="52.6" r="2.3"/>
+    <circle cx="173.4" cy="197.4" r="2.3"/>
+    <circle cx="56" cy="149" r="2.3"/>
+    <circle cx="212" cy="135" r="2.3"/>
+    <circle cx="134" cy="142" r="2.3"/>
+    <circle cx="173.4" cy="262" r="2.3"/>
+  </g>
+  <g fill="#b83b7a" font-style="italic">
+    <text x="120" y="122">O</text>
+    <text x="120" y="140">H</text>
+    <text x="40" y="156">B</text>
+    <text x="218" y="150">C</text>
+    <text x="316" y="130">A</text>
+    <text x="176" y="45">M</text>
+    <text x="180" y="208">N</text>
+    <text x="180" y="268">E</text>
+  </g>
+</svg>

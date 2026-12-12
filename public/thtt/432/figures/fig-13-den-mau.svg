@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 275" width="370" height="275">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a202c; }
+    .lbl { font-style: italic; font-weight: 500; }
+    .sub { font-size: 10px; font-style: normal; }
+    .line { stroke: #1e3a5f; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #4a6b8a; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4 3; fill: none; }
+    .circ { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .circ2 { stroke: #be185d; stroke-width: 1.3; fill: none; }
+    .accent { stroke: #be185d; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1e3a5f; }
+  </style>
+  <rect width="370" height="275" fill="#ffffff"/>
+  <line x1="65.0" y1="17.0" x2="93.2" y2="26.2" class="thin"/>
+  <line x1="93.2" y1="26.2" x2="110.7" y2="50.2" class="thin"/>
+  <line x1="110.7" y1="50.2" x2="110.7" y2="79.8" class="thin"/>
+  <line x1="110.7" y1="79.8" x2="93.2" y2="103.8" class="thin"/>
+  <line x1="93.2" y1="103.8" x2="65.0" y2="113.0" class="thin"/>
+  <line x1="65.0" y1="113.0" x2="36.8" y2="103.8" class="thin"/>
+  <line x1="36.8" y1="103.8" x2="19.3" y2="79.8" class="thin"/>
+  <line x1="19.3" y1="79.8" x2="19.3" y2="50.2" class="thin"/>
+  <line x1="19.3" y1="50.2" x2="36.8" y2="26.2" class="thin"/>
+  <line x1="36.8" y1="26.2" x2="65.0" y2="17.0" class="thin"/>
+  <line x1="65.0" y1="50.0" x2="79.3" y2="60.4" class="thin"/>
+  <line x1="65.0" y1="50.0" x2="65.0" y2="17.0" class="thin"/>
+  <line x1="79.3" y1="60.4" x2="73.8" y2="77.1" class="thin"/>
+  <line x1="79.3" y1="60.4" x2="110.7" y2="50.2" class="thin"/>
+  <line x1="73.8" y1="77.1" x2="56.2" y2="77.1" class="thin"/>
+  <line x1="73.8" y1="77.1" x2="93.2" y2="103.8" class="thin"/>
+  <line x1="56.2" y1="77.1" x2="50.7" y2="60.4" class="thin"/>
+  <line x1="56.2" y1="77.1" x2="36.8" y2="103.8" class="thin"/>
+  <line x1="50.7" y1="60.4" x2="65.0" y2="50.0" class="thin"/>
+  <line x1="50.7" y1="60.4" x2="19.3" y2="50.2" class="thin"/>
+  <line x1="65.0" y1="113.0" x2="36.8" y2="103.8" class="accent"/>
+  <line x1="36.8" y1="103.8" x2="19.3" y2="79.8" class="accent"/>
+  <line x1="19.3" y1="79.8" x2="19.3" y2="50.2" class="accent"/>
+  <line x1="19.3" y1="50.2" x2="36.8" y2="26.2" class="accent"/>
+  <line x1="36.8" y1="26.2" x2="65.0" y2="17.0" class="accent"/>
+  <line x1="65.0" y1="17.0" x2="65.0" y2="50.0" class="accent"/>
+  <line x1="65.0" y1="50.0" x2="79.3" y2="60.4" class="accent"/>
+  <line x1="79.3" y1="60.4" x2="110.7" y2="50.2" class="accent"/>
+  <line x1="110.7" y1="50.2" x2="110.7" y2="79.8" class="accent"/>
+  <line x1="110.7" y1="79.8" x2="93.2" y2="103.8" class="accent"/>
+  <line x1="93.2" y1="103.8" x2="73.8" y2="77.1" class="accent"/>
+  <line x1="73.8" y1="77.1" x2="56.2" y2="77.1" class="accent"/>
+  <line x1="56.2" y1="77.1" x2="50.7" y2="60.4" class="accent"/>
+  <text x="43" y="129" class="lbl">Cách 1</text>
+  <line x1="185.0" y1="17.0" x2="213.2" y2="26.2" class="thin"/>
+  <line x1="213.2" y1="26.2" x2="230.7" y2="50.2" class="thin"/>
+  <line x1="230.7" y1="50.2" x2="230.7" y2="79.8" class="thin"/>
+  <line x1="230.7" y1="79.8" x2="213.2" y2="103.8" class="thin"/>
+  <line x1="213.2" y1="103.8" x2="185.0" y2="113.0" class="thin"/>
+  <line x1="185.0" y1="113.0" x2="156.8" y2="103.8" class="thin"/>
+  <line x1="156.8" y1="103.8" x2="139.3" y2="79.8" class="thin"/>
+  <line x1="139.3" y1="79.8" x2="139.3" y2="50.2" class="thin"/>
+  <line x1="139.3" y1="50.2" x2="156.8" y2="26.2" class="thin"/>
+  <line x1="156.8" y1="26.2" x2="185.0" y2="17.0" class="thin"/>
+  <line x1="185.0" y1="50.0" x2="199.3" y2="60.4" class="thin"/>
+  <line x1="185.0" y1="50.0" x2="185.0" y2="17.0" class="thin"/>
+  <line x1="199.3" y1="60.4" x2="193.8" y2="77.1" class="thin"/>
+  <line x1="199.3" y1="60.4" x2="230.7" y2="50.2" class="thin"/>
+  <line x1="193.8" y1="77.1" x2="176.2" y2="77.1" class="thin"/>
+  <line x1="193.8" y1="77.1" x2="213.2" y2="103.8" class="thin"/>
+  <line x1="176.2" y1="77.1" x2="170.7" y2="60.4" class="thin"/>
+  <line x1="176.2" y1="77.1" x2="156.8" y2="103.8" class="thin"/>
+  <line x1="170.7" y1="60.4" x2="185.0" y2="50.0" class="thin"/>
+  <line x1="170.7" y1="60.4" x2="139.3" y2="50.2" class="thin"/>
+  <line x1="185.0" y1="113.0" x2="213.2" y2="103.8" class="accent"/>
+  <line x1="213.2" y1="103.8" x2="230.7" y2="79.8" class="accent"/>
+  <line x1="230.7" y1="79.8" x2="230.7" y2="50.2" class="accent"/>
+  <line x1="230.7" y1="50.2" x2="199.3" y2="60.4" class="accent"/>
+  <line x1="199.3" y1="60.4" x2="185.0" y2="50.0" class="accent"/>
+  <line x1="185.0" y1="50.0" x2="185.0" y2="17.0" class="accent"/>
+  <line x1="185.0" y1="17.0" x2="156.8" y2="26.2" class="accent"/>
+  <line x1="156.8" y1="26.2" x2="139.3" y2="50.2" class="accent"/>
+  <line x1="139.3" y1="50.2" x2="170.7" y2="60.4" class="accent"/>
+  <line x1="170.7" y1="60.4" x2="176.2" y2="77.1" class="accent"/>
+  <line x1="176.2" y1="77.1" x2="193.8" y2="77.1" class="accent"/>
+  <line x1="193.8" y1="77.1" x2="156.8" y2="103.8" class="accent"/>
+  <line x1="156.8" y1="103.8" x2="139.3" y2="79.8" class="accent"/>
+  <text x="163" y="129" class="lbl">Cách 2</text>
+  <line x1="305.0" y1="17.0" x2="333.2" y2="26.2" class="thin"/>
+  <line x1="333.2" y1="26.2" x2="350.7" y2="50.2" class="thin"/>
+  <line x1="350.7" y1="50.2" x2="350.7" y2="79.8" class="thin"/>
+  <line x1="350.7" y1="79.8" x2="333.2" y2="103.8" class="thin"/>
+  <line x1="333.2" y1="103.8" x2="305.0" y2="113.0" class="thin"/>
+  <line x1="305.0" y1="113.0" x2="276.8" y2="103.8" class="thin"/>
+  <line x1="276.8" y1="103.8" x2="259.3" y2="79.8" class="thin"/>
+  <line x1="259.3" y1="79.8" x2="259.3" y2="50.2" class="thin"/>
+  <line x1="259.3" y1="50.2" x2="276.8" y2="26.2" class="thin"/>
+  <line x1="276.8" y1="26.2" x2="305.0" y2="17.0" class="thin"/>
+  <line x1="305.0" y1="50.0" x2="319.3" y2="60.4" class="thin"/>
+  <line x1="305.0" y1="50.0" x2="305.0" y2="17.0" class="thin"/>
+  <line x1="319.3" y1="60.4" x2="313.8" y2="77.1" class="thin"/>
+  <line x1="319.3" y1="60.4" x2="350.7" y2="50.2" class="thin"/>
+  <line x1="313.8" y1="77.1" x2="296.2" y2="77.1" class="thin"/>
+  <line x1="313.8" y1="77.1" x2="333.2" y2="103.8" class="thin"/>
+  <line x1="296.2" y1="77.1" x2="290.7" y2="60.4" class="thin"/>
+  <line x1="296.2" y1="77.1" x2="276.8" y2="103.8" class="thin"/>
+  <line x1="290.7" y1="60.4" x2="305.0" y2="50.0" class="thin"/>
+  <line x1="290.7" y1="60.4" x2="259.3" y2="50.2" class="thin"/>
+  <line x1="305.0" y1="113.0" x2="276.8" y2="103.8" class="accent"/>
+  <line x1="276.8" y1="103.8" x2="296.2" y2="77.1" class="accent"/>
+  <line x1="296.2" y1="77.1" x2="313.8" y2="77.1" class="accent"/>
+  <line x1="313.8" y1="77.1" x2="333.2" y2="103.8" class="accent"/>
+  <line x1="333.2" y1="103.8" x2="350.7" y2="79.8" class="accent"/>
+  <line x1="350.7" y1="79.8" x2="350.7" y2="50.2" class="accent"/>
+  <line x1="350.7" y1="50.2" x2="333.2" y2="26.2" class="accent"/>
+  <line x1="333.2" y1="26.2" x2="305.0" y2="17.0" class="accent"/>
+  <line x1="305.0" y1="17.0" x2="305.0" y2="50.0" class="accent"/>
+  <line x1="305.0" y1="50.0" x2="319.3" y2="60.4" class="accent"/>
+  <line x1="319.3" y1="60.4" x2="290.7" y2="60.4" class="accent"/>
+  <line x1="290.7" y1="60.4" x2="259.3" y2="50.2" class="accent"/>
+  <line x1="259.3" y1="50.2" x2="259.3" y2="79.8" class="accent"/>
+  <text x="283" y="129" class="lbl">Cách 3</text>
+  <line x1="125.0" y1="147.0" x2="153.2" y2="156.2" class="thin"/>
+  <line x1="153.2" y1="156.2" x2="170.7" y2="180.2" class="thin"/>
+  <line x1="170.7" y1="180.2" x2="170.7" y2="209.8" class="thin"/>
+  <line x1="170.7" y1="209.8" x2="153.2" y2="233.8" class="thin"/>
+  <line x1="153.2" y1="233.8" x2="125.0" y2="243.0" class="thin"/>
+  <line x1="125.0" y1="243.0" x2="96.8" y2="233.8" class="thin"/>
+  <line x1="96.8" y1="233.8" x2="79.3" y2="209.8" class="thin"/>
+  <line x1="79.3" y1="209.8" x2="79.3" y2="180.2" class="thin"/>
+  <line x1="79.3" y1="180.2" x2="96.8" y2="156.2" class="thin"/>
+  <line x1="96.8" y1="156.2" x2="125.0" y2="147.0" class="thin"/>
+  <line x1="125.0" y1="180.0" x2="139.3" y2="190.4" class="thin"/>
+  <line x1="125.0" y1="180.0" x2="125.0" y2="147.0" class="thin"/>
+  <line x1="139.3" y1="190.4" x2="133.8" y2="207.1" class="thin"/>
+  <line x1="139.3" y1="190.4" x2="170.7" y2="180.2" class="thin"/>
+  <line x1="133.8" y1="207.1" x2="116.2" y2="207.1" class="thin"/>
+  <line x1="133.8" y1="207.1" x2="153.2" y2="233.8" class="thin"/>
+  <line x1="116.2" y1="207.1" x2="110.7" y2="190.4" class="thin"/>
+  <line x1="116.2" y1="207.1" x2="96.8" y2="233.8" class="thin"/>
+  <line x1="110.7" y1="190.4" x2="125.0" y2="180.0" class="thin"/>
+  <line x1="110.7" y1="190.4" x2="79.3" y2="180.2" class="thin"/>
+  <line x1="125.0" y1="243.0" x2="96.8" y2="233.8" class="accent"/>
+  <line x1="96.8" y1="233.8" x2="79.3" y2="209.8" class="accent"/>
+  <line x1="79.3" y1="209.8" x2="116.2" y2="207.1" class="accent"/>
+  <line x1="116.2" y1="207.1" x2="110.7" y2="190.4" class="accent"/>
+  <line x1="110.7" y1="190.4" x2="79.3" y2="180.2" class="accent"/>
+  <line x1="79.3" y1="180.2" x2="96.8" y2="156.2" class="accent"/>
+  <line x1="96.8" y1="156.2" x2="125.0" y2="147.0" class="accent"/>
+  <line x1="125.0" y1="147.0" x2="125.0" y2="180.0" class="accent"/>
+  <line x1="125.0" y1="180.0" x2="139.3" y2="190.4" class="accent"/>
+  <line x1="139.3" y1="190.4" x2="133.8" y2="207.1" class="accent"/>
+  <line x1="133.8" y1="207.1" x2="153.2" y2="233.8" class="accent"/>
+  <line x1="153.2" y1="233.8" x2="170.7" y2="209.8" class="accent"/>
+  <line x1="170.7" y1="209.8" x2="170.7" y2="180.2" class="accent"/>
+  <text x="103" y="259" class="lbl">Cách 4</text>
+  <line x1="245.0" y1="147.0" x2="273.2" y2="156.2" class="thin"/>
+  <line x1="273.2" y1="156.2" x2="290.7" y2="180.2" class="thin"/>
+  <line x1="290.7" y1="180.2" x2="290.7" y2="209.8" class="thin"/>
+  <line x1="290.7" y1="209.8" x2="273.2" y2="233.8" class="thin"/>
+  <line x1="273.2" y1="233.8" x2="245.0" y2="243.0" class="thin"/>
+  <line x1="245.0" y1="243.0" x2="216.8" y2="233.8" class="thin"/>
+  <line x1="216.8" y1="233.8" x2="199.3" y2="209.8" class="thin"/>
+  <line x1="199.3" y1="209.8" x2="199.3" y2="180.2" class="thin"/>
+  <line x1="199.3" y1="180.2" x2="216.8" y2="156.2" class="thin"/>
+  <line x1="216.8" y1="156.2" x2="245.0" y2="147.0" class="thin"/>
+  <line x1="245.0" y1="180.0" x2="259.3" y2="190.4" class="thin"/>
+  <line x1="245.0" y1="180.0" x2="245.0" y2="147.0" class="thin"/>
+  <line x1="259.3" y1="190.4" x2="253.8" y2="207.1" class="thin"/>
+  <line x1="259.3" y1="190.4" x2="290.7" y2="180.2" class="thin"/>
+  <line x1="253.8" y1="207.1" x2="236.2" y2="207.1" class="thin"/>
+  <line x1="253.8" y1="207.1" x2="273.2" y2="233.8" class="thin"/>
+  <line x1="236.2" y1="207.1" x2="230.7" y2="190.4" class="thin"/>
+  <line x1="236.2" y1="207.1" x2="216.8" y2="233.8" class="thin"/>
+  <line x1="230.7" y1="190.4" x2="245.0" y2="180.0" class="thin"/>
+  <line x1="230.7" y1="190.4" x2="199.3" y2="180.2" class="thin"/>
+  <line x1="245.0" y1="243.0" x2="273.2" y2="233.8" class="accent"/>
+  <line x1="273.2" y1="233.8" x2="253.8" y2="207.1" class="accent"/>
+  <line x1="253.8" y1="207.1" x2="259.3" y2="190.4" class="accent"/>
+  <line x1="259.3" y1="190.4" x2="290.7" y2="180.2" class="accent"/>
+  <line x1="290.7" y1="180.2" x2="273.2" y2="156.2" class="accent"/>
+  <line x1="273.2" y1="156.2" x2="245.0" y2="147.0" class="accent"/>
+  <line x1="245.0" y1="147.0" x2="245.0" y2="180.0" class="accent"/>
+  <line x1="245.0" y1="180.0" x2="230.7" y2="190.4" class="accent"/>
+  <line x1="230.7" y1="190.4" x2="236.2" y2="207.1" class="accent"/>
+  <line x1="236.2" y1="207.1" x2="216.8" y2="233.8" class="accent"/>
+  <line x1="216.8" y1="233.8" x2="199.3" y2="209.8" class="accent"/>
+  <line x1="199.3" y1="209.8" x2="199.3" y2="180.2" class="accent"/>
+  <line x1="199.3" y1="180.2" x2="216.8" y2="156.2" class="accent"/>
+  <text x="223" y="259" class="lbl">Cách 5</text>
+
+</svg>

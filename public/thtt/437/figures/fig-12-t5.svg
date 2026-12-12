@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 205"><style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1e293b; font-style: italic; }
+  text.upright { font-style: normal; font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+  .aux { stroke: #2563eb; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #64748b; stroke-width: 1.0; stroke-dasharray: 4 3; fill: none; }
+  .red { stroke: #dc2626; stroke-width: 1.4; fill: none; }
+  .pt { fill: #1e293b; }
+</style>
+<polygon points="65,175 65,50 245,175" class="line"/>
+<line x1="65.0" y1="175.0" x2="152.8" y2="48.5" class="aux"/><line x1="65.0" y1="50.0" x2="240.7" y2="47.0" class="line"/><line x1="152.8" y1="48.5" x2="155.0" y2="175.0" class="red"/><line x1="240.7" y1="47.0" x2="155.0" y2="175.0" class="red"/>
+<line x1="152.8" y1="48.5" x2="245.0" y2="175.0" class="aux"/><line x1="65.0" y1="50.0" x2="155.0" y2="175.0" class="dash"/><line x1="155.0" y1="175.0" x2="94.3" y2="132.8" class="dash"/><line x1="152.8" y1="48.5" x2="94.3" y2="132.8" class="dash"/><line x1="123.6" y1="90.7" x2="153.9" y2="111.8" class="dash"/>
+<circle cx="65.0" cy="175.0" r="2.2" class="pt"/><circle cx="65.0" cy="50.0" r="2.2" class="pt"/><circle cx="245.0" cy="175.0" r="2.2" class="pt"/><circle cx="123.6" cy="90.7" r="2.2" class="pt"/><circle cx="152.8" cy="48.5" r="2.2" class="pt"/><circle cx="240.7" cy="47.0" r="2.2" class="pt"/><circle cx="155.0" cy="175.0" r="2.2" class="pt"/><circle cx="94.3" cy="132.8" r="2.2" class="pt"/><circle cx="124.6" cy="153.9" r="2.2" class="pt"/><circle cx="153.9" cy="111.8" r="2.2" class="pt"/><circle cx="183.6" cy="132.3" r="2.2" class="pt"/>
+<text x="51.0" y="185.0">A</text><text x="51.0" y="50.0">B</text><text x="250.0" y="181.0">C</text>
+<text x="109.6" y="86.7">H</text><text x="148.8" y="40.5">D</text><text x="245.7" y="43.0">E</text>
+<text x="152.0" y="190.0">I</text><text x="80.3" y="136.8">N</text><text x="118.6" y="167.9">P</text><text x="139.9" y="121.8">M</text><text x="189.6" y="140.3">K</text>
+</svg>

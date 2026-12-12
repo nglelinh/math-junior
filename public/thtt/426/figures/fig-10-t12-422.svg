@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 420" font-family="serif" font-size="13">
+  <rect width="340" height="420" fill="#ffffff"/>
+  <g stroke="#1b6b93" stroke-width="1.2" fill="none">
+    <!-- Circumcircle (O): cx=165, cy=145, R=105 -->
+    <circle cx="165" cy="145" r="105"/>
+    <!-- A=(145,42), A'=(185,248), B=(76,200), C=(238,218) -->
+    <!-- L=(185,42) with AL // BC approx -->
+    <polygon points="145,42 76,200 238,218" stroke-width="1.5"/>
+    <!-- Diameter AA' -->
+    <line x1="145" y1="42" x2="185" y2="248"/>
+    <!-- Orthocenter H=(142,162), S midpoint of AH=(143.5,102) -->
+    <!-- Circle (S) radius SA=60 -->
+    <circle cx="143.5" cy="102" r="60" fill="#c9edf7" fill-opacity="0.35"/>
+    <!-- A'B and A'C -->
+    <line x1="185" y1="248" x2="76" y2="200"/>
+    <line x1="185" y1="248" x2="238" y2="218"/>
+    <!-- Points Y=(60,152), X=(268,162), tangents meeting at J=(192,390) -->
+    <line x1="60" y1="152" x2="192" y2="390"/>
+    <line x1="268" y1="162" x2="192" y2="390"/>
+    <!-- Line J-A'-L -->
+    <line x1="192" y1="390" x2="185" y2="42"/>
+    <!-- Chords AY, AX, AL -->
+    <line x1="145" y1="42" x2="60" y2="152"/>
+    <line x1="145" y1="42" x2="268" y2="162"/>
+    <line x1="145" y1="42" x2="185" y2="42"/>
+    <!-- Segment ST // AL -->
+    <line x1="143.5" y1="102" x2="255" y2="102"/>
+    <!-- Segments SB, SC, SK -->
+    <line x1="143.5" y1="102" x2="76" y2="200"/>
+    <line x1="143.5" y1="102" x2="238" y2="218"/>
+    <line x1="143.5" y1="102" x2="163" y2="209"/>
+    <!-- EF line and P, Q -->
+    <line x1="60" y1="152" x2="268" y2="162"/>
+  </g>
+  <g fill="#1b6b93">
+    <circle cx="165" cy="145" r="2.2"/>
+    <circle cx="143.5" cy="102" r="2.2"/>
+    <circle cx="142" cy="162" r="2.2"/>
+    <circle cx="192" cy="390" r="2.5"/>
+  </g>
+  <g fill="#1b6b93" font-style="italic">
+    <text x="136" y="34">A</text>
+    <text x="184" y="34">L</text>
+    <text x="130" y="102">S</text>
+    <text x="170" y="142">O</text>
+    <text x="258" y="100">T</text>
+    <text x="45" y="156">Y</text>
+    <text x="274" y="166">X</text>
+    <text x="132" y="175">H</text>
+    <text x="64" y="212">B</text>
+    <text x="242" y="226">C</text>
+    <text x="155" y="224">K</text>
+    <text x="188" y="264">A'</text>
+    <text x="188" y="408">J</text>
+  </g>
+</svg>

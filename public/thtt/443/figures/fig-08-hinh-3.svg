@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 290" width="340" height="290">
+  <style>
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a1a1a; }
+    .lbl { font-style: italic; }
+    .rm { font-style: normal; }
+    .line { stroke: #1d4ed8; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .cir { stroke: #0369a1; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1e293b; }
+    .vec { stroke: #be123c; stroke-width: 1.7; fill: none; }
+  </style>
+
+  <circle cx="122.5" cy="186.3" r="65.3" class="cir"/>
+  <circle cx="227.5" cy="155.4" r="65.3" class="cir"/>
+  <polygon points="135,35 60,205 270,205" class="line"/>
+  <line x1="135" y1="35" x2="135.0" y2="205.0" class="aux"/>
+  <line x1="60" y1="205" x2="188.8" y2="102.7" class="aux"/>
+  <line x1="270" y1="205" x2="94.2" y2="127.4" class="aux"/>
+  <line x1="135" y1="35" x2="185" y2="205" class="line"/>
+  <line x1="60.0" y1="167.5" x2="270.0" y2="105.7" class="line"/>
+  <line x1="185" y1="205" x2="60.0" y2="167.5" class="aux"/>
+  <line x1="185" y1="205" x2="270.0" y2="105.7" class="aux"/>
+  <text x="131" y="27">A</text>
+  <text x="44" y="219">B</text>
+  <text x="276" y="219">C</text>
+  <text x="130.0" y="221.0">D</text>
+  <text x="187" y="221">K</text>
+  <text x="192.78514588859417" y="96.72944297082228">E</text>
+  <text x="78.21433743664012" y="129.4475018102824">F</text>
+  <text x="139.0" y="161.4411764705882">H</text>
+  <text x="169.8964968152866" y="150.6480891719745">L</text>
+  <text x="42.0" y="171.5000000000001">M</text>
+  <text x="275.9999999999999" y="101.73529411764696">N</text>
+
+</svg>
