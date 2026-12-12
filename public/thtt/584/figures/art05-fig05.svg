@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 225" width="450" height="225">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a1a1a; stroke-width: 1.6; fill: none; }
+  .aux { stroke: #336699; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+  .red { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect width="450" height="225" fill="#ffffff"/>
+<polygon points="60,85 170,85 215,50 105,50" fill="#fef9e7" stroke="#1a1a1a" stroke-width="1.5"/>
+<polygon points="60,85 170,85 170,195 60,195" fill="#fcf3cf" stroke="#1a1a1a" stroke-width="1.5"/>
+<polygon points="170,85 215,50 215,160 170,195" fill="#f9e79f" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="60" y="115" width="80" height="80" fill="#d6eaf8" stroke="#c0392b" stroke-width="1.8"/>
+<line x1="140" y1="115" x2="170" y2="90" class="red"/>
+<line x1="60" y1="115" x2="90" y2="90" class="red"/>
+<line x1="90" y1="90" x2="170" y2="90" class="red"/>
+<line x1="140" y1="195" x2="170" y2="170" class="dash"/>
+<text x="80" y="160" class="it">(a−b)³</text>
+<text x="148" y="160" class="it">b</text>
+<text x="235" y="125" class="sm">(a−b)³ = a³ − 3a²b + 3ab² − b³</text>
+</svg>

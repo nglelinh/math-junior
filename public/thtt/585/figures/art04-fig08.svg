@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <style>
+    .ln { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b4b63; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1a2332; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111827; }
+    .rm { font-style: normal; font-size: 13px; }
+  </style>
+  <circle class="blue" cx="180.0" cy="205.3" r="77.6"/>
+  <line class="ln" x1="105.0" y1="35.0" x2="255.0" y2="225.0"/>
+  <line class="ln" x1="255.0" y1="225.0" x2="55.0" y2="225.0"/>
+  <line class="ln" x1="55.0" y1="225.0" x2="105.0" y2="35.0"/>
+  <line class="thin" x1="105.0" y1="35.0" x2="105.0" y2="225.0"/>
+  <line class="thin" x1="55.0" y1="225.0" x2="178.2" y2="127.7"/>
+  <line class="thin" x1="255.0" y1="225.0" x2="68.0" y2="175.8"/>
+  <line class="thin" x1="105.0" y1="225.0" x2="178.2" y2="127.7"/>
+  <line class="thin" x1="225.0" y1="255.0" x2="300.0" y2="180.0"/>
+  <text x="293" y="185">d</text>
+  <circle class="pt" cx="105.0" cy="35.0" r="2.2"/>
+  <text x="93.0" y="39.0">A</text>
+  <circle class="pt" cx="255.0" cy="225.0" r="2.2"/>
+  <text x="261.0" y="239.0">B</text>
+  <circle class="pt" cx="55.0" cy="225.0" r="2.2"/>
+  <text x="41.0" y="239.0">C</text>
+  <circle class="pt" cx="105.0" cy="225.0" r="2.2"/>
+  <text x="99.0" y="241.0">M</text>
+  <circle class="pt" cx="178.2" cy="127.7" r="2.2"/>
+  <text x="182.2" y="121.7">N</text>
+  <circle class="pt" cx="68.0" cy="175.8" r="2.2"/>
+  <text x="53.0" y="173.8">D</text>
+  <circle class="pt" cx="105.0" cy="185.5" r="2.2"/>
+  <text x="91.0" y="197.5">H</text>
+  <circle class="pt" cx="180.0" cy="205.3" r="2.2"/>
+  <text x="178.0" y="197.3">I</text>
+  <circle class="pt" cx="202.5" cy="225.0" r="2.2"/>
+  <text x="198.5" y="241.0">P</text>
+
+</svg>

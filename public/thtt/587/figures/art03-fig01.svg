@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215" width="360" height="215">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-style: italic; }
+    .lbl-sm { font-size: 12px; font-style: italic; }
+    .num { font-size: 13px; }
+    .num-sm { font-size: 11px; }
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <rect x="45" y="165" width="255" height="14" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="45.0" y1="165.0" x2="300.0" y2="165.0" class="ln" />
+  <line x1="210.0" y1="165.0" x2="245.0" y2="69.7" class="blue" />
+  <line x1="245.0" y1="69.7" x2="300.0" y2="165.0" class="ln" />
+  <path d="M 276.0 165.0 A 24 24 0 0 1 288.0 144.2" class="ln-thin"/>
+  <circle cx="45.0" cy="165.0" r="2.6" class="pt"/>
+  <circle cx="210.0" cy="165.0" r="2.6" class="pt"/>
+  <circle cx="300.0" cy="165.0" r="2.6" class="pt"/>
+  <circle cx="245.0" cy="69.7" r="2.6" class="pt"/>
+  <text x="41.0" y="155.0" class="lbl" text-anchor="middle">A</text>
+  <text x="204.0" y="155.0" class="lbl" text-anchor="middle">B</text>
+  <text x="312.0" y="169.0" class="lbl" text-anchor="middle">K</text>
+  <text x="235.0" y="65.7" class="lbl" text-anchor="middle">C</text>
+  <text x="172.0" y="196.0" class="num" text-anchor="middle">12 km</text>
+  <text x="298.5" y="115.4" class="num" text-anchor="middle">6 km</text>
+  <text x="264.0" y="157.0" class="num-sm" text-anchor="middle">60°</text>
+</svg>

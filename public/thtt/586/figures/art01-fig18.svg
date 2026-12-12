@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355 245" width="355" height="245">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #2563eb; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #dbeafe; stroke: #2563eb; stroke-width: 1.2; fill-opacity: 0.45; }
+    .fill-gray { fill: #cbd5e1; stroke: #475569; stroke-width: 1.1; fill-opacity: 0.55; }
+    .fill-pink { fill: #f472b6; stroke: #be185d; stroke-width: 1.4; fill-opacity: 0.55; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.5px; fill: #0f172a; }
+    .txt-sm { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .box { fill: #f8fafc; stroke: #334155; stroke-width: 1.3; rx: 4; ry: 4; }
+  </style>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+<rect class="bg" x="0" y="0" width="355" height="245"/>
+<polygon class="line" points="90.0,25.0 45.0,215.0 320.0,215.0"/>
+<polygon class="thin" points="182.5,215.0 205.0,120.0 67.5,120.0"/>
+<polygon class="accent" points="163.3,178.3 178.3,115.0 86.7,115.0"/>
+<line class="red" x1="125.0" y1="105.0" x2="151.7" y2="151.7"/>
+<line class="thin" x1="125.0" y1="105.0" x2="125.0" y2="167.5"/>
+<line class="thin" x1="178.3" y1="115.0" x2="125.0" y2="146.7"/>
+<line class="thin" x1="125.0" y1="167.5" x2="205.0" y2="120.0"/>
+<line class="thin" x1="90.0" y1="25.0" x2="182.5" y2="215.0"/>
+<line class="thin" x1="45.0" y1="215.0" x2="205.0" y2="120.0"/>
+<circle class="pt" cx="90.0" cy="25.0" r="2.3"/>
+<text class="lbl" x="82.0" y="21.0" text-anchor="middle">A</text>
+<circle class="pt" cx="45.0" cy="215.0" r="2.3"/>
+<text class="lbl" x="35.0" y="229.0" text-anchor="middle">B</text>
+<circle class="pt" cx="320.0" cy="215.0" r="2.3"/>
+<text class="lbl" x="330.0" y="229.0" text-anchor="middle">C</text>
+<circle class="pt" cx="182.5" cy="215.0" r="2.3"/>
+<text class="lbl" x="182.5" y="230.0" text-anchor="middle">D</text>
+<circle class="pt" cx="205.0" cy="120.0" r="2.3"/>
+<text class="lbl" x="215.0" y="116.0" text-anchor="middle">E</text>
+<circle class="pt" cx="67.5" cy="120.0" r="2.3"/>
+<text class="lbl" x="55.5" y="120.0" text-anchor="middle">F</text>
+<circle class="pt" cx="125.0" cy="105.0" r="2.3"/>
+<text class="lbl" x="125.0" y="95.0" text-anchor="middle">M</text>
+<circle class="pt" cx="151.7" cy="151.7" r="2.3"/>
+<text class="lbl" x="157.7" y="165.7" text-anchor="middle">G</text>
+<circle class="pt" cx="163.3" cy="178.3" r="2.3"/>
+<text class="lbl" x="157.3" y="192.3" text-anchor="middle">P</text>
+<circle class="pt" cx="178.3" cy="115.0" r="2.3"/>
+<text class="lbl" x="184.3" y="107.0" text-anchor="middle">Q</text>
+<circle class="pt" cx="86.7" cy="115.0" r="2.3"/>
+<text class="lbl" x="74.7" y="111.0" text-anchor="middle">R</text>
+<circle class="pt" cx="142.8" cy="136.1" r="2.3"/>
+<text class="lbl" x="132.8" y="142.1" text-anchor="middle">H</text>
+<circle class="pt" cx="125.0" cy="167.5" r="2.3"/>
+<text class="lbl" x="117.0" y="181.5" text-anchor="middle">I</text>
+<circle class="pt" cx="125.0" cy="146.7" r="2.3"/>
+<text class="lbl" x="115.0" y="150.7" text-anchor="middle">J</text>
+</svg>

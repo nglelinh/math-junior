@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 235" width="300" height="235">
+
+  <style>
+    .bg { fill: #ffffff; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #2563eb; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #dc2626; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #dbeafe; stroke: #2563eb; stroke-width: 1.2; fill-opacity: 0.45; }
+    .fill-gray { fill: #cbd5e1; stroke: #475569; stroke-width: 1.1; fill-opacity: 0.55; }
+    .fill-pink { fill: #f472b6; stroke: #be185d; stroke-width: 1.4; fill-opacity: 0.55; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.5px; fill: #0f172a; }
+    .txt-sm { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .box { fill: #f8fafc; stroke: #334155; stroke-width: 1.3; rx: 4; ry: 4; }
+  </style>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+<rect class="bg" x="0" y="0" width="300" height="235"/>
+<polygon class="fill-gray" points="35.0,100.0 275.0,100.0 245.0,215.0 15.0,215.0"/>
+<line class="line" x1="48.0" y1="100.0" x2="96.0" y2="215.0"/>
+<line class="red" x1="115.0" y1="25.0" x2="245.0" y2="165.0"/>
+<line class="accent" x1="115.0" y1="25.0" x2="156.7" y2="126.3"/>
+<line class="thin" x1="115.0" y1="25.0" x2="69.0" y2="148.9"/>
+<line class="thin" x1="173.5" y1="88.0" x2="90.8" y2="201.9"/>
+<line class="thin" x1="245.0" y1="165.0" x2="110.7" y2="250.3"/>
+<line class="dash" x1="110.7" y1="250.3" x2="156.7" y2="126.3"/>
+<line class="dash" x1="156.7" y1="126.3" x2="245.0" y2="165.0"/>
+<line class="red" x1="110.7" y1="250.3" x2="196.5" y2="143.7"/>
+<line class="dash" x1="173.5" y1="88.0" x2="196.5" y2="143.7"/>
+<text class="lbl" x="42.0" y="180.0" text-anchor="middle">(P)</text>
+<text class="lbl" x="55.0" y="112.0" text-anchor="middle">m</text>
+<text class="lbl" x="104.0" y="22.0" text-anchor="middle">m'</text>
+<circle class="pt" cx="115.0" cy="25.0" r="2.3"/>
+<text class="lbl" x="125.0" y="21.0" text-anchor="middle">A</text>
+<circle class="pt" cx="173.5" cy="88.0" r="2.3"/>
+<text class="lbl" x="183.5" y="82.0" text-anchor="middle">B</text>
+<circle class="pt" cx="245.0" cy="165.0" r="2.3"/>
+<text class="lbl" x="257.0" y="169.0" text-anchor="middle">C</text>
+<circle class="pt" cx="69.0" cy="148.9" r="2.3"/>
+<text class="lbl" x="57.0" y="150.9" text-anchor="middle">H</text>
+<circle class="pt" cx="90.8" cy="201.9" r="2.3"/>
+<text class="lbl" x="78.8" y="203.9" text-anchor="middle">I</text>
+<circle class="pt" cx="110.7" cy="250.3" r="2.3"/>
+<text class="lbl" x="98.7" y="256.3" text-anchor="middle">K</text>
+<circle class="pt" cx="136.8" cy="77.9" r="2.3"/>
+<text class="lbl" x="146.8" y="75.9" text-anchor="middle">I'</text>
+<circle class="pt" cx="156.7" cy="126.3" r="2.3"/>
+<text class="lbl" x="166.7" y="128.3" text-anchor="middle">K'</text>
+<circle class="pt" cx="196.5" cy="143.7" r="2.3"/>
+<text class="lbl" x="206.5" y="147.7" text-anchor="middle">T</text>
+</svg>

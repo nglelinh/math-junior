@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 230" width="450" height="230">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a1a1a; stroke-width: 1.6; fill: none; }
+  .aux { stroke: #336699; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+  .red { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect width="450" height="230" fill="#ffffff"/>
+<polygon points="70,80 180,80 225,45 115,45" fill="#eaf2f8" stroke="#1a1a1a" stroke-width="1.5"/>
+<polygon points="70,80 180,80 180,190 70,190" fill="#d6eaf8" stroke="#1a1a1a" stroke-width="1.5"/>
+<polygon points="180,80 225,45 225,155 180,190" fill="#aed6f1" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="145" y1="80" x2="145" y2="190" class="red"/>
+<line x1="70" y1="155" x2="180" y2="155" class="red"/>
+<line x1="145" y1="80" x2="190" y2="45" class="red"/>
+<line x1="180" y1="155" x2="225" y2="120" class="red"/>
+<line x1="100" y1="57" x2="210" y2="57" class="red"/>
+<line x1="210" y1="57" x2="210" y2="167" class="red"/>
+<text x="102" y="122" class="it">a³</text>
+<text x="155" y="122" class="it">a²b</text>
+<text x="100" y="178" class="it">a²b</text>
+<text x="155" y="178" class="it">ab²</text>
+<text x="105" y="210" class="it">a</text><text x="160" y="210" class="it">b</text>
+<text x="245" y="120" class="sm">(a+b)³ = a³ + 3a²b + 3ab² + b³</text>
+</svg>

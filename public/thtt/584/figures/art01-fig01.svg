@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250" width="500" height="250">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1a1a1a; }
+  .it { font-style: italic; }
+  .sm { font-size: 12px; }
+  .main { stroke: #1a1a1a; stroke-width: 1.6; fill: none; }
+  .aux { stroke: #336699; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.1; stroke-dasharray: 5,4; fill: none; }
+  .red { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect width="500" height="250" fill="#ffffff"/>
+<circle cx="132.5" cy="138.2" r="94.8" class="aux"/>
+<polygon points="115.0,45.0 50.0,185.0 215.0,185.0" class="main"/>
+<line x1="115.0" y1="45.0" x2="115.0" y2="185.0" class="dash"/>
+<line x1="50.0" y1="185.0" x2="159.3" y2="107.0" class="dash"/>
+<line x1="115.0" y1="45.0" x2="150.0" y2="231.4" class="dash"/>
+<line x1="132.5" y1="138.2" x2="132.5" y2="185.0" class="red"/>
+<line x1="115.0" y1="45.0" x2="115.0" y2="138.6" class="red"/>
+<line x1="115.0" y1="138.6" x2="150.0" y2="231.4" class="dash"/>
+<circle cx="115.0" cy="45.0" r="2.6" class="pt"/><text x="111.0" y="37.0" class="it">A</text>
+<circle cx="50.0" cy="185.0" r="2.6" class="pt"/><text x="36.0" y="199.0" class="it">B</text>
+<circle cx="215.0" cy="185.0" r="2.6" class="pt"/><text x="221.0" y="199.0" class="it">C</text>
+<circle cx="132.5" cy="138.2" r="2.6" class="pt"/><text x="138.5" y="134.2" class="it">O</text>
+<circle cx="115.0" cy="138.6" r="2.6" class="pt"/><text x="99.0" y="136.6" class="it">H</text>
+<circle cx="132.5" cy="185.0" r="2.6" class="pt"/><text x="136.5" y="200.0" class="it">M</text>
+<circle cx="150.0" cy="231.4" r="2.6" class="pt"/><text x="156.0" y="243.4" class="it">K</text>
+<text x="90" y="235" class="sm">Trường hợp nhọn</text>
+<circle cx="370.0" cy="158.4" r="74.9" class="aux"/>
+<polygon points="355.0,85.0 300.0,185.0 440.0,185.0" class="main"/>
+<line x1="355.0" y1="85.0" x2="355.0" y2="138.3" class="red"/>
+<line x1="370.0" y1="158.4" x2="370.0" y2="185.0" class="red"/>
+<circle cx="355.0" cy="85.0" r="2.6" class="pt"/><text x="351.0" y="77.0" class="it">A</text>
+<circle cx="300.0" cy="185.0" r="2.6" class="pt"/><text x="286.0" y="199.0" class="it">B</text>
+<circle cx="440.0" cy="185.0" r="2.6" class="pt"/><text x="446.0" y="199.0" class="it">C</text>
+<circle cx="370.0" cy="158.4" r="2.6" class="pt"/><text x="376.0" y="172.4" class="it">O</text>
+<circle cx="355.0" cy="138.3" r="2.6" class="pt"/><text x="361.0" y="134.3" class="it">H</text>
+<circle cx="370.0" cy="185.0" r="2.6" class="pt"/><text x="356.0" y="200.0" class="it">M</text>
+<text x="345" y="235" class="sm">Trường hợp tù</text>
+</svg>

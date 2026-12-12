@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 175" width="300" height="175">
+  <rect width="300" height="175" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <line x1="65" y1="25" x2="65" y2="140"/>
+    <line x1="65" y1="140" x2="255" y2="140"/>
+    <line x1="65" y1="25" x2="138" y2="140" stroke="#2563eb" stroke-width="1.8"/>
+    <line x1="138" y1="140" x2="255" y2="140" stroke="#dc2626" stroke-width="2.0"/>
+    <rect x="65" y="128" width="12" height="12" stroke="#64748b" stroke-width="1"/>
+  </g>
+  <circle cx="65" cy="25" r="3" fill="#1e293b"/>
+  <circle cx="138" cy="140" r="3" fill="#2563eb"/>
+  <circle cx="255" cy="140" r="3" fill="#dc2626"/>
+  <g font-family="serif" font-style="italic" font-size="15" fill="#111">
+    <text x="60" y="18">B</text><text x="50" y="154">C</text>
+    <text x="140" y="132">D</text><text x="260" y="144">A</text>
+    <text x="16" y="88" font-style="normal" font-size="13">6 km</text>
+    <text x="148" y="162" font-style="normal" font-size="13">9 km</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 235" width="100%" style="max-width:420px;background:#fff;">
+<style>
+  .ln { stroke:#1e293b; stroke-width:1.5; fill:none; }
+  .dash { stroke:#475569; stroke-width:1.2; stroke-dasharray:4,3; fill:none; }
+  .hl { stroke:#2563eb; stroke-width:1.7; fill:none; }
+  text { font-family: Georgia, serif; font-size:13.5px; font-style:italic; fill:#0f172a; }
+</style>
+
+  <circle cx="118" cy="112" r="68" class="ln"/>
+  <circle cx="144" cy="158" r="66" class="ln"/>
+  <polygon points="154,54 54,148 214,148" class="ln"/>
+  <line x1="54" y1="148" x2="180" y2="95" class="hl"/>
+  <text x="155" y="47">A</text>
+  <text x="38" y="152">B</text>
+  <text x="219" y="152">C</text>
+  <text x="184" y="92">D</text>
+  <text x="112" y="88">E</text>
+  <text x="172" y="164">F</text>
+
+</svg>

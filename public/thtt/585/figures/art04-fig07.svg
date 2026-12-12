@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 310" width="290" height="310">
+  <style>
+    .ln { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3b4b63; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1a2332; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111827; }
+    .rm { font-style: normal; font-size: 13px; }
+  </style>
+  <circle class="ln" cx="145" cy="115" r="72"/>
+  <circle class="blue" cx="145.0" cy="187.0" r="82.6"/>
+  <line class="ln" x1="151.3" y1="43.3" x2="77.3" y2="139.6"/>
+  <line class="ln" x1="77.3" y1="139.6" x2="212.7" y2="139.6"/>
+  <line class="ln" x1="212.7" y1="139.6" x2="151.3" y2="43.3"/>
+  <line class="thin" x1="151.3" y1="43.3" x2="141.4" y2="269.5"/>
+  <line class="thin" x1="77.3" y1="139.6" x2="148.6" y2="104.5"/>
+  <line class="thin" x1="212.7" y1="139.6" x2="148.6" y2="104.5"/>
+  <line class="thin" x1="77.3" y1="139.6" x2="141.4" y2="269.5"/>
+  <line class="thin" x1="212.7" y1="139.6" x2="141.4" y2="269.5"/>
+  <line class="thin" x1="77.3" y1="139.6" x2="145.0" y2="187.0"/>
+  <line class="thin" x1="212.7" y1="139.6" x2="145.0" y2="187.0"/>
+  <circle class="pt" cx="151.3" cy="43.3" r="2.2"/>
+  <text x="147.3" y="35.3">A</text>
+  <circle class="pt" cx="77.3" cy="139.6" r="2.2"/>
+  <text x="61.3" y="143.6">B</text>
+  <circle class="pt" cx="212.7" cy="139.6" r="2.2"/>
+  <text x="220.7" y="143.6">C</text>
+  <circle class="pt" cx="145.0" cy="115.0" r="2.2"/>
+  <text x="151.0" y="111.0">I</text>
+  <circle class="pt" cx="148.6" cy="104.5" r="2.2"/>
+  <text x="134.6" y="100.5">K</text>
+  <circle class="pt" cx="145.0" cy="187.0" r="2.2"/>
+  <text x="131.0" y="199.0">D</text>
+  <circle class="pt" cx="141.4" cy="269.5" r="2.2"/>
+  <text x="129.4" y="285.5">F</text>
+
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250">
+  <rect width="280" height="250" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="1.5" fill="none">
+    <line x1="80" y1="30" x2="80" y2="180"/>
+    <line x1="80" y1="180" x2="145" y2="225"/>
+    <line x1="145" y1="225" x2="245" y2="165"/>
+    <line x1="80" y1="180" x2="245" y2="165" stroke-dasharray="4,3"/>
+    <line x1="80" y1="30" x2="145" y2="225"/>
+    <line x1="80" y1="30" x2="245" y2="165"/>
+    <line x1="80" y1="180" x2="195" y2="195" stroke="#475569" stroke-width="1.1" stroke-dasharray="3,3"/>
+    <line x1="80" y1="30" x2="195" y2="195" stroke="#2563eb" stroke-width="1.4"/>
+    <line x1="80" y1="180" x2="148" y2="128" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,2"/>
+    <line x1="148" y1="128" x2="80" y2="128" stroke="#0f766e" stroke-width="1.1" stroke-dasharray="3,2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#0f172a">
+    <text x="74" y="22">A</text><text x="60" y="186">O</text><text x="142" y="242">B</text>
+    <text x="250" y="170">C</text><text x="198" y="208">I</text>
+    <text x="155" y="132">M</text><text x="64" y="132">N</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+<style>text{font-family:Georgia,"Times New Roman",serif;font-size:15px;font-style:italic;fill:#111}.rm{font-style:normal;font-size:13px}.line{stroke:#1d4ed8;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}.dark{stroke:#1f2937;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}.dash{stroke:#1d4ed8;stroke-width:1.3;stroke-dasharray:5,4;fill:none}.dashk{stroke:#4b5563;stroke-width:1.2;stroke-dasharray:4,4;fill:none}.aux{stroke:#b91c1c;stroke-width:1.4;fill:none}.fill-soft{fill:#dbeafe;fill-opacity:0.45;stroke:#1d4ed8;stroke-width:1.5}.pt{fill:#111}</style>
+<rect width="320" height="260" fill="#ffffff"/>
+<line x1="30.0" y1="130.0" x2="295.0" y2="130.0" class="dark"/>
+<line x1="155.0" y1="245.0" x2="155.0" y2="20.0" class="dark"/>
+<polygon points="188.7,48.7 236.3,96.3 236.3,163.7 188.7,211.3 121.3,211.3 73.7,163.7 73.7,96.3 121.3,48.7" class="line"/>
+<line x1="178.0" y1="102.0" x2="121.3" y2="48.7" class="aux"/>
+<line x1="178.0" y1="102.0" x2="73.7" y2="163.7" class="aux"/>
+<line x1="178.0" y1="102.0" x2="188.7" y2="211.3" class="aux"/>
+<circle cx="178.0" cy="102.0" r="2.6" class="pt"/>
+<text x="184.0" y="98.0">P</text>
+<text x="139.0" y="146.0">O</text>
+<text x="285" y="146">x</text><text x="162" y="30">y</text>
+<circle cx="188.7" cy="48.7" r="2.6" class="pt"/>
+<text x="192.7" y="40.7">A</text>
+<circle cx="236.3" cy="96.3" r="2.6" class="pt"/>
+<text x="244.3" y="94.3">H</text>
+<circle cx="236.3" cy="163.7" r="2.6" class="pt"/>
+<text x="244.3" y="171.7">G</text>
+<circle cx="188.7" cy="211.3" r="2.6" class="pt"/>
+<text x="192.7" y="227.3">F</text>
+<circle cx="121.3" cy="211.3" r="2.6" class="pt"/>
+<text x="107.3" y="227.3">E</text>
+<circle cx="73.7" cy="163.7" r="2.6" class="pt"/>
+<text x="55.7" y="171.7">D</text>
+<circle cx="73.7" cy="96.3" r="2.6" class="pt"/>
+<text x="55.7" y="94.3">C</text>
+<circle cx="121.3" cy="48.7" r="2.6" class="pt"/>
+<text x="107.3" y="40.7">B</text>
+</svg>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 415 300" width="415" height="300">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-style: italic; }
+    .lbl-sm { font-size: 12px; font-style: italic; }
+    .num { font-size: 13px; }
+    .num-sm { font-size: 11px; }
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <polygon points="20,95 55,55 185,55 150,95" fill="#f8fafc" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="95.0" y1="18.0" x2="70.0" y2="130.0" class="blue" />
+  <line x1="95.0" y1="18.0" x2="135.0" y2="78.0" class="ln-thin" />
+  <line x1="70.0" y1="130.0" x2="135.0" y2="78.0" class="ln-thin" />
+  <circle cx="95.0" cy="18.0" r="2.6" class="pt"/>
+  <circle cx="70.0" cy="130.0" r="2.6" class="pt"/>
+  <circle cx="135.0" cy="78.0" r="2.6" class="pt"/>
+  <text x="88.0" y="16.0" class="lbl-sm" text-anchor="middle">A</text>
+  <text x="62.0" y="136.0" class="lbl-sm" text-anchor="middle">B</text>
+  <text x="144.0" y="78.0" class="lbl-sm" text-anchor="middle">M</text>
+  <text x="105.0" y="145.0" class="num-sm" text-anchor="middle">min(MA+MB) khác phía</text>
+  <polygon points="225,95 260,55 390,55 355,95" fill="#f8fafc" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="270.0" y1="35.0" x2="270.0" y2="115.0" class="dash" />
+  <line x1="345.0" y1="22.0" x2="270.0" y2="115.0" class="blue" />
+  <line x1="270.0" y1="35.0" x2="340.0" y2="76.0" class="ln-thin" />
+  <line x1="345.0" y1="22.0" x2="340.0" y2="76.0" class="ln-thin" />
+  <circle cx="270.0" cy="35.0" r="2.6" class="pt"/>
+  <circle cx="270.0" cy="115.0" r="2.6" class="pt"/>
+  <circle cx="345.0" cy="22.0" r="2.6" class="pt"/>
+  <circle cx="340.0" cy="76.0" r="2.6" class="pt"/>
+  <text x="262.0" y="32.0" class="lbl-sm" text-anchor="middle">B</text>
+  <text x="260.0" y="126.0" class="lbl-sm" text-anchor="middle">B'</text>
+  <text x="354.0" y="22.0" class="lbl-sm" text-anchor="middle">A</text>
+  <text x="350.0" y="78.0" class="lbl-sm" text-anchor="middle">M</text>
+  <text x="310.0" y="145.0" class="num-sm" text-anchor="middle">min(MA+MB) cùng phía</text>
+  <polygon points="20,245 55,205 185,205 150,245" fill="#f8fafc" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="75.0" y1="168.0" x2="145.0" y2="232.0" class="blue" />
+  <line x1="75.0" y1="168.0" x2="85.0" y2="230.0" class="ln-thin" />
+  <line x1="105.0" y1="195.0" x2="85.0" y2="230.0" class="ln-thin" />
+  <circle cx="75.0" cy="168.0" r="2.6" class="pt"/>
+  <circle cx="105.0" cy="195.0" r="2.6" class="pt"/>
+  <circle cx="145.0" cy="232.0" r="2.6" class="pt"/>
+  <circle cx="85.0" cy="230.0" r="2.6" class="pt"/>
+  <text x="70.0" y="165.0" class="lbl-sm" text-anchor="middle">A</text>
+  <text x="114.0" y="192.0" class="lbl-sm" text-anchor="middle">B</text>
+  <text x="152.0" y="240.0" class="lbl-sm" text-anchor="middle">M</text>
+  <text x="105.0" y="265.0" class="num-sm" text-anchor="middle">max|MA−MB| cùng phía</text>
+  <polygon points="225,245 260,205 390,205 355,245" fill="#f8fafc" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="310.0" y1="192.0" x2="310.0" y2="260.0" class="dash" />
+  <line x1="285.0" y1="168.0" x2="355.0" y2="232.0" class="blue" />
+  <line x1="285.0" y1="168.0" x2="295.0" y2="232.0" class="ln-thin" />
+  <line x1="310.0" y1="192.0" x2="295.0" y2="232.0" class="ln-thin" />
+  <circle cx="285.0" cy="168.0" r="2.6" class="pt"/>
+  <circle cx="310.0" cy="192.0" r="2.6" class="pt"/>
+  <circle cx="310.0" cy="260.0" r="2.6" class="pt"/>
+  <circle cx="355.0" cy="232.0" r="2.6" class="pt"/>
+  <text x="280.0" y="165.0" class="lbl-sm" text-anchor="middle">A</text>
+  <text x="320.0" y="190.0" class="lbl-sm" text-anchor="middle">B'</text>
+  <text x="310.0" y="272.0" class="lbl-sm" text-anchor="middle">B</text>
+  <text x="364.0" y="236.0" class="lbl-sm" text-anchor="middle">M</text>
+  <text x="310.0" y="285.0" class="num-sm" text-anchor="middle">max|MA−MB| khác phía</text>
+</svg>

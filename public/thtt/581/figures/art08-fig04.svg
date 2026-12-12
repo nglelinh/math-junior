@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 255" width="100%" style="max-width:420px;background:#fff;">
+<style>
+  .ln { stroke:#1e293b; stroke-width:1.5; fill:none; }
+  .dash { stroke:#475569; stroke-width:1.2; stroke-dasharray:4,3; fill:none; }
+  .hl { stroke:#2563eb; stroke-width:1.7; fill:none; }
+  text { font-family: Georgia, serif; font-size:13.5px; font-style:italic; fill:#0f172a; }
+</style>
+
+  <polygon points="118,62 88,162 192,162" class="ln"/>
+  <!-- D=(140,188) r=58, E=(180,88) r=75, F=(85,112) r=52 -->
+  <circle cx="140" cy="188" r="58" class="ln"/>
+  <circle cx="180" cy="88" r="75" class="ln"/>
+  <circle cx="85" cy="112" r="52" class="ln"/>
+  <polygon points="140,188 180,88 85,112" class="hl"/>
+  <line x1="118" y1="62" x2="140" y2="188" class="dash"/>
+  <line x1="88" y1="162" x2="180" y2="88" class="dash"/>
+  <line x1="192" y1="162" x2="85" y2="112" class="dash"/>
+  <text x="108" y="56">A</text>
+  <text x="72" y="172">B</text>
+  <text x="196" y="170">C</text>
+  <text x="136" y="203">D</text>
+  <text x="184" y="88">E</text>
+  <text x="72" y="114">F</text>
+
+</svg>

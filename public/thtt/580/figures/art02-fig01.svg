@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" width="320" height="250">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1a237e; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #37474f; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #546e7a; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #c62828; stroke-width: 1.8; fill: none; }
+    .accent-dash { stroke: #c62828; stroke-width: 1.5; stroke-dasharray: 5,4; fill: none; }
+    .pt { fill: #1a237e; }
+    .pt-red { fill: #c62828; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .lbl-rm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #333; }
+  </style>
+
+  <ellipse cx="160" cy="70" rx="85" ry="26" fill="#e3f2fd" stroke="#1a237e" stroke-width="1.8"/>
+  <path d="M 75 70 L 75 200 A 85 26 0 0 0 245 200 L 245 70" fill="#e3f2fd" fill-opacity="0.4" stroke="#1a237e" stroke-width="1.8"/>
+  <ellipse cx="160" cy="200" rx="85" ry="26" class="dash"/>
+  <line x1="160" y1="70" x2="245" y2="70" class="accent"/>
+  <line x1="160" y1="70" x2="160" y2="200" class="dash"/>
+  <circle cx="160" cy="70" r="3" class="pt"/>
+  <text x="198" y="63" class="lbl">r</text>
+  <text x="255" y="140" class="lbl">h</text>
+  <line x1="252" y1="70" x2="252" y2="200" class="thin"/>
+</svg>

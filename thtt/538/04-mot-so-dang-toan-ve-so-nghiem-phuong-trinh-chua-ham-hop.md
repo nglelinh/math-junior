@@ -53,7 +53,7 @@ Xét $u(x) = x^2 - x$ trên $\mathbb{R}$ có $u'(x) = 2x - 1$. Bảng biến thi
 
 | $x$ | $-\infty$ | | $-\frac{1}{2}$ | | $0$ | | $\frac{1}{2}$ | | $+\infty$ |
 |---|---|---|---|---|---|---|---|---|---|
-| $u(|x|)$ | $+\infty$ | $\searrow$ | $-\frac{1}{4}$ | $\nearrow$ | $0$ | $\searrow$ | $-\frac{1}{4}$ | $\nearrow$ | $+\infty$ |
+| $u(\lvert x \rvert)$ | $+\infty$ | $\searrow$ | $-\frac{1}{4}$ | $\nearrow$ | $0$ | $\searrow$ | $-\frac{1}{4}$ | $\nearrow$ | $+\infty$ |
 
 Từ bảng biến thiên suy ra phương trình đã cho có $8$ nghiệm. **Chọn C.**
 
@@ -90,7 +90,7 @@ Từ bảng biến thiên, phương trình có nhiều nhất $2$ nghiệm và �
 
 | $x$ | $-2$ | | $-\sqrt{3}$ | | $-1$ | | $0$ | | $1$ | | $\sqrt{3}$ | | $2$ |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| $|u(x)|$ | $2$ | $\searrow$ | $0$ | $\nearrow$ | $2$ | $\searrow$ | $0$ | $\nearrow$ | $2$ | $\searrow$ | $0$ | $\nearrow$ | $2$ |
+| $\lvert u(x) \rvert$ | $2$ | $\searrow$ | $0$ | $\nearrow$ | $2$ | $\searrow$ | $0$ | $\nearrow$ | $2$ | $\searrow$ | $0$ | $\nearrow$ | $2$ |
 
 Mỗi $|u| \in (0; 2)$ cho $6$ nghiệm $x \in [-2; 2]$, $|u| = 2$ cho $4$ nghiệm, $|u| = 0$ cho $3$ nghiệm. Để phương trình có đúng $12$ nghiệm thì $f(|u|) = m$ phải có đúng $2$ nghiệm $|u| \in (0; 2)$. Từ đồ thị $f(x)$ trên $[0; 2]$ suy ra $-2 < m < 0$ hoặc $2 < m < 3$. Do $m \in \mathbb{Z}$ nên $m = -1$ (có $1$ giá trị). **Chọn C.**
 

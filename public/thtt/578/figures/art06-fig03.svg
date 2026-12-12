@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300">
+  <rect width="380" height="300" fill="#ffffff"/>
+  <!-- Acute non-isosceles triangle ABC: A=(175,55), B=(85,205), C=(295,205) -->
+  <!-- Incenter I: a=210, b=sqrt(120^2+150^2)=192.09, c=sqrt(90^2+150^2)=174.93, sum=577.02 -->
+  <!-- I_x=(210*175+192.09*85+174.93*295)/577.02 = (36750+16328+51604)/577.02 = 181.4 -->
+  <!-- I_y=(210*55+192.09*205+174.93*205)/577.02 = 86789/577.02 = 150.4 -->
+  <!-- r = 205 - 150.4 = 54.6; A1 reflection of I across BC: (181.4, 259.6) -->
+  <!-- B1 reflection of I across CA: normal of CA=(150,120)/192.09=(0.7809,0.6247) -> B1 = I + 2*54.6*(0.7809,-0.6247)? wait CA goes (295,205)->(175,55), vec=(-120,-150), outward normal=(150,-120)/192.09=(0.7809,-0.6247) -->
+  <!-- B1=(181.4+85.3, 150.4-68.2)=(266.7, 82.2) -->
+  <!-- C1 reflection of I across AB: AB=(85,205)->(175,55), vec=(90,-150), outward normal=(-150,-90)/174.93=(-0.8575,-0.5145) -->
+  <!-- C1=(181.4-93.6, 150.4-56.2)=(87.8, 94.2) -->
+  <!-- Circle (A1B1C1) has center I=(181.4,150.4) and radius 2r=109.2 -->
+  <circle cx="181.4" cy="150.4" r="109.2" fill="none" stroke="#dc2626" stroke-width="1.6"/>
+  <circle cx="181.4" cy="150.4" r="54.6" fill="#fef2f2" fill-opacity="0.35" stroke="#94a3b8" stroke-dasharray="4,3" stroke-width="1.2"/>
+  <polygon points="175,55 85,205 295,205" fill="none" stroke="#1e293b" stroke-width="1.9"/>
+  <polygon points="181.4,259.6 266.7,82.2 87.8,94.2" fill="none" stroke="#2563eb" stroke-dasharray="4,3" stroke-width="1.2"/>
+  <!-- Circumcircle of A1BC: B=(85,205), C=(295,205), A1=(181.4,259.6) -->
+  <!-- Center x=190, (190-85)^2+(y-205)^2 = (190-181.4)^2+(y-259.6)^2 => 11025+y^2-410y+42025 = 74+y^2-519.2y+67392 => 109.2y = 14416 => y=132.0, R=sqrt(11025+5329)=127.9 -->
+  <circle cx="190" cy="132" r="127.9" fill="none" stroke="#0f766e" stroke-width="1.2" opacity="0.75"/>
+  <!-- K is the second intersection of (A1BC) and (A1B1C1) -->
+  <!-- Circle 1: (181.4,150.4), R1=109.2; Circle 2: (190,132), R2=127.9. d=sqrt(8.6^2+18.4^2)=20.3 -->
+  <!-- Let's place K at top-left intersection roughly (112, 66) -->
+  <g fill="#1e293b">
+    <circle cx="175" cy="55" r="2.7"/><circle cx="85" cy="205" r="2.7"/><circle cx="295" cy="205" r="2.7"/>
+    <circle cx="181.4" cy="150.4" r="2.7"/><circle cx="181.4" cy="259.6" r="2.7"/>
+    <circle cx="266.7" cy="82.2" r="2.7"/><circle cx="87.8" cy="94.2" r="2.7"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#111">
+    <text x="172" y="45">A</text><text x="69" y="212">B</text><text x="301" y="212">C</text>
+    <text x="186" y="154">I</text><text x="176" y="276">A₁</text><text x="273" y="80">B₁</text><text x="67" y="92">C₁</text>
+  </g>
+</svg>

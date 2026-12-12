@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 265" width="290" height="265">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/></marker></defs>
+<rect width="290" height="265" fill="#ffffff"/>
+<style>text{font-family:"Times New Roman",serif;font-size:14px;fill:#0f172a;} .lbl{font-style:italic;font-size:15px;} .sm{font-size:12px;}</style>
+<line x1="65.0" y1="45.0" x2="65.0" y2="165.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="65.0" y1="45.0" x2="110.0" y2="200.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="65.0" y1="45.0" x2="200.0" y2="200.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="65.0" y1="45.0" x2="245.0" y2="165.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="65.0" y1="45.0" x2="155.0" y2="235.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="65.0" y1="165.0" x2="155.0" y2="235.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="245.0" y1="165.0" x2="155.0" y2="235.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="65.0" y1="165.0" x2="245.0" y2="165.0" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="110.0" y1="200.0" x2="200.0" y2="200.0" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+<circle cx="65.0" cy="45.0" r="2.6" fill="#0f172a"/><text class="lbl" x="51.0" y="41.0">S</text>
+<circle cx="65.0" cy="165.0" r="2.6" fill="#0f172a"/><text class="lbl" x="49.0" y="169.0">A</text>
+<circle cx="245.0" cy="165.0" r="2.6" fill="#0f172a"/><text class="lbl" x="253.0" y="169.0">D</text>
+<circle cx="155.0" cy="235.0" r="2.6" fill="#0f172a"/><text class="lbl" x="151.0" y="251.0">E</text>
+<circle cx="110.0" cy="200.0" r="2.6" fill="#0f172a"/><text class="lbl" x="96.0" y="210.0">B</text>
+<circle cx="200.0" cy="200.0" r="2.6" fill="#0f172a"/><text class="lbl" x="208.0" y="210.0">C</text>
+<line x1="245.0" y1="165.0" x2="117.2" y2="155.2" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="110.0" y1="200.0" x2="117.2" y2="155.2" stroke="#2563eb" stroke-width="1.4"/>
+<line x1="110.0" y1="200.0" x2="245.0" y2="165.0" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+<circle cx="117.2" cy="155.2" r="2.6" fill="#0f172a"/><text class="lbl" x="103.2" y="159.2">H</text>
+</svg>

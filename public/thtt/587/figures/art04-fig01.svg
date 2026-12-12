@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 270" width="370" height="270">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Times New Roman', Georgia, serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-style: italic; }
+    .lbl-sm { font-size: 12px; font-style: italic; }
+    .num { font-size: 13px; }
+    .num-sm { font-size: 11px; }
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .ln-thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.6; fill: none; }
+    .red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt { fill: #0f172a; }
+  </style>
+
+  <line x1="30.0" y1="220.0" x2="345.0" y2="220.0" class="ln" marker-end="url(#arr)"/>
+  <line x1="70.0" y1="255.0" x2="70.0" y2="20.0" class="ln" marker-end="url(#arr)"/>
+  <line x1="70.0" y1="80.0" x2="265.5" y2="241.0" class="ln-thin" />
+  <line x1="70.0" y1="52.0" x2="299.5" y2="241.0" class="ln-thin" />
+  <line x1="70.0" y1="220.0" x2="325.0" y2="150.0" class="ln-thin" />
+  <polygon points="240.0,220.0 274.0,220.0 223.0,178.0 197.5,185.0" fill="#fca5a5" stroke="#dc2626" stroke-width="1.6" opacity="0.8"/>
+  <circle cx="240.0" cy="220.0" r="2.6" class="pt"/>
+  <circle cx="274.0" cy="220.0" r="2.6" class="pt"/>
+  <circle cx="197.5" cy="185.0" r="2.6" class="pt"/>
+  <circle cx="223.0" cy="178.0" r="2.6" class="pt"/>
+  <text x="348.0" y="214.0" class="lbl" text-anchor="middle">x</text>
+  <text x="80.0" y="26.0" class="lbl" text-anchor="middle">y</text>
+  <text x="60.0" y="234.0" class="lbl" text-anchor="middle">O</text>
+  <text x="234.0" y="236.0" class="lbl" text-anchor="middle">A</text>
+  <text x="280.0" y="236.0" class="lbl" text-anchor="middle">B</text>
+  <text x="185.5" y="189.0" class="lbl" text-anchor="middle">C</text>
+  <text x="233.0" y="170.0" class="lbl" text-anchor="middle">D</text>
+  <text x="220.0" y="72.0" class="lbl-sm" text-anchor="middle">x + y - 1200 = 0</text>
+  <text x="138.0" y="125.0" class="lbl-sm" text-anchor="middle">x + y - 1000 = 0</text>
+  <text x="285.0" y="138.0" class="lbl-sm" text-anchor="middle">x - 3y = 0</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 205" width="240" height="205" style="background:#fff;font-family:serif;font-size:14px;">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>
+<line x1="45.0" y1="25.0" x2="189.0" y2="25.0" stroke="#64748b" stroke-width="1.1"/>
+<line x1="45.0" y1="25.0" x2="45.0" y2="169.0" stroke="#64748b" stroke-width="1.1"/>
+<line x1="45.0" y1="61.0" x2="189.0" y2="61.0" stroke="#64748b" stroke-width="1.1"/>
+<line x1="81.0" y1="25.0" x2="81.0" y2="169.0" stroke="#64748b" stroke-width="1.1"/>
+<line x1="45.0" y1="97.0" x2="189.0" y2="97.0" stroke="#64748b" stroke-width="1.1"/>
+<line x1="117.0" y1="25.0" x2="117.0" y2="169.0" stroke="#64748b" stroke-width="1.1"/>
+<line x1="45.0" y1="133.0" x2="189.0" y2="133.0" stroke="#64748b" stroke-width="1.1"/>
+<line x1="153.0" y1="25.0" x2="153.0" y2="169.0" stroke="#64748b" stroke-width="1.1"/>
+<line x1="45.0" y1="169.0" x2="189.0" y2="169.0" stroke="#64748b" stroke-width="1.1"/>
+<line x1="189.0" y1="25.0" x2="189.0" y2="169.0" stroke="#64748b" stroke-width="1.1"/>
+<polyline points="45,169 153,169 153,61 189,61 189,25" fill="none" stroke="#0f172a" stroke-width="2.4"/>
+<polyline points="45,169 45,25 189,25" fill="none" stroke="#db2777" stroke-width="2.2" stroke-dasharray="5,3"/>
+<circle cx="45.0" cy="169.0" r="2.5" fill="#0f172a"/><text x="29.0" y="181.0" font-style="italic" fill="#0f172a">A</text>
+<circle cx="117.0" cy="97.0" r="2.5" fill="#0f172a"/><text x="123.0" y="91.0" font-style="italic" fill="#0f172a">C</text>
+<circle cx="189.0" cy="25.0" r="2.5" fill="#0f172a"/><text x="197.0" y="29.0" font-style="italic" fill="#0f172a">B</text>
+<text x="117" y="191" text-anchor="middle" font-size="12">Sang phải →</text>
+<text x="21" y="97" text-anchor="middle" font-size="12" transform="rotate(-90 21 97)">Lên trên →</text>
+</svg>

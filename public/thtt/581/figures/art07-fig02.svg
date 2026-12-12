@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 238" width="100%" style="max-width:420px;background:#fff;">
+<style>
+  .ln { stroke:#1e293b; stroke-width:1.6; fill:none; }
+  .dash { stroke:#475569; stroke-width:1.3; stroke-dasharray:5,4; fill:none; }
+  .hl { stroke:#2563eb; stroke-width:1.8; fill:none; }
+  text { font-family: Georgia, serif; font-size:14px; font-style:italic; fill:#0f172a; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1e293b"/>
+  </marker>
+</defs>
+
+  <!-- O=(135,28), X=(48,178), Y=(195,212), Z=(242,138) -->
+  <polygon points="135,28 48,178 195,212 242,138" class="ln"/>
+  <line x1="135" y1="28" x2="195" y2="212" class="ln"/>
+  <line x1="48" y1="178" x2="242" y2="138" class="dash"/>
+  <!-- A on OX=(90,106), B on OY=(168,128), C on OZ=(180,74) -->
+  <line x1="90" y1="106" x2="168" y2="128" class="hl"/>
+  <line x1="168" y1="128" x2="180" y2="74" class="hl"/>
+  <line x1="90" y1="106" x2="180" y2="74" class="dash"/>
+  <!-- M on YZ=(218,175), N on ZX=(145,158), P on XY=(122,195) -->
+  <line x1="90" y1="106" x2="122" y2="195" class="dash"/>
+  <line x1="168" y1="128" x2="218" y2="175" class="dash"/>
+  <line x1="180" y1="74" x2="218" y2="175" class="dash"/>
+  <text x="131" y="21">O</text>
+  <text x="33" y="185">X</text>
+  <text x="195" y="228">Y</text>
+  <text x="248" y="140">Z</text>
+  <text x="74" y="106">A</text>
+  <text x="174" y="128">B</text>
+  <text x="186" y="70">C</text>
+  <text x="223" y="185">M</text>
+  <text x="130" y="156">N</text>
+  <text x="115" y="212">P</text>
+
+</svg>

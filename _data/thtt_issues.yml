@@ -10014,74 +10014,138 @@ issues:
   url: /thtt/574/
   cover: /public/thtt/574/photos/cover.webp
   articles: 13
+- issue: 575
+  volume: 62
+  month: 5
+  year: 2025
+  pages: 52
+  title: Toán học & Tuổi trẻ — Số 575 (Tháng 5/2025)
+  url: /thtt/575/
+  cover: /public/thtt/575/photos/cover.webp
+  articles: 12
 - issue: 576
   volume: 62
   month: 6
   year: 2025
   pages: 52
-  title: Toán học và Tuổi trẻ — Số 576 (6/2025)
+  title: Toán học & Tuổi trẻ — Số 576 (Tháng 6/2025)
   url: /thtt/576/
   cover: /public/thtt/576/photos/cover.webp
-  articles:
-  - slug: 01-mot-cach-hoc-toan
-    section: Dành cho Trung học Cơ sở
-    title: Một cách học toán
-    pages: Tr. 1–4
-    url: /thtt/576/01-mot-cach-hoc-toan/
-  - slug: 02-huong-dan-giai-de-thi-hsg-lop-9-nam-dinh-2024-2025
-    section: Đề thi & Lời giải
-    title: Hướng dẫn giải đề thi chọn học sinh giỏi môn Toán, lớp 9, tỉnh Nam Định,
-      năm học 2024–2025
-    pages: Tr. 5–9
-    url: /thtt/576/02-huong-dan-giai-de-thi-hsg-lop-9-nam-dinh-2024-2025/
-  - slug: 03-thu-suc-truoc-ky-thi-thpt-2025-huong-dan-de-5
-    section: Thử sức trước kỳ thi THPTQG
-    title: Thử sức trước kỳ thi tốt nghiệp THPT năm 2025 — Hướng dẫn giải đề số 5
-    pages: Tr. 10–13
-    url: /thtt/576/03-thu-suc-truoc-ky-thi-thpt-2025-huong-dan-de-5/
-  - slug: 04-xac-suat-co-dieu-kien-ky-2
-    section: Diễn đàn dạy học toán
-    title: Xác suất có điều kiện (kỳ 2)
-    pages: Tr. 14–17
-    url: /thtt/576/04-xac-suat-co-dieu-kien-ky-2/
-  - slug: 05-de-ra-ky-nay-576
-    section: Đề ra kỳ này
-    title: Đề ra kỳ này (T1/576 – T12/576, L1/576 – L2/576) & Problems in This Issue
-    pages: Tr. 18–19, 47
-    url: /thtt/576/05-de-ra-ky-nay-576/
-  - slug: 06-giai-bai-ky-truoc-572
-    section: Giải bài kỳ trước
-    title: Giải bài kỳ trước (T1/572 – T12/572, L1/572 – L2/572)
-    pages: Tr. 20–28
-    url: /thtt/576/06-giai-bai-ky-truoc-572/
-  - slug: 07-qua-trinh-hinh-thanh-co-so-cua-giai-tich-toan-hoc-co-dien
-    section: Lịch sử toán học
-    title: Quá trình hình thành cơ sở của Giải tích toán học cổ điển
-    pages: Tr. 29–34
-    url: /thtt/576/07-qua-trinh-hinh-thanh-co-so-cua-giai-tich-toan-hoc-co-dien/
-  - slug: 08-quy-tac-x
-    section: Phương pháp giải toán
-    title: Quy tắc X
-    pages: Tr. 35–40, 41
-    url: /thtt/576/08-quy-tac-x/
-  - slug: 09-tieng-anh-qua-cac-bai-toan-117
-    section: Tiếng Anh qua các bài toán
-    title: Tiếng Anh qua các bài toán — Bài số 117 & Bài dịch số 115
-    pages: Tr. 41
-    url: /thtt/576/09-tieng-anh-qua-cac-bai-toan-117/
-  - slug: 10-nhieu-cach-giai-cho-mot-bai-toan-96
-    section: Nhiều cách giải cho một bài toán
-    title: Nhiều cách giải cho một bài toán — Giải bài toán 96 & Đề bài toán 98
-    pages: Tr. 42–44
-    url: /thtt/576/10-nhieu-cach-giai-cho-mot-bai-toan-96/
-  - slug: 11-du-lich-the-gioi-qua-cac-bai-toan-hay-104
-    section: Du lịch thế giới qua các bài toán hay
-    title: Du lịch thế giới qua các bài toán hay — Giải bài toán 104 & Đề bài toán
-      106
-    pages: Tr. 45
-    url: /thtt/576/11-du-lich-the-gioi-qua-cac-bai-toan-hay-104/
-  - slug: 12-sai-lam-o-dau
-    section: Sai lầm ở đâu?
-    title: Sai lầm ở đâu? — Giải đáp số 572 & Xác suất để 2 rôbốt gặp nhau?
-    pages: Tr. 46–47
-    url: /thtt/576/12-sai-lam-o-dau/
+  articles: 12
+- issue: 577
+  volume: 62
+  month: 7
+  year: 2025
+  pages: 52
+  title: Toán học & Tuổi trẻ — Số 577 (Tháng 7/2025)
+  url: /thtt/577/
+  cover: /public/thtt/577/photos/cover.webp
+  articles: 12
+- issue: 578
+  volume: 62
+  month: 8
+  year: 2025
+  pages: 52
+  title: Tạp chí Toán học và Tuổi trẻ – Số 578 (Tháng 8/2025)
+  url: /thtt/578/
+  cover: /public/thtt/578/photos/cover.webp
+  articles: 11
+- issue: 579
+  volume: 62
+  month: 9
+  year: 2025
+  pages: 52
+  title: Toán học & Tuổi trẻ — Số 579 (Tháng 9/2025)
+  url: /thtt/579/
+  cover: /public/thtt/579/photos/cover.webp
+  articles: 13
+- issue: 580
+  volume: 62
+  month: 10
+  year: 2025
+  pages: 53
+  title: Toán học và Tuổi trẻ — Số 580 (Tháng 10/2025)
+  url: /thtt/580/
+  cover: /public/thtt/580/photos/cover.webp
+  articles: 13
+- issue: 581
+  volume: 62
+  month: 11
+  year: 2025
+  pages: 53
+  title: Toán học & Tuổi trẻ — Số 581 (Tháng 11/2025)
+  url: /thtt/581/
+  cover: /public/thtt/581/photos/cover.webp
+  articles: 13
+- issue: 582
+  volume: 62
+  month: 12
+  year: 2025
+  pages: 50
+  title: Toán học và Tuổi trẻ — Số 582 (Tháng 12/2025)
+  url: /thtt/582/
+  cover: /public/thtt/582/photos/cover.webp
+  articles: 12
+- issue: 583
+  volume: 63
+  month: 1
+  year: 2026
+  pages: 53
+  title: Toán học & Tuổi trẻ — Số 583 (Tháng 1/2026)
+  url: /thtt/583/
+  cover: /public/thtt/583/photos/cover.webp
+  articles: 12
+- issue: 584
+  volume: 63
+  month: 2
+  year: 2026
+  pages: 53
+  title: Toán học và Tuổi trẻ — Số 584 (Tháng 2/2026)
+  url: /thtt/584/
+  cover: /public/thtt/584/photos/cover.webp
+  articles: 13
+- issue: 585
+  volume: 63
+  month: 3
+  year: 2026
+  pages: 53
+  title: Toán học & Tuổi trẻ — Số 585 (Tháng 3/2026)
+  url: /thtt/585/
+  cover: /public/thtt/585/photos/cover.webp
+  articles: 11
+- issue: 586
+  volume: 63
+  month: 4
+  year: 2026
+  pages: 53
+  title: Toán học & Tuổi trẻ — Số 586 (Tháng 4/2026)
+  url: /thtt/586/
+  cover: /public/thtt/586/photos/cover.webp
+  articles: 14
+- issue: 587
+  volume: 63
+  month: 5
+  year: 2026
+  pages: 53
+  title: Toán học & Tuổi trẻ — Số 587 (Tháng 5/2026)
+  url: /thtt/587/
+  cover: /public/thtt/587/photos/cover.webp
+  articles: 13
+- issue: 588
+  volume: 63
+  month: 6
+  year: 2026
+  pages: 53
+  title: Toán học & Tuổi trẻ — Số 588 (Tháng 6/2026)
+  url: /thtt/588/
+  cover: /public/thtt/588/photos/cover.webp
+  articles: 12
+- issue: 589
+  volume: 63
+  month: 7
+  year: 2026
+  pages: 53
+  title: Toán học & Tuổi trẻ — Số 589 (Tháng 7/2026)
+  url: /thtt/589/
+  cover: /public/thtt/589/photos/cover.webp
+  articles: 12

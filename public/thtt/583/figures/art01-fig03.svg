@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 210" width="370" height="210" style="background:#fff;font-family:serif;font-size:14px;">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>
+<polygon points="40,170 260,170 330,50 110,50" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+<polygon points="75,110 220,170 195,50" fill="#fef3c7" fill-opacity="0.5" stroke="#b45309" stroke-width="1.5"/>
+<line x1="75.0" y1="110.0" x2="295.0" y2="110.0" stroke="#0369a1" stroke-width="1.4"/>
+<circle cx="110.0" cy="50.0" r="2.5" fill="#0f172a"/><text x="104.0" y="42.0" font-style="italic" fill="#0f172a">B</text>
+<circle cx="330.0" cy="50.0" r="2.5" fill="#0f172a"/><text x="336.0" y="44.0" font-style="italic" fill="#0f172a">F</text>
+<circle cx="40.0" cy="170.0" r="2.5" fill="#0f172a"/><text x="26.0" y="184.0" font-style="italic" fill="#0f172a">D</text>
+<circle cx="260.0" cy="170.0" r="2.5" fill="#0f172a"/><text x="266.0" y="184.0" font-style="italic" fill="#0f172a">E</text>
+<circle cx="75.0" cy="110.0" r="2.5" fill="#0f172a"/><text x="57.0" y="114.0" font-style="italic" fill="#0f172a">M</text>
+<circle cx="220.0" cy="170.0" r="2.5" fill="#0f172a"/><text x="216.0" y="186.0" font-style="italic" fill="#0f172a">N</text>
+<circle cx="195.0" cy="50.0" r="2.5" fill="#0f172a"/><text x="191.0" y="42.0" font-style="italic" fill="#0f172a">P</text>
+<circle cx="207.5" cy="110.0" r="2.5" fill="#0f172a"/><text x="215.5" y="104.0" font-style="italic" fill="#0f172a">I</text>
+<circle cx="295.0" cy="110.0" r="2.5" fill="#0f172a"/><text x="303.0" y="114.0" font-style="italic" fill="#0f172a">J</text>
+</svg>

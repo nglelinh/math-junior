@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250">
+  <rect width="260" height="250" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.4" fill="none">
+    <circle cx="130" cy="122" r="96"/>
+    <polygon points="94,33 44,164 216,164"/>
+    <line x1="94" y1="33" x2="130" y2="218" stroke="#2563eb"/>
+    <line x1="44" y1="164" x2="130" y2="218" stroke="#64748b"/>
+    <line x1="216" y1="164" x2="130" y2="218" stroke="#64748b"/>
+    <circle cx="80" cy="134" r="30" stroke="#dc2626"/>
+    <circle cx="152" cy="116" r="46" stroke="#dc2626"/>
+    <line x1="130" y1="122" x2="130" y2="218" stroke="#94a3b8" stroke-dasharray="3,2"/>
+    <line x1="48" y1="124" x2="130" y2="218" stroke="#2563eb" stroke-dasharray="3,2"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#111">
+    <text x="88" y="25">A</text><text x="28" y="169">B</text><text x="222" y="169">C</text>
+    <text x="108" y="179">D</text><text x="127" y="234">I</text><text x="135" y="128">O</text>
+    <text x="72" y="122">O<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+    <text x="155" y="102">O<tspan dy="3" font-size="10" font-style="normal">2</tspan></text>
+    <text x="108" y="126">E</text><text x="75" y="178">F</text><text x="33" y="126">G</text>
+  </g>
+</svg>
