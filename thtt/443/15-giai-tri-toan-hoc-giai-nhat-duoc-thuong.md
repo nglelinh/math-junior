@@ -15,7 +15,7 @@ permalink: /thtt/443/15-giai-tri-toan-hoc-giai-nhat-duoc-thuong/
 
 Trong một cuộc thi toán học, Ban tổ chức công bố giải thưởng như sau:
 
-> **Giải Nhất:** Được nhận $\sqrt[n]{n} \times 10^3\$$ với $n$ tùy ý chọn ($n \in \mathbb{N},\; n > 1$).
+> **Giải Nhất:** Được nhận $\sqrt[n]{n} \times 10^3\text{\$}$ với $n$ tùy ý chọn ($n \in \mathbb{N},\; n > 1$).
 
 Nếu bạn được giải Nhất, bạn chọn $n$ bằng bao nhiêu để có số tiền lớn nhất?
 

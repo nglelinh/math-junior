@@ -17,7 +17,7 @@ permalink: /thtt/445/01-giai-tri-toan-hoc-bai-toan-xau-day-giay-va-giai-dap-441/
   <img src="{{ '/public/thtt/445/photos/header-giai-tri.webp' | relative_url }}" alt="Giải trí toán học">
 </figure>
 
-## Giải đáp: Giải nhất được thưởng $\sqrt[n]{n} \times 10^3\$$
+## Giải đáp: Giải nhất được thưởng $\sqrt[n]{n} \times 10^3\text{\$}$
 
 Mới đầu ai cũng tưởng $n$ càng lớn thì $\sqrt[n]{n}$ càng lớn, không ngờ với $n = 3$ thì sẽ được số tiền lớn nhất, tức là trong các số có dạng $\sqrt[n]{n}$ ($n \in \mathbb{N}, n > 1$) thì số $\sqrt[3]{3}$ là lớn nhất. Ta dùng phương pháp quy nạp để chứng minh mệnh đề này, tức là chứng minh: $\sqrt[3]{3} > \sqrt[n]{n} \Leftrightarrow 3^n > n^3$ với mọi $n \in \mathbb{N}, n > 1, n \ne 3$. Thật vậy:
 
@@ -29,7 +29,7 @@ Ta cần chứng minh mệnh đề đúng với $n = k + 1$, tức là chứng m
 
 $$3^{k+1} = 3 \cdot 3^k > 3 \cdot k^3 = k^3 + k^3 + \frac{1}{3}k^3 + \frac{2}{3}k^3 > k^3 + 3k^2 + \frac{1}{3} \cdot 3 \cdot 3 \cdot k + \frac{2}{3} \cdot 3 \cdot 3 \cdot 3 > k^3 + 3k^2 + 3k + 1 = (k+1)^3.$$
 
-Vậy mệnh đề đúng với mọi $n \in \mathbb{N}, n > 3$. Do đó nếu được giải nhất, ta sẽ chọn $n = 3$, khi đó sẽ được số tiền lớn nhất là $\sqrt[3]{3} \cdot 10^3\$$.
+Vậy mệnh đề đúng với mọi $n \in \mathbb{N}, n > 3$. Do đó nếu được giải nhất, ta sẽ chọn $n = 3$, khi đó sẽ được số tiền lớn nhất là $\sqrt[3]{3} \cdot 10^3\text{\$}$.
 
 **Nhận xét.** Khen ngợi em *Trần Duy Quân*, 11T1, THPT chuyên Nguyễn Bỉnh Khiêm, **Vĩnh Long** có lời giải đúng cho bài này.
 

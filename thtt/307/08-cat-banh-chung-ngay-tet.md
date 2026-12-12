@@ -49,12 +49,14 @@ L_n &= L_{n-1} + n = L_{n-2} + (n - 1) + n \\
 $S_n$ chính là tổng của $n$ số tự nhiên đầu tiên và ta đã biết công thức $S_n = \dfrac{n(n + 1)}{2}$.
 
 Đối với các bạn học sinh THCS, ta có thể dùng mẹo mà "Ông vua Toán học" Gauss đã dùng khi mới có 9 tuổi, để tính tổng $S_n$ như sau:
+
 $$\begin{aligned}
 S_n &= 1 + 2 + 3 + \dots + (n - 1) + n \\
-+ \quad S_n &= n + (n - 1) + (n - 2) + \dots + 2 + 1 \\
+{}+ \quad S_n &= n + (n - 1) + (n - 2) + \dots + 2 + 1 \\
 \hline
 2S_n &= (n + 1) + (n + 1) + (n + 1) + \dots + (n + 1) + (n + 1) = (n + 1)n.
 \end{aligned}$$
+
 Do đó $S_n = \dfrac{n(n + 1)}{2}$.
 
 Thay vào $(1)$ ta có:
