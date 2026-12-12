@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" width="280" height="240">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(198,40,40,0.12); stroke: #c62828; stroke-width: 1.5; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="280" height="240" fill="#ffffff"/>
+
+  <!-- S=(115,24), A=(45,205), B=(185,205), C=(245,148), D=(105,148) -->
+  <polyline points="45,205 185,205 245,148" class="line"/>
+  <polyline points="45,205 105,148 245,148" class="dash"/>
+  <line x1="115" y1="24" x2="45" y2="205" class="line"/>
+  <line x1="115" y1="24" x2="185" y2="205" class="line"/>
+  <line x1="115" y1="24" x2="245" y2="148" class="line"/>
+  <line x1="115" y1="24" x2="105" y2="148" class="dash"/>
+  <!-- Diagonals AC, BD intersect at O=(145,176.5) -->
+  <line x1="45" y1="205" x2="245" y2="148" class="dash"/>
+  <line x1="185" y1="205" x2="105" y2="148" class="dash"/>
+  <line x1="115" y1="24" x2="145" y2="176.5" class="dash"/>
+  <!-- M on AB (x=2/3): (138,205), N on AD: (85,167), P on SD: (108,106), Q on SB: (162,145), R on SC: (158,65) -->
+  <polygon points="138,205 85,167 108,106 158,65 162,145" class="shade"/>
+  <line x1="108" y1="106" x2="162" y2="145" class="dash"/>
+  <text x="112" y="18" class="lbl">S</text>
+  <text x="32" y="216" class="lbl">A</text>
+  <text x="188" y="218" class="lbl">B</text>
+  <text x="250" y="150" class="lbl">C</text>
+  <text x="88" y="148" class="lbl">D</text>
+  <text x="133" y="222" class="lbl">M</text>
+  <text x="68" y="168" class="lbl">N</text>
+  <text x="94" y="102" class="lbl">P</text>
+  <text x="167" y="144" class="lbl">Q</text>
+  <text x="162" y="62" class="lbl">R</text>
+  <text x="148" y="182" class="lbl-sm">O</text>
+  <text x="115" y="192" class="lbl-sm">E</text>
+  <text x="135" y="120" class="lbl-sm">F</text>
+
+</svg>

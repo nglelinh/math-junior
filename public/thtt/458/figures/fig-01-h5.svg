@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195" width="260" height="195">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="260" height="195" fill="#ffffff"/>
+
+  <line x1="40" y1="165" x2="235" y2="165" class="line"/>
+  <line x1="40" y1="165" x2="105" y2="25" class="line"/>
+  <!-- B=(155,165), C=(76,88), H=(112,123) -->
+  <!-- B'=(205,165), C'=(91,55), H'=(142,104) -->
+  <line x1="155" y1="165" x2="76" y2="88" class="line"/>
+  <line x1="205" y1="165" x2="91" y2="55" class="line"/>
+  <line x1="40" y1="165" x2="142" y2="104" class="accent"/>
+  <text x="26" y="170" class="lbl">A</text>
+  <text x="150" y="182" class="lbl">B</text>
+  <text x="200" y="182" class="lbl">B&#x2032;</text>
+  <text x="235" y="160" class="lbl">x</text>
+  <text x="60" y="92" class="lbl">C</text>
+  <text x="74" y="56" class="lbl">C&#x2032;</text>
+  <text x="108" y="26" class="lbl">y</text>
+  <text x="105" y="138" class="lbl">H</text>
+  <text x="148" y="102" class="lbl">H&#x2032;</text>
+
+</svg>

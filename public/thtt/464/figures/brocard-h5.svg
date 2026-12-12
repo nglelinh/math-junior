@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" width="300" height="230">
+  <style>
+    .line { stroke: #1f2937; stroke-width: 1.3; fill: none; }
+    .circ { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .aux { stroke: #dc2626; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; font-style: italic; fill: #111827; }
+  </style>
+  <!-- I(35,155), B(105,155), S(145,155), D(180,155), C(255,155), A(145,40) -->
+  <line x1="35" y1="155" x2="255" y2="155" class="line"/>
+  <polygon points="145,40 105,155 255,155" class="line"/>
+  <line x1="145" y1="40" x2="145" y2="155" class="line"/>
+  <line x1="145" y1="40" x2="180" y2="155" class="line"/>
+  <!-- Circle diameter BC: center D(180,155), r=75 -->
+  <circle cx="180" cy="155" r="75" class="circ"/>
+  <!-- Circle diameter AD: center (162.5,97.5), r=60 -->
+  <circle cx="162.5" cy="97.5" r="60" class="circ"/>
+  <!-- Radical axis PQ through I, P, H, Q -->
+  <line x1="35" y1="155" x2="225" y2="85" class="aux"/>
+  <text x="140" y="30" class="lbl">A</text>
+  <text x="95" y="172" class="lbl">B</text>
+  <text x="260" y="160" class="lbl">C</text>
+  <text x="140" y="172" class="lbl">S</text>
+  <text x="176" y="172" class="lbl">D</text>
+  <text x="22" y="160" class="lbl">I</text>
+  <text x="152" y="122" class="lbl">H</text>
+  <text x="108" y="138" class="lbl">P</text>
+  <text x="226" y="84" class="lbl">Q</text>
+  <text x="112" y="102" class="lbl">E</text>
+  <text x="175" y="72" class="lbl">F</text>
+</svg>

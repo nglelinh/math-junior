@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <style>
+    .line { stroke: #1f2937; stroke-width: 1.3; fill: none; }
+    .circ { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .aux { stroke: #dc2626; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; font-style: italic; fill: #111827; }
+  </style>
+  <!-- N(25,130), B(115,130), D(158,130), O(190,130), C(265,130), A(158,30) -->
+  <line x1="25" y1="130" x2="265" y2="130" class="line"/>
+  <polygon points="158,30 115,130 265,130" class="line"/>
+  <line x1="158" y1="30" x2="158" y2="130" class="line"/>
+  <circle cx="190" cy="130" r="75" class="circ"/>
+  <line x1="25" y1="130" x2="188" y2="57" class="aux"/>
+  <line x1="115" y1="130" x2="188" y2="57" class="line"/>
+  <line x1="265" y1="130" x2="140" y2="73" class="line"/>
+  <text x="154" y="22" class="lbl">A</text>
+  <text x="108" y="146" class="lbl">B</text>
+  <text x="270" y="135" class="lbl">C</text>
+  <text x="154" y="146" class="lbl">D</text>
+  <text x="186" y="146" class="lbl">O</text>
+  <text x="12" y="135" class="lbl">N</text>
+  <text x="128" y="70" class="lbl">M</text>
+  <text x="190" y="52" class="lbl">F</text>
+  <text x="163" y="92" class="lbl">E</text>
+</svg>

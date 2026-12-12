@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230">
+  <style>
+    .w { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .r { stroke: #0284c7; stroke-width: 1.3; fill: #fff; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+  </style>
+  <!-- Top: folded triangle mesh -->
+  <line x1="90" y1="88" x2="290" y2="88" class="w"/>
+  <polyline points="90,88 190,15 290,88" class="w"/>
+  <polyline points="140,88 190,52 240,88" class="w"/>
+  <line x1="140" y1="52" x2="240" y2="52" class="w"/>
+  <line x1="140" y1="52" x2="140" y2="88" class="w"/>
+  <line x1="240" y1="52" x2="240" y2="88" class="w"/>
+  <line x1="165" y1="70" x2="215" y2="70" class="w"/>
+  <line x1="165" y1="70" x2="165" y2="88" class="w"/>
+  <line x1="215" y1="70" x2="215" y2="88" class="w"/>
+  <text x="76" y="92" class="lbl">A</text>
+  <text x="295" y="92" class="lbl">B</text>
+
+  <!-- Bottom: equivalent ladder -->
+  <line x1="30" y1="135" x2="335" y2="135" class="w"/>
+  <line x1="335" y1="135" x2="365" y2="135" class="w" stroke-dasharray="4,3"/>
+  <line x1="30" y1="205" x2="335" y2="205" class="w"/>
+  <line x1="335" y1="205" x2="365" y2="205" class="w" stroke-dasharray="4,3"/>
+  <rect x="48" y="129" width="28" height="12" class="r"/>
+  <rect x="115" y="129" width="28" height="12" class="r"/>
+  <rect x="180" y="129" width="28" height="12" class="r"/>
+  <rect x="245" y="129" width="28" height="12" class="r"/>
+  <!-- vertical rungs -->
+  <line x1="95" y1="135" x2="95" y2="205" class="w"/>
+  <rect x="89" y="156" width="12" height="28" class="r"/>
+  <line x1="160" y1="135" x2="160" y2="205" class="w"/>
+  <rect x="154" y="156" width="12" height="28" class="r"/>
+  <line x1="225" y1="135" x2="225" y2="205" class="w"/>
+  <rect x="219" y="156" width="12" height="28" class="r"/>
+  <line x1="290" y1="135" x2="290" y2="205" class="w"/>
+  <rect x="284" y="156" width="12" height="28" class="r"/>
+  <text x="22" y="130" class="lbl">A</text>
+  <text x="22" y="200" class="lbl">B</text>
+  <text x="90" y="125" class="lbl">A′</text>
+  <text x="90" y="220" class="lbl">B′</text>
+  <text x="53" y="123" class="lbl">r/2</text>
+  <text x="125" y="123" class="lbl">r</text>
+  <text x="190" y="123" class="lbl">r</text>
+  <text x="255" y="123" class="lbl">r</text>
+  <text x="106" y="174" class="lbl">r/4</text>
+  <text x="171" y="174" class="lbl">r/4</text>
+  <text x="236" y="174" class="lbl">r/4</text>
+  <text x="301" y="174" class="lbl">r/4</text>
+</svg>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 20 220 200" width="100%" height="auto">
+  <style>
+    .line { stroke: #1a2332; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #2b4c7e; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #5a6b82; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+    .circ { stroke: #1e6091; stroke-width: 1.3; fill: none; }
+    .circ2 { stroke: #9b2226; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1a2332; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2332; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #1a2332; }
+    .lbl-num { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #1a2332; }
+  </style>
+  <polygon points="65.0,120.0 107.5,46.4 192.5,46.4 235.0,120.0 192.5,193.6 107.5,193.6" class="line"/>
+  <line x1="65.0" y1="120.0" x2="235.0" y2="120.0" class="thin"/>
+  <line x1="107.5" y1="46.4" x2="192.5" y2="193.6" class="thin"/>
+  <line x1="192.5" y1="46.4" x2="107.5" y2="193.6" class="thin"/>
+  <line x1="107.5" y1="95.5" x2="86.3" y2="83.2" class="thin"/>
+  <line x1="107.5" y1="95.5" x2="128.8" y2="83.2" class="thin"/>
+  <line x1="107.5" y1="95.5" x2="107.5" y2="120.0" class="thin"/>
+  <circle cx="65.0" cy="120.0" r="2.0" class="pt"/>
+  <circle cx="107.5" cy="46.4" r="2.0" class="pt"/>
+  <circle cx="192.5" cy="46.4" r="2.0" class="pt"/>
+  <circle cx="235.0" cy="120.0" r="2.0" class="pt"/>
+  <circle cx="192.5" cy="193.6" r="2.0" class="pt"/>
+  <circle cx="107.5" cy="193.6" r="2.0" class="pt"/>
+  <circle cx="150.0" cy="120.0" r="2.0" class="pt"/>
+  <circle cx="107.5" cy="95.5" r="2.0" class="pt"/>
+  <circle cx="86.3" cy="83.2" r="2.0" class="pt"/>
+  <circle cx="128.8" cy="83.2" r="2.0" class="pt"/>
+  <circle cx="107.5" cy="120.0" r="2.0" class="pt"/>
+  <text x="49.0" y="125.0" class="lbl">A</text>
+  <text x="99.5" y="38.4" class="lbl">B</text>
+  <text x="194.5" y="38.4" class="lbl">C</text>
+  <text x="243.0" y="125.0" class="lbl">D</text>
+  <text x="196.5" y="208.6" class="lbl">E</text>
+  <text x="95.5" y="208.6" class="lbl">F</text>
+  <text x="156.0" y="116.0" class="lbl">O</text>
+  <text x="102.5" y="88.5" class="lbl">G</text>
+  <text x="70.3" y="81.2" class="lbl">M</text>
+  <text x="132.8" y="79.2" class="lbl">N</text>
+  <text x="102.5" y="134.0" class="lbl">P</text>
+</svg>

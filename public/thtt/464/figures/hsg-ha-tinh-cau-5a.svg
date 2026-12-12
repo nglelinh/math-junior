@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 130" width="280" height="130">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1f2937; }
+    .txt { font-family: "Times New Roman", serif; font-size: 12px; fill: #111827; text-anchor: middle; }
+  </style>
+  <!-- 12x5 rectangle scaled 20px/unit: 240x100 at (20,15) -->
+  <!-- Top strip: 4 rectangles of 3x2 (height 40, width 60 each) -->
+  <!-- Bottom strip: 6 rectangles of 2x3 (height 60, width 40 each) -->
+  <rect x="20" y="15" width="240" height="100" class="line"/>
+  <line x1="20" y1="55" x2="260" y2="55" class="line"/>
+  <line x1="80" y1="15" x2="80" y2="55" class="line"/>
+  <line x1="140" y1="15" x2="140" y2="55" class="line"/>
+  <line x1="200" y1="15" x2="200" y2="55" class="line"/>
+  <line x1="60" y1="55" x2="60" y2="115" class="line"/>
+  <line x1="100" y1="55" x2="100" y2="115" class="line"/>
+  <line x1="140" y1="55" x2="140" y2="115" class="line"/>
+  <line x1="180" y1="55" x2="180" y2="115" class="line"/>
+  <line x1="220" y1="55" x2="220" y2="115" class="line"/>
+  <text x="50" y="40" class="txt">3×2</text>
+  <text x="110" y="40" class="txt">3×2</text>
+  <text x="170" y="40" class="txt">3×2</text>
+  <text x="230" y="40" class="txt">3×2</text>
+  <text x="40" y="90" class="txt">2×3</text>
+  <text x="80" y="90" class="txt">2×3</text>
+  <text x="120" y="90" class="txt">2×3</text>
+  <text x="160" y="90" class="txt">2×3</text>
+  <text x="200" y="90" class="txt">2×3</text>
+  <text x="240" y="90" class="txt">2×3</text>
+</svg>

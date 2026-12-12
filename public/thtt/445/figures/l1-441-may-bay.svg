@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.7; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.6; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1a2a44"/>
+    </marker>
+  </defs>
+  <circle cx="115" cy="110" r="85" class="red"/>
+  <circle cx="115" cy="110" r="40" class="red"/>
+  <line x1="115" y1="110" x2="115" y2="195" class="thin"/>
+  <line x1="115" y1="110" x2="138" y2="77" class="thin"/>
+  <line x1="115" y1="110" x2="200" y2="110" class="dash"/>
+  <line x1="138" y1="77" x2="200" y2="110" class="line"/>
+  <line x1="200" y1="110" x2="173" y2="95.5" stroke="#1a2a44" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="200" y1="110" x2="200" y2="145" stroke="#1a2a44" stroke-width="1.8" marker-end="url(#arr)"/>
+  <circle cx="115" cy="110" r="2.2" class="dot"/>
+  <circle cx="138" cy="77" r="2.2" class="dot"/>
+  <circle cx="200" cy="110" r="2.5" class="dot"/>
+  <text x="100" y="114" class="lbl">O</text>
+  <text x="120" y="92" class="lbl">r</text>
+  <text x="100" y="160" class="lbl">R</text>
+  <text x="142" y="72" class="lbl">A</text>
+  <text x="206" y="114" class="lbl">B</text>
+  <text x="174" y="84" class="lbl">T&#8322;</text>
+  <text x="206" y="146" class="lbl">F</text>
+  <text x="215" y="150" class="txt">c</text>
+  <text x="166" y="108" class="lbl">&#946;</text>
+
+</svg>

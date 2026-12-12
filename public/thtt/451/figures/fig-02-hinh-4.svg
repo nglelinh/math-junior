@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 215" width="310" height="215">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1b2a4a; }
+  .roman { font-style: normal; }
+  .line { stroke: #1d6fa5; stroke-width: 1.5; fill: none; }
+  .aux { stroke: #5a9bd4; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #6b7b8c; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83254; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1b2a4a; }
+</style>
+<line x1="165.0" y1="25.0" x2="40.0" y2="185.0" class="line"/>
+<line x1="40.0" y1="185.0" x2="275.0" y2="185.0" class="line"/>
+<line x1="275.0" y1="185.0" x2="165.0" y2="25.0" class="line"/>
+<line x1="165.0" y1="25.0" x2="152.8" y2="185.0" class="line"/>
+<line x1="40.0" y1="185.0" x2="210.2" y2="90.7" class="line"/>
+<line x1="275.0" y1="185.0" x2="111.2" y2="93.8" class="line"/>
+<line x1="152.8" y1="185.0" x2="111.2" y2="93.8" class="line"/>
+<line x1="152.8" y1="185.0" x2="210.2" y2="90.7" class="line"/>
+<line x1="165.0" y1="25.0" x2="114.2" y2="185.0" class="line"/>
+<line x1="165.0" y1="25.0" x2="192.4" y2="185.0" class="line"/>
+<circle cx="165.0" cy="25.0" r="2.3" class="pt"/>
+<circle cx="40.0" cy="185.0" r="2.3" class="pt"/>
+<circle cx="275.0" cy="185.0" r="2.3" class="pt"/>
+<circle cx="152.8" cy="185.0" r="2.3" class="pt"/>
+<circle cx="210.2" cy="90.7" r="2.3" class="pt"/>
+<circle cx="111.2" cy="93.8" r="2.3" class="pt"/>
+<circle cx="157.8" cy="119.7" r="2.3" class="pt"/>
+<circle cx="130.1" cy="135.1" r="2.3" class="pt"/>
+<circle cx="183.7" cy="134.2" r="2.3" class="pt"/>
+<circle cx="114.2" cy="185.0" r="2.3" class="pt"/>
+<circle cx="192.4" cy="185.0" r="2.3" class="pt"/>
+<text x="161.0" y="17.0">A</text>
+<text x="25.0" y="190.0">B</text>
+<text x="281.0" y="190.0">C</text>
+<text x="147.8" y="200.0">H</text>
+<text x="108.2" y="200.0">E</text>
+<text x="189.4" y="200.0">F</text>
+<text x="96.2" y="91.8">N</text>
+<text x="216.2" y="88.7">M</text>
+<text x="153.8" y="134.7">G</text>
+<text x="115.1" y="139.1">P</text>
+<text x="189.7" y="138.2">Q</text>
+</svg>

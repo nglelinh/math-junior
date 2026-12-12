@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 130" width="280" height="130">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .pt { fill: #1f2937; }
+  </style>
+  <!-- 12x5 rectangle divided into 9 regions of diameter <= sqrt(13) -->
+  <rect x="20" y="15" width="240" height="100" class="line"/>
+  <!-- Top vertical dividers at x=3,6,9 => px 80,140,200 down to y=2 => px 55 -->
+  <line x1="80" y1="15" x2="80" y2="55" class="line"/>
+  <line x1="140" y1="15" x2="140" y2="55" class="line"/>
+  <line x1="200" y1="15" x2="200" y2="55" class="line"/>
+  <!-- Zigzag boundary connecting (20,55)-(40,75)-(60,55)-(80,55)-(100,75)-(120,75)-(140,55)-(160,75)-(180,75)-(200,55)-(220,75)-(240,75)-(260,55) -->
+  <polyline points="20,55 40,75 60,55 80,55 100,75 120,75 140,55 160,75 180,75 200,55 220,75 240,75 260,55" class="line"/>
+  <!-- Bottom vertical dividers down from valleys at x=40,100,160,220 -->
+  <line x1="40" y1="75" x2="40" y2="115" class="line"/>
+  <line x1="100" y1="75" x2="100" y2="115" class="line"/>
+  <line x1="160" y1="75" x2="160" y2="115" class="line"/>
+  <line x1="220" y1="75" x2="220" y2="115" class="line"/>
+</svg>

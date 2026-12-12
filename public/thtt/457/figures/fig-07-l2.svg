@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 175" width="320" height="175">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(198,40,40,0.12); stroke: #c62828; stroke-width: 1.5; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="320" height="175" fill="#ffffff"/>
+
+  <line x1="40" y1="35" x2="285" y2="35" class="line"/>
+  <line x1="40" y1="135" x2="285" y2="135" class="line"/>
+  <!-- Width W -->
+  <line x1="58" y1="35" x2="58" y2="135" class="thin"/>
+  <text x="38" y="90" class="lbl">W</text>
+  <!-- A=(105,35), B=(195,135) -->
+  <line x1="105" y1="35" x2="195" y2="135" class="dash"/>
+  <path d="M 105,35 Q 245,65 195,135" class="accent"/>
+  <!-- v_n arrow -->
+  <line x1="80" y1="105" x2="112" y2="105" class="accent"/>
+  <polygon points="112,105 104,101 104,109" fill="#c62828"/>
+  <text x="86" y="98" class="lbl-sm">v&#x2099;</text>
+  <!-- v_c arrows along curve -->
+  <line x1="105" y1="35" x2="140" y2="74" class="line"/>
+  <text x="112" y="65" class="lbl-sm">v&#x1D9C;</text>
+  <line x1="186" y1="68" x2="191" y2="95" class="line"/>
+  <text x="166" y="84" class="lbl-sm">v&#x1D9C;</text>
+  <!-- Angle theta_0 at B -->
+  <path d="M 180,120 A 20,20 0 0,0 175,135" class="thin"/>
+  <text x="155" y="128" class="lbl-sm">&#x03B8;&#x2080;</text>
+  <text x="100" y="25" class="lbl">A</text>
+  <text x="190" y="154" class="lbl">B</text>
+
+</svg>

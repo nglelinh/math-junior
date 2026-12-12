@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 175" width="340" height="175">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.7; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.6; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <line x1="18" y1="145" x2="325" y2="145" class="line"/>
+  <circle cx="272" cy="115" r="36" class="accent"/>
+  <circle cx="272" cy="132" r="22" class="accent"/>
+  <circle cx="192" cy="84" r="64" class="accent"/>
+  <circle cx="192" cy="116" r="36" class="accent"/>
+  <circle cx="130" cy="131" r="18" class="accent"/>
+  <circle cx="130" cy="139" r="11" class="accent"/>
+  <line x1="25" y1="145" x2="290" y2="75" class="thin"/>
+  <line x1="25" y1="145" x2="292" y2="108" class="thin"/>
+  <text x="234" y="42" class="lbl">&#969;&#8322;</text>
+  <text x="218" y="96" class="lbl">&#947;&#8322;</text>
+  <text x="308" y="95" class="lbl">&#969;&#8321;</text>
+  <text x="288" y="136" class="lbl">&#947;&#8321;</text>
+  <text x="104" y="122" class="lbl">&#969;&#8323;</text>
+  <text x="115" y="162" class="lbl">B&#8323;</text>
+  <text x="136" y="162" class="lbl">A&#8323;</text>
+  <text x="155" y="162" class="lbl">B&#8322;</text>
+  <text x="210" y="162" class="lbl">A&#8322;</text>
+  <text x="242" y="162" class="lbl">B&#8321;</text>
+  <text x="292" y="162" class="lbl">A&#8321;</text>
+
+</svg>

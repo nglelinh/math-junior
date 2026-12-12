@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1b2a4a; }
+  .roman { font-style: normal; }
+  .line { stroke: #1d6fa5; stroke-width: 1.5; fill: none; }
+  .aux { stroke: #5a9bd4; stroke-width: 1.2; fill: none; }
+  .dash { stroke: #6b7b8c; stroke-width: 1.1; stroke-dasharray: 4,3; fill: none; }
+  .red { stroke: #b83254; stroke-width: 1.5; fill: none; }
+  .pt { fill: #1b2a4a; }
+</style>
+<line x1="155.0" y1="28.0" x2="45.0" y2="175.0" class="red"/>
+<line x1="45.0" y1="175.0" x2="255.0" y2="175.0" class="red"/>
+<line x1="255.0" y1="175.0" x2="155.0" y2="28.0" class="red"/>
+<line x1="155.0" y1="28.0" x2="143.6" y2="175.0" class="red"/>
+<line x1="45.0" y1="175.0" x2="197.6" y2="90.6" class="red"/>
+<line x1="255.0" y1="175.0" x2="104.9" y2="95.0" class="red"/>
+<circle cx="155.0" cy="28.0" r="2.3" class="pt"/>
+<circle cx="45.0" cy="175.0" r="2.3" class="pt"/>
+<circle cx="255.0" cy="175.0" r="2.3" class="pt"/>
+<circle cx="148.0" cy="118.0" r="2.3" class="pt"/>
+<circle cx="143.6" cy="175.0" r="2.3" class="pt"/>
+<circle cx="197.6" cy="90.6" r="2.3" class="pt"/>
+<circle cx="104.9" cy="95.0" r="2.3" class="pt"/>
+<text x="151.0" y="20.0">A</text>
+<text x="31.0" y="180.0">B</text>
+<text x="261.0" y="180.0">C</text>
+<text x="138.6" y="190.0">D</text>
+<text x="203.6" y="88.6">E</text>
+<text x="89.9" y="93.0">F</text>
+<text x="154.0" y="130.0">K</text>
+</svg>

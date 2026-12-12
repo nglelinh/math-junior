@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 175" width="290" height="175">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="290" height="175" fill="#ffffff"/>
+
+  <circle cx="80" cy="95" r="32" class="line"/>
+  <circle cx="195" cy="95" r="56" class="line"/>
+  <line x1="80" y1="95" x2="195" y2="95" class="line"/>
+  <!-- Outer tangent MP: M=(73,64), P=(182,40) -->
+  <line x1="65" y1="66" x2="195" y2="37" class="accent"/>
+  <!-- Inner tangent NQ: N=(98,121), Q=(150,61) -->
+  <line x1="90" y1="130" x2="160" y2="50" class="accent"/>
+  <!-- MN and PQ -->
+  <line x1="73" y1="64" x2="98" y2="121" class="thin"/>
+  <line x1="182" y1="40" x2="150" y2="61" class="thin"/>
+  <text x="64" y="102" class="lbl-sm">O&#x2081;</text>
+  <text x="200" y="102" class="lbl-sm">O&#x2082;</text>
+  <text x="66" y="56" class="lbl">M</text>
+  <text x="178" y="32" class="lbl">P</text>
+  <text x="102" y="132" class="lbl">N</text>
+  <text x="136" y="64" class="lbl">Q</text>
+
+</svg>

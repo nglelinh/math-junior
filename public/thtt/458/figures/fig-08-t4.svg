@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 220" width="270" height="220">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="270" height="220" fill="#ffffff"/>
+
+  <!-- M=(100,98), rM=62; N=(172,135), rN=52 -->
+  <circle cx="100" cy="98" r="62" class="thin"/>
+  <circle cx="172" cy="135" r="52" class="thin"/>
+  <!-- B=(55,142), D=(122,156), C=(212,168), A=(125,45), D1=(182,84), H=(152,120) -->
+  <polygon points="125,45 55,142 212,168" class="line"/>
+  <line x1="100" y1="98" x2="172" y2="135" class="line"/>
+  <line x1="122" y1="156" x2="182" y2="84" class="line"/>
+  <line x1="55" y1="142" x2="182" y2="84" class="thin"/>
+  <line x1="212" y1="168" x2="182" y2="84" class="thin"/>
+  <!-- E mid BD=(88.5,149), F mid DC=(167,162) -->
+  <line x1="88.5" y1="149" x2="152" y2="120" class="accent"/>
+  <line x1="167" y1="162" x2="152" y2="120" class="accent"/>
+  <text x="122" y="36" class="lbl">A</text>
+  <text x="38" y="150" class="lbl">B</text>
+  <text x="218" y="176" class="lbl">C</text>
+  <text x="115" y="174" class="lbl">D</text>
+  <text x="84" y="168" class="lbl-sm">E</text>
+  <text x="164" y="180" class="lbl-sm">F</text>
+  <text x="86" y="96" class="lbl">M</text>
+  <text x="176" y="140" class="lbl">N</text>
+  <text x="186" y="80" class="lbl">D&#x2081;</text>
+  <text x="146" y="114" class="lbl-sm">H</text>
+
+</svg>

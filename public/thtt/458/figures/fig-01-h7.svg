@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="320" height="210" fill="#ffffff"/>
+
+  <!-- A=(60,175), B=(245,175), C=(175,152), D=(90,45), E=(285,115), F=(187.5,80) -->
+  <!-- J mid DC=(132.5,98.5), K mid CE=(230,133.5), B'=(215,92) -->
+  <polygon points="60,175 175,152 245,175" class="line"/>
+  <polygon points="60,175 90,45 175,152" class="line"/>
+  <polygon points="245,175 285,115 175,152" class="line"/>
+  <line x1="90" y1="45" x2="285" y2="115" class="accent"/>
+  <line x1="60" y1="175" x2="187.5" y2="80" class="thin"/>
+  <line x1="245" y1="175" x2="187.5" y2="80" class="thin"/>
+  <line x1="245" y1="175" x2="215" y2="92" class="line"/>
+  <line x1="175" y1="152" x2="215" y2="92" class="thin"/>
+  <line x1="187.5" y1="80" x2="230" y2="133.5" class="thin"/>
+  <text x="46" y="182" class="lbl">A</text>
+  <text x="248" y="190" class="lbl">B</text>
+  <text x="170" y="170" class="lbl">C</text>
+  <text x="86" y="36" class="lbl">D</text>
+  <text x="290" y="120" class="lbl">E</text>
+  <text x="184" y="70" class="lbl">F</text>
+  <text x="218" y="88" class="lbl">B&#x2032;</text>
+  <text x="124" y="96" class="lbl-sm">J</text>
+  <text x="234" y="132" class="lbl-sm">K</text>
+
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" width="340" height="200">
+  <style>
+    .plane { fill: #f0f9ff; stroke: #0284c7; stroke-width: 1.5; }
+    .line { stroke: #1f2937; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #dc2626; stroke-width: 1.3; fill: none; }
+    .pt { fill: #1f2937; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #111827; }
+  </style>
+  <!-- Plane (P) -->
+  <polygon points="35,175 95,115 305,115 245,175" class="plane"/>
+  <!-- Line AB inside (P) -->
+  <line x1="95" y1="130" x2="210" y2="170" class="line"/>
+  <!-- M(195,28), H(195,148), B(162,153), A(122,139) -->
+  <line x1="195" y1="28" x2="195" y2="148" class="aux"/>
+  <line x1="195" y1="28" x2="162" y2="153" class="line"/>
+  <line x1="162" y1="153" x2="195" y2="148" class="line" stroke-dasharray="4 3"/>
+  <!-- Right angle mark at H -->
+  <polyline points="195,137 185,138.5 185,149.5" class="line" stroke-width="1.1"/>
+  <circle cx="195" cy="28" r="2.6" class="pt"/>
+  <circle cx="195" cy="148" r="2.6" class="pt"/>
+  <circle cx="162" cy="153" r="2.6" class="pt"/>
+  <circle cx="122" cy="139" r="2.6" class="pt"/>
+  <text x="192" y="20" class="lbl">M</text>
+  <text x="203" y="152" class="lbl">H</text>
+  <text x="150" y="169" class="lbl">B</text>
+  <text x="112" y="154" class="lbl">A</text>
+  <text x="58" y="168" class="lbl">P</text>
+</svg>

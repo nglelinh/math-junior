@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.5; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <!-- A(32,225), F(82,225), D(122,225), E(192,225), B(272,225), C(122,135), N(122,26), X(122,190) -->
+  <line x1="32" y1="225" x2="272" y2="225" class="line"/>
+  <line x1="122" y1="26" x2="122" y2="225" class="thin"/>
+  <line x1="32" y1="225" x2="122" y2="135" class="line"/>
+  <line x1="272" y1="225" x2="122" y2="135" class="line"/>
+  <line x1="32" y1="225" x2="122" y2="26" class="red"/>
+  <line x1="272" y1="225" x2="122" y2="26" class="red"/>
+  <line x1="192" y1="225" x2="122" y2="26" class="thin"/>
+  <line x1="82" y1="225" x2="122" y2="26" class="thin"/>
+  <line x1="122" y1="135" x2="192" y2="225" class="thin"/>
+  <line x1="122" y1="135" x2="82" y2="225" class="thin"/>
+  <!-- XE and XF -->
+  <line x1="192" y1="225" x2="62" y2="162" class="accent"/>
+  <line x1="82" y1="225" x2="180" y2="165" class="accent"/>
+  <!-- AL and BK meeting at M(130,210) -->
+  <line x1="32" y1="225" x2="156" y2="205" class="thin"/>
+  <line x1="272" y1="225" x2="108" y2="209" class="thin"/>
+  <text x="118" y="19" class="lbl">N</text>
+  <text x="126" y="132" class="lbl">C</text>
+  <text x="126" y="186" class="lbl">X</text>
+  <text x="20" y="238" class="lbl">A</text>
+  <text x="76" y="238" class="lbl">F</text>
+  <text x="118" y="238" class="lbl">D</text>
+  <text x="188" y="238" class="lbl">E</text>
+  <text x="272" y="238" class="lbl">B</text>
+  <text x="98" y="216" class="lbl">K</text>
+  <text x="158" y="205" class="lbl">L</text>
+  <text x="128" y="220" class="lbl">M</text>
+
+</svg>

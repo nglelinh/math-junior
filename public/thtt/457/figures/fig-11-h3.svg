@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(198,40,40,0.12); stroke: #c62828; stroke-width: 1.5; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="360" height="190" fill="#ffffff"/>
+
+  <polygon points="70.0,16.0 35.8,40.9 48.8,81.1 91.2,81.1 104.2,40.9" class="line"/>
+  <line x1="70.0" y1="16.0" x2="48.8" y2="81.1" class="accent"/>
+  <line x1="70.0" y1="16.0" x2="91.2" y2="81.1" class="accent"/>
+  <polygon points="180.0,16.0 145.8,40.9 158.8,81.1 201.2,81.1 214.2,40.9" class="line"/>
+  <line x1="145.8" y1="40.9" x2="201.2" y2="81.1" class="accent"/>
+  <line x1="145.8" y1="40.9" x2="214.2" y2="40.9" class="accent"/>
+  <polygon points="290.0,16.0 255.8,40.9 268.8,81.1 311.2,81.1 324.2,40.9" class="line"/>
+  <line x1="268.8" y1="81.1" x2="324.2" y2="40.9" class="accent"/>
+  <line x1="268.8" y1="81.1" x2="290.0" y2="16.0" class="accent"/>
+  <polygon points="125.0,104.0 90.8,128.9 103.8,169.1 146.2,169.1 159.2,128.9" class="line"/>
+  <line x1="146.2" y1="169.1" x2="125.0" y2="104.0" class="accent"/>
+  <line x1="146.2" y1="169.1" x2="90.8" y2="128.9" class="accent"/>
+  <polygon points="235.0,104.0 200.8,128.9 213.8,169.1 256.2,169.1 269.2,128.9" class="line"/>
+  <line x1="269.2" y1="128.9" x2="200.8" y2="128.9" class="accent"/>
+  <line x1="269.2" y1="128.9" x2="213.8" y2="169.1" class="accent"/>
+
+</svg>

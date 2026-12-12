@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(198,40,40,0.12); stroke: #c62828; stroke-width: 1.5; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="300" height="240" fill="#ffffff"/>
+
+  <!-- A=(130,30), B=(40,200), C=(265,200) -->
+  <polygon points="130,30 40,200 265,200" class="line"/>
+  <!-- D=(130,200), H=(130,132), E on AB=(94,98), F on AC=(188,103) -->
+  <line x1="130" y1="30" x2="130" y2="200" class="line"/>
+  <line x1="40" y1="200" x2="188" y2="103" class="line"/>
+  <line x1="265" y1="200" x2="94" y2="98" class="line"/>
+  <line x1="94" y1="98" x2="188" y2="103" class="line"/>
+  <line x1="94" y1="98" x2="130" y2="200" class="thin"/>
+  <line x1="188" y1="103" x2="130" y2="200" class="thin"/>
+  <!-- K=(168,200), line KH extended to S=(90,62) -->
+  <line x1="168" y1="200" x2="90" y2="62" class="line"/>
+  <line x1="130" y1="30" x2="90" y2="62" class="line"/>
+  <line x1="90" y1="62" x2="130" y2="200" class="thin"/>
+  <line x1="90" y1="62" x2="130" y2="100" class="thin"/>
+  <!-- MN || AS through H=(130,132): slope AS = (62-30)/(90-130) = -0.8 => M=(110,148), N=(150,116) -->
+  <line x1="110" y1="148" x2="150" y2="116" class="accent"/>
+  <text x="126" y="20" class="lbl">A</text>
+  <text x="25" y="206" class="lbl">B</text>
+  <text x="270" y="206" class="lbl">C</text>
+  <text x="125" y="218" class="lbl">D</text>
+  <text x="164" y="218" class="lbl">K</text>
+  <text x="77" y="102" class="lbl">E</text>
+  <text x="194" y="102" class="lbl">F</text>
+  <text x="135" y="138" class="lbl">H</text>
+  <text x="134" y="96" class="lbl">I</text>
+  <text x="74" y="64" class="lbl">S</text>
+  <text x="97" y="156" class="lbl-sm">M</text>
+  <text x="152" y="114" class="lbl-sm">N</text>
+
+</svg>

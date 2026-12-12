@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 230">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.1; fill: none; }
+    .circ { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+  </style>
+  <circle cx="145.0" cy="140.8" r="66.3" class="circ"/>
+  <polygon points="115.0,25.0 55.0,200.0 295.0,200.0" class="line"/>
+  <line x1="115.0" y1="25.0" x2="115.0" y2="200.0" class="aux"/>
+  <line x1="115.0" y1="81.6" x2="175.0" y2="200.0" class="aux"/>
+  <line x1="24.5" y1="189.5" x2="284.1" y2="84.6" class="line"/>
+  <line x1="55.0" y1="200.0" x2="47.1" y2="180.4" class="aux" stroke-dasharray="3,2"/><line x1="295.0" y1="200.0" x2="253.4" y2="97.0" class="aux" stroke-dasharray="3,2"/><line x1="115.0" y1="138.3" x2="120.1" y2="150.9" class="aux" stroke-dasharray="3,2"/><line x1="115.0" y1="25.0" x2="159.4" y2="135.0" class="aux" stroke-dasharray="3,2"/><line x1="175.0" y1="200.0" x2="150.2" y2="138.7" class="aux" stroke-dasharray="3,2"/><line x1="115.0" y1="81.6" x2="139.8" y2="142.9" class="aux" stroke-dasharray="3,2"/>
+  <circle cx="115.0" cy="25.0" r="2.1" class="pt"/><circle cx="55.0" cy="200.0" r="2.1" class="pt"/><circle cx="295.0" cy="200.0" r="2.1" class="pt"/><circle cx="115.0" cy="138.3" r="2.1" class="pt"/><circle cx="115.0" cy="81.6" r="2.1" class="pt"/><circle cx="175.0" cy="200.0" r="2.1" class="pt"/><circle cx="47.1" cy="180.4" r="2.1" class="pt"/><circle cx="253.4" cy="97.0" r="2.1" class="pt"/><circle cx="120.1" cy="150.9" r="2.1" class="pt"/><circle cx="159.4" cy="135.0" r="2.1" class="pt"/><circle cx="150.2" cy="138.7" r="2.1" class="pt"/><circle cx="139.8" cy="142.9" r="2.1" class="pt"/>
+  <text x="111.0" y="18.0" class="lbl">A</text>
+  <text x="41.0" y="212.0" class="lbl">B</text>
+  <text x="300.0" y="212.0" class="lbl">C</text>
+  <text x="101.0" y="140.3" class="lbl">H</text>
+  <text x="99.0" y="83.6" class="lbl">M</text>
+  <text x="171.0" y="214.0" class="lbl">A′</text>
+  <text x="33.1" y="176.4" class="lbl">I₁</text>
+  <text x="257.4" y="93.0" class="lbl">K₁</text>
+  <text x="114.1" y="165.9" class="lbl">I₂</text>
+  <text x="163.4" y="147.0" class="lbl">K₂</text>
+  <text x="153.2" y="133.7" class="lbl">I</text>
+  <text x="133.8" y="156.9" class="lbl">K</text>
+</svg>

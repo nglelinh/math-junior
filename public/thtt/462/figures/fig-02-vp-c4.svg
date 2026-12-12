@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 235 190" width="235" height="190">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #1a2b4c; font-style: italic; }
+  .lbl { font-style: normal; font-size: 12px; }
+  .solid { stroke: #1a66a8; stroke-width: 1.5; fill: none; }
+  .dashed { stroke: #1a66a8; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+  .aux { stroke: #c0392b; stroke-width: 1.3; fill: none; }
+  .aux-d { stroke: #c0392b; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+  .pt { fill: #1a2b4c; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="135" cy="95" r="64" class="solid"/>
+<line x1="55.0" y1="95.0" x2="199.0" y2="95.0" class="solid"/>
+<line x1="135.0" y1="31.0" x2="135.0" y2="159.0" class="solid"/>
+<line x1="55.0" y1="95.0" x2="135.0" y2="31.0" class="solid"/>
+<line x1="82.0" y1="95.0" x2="135.0" y2="159.0" class="solid"/>
+<line x1="135.0" y1="31.0" x2="71.0" y2="95.0" class="aux"/>
+<line x1="135.0" y1="31.0" x2="199.0" y2="95.0" class="aux"/>
+<line x1="80.0" y1="74.0" x2="71.0" y2="95.0" class="aux"/>
+<circle cx="55.0" cy="95.0" r="2.2" class="pt"/><text x="41.0" y="97.0">A</text>
+<circle cx="71.0" cy="95.0" r="2.2" class="pt"/><text x="63.0" y="110.0">M</text>
+<circle cx="82.0" cy="95.0" r="2.2" class="pt"/><text x="78.0" y="110.0">B</text>
+<circle cx="135.0" cy="95.0" r="2.2" class="pt"/><text x="123.0" y="110.0">C</text>
+<circle cx="199.0" cy="95.0" r="2.2" class="pt"/><text x="203.0" y="110.0">N</text>
+<circle cx="135.0" cy="31.0" r="2.2" class="pt"/><text x="121.0" y="29.0">D</text>
+<circle cx="135.0" cy="159.0" r="2.2" class="pt"/><text x="131.0" y="175.0">E</text>
+<circle cx="80.0" cy="74.0" r="2.2" class="pt"/><text x="68.0" y="68.0">K</text>
+</svg>

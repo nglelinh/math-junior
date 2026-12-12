@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 270" width="380" height="270">
+  <style>
+    .line { fill: none; stroke: #1a237e; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { fill: none; stroke: #1a237e; stroke-width: 1.2; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { fill: none; stroke: #3949ab; stroke-width: 1.0; }
+    .accent { fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: rgba(198,40,40,0.12); stroke: #c62828; stroke-width: 1.5; }
+    .fill-soft { fill: rgba(26,35,126,0.08); stroke: #1a237e; stroke-width: 1.4; }
+    .pt { fill: #1a237e; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect width="380" height="270" fill="#ffffff"/>
+
+  <!-- Top left: Tetrahedron ABCD with O center of BCD -->
+  <polygon points="85,22 25,95 105,140 145,78" class="line"/>
+  <line x1="85" y1="22" x2="105" y2="140" class="line"/>
+  <line x1="25" y1="95" x2="145" y2="78" class="dash"/>
+  <line x1="85" y1="22" x2="88" y2="104" class="accent"/>
+  <line x1="25" y1="95" x2="88" y2="104" class="thin"/>
+  <text x="80" y="16" class="lbl">A</text>
+  <text x="10" y="99" class="lbl">B</text>
+  <text x="102" y="156" class="lbl">C</text>
+  <text x="150" y="82" class="lbl">D</text>
+  <text x="74" y="116" class="lbl-sm">O</text>
+  <text x="48" y="55" class="lbl-sm">I</text>
+  <!-- Top right: Right triangle ABO -->
+  <polygon points="265,30 220,120 265,120" class="line"/>
+  <polyline points="257,120 257,112 265,112" class="thin"/>
+  <text x="263" y="24" class="lbl">A</text>
+  <text x="206" y="125" class="lbl">B</text>
+  <text x="268" y="125" class="lbl">O</text>
+  <text x="225" y="72" class="lbl-sm">2R</text>
+  <text x="252" y="58" class="lbl-sm">&#x03B1;</text>
+  <text x="275" y="80" class="lbl-sm">2&#x221A;6 R / 3</text>
+  <text x="225" y="138" class="lbl-sm">2&#x221A;3 R / 3</text>
+  <!-- Bottom: Force diagram for spheres A and B -->
+  <circle cx="95" cy="195" r="24" class="line"/>
+  <circle cx="62" cy="235" r="24" class="line"/>
+  <line x1="20" y1="259" x2="145" y2="259" class="line"/>
+  <line x1="95" y1="195" x2="95" y2="232" class="accent"/>
+  <line x1="62" y1="235" x2="62" y2="258" class="accent"/>
+  <line x1="62" y1="259" x2="62" y2="238" class="line"/>
+  <text x="98" y="192" class="lbl-sm">A</text>
+  <text x="48" y="238" class="lbl-sm">B</text>
+  <text x="100" y="218" class="lbl-sm">mg</text>
+  <text x="68" y="252" class="lbl-sm">N&#x2082;</text>
+  <!-- Coordinate axes + separated spheres -->
+  <line x1="180" y1="185" x2="180" y2="155" class="line"/>
+  <line x1="180" y1="185" x2="210" y2="185" class="line"/>
+  <text x="172" y="160" class="lbl-sm">y</text>
+  <text x="208" y="196" class="lbl-sm">x</text>
+  <circle cx="290" cy="195" r="24" class="line"/>
+  <circle cx="235" cy="235" r="24" class="line"/>
+  <line x1="195" y1="259" x2="345" y2="259" class="line"/>
+  <line x1="290" y1="195" x2="290" y2="225" class="accent"/>
+  <line x1="274" y1="213" x2="298" y2="186" class="accent"/>
+  <line x1="235" y1="235" x2="235" y2="258" class="accent"/>
+  <text x="294" y="190" class="lbl-sm">A</text>
+  <text x="220" y="238" class="lbl-sm">B</text>
+  <text x="295" y="215" class="lbl-sm">mg</text>
+  <text x="260" y="200" class="lbl-sm">f&#x2081;</text>
+  <text x="298" y="226" class="lbl-sm">N&#x2081;</text>
+
+</svg>

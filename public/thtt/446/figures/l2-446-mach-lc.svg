@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 110" width="240" height="110">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.6; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.5; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <line x1="30" y1="35" x2="72" y2="35" class="line"/>
+  <!-- Inductor coil -->
+  <path d="M 72,35 C 72,22 86,22 86,35 C 86,22 100,22 100,35 C 100,22 114,22 114,35 C 114,22 128,22 128,35 C 128,22 142,22 142,35 C 142,22 156,22 156,35" class="red"/>
+  <line x1="156" y1="35" x2="210" y2="35" class="line"/>
+  <line x1="30" y1="35" x2="30" y2="80" class="line"/>
+  <line x1="210" y1="35" x2="210" y2="80" class="line"/>
+  <!-- Capacitor -->
+  <line x1="30" y1="80" x2="115" y2="80" class="line"/>
+  <line x1="115" y1="68" x2="115" y2="92" stroke="#1a2a44" stroke-width="2.2"/>
+  <line x1="125" y1="68" x2="125" y2="92" stroke="#1a2a44" stroke-width="2.2"/>
+  <line x1="125" y1="80" x2="210" y2="80" class="line"/>
+  <circle cx="30" cy="35" r="2.2" class="dot"/>
+  <circle cx="210" cy="35" r="2.2" class="dot"/>
+  <text x="18" y="30" class="lbl">A</text>
+  <text x="212" y="30" class="lbl">B</text>
+  <text x="110" y="18" class="lbl">L</text>
+  <text x="115" y="106" class="lbl">C</text>
+  <text x="103" y="72" class="txt">&#8722;</text>
+  <text x="129" y="72" class="txt">+</text>
+  <text x="116" y="62" class="lbl">q</text>
+
+</svg>

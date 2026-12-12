@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300" height="210">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.7; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.6; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <!-- A(75,28), B(40,152), C(262,102) -->
+  <!-- Angle bisector AK: dir AB=(-35,124) len 128.8 -> (-0.2717,0.9624); AC=(187,74) len 201.1 -> (0.9298,0.3679) -->
+  <!-- sum=(0.6581, 1.3303) -> unit=(0.4434, 0.8963) -->
+  <polygon points="75,28 40,152 262,102" class="line"/>
+  <line x1="75" y1="28" x2="152" y2="184" class="accent"/>
+  <!-- H projection of B(40,152) on AK: t=( -35*0.4434 + 124*0.8963 )=95.6 -> H=(117.4, 113.7) -->
+  <!-- E projection of C(262,102) on AK: t=(187*0.4434 + 74*0.8963)=149.2 -> E=(141.2, 161.7) -->
+  <!-- K intersection of AK with BC: B+s(222,-50)=A+t(0.4434,0.8963) => s=0.391, t=122.4 => K=(126.9, 132.4) -->
+  <line x1="40" y1="152" x2="117.4" y2="113.7" class="thin"/>
+  <line x1="262" y1="102" x2="141.2" y2="161.7" class="thin"/>
+  <!-- Right angle marks at H and E -->
+  <polyline points="110,117 114,124 121,120" class="thin"/>
+  <polyline points="148,158 144,151 137,155" class="thin"/>
+  <circle cx="117.4" cy="113.7" r="2" class="dot"/>
+  <circle cx="126.9" cy="132.4" r="2" class="dot"/>
+  <circle cx="141.2" cy="161.7" r="2" class="dot"/>
+  <text x="64" y="23" class="lbl">A</text>
+  <text x="26" y="164" class="lbl">B</text>
+  <text x="268" y="106" class="lbl">C</text>
+  <text x="122" y="110" class="lbl">H</text>
+  <text x="112" y="147" class="lbl">K</text>
+  <text x="132" y="178" class="lbl">E</text>
+
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140">
+  <style>
+    .w { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .r { stroke: #0284c7; stroke-width: 1.4; fill: #fff; }
+    .lbl { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+  </style>
+  <line x1="40" y1="30" x2="260" y2="30" class="w"/>
+  <line x1="40" y1="110" x2="260" y2="110" class="w"/>
+  <line x1="175" y1="30" x2="175" y2="110" class="w"/>
+  <line x1="260" y1="30" x2="260" y2="110" class="w"/>
+  <rect x="85" y="23" width="38" height="14" class="r"/>
+  <rect x="85" y="103" width="38" height="14" class="r"/>
+  <rect x="168" y="52" width="14" height="36" class="r"/>
+  <rect x="253" y="52" width="14" height="36" class="r"/>
+  <circle cx="40" cy="30" r="2.5" fill="#0284c7"/>
+  <circle cx="40" cy="110" r="2.5" fill="#0284c7"/>
+  <text x="34" y="22" class="lbl">E</text>
+  <text x="34" y="128" class="lbl">F</text>
+  <text x="170" y="22" class="lbl">A</text>
+  <text x="170" y="128" class="lbl">B</text>
+  <text x="100" y="17" class="lbl">r</text>
+  <text x="98" y="98" class="lbl">3r</text>
+  <text x="188" y="74" class="lbl">2r</text>
+  <text x="273" y="74" class="lbl">R</text>
+</svg>

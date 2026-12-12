@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170">
+<style>
+  .axis { stroke: #334155; stroke-width: 1.1; fill: none; }
+  .lens { stroke: #1e3a5f; stroke-width: 2.2; fill: none; }
+  .ray1 { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+  .ray2 { stroke: #be123c; stroke-width: 1.2; fill: none; }
+  .screen { stroke: #0f766e; stroke-width: 2; fill: none; }
+  .dim { stroke: #64748b; stroke-width: 0.9; stroke-dasharray: 3,2; fill: none; }
+  .lbl { font-family: "Times New Roman", serif; font-size: 13px; font-style: italic; fill: #111827; }
+</style>
+<!-- Optical axis -->
+<line x1="15" y1="85" x2="345" y2="85" class="axis"/>
+<!-- Lens AB (outer) and CD (inner) at x=160 -->
+<line x1="160" y1="22" x2="160" y2="148" class="lens"/>
+<polyline points="155,28 160,22 165,28" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+<polyline points="155,142 160,148 165,142" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+<circle cx="160" cy="53" r="2.2" fill="#1e3a5f"/>
+<circle cx="160" cy="117" r="2.2" fill="#1e3a5f"/>
+<circle cx="160" cy="85" r="2.2" fill="#1e3a5f"/>
+<!-- Source S at (30, 85), S2 at (225, 85), E at (260, 85), S1 at (305, 85) -->
+<circle cx="30" cy="85" r="2.5" fill="#111827"/>
+<circle cx="225" cy="85" r="2.5" fill="#111827"/>
+<circle cx="260" cy="85" r="2.3" fill="#0f766e"/>
+<circle cx="305" cy="85" r="2.5" fill="#111827"/>
+<!-- Outer rays S -> A -> S1 and S -> B -> S1 -->
+<polyline points="30,85 160,22 335,107" class="ray1"/>
+<polyline points="30,85 160,148 335,63" class="ray1"/>
+<!-- Inner rays S -> D -> S2 -> beyond and S -> C -> S2 -> beyond -->
+<polyline points="30,85 160,53 310,127" class="ray2"/>
+<polyline points="30,85 160,117 310,43" class="ray2"/>
+<!-- Screen MN at x=260 (intersection of outer ray A-S1 and inner ray C-S2!) -->
+<!-- Exact intersection of (160,22)-(305,85) and (160,117)-(225,85):
+     y1 = 22 + 63*(x-160)/145; y2 = 117 - 32*(x-160)/65 -> (63/145 + 32/65)(x-160) = 95 => 0.9268*(x-160)=95 => x=262.5, y=66.5 -->
+<line x1="262.5" y1="45" x2="262.5" y2="125" class="screen"/>
+<!-- Dimension lines -->
+<line x1="30" y1="156" x2="160" y2="156" class="dim"/>
+<line x1="160" y1="156" x2="225" y2="156" class="dim"/>
+<line x1="160" y1="16" x2="305" y2="16" class="dim"/>
+<text x="20" y="79" class="lbl">S</text>
+<text x="155" y="16" class="lbl">A</text>
+<text x="155" y="162" class="lbl">B</text>
+<text x="165" y="51" class="lbl">D</text>
+<text x="165" y="128" class="lbl">C</text>
+<text x="147" y="99" class="lbl">O</text>
+<text x="218" y="77" class="lbl">S<tspan dy="3" font-size="9">2</tspan></text>
+<text x="266" y="81" class="lbl">E</text>
+<text x="303" y="101" class="lbl">S<tspan dy="3" font-size="9">1</tspan></text>
+<text x="258" y="40" class="lbl">M</text>
+<text x="258" y="138" class="lbl">N</text>
+<text x="90" y="167" class="lbl">d</text>
+<text x="188" y="167" class="lbl">d<tspan dy="3" font-size="9">2</tspan></text>
+<text x="228" y="13" class="lbl">d<tspan dy="3" font-size="9">1</tspan></text>
+</svg>

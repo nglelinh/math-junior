@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 76">
+<style>
+      .box { stroke: #1e293b; stroke-width: 1.2; fill: #fff; }
+      .ch { font-family: Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+      .cap { font-family: Georgia, serif; font-size: 13px; fill: #334155; text-anchor: middle; }
+    </style>
+<rect x="26.4" y="12.0" width="26" height="26" class="box"/>
+<text x="39.4" y="25.0" class="ch">A</text>
+<rect x="52.4" y="12.0" width="26" height="26" class="box"/>
+<text x="65.4" y="25.0" class="ch">D</text>
+<rect x="26.4" y="38.0" width="26" height="26" class="box"/>
+<text x="39.4" y="51.0" class="ch">B</text>
+<rect x="52.4" y="38.0" width="26" height="26" class="box"/>
+<text x="65.4" y="51.0" class="ch">C</text>
+<rect x="104.8" y="12.0" width="26" height="26" class="box"/>
+<text x="117.8" y="25.0" class="ch">D</text>
+<rect x="130.8" y="12.0" width="26" height="26" class="box"/>
+<text x="143.8" y="25.0" class="ch">C</text>
+<rect x="104.8" y="38.0" width="26" height="26" class="box"/>
+<text x="117.8" y="51.0" class="ch">A</text>
+<rect x="130.8" y="38.0" width="26" height="26" class="box"/>
+<text x="143.8" y="51.0" class="ch">B</text>
+<rect x="183.2" y="12.0" width="26" height="26" class="box"/>
+<text x="196.2" y="25.0" class="ch">C</text>
+<rect x="209.2" y="12.0" width="26" height="26" class="box"/>
+<text x="222.2" y="25.0" class="ch">B</text>
+<rect x="183.2" y="38.0" width="26" height="26" class="box"/>
+<text x="196.2" y="51.0" class="ch">D</text>
+<rect x="209.2" y="38.0" width="26" height="26" class="box"/>
+<text x="222.2" y="51.0" class="ch">A</text>
+<rect x="261.6" y="12.0" width="26" height="26" class="box"/>
+<text x="274.6" y="25.0" class="ch">B</text>
+<rect x="287.6" y="12.0" width="26" height="26" class="box"/>
+<text x="300.6" y="25.0" class="ch">A</text>
+<rect x="261.6" y="38.0" width="26" height="26" class="box"/>
+<text x="274.6" y="51.0" class="ch">C</text>
+<rect x="287.6" y="38.0" width="26" height="26" class="box"/>
+<text x="300.6" y="51.0" class="ch">D</text>
+</svg>

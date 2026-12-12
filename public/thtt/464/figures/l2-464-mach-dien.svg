@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120" width="340" height="120">
+  <style>
+    .wire { stroke: #1f2937; stroke-width: 1.5; fill: none; }
+    .box { fill: #f8fafc; stroke: #dc2626; stroke-width: 1.5; }
+    .meter { fill: #fff; stroke: #2563eb; stroke-width: 1.5; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #111827; text-anchor: middle; }
+  </style>
+  <!-- Main line A - X - M - Y - B -->
+  <line x1="35" y1="35" x2="80" y2="35" class="wire"/>
+  <rect x="80" y="21" width="52" height="28" class="box"/>
+  <line x1="132" y1="35" x2="208" y2="35" class="wire"/>
+  <rect x="208" y="21" width="52" height="28" class="box"/>
+  <line x1="260" y1="35" x2="305" y2="35" class="wire"/>
+  <!-- Voltmeter branches -->
+  <polyline points="55,35 55,90 170,90 170,35" class="wire"/>
+  <polyline points="170,90 285,90 285,35" class="wire"/>
+  <circle cx="112" cy="90" r="14" class="meter"/>
+  <circle cx="228" cy="90" r="14" class="meter"/>
+  <circle cx="35" cy="35" r="2.5" fill="#1f2937"/>
+  <circle cx="170" cy="35" r="2.5" fill="#1f2937"/>
+  <circle cx="305" cy="35" r="2.5" fill="#1f2937"/>
+  <text x="24" y="40" class="lbl">A</text>
+  <text x="317" y="40" class="lbl">B</text>
+  <text x="170" y="25" class="lbl">M</text>
+  <text x="106" y="40" class="lbl">X</text>
+  <text x="234" y="40" class="lbl">Y</text>
+  <text x="112" y="95" class="lbl">V₁</text>
+  <text x="228" y="95" class="lbl">V₂</text>
+</svg>

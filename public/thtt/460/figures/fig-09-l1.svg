@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" width="300" height="140">
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #4a6b8a; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+    .accent { stroke: #c0392b; stroke-width: 1.6; fill: none; }
+    .blue { stroke: #0e7490; stroke-width: 1.4; fill: none; }
+    .pt { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="25.0" y1="65.0" x2="65.0" y2="65.0" class="line"/>
+  <line x1="65.0" y1="52.0" x2="65.0" y2="78.0" class="line"/>
+  <line x1="73.0" y1="52.0" x2="73.0" y2="78.0" class="line"/>
+  <text x="61" y="92" class="lbl">C&#x2081;</text>
+  <line x1="73.0" y1="65.0" x2="110.0" y2="65.0" class="line"/>
+  <line x1="110.0" y1="35.0" x2="110.0" y2="95.0" class="line"/>
+  <line x1="240.0" y1="35.0" x2="240.0" y2="95.0" class="line"/>
+  <line x1="110.0" y1="35.0" x2="145.0" y2="35.0" class="line"/>
+  <path d="M 145,35 C 148,20 157,20 160,35 C 163,20 172,20 175,35 C 178,20 187,20 190,35 C 193,20 202,20 205,35 " class="line"/>
+  <line x1="205.0" y1="35.0" x2="240.0" y2="35.0" class="line"/>
+  <text x="170" y="52" class="lbl">L</text>
+  <line x1="110.0" y1="95.0" x2="142.0" y2="95.0" class="line"/>
+  <circle cx="155" cy="95" r="13" fill="#ffffff" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="150" y="100" class="lbl" style="fill:#c0392b">A</text>
+  <line x1="168.0" y1="95.0" x2="198.0" y2="95.0" class="line"/>
+  <line x1="198.0" y1="82.0" x2="198.0" y2="108.0" class="line"/>
+  <line x1="206.0" y1="82.0" x2="206.0" y2="108.0" class="line"/>
+  <text x="195" y="122" class="lbl">C&#x2082;</text>
+  <line x1="206.0" y1="95.0" x2="240.0" y2="95.0" class="line"/>
+  <line x1="240.0" y1="65.0" x2="275.0" y2="65.0" class="line"/>
+  <circle cx="25.0" cy="65.0" r="2.2" class="pt"/>
+  <text x="11.0" y="69.0" class="lbl">A</text>
+  <circle cx="275.0" cy="65.0" r="2.2" class="pt"/>
+  <text x="281.0" y="69.0" class="lbl">B</text>
+  <circle cx="110.0" cy="65.0" r="2.2" class="pt"/>
+  <circle cx="240.0" cy="65.0" r="2.2" class="pt"/>
+  <text x="90" y="58" class="lbl">i</text>
+  <text x="115" y="28" class="lbl">i&#x2081;</text>
+  <text x="115" y="112" class="lbl">i&#x2082;</text>
+
+</svg>

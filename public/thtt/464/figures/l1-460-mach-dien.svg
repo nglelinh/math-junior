@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120" width="340" height="120">
+  <style>
+    .wire { stroke: #1f2937; stroke-width: 1.5; fill: none; }
+    .cap { stroke: #dc2626; stroke-width: 2; }
+    .coil { stroke: #dc2626; stroke-width: 1.5; fill: none; }
+    .meter { fill: #fff; stroke: #2563eb; stroke-width: 1.5; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #111827; text-anchor: middle; }
+  </style>
+  <!-- Circuit A - C1 - M - (L // (A + C2)) - B -->
+  <line x1="30" y1="60" x2="72" y2="60" class="wire"/>
+  <line x1="72" y1="48" x2="72" y2="72" class="cap"/>
+  <line x1="80" y1="48" x2="80" y2="72" class="cap"/>
+  <line x1="80" y1="60" x2="125" y2="60" class="wire"/>
+  <!-- Upper branch L -->
+  <polyline points="125,60 125,30 165,30" class="wire"/>
+  <path d="M 165 30 Q 173 16 181 30 Q 189 16 197 30 Q 205 16 213 30 Q 221 16 229 30" class="coil"/>
+  <polyline points="229,30 270,30 270,60" class="wire"/>
+  <!-- Lower branch Ammeter A + C2 -->
+  <polyline points="125,60 125,90 160,90" class="wire"/>
+  <circle cx="174" cy="90" r="13" class="meter"/>
+  <line x1="187" y1="90" x2="215" y2="90" class="wire"/>
+  <line x1="215" y1="78" x2="215" y2="102" class="cap"/>
+  <line x1="223" y1="78" x2="223" y2="102" class="cap"/>
+  <polyline points="223,90 270,90 270,60 305,60" class="wire"/>
+  <text x="18" y="65" class="lbl">A</text>
+  <text x="316" y="65" class="lbl">B</text>
+  <text x="76" y="88" class="lbl">C₁</text>
+  <text x="197" y="50" class="lbl">L</text>
+  <text x="174" y="95" class="lbl">A</text>
+  <text x="219" y="116" class="lbl">C₂</text>
+  <text x="104" y="52" class="lbl">i</text>
+  <text x="142" y="24" class="lbl">i₁</text>
+  <text x="142" y="106" class="lbl">i₂</text>
+</svg>

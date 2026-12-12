@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" width="340" height="200">
+
+  <style>
+    .line { stroke: #1a2a44; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #3a5a80; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #4a6b8a; stroke-width: 1.1; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #0d7a8c; stroke-width: 1.7; fill: none; }
+    .red { stroke: #b83232; stroke-width: 1.6; fill: none; }
+    .dot { fill: #1a2a44; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #1a2a44; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a2a44; }
+  </style>
+
+
+  <!-- A(120,30), B(60,155), C(240,75), D(180,102), E(290,165), F(145,58) -->
+  <polygon points="120,30 60,155 240,75" class="line"/>
+  <line x1="120" y1="30" x2="290" y2="165" class="accent"/>
+  <line x1="240" y1="75" x2="290" y2="165" class="line"/>
+  <line x1="60" y1="155" x2="290" y2="165" class="thin"/>
+  <line x1="60" y1="155" x2="160" y2="62" class="accent"/>
+  <circle cx="160" cy="62" r="2" class="dot"/>
+  <circle cx="195" cy="95" r="2" class="dot"/>
+  <text x="110" y="24" class="lbl">A</text>
+  <text x="45" y="162" class="lbl">B</text>
+  <text x="245" y="72" class="lbl">C</text>
+  <text x="193" y="114" class="lbl">D</text>
+  <text x="295" y="172" class="lbl">E</text>
+  <text x="163" y="57" class="lbl">F</text>
+  <text x="86" y="139" class="txt">1</text>
+  <text x="180" y="96" class="txt">1</text>
+  <text x="208" y="96" class="txt">2</text>
+  <text x="272" y="150" class="txt">1</text>
+
+</svg>
