@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 115" width="260" height="115">
+  <style>
+    .l { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-style: italic; font-size: 13px; fill: #0f172a; }
+    .num { font-family: 'Times New Roman', serif; font-size: 11px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- B=(30,90), C=(235,90), A=(105,52), H=(105,90), K=(175,18) -->
+  <polygon points="30,90 105,52 235,90" class="l"/>
+  <line x1="105" y1="52" x2="105" y2="90" class="l"/>
+  <line x1="105" y1="52" x2="195" y2="12" class="l"/>
+  <line x1="235" y1="90" x2="195" y2="12" class="l"/>
+  <polyline points="105,82 113,82 113,90" class="l"/>
+  <circle cx="30" cy="90" r="2" class="pt"/>
+  <circle cx="105" cy="52" r="2" class="pt"/>
+  <circle cx="235" cy="90" r="2" class="pt"/>
+  <circle cx="105" cy="90" r="2" class="pt"/>
+  <circle cx="195" cy="12" r="2" class="pt"/>
+  <text x="18" y="102" class="lbl">B</text>
+  <text x="93" y="47" class="lbl">A</text>
+  <text x="238" y="102" class="lbl">C</text>
+  <text x="100" y="106" class="lbl">H</text>
+  <text x="198" y="14" class="lbl">K</text>
+  <text x="122" y="53" class="num">45°</text>
+</svg>

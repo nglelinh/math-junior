@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 175" width="390" height="175">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux  { stroke: #2563eb; stroke-width: 1.25; fill: none; stroke-dasharray: 4,3; }
+    .hi   { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt   { fill: #1e293b; }
+    .lbl  { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .txt  { font-family: Arial, sans-serif; font-size: 11px; fill: #0f172a; }
+  </style>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <!-- Left: RLC circuit -->
+  <line class="line" x1="18" y1="80" x2="46" y2="80"/>
+  <rect class="line" x="46" y="72" width="38" height="16" fill="#fecaca"/>
+  <line class="line" x1="84" y1="80" x2="104" y2="80"/>
+  <!-- Inductor coils -->
+  <path class="line" d="M 104 80 Q 109 64 114 80 Q 119 64 124 80 Q 129 64 134 80 Q 139 64 144 80"/>
+  <line class="line" x1="144" y1="80" x2="162" y2="80"/>
+  <!-- Variable capacitor -->
+  <line class="line" x1="162" y1="68" x2="162" y2="92"/>
+  <line class="line" x1="170" y1="68" x2="170" y2="92"/>
+  <line class="hi" x1="156" y1="92" x2="177" y2="68" marker-end="url(#arr-r)"/>
+  <line class="line" x1="170" y1="80" x2="196" y2="80"/>
+  <text class="lbl" x="12" y="96">A</text><text class="lbl" x="88" y="96">M</text>
+  <text class="lbl" x="147" y="72">N</text><text class="lbl" x="198" y="85">B</text>
+  <text class="lbl" x="60" y="64">R</text><text class="lbl" x="120" y="60">L</text><text class="lbl" x="160" y="108">C</text>
+
+  <!-- Right: Phasor diagram -->
+  <line class="line" x1="238" y1="68" x2="365" y2="68" marker-end="url(#arr)"/>
+  <line class="hi" x1="238" y1="68" x2="338" y2="68" marker-end="url(#arr-r)"/>
+  <line class="hi" x1="338" y1="68" x2="338" y2="22" marker-end="url(#arr-r)"/>
+  <line class="hi" x1="238" y1="68" x2="338" y2="22" marker-end="url(#arr-r)"/>
+  <line class="line" x1="338" y1="22" x2="338" y2="156" marker-end="url(#arr)"/>
+  <line class="hi" x1="238" y1="68" x2="338" y2="156" marker-end="url(#arr-r)"/>
+  <text class="lbl" x="224" y="72">A</text><text class="lbl" x="344" y="64">M</text>
+  <text class="lbl" x="342" y="20">N</text><text class="lbl" x="342" y="164">B</text>
+  <text class="lbl" x="368" y="72">I</text>
+  <text class="txt" x="282" y="83">U_R</text>
+  <text class="txt" x="272" y="38">U_RL</text>
+  <text class="txt" x="344" y="45">U_L</text>
+  <text class="txt" x="344" y="118">U_C</text>
+  <text class="txt" x="258" y="124">U_AB</text>
+  <text class="lbl" x="322" y="42">α</text>
+  <text class="lbl" x="255" y="80">β</text>
+</svg>

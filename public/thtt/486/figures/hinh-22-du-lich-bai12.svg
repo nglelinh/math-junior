@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .cap { font-style: normal; font-size: 12px; fill: #4a5568; text-anchor: middle; }
+  .main { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #2b6cb0; stroke-width: 1.15; fill: none; stroke-linejoin: round; }
+  .dash { stroke: #4a5568; stroke-width: 1.05; fill: none; stroke-dasharray: 4,3; }
+  .accent { stroke: #c53030; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #2d3748; stroke-width: 1.1; fill: none; }
+  .grid { stroke: #cbd5e0; stroke-width: 0.7; fill: none; }
+  .pt { fill: #1e3a5f; }
+  .bg { fill: #ffffff; }
+</style>
+<rect class="bg" x="0" y="0" width="260" height="225"/>
+<polygon class="main" points="45.0,30.0 215.0,30.0 215.0,200.0 45.0,200.0"/>
+<polygon class="accent" points="75.0,118.0 120.0,185.0 190.0,52.0"/>
+<line class="aux" x1="120.0" y1="185.0" x2="120.0" y2="52.0"/>
+<line class="dash" x1="75.0" y1="118.0" x2="120.0" y2="118.0"/>
+<line class="dash" x1="190.0" y1="52.0" x2="120.0" y2="52.0"/>
+<circle class="pt" cx="45.0" cy="30.0" r="2.3"/>
+<circle class="pt" cx="215.0" cy="30.0" r="2.3"/>
+<circle class="pt" cx="215.0" cy="200.0" r="2.3"/>
+<circle class="pt" cx="45.0" cy="200.0" r="2.3"/>
+<circle class="pt" cx="75.0" cy="118.0" r="2.3"/>
+<circle class="pt" cx="120.0" cy="185.0" r="2.3"/>
+<circle class="pt" cx="190.0" cy="52.0" r="2.3"/>
+<circle class="pt" cx="120.0" cy="92.2" r="2.3"/>
+<circle class="pt" cx="120.0" cy="118.0" r="2.3"/>
+<circle class="pt" cx="120.0" cy="52.0" r="2.3"/>
+<text class="lbl" x="35.0" y="26.0" text-anchor="middle">A</text>
+<text class="lbl" x="225.0" y="26.0" text-anchor="middle">B</text>
+<text class="lbl" x="225.0" y="210.0" text-anchor="middle">C</text>
+<text class="lbl" x="35.0" y="210.0" text-anchor="middle">D</text>
+<text class="lbl" x="63.0" y="122.0" text-anchor="middle">M</text>
+<text class="lbl" x="128.0" y="195.0" text-anchor="middle">N</text>
+<text class="lbl" x="200.0" y="50.0" text-anchor="middle">P</text>
+<text class="lbl" x="110.0" y="86.2" text-anchor="middle">S</text>
+<text class="lbl" x="130.0" y="122.0" text-anchor="middle">H</text>
+<text class="lbl" x="110.0" y="54.0" text-anchor="middle">T</text>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 230" width="290" height="230">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .accent { stroke: #0284c7; stroke-width: 1.9; fill: none; }
+    .crimson { stroke: #be123c; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.6; }
+    .fill-warm { fill: #fef3c7; fill-opacity: 0.55; stroke: #d97706; stroke-width: 1.5; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+    .txt { font-family: Georgia, "Times New Roman", serif; font-size: 13px; fill: #1e293b; }
+    .small { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 12px; fill: #334155; }
+  </style>
+
+  <circle cx="145" cy="115" r="78" class="accent"/>
+  <polygon points="127.3,39.0 87.5,167.7 215.2,148.9 213.5,77.6" class="fill-soft"/>
+  <line x1="127.3" y1="39.0" x2="215.2" y2="148.9" class="crimson"/>
+  <line x1="87.5" y1="167.7" x2="213.5" y2="77.6" class="crimson"/>
+  <circle cx="127.3" cy="39.0" r="2.8" class="pt"/>
+  <circle cx="87.5" cy="167.7" r="2.8" class="pt"/>
+  <circle cx="215.2" cy="148.9" r="2.8" class="pt"/>
+  <circle cx="213.5" cy="77.6" r="2.8" class="pt"/>
+  <circle cx="145.0" cy="115.0" r="2.8" class="pt"/>
+  <text x="119.3" y="31.0" class="lbl">A</text>
+  <text x="71.5" y="177.7" class="lbl">B</text>
+  <text x="223.2" y="158.9" class="lbl">C</text>
+  <text x="221.5" y="73.6" class="lbl">D</text>
+  <text x="151.0" y="129.0" class="lbl">O</text>
+
+</svg>

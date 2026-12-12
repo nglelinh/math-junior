@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 155" width="380" height="155">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <rect width="380" height="155" fill="#ffffff"/>
+  <!-- Outer border -->
+  <rect x="15" y="12" width="350" height="130" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <!-- Vertical divider -->
+  <line x1="65" y1="12" x2="65" y2="142" stroke="#0284c7" stroke-width="1.4"/>
+  <!-- Horizontal dividers -->
+  <line x1="15" y1="45" x2="365" y2="45" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="15" y1="78" x2="365" y2="78" stroke="#0284c7" stroke-width="1.4"/>
+  <!-- Row labels -->
+  <text x="36" y="34" font-family="serif" font-style="italic" font-size="15" fill="#0f172a">x</text>
+  <text x="33" y="67" font-family="serif" font-style="italic" font-size="15" fill="#0f172a">f'</text>
+  <text x="36" y="114" font-family="serif" font-style="italic" font-size="15" fill="#0f172a">f</text>
+  <!-- x values -->
+  <text x="78" y="34" font-family="serif" font-size="14" fill="#0f172a">-∞</text>
+  <text x="210" y="34" font-family="serif" font-size="14" fill="#0f172a">0</text>
+  <text x="330" y="34" font-family="serif" font-size="14" fill="#0f172a">+∞</text>
+  <!-- f' signs -->
+  <text x="142" y="67" font-family="serif" font-size="15" fill="#0f172a">+</text>
+  <text x="210" y="67" font-family="serif" font-size="14" fill="#0f172a">0</text>
+  <text x="278" y="67" font-family="serif" font-size="15" fill="#0f172a">−</text>
+  <!-- f arrows and values -->
+  <text x="78" y="135" font-family="serif" font-size="13" fill="#0f172a">-∞</text>
+  <text x="206" y="96" font-family="serif" font-size="14" font-weight="bold" fill="#0f172a">11</text>
+  <text x="330" y="135" font-family="serif" font-size="13" fill="#0f172a">-∞</text>
+  <line x1="100" y1="128" x2="196" y2="95" stroke="#0284c7" stroke-width="1.6" marker-end="url(#ar)"/>
+  <line x1="230" y1="95" x2="324" y2="128" stroke="#0284c7" stroke-width="1.6" marker-end="url(#ar)"/>
+</svg>

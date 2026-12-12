@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" width="260" height="150">
+  <rect width="260" height="150" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c2185b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-thin { stroke: #c2185b; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-pink { fill: #fce7f3; fill-opacity: 0.5; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+    .sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+
+
+  <!-- Cylinder tilted or horizontal -->
+  <ellipse cx="95" cy="55" rx="14" ry="26" class="fill-soft line"/>
+  <path d="M 95,29 L 215,29 A 14,26 0 0,1 215,81 L 95,81" class="fill-soft line"/>
+  <ellipse cx="215" cy="55" rx="14" ry="26" class="line"/>
+  <!-- Handle wire -->
+  <path d="M 95,55 L 70,55 L 70,95 L 155,95 L 155,110" class="line"/>
+  <rect x="145" y="110" width="20" height="32" rx="4" fill="#475569"/>
+  <!-- Dimension arrows -->
+  <line x1="95" y1="18" x2="215" y2="18" class="thin"/>
+  <text x="140" y="14" class="sm">23 cm</text>
+  <line x1="238" y1="29" x2="238" y2="81" class="thin"/>
+  <text x="220" y="100" class="sm">5 cm</text>
+
+</svg>

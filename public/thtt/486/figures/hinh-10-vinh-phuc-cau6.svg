@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 205" width="340" height="205">
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1a202c; }
+  .lbl { font-style: italic; font-weight: 500; }
+  .cap { font-style: normal; font-size: 12px; fill: #4a5568; text-anchor: middle; }
+  .main { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  .aux { stroke: #2b6cb0; stroke-width: 1.15; fill: none; stroke-linejoin: round; }
+  .dash { stroke: #4a5568; stroke-width: 1.05; fill: none; stroke-dasharray: 4,3; }
+  .accent { stroke: #c53030; stroke-width: 1.5; fill: none; }
+  .axis { stroke: #2d3748; stroke-width: 1.1; fill: none; }
+  .grid { stroke: #cbd5e0; stroke-width: 0.7; fill: none; }
+  .pt { fill: #1e3a5f; }
+  .bg { fill: #ffffff; }
+</style>
+<rect class="bg" x="0" y="0" width="340" height="205"/>
+<line class="main" x1="35.0" y1="30.0" x2="175.0" y2="30.0"/>
+<line class="main" x1="35.0" y1="30.0" x2="35.0" y2="170.0"/>
+<line class="main" x1="35.0" y1="58.0" x2="175.0" y2="58.0"/>
+<line class="main" x1="63.0" y1="30.0" x2="63.0" y2="170.0"/>
+<line class="main" x1="35.0" y1="86.0" x2="175.0" y2="86.0"/>
+<line class="main" x1="91.0" y1="30.0" x2="91.0" y2="170.0"/>
+<line class="main" x1="35.0" y1="114.0" x2="175.0" y2="114.0"/>
+<line class="main" x1="119.0" y1="30.0" x2="119.0" y2="170.0"/>
+<line class="main" x1="35.0" y1="142.0" x2="175.0" y2="142.0"/>
+<line class="main" x1="147.0" y1="30.0" x2="147.0" y2="170.0"/>
+<line class="main" x1="35.0" y1="170.0" x2="175.0" y2="170.0"/>
+<line class="main" x1="175.0" y1="30.0" x2="175.0" y2="170.0"/>
+<text class="cap" x="105.0" y="192.0" text-anchor="middle">Hình 1</text>
+<polygon class="main" style="fill:#ebf8ff;" points="240,68 268,68 268,96 296,96 296,124 240,124"/>
+<line class="main" x1="240.0" y1="96.0" x2="268.0" y2="96.0"/>
+<line class="main" x1="268.0" y1="96.0" x2="268.0" y2="124.0"/>
+<text class="cap" x="268.0" y="192.0" text-anchor="middle">Hình 2</text>
+</svg>

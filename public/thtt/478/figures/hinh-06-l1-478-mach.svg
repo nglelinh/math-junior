@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 110" width="380" height="110">
+<rect width="380" height="110" fill="#ffffff"/>
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-weight: 600; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #0284c7; stroke-width: 2; fill: none; }
+  .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.4; }
+  .pt { fill: #1e293b; }
+</style>
+
+  <line x1="25" y1="55" x2="75" y2="55" class="line"/>
+  <rect x="75" y="45" width="48" height="20" class="line"/>
+  <text x="93" y="37" class="lbl">R</text>
+  <line x1="123" y1="55" x2="160" y2="55" class="line"/>
+  <path d="M160,55 Q167,38 174,55 Q181,38 188,55 Q195,38 202,55 Q209,38 216,55" class="line"/>
+  <text x="178" y="35" class="lbl">L, r</text>
+  <line x1="216" y1="55" x2="275" y2="55" class="line"/>
+  <line x1="275" y1="40" x2="275" y2="70" class="line"/>
+  <line x1="286" y1="40" x2="286" y2="70" class="line"/>
+  <text x="275" y="32" class="lbl">C</text>
+  <line x1="286" y1="55" x2="350" y2="55" class="line"/>
+  <circle cx="25" cy="55" r="3" class="pt"/><text x="18" y="77" class="lbl">A</text>
+  <circle cx="142" cy="55" r="3" class="pt"/><text x="136" y="77" class="lbl">M</text>
+  <circle cx="245" cy="55" r="3" class="pt"/><text x="240" y="77" class="lbl">N</text>
+  <circle cx="350" cy="55" r="3" class="pt"/><text x="345" y="77" class="lbl">B</text>
+
+</svg>

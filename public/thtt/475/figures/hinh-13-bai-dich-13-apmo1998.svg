@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 205" width="300" height="205">
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.4; fill: none; }
+    .aux { stroke: #c0392b; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #1a252f; }
+    .pt { fill: #1a252f; }
+  </style>
+  <!-- A=(168,26), D=(168,146), B=(40,146), C=(235,146) -->
+  <!-- Line EF through D=(168,146) with slope -0.65: E=(112,182), F=(262,85) -->
+  <polygon points="168,26 40,146 235,146" class="line"/>
+  <line x1="168" y1="26" x2="168" y2="146" class="line"/>
+  <line x1="112" y1="182" x2="262" y2="85" class="line"/>
+  <line x1="168" y1="26" x2="112" y2="182" class="line"/>
+  <line x1="40" y1="146" x2="112" y2="182" class="line"/>
+  <line x1="168" y1="26" x2="262" y2="85" class="line"/>
+  <line x1="235" y1="146" x2="262" y2="85" class="line"/>
+  <!-- M midpt BC=(137.5, 146), N midpt EF=(187, 133.5) -->
+  <line x1="168" y1="26" x2="187" y2="133.5" class="aux"/>
+  <line x1="137.5" y1="146" x2="187" y2="133.5" class="aux"/>
+  <!-- Right angle mark at D -->
+  <polyline points="168,136 158,136 158,146" class="line"/>
+  <!-- Points -->
+  <circle cx="168" cy="26" r="2.4" class="pt"/>
+  <circle cx="40" cy="146" r="2.4" class="pt"/>
+  <circle cx="235" cy="146" r="2.4" class="pt"/>
+  <circle cx="168" cy="146" r="2.4" class="pt"/>
+  <circle cx="112" cy="182" r="2.4" class="pt"/>
+  <circle cx="262" cy="85" r="2.4" class="pt"/>
+  <circle cx="137.5" cy="146" r="2.4" class="pt"/>
+  <circle cx="187" cy="133.5" r="2.4" class="pt"/>
+  <!-- Labels -->
+  <text x="164" y="18" class="lbl">A</text>
+  <text x="24" y="152" class="lbl">B</text>
+  <text x="241" y="155" class="lbl">C</text>
+  <text x="164" y="163" class="lbl">D</text>
+  <text x="106" y="198" class="lbl">E</text>
+  <text x="268" y="88" class="lbl">F</text>
+  <text x="128" y="138" class="lbl">M</text>
+  <text x="193" y="140" class="lbl">N</text>
+</svg>

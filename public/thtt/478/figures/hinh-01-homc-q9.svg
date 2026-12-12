@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+<rect width="320" height="220" fill="#ffffff"/>
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-weight: 600; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #0284c7; stroke-width: 2; fill: none; }
+  .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.4; }
+  .pt { fill: #1e293b; }
+</style>
+
+  <polygon points="50,185 270,185 130,40" class="line"/>
+  <line x1="130" y1="40" x2="130" y2="185" class="dash"/>
+  <rect x="130" y="173" width="12" height="12" class="thin"/>
+  <line x1="50" y1="185" x2="200" y2="112" class="accent"/>
+  <circle cx="130" cy="40" r="2.5" class="pt"/><text x="126" y="30" class="lbl">A</text>
+  <circle cx="50" cy="185" r="2.5" class="pt"/><text x="34" y="198" class="lbl">B</text>
+  <circle cx="270" cy="185" r="2.5" class="pt"/><text x="276" y="198" class="lbl">C</text>
+  <circle cx="130" cy="185" r="2.5" class="pt"/><text x="125" y="203" class="lbl">H</text>
+  <circle cx="200" cy="112" r="2.5" class="pt"/><text x="208" y="110" class="lbl">M</text>
+
+</svg>

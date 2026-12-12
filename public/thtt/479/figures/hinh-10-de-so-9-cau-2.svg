@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210">
+  <rect width="280" height="210" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c2185b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-thin { stroke: #c2185b; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-pink { fill: #fce7f3; fill-opacity: 0.5; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+    .sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+
+
+  <line x1="20" y1="185" x2="260" y2="185" class="blue"/>
+  <polyline points="254,181 260,185 254,189" class="blue"/>
+  <line x1="140" y1="198" x2="140" y2="15" class="blue"/>
+  <polyline points="136,21 140,15 144,21" class="blue"/>
+  <polyline points="41.0,17.9 44.0,32.9 47.0,45.9 50.0,57.2 53.0,67.0 56.0,75.2 59.0,82.1 62.0,87.7 65.0,92.1 68.0,95.6 71.0,98.1 74.0,99.8 77.0,100.7 80.0,101.0 83.0,100.7 86.0,100.0 89.0,98.8 92.0,97.4 95.0,95.6 98.0,93.7 101.0,91.7 104.0,89.5 107.0,87.4 110.0,85.2 113.0,83.2 116.0,81.2 119.0,79.4 122.0,77.8 125.0,76.4 128.0,75.2 131.0,74.2 134.0,73.6 137.0,73.1 140.0,73.0 143.0,73.1 146.0,73.6 149.0,74.2 152.0,75.2 155.0,76.4 158.0,77.8 161.0,79.4 164.0,81.2 167.0,83.2 170.0,85.2 173.0,87.4 176.0,89.5 179.0,91.7 182.0,93.7 185.0,95.6 188.0,97.4 191.0,98.8 194.0,100.0 197.0,100.7 200.0,101.0 203.0,100.7 206.0,99.8 209.0,98.1 212.0,95.6 215.0,92.1 218.0,87.7 221.0,82.1 224.0,75.2 227.0,67.0 230.0,57.2 233.0,45.9 236.0,32.9 239.0,17.9" class="line"/>
+  <line x1="80" y1="101" x2="80" y2="185" class="dash"/>
+  <line x1="200" y1="101" x2="200" y2="185" class="dash"/>
+  <line x1="80" y1="101" x2="200" y2="101" class="dash"/>
+  <text x="126" y="24" class="lbl">y</text>
+  <text x="252" y="199" class="lbl">x</text>
+  <text x="125" y="199" class="lbl">O</text>
+  <text x="72" y="199" class="sm">−1</text>
+  <text x="196" y="199" class="sm">1</text>
+  <text x="128" y="70" class="sm">4</text>
+  <text x="128" y="99" class="sm">3</text>
+
+</svg>

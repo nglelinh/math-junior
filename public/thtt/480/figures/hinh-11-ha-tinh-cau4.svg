@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 210" width="290" height="210">
+  <rect width="290" height="210" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c2185b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-thin { stroke: #c2185b; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-green { fill: #16a34a; fill-opacity: 0.85; stroke: #14532d; stroke-width: 1.2; }
+    .fill-pink { fill: #fce7f3; fill-opacity: 0.55; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+    .wtxt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #ffffff; font-weight: bold; }
+    .sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+
+
+  <circle cx="145" cy="115" r="65" class="accent"/>
+  <!-- A=(145,50), B=(88.7,147.5), C=(201.3,147.5) -->
+  <polygon points="145,50 88.7,147.5 201.3,147.5" class="accent"/>
+  <!-- E on minor arc AB: (110,60) -->
+  <!-- Line AE extended: from (110,60) to (145,50) -> M=(45,78.5), N=(245,21.4) -->
+  <line x1="45" y1="78.5" x2="245" y2="21.4" class="accent"/>
+  <line x1="88.7" y1="147.5" x2="45" y2="78.5" class="accent"/>
+  <line x1="201.3" y1="147.5" x2="245" y2="21.4" class="accent"/>
+  <line x1="88.7" y1="147.5" x2="245" y2="21.4" class="accent-thin"/>
+  <line x1="201.3" y1="147.5" x2="45" y2="78.5" class="accent-thin"/>
+  <!-- F = BN ∩ CM, line EF meets BC at midpoint I=(145,147.5) -->
+  <line x1="110" y1="60" x2="145" y2="147.5" class="accent-thin"/>
+  <circle cx="145" cy="115" r="2.2" class="pt"/>
+  <text x="142" y="43" class="lbl">A</text>
+  <text x="74" y="156" class="lbl">B</text>
+  <text x="206" y="156" class="lbl">C</text>
+  <text x="100" y="54" class="lbl">E</text>
+  <text x="28" y="82" class="lbl">M</text>
+  <text x="248" y="24" class="lbl">N</text>
+  <text x="150" y="116" class="lbl">O</text>
+  <text x="122" y="128" class="lbl">F</text>
+  <text x="141" y="164" class="lbl">I</text>
+
+</svg>

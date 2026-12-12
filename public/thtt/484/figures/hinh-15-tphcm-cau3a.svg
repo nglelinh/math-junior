@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+<rect width="280" height="200" fill="#ffffff"/>
+<polygon points="105.0,30.0 35.0,170.0 250.0,170.0" fill="none" stroke="#1d4ed8" stroke-width="1.6"/>
+<line x1="105.0" y1="30.0" x2="191.5" y2="170.0" stroke="#be185d" stroke-width="1.6"/>
+<line x1="35.0" y1="170.0" x2="217.6" y2="138.7" stroke="#be185d" stroke-width="1.6"/>
+<line x1="176.5" y1="145.8" x2="73.0" y2="94.0" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="105.0" y1="30.0" x2="120.0" y2="117.5" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4,3"/>
+<line x1="35.0" y1="170.0" x2="120.0" y2="117.5" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4,3"/>
+<circle cx="105.0" cy="30.0" r="2.6" fill="#0f172a"/>
+<text x="105.0" y="20.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">A</text>
+<circle cx="35.0" cy="170.0" r="2.6" fill="#0f172a"/>
+<text x="23.0" y="175.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">B</text>
+<circle cx="250.0" cy="170.0" r="2.6" fill="#0f172a"/>
+<text x="262.0" y="175.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">C</text>
+<circle cx="191.5" cy="170.0" r="2.6" fill="#0f172a"/>
+<text x="191.5" y="186.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">M</text>
+<circle cx="217.6" cy="138.7" r="2.6" fill="#0f172a"/>
+<text x="229.6" y="134.7" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">N</text>
+<circle cx="176.5" cy="145.8" r="2.6" fill="#0f172a"/>
+<text x="184.5" y="157.8" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">K</text>
+<circle cx="73.0" cy="94.0" r="2.6" fill="#0f172a"/>
+<text x="61.0" y="90.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">H</text>
+<circle cx="120.0" cy="117.5" r="2.6" fill="#0f172a"/>
+<text x="130.0" y="115.5" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">I</text>
+</svg>

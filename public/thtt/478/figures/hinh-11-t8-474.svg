@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" width="300" height="230">
+<rect width="300" height="230" fill="#ffffff"/>
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-weight: 600; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #0284c7; stroke-width: 2; fill: none; }
+  .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.4; }
+  .pt { fill: #1e293b; }
+</style>
+
+  <line x1="115" y1="30" x2="45" y2="180" class="line"/>
+  <line x1="115" y1="30" x2="155" y2="205" class="line"/>
+  <line x1="115" y1="30" x2="255" y2="165" class="line"/>
+  <line x1="45" y1="180" x2="155" y2="205" class="line"/>
+  <line x1="155" y1="205" x2="255" y2="165" class="line"/>
+  <line x1="45" y1="180" x2="255" y2="165" class="dash"/>
+  <!-- Section A1 B1 C1 -->
+  <polygon points="82,102 138,132 195,108" class="fill-soft"/>
+  <!-- Centroid G -->
+  <circle cx="140" cy="116" r="3" class="pt"/><text x="145" y="114" class="lbl">G</text>
+  <line x1="115" y1="30" x2="140" y2="116" class="dash"/>
+  <text x="112" y="22" class="lbl">S</text>
+  <text x="30" y="186" class="lbl">A</text>
+  <text x="152" y="222" class="lbl">B</text>
+  <text x="262" y="170" class="lbl">C</text>
+  <text x="60" y="102" class="lbl">A₁</text>
+  <text x="122" y="148" class="lbl">B₁</text>
+  <text x="202" y="106" class="lbl">C₁</text>
+
+</svg>

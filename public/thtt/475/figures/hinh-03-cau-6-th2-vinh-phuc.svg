@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 225" width="300" height="225">
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.4; fill: none; }
+    .circle { stroke: #1a5276; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #1a252f; }
+    .pt { fill: #1a252f; }
+  </style>
+  <circle cx="115" cy="128" r="72" class="circle"/>
+  <!-- A=(68,74), B=(162,74), D=(142,195), C=(95,168) inside, E=(265,25) on other side of AB -->
+  <line x1="68" y1="74" x2="162" y2="74" class="line"/>
+  <line x1="68" y1="74" x2="95" y2="168" class="line"/>
+  <line x1="162" y1="74" x2="95" y2="168" class="line"/>
+  <line x1="68" y1="74" x2="142" y2="195" class="line"/>
+  <line x1="162" y1="74" x2="142" y2="195" class="line"/>
+  <line x1="68" y1="74" x2="265" y2="25" class="line"/>
+  <line x1="162" y1="74" x2="265" y2="25" class="line"/>
+  <circle cx="68" cy="74" r="2.5" class="pt"/>
+  <circle cx="162" cy="74" r="2.5" class="pt"/>
+  <circle cx="95" cy="168" r="2.5" class="pt"/>
+  <circle cx="142" cy="195" r="2.5" class="pt"/>
+  <circle cx="265" cy="25" r="2.5" class="pt"/>
+  <circle cx="115" cy="128" r="2.2" class="pt"/>
+  <text x="52" y="72" class="lbl">A</text>
+  <text x="167" y="72" class="lbl">B</text>
+  <text x="78" y="180" class="lbl">C</text>
+  <text x="137" y="213" class="lbl">D</text>
+  <text x="271" y="27" class="lbl">E</text>
+</svg>

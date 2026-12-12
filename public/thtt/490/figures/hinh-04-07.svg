@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="240" height="180">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .circle { stroke: #c2185b; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-style: italic; font-size: 14px; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <circle cx="95" cy="95" r="65" class="circle"/>
+  <line x1="95" y1="30" x2="95" y2="160" class="line"/>
+  <!-- Tangent at B (angle -30 deg from +x: Bx=95+65*cos(-30)=151.3, By=95-32.5=62.5) -->
+  <!-- Tangent direction: (sin30, cos30) = (0.5, 0.866) -->
+  <line x1="120" y1="8.3" x2="195" y2="138.2" class="line"/>
+  <!-- Radius IB -->
+  <line x1="95" y1="95" x2="151.3" y2="62.5" class="line"/>
+  <!-- Point M on IE at (95, 62) -> foot A on tangent -->
+  <!-- Line IB is along (0.866, -0.5); M=(95,62), project onto tangent through B(151.3,62.5) with normal (0.866,-0.5) -->
+  <!-- dist = (151.3-95)*0.866 + (62.5-62)*(-0.5) = 48.5; A = M + 48.5*(0.866, -0.5) = (137, 37.75) -->
+  <line x1="95" y1="62" x2="137" y2="37.8" class="line"/>
+  <line x1="95" y1="95" x2="137" y2="37.8" class="line" stroke-dasharray="4,3"/>
+  <circle cx="95" cy="30" r="2.2" class="pt"/>
+  <circle cx="95" cy="95" r="2.2" class="pt"/>
+  <circle cx="95" cy="160" r="2.2" class="pt"/>
+  <circle cx="95" cy="62" r="2.2" class="pt"/>
+  <circle cx="151.3" cy="62.5" r="2.2" class="pt"/>
+  <circle cx="137" cy="37.8" r="2.2" class="pt"/>
+  <text x="91" y="23" class="lbl">E</text>
+  <text x="80" y="66" class="lbl">M</text>
+  <text x="83" y="99" class="lbl">I</text>
+  <text x="80" y="156" class="lbl">F</text>
+  <text x="142" y="34" class="lbl">A</text>
+  <text x="157" y="64" class="lbl">B</text>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="360" height="280">
+<rect width="360" height="280" fill="#ffffff"/>
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-weight: 600; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #0284c7; stroke-width: 2; fill: none; }
+  .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.4; }
+  .pt { fill: #1e293b; }
+</style>
+
+  <circle cx="155" cy="145" r="95" class="accent"/>
+  <circle cx="215" cy="126" r="34" class="thin"/>
+  <polygon points="278,38 62,160 250,160" class="line"/>
+  <line x1="278" y1="38" x2="155" y2="240" class="accent"/>
+  <line x1="62" y1="160" x2="215" y2="126" class="thin"/>
+  <line x1="250" y1="160" x2="215" y2="126" class="thin"/>
+  <line x1="278" y1="38" x2="215" y2="126" class="dash"/>
+  <line x1="165" y1="88" x2="288" y2="225" class="line"/>
+  <circle cx="278" cy="38" r="2.5" class="pt"/><text x="282" y="34" class="lbl">A</text>
+  <circle cx="62" cy="160" r="2.5" class="pt"/><text x="46" y="164" class="lbl">B</text>
+  <circle cx="250" cy="160" r="2.5" class="pt"/><text x="257" y="164" class="lbl">C</text>
+  <circle cx="215" cy="126" r="2.5" class="pt"/><text x="218" y="121" class="lbl">I</text>
+  <circle cx="215" cy="160" r="2.5" class="pt"/><text x="209" y="176" class="lbl">D</text>
+  <circle cx="155" cy="240" r="2.5" class="pt"/><text x="150" y="258" class="lbl">S</text>
+  <circle cx="192" cy="131" r="2.5" class="pt"/><text x="178" y="128" class="lbl">P</text>
+  <circle cx="275" cy="211" r="2.5" class="pt"/><text x="282" y="216" class="lbl">Q</text>
+
+</svg>

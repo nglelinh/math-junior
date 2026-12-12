@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 220" width="310" height="220">
+<rect width="310" height="220" fill="#ffffff"/>
+<polygon points="210.0,28.0 145.0,175.0 275.0,175.0" fill="none" stroke="#1d4ed8" stroke-width="1.6"/>
+<polygon points="210.0,175.0 242.5,101.5 177.5,101.5" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+<line x1="242.5" y1="101.5" x2="171.9" y2="88.8" stroke="#be185d" stroke-width="1.6"/>
+<line x1="177.5" y1="101.5" x2="237.7" y2="112.3" stroke="#be185d" stroke-width="1.6"/>
+<line x1="210.0" y1="175.0" x2="-198.3" y2="101.5" stroke="#be185d" stroke-width="1.6"/>
+<line x1="145.0" y1="175.0" x2="189.7" y2="31.7" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="275.0" y1="175.0" x2="189.7" y2="31.7" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="-198.3" y1="101.5" x2="210.0" y2="28.0" stroke="#0f766e" stroke-width="1.6"/>
+<circle cx="210.0" cy="28.0" r="2.2" fill="#0f172a"/>
+<text x="210.0" y="18.0" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle" font-style="italic">A</text>
+<circle cx="145.0" cy="175.0" r="2.2" fill="#0f172a"/>
+<text x="133.0" y="181.0" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle" font-style="italic">B</text>
+<circle cx="275.0" cy="175.0" r="2.2" fill="#0f172a"/>
+<text x="287.0" y="181.0" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle" font-style="italic">C</text>
+<circle cx="210.0" cy="175.0" r="2.2" fill="#0f172a"/>
+<text x="210.0" y="191.0" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle" font-style="italic">D</text>
+<circle cx="242.5" cy="101.5" r="2.2" fill="#0f172a"/>
+<text x="254.5" y="99.5" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle" font-style="italic">E</text>
+<circle cx="177.5" cy="101.5" r="2.2" fill="#0f172a"/>
+<text x="165.5" y="105.5" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle" font-style="italic">F</text>
+<circle cx="171.9" cy="88.8" r="2.2" fill="#0f172a"/>
+<text x="159.9" y="86.8" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle" font-style="italic">M</text>
+<circle cx="237.7" cy="112.3" r="2.2" fill="#0f172a"/>
+<text x="227.7" y="124.3" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle" font-style="italic">N</text>
+<circle cx="-198.3" cy="101.5" r="2.2" fill="#0f172a"/>
+<text x="-210.3" y="105.5" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle" font-style="italic">P</text>
+<circle cx="189.7" cy="31.7" r="2.2" fill="#0f172a"/>
+<text x="179.7" y="23.7" font-family="Georgia,serif" font-size="12" fill="#0f172a" text-anchor="middle" font-style="italic">K</text>
+</svg>

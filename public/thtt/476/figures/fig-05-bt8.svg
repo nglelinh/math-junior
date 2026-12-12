@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 120" width="280" height="120">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #2563eb; stroke-width: 1.5; fill: none; stroke-dasharray: 4,3; }
+    .hi   { stroke: #dc2626; stroke-width: 1.8; fill: none; }
+    .lbl  { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .txt  { font-family: Arial, sans-serif; font-size: 11px; fill: #0f172a; }
+  </style>
+  <ellipse class="line" cx="56" cy="24" rx="22" ry="12" fill="#e2e8f0"/>
+  <line class="dash" x1="56" y1="36" x2="56" y2="86"/>
+  <line class="dash" x1="56" y1="36" x2="146" y2="86"/>
+  <line class="line" x1="42" y1="86" x2="245" y2="86"/>
+  <line class="hi" x1="146" y1="86" x2="238" y2="86"/>
+  <line class="line" x1="56" y1="100" x2="238" y2="100"/>
+  <circle fill="#1e293b" cx="56" cy="86" r="2.2"/>
+  <circle fill="#dc2626" cx="146" cy="86" r="2.5"/>
+  <circle fill="#1e293b" cx="238" cy="86" r="2.2"/>
+  <text class="lbl" x="50" y="28">C</text>
+  <text class="lbl" x="38" y="92">B</text>
+  <text class="lbl" x="142" y="79">S</text>
+  <text class="lbl" x="242" y="91">A</text>
+  <text class="txt" x="28" y="64">1 km</text>
+  <text class="txt" x="142" y="114">4 km</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 130" width="290" height="130">
+  <style>
+    .ax   { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .crv  { stroke: #dc2626; stroke-width: 1.8; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.0; fill: none; stroke-dasharray: 3,3; }
+    .lbl  { font-family: Georgia, serif; font-size: 12px; font-style: italic; fill: #0f172a; }
+    .txt  { font-family: Arial, sans-serif; font-size: 11px; fill: #0f172a; font-weight: bold; }
+    .sm   { font-family: Arial, sans-serif; font-size: 10px; fill: #0f172a; }
+  </style>
+
+  <polygon class="line" points="30,100 240,100 240,26"/>
+  <line class="crv" x1="168" y1="100" x2="240" y2="26"/>
+  <rect class="line" x="231" y="91" width="9" height="9"/>
+  <circle fill="#1e293b" cx="168" cy="100" r="2.5"/>
+  <text class="lbl" x="16" y="104">A</text>
+  <text class="lbl" x="245" y="104">B</text>
+  <text class="lbl" x="236" y="18">C</text>
+  <text class="lbl" x="163" y="116">D</text>
+  <text class="sm" x="108" y="94">40 km</text>
+  <text class="lbl" x="200" y="114">x</text>
+  <text class="sm" x="246" y="66">10 km</text>
+</svg>

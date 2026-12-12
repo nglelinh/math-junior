@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="100%" style="max-width:420px;display:block;margin:0 auto;">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .accent { stroke: #0f766e; stroke-width: 1.6; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+    .pt { fill: #1e293b; }
+    text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .upright { font-style: normal; }
+  </style>
+
+  <circle cx="173.5" cy="99.5" r="70.0" class="accent"/>
+  <path d="M 71.2 226.0 A 97.4 97.4 0 0 1 283.2 203.2" class="dash"/>
+  <polygon points="155,32 115,138 232,138" class="line"/>
+  <line x1="155" y1="32" x2="91.2" y2="201.0" class="line"/>
+  <line x1="155" y1="32" x2="261.2" y2="178.2" class="line"/>
+  <line x1="91.2" y1="201.0" x2="261.2" y2="178.2" class="line"/>
+  <line x1="173.5" y1="99.5" x2="182.4" y2="235.4" class="accent"/>
+  <line x1="155" y1="32" x2="182.4" y2="235.4" class="dash"/>
+  <line x1="182.4" y1="235.4" x2="91.2" y2="201.0" class="dash"/>
+  <line x1="182.4" y1="235.4" x2="261.2" y2="178.2" class="dash"/>
+  <line x1="173.5" y1="99.5" x2="135.0" y2="85.0" class="dash"/>
+  <line x1="173.5" y1="99.5" x2="193.5" y2="85.0" class="dash"/>
+  <line x1="173.5" y1="99.5" x2="129.7" y2="215.6" class="dash"/>
+  <line x1="173.5" y1="99.5" x2="241.2" y2="192.7" class="dash"/>
+  <text x="150" y="24">A</text>
+  <text x="100" y="143">B</text>
+  <text x="239" y="141">C</text>
+  <text x="159.5" y="95.5">O</text>
+  <text x="187.4" y="249.4">I</text>
+  <text x="75.2" y="206.0">D</text>
+  <text x="268.2" y="182.2">E</text>
+  <text x="184.3" y="203.2">A'</text>
+  <text x="119.0" y="88.0">M</text>
+  <text x="198.5" y="81.0">N</text>
+  <text x="119.7" y="230.6">P</text>
+  <text x="246.2" y="205.7">Q</text>
+
+</svg>

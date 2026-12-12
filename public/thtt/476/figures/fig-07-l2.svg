@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 195" width="275" height="195">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux  { stroke: #2563eb; stroke-width: 1.25; fill: none; stroke-dasharray: 4,3; }
+    .hi   { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+    .pt   { fill: #1e293b; }
+    .lbl  { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .txt  { font-family: Arial, sans-serif; font-size: 11px; fill: #0f172a; }
+  </style>
+<circle class="line" cx="125" cy="95" r="64" fill="#eff6ff"/>
+<line class="hi" x1="33.6" y1="32.6" x2="85.6" y2="44.6"/>
+<line class="hi" x1="85.6" y1="44.6" x2="186.8" y2="78.4"/>
+<line class="hi" x1="186.8" y1="78.4" x2="113.9" y2="158.0"/>
+<line class="hi" x1="113.9" y1="158.0" x2="108.4" y2="33.2"/>
+<line class="hi" x1="186.8" y1="78.4" x2="231.8" y2="100.4"/>
+<line class="hi" x1="113.9" y1="158.0" x2="71.9" y2="180.0"/>
+<line class="aux" x1="125.0" y1="95.0" x2="85.6" y2="44.6"/>
+<line class="aux" x1="125.0" y1="95.0" x2="186.8" y2="78.4"/>
+<line class="aux" x1="125.0" y1="95.0" x2="113.9" y2="158.0"/>
+<circle class="pt" cx="125.0" cy="95.0" r="2.2"/>
+<circle class="pt" cx="85.6" cy="44.6" r="2.2"/>
+<circle class="pt" cx="186.8" cy="78.4" r="2.2"/>
+<circle class="pt" cx="113.9" cy="158.0" r="2.2"/>
+<text class="lbl" x="21.6" y="36.6">S</text>
+<text class="lbl" x="81.6" y="36.6">I</text>
+<text class="lbl" x="191.8" y="73.4">J</text>
+<text class="lbl" x="99.9" y="172.0">K</text>
+<text class="lbl" x="111.0" y="105.0">O</text>
+<text class="txt" x="233.8" y="104.4">(1)</text>
+<text class="txt" x="53.9" y="186.0">(2)</text>
+<text class="lbl" x="81.0" y="97.0">n</text>
+<text class="lbl" x="63.6" y="50.6">i</text>
+<text class="lbl" x="99.6" y="62.6">r</text></svg>

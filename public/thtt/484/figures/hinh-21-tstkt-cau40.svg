@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+<rect width="240" height="220" fill="#ffffff"/>
+<polygon points="65.0,34.1 65.0,190.0 155.0,190.0" fill="none" stroke="#1d4ed8" stroke-width="1.6"/>
+<line x1="155.0" y1="190.0" x2="65.0" y2="138.0" stroke="#be185d" stroke-width="1.6"/>
+<path d="M 65.0 86.1 A 52.0 52.0 0 0 1 65.0 190.0" fill="none" stroke="#0284c7" stroke-width="1.7"/>
+<path d="M 65.0 182.0 L 73.0 182.0 L 73.0 190.0" fill="none" stroke="#475569" stroke-width="1.1"/>
+<text x="124.0" y="184.0" font-family="Georgia,serif" font-size="11" fill="#0f172a" text-anchor="middle">30°</text>
+<circle cx="65.0" cy="34.1" r="2.6" fill="#0f172a"/>
+<text x="53.0" y="34.1" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">S</text>
+<circle cx="65.0" cy="190.0" r="2.6" fill="#0f172a"/>
+<text x="53.0" y="196.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">A</text>
+<circle cx="155.0" cy="190.0" r="2.6" fill="#0f172a"/>
+<text x="167.0" y="196.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">B</text>
+<circle cx="65.0" cy="138.0" r="2.6" fill="#0f172a"/>
+<text x="53.0" y="142.0" font-family="Georgia,serif" font-size="14" fill="#0f172a" text-anchor="middle" font-style="italic">I</text>
+</svg>

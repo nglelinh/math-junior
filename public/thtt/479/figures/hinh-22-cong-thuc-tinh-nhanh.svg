@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 210" width="290" height="210">
+  <rect width="290" height="210" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c2185b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-thin { stroke: #c2185b; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-pink { fill: #fce7f3; fill-opacity: 0.5; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+    .sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+
+
+  <!-- B=(50,30), C=(250,30), D=(250,180), A=(50,180) (scale 10px=1cm -> 200x150) -->
+  <!-- Wait: 15x20 -> AB=15 (vertical=120px), BC=20 (horizontal=160px) -->
+  <!-- B=(50,25), C=(210,25), D=(210,145), A=(50,145) -->
+  <!-- G on AD: DG=625/40=15.625 -> AG=4.375 -> G=(50+35, 145)=(85,145) -->
+  <!-- F symmetric of C=(210,25) across BD: line BD: 3x-4y=50 -> F=(138, 179) approx: let's compute exact -->
+  <!-- BD vector=(160,120), unit=(0.8,0.6), BC=(160,0), proj onto BD = 128*(0.8,0.6)=(102.4, 76.8) -> E=(152.4, 101.8) -->
+  <!-- F = 2E - C = (304.8-210, 203.6-25) = (94.8, 178.6) -->
+  <polygon points="50,25 210,25 210,145 50,145" class="blue"/>
+  <line x1="50" y1="25" x2="210" y2="145" class="blue"/>
+  <line x1="50" y1="25" x2="94.8" y2="178.6" class="blue"/>
+  <line x1="210" y1="145" x2="94.8" y2="178.6" class="blue"/>
+  <line x1="210" y1="25" x2="94.8" y2="178.6" class="thin"/>
+  <polygon points="50,25 210,145 85,145" class="fill-soft"/>
+  <text x="36" y="26" class="lbl">B</text>
+  <text x="215" y="26" class="lbl">C</text>
+  <text x="215" y="152" class="lbl">D</text>
+  <text x="36" y="152" class="lbl">A</text>
+  <text x="78" y="160" class="lbl">G</text>
+  <text x="89" y="196" class="lbl">F</text>
+  <text x="158" y="102" class="lbl">E</text>
+  <text x="53" y="54" class="sm">α</text>
+  <text x="82" y="40" class="sm">β</text>
+  <text x="145" y="140" class="sm">x</text>
+  <text x="72" y="95" class="sm">x</text>
+
+</svg>

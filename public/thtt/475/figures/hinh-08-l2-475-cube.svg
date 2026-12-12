@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 135" width="320" height="135">
+  <style>
+    .line { stroke: #2c3e50; stroke-width: 1.5; fill: none; }
+    .cube { stroke: #1a5276; stroke-width: 1.6; fill: #ebf5fb; }
+    .dim { stroke: #7f8c8d; stroke-width: 1; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 13px; font-style: italic; fill: #1a252f; }
+    .txt { font-family: 'Times New Roman', serif; font-size: 12px; fill: #1a252f; }
+  </style>
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <!-- Table surface with small lip at edge -->
+  <polyline points="20,105 245,105 245,98 250,98 250,115 20,115" fill="#d5dbdb" stroke="#2c3e50" stroke-width="1.4"/>
+  <!-- Cube side 2a -->
+  <rect x="75" y="35" width="70" height="70" class="cube"/>
+  <!-- Dimension 2a -->
+  <line x1="75" y1="22" x2="145" y2="22" class="dim"/>
+  <line x1="75" y1="18" x2="75" y2="33" class="dim"/>
+  <line x1="145" y1="18" x2="145" y2="33" class="dim"/>
+  <text x="103" y="17" class="lbl">2a</text>
+  <!-- Velocity vector v0 -->
+  <line x1="110" y1="70" x2="178" y2="70" stroke="#c0392b" stroke-width="1.8" marker-end="url(#arr2)"/>
+  <text x="160" y="63" class="lbl">v₀</text>
+  <!-- Lip height c << a -->
+  <line x1="255" y1="98" x2="268" y2="98" class="dim"/>
+  <line x1="255" y1="105" x2="268" y2="105" class="dim"/>
+  <text x="272" y="106" class="lbl">c ≪ a</text>
+</svg>

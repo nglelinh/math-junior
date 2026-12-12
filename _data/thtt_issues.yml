@@ -9116,152 +9116,184 @@ issues:
   articles: 18
 - issue: 475
   volume: 54
-  month: 1
+  month: '01'
   year: 2017
   pages: 44
-  title: Toán học và Tuổi trẻ — Số 475 (1/2017)
+  title: Số 475 (01/2017)
   url: /thtt/475/
   cover: /public/thtt/475/photos/cover.webp
-  articles:
-  - slug: 01-giai-phuong-trinh-nghiem-nguyen-bang-phuong-phap-su-dung-tinh-chat-chia-het
-    section: Dành cho Trung học cơ sở
-    title: Giải phương trình nghiệm nguyên bằng phương pháp sử dụng tính chất chia
-      hết
-    pages: Tr. 1–4
-    url: /thtt/475/01-giai-phuong-trinh-nghiem-nguyen-bang-phuong-phap-su-dung-tinh-chat-chia-het/
-  - slug: 02-huong-dan-giai-de-thi-hsg-lop-9-vinh-phuc-2015-2016
-    section: Hướng dẫn giải đề thi
-    title: Hướng dẫn giải Đề thi chọn học sinh giỏi môn Toán lớp 9 tỉnh Vĩnh Phúc,
-      năm học 2015–2016
-    pages: Tr. 5–6
-    url: /thtt/475/02-huong-dan-giai-de-thi-hsg-lop-9-vinh-phuc-2015-2016/
-  - slug: 03-de-thi-hsg-lop-9-hung-yen-2015-2016
-    section: Đề thi học sinh giỏi
-    title: Đề thi chọn học sinh giỏi lớp 9 tỉnh Hưng Yên, năm học 2015–2016
-    pages: Tr. 6
-    url: /thtt/475/03-de-thi-hsg-lop-9-hung-yen-2015-2016/
-  - slug: 04-thu-suc-truoc-ki-thi-2017-de-so-5
-    section: Thử sức trước kì thi
-    title: Thử sức trước kì thi — Đề số 5
-    pages: Tr. 7–10
-    url: /thtt/475/04-thu-suc-truoc-ki-thi-2017-de-so-5/
-  - slug: 05-dap-an-va-huong-dan-giai-de-so-4
-    section: Thử sức trước kì thi
-    title: Đáp án và hướng dẫn giải Đề số 4
-    pages: Tr. 11–12
-    url: /thtt/475/05-dap-an-va-huong-dan-giai-de-so-4/
-  - slug: 06-gan-giai-duoc-gia-thuyet-yeu-cua-goldbach
-    section: Tin tức
-    title: 'Tin tức: Gần giải được giả thuyết yếu của Goldbach'
-    pages: Tr. 12
-    url: /thtt/475/06-gan-giai-duoc-gia-thuyet-yeu-cua-goldbach/
-  - slug: 07-pappus-ngoi-sao-la-trong-bau-troi-toan-hoc-hy-lap-co-dai
-    section: Chuyện kể về lịch sử toán học
-    title: Pappus — Ngôi sao lạ trong bầu trời toán học Hy Lạp cổ đại
-    pages: Tr. 13–14
-    url: /thtt/475/07-pappus-ngoi-sao-la-trong-bau-troi-toan-hoc-hy-lap-co-dai/
-  - slug: 08-tu-giac-dieu-hoa-duoi-cach-nhin-cua-phep-nghich-dao
-    section: Bạn đọc tìm tòi
-    title: Tứ giác điều hòa dưới cách nhìn của phép nghịch đảo
-    pages: Tr. 15, 27
-    url: /thtt/475/08-tu-giac-dieu-hoa-duoi-cach-nhin-cua-phep-nghich-dao/
-  - slug: 09-de-ra-ky-nay-475
-    section: Đề ra kỳ này
-    title: Đề ra kỳ này (Bài T1/475 – T12/475, L1/475 – L2/475) & Problems in this
-      issue
-    pages: Tr. 16–17, 27
-    url: /thtt/475/09-de-ra-ky-nay-475/
-  - slug: 10-giai-bai-ky-truoc-471
-    section: Giải bài kỳ trước
-    title: Giải bài kỳ trước (Bài T1/471 – T12/471, L1/471 – L2/471)
-    pages: Tr. 18–26
-    url: /thtt/475/10-giai-bai-ky-truoc-471/
-  - slug: 11-phuong-phap-lap-bat-dang-thuc-phu-de-chung-minh-mot-dang-bat-dang-thuc
-    section: Diễn đàn Dạy học toán
-    title: Phương pháp lập bất đẳng thức phụ để chứng minh một dạng bất đẳng thức
-    pages: Tr. 28–31
-    url: /thtt/475/11-phuong-phap-lap-bat-dang-thuc-phu-de-chung-minh-mot-dang-bat-dang-thuc/
-  - slug: 12-mot-so-phuong-phap-tim-ham-lien-tuc-trong-phuong-trinh-ham
-    section: Phương pháp giải toán
-    title: Một số phương pháp tìm hàm liên tục trong phương trình hàm
-    pages: Tr. 32–37
-    url: /thtt/475/12-mot-so-phuong-phap-tim-ham-lien-tuc-trong-phuong-trinh-ham/
-  - slug: 13-tieng-anh-qua-cac-bai-toan-16
-    section: Tiếng Anh qua các bài toán
-    title: Tiếng Anh qua các bài toán — Bài số 16 & Bài dịch số 13
-    pages: Tr. 38
-    url: /thtt/475/13-tieng-anh-qua-cac-bai-toan-16/
-  - slug: 14-sai-lam-o-dau-so-hang-tong-quat-cua-day-so
-    section: Sai lầm ở đâu?
-    title: 'Sai lầm ở đâu? — Giải đáp: 1 = 0! & Số hạng tổng quát của dãy số!'
-    pages: Tr. 39
-    url: /thtt/475/14-sai-lam-o-dau-so-hang-tong-quat-cua-day-so/
-- issue: 478
+  articles: 16
+- issue: 476
   volume: 54
-  month: 4
+  month: '02'
+  year: 2017
+  pages: 55
+  title: Số 476 (02/2017)
+  url: /thtt/476/
+  cover: /public/thtt/476/photos/cover.webp
+  articles: 13
+- issue: 477
+  volume: 54
+  month: '03'
   year: 2017
   pages: 44
-  title: Toán học và Tuổi trẻ — Số 478 (4/2017)
+  title: Số 477 (03/2017)
+  url: /thtt/477/
+  cover: /public/thtt/477/photos/cover.webp
+  articles: 14
+- issue: 478
+  volume: 54
+  month: '04'
+  year: 2017
+  pages: 44
+  title: Số 478 (04/2017)
   url: /thtt/478/
   cover: /public/thtt/478/photos/cover.webp
-  articles:
-  - slug: 01-mot-so-bai-toan-ve-uoc-chung-uoc-chung-lon-nhat
-    section: Dành cho Trung học cơ sở
-    title: Một số bài toán về ước chung, ước chung lớn nhất trong tập hợp số tự nhiên
-    pages: Tr. 1–5, 9
-    url: /thtt/478/01-mot-so-bai-toan-ve-uoc-chung-uoc-chung-lon-nhat/
-  - slug: 02-ky-thi-toan-ha-noi-mo-rong-2017-lan-thu-14-junior
-    section: Kỳ thi Toán Hà Nội mở rộng
-    title: Kỳ thi Toán Hà Nội mở rộng năm 2017 — Lần thứ 14 (Junior Section)
-    pages: Tr. 6–9
-    url: /thtt/478/02-ky-thi-toan-ha-noi-mo-rong-2017-lan-thu-14-junior/
-  - slug: 03-de-thi-tuyen-sinh-lop-10-thpt-chuyen-hung-yen-2016-2017
-    section: Đề thi tuyển sinh
-    title: Đề thi tuyển sinh vào lớp 10 THPT chuyên Hưng Yên, năm học 2016 – 2017
-    pages: Tr. 10
-    url: /thtt/478/03-de-thi-tuyen-sinh-lop-10-thpt-chuyen-hung-yen-2016-2017/
-  - slug: 04-huong-dan-giai-de-thi-lop-10-thpt-chuyen-vinh-phuc-2016-2017
-    section: Hướng dẫn giải đề thi
-    title: Hướng dẫn giải Đề thi tuyển sinh vào lớp 10 môn Toán THPT chuyên Vĩnh Phúc
-      năm học 2016 – 2017
-    pages: Tr. 11–13
-    url: /thtt/478/04-huong-dan-giai-de-thi-lop-10-thpt-chuyen-vinh-phuc-2016-2017/
-  - slug: 05-dap-an-va-huong-dan-giai-de-so-7
-    section: Thử sức trước kì thi
-    title: Đáp án và hướng dẫn giải Đề số 7
-    pages: Tr. 14–15, 31
-    url: /thtt/478/05-dap-an-va-huong-dan-giai-de-so-7/
-  - slug: 06-de-ra-ky-nay-478
-    section: Đề ra kỳ này
-    title: Đề ra kỳ này (Bài T1/478 – T12/478, L1/478 – L2/478) & Problems in this
-      issue
-    pages: Tr. 16–17, 26
-    url: /thtt/478/06-de-ra-ky-nay-478/
-  - slug: 07-giai-bai-ky-truoc-474
-    section: Giải bài kỳ trước
-    title: Giải bài kỳ trước (Bài T1/474 – T12/474, L1/474 – L2/474)
-    pages: Tr. 18–26
-    url: /thtt/478/07-giai-bai-ky-truoc-474/
-  - slug: 08-thu-suc-truoc-ki-thi-de-so-8
-    section: Thử sức trước kì thi
-    title: Thử sức trước kì thi — Đề số 8
-    pages: Tr. 27–30
-    url: /thtt/478/08-thu-suc-truoc-ki-thi-de-so-8/
-  - slug: 09-buoc-nhay-viete
-    section: Phương pháp giải toán
-    title: 'Phương pháp giải toán: Bước nhảy Viète'
-    pages: Tr. 32–37
-    url: /thtt/478/09-buoc-nhay-viete/
-  - slug: 10-tieng-anh-qua-cac-bai-toan-19
-    section: Tiếng Anh qua các bài toán
-    title: Tiếng Anh qua các bài toán — Bài số 19 & Bài dịch số 16
-    pages: Tr. 38
-    url: /thtt/478/10-tieng-anh-qua-cac-bai-toan-19/
-  - slug: 11-sai-lam-o-dau-tim-gioi-han-chon-dap-an-nao
-    section: Sai lầm ở đâu?
-    title: 'Sai lầm ở đâu? — Giải đáp: Tìm giới hạn & Chọn đáp án nào?'
-    pages: Tr. 39
-    url: /thtt/478/11-sai-lam-o-dau-tim-gioi-han-chon-dap-an-nao/
+  articles: 11
+- issue: 479
+  volume: 54
+  month: '05'
+  year: 2017
+  pages: 44
+  title: Số 479 (05/2017)
+  url: /thtt/479/
+  cover: /public/thtt/479/photos/cover.webp
+  articles: 14
+- issue: 480
+  volume: 54
+  month: '06'
+  year: 2017
+  pages: 44
+  title: Số 480 (06/2017)
+  url: /thtt/480/
+  cover: /public/thtt/480/photos/cover.webp
+  articles: 16
+- issue: 481
+  volume: 54
+  month: '07'
+  year: 2017
+  pages: 52
+  title: Số 481 (07/2017)
+  url: /thtt/481/
+  cover: /public/thtt/481/photos/cover.webp
+  articles: 16
+- issue: 482
+  volume: 54
+  month: 08
+  year: 2017
+  pages: 52
+  title: Số 482 (08/2017)
+  url: /thtt/482/
+  cover: /public/thtt/482/photos/cover.webp
+  articles: 16
+- issue: 483
+  volume: 54
+  month: 09
+  year: 2017
+  pages: 52
+  title: Số 483 (09/2017)
+  url: /thtt/483/
+  cover: /public/thtt/483/photos/cover.webp
+  articles: 18
+- issue: 484
+  volume: 54
+  month: '10'
+  year: 2017
+  pages: 52
+  title: Số 484 (10/2017)
+  url: /thtt/484/
+  cover: /public/thtt/484/photos/cover.webp
+  articles: 18
+- issue: 485
+  volume: 54
+  month: '11'
+  year: 2017
+  pages: 52
+  title: Số 485 (11/2017)
+  url: /thtt/485/
+  cover: /public/thtt/485/photos/cover.webp
+  articles: 15
+- issue: 486
+  volume: 54
+  month: '12'
+  year: 2017
+  pages: 52
+  title: Số 486 (12/2017)
+  url: /thtt/486/
+  cover: /public/thtt/486/photos/cover.webp
+  articles: 15
+- issue: 487
+  volume: 55
+  month: '01'
+  year: 2018
+  pages: 51
+  title: Số 487 (01/2018)
+  url: /thtt/487/
+  cover: /public/thtt/487/photos/cover.webp
+  articles: 15
+- issue: 488
+  volume: 55
+  month: '02'
+  year: 2018
+  pages: 52
+  title: Số 488 (02/2018)
+  url: /thtt/488/
+  cover: /public/thtt/488/photos/cover.webp
+  articles: 16
+- issue: 489
+  volume: 55
+  month: '03'
+  year: 2018
+  pages: 52
+  title: Số 489 (03/2018)
+  url: /thtt/489/
+  cover: /public/thtt/489/photos/cover.webp
+  articles: 16
+- issue: 490
+  volume: 55
+  month: '04'
+  year: 2018
+  pages: 52
+  title: Số 490 (04/2018)
+  url: /thtt/490/
+  cover: /public/thtt/490/photos/cover.webp
+  articles: 15
+- issue: 491
+  volume: 55
+  month: '05'
+  year: 2018
+  pages: 52
+  title: Số 491 (05/2018)
+  url: /thtt/491/
+  cover: /public/thtt/491/photos/cover.webp
+  articles: 16
+- issue: 492
+  volume: 55
+  month: '06'
+  year: 2018
+  pages: 52
+  title: Số 492 (06/2018)
+  url: /thtt/492/
+  cover: /public/thtt/492/photos/cover.webp
+  articles: 15
+- issue: 493
+  volume: 55
+  month: '07'
+  year: 2018
+  pages: 52
+  title: Số 493 (07/2018)
+  url: /thtt/493/
+  cover: /public/thtt/493/photos/cover.webp
+  articles: 17
+- issue: 494
+  volume: 55
+  month: 08
+  year: 2018
+  pages: 54
+  title: Số 494 (08/2018)
+  url: /thtt/494/
+  cover: /public/thtt/494/photos/cover.webp
+  articles: 14
 - issue: 496
   volume: 55
   month: 10

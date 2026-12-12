@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230" width="340" height="230">
+  <rect width="340" height="230" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c2185b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-thin { stroke: #c2185b; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-pink { fill: #fce7f3; fill-opacity: 0.5; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+    .sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+
+
+  <circle cx="145" cy="92" r="46" class="blue"/>
+  <circle cx="195" cy="96" r="52" class="blue"/>
+  <!-- A=(168,52), B=(160,136) roughly -->
+  <line x1="40" y1="52" x2="300" y2="52" class="blue"/>
+  <line x1="110" y1="136" x2="235" y2="136" class="blue"/>
+  <!-- E=(168,200) -->
+  <line x1="40" y1="52" x2="168" y2="200" class="blue"/>
+  <line x1="300" y1="52" x2="168" y2="200" class="blue"/>
+  <line x1="168" y1="52" x2="168" y2="200" class="blue"/>
+  <line x1="168" y1="52" x2="128" y2="136" class="blue"/>
+  <line x1="168" y1="52" x2="215" y2="136" class="blue"/>
+  <line x1="160" y1="136" x2="122" y2="52" class="thin"/>
+  <line x1="160" y1="136" x2="232" y2="52" class="thin"/>
+  <circle cx="145" cy="92" r="2" class="pt"/>
+  <circle cx="195" cy="96" r="2" class="pt"/>
+  <text x="30" y="47" class="lbl">Q</text>
+  <text x="114" y="46" class="lbl">M</text>
+  <text x="163" y="45" class="lbl">A</text>
+  <text x="232" y="46" class="lbl">N</text>
+  <text x="302" y="47" class="lbl">P</text>
+  <text x="131" y="96" class="sm">O₁</text>
+  <text x="198" y="94" class="sm">O₂</text>
+  <text x="116" y="150" class="lbl">C</text>
+  <text x="150" y="128" class="lbl">B</text>
+  <text x="172" y="151" class="lbl">I</text>
+  <text x="214" y="150" class="lbl">D</text>
+  <text x="163" y="216" class="lbl">E</text>
+
+</svg>

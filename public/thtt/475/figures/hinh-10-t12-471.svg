@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" width="340" height="220">
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.25; fill: none; }
+    .circle { stroke: #c0392b; stroke-width: 1.3; fill: none; }
+    .aux { stroke: #8e44ad; stroke-width: 1.1; stroke-dasharray: 4,2; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 13px; font-style: italic; fill: #1a252f; }
+    .pt { fill: #1a252f; }
+  </style>
+  <!-- Circumcircle of ABC and circle through A,B,I,E,Ic -->
+  <circle cx="145" cy="118" r="54" class="circle"/>
+  <circle cx="105" cy="135" r="70" class="circle" stroke-opacity="0.7"/>
+  <!-- Triangle ABC -->
+  <polygon points="168,69 112,158 182,158" class="line"/>
+  <!-- Line BC extended to M, N, S -->
+  <line x1="40" y1="158" x2="315" y2="158" class="line"/>
+  <!-- Excenters Ic=(72,38), Ib=(218,86), S=(310,158) -->
+  <line x1="72" y1="38" x2="310" y2="158" class="line"/>
+  <!-- Incenter I=(153,130), AI line -->
+  <line x1="168" y1="69" x2="153" y2="130" class="line"/>
+  <!-- Delta through I perp AI: E=(56,105), F=(198,141) -->
+  <line x1="45" y1="102" x2="225" y2="148" class="line"/>
+  <!-- Segments E-B, F-C, E-M, F-N, A-Ic, A-Ib -->
+  <line x1="56" y1="105" x2="112" y2="158" class="line"/>
+  <line x1="198" y1="141" x2="182" y2="158" class="line"/>
+  <line x1="56" y1="105" x2="43" y2="158" class="aux"/>
+  <line x1="198" y1="141" x2="194" y2="158" class="aux"/>
+  <line x1="168" y1="69" x2="72" y2="38" class="line"/>
+  <line x1="168" y1="69" x2="218" y2="86" class="line"/>
+  <line x1="72" y1="38" x2="56" y2="105" class="aux"/>
+  <line x1="218" y1="86" x2="198" y2="141" class="aux"/>
+  <!-- Points -->
+  <circle cx="168" cy="69" r="2.3" class="pt"/>
+  <circle cx="112" cy="158" r="2.3" class="pt"/>
+  <circle cx="182" cy="158" r="2.3" class="pt"/>
+  <circle cx="153" cy="130" r="2.3" class="pt"/>
+  <circle cx="56" cy="105" r="2.3" class="pt"/>
+  <circle cx="198" cy="141" r="2.3" class="pt"/>
+  <circle cx="43" cy="158" r="2.3" class="pt"/>
+  <circle cx="194" cy="158" r="2.3" class="pt"/>
+  <circle cx="72" cy="38" r="2.3" class="pt"/>
+  <circle cx="218" cy="86" r="2.3" class="pt"/>
+  <circle cx="310" cy="158" r="2.3" class="pt"/>
+  <!-- Labels -->
+  <text x="171" y="62" class="lbl">A</text>
+  <text x="104" y="173" class="lbl">B</text>
+  <text x="175" y="173" class="lbl">C</text>
+  <text x="156" y="143" class="lbl">I</text>
+  <text x="115" y="114" class="lbl">Δ</text>
+  <text x="41" y="104" class="lbl">E</text>
+  <text x="204" y="143" class="lbl">F</text>
+  <text x="26" y="162" class="lbl">M</text>
+  <text x="195" y="173" class="lbl">N</text>
+  <text x="68" y="29" class="lbl">I_c</text>
+  <text x="220" y="80" class="lbl">I_b</text>
+  <text x="315" y="162" class="lbl">S</text>
+</svg>

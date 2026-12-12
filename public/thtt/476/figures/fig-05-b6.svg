@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 195" width="390" height="195">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .hi   { stroke: #dc2626; stroke-width: 1.7; fill: none; }
+    .blue { stroke: #2563eb; stroke-width: 1.5; fill: none; }
+    .fill-water { fill: #bfdbfe; fill-opacity: 0.45; stroke: #2563eb; stroke-width: 1.3; }
+    .lbl  { font-family: Georgia, serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .txt  { font-family: Arial, sans-serif; font-size: 11px; fill: #0f172a; }
+  </style>
+
+  <!-- Left: inverted pyramid -->
+  <polygon class="line" points="62,28 162,28 136,56 36,56"/>
+  <line class="dash" x1="62" y1="28" x2="136" y2="56"/>
+  <line class="dash" x1="162" y1="28" x2="36" y2="56"/>
+  <polygon class="fill-water" points="80,96 130,96 117,112 67,112"/>
+  <line class="line" x1="36" y1="56" x2="99" y2="168"/>
+  <line class="line" x1="136" y1="56" x2="99" y2="168"/>
+  <line class="line" x1="162" y1="28" x2="99" y2="168"/>
+  <line class="dash" x1="62" y1="28" x2="99" y2="168"/>
+  <line class="hi" x1="99" y1="42" x2="99" y2="168" stroke-dasharray="4,3"/>
+  <text class="lbl" x="55" y="23">A</text><text class="lbl" x="165" y="24">D</text>
+  <text class="lbl" x="21" y="60">B</text><text class="lbl" x="139" y="62">C</text>
+  <text class="lbl" x="94" y="184">S</text><text class="lbl" x="93" y="39">O</text>
+  <text class="lbl" x="50" y="115">B'</text><text class="lbl" x="122" y="116">C'</text>
+
+  <!-- Right: upright pyramid -->
+  <polygon class="fill-water" points="256,115 322,115 344,136 234,136"/>
+  <polygon class="line" points="244,142 334,142 364,168 214,168"/>
+  <line class="dash" x1="244" y1="142" x2="364" y2="168"/>
+  <line class="dash" x1="334" y1="142" x2="214" y2="168"/>
+  <line class="line" x1="289" y1="24" x2="214" y2="168"/>
+  <line class="line" x1="289" y1="24" x2="364" y2="168"/>
+  <line class="line" x1="289" y1="24" x2="334" y2="142"/>
+  <line class="dash" x1="289" y1="24" x2="244" y2="142"/>
+  <line class="hi" x1="289" y1="24" x2="289" y2="155" stroke-dasharray="4,3"/>
+  <text class="lbl" x="285" y="18">S</text>
+  <text class="lbl" x="200" y="172">A</text><text class="lbl" x="368" y="172">D</text>
+  <text class="lbl" x="231" y="140">B</text><text class="lbl" x="339" y="144">C</text>
+  <text class="lbl" x="216" y="136">M</text><text class="lbl" x="347" y="138">P</text>
+  <text class="lbl" x="292" y="128">H</text><text class="lbl" x="292" y="162">O</text>
+</svg>

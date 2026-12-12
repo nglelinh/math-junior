@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215" width="360" height="215">
+  <rect width="360" height="215" fill="#ffffff"/>
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux  { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+    .hi   { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .circ { stroke: #0f172a; stroke-width: 1.6; fill: none; }
+    .pt   { fill: #0f172a; }
+    .lbl  { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+    .txt  { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #0f172a; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <!-- I axis -->
+  <line x1="45" y1="175" x2="325" y2="175" class="aux" marker-end="url(#arr)"/>
+  <text x="330" y="180" class="lbl">I</text>
+  <!-- U2 vector -->
+  <line x1="45" y1="175" x2="245" y2="175" class="line" marker-end="url(#arr)"/>
+  <!-- U1 vector -->
+  <line x1="245" y1="175" x2="276.2" y2="80.0" class="line" marker-end="url(#arr)"/>
+  <!-- U vector -->
+  <line x1="45" y1="175" x2="276.2" y2="80.0" class="hi" marker-end="url(#arrb)"/>
+  <!-- Angle phi arc -->
+  <path d="M 100 175 A 55 55 0 0 0 95.9 154.1" class="aux"/>
+  <text x="107" y="167" class="lbl">φ</text>
+  <text x="130" y="195" class="txt">U₂ = 400 V</text>
+  <text x="122.6" y="115.5" class="txt">U = 500 V</text>
+  <text x="270.6" y="131.5" class="txt">U₁ = 200 V</text>
+
+</svg>

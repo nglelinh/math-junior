@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" width="380" height="250">
+<rect width="380" height="250" fill="#ffffff"/>
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-weight: 600; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #0284c7; stroke-width: 2; fill: none; }
+  .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.4; }
+  .pt { fill: #1e293b; }
+</style>
+
+  <!-- (a) Circuit -->
+  <text x="18" y="40" class="lbl">a)</text>
+  <line x1="48" y1="35" x2="88" y2="35" class="line"/>
+  <rect x="88" y="27" width="44" height="16" class="line"/>
+  <text x="105" y="21" class="lbl">R</text>
+  <line x1="132" y1="35" x2="165" y2="35" class="line"/>
+  <path d="M165,35 Q172,21 179,35 Q186,21 193,35 Q200,21 207,35 Q214,21 221,35" class="line"/>
+  <text x="188" y="20" class="lbl">L, r</text>
+  <line x1="221" y1="35" x2="262" y2="35" class="line"/>
+  <line x1="262" y1="23" x2="262" y2="47" class="line"/>
+  <line x1="272" y1="23" x2="272" y2="47" class="line"/>
+  <line x1="255" y1="47" x2="279" y2="23" class="thin"/>
+  <text x="263" y="18" class="lbl">C</text>
+  <line x1="272" y1="35" x2="335" y2="35" class="line"/>
+  <!-- Voltmeter across MN -->
+  <line x1="148" y1="35" x2="148" y2="68" class="thin"/>
+  <line x1="305" y1="35" x2="305" y2="68" class="thin"/>
+  <line x1="148" y1="68" x2="215" y2="68" class="thin"/>
+  <line x1="239" y1="68" x2="305" y2="68" class="thin"/>
+  <circle cx="227" cy="68" r="12" class="line"/>
+  <text x="222" y="73" class="sm">V</text>
+  <circle cx="48" cy="35" r="2.5" class="pt"/><text x="35" y="40" class="lbl">A</text>
+  <circle cx="148" cy="35" r="2.5" class="pt"/><text x="142" y="25" class="lbl">M</text>
+  <circle cx="305" cy="35" r="2.5" class="pt"/><text x="300" y="25" class="lbl">N</text>
+  <circle cx="335" cy="35" r="2.5" class="pt"/><text x="342" y="40" class="lbl">B</text>
+  <!-- (b) Graph -->
+  <text x="18" y="115" class="lbl">b)</text>
+  <line x1="85" y1="225" x2="320" y2="225" class="line"/>
+  <line x1="85" y1="225" x2="85" y2="95" class="line"/>
+  <text x="92" y="102" class="sm">U_MN (V)</text>
+  <text x="300" y="242" class="sm">Z_C (Ω)</text>
+  <text x="70" y="238" class="lbl sm">O</text>
+  <!-- Asymptote 85V -->
+  <line x1="85" y1="125" x2="310" y2="125" class="dash"/>
+  <text x="60" y="130" class="sm">85</text>
+  <!-- Min at Z_C = 150, U = 45.3 -->
+  <line x1="85" y1="172" x2="170" y2="172" class="dash"/>
+  <line x1="170" y1="172" x2="170" y2="225" class="dash"/>
+  <text x="52" y="177" class="sm">45,3</text>
+  <text x="158" y="242" class="sm">150</text>
+  <!-- Curve -->
+  <path d="M85,118 Q125,172 170,172 Q225,172 305,130" class="accent"/>
+
+</svg>

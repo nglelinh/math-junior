@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+<rect width="300" height="260" fill="#ffffff"/>
+<style>
+  text { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #1e293b; }
+  .lbl { font-style: italic; font-weight: 600; }
+  .sm { font-size: 12px; }
+  .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+  .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #475569; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .accent { stroke: #0284c7; stroke-width: 2; fill: none; }
+  .fill-soft { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.4; }
+  .pt { fill: #1e293b; }
+</style>
+
+  <!-- Origin at (125, 135), scale 28px/unit -->
+  <!-- Shaded half-plane containing w1=(-2,-3): x+y <= 0 -->
+  <polygon points="15,25 250,260 15,260" fill="#e0f2fe" stroke="none"/>
+  <!-- Axes -->
+  <line x1="15" y1="135" x2="285" y2="135" class="line"/>
+  <line x1="125" y1="250" x2="125" y2="15" class="line"/>
+  <text x="276" y="150" class="lbl">x</text>
+  <text x="112" y="25" class="lbl">y</text>
+  <text x="112" y="150" class="lbl">O</text>
+  <!-- Line l: x + y = 0 -->
+  <line x1="25" y1="35" x2="240" y2="250" class="accent"/>
+  <text x="32" y="34" class="lbl">l</text>
+  <!-- Line l1 through (-2,-3) -> (69,219) and (3,2) -> (209,79) -->
+  <line x1="50" y1="238" x2="255" y2="33" class="thin"/>
+  <text x="256" y="38" class="lbl">l₁</text>
+  <!-- Disk centered at (3,2) -> (209,79), radius 1 -> 28px -->
+  <circle cx="209" cy="79" r="28" class="fill-soft"/>
+  <!-- Points -->
+  <circle cx="69" cy="219" r="2.8" class="pt"/><text x="22" y="224" class="sm">(-2, -3)</text>
+  <circle cx="209" cy="79" r="2.8" class="pt"/><text x="214" y="75" class="sm">(3, 2)</text>
+  <circle cx="139" cy="149" r="2.8" class="pt"/>
+  <line x1="209" y1="79" x2="209" y2="135" class="dash"/>
+  <line x1="125" y1="79" x2="209" y2="79" class="dash"/>
+  <text x="206" y="150" class="sm">3</text>
+  <text x="114" y="83" class="sm">2</text>
+
+</svg>

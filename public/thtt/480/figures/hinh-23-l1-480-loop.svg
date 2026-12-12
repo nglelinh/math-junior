@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 175" width="220" height="175">
+  <rect width="220" height="175" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c2185b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-thin { stroke: #c2185b; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-green { fill: #16a34a; fill-opacity: 0.85; stroke: #14532d; stroke-width: 1.2; }
+    .fill-pink { fill: #fce7f3; fill-opacity: 0.55; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+    .wtxt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #ffffff; font-weight: bold; }
+    .sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+
+
+  <circle cx="72" cy="88" r="38" class="accent"/>
+  <!-- M at -40 deg: (72+29.1, 88-24.4)=(101.1,63.6), extended radially to P=(175,20) -->
+  <!-- N at +45 deg: (72+26.9, 88+26.9)=(98.9,114.9), extended radially to Q=(175,158) -->
+  <line x1="72" y1="88" x2="101.1" y2="63.6" class="dash"/>
+  <line x1="101.1" y1="63.6" x2="175" y2="20" class="accent"/>
+  <line x1="98.9" y1="114.9" x2="175" y2="158" class="accent"/>
+  <line x1="175" y1="20" x2="175" y2="82" class="accent"/>
+  <line x1="175" y1="94" x2="175" y2="158" class="accent"/>
+  <!-- Battery symbol -->
+  <line x1="160" y1="82" x2="190" y2="82" class="accent"/>
+  <line x1="168" y1="94" x2="182" y2="94" class="accent"/>
+  <circle cx="72" cy="88" r="2.2" class="pt"/>
+  <text x="56" y="93" class="lbl">O</text>
+  <text x="80" y="75" class="lbl">a</text>
+  <text x="95" y="55" class="lbl">M</text>
+  <text x="95" y="132" class="lbl">N</text>
+  <text x="180" y="24" class="lbl">P</text>
+  <text x="180" y="165" class="lbl">Q</text>
+
+</svg>

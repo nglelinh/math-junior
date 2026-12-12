@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 155" width="260" height="155">
+  <rect width="260" height="155" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c2185b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-thin { stroke: #c2185b; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-green { fill: #16a34a; fill-opacity: 0.85; stroke: #14532d; stroke-width: 1.2; }
+    .fill-pink { fill: #fce7f3; fill-opacity: 0.55; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+    .wtxt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #ffffff; font-weight: bold; }
+    .sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+
+
+  <!-- B=(30,130), C=(230,130), A=(130,30) -->
+  <polygon points="30,130 230,130 130,30" class="blue"/>
+  <!-- M inside: BM=BA=141.4, angle ABM=30 deg -> angle CBM=15 deg -> M=(30+136.6, 130-36.6)=(166.6, 93.4) -->
+  <!-- D equilateral AMD inside ABM: A=(130,30), M=(166.6,93.4), D=(93.4, 93.4) -->
+  <line x1="30" y1="130" x2="166.6" y2="93.4" class="blue"/>
+  <line x1="130" y1="30" x2="166.6" y2="93.4" class="blue"/>
+  <line x1="230" y1="130" x2="166.6" y2="93.4" class="blue"/>
+  <line x1="130" y1="30" x2="93.4" y2="93.4" class="blue"/>
+  <line x1="93.4" y1="93.4" x2="166.6" y2="93.4" class="blue"/>
+  <line x1="30" y1="130" x2="93.4" y2="93.4" class="blue"/>
+  <text x="125" y="24" class="lbl">A</text>
+  <text x="16" y="135" class="lbl">B</text>
+  <text x="235" y="135" class="lbl">C</text>
+  <text x="165" y="109" class="lbl">M</text>
+  <text x="79" y="92" class="lbl">D</text>
+
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210">
+  <rect width="240" height="210" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e3a5f; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #475569; stroke-width: 1.1; fill: none; }
+    .dash { stroke: #475569; stroke-width: 1.2; fill: none; stroke-dasharray: 5,4; }
+    .accent { stroke: #c2185b; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .accent-thin { stroke: #c2185b; stroke-width: 1.2; fill: none; }
+    .blue { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fill-soft { fill: #e0f2fe; fill-opacity: 0.45; }
+    .fill-green { fill: #16a34a; fill-opacity: 0.85; stroke: #14532d; stroke-width: 1.2; }
+    .fill-pink { fill: #fce7f3; fill-opacity: 0.55; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .txt { font-family: 'Times New Roman', Georgia, serif; font-size: 13.5px; fill: #0f172a; }
+    .wtxt { font-family: 'Times New Roman', Georgia, serif; font-size: 13px; fill: #ffffff; font-weight: bold; }
+    .sm { font-family: 'Times New Roman', Georgia, serif; font-size: 12px; fill: #334155; }
+    .pt { fill: #0f172a; }
+  </style>
+
+
+  <polygon points="35,185 205,185 110,25" class="blue"/>
+  <line x1="72" y1="108" x2="205" y2="185" class="blue"/>
+  <line x1="35" y1="185" x2="90" y2="150" class="blue"/>
+  <line x1="205" y1="185" x2="90" y2="150" class="blue"/>
+  <line x1="72" y1="108" x2="90" y2="150" class="blue"/>
+  <line x1="110" y1="25" x2="90" y2="150" class="blue"/>
+  <text x="107" y="19" class="lbl">D</text>
+  <text x="56" y="110" class="lbl">A</text>
+  <text x="20" y="190" class="lbl">B</text>
+  <text x="210" y="190" class="lbl">C</text>
+  <text x="86" y="168" class="lbl">I</text>
+  <text x="45" y="150" class="lbl">a</text>
+  <text x="148" y="163" class="lbl">b</text>
+
+</svg>
