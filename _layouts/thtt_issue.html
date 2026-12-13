@@ -2,7 +2,13 @@
 layout: default
 ---
 
-{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
+{% comment %} Issue lookup map is built once per build by _plugins/site_indexes.rb. {% endcomment %}
+{% assign page_issue_key = page.issue | append: "" %}
+{% if site.data.thtt_issues_by_issue %}
+  {% assign issue_data = site.data.thtt_issues_by_issue[page_issue_key] %}
+{% else %}
+  {% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
+{% endif %}
 
 <nav class="thtt-breadcrumb">
   <a href="{{ '/thtt/' | relative_url }}">Tạp chí Toán học &amp; Tuổi trẻ</a> / <strong>Số {{ page.issue }} ({{ page.month }}/{{ page.year }})</strong>

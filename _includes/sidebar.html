@@ -9,8 +9,11 @@
   Optional grouping into parts: _data/course_parts.yml (see the comment in that file).
 {% endcomment %}
 {% assign current_lang = page.lang | default: site.default_lang %}
-{% assign chapter_pages = site.pages | where: "lang", current_lang | where: "layout", "page" | sort: "chapter" %}
-{% assign lang_posts = site.posts | where: "lang", current_lang %}
+{% comment %} Indexes are precomputed once per build by _plugins/site_indexes.rb; fall back to the full scan if absent. {% endcomment %}
+{% assign chapter_pages = site.data.chapter_pages_by_lang[current_lang] %}
+{% unless chapter_pages %}{% assign chapter_pages = site.pages | where: "lang", current_lang | where: "layout", "page" | sort: "chapter" %}{% endunless %}
+{% assign lang_posts = site.data.lang_posts_by_lang[current_lang] %}
+{% unless lang_posts %}{% assign lang_posts = site.posts | where: "lang", current_lang %}{% endunless %}
 {% assign page_chapter_key = "" %}
 {% if page.chapter %}{% assign page_chapter_key = page.chapter | plus: 0 | append: "" %}{% endif %}
 
@@ -29,28 +32,8 @@
     <div class="sidebar-section">
       <h4 class="sidebar-section-heading">{% t chapters %}</h4>
 
-      {% if site.data.course_parts.parts.size > 0 %}
-        {% for part in site.data.course_parts.parts %}
-          <div class="sidebar-subsection">
-            <h5 class="sidebar-part-heading">{% if current_lang == "vi" %}{{ part.title_vi }}{% else %}{{ part.title_en | default: part.title_vi }}{% endif %}</h5>
-            {% for num in part.chapters %}
-              {% assign want = num | plus: 0 | append: "" %}
-              {% for node in chapter_pages %}
-                {% assign node_key = node.chapter | plus: 0 | append: "" %}
-                {% if node_key == want %}{% include sidebar-chapter.html node=node %}{% endif %}
-              {% endfor %}
-            {% endfor %}
-          </div>
-        {% endfor %}
-      {% else %}
-        {% for node in chapter_pages %}
-          {% if node.title and node.chapter %}{% include sidebar-chapter.html node=node %}{% endif %}
-        {% endfor %}
-      {% endif %}
-
-      {% if chapter_pages.size == 0 %}
-        <div class="sidebar-nav-item" style="color: #999; font-style: italic;">{% t content_updating %}</div>
-      {% endif %}
+      {% assign chapters_cache = site.data.chapter_sidebar_html[current_lang] %}
+      {% if page_chapter_key == "" and chapters_cache %}{{ chapters_cache }}{% else %}{% include sidebar-chapters.html %}{% endif %}
     </div>
 
     {% if site.data.thtt_issues.issues.size > 0 %}
@@ -59,35 +42,23 @@
       <a class="sidebar-nav-item{% if page.url == '/thtt/' %} active{% endif %}" href="{{ '/thtt/' | relative_url }}">
         <span class="sidebar-nav-label">{% if current_lang == 'en' %}All issues{% else %}Tất cả các số{% endif %}</span>
       </a>
-      {% for issue in site.data.thtt_issues.issues %}
-        {% assign issue_key = issue.issue | append: "" %}
-        {% assign thtt_id = "nav-thtt-" | append: issue_key %}
-        {% assign in_issue = false %}
-        {% assign page_issue_key = page.issue | append: "" %}
-        {% if page.url contains '/thtt/' and page_issue_key == issue_key %}{% assign in_issue = true %}{% endif %}
-        <div class="sidebar-chapter{% if in_issue %} is-current{% endif %}">
-          {% if issue.articles.size > 0 %}
-          <input type="checkbox" class="sidebar-chapter-checkbox" id="{{ thtt_id }}"{% if in_issue %} checked{% endif %} aria-controls="lessons-{{ thtt_id }}" aria-label="Số {{ issue_key }}">
-          {% endif %}
-          <div class="sidebar-chapter-head">
-            <a class="sidebar-nav-item sidebar-chapter-link{% if page.url == issue.url %} active{% endif %}" href="{{ issue.url | relative_url }}">
-              <span class="sidebar-chapter-titles"><span class="sidebar-nav-label">Số {{ issue_key }} ({{ issue.month }}/{{ issue.year }})</span></span>
-            </a>
-            {% if issue.articles.size > 0 %}
-            <label class="sidebar-chapter-toggle" for="{{ thtt_id }}"><span class="sidebar-chapter-caret" aria-hidden="true"></span></label>
-            {% endif %}
-          </div>
-          {% if issue.articles.size > 0 %}
-          <div class="sidebar-lessons" id="lessons-{{ thtt_id }}">
-            {% for art in issue.articles %}
-            <a class="sidebar-nav-item sidebar-lesson{% if page.url == art.url %} active{% endif %}" href="{{ art.url | relative_url }}">
-              <span class="sidebar-lesson-title">{{ art.title | escape }}</span>
-            </a>
-            {% endfor %}
-          </div>
-          {% endif %}
-        </div>
-      {% endfor %}
+      {% assign thtt_all = site.data.thtt_sidebar.all %}
+      {% assign page_issue_key = page.issue | append: "" %}
+      {% assign thtt_pos = site.data.thtt_sidebar.offsets[page_issue_key] %}
+      {% if thtt_all == nil %}
+        {% for issue in site.data.thtt_issues.issues %}
+          {% assign issue_key = issue.issue | append: "" %}
+          {% assign in_issue = false %}
+          {% if page.url contains '/thtt/' and page_issue_key == issue_key %}{% assign in_issue = true %}{% endif %}
+          {% include sidebar-thtt-issue.html issue=issue in_issue=in_issue %}
+        {% endfor %}
+      {% elsif page.url contains '/thtt/' and thtt_pos %}
+        {% assign thtt_issue = site.data.thtt_issues_by_issue[page_issue_key] %}
+        {% assign thtt_end = thtt_pos[0] | plus: thtt_pos[1] %}
+        {{ thtt_all | slice: 0, thtt_pos[0] }}{% include sidebar-thtt-issue.html issue=thtt_issue in_issue=true %}{{ thtt_all | slice: thtt_end, 1000000000 }}
+      {% else %}
+        {{ thtt_all }}
+      {% endif %}
     </div>
     {% endif %}
   </nav>
