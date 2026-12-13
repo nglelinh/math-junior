@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 235" width="280" height="235">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+  .lbl { font-size: 14px; font-style: italic; }
+  .num { font-size: 13px; }
+  .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  .main { stroke: #1a1a1a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #444; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .bold { stroke: #b91c1c; stroke-width: 3.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect x="0" y="0" width="280" height="235" fill="#ffffff" rx="6"/>
+
+  <circle cx="140" cy="110" r="72" class="main"/>
+  <polygon points="140.0,38.0 81.0,151.3 205.3,140.4" class="main"/>
+  <line x1="205.3" y1="140.4" x2="77.6" y2="74.0" class="accent"/>
+  <line x1="140.0" y1="38.0" x2="152.5" y2="180.9" class="accent"/>
+  <line x1="81.0" y1="151.3" x2="202.4" y2="74.0" class="accent"/>
+  <circle cx="140.0" cy="38.0" r="2.8" class="pt"/>
+  <circle cx="81.0" cy="151.3" r="2.8" class="pt"/>
+  <circle cx="205.3" cy="140.4" r="2.8" class="pt"/>
+  <circle cx="77.6" cy="74.0" r="2.8" class="pt"/>
+  <circle cx="152.5" cy="180.9" r="2.8" class="pt"/>
+  <circle cx="202.4" cy="74.0" r="2.8" class="pt"/>
+  <text x="135.0" y="30.0" class="lbl">M</text>
+  <text x="65.02105281119259" y="161.29750341727532" class="lbl">N</text>
+  <text x="213.2541606666388" y="148.42851484533037" class="lbl">P</text>
+  <text x="61.646170927520416" y="70.0" class="lbl">P'</text>
+  <text x="154.502668792019" y="196.90615821687896" class="lbl">M'</text>
+  <text x="210.35382907247958" y="70.0" class="lbl">N'</text>
+  <text x="140" y="225" class="cap">Hình 2</text>
+
+</svg>

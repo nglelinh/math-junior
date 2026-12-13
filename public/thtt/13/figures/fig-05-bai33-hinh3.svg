@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300" height="210">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+  .lbl { font-size: 14px; font-style: italic; }
+  .num { font-size: 13px; }
+  .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  .main { stroke: #1a1a1a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #444; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .bold { stroke: #b91c1c; stroke-width: 3.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect x="0" y="0" width="300" height="210" fill="#ffffff" rx="6"/>
+
+  <line x1="78" y1="45" x2="265" y2="25" class="main"/>
+  <line x1="65" y1="88" x2="260" y2="67" class="accent"/>
+  <line x1="65" y1="88" x2="245" y2="148" class="accent"/>
+  <line x1="52" y1="131" x2="232" y2="191" class="main"/>
+  <line x1="78" y1="45" x2="52" y2="131" class="main"/>
+  <line x1="168" y1="35.4" x2="155" y2="78.4" class="dash"/>
+  <line x1="158" y1="166.3" x2="171" y2="123.3" class="dash"/>
+  <line x1="168" y1="35.4" x2="158" y2="166.3" class="main"/>
+  <line x1="155" y1="78.4" x2="171" y2="123.3" class="dash"/>
+  <line x1="65" y1="88" x2="250" y2="108" class="thin" style="stroke-dasharray:4,3;"/>
+  <circle cx="78" cy="45" r="3" class="pt"/>
+  <circle cx="65" cy="88" r="3" class="pt"/>
+  <circle cx="52" cy="131" r="3" class="pt"/>
+  <circle cx="168" cy="35.4" r="3" class="pt"/>
+  <circle cx="155" cy="78.4" r="3" class="pt"/>
+  <circle cx="171" cy="123.3" r="3" class="pt"/>
+  <circle cx="158" cy="166.3" r="3" class="pt"/>
+  <circle cx="163" cy="100.8" r="3" class="pt"/>
+  <text x="64" y="42" class="lbl">A</text>
+  <text x="50" y="92" class="lbl">J</text>
+  <text x="38" y="136" class="lbl">B</text>
+  <text x="166" y="27" class="lbl">M</text>
+  <text x="136" y="75" class="lbl">M'</text>
+  <text x="176" y="123" class="lbl">N'</text>
+  <text x="163" y="180" class="lbl">N</text>
+  <text x="170" y="102" class="lbl">I</text>
+  <text x="255" y="22" class="lbl">d₁</text>
+  <text x="250" y="64" class="lbl">d'₁</text>
+  <text x="242" y="144" class="lbl">d'₂</text>
+  <text x="225" y="185" class="lbl">d₂</text>
+  <text x="150" y="202" class="cap">Hình 3</text>
+
+</svg>

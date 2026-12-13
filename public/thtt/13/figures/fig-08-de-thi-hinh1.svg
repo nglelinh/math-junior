@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+  .lbl { font-size: 14px; font-style: italic; }
+  .num { font-size: 13px; }
+  .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  .main { stroke: #1a1a1a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #444; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .bold { stroke: #b91c1c; stroke-width: 3.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect x="0" y="0" width="260" height="190" fill="#ffffff" rx="6"/>
+
+  <line x1="40" y1="145" x2="210" y2="145" class="main"/>
+  <line x1="210" y1="145" x2="210" y2="30" class="main"/>
+  <line x1="40" y1="145" x2="145" y2="45" class="accent"/>
+  <line x1="115" y1="73.5" x2="210" y2="45" class="bold" style="stroke-width:1.6;"/>
+  <line x1="115" y1="73.5" x2="210" y2="73.5" class="dash"/>
+  <path d="M 68,145 A 28,28 0 0 0 60,126" class="thin"/>
+  <rect x="202" y="137" width="8" height="8" class="thin"/>
+  <circle cx="40" cy="145" r="3" class="pt"/>
+  <circle cx="210" cy="145" r="3" class="pt"/>
+  <circle cx="115" cy="73.5" r="3" class="pt"/>
+  <circle cx="210" cy="45" r="3" class="pt"/>
+  <text x="26" y="150" class="lbl">O</text>
+  <text x="216" y="150" class="lbl">A</text>
+  <text x="122" y="160" class="lbl">a</text>
+  <text x="72" y="136" class="lbl">φ</text>
+  <text x="95" y="72" class="lbl">Oₜ</text>
+  <text x="216" y="48" class="lbl">Aₜ</text>
+  <text x="68" y="100" class="lbl">u</text>
+  <text x="218" y="105" class="lbl">v</text>
+  <text x="130" y="180" class="cap">Hình 1</text>
+
+</svg>

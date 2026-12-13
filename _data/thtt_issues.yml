@@ -1,4 +1,65 @@
 issues:
+- issue: 13
+  volume: 2
+  month: 10
+  year: 1965
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 13 (10/1965)
+  url: /thtt/13/
+  cover: /public/thtt/13/photos/cover.webp
+  articles:
+  - slug: 01-dieu-can-ban-la-phai-say-me-hoc-tap
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Điều căn bản là phải say mê học tập...
+    pages: Tr. 2–3
+    url: /thtt/13/01-dieu-can-ban-la-phai-say-me-hoc-tap/
+  - slug: 02-khac-phuc-tu-tuong-tu-ty
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Khắc phục tư tưởng tự ty
+    pages: Tr. 3, 10
+    url: /thtt/13/02-khac-phuc-tu-tuong-tu-ty/
+  - slug: 03-co-phai-la-so-nhung-so-tu-nhien-it-hon-nhung-so-nguyen-hay-khong
+    section: Những vấn đề của toán học hiện đại
+    title: Có phải là số những số tự nhiên ít hơn những số nguyên hay không?
+    pages: Tr. 4
+    url: /thtt/13/03-co-phai-la-so-nhung-so-tu-nhien-it-hon-nhung-so-nguyen-hay-khong/
+  - slug: 04-giai-bai-ky-truoc
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 32/65 – Bài 36/65)
+    pages: Tr. 5–8
+    url: /thtt/13/04-giai-bai-ky-truoc/
+  - slug: 05-de-ra-ky-nay
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài 81 – Bài 88)
+    pages: Tr. 8
+    url: /thtt/13/05-de-ra-ky-nay/
+  - slug: 06-loi-giai-de-thi-luong-giac-hsg-toan-lop-10-1964-1965
+    section: Các đề toán thi
+    title: Lời giải đề thi lượng giác trong kỳ thi học sinh giỏi toán lớp 10 toàn
+      miền Bắc niên khóa 1964–1965
+    pages: Tr. 9–10
+    url: /thtt/13/06-loi-giai-de-thi-luong-giac-hsg-toan-lop-10-1964-1965/
+  - slug: 07-duong-di-nao-la-nhanh-nhat
+    section: Toán học và đời sống
+    title: Đường đi nào là nhanh nhất?
+    pages: Tr. 11–12
+    url: /thtt/13/07-duong-di-nao-la-nhanh-nhat/
+  - slug: 08-giai-dap-thac-mac-khai-can
+    section: Giải đáp thắc mắc
+    title: Phép khai căn bậc 2, bậc 3 và bậc n không dùng bảng
+    pages: Tr. 12–14
+    url: /thtt/13/08-giai-dap-thac-mac-khai-can/
+  - slug: 09-su-hinh-thanh-khai-niem-ve-con-so
+    section: Bạn có biết?
+    title: Sự hình thành khái niệm về con số
+    pages: Tr. 14–15
+    url: /thtt/13/09-su-hinh-thanh-khai-niem-ve-con-so/
+  - slug: 10-giai-tri-toan-hoc-va-thong-bao
+    section: Giải trí toán học
+    title: Giải đáp bài vẽ mấy nét, Toán học trên bàn cờ, «Tiền thưởng» kỳ lạ & Thông
+      báo cuộc thi giải toán 1965–1966
+    pages: Tr. 15–16
+    url: /thtt/13/10-giai-tri-toan-hoc-va-thong-bao/
 - issue: 101
   volume: 15
   month: 3–4
