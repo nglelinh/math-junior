@@ -12,7 +12,7 @@ permalink: /thtt/505/
 summary: "Chân dung Georg Cantor (1845–1918) và lịch sử Lý thuyết tập hợp, Ứng dụng bất đẳng thức tam giác lớp 7, Sử dụng bất đẳng thức giải phương trình vô tỷ, Đề thi tuyển sinh lớp 10 chuyên KHTN Hà Nội 2019–2020, Phương trình vi phân và bất đẳng thức tích phân, Bất đẳng thức Karamata trong tam giác, Đề ra kỳ này 505 và Giải bài kỳ trước 501."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">

@@ -12,7 +12,7 @@ permalink: /thtt/499/
 summary: "Xung quanh bài toán hình học thi HSG lớp 9 Phú Yên 2017–2018, Hướng dẫn giải đề thi chuyên Hà Tĩnh & HSG Bình Định 2018–2019, Đề thi HSG Bắc Ninh 2017–2018, Phép nghịch đảo qua các bài toán hình học thi Olympic Việt Nam, Nhà bác học lỗi lạc Thales, Phương pháp hệ số bất định giải bài toán bất đẳng thức – GTLN/GTNN, Thử sức trước kì thi 2019 (Đáp án Đề số 1 & Đề số 2), Đề ra kỳ này 499 và Giải bài kỳ trước 495."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">

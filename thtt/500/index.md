@@ -12,7 +12,7 @@ permalink: /thtt/500/
 summary: "Tạp chí ra hằng tháng, Năm thứ 56 (Số 500, tháng 2/2019) — số đặc biệt Xuân Kỷ Hợi 2019 với các chuyên đề chứng minh bất đẳng thức, hướng dẫn giải đề thi HSG lớp 9 Bắc Ninh & Vĩnh Phúc 2017–2018, lịch sử hình thành và phát triển toán cao cấp, Đề ra kỳ 500 & Giải bài kỳ 496, Thử sức trước kì thi 2019 (Đề số 3 & Đáp án Đề số 2), tản mạn về số 9, 5 cách giải Bài toán 21 và mục Giải trí toán học mừng Xuân Kỷ Hợi."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig thtt-cover">

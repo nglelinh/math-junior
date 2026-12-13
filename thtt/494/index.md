@@ -12,7 +12,7 @@ permalink: /thtt/494/
 summary: "Chào mừng Đội tuyển Olympic Toán Quốc tế Việt Nam đoạt Huy chương IMO 2018 tại Cluj-Napoca (Romania), Đề và lời giải tuyển sinh lớp 10 chuyên ĐHSP & KHTN Hà Nội 2018–2019, Tổng quát bài toán Olympic Hình học Sharygin 2017, Hình thành hệ thống bài toán từ một đẳng thức, Phương pháp nhân tử Lagrange, Đề ra kỳ này 494 và Giải bài kỳ trước 490."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">

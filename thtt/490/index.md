@@ -17,7 +17,7 @@ summary: "Số 490 (Tháng 4/2018) tôn vinh nhà toán học – thiên văn h�
   <figcaption>Bìa số 490 (Tháng 4/2018) — Nhà toán học, thiên văn học Pháp Joseph Louis Lagrange (1736 – 1813).</figcaption>
 </figure>
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 {% unless issue_data %}
 ## Mục lục
 

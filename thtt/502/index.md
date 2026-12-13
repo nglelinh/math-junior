@@ -12,7 +12,7 @@ permalink: /thtt/502/
 summary: "Tạp chí ra hằng tháng, Năm thứ 56 (Số 502, tháng 4/2019, 49 trang) — ảnh bìa vinh danh GS. Karen Keskulla Uhlenbeck (người phụ nữ đầu tiên giành giải Abel 2019), cùng các chuyên đề bất đẳng thức Viète và biểu thức liên kết, ứng dụng tâm tỉ cự trong hình học giải tích, lịch sử công thức diện tích tứ giác cổ, Đề ra kỳ 502 & Giải bài kỳ 498, Thử sức trước kì thi 2019 (Đề số 5 & Đáp án Đề số 4), 11 cách giải Bài toán 23 và các chuyên mục thường kỳ."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">
