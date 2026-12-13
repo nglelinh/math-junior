@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 210" width="230" height="210">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+  .lbl { font-size: 14px; font-style: italic; }
+  .num { font-size: 13px; }
+  .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  .main { stroke: #1a1a1a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #444; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .bold { stroke: #b91c1c; stroke-width: 3.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect x="0" y="0" width="230" height="210" fill="#ffffff" rx="6"/>
+
+  <polygon points="45,170 175,170 175,35" class="main"/>
+  <path d="M 73,170 A 28,28 0 0 0 64,150" class="thin"/>
+  <rect x="167" y="162" width="8" height="8" class="thin"/>
+  <circle cx="45" cy="170" r="3" class="pt"/>
+  <circle cx="175" cy="170" r="3" class="pt"/>
+  <circle cx="175" cy="35" r="3" class="pt"/>
+  <circle cx="104" cy="108.7" r="3.2" fill="#b91c1c"/>
+  <text x="31" y="175" class="lbl">O</text>
+  <text x="182" y="175" class="lbl">A</text>
+  <text x="182" y="38" class="lbl">Aₘ</text>
+  <text x="78" y="105" class="lbl">Oₘ</text>
+  <text x="108" y="185" class="lbl">a</text>
+  <text x="76" y="162" class="lbl">φ₀</text>
+  <text x="115" y="202" class="cap">Hình 3</text>
+
+</svg>
