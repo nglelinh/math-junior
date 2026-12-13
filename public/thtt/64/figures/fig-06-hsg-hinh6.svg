@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 240" width="270" height="240">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+  .lbl { font-size: 14px; font-style: italic; }
+  .num { font-size: 12px; }
+  .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  .main { stroke: #1a1a1a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #444; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .bold { stroke: #b91c1c; stroke-width: 2.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect x="0" y="0" width="270" height="240" fill="#ffffff" rx="6"/>
+
+  <line x1="95" y1="35" x2="225" y2="35" class="main"/>
+  <line x1="225" y1="35" x2="225" y2="155" class="main"/>
+  <line x1="95" y1="35" x2="95" y2="155" class="dash"/>
+  <line x1="95" y1="155" x2="225" y2="155" class="dash"/>
+  <rect x="45" y="80" width="130" height="120" class="main"/>
+  <line x1="45" y1="80" x2="95" y2="35" class="main"/>
+  <line x1="175" y1="80" x2="225" y2="35" class="main"/>
+  <line x1="175" y1="200" x2="225" y2="155" class="main"/>
+  <line x1="45" y1="200" x2="95" y2="155" class="dash"/>
+  <path d="M 45,80 Q 122,42 175,80" class="bold"/>
+  <path d="M 95,155 Q 160,122 225,155" class="bold" style="stroke-dasharray:5,4;"/>
+  <circle cx="116" cy="61" r="2.8" fill="#b91c1c"/>
+  <circle cx="160" cy="138.5" r="2.8" fill="#b91c1c"/>
+  <text x="32" y="206" class="lbl">A</text>
+  <text x="172" y="216" class="lbl">B</text>
+  <text x="230" y="160" class="lbl">C</text>
+  <text x="80" y="158" class="lbl">D</text>
+  <text x="30" y="84" class="lbl">E</text>
+  <text x="179" y="88" class="lbl">F</text>
+  <text x="230" y="38" class="lbl">G</text>
+  <text x="88" y="28" class="lbl">H</text>
+  <text x="112" y="53" class="lbl">P₀</text>
+  <text x="155" y="131" class="lbl">Q₀</text>
+  <text x="135" y="232" class="cap">Hình 6</text>
+
+</svg>

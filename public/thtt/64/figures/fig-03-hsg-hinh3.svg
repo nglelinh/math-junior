@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 240" width="250" height="240">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+  .lbl { font-size: 14px; font-style: italic; }
+  .num { font-size: 12px; }
+  .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  .main { stroke: #1a1a1a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #444; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .bold { stroke: #b91c1c; stroke-width: 2.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect x="0" y="0" width="250" height="240" fill="#ffffff" rx="6"/>
+
+  <rect x="45" y="45" width="120" height="120" class="main"/>
+  <line x1="45" y1="45" x2="45" y2="12" class="dash"/>
+  <line x1="165" y1="165" x2="165" y2="205" class="dash"/>
+  <line x1="45" y1="165" x2="215" y2="199" class="main"/>
+  <line x1="45" y1="21" x2="215" y2="225" class="main"/>
+  <line x1="45" y1="45" x2="165" y2="189" class="dash"/>
+  <line x1="165" y1="165" x2="205" y2="165" class="dash"/>
+  <line x1="189" y1="193.8" x2="189" y2="165" class="dash"/>
+  <circle cx="189" cy="193.8" r="3" fill="#b91c1c"/>
+  <text x="32" y="172" class="lbl">E</text>
+  <text x="169" y="160" class="lbl">F</text>
+  <text x="169" y="42" class="lbl">G</text>
+  <text x="28" y="48" class="lbl">H</text>
+  <text x="28" y="25" class="lbl">F'</text>
+  <text x="150" y="198" class="lbl">E'</text>
+  <text x="195" y="198" class="lbl">P</text>
+  <text x="192" y="160" class="lbl">P'</text>
+  <text x="125" y="232" class="cap">Hình 3</text>
+
+</svg>

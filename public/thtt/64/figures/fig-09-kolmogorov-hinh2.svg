@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 200" width="250" height="200">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+  .lbl { font-size: 14px; font-style: italic; }
+  .num { font-size: 12px; }
+  .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  .main { stroke: #1a1a1a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #444; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .bold { stroke: #b91c1c; stroke-width: 2.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect x="0" y="0" width="250" height="200" fill="#ffffff" rx="6"/>
+
+  <line x1="25" y1="125" x2="225" y2="125" class="main"/>
+  <line x1="125" y1="175" x2="125" y2="20" class="main"/>
+  <polyline points="45,45 125,125 205,45" class="bold"/>
+  <text x="228" y="130" class="lbl">x</text>
+  <text x="133" y="28" class="lbl">y</text>
+  <text x="125" y="192" class="cap">Hình 2</text>
+
+</svg>

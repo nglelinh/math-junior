@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 215" width="250" height="215">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+  .lbl { font-size: 14px; font-style: italic; }
+  .num { font-size: 12px; }
+  .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  .main { stroke: #1a1a1a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #444; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .bold { stroke: #b91c1c; stroke-width: 2.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect x="0" y="0" width="250" height="215" fill="#ffffff" rx="6"/>
+
+  <polygon points="89.0,37.6 53.0,100.0 89.0,162.4 161.0,162.4 197.0,100.0 161.0,37.6" class="main"/>
+  <polygon points="155.2,37.6 93.5,37.6 60.4,87.2 76.5,140.6 125.6,162.4 174.2,139.6 189.0,86.1" class="accent"/>
+  <text x="73.00000000000001" y="33.646170927520416" class="lbl">A₁</text>
+  <text x="33.0" y="103.99999999999999" class="lbl">A₂</text>
+  <text x="73.00000000000001" y="178.35382907247958" class="lbl">A₃</text>
+  <text x="205.0" y="104.0" class="lbl">Aₙ₋₁</text>
+  <text x="167.0" y="33.64617092752042" class="lbl">Aₙ</text>
+  <text x="89.52571428571432" y="29.646170927520416" class="lbl">B₁</text>
+  <text x="151.24" y="29.646170927520423" class="lbl">Bₙ₊₁</text>
+  <text x="42.40571428571428" y="87.1729265908042" class="lbl">B₂</text>
+  <text x="60.45142857142858" y="154.6190657957867" class="lbl">B₃</text>
+  <text x="196.97714285714287" y="88.10400380670458" class="lbl">Bₙ</text>
+  <text x="125" y="204" class="cap">Hình 1</text>
+
+</svg>

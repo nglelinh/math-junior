@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 230" width="250" height="230">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+  .lbl { font-size: 14px; font-style: italic; }
+  .num { font-size: 12px; }
+  .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  .main { stroke: #1a1a1a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #444; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .bold { stroke: #b91c1c; stroke-width: 2.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect x="0" y="0" width="250" height="230" fill="#ffffff" rx="6"/>
+
+  <line x1="25" y1="115" x2="225" y2="115" class="main"/>
+  <line x1="125" y1="205" x2="125" y2="20" class="main"/>
+  <line x1="45" y1="195" x2="205" y2="35" class="dash"/>
+  <polyline points="125.0,115.0 125.2,117.2 125.9,119.4 127.0,121.6 128.5,123.8 130.5,126.0 132.9,128.2 135.8,130.4 139.1,132.6 142.8,134.8 147.0,137.0 151.6,139.2 156.7,141.4 162.2,143.6 168.1,145.8 174.5,148.0 181.3,150.2 188.6,152.4 196.3,154.6 204.4,156.8 213.0,159.0" class="bold"/>
+  <polyline points="125.0,115.0 122.8,114.8 120.6,114.1 118.4,113.0 116.2,111.5 114.0,109.5 111.8,107.1 109.6,104.2 107.4,100.9 105.2,97.2 103.0,93.0 100.8,88.4 98.6,83.3 96.4,77.8 94.2,71.9 92.0,65.5 89.8,58.7 87.6,51.4 85.4,43.7 83.2,35.6 81.0,27.0" class="accent"/>
+  <text x="228" y="119" class="lbl">x</text>
+  <text x="133" y="28" class="lbl">y</text>
+  <text x="72" y="42" class="lbl" fill="#1d4ed8">g</text>
+  <text x="206" y="168" class="lbl" fill="#b91c1c">f</text>
+  <text x="125" y="220" class="cap">Hình 3</text>
+
+</svg>
