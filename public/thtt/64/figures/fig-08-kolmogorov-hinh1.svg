@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 225" width="270" height="225">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+  .lbl { font-size: 14px; font-style: italic; }
+  .num { font-size: 12px; }
+  .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  .main { stroke: #1a1a1a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #444; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .bold { stroke: #b91c1c; stroke-width: 2.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect x="0" y="0" width="270" height="225" fill="#ffffff" rx="6"/>
+
+  <line x1="25" y1="115" x2="245" y2="115" class="main"/>
+  <line x1="135" y1="205" x2="135" y2="20" class="main"/>
+  <path d="M 63,115 A 72,72 0 0 1 207,115" class="bold"/>
+  <path d="M 63,115 A 72,72 0 0 0 207,115" class="dash"/>
+  <line x1="110" y1="115" x2="110" y2="47.5" class="dash"/>
+  <line x1="110" y1="47.5" x2="135" y2="47.5" class="dash"/>
+  <line x1="200" y1="115" x2="200" y2="84.0" class="dash"/>
+  <line x1="200" y1="84.0" x2="135" y2="84.0" class="dash"/>
+  <text x="248" y="119" class="lbl">x</text>
+  <text x="143" y="28" class="lbl">y</text>
+  <text x="141" y="37" class="num">1</text>
+  <text x="213" y="129" class="num">1</text>
+  <text x="45" y="129" class="num">-1</text>
+  <text x="141" y="201" class="num">-1</text>
+  <text x="135" y="218" class="cap">Hình 1</text>
+
+</svg>

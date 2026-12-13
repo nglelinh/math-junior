@@ -60,6 +60,47 @@ issues:
       báo cuộc thi giải toán 1965–1966
     pages: Tr. 15–16
     url: /thtt/13/10-giai-tri-toan-hoc-va-thong-bao/
+- issue: 64
+  volume: 9
+  month: 1–2
+  year: 1972
+  pages: 16
+  title: Toán học và Tuổi trẻ — Số 64 (1–2/1972)
+  url: /thtt/64/
+  cover: /public/thtt/64/photos/cover.webp
+  articles:
+  - slug: 01-cu-the-va-truu-tuong-trong-viec-hoc-toan
+    section: Nói chuyện với các bạn trẻ yêu toán
+    title: Cụ thể và trừu tượng trong việc học toán
+    pages: Tr. 2–3
+    url: /thtt/64/01-cu-the-va-truu-tuong-trong-viec-hoc-toan/
+  - slug: 02-giai-cac-bai-toan-thi-chon-hsg-lop-10-toan-mien-bac-lan-thu-10-1970-1971
+    section: Tiến tới kỳ thi chọn học sinh giỏi toán toàn miền Bắc lần thứ 11
+    title: Giải các bài toán thi chọn học sinh giỏi lớp 10 toàn miền Bắc lần thứ X
+      (1970–1971)
+    pages: Tr. 3–6
+    url: /thtt/64/02-giai-cac-bai-toan-thi-chon-hsg-lop-10-toan-mien-bac-lan-thu-10-1970-1971/
+  - slug: 03-giai-bai-ky-truoc-61
+    section: Giải bài kỳ trước
+    title: Giải bài kỳ trước (Bài 1/61 – Bài 10/61)
+    pages: Tr. 7–10
+    url: /thtt/64/03-giai-bai-ky-truoc-61/
+  - slug: 04-de-ra-ky-nay-64
+    section: Đề ra kỳ này
+    title: Đề ra kỳ này (Bài 1/64 – Bài 10/64)
+    pages: Tr. 11
+    url: /thtt/64/04-de-ra-ky-nay-64/
+  - slug: 05-vui-xuan-1972-hai-hoa-cau-doi-hinh-vuong-nien-hieu
+    section: Giải trí toán học
+    title: 'Vui Xuân 1972: Hái hoa đầu xuân, Câu đối mừng Xuân & Hình vuông các niên
+      hiệu lịch sử'
+    pages: Tr. 6, 10, 11
+    url: /thtt/64/05-vui-xuan-1972-hai-hoa-cau-doi-hinh-vuong-nien-hieu/
+  - slug: 06-ham-la-gi
+    section: Tìm hiểu sâu thêm toán học phổ thông
+    title: Hàm là gì?
+    pages: Tr. 12–16
+    url: /thtt/64/06-ham-la-gi/
 - issue: 101
   volume: 15
   month: 3–4

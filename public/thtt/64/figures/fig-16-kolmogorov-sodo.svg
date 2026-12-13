@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175">
+<style>
+  text { font-family: 'Times New Roman', Georgia, serif; fill: #1a1a1a; }
+  .lbl { font-size: 14px; font-style: italic; }
+  .num { font-size: 12px; }
+  .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  .main { stroke: #1a1a1a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #444; stroke-width: 1.1; fill: none; }
+  .dash { stroke: #555; stroke-width: 1.2; stroke-dasharray: 5,4; fill: none; }
+  .bold { stroke: #b91c1c; stroke-width: 2.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .accent { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+  .pt { fill: #1a1a1a; }
+</style>
+<rect x="0" y="0" width="460" height="175" fill="#ffffff" rx="6"/>
+
+  <rect x="12" y="12" width="436" height="150" rx="4" class="main" style="fill:#f8fafc;"/>
+  <text x="26" y="34" class="lbl" style="font-style:normal;font-weight:bold;">Các ánh xạ A vào B</text>
+  <rect x="28" y="46" width="380" height="66" rx="3" class="accent" style="fill:rgba(29,78,216,0.06);"/>
+  <text x="42" y="68" class="lbl" style="font-style:normal;fill:#1d4ed8;">Các ánh xạ A lên B</text>
+  <rect x="195" y="76" width="236" height="72" rx="3" class="bold" style="stroke-width:1.8;fill:rgba(185,28,28,0.06);"/>
+  <text x="210" y="138" class="lbl" style="font-style:normal;fill:#b91c1c;">Các ánh xạ có ngược A vào B</text>
+  <rect x="195" y="76" width="213" height="36" rx="2" style="fill:rgba(124,58,237,0.12);stroke:#6d28d9;stroke-width:1.4;"/>
+  <text x="301" y="99" class="lbl" style="font-style:normal;font-weight:bold;fill:#5b21b6;" text-anchor="middle">Các ánh xạ có ngược A lên B</text>
+
+</svg>
