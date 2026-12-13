@@ -12,7 +12,7 @@ permalink: /thtt/498/
 summary: "Phương pháp tách giá trị nguyên để giải phương trình nghiệm nguyên, Hướng dẫn giải đề thi tuyển sinh lớp 10 THPT chuyên Hùng Vương (Phú Thọ) 2018–2019, Đề thi HSG lớp 9 Bình Định và tuyển sinh lớp 10 chuyên Hà Tĩnh 2018–2019, Phương pháp giải một số bài toán tích phân hàm ẩn, Vì sao hầu hết các vật dụng đựng chất lỏng là hình trụ, Đề ra kỳ này 498, Giải bài kỳ trước 494, Đa thức không đổi dấu trên một miền, Thử sức trước kì thi 2019 – Đề số 1, Chuyện về các số, chữ số và Nhiều cách giải cho một bài toán."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">

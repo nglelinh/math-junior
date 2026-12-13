@@ -12,7 +12,7 @@ permalink: /thtt/504/
 summary: "Số 504 (tháng 6/2019) gồm chuyên đề chứng minh tiếp tuyến đường tròn (THCS), đề và lời giải tuyển sinh lớp 10 chuyên Toán Quốc học Huế, HSG lớp 9 Bình Phước, kỳ thi HOMC 2019 (phần 2), phương trình chứa hàm hợp, hai đề thi thử THPT Quốc gia số 6–7 kèm đáp án, Đề ra kỳ này số 504, Giải bài kỳ trước số 500, sử dụng vectơ đơn vị trong hình học và chân dung nhà toán học Stefan Banach."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 {% unless issue_data %}
 <figure class="thtt-fig thtt-cover">
   <img src="{{ '/public/thtt/504/photos/cover.webp' | relative_url }}" alt="Bìa Toán học và Tuổi trẻ số 504 (6-2019)">

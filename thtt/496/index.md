@@ -12,7 +12,7 @@ lang: vi
 summary: "Phương pháp phản chứng trong hình học lớp 7, hướng dẫn giải đề tuyển sinh lớp 10 PTNK ĐHQG TP.HCM & đề thi chuyên Vĩnh Phúc 2018–2019, cuộc khủng hoảng căn cứ phép tính vô cùng bé thế kỷ XVII, định lý Wolstenholme, thuật toán AKS kiểm tra số nguyên tố, đề ra kỳ này số 496 và giải bài số 492."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 ## Mục lục

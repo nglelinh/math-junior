@@ -12,7 +12,7 @@ permalink: /thtt/507/
 summary: "Chân dung nhà toán học Johann Bernoulli (1667–1748), Phương pháp chứng minh các đẳng thức đại số, Hướng dẫn giải đề thi tuyển sinh lớp 10 chuyên ĐHSP Hà Nội và đề thi chuyên Vĩnh Phúc 2019–2020, Vận dụng phương pháp hàm số, Một cách giải hệ phương trình đối xứng loại 2, Công thức L'Hôpital hay công thức Johann Bernoulli?, Khai thác hai bài toán hình học IMO 2015, Bất đẳng thức Bonse, Đề ra kỳ này 507 và Giải bài kỳ trước 503."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">

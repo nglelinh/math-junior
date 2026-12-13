@@ -12,7 +12,7 @@ permalink: /thtt/503/
 summary: "Khai thác tính chất ba đường cao trong tam giác, Đề và lời giải tuyển sinh lớp 10 chuyên Bình Định & Quốc học Huế 2018–2019, HOMC 2019 (Junior Section), Thử sức trước kì thi 2019 (Đề 6 & Đáp án Đề 5), Đề ra kỳ này 503, Giải bài kỳ trước 499, Phương trình có chứa hàm hợp, Đặc biệt hóa bài hình học Balkan MO 2009 và Dãy số dưới cộng tính."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">

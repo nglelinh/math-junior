@@ -12,7 +12,7 @@ permalink: /thtt/501/
 summary: "Chân dung nhà toán học John Wilson (1741–1793), Khai thác bài toán đại số và hình học THCS, Hướng dẫn giải đề HSG lớp 9 Vĩnh Phúc 2017–2018 & Đề tuyển sinh lớp 10 chuyên TP.HCM 2018–2019, Thử sức trước kì thi 2019 (Đáp án Đề 3 & Đề số 4), Hệ thặng dư đầy đủ và ứng dụng, Tổng quát hóa bài toán giao điểm hình chóp & lăng trụ tứ giác, Đề ra kỳ này 501 và Giải bài kỳ trước 497."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">

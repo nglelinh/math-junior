@@ -12,7 +12,7 @@ permalink: /thtt/497/
 summary: "Chào mừng Ngày Nhà giáo Việt Nam 20/11, Khai thác và mở rộng một bài toán hình học lớp 7, Một ứng dụng hay của nhân liên hợp, Đề và lời giải tuyển sinh lớp 10 chuyên Vĩnh Phúc & chuyên Hùng Vương (Phú Thọ) 2018–2019, Cô lập biến xây dựng hàm đặc trưng trong giải hệ phương trình, Khai thác bài hình học IMO 2013, Kết quả cuộc thi Giải Toán và Vật lý năm học 2017–2018, Bất đẳng thức qua các kỳ thi Olympic dưới góc nhìn của một bổ đề, Đề ra kỳ này 497 và Giải bài kỳ trước 493."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">

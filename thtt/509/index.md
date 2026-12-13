@@ -12,7 +12,7 @@ permalink: /thtt/509/
 summary: "Chào mừng Ngày Nhà giáo Việt Nam 20-11, Bài toán liên quan đến nghiệm phương trình bậc lớn hơn 2, Một bổ đề số học hay và ứng dụng, Hướng dẫn giải đề thi lớp 10 chuyên Hà Nội 2019–2020, Đề thi chuyên Lương Văn Tụy Ninh Bình 2019–2020, Lịch sử bài toán trăm trâu trăm cỏ, Bàn về một phương pháp sử dụng định lý Ceva, Kết quả cuộc thi Giải Toán & Vật lí 2018–2019, Đề ra kỳ này 509 và Giải bài kỳ trước 505."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">

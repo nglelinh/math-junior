@@ -12,7 +12,7 @@ permalink: /thtt/511/
 summary: "Chúc Mừng Năm Mới 2020 — Giải bài toán thực tế hình học phẳng THCS, Phương pháp đặt biến phụ giải phương trình vô tỷ, Hướng dẫn giải HSG lớp 9 TP.HCM & Đề HSG lớp 9 Bình Định 2018–2019, Tính đơn điệu và cực trị hàm hợp, Kĩ thuật tạo nhân tử kép, Ý nghĩa về số 5, Đề ra kỳ này 511, Giải bài kỳ trước 507, Phép quay vectơ (Nguyễn Minh Hà), và “Số học” của Diophantus."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">

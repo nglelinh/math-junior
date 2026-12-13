@@ -12,7 +12,7 @@ permalink: /thtt/495/
 summary: "Chân dung nhà toán học Ấn Độ Brahmagupta (598–668 SCN), Hãy nhìn những bài toán theo hướng hữu dụng, Ứng dụng của một bất đẳng thức cơ bản, Hướng dẫn giải đề thi tuyển sinh lớp 10 chuyên KHTN Hà Nội và Đề thi tuyển sinh THPT Năng khiếu TP.HCM 2018–2019, Hệ phương trình dưới góc nhìn đa chiều, Lịch sử hình thành và phát triển lượng giác học, Ứng dụng giới hạn trong bài toán hàm số, Đề ra kỳ này 495 và Giải bài kỳ trước 491."
 ---
 
-{% assign issue_data = site.data.thtt_issues | where: "issue", page.issue | first %}
+{% assign issue_data = site.data.thtt_issues.issues | where: "issue", page.issue | first %}
 
 {% unless issue_data %}
 <figure class="thtt-fig">
