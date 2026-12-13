@@ -46,7 +46,7 @@ Similarly, $m = 50 - n = 50 - 47 = 3$.
 
 **Bài toán.** Có $3$ lon coca giống hệt nhau, $2$ lon trà xanh giống hệt nhau, $2$ lon nước cam giống hệt nhau được sắp xếp thành một hàng. Tính số cách sắp xếp để cho $3$ lon coca xếp cạnh nhau và $2$ lon trà xanh không xếp cạnh nhau.
 
-**Lời giải.** Ta xét mô hình $\_(CCC)\_O\_O\_$, trong đó $C$ chỉ lon coca, $T$ chỉ lon trà xanh và $O$ là lon nước cam. Có $4$ chỗ trống $\_$ để sắp xếp $2T$. Vậy số cách sắp xếp là $C_4^2$.
+**Lời giải.** Ta xét mô hình $$\_(CCC)\_O\_O\_$$, trong đó $C$ chỉ lon coca, $T$ chỉ lon trà xanh và $O$ là lon nước cam. Có $4$ chỗ trống $$\_$$ để sắp xếp $2T$. Vậy số cách sắp xếp là $C_4^2$.
 
 Chú ý rằng thứ tự của hai lon trà xanh không quan trọng vì chúng giống hệt nhau. Mặt khác ta có $3$ mô hình là $(CCC)$ nằm ở bên trái, ở giữa hoặc bên phải $2$ lon nước cam. Do đó số cách sắp xếp thỏa mãn đề bài là $3 \times C_4^2 = 18$. $\square$
 

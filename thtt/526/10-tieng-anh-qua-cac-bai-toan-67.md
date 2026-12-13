@@ -43,7 +43,7 @@ From the equation $\dfrac{180(n - 2)}{n} = 156$, we get $n = 15$. Thus the numbe
 
 **Lời giải.** Ta sử dụng quy tắc sau: Một số chia hết cho $11$ nếu tổng các chữ số ở vị trí chẵn và tổng các chữ số ở vị trí lẻ có hiệu là bội số của $11$.
 
-Xét các số có dạng $\overline{1\_\_\_}$. Theo quy tắc trên, chữ số thứ ba (tính từ trái sang) phải là số $4$, và các chữ số $2, 3$ có thể đặt vào hai vị trí trống còn lại theo bất kì thứ tự nào. Từ đó ta có hai số là $1243$ và $1342$.
+Xét các số có dạng $$\overline{1\_\_\_}$$. Theo quy tắc trên, chữ số thứ ba (tính từ trái sang) phải là số $4$, và các chữ số $2, 3$ có thể đặt vào hai vị trí trống còn lại theo bất kì thứ tự nào. Từ đó ta có hai số là $1243$ và $1342$.
 
 Tương tự, với mỗi trường hợp trong ba trường hợp còn lại (chữ số đầu là $2, 3$ hoặc $4$) ta có hai số chia hết cho $11$. Do đó có tất cả $8$ số thỏa mãn yêu cầu đề bài.
 
