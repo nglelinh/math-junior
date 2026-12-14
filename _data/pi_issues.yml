@@ -346,3 +346,320 @@ issues:
     title: Toán của Bi
     pages: 58–60
     url: /pi/tap1-so04/13-toan-cua-bi/
+- slug: tap1-so05
+  volume: 1
+  issue: 5
+  year: 2017
+  label: Tập 1 · Số 5
+  title: Tạp chí Pi — Tập 1 · Số 5 (Tháng 5/2017)
+  pages: '64'
+  cover: /public/pi/tap1-so05/photos/cover.webp
+  url: /pi/tap1-so05/
+  articles:
+  - slug: cong-thuc-euler
+    section: Toán học từ cổ điển đến hiện đại
+    title: Công thức Euler
+    pages: 3–5
+    url: /pi/tap1-so05/cong-thuc-euler/
+  - slug: tim-chan-ly-tu-du-lieu-tho
+    section: Toán học và Đời sống
+    title: 'Tìm chân lý từ dữ liệu thô: suy diễn chủ đề và hình học'
+    pages: 6–12
+    url: /pi/tap1-so05/tim-chan-ly-tu-du-lieu-tho/
+  - slug: khai-thac-mot-bai-toan-hinh-hoc
+    section: Giải toán cùng bạn
+    title: Khai thác một bài toán hình học
+    pages: 13–16
+    url: /pi/tap1-so05/khai-thac-mot-bai-toan-hinh-hoc/
+  - slug: mot-so-bai-toan-so-hoc-to-hop
+    section: Giải toán cùng bạn
+    title: Một số bài toán Số học - Tổ hợp (tiếp theo và hết)
+    pages: 17–19
+    url: /pi/tap1-so05/mot-so-bai-toan-so-hoc-to-hop/
+  - slug: thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học
+    pages: 20–27
+    url: /pi/tap1-so05/thach-thuc-toan-hoc/
+  - slug: doi-song-toan-hoc-viet-nam
+    section: Lịch sử Toán học
+    title: Đời sống toán học ở nước Việt Nam Dân chủ Cộng hòa (tiếp theo và hết)
+    pages: 28–33
+    url: /pi/tap1-so05/doi-song-toan-hoc-viet-nam/
+  - slug: nonstandard-analysis
+    section: Đường vào toán học
+    title: A radically elementary introduction to nonstandard analysis
+    pages: 34–37
+    url: /pi/tap1-so05/nonstandard-analysis/
+  - slug: noi-chuyen-ve-toan-ung-dung
+    section: Đối thoại Toán học
+    title: Nói chuyện về Toán ứng dụng
+    pages: 38–44
+    url: /pi/tap1-so05/noi-chuyen-ve-toan-ung-dung/
+  - slug: hon-40-nam-viet-nam-tham-du-imo
+    section: Đấu trường toán học
+    title: Hơn 40 năm Việt Nam tham dự IMO
+    pages: 45–47
+    url: /pi/tap1-so05/hon-40-nam-viet-nam-tham-du-imo/
+  - slug: imo-doi-chuyen-hau-truong
+    section: Đấu trường toán học
+    title: IMO – đôi chuyện hậu trường
+    pages: 48–49
+    url: /pi/tap1-so05/imo-doi-chuyen-hau-truong/
+  - slug: giao-duc-stem-bai-hoc-tu-vuong-quoc-anh
+    section: Góc STEM
+    title: Giáo dục STEM bài học từ Vương quốc Anh
+    pages: 50–52
+    url: /pi/tap1-so05/giao-duc-stem-bai-hoc-tu-vuong-quoc-anh/
+  - slug: quan-toan
+    section: Quán Toán
+    title: Quán Toán
+    pages: 53–56
+    url: /pi/tap1-so05/quan-toan/
+  - slug: toan-cua-bi
+    section: Toán của Bi
+    title: Toán của Bi
+    pages: 57–62
+    url: /pi/tap1-so05/toan-cua-bi/
+  - slug: cuoc-thi-va-the-le
+    section: Thông tin Tạp chí
+    title: Cuộc thi Tôi & Toán học và Thể lệ gửi bài, đặt báo
+    pages: 1, 63
+    url: /pi/tap1-so05/cuoc-thi-va-the-le/
+- slug: tap1-so06
+  volume: 1
+  issue: 6
+  year: 2017
+  label: Tập 1 · Số 6
+  title: Tạp chí Pi — Tập 1 · Số 6 (Tháng 6/2017)
+  pages: '68'
+  cover: /public/pi/tap1-so06/photos/cover.webp
+  url: /pi/tap1-so06/
+  articles:
+  - slug: 01-loi-toa-soan
+    section: Lời tòa soạn
+    title: Chúc mừng ngày Quốc tế Thiếu nhi
+    pages: '2'
+    url: /pi/tap1-so06/01-loi-toa-soan/
+  - slug: 02-doi-xung-hon-hinh-cau
+    section: Toán học từ cổ điển đến hiện đại
+    title: Đối xứng hơn hình cầu
+    pages: 3-7
+    url: /pi/tap1-so06/02-doi-xung-hon-hinh-cau/
+  - slug: 03-giai-phuong-trinh-bac-hai-va-bac-ba
+    section: Toán học từ cổ điển đến hiện đại
+    title: Giải phương trình bậc hai và bậc ba
+    pages: 8-12
+    url: /pi/tap1-so06/03-giai-phuong-trinh-bac-hai-va-bac-ba/
+  - slug: 04-bai-toan-fermat-va-bai-toan-steiner
+    section: Toán học và Đời sống
+    title: Bài toán Fermat và bài toán Steiner từ góc nhìn thực tiễn và lịch sử
+    pages: 13-18
+    url: /pi/tap1-so06/04-bai-toan-fermat-va-bai-toan-steiner/
+  - slug: 05-van-tru-hoc
+    section: Toán học và Đời sống
+    title: 'Vận trù học: sự trở lại của ngành toán ứng dụng bị lãng quên'
+    pages: 19-20
+    url: /pi/tap1-so06/05-van-tru-hoc/
+  - slug: 06-lam-toan-mua-sen
+    section: Giải toán cùng bạn
+    title: Làm toán mùa sen
+    pages: 21-23
+    url: /pi/tap1-so06/06-lam-toan-mua-sen/
+  - slug: 07-thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học (Đính chính, P61–P70 và Giải bài kỳ trước)
+    pages: 24-39
+    url: /pi/tap1-so06/07-thach-thuc-toan-hoc/
+  - slug: 08-cardano-va-ars-magna
+    section: Lịch sử Toán học
+    title: Cardano và Ars Magna
+    pages: 40-44
+    url: /pi/tap1-so06/08-cardano-va-ars-magna/
+  - slug: 09-imo-doi-chuyen-hau-truong
+    section: Đấu trường Toán học
+    title: 'IMO: Đôi chuyện hậu trường'
+    pages: 45-47
+    url: /pi/tap1-so06/09-imo-doi-chuyen-hau-truong/
+  - slug: 10-ha-canh-an-toan
+    section: Góc STEM
+    title: Hạ cánh an toàn – hoạt động STEM thú vị
+    pages: 48-51
+    url: /pi/tap1-so06/10-ha-canh-an-toan/
+  - slug: 11-the-nao-la-mot-ngay
+    section: Trạm thiên văn
+    title: Thế nào là một ngày?
+    pages: 52-54
+    url: /pi/tap1-so06/11-the-nao-la-mot-ngay/
+  - slug: 12-quan-toan
+    section: Quán Toán
+    title: Quán Toán (Chuyện bác Tôm làm toán, Lâu đài của nhà vua, Giải đáp bài Tiết
+      kiệm nguyên liệu)
+    pages: 55-58
+    url: /pi/tap1-so06/12-quan-toan/
+  - slug: 13-toan-cua-bi
+    section: Toán của Bi
+    title: Chiếc cân thăng bằng và Trò chơi Nim
+    pages: 59-62
+    url: /pi/tap1-so06/13-toan-cua-bi/
+  - slug: 14-thong-tin-toa-soan
+    section: Thông tin tòa soạn
+    title: Thể lệ gửi bài, Ban Biên tập & Học bổng Toán học Ngô Bảo Châu
+    pages: 63-65
+    url: /pi/tap1-so06/14-thong-tin-toa-soan/
+- slug: tap1-so07
+  volume: 1
+  issue: 7
+  year: 2017
+  label: Tập 1 · Số 7
+  title: Tạp chí Pi — Tập 1 · Số 7 (Tháng 7/2017)
+  pages: '68'
+  cover: /public/pi/tap1-so07/photos/cover.webp
+  url: /pi/tap1-so07/
+  articles:
+  - slug: 01-so-va-hinh
+    section: Toán học
+    title: Số và hình
+    pages: 3–4
+    url: /pi/tap1-so07/01-so-va-hinh/
+  - slug: 02-doi-xung-hon-hinh-cau
+    section: Toán học từ cổ điển đến hiện đại
+    title: Đối xứng hơn hình cầu (tiếp theo)
+    pages: 5–10
+    url: /pi/tap1-so07/02-doi-xung-hon-hinh-cau/
+  - slug: 03-tuyen-sinh-tuyen-chong-va-giai-thuong-nobel
+    section: Toán học và Đời sống
+    title: Tuyển sinh, tuyển chồng và giải thưởng Nobel!
+    pages: 11–15
+    url: /pi/tap1-so07/03-tuyen-sinh-tuyen-chong-va-giai-thuong-nobel/
+  - slug: 04-con-kien-ma-leo-canh-da
+    section: Giải toán cùng bạn
+    title: Con kiến mà leo cành đa
+    pages: 16–18
+    url: /pi/tap1-so07/04-con-kien-ma-leo-canh-da/
+  - slug: 05-thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học (P71–P80 và Giải bài kỳ trước P41–P49)
+    pages: 19–36
+    url: /pi/tap1-so07/05-thach-thuc-toan-hoc/
+  - slug: 06-doi-tuyen-imo-2017
+    section: Đối thoại Toán học
+    title: 'Đội tuyển IMO 2017: Toán không chỉ là những bài tập, Toán là cuộc đời'
+    pages: 37–40
+    url: /pi/tap1-so07/06-doi-tuyen-imo-2017/
+  - slug: 07-cac-cuoc-thi-giai-toan-cua-hungary
+    section: Đấu trường Toán học
+    title: Các cuộc thi giải toán của Hungary
+    pages: 41–44
+    url: /pi/tap1-so07/07-cac-cuoc-thi-giai-toan-cua-hungary/
+  - slug: 08-giai-stem-quoc-te-quang-tri
+    section: Góc STEM
+    title: Giải STEM quốc tế của vùng đất nắng lửa Quảng Trị
+    pages: 45–46
+    url: /pi/tap1-so07/08-giai-stem-quoc-te-quang-tri/
+  - slug: 09-the-nao-la-mot-ngay
+    section: Trạm Thiên văn
+    title: Thế nào là một ngày? (tiếp theo)
+    pages: 47–49
+    url: /pi/tap1-so07/09-the-nao-la-mot-ngay/
+  - slug: 10-ngay-hoi-toan-hoc-mo-2017
+    section: Sự kiện
+    title: Ngày hội Toán học mở 2017 (Math Open Day – MOD 2017)
+    pages: '49'
+    url: /pi/tap1-so07/10-ngay-hoi-toan-hoc-mo-2017/
+  - slug: 11-gia-thuyet-thoi-gian-ma
+    section: Quán Toán
+    title: Giả thuyết Thời gian Ma
+    pages: 50–56
+    url: /pi/tap1-so07/11-gia-thuyet-thoi-gian-ma/
+  - slug: 12-hoc-lap-trinh-scratch-bai-1
+    section: Toán của Bi
+    title: Học lập trình Scratch (Bài 1)
+    pages: 57–62
+    url: /pi/tap1-so07/12-hoc-lap-trinh-scratch-bai-1/
+  - slug: 13-the-le-gui-bai-va-dat-bao
+    section: Thông tin Tòa soạn
+    title: Cuộc thi "Tôi & Toán học", Thể lệ gửi bài, Đặt báo và Ban biên tập
+    pages: 2, 63–64
+    url: /pi/tap1-so07/13-the-le-gui-bai-va-dat-bao/
+- slug: tap1-so08
+  volume: 1
+  issue: 8
+  year: 2017
+  label: Tập 1 · Số 8
+  title: Tạp chí Pi — Tập 1 · Số 8 (Tháng 8/2017)
+  pages: '68'
+  cover: /public/pi/tap1-so08/photos/cover.webp
+  url: /pi/tap1-so08/
+  articles:
+  - slug: toan-hoc-pho-thong-to-be-or-not-to-be
+    section: Toán học từ cổ điển đến hiện đại
+    title: 'Toán học phổ thông: to be or not to be'
+    pages: 3-6
+    url: /pi/tap1-so08/toan-hoc-pho-thong-to-be-or-not-to-be/
+  - slug: ngon-ngu-cua-thien-nhien-la-toan-hoc
+    section: Toán học và Đời sống
+    title: Ngôn ngữ của thiên nhiên là toán học
+    pages: 7-10
+    url: /pi/tap1-so08/ngon-ngu-cua-thien-nhien-la-toan-hoc/
+  - slug: do-thi-de-bruijn-lap-rap-trinh-tu-dna
+    section: Toán học và Đời sống
+    title: 'Đồ thị de Bruijn: công cụ làm điều "không thể" thành "có thể" trong bài
+      toán lắp ráp trình tự DNA'
+    pages: 11-14
+    url: /pi/tap1-so08/do-thi-de-bruijn-lap-rap-trinh-tu-dna/
+  - slug: do-thi-cua-da-thuc
+    section: Giải toán cùng bạn
+    title: Đồ thị của đa thức
+    pages: 15-18
+    url: /pi/tap1-so08/do-thi-cua-da-thuc/
+  - slug: thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học
+    pages: 19-30
+    url: /pi/tap1-so08/thach-thuc-toan-hoc/
+  - slug: maryam-mirzakhani-va-bai-toan-4-mau-tu-chon
+    section: Lịch sử Toán học
+    title: Maryam Mirzakhani và bài toán 4 màu tự chọn
+    pages: 31-33
+    url: /pi/tap1-so08/maryam-mirzakhani-va-bai-toan-4-mau-tu-chon/
+  - slug: lich-su-ky-la-cua-dau-bang
+    section: Lịch sử Toán học
+    title: Lịch sử kỳ lạ của dấu bằng
+    pages: 34-36
+    url: /pi/tap1-so08/lich-su-ky-la-cua-dau-bang/
+  - slug: tan-man-ve-nghe-lam-toan
+    section: Đối thoại Toán học
+    title: Tản mạn về nghề làm toán
+    pages: 37-40
+    url: /pi/tap1-so08/tan-man-ve-nghe-lam-toan/
+  - slug: truong-chuyen-va-van-de-boi-duong-hoc-sinh-gioi
+    section: Đấu trường toán học
+    title: Trường chuyên và vấn đề bồi dưỡng học sinh giỏi
+    pages: 41-44
+    url: /pi/tap1-so08/truong-chuyen-va-van-de-boi-duong-hoc-sinh-gioi/
+  - slug: stem-duoc-ra-doi-o-my-nhu-the-nao
+    section: Góc STEM
+    title: STEM được ra đời ở Mỹ như thế nào?
+    pages: 45-46
+    url: /pi/tap1-so08/stem-duoc-ra-doi-o-my-nhu-the-nao/
+  - slug: do-khoang-cach-trong-vu-tru-bang-phuong-phap-thi-sai
+    section: Trạm thiên văn
+    title: Đo khoảng cách trong vũ trụ bằng phương pháp thị sai
+    pages: 47-49
+    url: /pi/tap1-so08/do-khoang-cach-trong-vu-tru-bang-phuong-phap-thi-sai/
+  - slug: quan-toan
+    section: Quán Toán
+    title: Quán Toán
+    pages: 50-52
+    url: /pi/tap1-so08/quan-toan/
+  - slug: hoc-lap-trinh-scratch-bai-2
+    section: Toán của Bi
+    title: 'Học lập trình Scratch - Bài 2: Khám phá sân khấu'
+    pages: 53-58
+    url: /pi/tap1-so08/hoc-lap-trinh-scratch-bai-2/
+  - slug: bai-toan-tim-duong-di
+    section: Toán của Bi
+    title: Bài toán tìm đường đi
+    pages: 59-62
+    url: /pi/tap1-so08/bai-toan-tim-duong-di/
