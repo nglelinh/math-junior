@@ -285,7 +285,7 @@ Nhân (1) với $1{,}1$: $1{,}1x + 1{,}1y = 462$. Trừ (2) cho (1'): $0{,}1y = 
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Quy trình $3$ bước:** Chọn $2$ ẩn kèm **điều kiện và đơn vị** $\to$ lập $2$ phương trình từ $2$ dữ kiện độc lập và giải hệ $\to$ **đối chiếu điều kiện** rồi kết luận.
-- **Kĩ thuật Điểm chính:**
+- **Kĩ thuật quan trọng:**
   - Chú ý đổi đúng đơn vị (đặc biệt là phút $\to$ giờ).
   - Với bài toán năng suất / chuyển động dòng nước có dạng $\dfrac{a}{x}, \dfrac{b}{y}$ (hoặc $\dfrac{a}{x+y}, \dfrac{b}{x-y}$), đặt **ẩn phụ** để đưa về hệ bậc nhất quen thuộc.
 </div>

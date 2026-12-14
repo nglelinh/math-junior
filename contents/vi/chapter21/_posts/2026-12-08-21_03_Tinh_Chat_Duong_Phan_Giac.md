@@ -34,7 +34,7 @@ Hãy hình dung bạn đứng tại đỉnh $A$, hai cánh tay giang ra theo hư
 
 Nhưng khi cạnh $AC$ dài hơn cạnh $AB$, cùng một góc quay bằng $\dfrac{\widehat{A}}{2}$ ở đỉnh $A$, tia nhìn vươn ra phía $C$ xa hơn sẽ quét được một đoạn $DC$ **dài hơn** đoạn $DB$ ở phía cạnh ngắn $AB$. Độ dài hai đoạn $DB$ và $DC$ co giãn theo đúng tỉ lệ hai cạnh $AB$ và $AC$.
 
-Làm sao biến trực giác này thành chứng minh chặt chẽ bằng định lí Thalès? Ý tưởng Điểm chính là **tạo ra một đường song song để dựng tam giác cân phụ**: khi kẻ đường thẳng qua $B$ song song với $AC$ cắt đường thẳng $AD$ tại $E$, góc phân giác giúp tạo nên cặp góc so le trong bằng nhau ($\widehat{BEA} = \widehat{EAC} = \widehat{BAE}$). Nhờ vậy, cạnh $AB$ được "sao chép" sang đoạn $BE$, biến bài toán đường phân giác về ngay hệ quả định lí Thalès!
+Làm sao biến trực giác này thành chứng minh chặt chẽ bằng định lí Thalès? Ý tưởng quan trọng là **tạo ra một đường song song để dựng tam giác cân phụ**: khi kẻ đường thẳng qua $B$ song song với $AC$ cắt đường thẳng $AD$ tại $E$, góc phân giác giúp tạo nên cặp góc so le trong bằng nhau ($\widehat{BEA} = \widehat{EAC} = \widehat{BAE}$). Nhờ vậy, cạnh $AB$ được "sao chép" sang đoạn $BE$, biến bài toán đường phân giác về ngay hệ quả định lí Thalès!
 
 ## Định nghĩa và Kết quả chính
 
