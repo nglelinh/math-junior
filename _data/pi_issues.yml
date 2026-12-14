@@ -1900,3 +1900,328 @@ issues:
     title: Tổng mục lục Tạp chí Pi năm 2018
     pages: 59–64
     url: /pi/tap2-so12/tong-muc-luc-tap-chi-pi-nam-2018/
+- slug: tap3-so01
+  volume: 3
+  issue: 1
+  year: 2019
+  label: Tập 3 · Số 1
+  title: Tạp chí Pi — Tập 3 · Số 1 (Tháng 1/2019)
+  pages: '68'
+  cover: /public/pi/tap3-so01/photos/cover.webp
+  url: /pi/tap3-so01/
+  articles:
+  - slug: the-le-cuoc-thi-cung-pi-giai-toan
+    section: Thông tin Tạp chí
+    title: Thể lệ cuộc thi "Cùng Pi giải toán"
+    pages: 2–3
+    url: /pi/tap3-so01/the-le-cuoc-thi-cung-pi-giai-toan/
+  - slug: pi-len-ba
+    section: Thông tin Tạp chí
+    title: Pi lên ba
+    pages: '5'
+    url: /pi/tap3-so01/pi-len-ba/
+  - slug: cong-nghe-blockchain-voi-cac-ung-dung-thuc-tien-da-dang
+    section: Toán học và đời sống
+    title: Công nghệ blockchain với các ứng dụng thực tiễn đa dạng
+    pages: 6–13
+    url: /pi/tap3-so01/cong-nghe-blockchain-voi-cac-ung-dung-thuc-tien-da-dang/
+  - slug: chuyen-ve-nhung-nha-toan-hoc-tre-duoc-tang-thuong-huy-chuong-fields-nam-2018-phan-1
+    section: Lịch sử Toán học
+    title: Chuyện về những nhà toán học trẻ được tặng thưởng Huy chương Fields năm
+      2018 (Phần 1)
+    pages: 14–21
+    url: /pi/tap3-so01/chuyen-ve-nhung-nha-toan-hoc-tre-duoc-tang-thuong-huy-chuong-fields-nam-2018-phan-1/
+  - slug: nhung-loi-sai-trong-cac-chung-minh-hinh-hoc
+    section: Giải toán cùng bạn
+    title: Những lỗi sai trong các chứng minh hình học
+    pages: 22–27
+    url: /pi/tap3-so01/nhung-loi-sai-trong-cac-chung-minh-hinh-hoc/
+  - slug: thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học
+    pages: 28–45
+    url: /pi/tap3-so01/thach-thuc-toan-hoc/
+  - slug: nuoc-va-nhung-dieu-chua-biet-ky-1
+    section: Góc STEM
+    title: Nước và những điều chưa biết — Kỳ 1. Các tính chất của nước
+    pages: 46–48
+    url: /pi/tap3-so01/nuoc-va-nhung-dieu-chua-biet-ky-1/
+  - slug: quy-tich-bong-nang-phan-1
+    section: Trạm Thiên văn
+    title: Quỹ tích bóng nắng (Phần 1)
+    pages: 49–51
+    url: /pi/tap3-so01/quy-tich-bong-nang-phan-1/
+  - slug: p-va-np
+    section: Quán Toán
+    title: P và NP
+    pages: 52–54
+    url: /pi/tap3-so01/p-va-np/
+  - slug: paul-dirac-va-bai-toan-ve-nhung-con-ca-am
+    section: Quán Toán
+    title: Paul Dirac và bài toán về những con cá âm
+    pages: 55–56
+    url: /pi/tap3-so01/paul-dirac-va-bai-toan-ve-nhung-con-ca-am/
+  - slug: nha-hang-tet-va-chung-minh-khong-loi
+    section: Quán Toán
+    title: Nhà hàng Tết & Chứng minh không lời
+    pages: '57'
+    url: /pi/tap3-so01/nha-hang-tet-va-chung-minh-khong-loi/
+  - slug: robin-va-nhung-hon-dao-bi-an
+    section: Toán của Bi
+    title: Robin và những hòn đảo bí ẩn
+    pages: 58–60
+    url: /pi/tap3-so01/robin-va-nhung-hon-dao-bi-an/
+  - slug: bai-toan-trao-doi
+    section: Toán của Bi
+    title: Bài toán “trao đổi”
+    pages: 61–62
+    url: /pi/tap3-so01/bai-toan-trao-doi/
+  - slug: ngay-hoi-toan-hoc-mo-2018-tai-tp-ho-chi-minh
+    section: Đời sống toán học
+    title: Ngày hội Toán học mở 2018 tại TP. Hồ Chí Minh
+    pages: 63–64
+    url: /pi/tap3-so01/ngay-hoi-toan-hoc-mo-2018-tai-tp-ho-chi-minh/
+  - slug: thong-tin-tap-chi
+    section: Thông tin Tạp chí
+    title: Thể lệ gửi bài, đặt báo và Ban biên tập
+    pages: 4, 65–68
+    url: /pi/tap3-so01/thong-tin-tap-chi/
+- slug: tap3-so02
+  volume: 3
+  issue: 2
+  year: 2019
+  label: Tập 3 · Số 2
+  title: Tạp chí Pi — Tập 3 · Số 2 (Tháng 2/2019)
+  pages: '68'
+  cover: /public/pi/tap3-so02/photos/cover.webp
+  url: /pi/tap3-so02/
+  articles:
+  - slug: ung-dung-cua-thong-ke-toan-hoc-trong-phat-hien-gian-lan-va-cac-linh-vuc-khac
+    section: Toán học và đời sống
+    title: Ứng dụng của Thống kê toán học trong phát hiện gian lận và các lĩnh vực
+      khác
+    pages: 3-9
+    url: /pi/tap3-so02/ung-dung-cua-thong-ke-toan-hoc-trong-phat-hien-gian-lan-va-cac-linh-vuc-khac/
+  - slug: chuyen-ve-nhung-nha-toan-hoc-tre-duoc-tang-thuong-huy-chuong-fields-nam-2018-phan-2
+    section: Lịch sử Toán học
+    title: Chuyện về những nhà toán học trẻ được tặng thưởng Huy chương Fields năm
+      2018 (Phần 2)
+    pages: 10-16
+    url: /pi/tap3-so02/chuyen-ve-nhung-nha-toan-hoc-tre-duoc-tang-thuong-huy-chuong-fields-nam-2018-phan-2/
+  - slug: cung-tim-loi-giai-bai-p228
+    section: Giải toán cùng bạn
+    title: Cùng tìm lời giải bài P228
+    pages: 17-21
+    url: /pi/tap3-so02/cung-tim-loi-giai-bai-p228/
+  - slug: thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học
+    pages: 22-41
+    url: /pi/tap3-so02/thach-thuc-toan-hoc/
+  - slug: tong-abel
+    section: Diễn đàn dạy và học Toán
+    title: Tổng Abel
+    pages: '42'
+    url: /pi/tap3-so02/tong-abel/
+  - slug: nuoc-va-nhung-dieu-chua-biet-ky-2-nguon-goc-cua-cac-tinh-chat-cua-nuoc
+    section: Góc STEM
+    title: 'Nước và những điều chưa biết. Kỳ 2: Nguồn gốc của các tính chất của nước'
+    pages: 43-46
+    url: /pi/tap3-so02/nuoc-va-nhung-dieu-chua-biet-ky-2-nguon-goc-cua-cac-tinh-chat-cua-nuoc/
+  - slug: quy-tich-bong-nang-phan-2
+    section: Trạm Thiên văn
+    title: Quỹ tích bóng nắng (Phần 2)
+    pages: 47-49
+    url: /pi/tap3-so02/quy-tich-bong-nang-phan-2/
+  - slug: bon-the-gioi-ao-va-mot-the-gioi-thuc
+    section: Quán Toán
+    title: Bốn thế giới ảo và một thế giới thực
+    pages: 50-52
+    url: /pi/tap3-so02/bon-the-gioi-ao-va-mot-the-gioi-thuc/
+  - slug: alice-o-xu-so-dieu-ky-chuyen-chua-ke
+    section: Quán Toán
+    title: 'Alice ở xứ sở diệu kỳ: chuyện chưa kể'
+    pages: '53'
+    url: /pi/tap3-so02/alice-o-xu-so-dieu-ky-chuyen-chua-ke/
+  - slug: so-do-doan-thang-va-cac-bai-toan-tinh-tuoi
+    section: Toán của Bi
+    title: Sơ đồ đoạn thẳng và các bài toán tính tuổi
+    pages: 54-58
+    url: /pi/tap3-so02/so-do-doan-thang-va-cac-bai-toan-tinh-tuoi/
+  - slug: giai-thuong-le-van-thiem-va-chu-tich-dau-tien-gs-ha-huy-khoai
+    section: Đời sống Toán học
+    title: Giải thưởng Lê Văn Thiêm và Chủ tịch đầu tiên – GS Hà Huy Khoái
+    pages: 59-62
+    url: /pi/tap3-so02/giai-thuong-le-van-thiem-va-chu-tich-dau-tien-gs-ha-huy-khoai/
+  - slug: hoi-thao-truong-he-toan-hoc-kinh-nghiem-viet-nam-va-the-gioi
+    section: Đời sống Toán học
+    title: 'Hội thảo "Trường hè Toán học: Kinh nghiệm Việt Nam và thế giới"'
+    pages: 63-64
+    url: /pi/tap3-so02/hoi-thao-truong-he-toan-hoc-kinh-nghiem-viet-nam-va-the-gioi/
+- slug: tap3-so03
+  volume: 3
+  issue: 3
+  year: 2019
+  label: Tập 3 · Số 3
+  title: Tạp chí Pi — Tập 3 · Số 3 (Tháng 3/2019)
+  pages: '68'
+  cover: /public/pi/tap3-so03/photos/cover.webp
+  url: /pi/tap3-so03/
+  articles:
+  - slug: 01-xin-dung-cuong-dieu-cong-nghe-blockchain
+    section: Toán học và Đời sống
+    title: Xin đừng cường điệu công nghệ blockchain
+    pages: 3–9
+    url: /pi/tap3-so03/01-xin-dung-cuong-dieu-cong-nghe-blockchain/
+  - slug: 02-mot-cach-tiep-can-bai-toan-dem-so-lop-tuong-duong
+    section: Giải toán cùng bạn
+    title: Một cách tiếp cận bài toán đếm số lớp tương đương
+    pages: 10–18
+    url: /pi/tap3-so03/02-mot-cach-tiep-can-bai-toan-dem-so-lop-tuong-duong/
+  - slug: 03-cac-bai-toan-tinh-the-tich-dai-thanh-toan-hoc-chi-minh
+    section: Lịch sử Toán học
+    title: Các bài toán tính thể tích trong cuốn sách toán Hán Nôm Đại thành Toán
+      học chỉ minh của Phạm Gia Kỳ
+    pages: 19–25
+    url: /pi/tap3-so03/03-cac-bai-toan-tinh-the-tich-dai-thanh-toan-hoc-chi-minh/
+  - slug: 04-thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học (P271–P280 và Giải bài kỳ trước P241–P250)
+    pages: 26–43
+    url: /pi/tap3-so03/04-thach-thuc-toan-hoc/
+  - slug: 05-tim-toi-xung-quanh-mot-bai-toan-thi-olympic-brazil-2005
+    section: Diễn đàn dạy và học Toán
+    title: Tìm tòi xung quanh một bài toán thi Olympic Toán học của Brazil năm 2005
+    pages: 44–47
+    url: /pi/tap3-so03/05-tim-toi-xung-quanh-mot-bai-toan-thi-olympic-brazil-2005/
+  - slug: 06-nuoc-va-nhung-dieu-chua-biet-ky-3
+    section: Góc STEM
+    title: 'Nước và những điều chưa biết — Kỳ 3: Giải thích các tính chất của nước'
+    pages: 48–50
+    url: /pi/tap3-so03/06-nuoc-va-nhung-dieu-chua-biet-ky-3/
+  - slug: 07-quan-toan
+    section: Quán Toán
+    title: Quán Toán (Thêm đôi điều về hệ mật mã khóa công khai RSA; Dò tìm mật khẩu;
+      Có bao nhiêu tam giác; Giải đáp bài Cầu thang có bao nhiêu bậc)
+    pages: 51–56
+    url: /pi/tap3-so03/07-quan-toan/
+  - slug: 08-trang-quang-thi-han-trang-tan-thi-mua
+    section: Trạm Thiên văn
+    title: '"Trăng quầng thì hạn, trăng tán thì mưa"'
+    pages: 57–58
+    url: /pi/tap3-so03/08-trang-quang-thi-han-trang-tan-thi-mua/
+  - slug: 09-huong-dan-giai-cac-sudoku-phien-ban-hinh-anh
+    section: Toán của Bi
+    title: Hướng dẫn giải các Sudoku phiên bản hình ảnh
+    pages: 59–63
+    url: /pi/tap3-so03/09-huong-dan-giai-cac-sudoku-phien-ban-hinh-anh/
+  - slug: 10-gap-mat-dau-xuan-hoi-toan-hoc-viet-nam
+    section: Đời sống Toán học
+    title: Gặp mặt đầu xuân Hội Toán học Việt Nam
+    pages: '64'
+    url: /pi/tap3-so03/10-gap-mat-dau-xuan-hoi-toan-hoc-viet-nam/
+  - slug: 11-the-le-gui-bai-dat-bao-va-ban-bien-tap
+    section: Tòa soạn
+    title: Thể lệ gửi bài, đặt báo và Ban biên tập
+    pages: 2, 65
+    url: /pi/tap3-so03/11-the-le-gui-bai-dat-bao-va-ban-bien-tap/
+- slug: tap3-so04
+  volume: 3
+  issue: 4
+  year: 2019
+  label: Tập 3 · Số 4
+  title: Tạp chí Pi — Tập 3 · Số 4 (Tháng 4/2019)
+  pages: '68'
+  cover: /public/pi/tap3-so04/photos/cover.webp
+  url: /pi/tap3-so04/
+  articles:
+  - slug: the-le-gui-bai-dat-bao
+    section: Thông báo
+    title: Thể lệ gửi bài, đặt báo
+    pages: '2'
+    url: /pi/tap3-so04/the-le-gui-bai-dat-bao/
+  - slug: nghe-thuat-rung-chuong-nha-tho
+    section: Toán học và Đời sống
+    title: Nghệ thuật rung chuông nhà thờ
+    pages: 3–9
+    url: /pi/tap3-so04/nghe-thuat-rung-chuong-nha-tho/
+  - slug: toan-hoc-va-nghe-thuat-tung-hung
+    section: Đường vào Toán học
+    title: Toán học và nghệ thuật tung hứng
+    pages: 10–14
+    url: /pi/tap3-so04/toan-hoc-va-nghe-thuat-tung-hung/
+  - slug: francois-viete-mot-luat-gia-lam-toan
+    section: Lịch sử Toán học
+    title: François Viète, một luật gia làm toán, người sáng lập nên đại số biểu thức
+    pages: 15–20
+    url: /pi/tap3-so04/francois-viete-mot-luat-gia-lam-toan/
+  - slug: thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học
+    pages: 21–32
+    url: /pi/tap3-so04/thach-thuc-toan-hoc/
+  - slug: giai-dap-loi-sai-trong-mot-so-chung-minh-hinh-hoc
+    section: Giải toán cùng bạn
+    title: Giải đáp lỗi sai trong một số chứng minh hình học
+    pages: 33-35
+    url: /pi/tap3-so04/giai-dap-loi-sai-trong-mot-so-chung-minh-hinh-hoc/
+  - slug: giai-dap-cau-hoi-cho-bai-p194
+    section: Giải toán cùng bạn
+    title: Giải đáp câu hỏi cho bài P194
+    pages: '36'
+    url: /pi/tap3-so04/giai-dap-cau-hoi-cho-bai-p194/
+  - slug: cuoc-thi-lomonosov
+    section: Đấu trường Toán học
+    title: Cuộc thi LOMONOSOV
+    pages: 37–39
+    url: /pi/tap3-so04/cuoc-thi-lomonosov/
+  - slug: tim-toi-xung-quanh-bai-toan-olympic-brazil-2005
+    section: Diễn đàn Dạy và Học Toán
+    title: Tìm tòi xung quanh một bài toán thi Olympic toán học Brazil năm 2005
+    pages: 40-41
+    url: /pi/tap3-so04/tim-toi-xung-quanh-bai-toan-olympic-brazil-2005/
+  - slug: thuat-ngu-toan-hoc
+    section: Diễn đàn Dạy và Học Toán
+    title: Thuật ngữ Toán học
+    pages: 42-43
+    url: /pi/tap3-so04/thuat-ngu-toan-hoc/
+  - slug: du-hanh-cung-toan-hoc-mot-thien-tieu-thuyet
+    section: Quán Toán
+    title: Du hành cùng “Toán học, một thiên tiểu thuyết”
+    pages: 44-46
+    url: /pi/tap3-so04/du-hanh-cung-toan-hoc-mot-thien-tieu-thuyet/
+  - slug: tat-ca-cac-con-bo-trong-mot-dan-bo-deu-beo-nhu-nhau
+    section: Quán Toán
+    title: Tất cả các con bò trong một đàn bò đều béo như nhau
+    pages: 47-48
+    url: /pi/tap3-so04/tat-ca-cac-con-bo-trong-mot-dan-bo-deu-beo-nhu-nhau/
+  - slug: chung-minh-khong-loi
+    section: Quán Toán
+    title: Trung bình nhân không vượt quá trung bình cộng (Chứng minh không lời)
+    pages: '48'
+    url: /pi/tap3-so04/chung-minh-khong-loi/
+  - slug: giai-dap-robin-va-nhung-hon-dao-bi-an
+    section: Toán của Bi
+    title: Giải đáp các câu đố trong bài “Robin và những hòn đảo bí ẩn”
+    pages: 49-50
+    url: /pi/tap3-so04/giai-dap-robin-va-nhung-hon-dao-bi-an/
+  - slug: sandwich-sudoku
+    section: Toán của Bi
+    title: Sandwich Sudoku
+    pages: 51-53
+    url: /pi/tap3-so04/sandwich-sudoku/
+  - slug: co-mot-cach-de-gap-moi-thu
+    section: Góc STEM
+    title: Có một cách để gấp mọi thứ
+    pages: 54-59
+    url: /pi/tap3-so04/co-mot-cach-de-gap-moi-thu/
+  - slug: gioi-thieu-ve-co-tuong
+    section: Góc Cờ
+    title: Giới thiệu về Cờ tướng
+    pages: 60-62
+    url: /pi/tap3-so04/gioi-thieu-ve-co-tuong/
+  - slug: ban-co-gioi-co-vua-khong
+    section: Góc Cờ
+    title: Bạn có giỏi Cờ vua không?
+    pages: 63-64
+    url: /pi/tap3-so04/ban-co-gioi-co-vua-khong/
