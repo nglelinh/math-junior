@@ -979,3 +979,320 @@ issues:
     title: Tổng mục lục Tạp chí Pi năm 2017
     pages: 58-64
     url: /pi/tap1-so12/tong-muc-luc-tap-chi-pi-nam-2017/
+- slug: tap2-so01
+  volume: 2
+  issue: 1
+  year: 2018
+  label: Tập 2 · Số 1
+  title: Tạp chí Pi — Tập 2 · Số 1 (Tháng 1/2018)
+  pages: '68'
+  cover: /public/pi/tap2-so01/photos/cover.webp
+  url: /pi/tap2-so01/
+  articles:
+  - slug: fractal-mien-giao-thoa-phan-1
+    section: Toán học và đời sống
+    title: Fractal - miền giao thoa của Toán học, Nghệ thuật và Quy luật tự nhiên
+      (Phần 1)
+    pages: 3–8
+    url: /pi/tap2-so01/fractal-mien-giao-thoa-phan-1/
+  - slug: may-tinh-luong-tu-khoa-hoc-vien-tuong-giua-doi-thuc
+    section: Toán học từ cổ điển đến hiện đại
+    title: Máy tính lượng tử - khoa học viễn tưởng giữa đời thực
+    pages: 9–14
+    url: /pi/tap2-so01/may-tinh-luong-tu-khoa-hoc-vien-tuong-giua-doi-thuc/
+  - slug: can-toi-thieu-bao-nhieu-bong-dien-tiep-theo
+    section: Giải toán cùng bạn
+    title: Cần tối thiểu bao nhiêu bóng điện (tiếp theo)
+    pages: 15–18
+    url: /pi/tap2-so01/can-toi-thieu-bao-nhieu-bong-dien-tiep-theo/
+  - slug: thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học
+    pages: 19–31
+    url: /pi/tap2-so01/thach-thuc-toan-hoc/
+  - slug: toan-phap-dai-thanh-cuon-sach-toan-viet-nam-dau-tien-phan-2
+    section: Lịch sử Toán học
+    title: Toán pháp đại thành - cuốn sách Toán Việt Nam đầu tiên (Phần 2)
+    pages: 32–36
+    url: /pi/tap2-so01/toan-phap-dai-thanh-cuon-sach-toan-viet-nam-dau-tien-phan-2/
+  - slug: lich-su-dinh-danh-cac-ngoi-sao-va-chom-sao
+    section: Trạm Thiên văn
+    title: Lịch sử định danh các ngôi sao và chòm sao
+    pages: 37–39
+    url: /pi/tap2-so01/lich-su-dinh-danh-cac-ngoi-sao-va-chom-sao/
+  - slug: quan-toan
+    section: Quán Toán
+    title: Quán Toán
+    pages: 40–44
+    url: /pi/tap2-so01/quan-toan/
+  - slug: hoc-lap-trinh-scratch-bai-7
+    section: Toán của Bi
+    title: 'Học lập trình Scratch - Bài 7: Vẽ thú trong rừng'
+    pages: 45–51
+    url: /pi/tap2-so01/hoc-lap-trinh-scratch-bai-7/
+  - slug: the-le-cuoc-thi-cung-pi-giai-toan
+    section: Toán của Bi
+    title: Thể lệ cuộc thi "Cùng Pi giải toán"
+    pages: 52–53
+    url: /pi/tap2-so01/the-le-cuoc-thi-cung-pi-giai-toan/
+  - slug: chuong-trinh-dao-tao-toan-hoc-dh-thang-long-vien-toan-hoc
+    section: Thông tin Tạp chí
+    title: Chương trình đào tạo toán học Trường ĐH Thăng Long - Viện Toán học
+    pages: '54'
+    url: /pi/tap2-so01/chuong-trinh-dao-tao-toan-hoc-dh-thang-long-vien-toan-hoc/
+  - slug: bieu-dien-zeckendorf-va-tro-choi-fibonacci-nim
+    section: Đường vào Toán học
+    title: Biểu diễn Zeckendorf và trò chơi Fibonacci Nim
+    pages: 55–59
+    url: /pi/tap2-so01/bieu-dien-zeckendorf-va-tro-choi-fibonacci-nim/
+  - slug: nhung-thay-doi-cua-co-giao-tam
+    section: Diễn đàn Toán học
+    title: Những thay đổi của cô giáo Tâm
+    pages: 60–62
+    url: /pi/tap2-so01/nhung-thay-doi-cua-co-giao-tam/
+  - slug: doi-song-toan-hoc
+    section: Đời sống toán học
+    title: Đời sống Toán học
+    pages: 63–64
+    url: /pi/tap2-so01/doi-song-toan-hoc/
+  - slug: thong-tin-tap-chi
+    section: Thông tin Tạp chí
+    title: Thể lệ gửi bài, đặt báo và Báo về trường cũ
+    pages: 1–2, 65
+    url: /pi/tap2-so01/thong-tin-tap-chi/
+- slug: tap2-so02
+  volume: 2
+  issue: 2
+  year: 2018
+  label: Tập 2 · Số 2
+  title: Tạp chí Pi — Tập 2 · Số 2 (Tháng 2/2018)
+  pages: '68'
+  cover: /public/pi/tap2-so02/photos/cover.webp
+  url: /pi/tap2-so02/
+  articles:
+  - slug: fractal-mien-giao-thoa-phan-2
+    section: Toán học và đời sống
+    title: Fractal - miền giao thoa của Toán học, Nghệ thuật và Quy luật tự nhiên
+      (Phần 2)
+    pages: 4-13
+    url: /pi/tap2-so02/fractal-mien-giao-thoa-phan-2/
+  - slug: ly-thuyet-nut-va-da-thuc-jones
+    section: Toán học từ cổ điển đến hiện đại
+    title: Lý thuyết nút và đa thức Jones (tiếp theo)
+    pages: 14-18
+    url: /pi/tap2-so02/ly-thuyet-nut-va-da-thuc-jones/
+  - slug: mot-bai-toan-cua-henri-cartan
+    section: Giải toán cùng bạn
+    title: Một bài toán của Henri Cartan
+    pages: 19-21
+    url: /pi/tap2-so02/mot-bai-toan-cua-henri-cartan/
+  - slug: thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học
+    pages: 22-38
+    url: /pi/tap2-so02/thach-thuc-toan-hoc/
+  - slug: chien-luoc-tan-cong-vua
+    section: Cờ vua
+    title: Chiến lược tấn công Vua
+    pages: 39-41
+    url: /pi/tap2-so02/chien-luoc-tan-cong-vua/
+  - slug: so-hoan-hao-du-doan-sai-lam-va-ky-luc
+    section: Lịch sử Toán học
+    title: Số hoàn hảo - dự đoán, sai lầm và kỷ lục
+    pages: 42-45
+    url: /pi/tap2-so02/so-hoan-hao-du-doan-sai-lam-va-ky-luc/
+  - slug: chu-ky-saros
+    section: Trạm Thiên văn
+    title: Chu kỳ saros
+    pages: 46-48
+    url: /pi/tap2-so02/chu-ky-saros/
+  - slug: quan-toan
+    section: Quán Toán
+    title: Quán Toán
+    pages: 49-55
+    url: /pi/tap2-so02/quan-toan/
+  - slug: nam-2018-va-18-que-diem
+    section: Toán của Bi
+    title: Năm 2018 và những câu hỏi thú vị từ 18 que diêm
+    pages: 56-58
+    url: /pi/tap2-so02/nam-2018-va-18-que-diem/
+  - slug: hoc-lap-trinh-scratch-bai-8
+    section: Toán của Bi
+    title: 'Học lập trình Scratch. Bài 8: Mèo ăn Táo'
+    pages: 59-64
+    url: /pi/tap2-so02/hoc-lap-trinh-scratch-bai-8/
+- slug: tap2-so03
+  volume: 2
+  issue: 3
+  year: 2018
+  label: Tập 2 · Số 3
+  title: Tạp chí Pi — Tập 2 · Số 3 (Tháng 3/2018)
+  pages: '68'
+  cover: /public/pi/tap2-so03/photos/cover.webp
+  url: /pi/tap2-so03/
+  articles:
+  - slug: 01-du-an-stem-nang-luong-mat-troi
+    section: Góc STEM
+    title: 'Dự án STEM: Khai thác nhiệt năng của năng lượng mặt trời'
+    pages: 5–7
+    url: /pi/tap2-so03/01-du-an-stem-nang-luong-mat-troi/
+  - slug: 02-ly-thuyet-nut-va-da-thuc-jones
+    section: Toán học từ cổ điển đến hiện đại
+    title: Lý thuyết nút và đa thức Jones (tiếp theo và hết)
+    pages: 8–12
+    url: /pi/tap2-so03/02-ly-thuyet-nut-va-da-thuc-jones/
+  - slug: 03-voi-vang-mot-li-di-mot-dam
+    section: Giải toán cùng bạn
+    title: Vội vàng một li, đi một dặm
+    pages: 13–15
+    url: /pi/tap2-so03/03-voi-vang-mot-li-di-mot-dam/
+  - slug: 04-thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học (P151–P160 và Giải bài kỳ trước P73, P122–P129)
+    pages: 16–33
+    url: /pi/tap2-so03/04-thach-thuc-toan-hoc/
+  - slug: 05-phuong-phap-archimedes
+    section: Lịch sử Toán học
+    title: Phương pháp Archimedes tính diện tích và thể tích các hình, khối quen thuộc
+    pages: 34–36
+    url: /pi/tap2-so03/05-phuong-phap-archimedes/
+  - slug: 06-diem-sach-thien-tai-va-so-phan
+    section: Điểm sách
+    title: Thiên tài và số phận – chuyện kể về các nhà toán học
+    pages: 37–38
+    url: /pi/tap2-so03/06-diem-sach-thien-tai-va-so-phan/
+  - slug: 07-quan-toan
+    section: Quán Toán
+    title: Quán Toán (Hilbert học Toán, Hai biển quảng cáo cách nhau bao nhiêu?, Giải
+      đáp bài Tù nhân)
+    pages: 39–42
+    url: /pi/tap2-so03/07-quan-toan/
+  - slug: 08-fractal-mien-giao-thoa
+    section: Toán học và Đời sống
+    title: Fractal – miền giao thoa của Toán học, Nghệ thuật và Quy luật tự nhiên
+      (tiếp theo)
+    pages: 43–49
+    url: /pi/tap2-so03/08-fractal-mien-giao-thoa/
+  - slug: 09-chim-thien-duong
+    section: Toán học và Đời sống
+    title: Màu đen của lông chim thiên đường và cấu trúc fractal
+    pages: '50'
+    url: /pi/tap2-so03/09-chim-thien-duong/
+  - slug: 10-doi-song-toan-hoc
+    section: Đời sống Toán học
+    title: Hội thảo quốc tế "Lý thuyết Nevanlinna và Hình học phức — Kỷ niệm 100 năm
+      ngày sinh Giáo sư Lê Văn Thiêm"
+    pages: '51'
+    url: /pi/tap2-so03/10-doi-song-toan-hoc/
+  - slug: 11-day-tre-lop-1-lam-cac-bai-ve-so-sanh
+    section: Diễn đàn dạy và học Toán
+    title: Dạy trẻ lớp 1 làm các bài về so sánh
+    pages: 52–53
+    url: /pi/tap2-so03/11-day-tre-lop-1-lam-cac-bai-ve-so-sanh/
+  - slug: 12-tinh-doi-xung-va-cac-goc-nhin-cua-bi
+    section: Toán của Bi
+    title: Tính đối xứng và các góc nhìn của Bi
+    pages: 54–58
+    url: /pi/tap2-so03/12-tinh-doi-xung-va-cac-goc-nhin-cua-bi/
+  - slug: 13-hoc-lap-trinh-scratch-bai-9
+    section: Toán của Bi
+    title: 'Học lập trình Scratch. Bài 9: Thầy giáo và em'
+    pages: 59–64
+    url: /pi/tap2-so03/13-hoc-lap-trinh-scratch-bai-9/
+  - slug: 14-the-le-bao-ve-truong-cu-va-ban-bien-tap
+    section: Tòa soạn
+    title: Thể lệ cuộc thi "Cùng Pi giải toán", Báo về trường cũ và Ban biên tập
+    pages: 3–4, 65–68
+    url: /pi/tap2-so03/14-the-le-bao-ve-truong-cu-va-ban-bien-tap/
+- slug: tap2-so04
+  volume: 2
+  issue: 4
+  year: 2018
+  label: Tập 2 · Số 4
+  title: Tạp chí Pi — Tập 2 · Số 4 (Tháng 4/2018)
+  pages: '66'
+  cover: /public/pi/tap2-so04/photos/cover.webp
+  url: /pi/tap2-so04/
+  articles:
+  - slug: the-le-cuoc-thi-toi-va-toan-hoc
+    section: Thông báo
+    title: Thể lệ cuộc thi "Tôi & Toán học"
+    pages: '2'
+    url: /pi/tap2-so04/the-le-cuoc-thi-toi-va-toan-hoc/
+  - slug: fractal-mien-giao-thoa-phan-3
+    section: Toán học và Đời sống
+    title: Fractal - miền giao thoa của Toán học, Nghệ thuật và Quy luật tự nhiên
+      (tiếp theo)
+    pages: 3-9
+    url: /pi/tap2-so04/fractal-mien-giao-thoa-phan-3/
+  - slug: tu-mot-vai-bai-toan-so-cap-den-van-de-can-bang
+    section: Toán học từ cổ điển đến hiện đại
+    title: Từ một vài bài toán sơ cấp đến vấn đề cân bằng
+    pages: 10-13
+    url: /pi/tap2-so04/tu-mot-vai-bai-toan-so-cap-den-van-de-can-bang/
+  - slug: ung-dung-so-phuc-trong-hinh-hoc-phang
+    section: Giải toán cùng bạn
+    title: Ứng dụng số phức trong hình học phẳng
+    pages: 14-17
+    url: /pi/tap2-so04/ung-dung-so-phuc-trong-hinh-hoc-phang/
+  - slug: thach-thuc-toan-hoc
+    section: Thách thức Toán học
+    title: Thách thức Toán học
+    pages: 18-31
+    url: /pi/tap2-so04/thach-thuc-toan-hoc/
+  - slug: toan-hoc-day-ap-cuoc-doi-toi-laurent-schwartz
+    section: Lịch sử Toán học
+    title: '"Toán học đầy ắp cuộc đời tôi..." - Laurent Schwartz'
+    pages: 32-34
+    url: /pi/tap2-so04/toan-hoc-day-ap-cuoc-doi-toi-laurent-schwartz/
+  - slug: tin-gia-tren-mang-xa-hoi
+    section: Quán Toán
+    title: Tin giả trên mạng xã hội
+    pages: 35-37
+    url: /pi/tap2-so04/tin-gia-tren-mang-xa-hoi/
+  - slug: giai-dap-bai-lau-dai-cua-nha-vua
+    section: Quán Toán
+    title: Giải đáp bài Lâu đài của Nhà vua
+    pages: '38'
+    url: /pi/tap2-so04/giai-dap-bai-lau-dai-cua-nha-vua/
+  - slug: trang-xanh-va-sieu-trang
+    section: Trạm Thiên văn
+    title: Trăng xanh và siêu trăng
+    pages: 39-40
+    url: /pi/tap2-so04/trang-xanh-va-sieu-trang/
+  - slug: gop-y-cho-du-thao-chuong-trinh-mon-toan
+    section: Diễn đàn Dạy và Học Toán
+    title: Góp ý cho Dự thảo Chương trình môn Toán
+    pages: 41-44
+    url: /pi/tap2-so04/gop-y-cho-du-thao-chuong-trinh-mon-toan/
+  - slug: ban-gop-y-du-thao-chuong-trinh-gdpt-mon-toan
+    section: Diễn đàn Dạy và Học Toán
+    title: Bản góp ý Dự thảo Chương trình giáo dục phổ thông môn Toán (Dự thảo 01/2018)
+    pages: 44-48
+    url: /pi/tap2-so04/ban-gop-y-du-thao-chuong-trinh-gdpt-mon-toan/
+  - slug: hoi-toan-hoc-vn-gap-mat-dau-xuan-2018-le-van-thiem
+    section: Đời sống Toán học
+    title: Hội Toán học Việt Nam gặp mặt đầu xuân Mậu Tuất 2018 và kỷ niệm 100 năm
+      ngày sinh Giáo sư Lê Văn Thiêm
+    pages: 49-50
+    url: /pi/tap2-so04/hoi-toan-hoc-vn-gap-mat-dau-xuan-2018-le-van-thiem/
+  - slug: ky-thi-tim-kiem-tai-nang-toan-hoc-tre-myts-2018
+    section: Đời sống Toán học
+    title: Kỳ thi Tìm kiếm tài năng toán học trẻ - MYTS 2018
+    pages: '51'
+    url: /pi/tap2-so04/ky-thi-tim-kiem-tai-nang-toan-hoc-tre-myts-2018/
+  - slug: ban-bien-tap-tap-chi-pi-giao-luu-voi-giao-vien-va-hoc-sinh
+    section: Đời sống Toán học
+    title: Ban Biên tập Tạp chí Pi giao lưu với giáo viên và học sinh
+    pages: '52'
+    url: /pi/tap2-so04/ban-bien-tap-tap-chi-pi-giao-luu-voi-giao-vien-va-hoc-sinh/
+  - slug: tangram-vui-hon-nua-voi-hinh-hoc
+    section: Toán của Bi
+    title: Tangram - vui hơn nữa với Hình học
+    pages: 53-55
+    url: /pi/tap2-so04/tangram-vui-hon-nua-voi-hinh-hoc/
+  - slug: hoc-lap-trinh-scratch-bai-10-lam-toan-leo-nui
+    section: Toán của Bi
+    title: 'Học lập trình Scratch. Bài 10: Làm toán leo núi'
+    pages: 56-62
+    url: /pi/tap2-so04/hoc-lap-trinh-scratch-bai-10-lam-toan-leo-nui/
