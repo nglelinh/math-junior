@@ -83,4 +83,4 @@ Từ ngày 2.7.2007 đến 8.7.2007 tại Thị xã Cửa Lò, Nghệ An đã di
   <figcaption>Thông báo cuộc thi NextGen Awards Việt Nam 2007 (Bìa 2)</figcaption>
 </figure>
 
-Cuộc thi *"Ý tưởng sử dụng điện thoại di động nhằm cải thiện SỨC KHỎE, duy trì MÔI TRƯỜNG, phổ cập GIÁO DỤC"* — NextGen Awards Việt Nam 2007 dành cho các bạn trẻ từ 13 đến 20 tuổi (sinh từ 01/01/1987 đến 31/12/1994), do VietNamNet Media Group và Cyber Century Forum phối hợp tổ chức với nhà tài trợ MobiFone và Toshiba; giải thưởng tiền mặt lên đến \$1500, hạn nộp bài trước ngày 15/10/2007.
+Cuộc thi *"Ý tưởng sử dụng điện thoại di động nhằm cải thiện SỨC KHỎE, duy trì MÔI TRƯỜNG, phổ cập GIÁO DỤC"* — NextGen Awards Việt Nam 2007 dành cho các bạn trẻ từ 13 đến 20 tuổi (sinh từ 01/01/1987 đến 31/12/1994), do VietNamNet Media Group và Cyber Century Forum phối hợp tổ chức với nhà tài trợ MobiFone và Toshiba; giải thưởng tiền mặt lên đến \\$1500, hạn nộp bài trước ngày 15/10/2007.

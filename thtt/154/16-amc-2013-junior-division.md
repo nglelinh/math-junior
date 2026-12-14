@@ -50,12 +50,12 @@ Which of the following statements is true?
 - (D) Row three has fewer green discs than any other row.
 - (E) Row four has fewer green discs than any other row.
 
-**16.** While shopping this week I misread my shopping list and bought 5 loaves of bread and 2 bottles of milk. So I went back to the supermarket, got a full refund, and bought 2 loaves of bread and 5 bottles of milk. This cost me \$4.20 less than my first purchase. How do the prices of bread and milk compare?
+**16.** While shopping this week I misread my shopping list and bought 5 loaves of bread and 2 bottles of milk. So I went back to the supermarket, got a full refund, and bought 2 loaves of bread and 5 bottles of milk. This cost me \\$4.20 less than my first purchase. How do the prices of bread and milk compare?
 
-- (A) A loaf of bread costs \$1.40 more than a bottle of milk.
-- (B) A loaf of bread costs \$0.60 more than a bottle of milk.
-- (C) A loaf of bread costs \$0.42 more than a bottle of milk.
-- (D) A loaf of bread costs \$0.60 less than a bottle of milk.
-- (E) A loaf of bread costs \$1.40 less than a bottle of milk.
+- (A) A loaf of bread costs \\$1.40 more than a bottle of milk.
+- (B) A loaf of bread costs \\$0.60 more than a bottle of milk.
+- (C) A loaf of bread costs \\$0.42 more than a bottle of milk.
+- (D) A loaf of bread costs \\$0.60 less than a bottle of milk.
+- (E) A loaf of bread costs \\$1.40 less than a bottle of milk.
 
 **17.** Starting with the number $0$ on my calculator, ... *(Lưu ý: Bản quét PDF gốc bị thiếu trang 25 của tạp chí nên phần tiếp theo của câu 17 và các câu kế tiếp không có trong tư liệu nguồn.)*
