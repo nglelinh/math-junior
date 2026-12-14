@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Khái niệm điểm, đường thẳng, quan hệ thuộc, ba điểm thẳng hàng và vị trí tương đối của hai đường thẳng."
 ---
 
-Mọi hình vẽ trong hình học — từ bản đồ giao thông, khung cầu dây văng đến màn hình đồ hoạ — đều bắt đầu từ hai viên gạch nền tảng đơn giản nhất: **điểm** (chỉ vị trí) và **đường thẳng** (chỉ phương hướng kéo dài vô tận).
+Mọi hình vẽ trong hình học — từ bản đồ giao thông, khung cầu dây văng đến màn hình đồ hoạ — đều bắt đầu từ hai thành phần cơ bản đơn giản nhất: **điểm** (chỉ vị trí) và **đường thẳng** (chỉ phương hướng kéo dài vô tận).
 
 <div class="textbook-objectives" markdown="1">
 

@@ -52,7 +52,7 @@ Một hình có thể không có trục đối xứng nào (như hình bình hà
 **Tính chất cơ bản (Khoảng cách đến trục đối xứng).** Nếu hai điểm $A$ và $A'$ đối xứng với nhau qua đường thẳng $d$, thì $d$ đi qua trung điểm của đoạn thẳng $AA'$ và vuông góc với $AA'$. Nhờ tính chất này, hai phần hình đối xứng qua trục luôn có **các cạnh tương ứng bằng nhau**, **các góc tương ứng bằng nhau**, dẫn đến **chu vi và diện tích của hai nửa bằng nhau**.
 </div>
 
-Khi xét các tứ giác và tam giác quen thuộc, học sinh thường nhầm lẫn giữa đường chéo và trục đối xứng. Chú ý điểm khác biệt then chốt dưới đây:
+Khi xét các tứ giác và tam giác quen thuộc, học sinh thường nhầm lẫn giữa đường chéo và trục đối xứng. Chú ý điểm khác biệt quan trọng dưới đây:
 
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi hay gặp.** Đường chéo của hình chữ nhật (không phải hình vuông) **không** phải là trục đối xứng! Nếu gấp tờ giấy A4 theo đường chéo, hai đỉnh đối diện không khớp vào nhau mà lệch hẳn sang hai phía. Đường chéo chỉ là trục đối xứng khi hai cạnh kề nhau bằng nhau (tức là trong **hình thoi** và **hình vuông**).

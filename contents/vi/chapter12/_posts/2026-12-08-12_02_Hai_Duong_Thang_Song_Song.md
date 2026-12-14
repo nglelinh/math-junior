@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Các cặp góc so le trong, đồng vị tạo bởi cát tuyến và dấu hiệu nhận biết hai đường thẳng song song."
 ---
 
-Làm thế nào người thợ mộc kiểm tra hai thanh gỗ đặt xa nhau có thực sự **song song** không mà không thể kéo dài chúng vô tận? Họ chỉ cần đặt một thước chéo cắt ngang cả hai thanh gỗ và đo góc tại hai giao điểm! Chỉ một phép đo gián tiếp qua "đường cầu nối" ấy lại cho ta câu trả lời chính xác tuyệt đối.
+Làm thế nào người thợ mộc kiểm tra hai thanh gỗ đặt xa nhau có thực sự **song song** không mà không thể kéo dài chúng vô tận? Họ chỉ cần đặt một thước chéo cắt ngang cả hai thanh gỗ và đo góc tại hai giao điểm! Chỉ một phép đo gián tiếp qua "đường liên kết" ấy lại cho ta câu trả lời chính xác tuyệt đối.
 
 <div class="textbook-objectives" markdown="1">
 
@@ -30,7 +30,7 @@ Trên công trường đường sắt, hai kỹ sư cần kiểm tra xem hai tha
 
 ## Trực giác và Khám phá
 
-Khi một đường thẳng $c$ (gọi là **cát tuyến**) cắt hai đường thẳng $a$ và $b$ lần lượt tại $A$ và $B$, đường thẳng $c$ đóng vai trò như một cây cầu nối cho phép ta so sánh "độ nghiêng" của $a$ và $b$:
+Khi một đường thẳng $c$ (gọi là **cát tuyến**) cắt hai đường thẳng $a$ và $b$ lần lượt tại $A$ và $B$, đường thẳng $c$ đóng vai trò như một mối liên hệ giữa cho phép ta so sánh "độ nghiêng" của $a$ và $b$:
 
 - Nếu $a$ và $b$ nghiêng theo **cùng một góc** so với đường thẳng $c$ (tức là cặp góc **đồng vị** bằng nhau), thì khi trượt dọc theo đường $c$, đường thẳng $a$ giống như được tịnh tiến thẳng sang $b$ mà không hề xoay đi chút nào. Do đó $a$ và $b$ không bao giờ cắt nhau.
 - Nhờ tính chất hai góc đối đỉnh bằng nhau, khi một cặp góc đồng vị bằng nhau thì cặp góc **so le trong** tương ứng cũng tự động bằng nhau, và cặp góc **trong cùng phía** sẽ bù nhau (tổng bằng $180^\circ$).

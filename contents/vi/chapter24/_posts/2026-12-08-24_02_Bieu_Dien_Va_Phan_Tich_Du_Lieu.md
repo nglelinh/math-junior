@@ -121,7 +121,7 @@ Một biểu đồ đoạn thẳng biểu diễn số lượng thành viên củ
 
 ## Ứng dụng
 
-Kĩ năng chọn đúng biểu đồ và đọc biểu đồ phản biện được dùng hằng ngày trong nhiều lĩnh vực:
+Kĩ năng chọn biểu đồ và đọc biểu đồ phản biện được dùng hằng ngày trong nhiều lĩnh vực:
 
 - **Báo chí và truyền thông dữ liệu:** Các tờ báo uy tín dùng biểu đồ đường (đoạn thẳng) có trục thời gian đều nhau để theo dõi diễn biến giá vàng, lượng mưa hay chỉ số ô nhiễm không khí qua từng tháng.
 - **Kiểm chứng thông tin (Fact-checking):** Khi xem quảng cáo, bài đăng mạng xã hội về "doanh thu tăng vọt" hay "tỉ lệ ủng hộ áp đảo", người đọc có tư duy phản biện luôn kiểm tra ngay ba điểm: *Trục đứng có bắt đầu từ $0$ không? Khoảng cách các năm trên trục ngang có đều không? Tổng các phần trên biểu đồ tròn có đủ $100\%$ không?*

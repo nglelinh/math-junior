@@ -37,7 +37,7 @@ Bí mật nằm ở **cách chọn người để hỏi**, chứ không chỉ n�
 
 Tương tự ở trường học: nếu muốn biết học sinh toàn trường thích đọc thể loại sách nào, nhưng bạn chỉ đứng ở cổng sân bóng đá vào giờ ra chơi để hỏi các bạn đang đi đá bóng, thì kết quả chắc chắn sẽ nghiêng về sở thích của nhóm học sinh thích thể thao và bỏ sót nhiều bạn khác.
 
-Trước khi phân tích bất kỳ bảng số liệu nào, ta cũng cần hiểu **bản chất của từng loại thông tin** mình vừa thu thập. Có thông tin là chữ hoặc nhãn phân loại (như *truyện tranh, khoa học, lịch sử*), có thông tin là con số đo đếm được (như *số trang sách, số giờ đọc mỗi tuần*). Phân biệt rõ hai loại này giúp ta chọn đúng phép toán và biểu đồ phù hợp ở các bài học sau.
+Trước khi phân tích bất kỳ bảng số liệu nào, ta cũng cần hiểu **bản chất của từng loại thông tin** mình vừa thu thập. Có thông tin là chữ hoặc nhãn phân loại (như *truyện tranh, khoa học, lịch sử*), có thông tin là con số đo đếm được (như *số trang sách, số giờ đọc mỗi tuần*). Phân biệt rõ hai loại này giúp ta chọn phép toán và biểu đồ phù hợp ở các bài học sau.
 
 ## Định nghĩa và Kết quả chính
 
@@ -132,7 +132,7 @@ Lớp 7B chỉ có $40$ học sinh (nếu mỗi bạn chỉ chọn một phươn
 
 ## Ứng dụng
 
-Trong thực tế, nguyên tắc thu thập và chọn mẫu đại diện đóng vai trò sống còn trong nhiều lĩnh vực:
+Trong thực tế, nguyên tắc thu thập và chọn mẫu đại diện đóng vai trò quan trọng trong nhiều lĩnh vực:
 - **Kiểm soát chất lượng sản xuất:** Khi một nhà máy sản xuất $10\,000$ bóng đèn mỗi ngày, kỹ sư không thể bật thử hết cả $10\,000$ bóng đến lúc hỏng. Họ chọn ngẫu nhiên các lô mẫu ở nhiều ca làm việc khác nhau để kiểm tra tuổi thọ và tỉ lệ lỗi.
 - **Y tế và dịch tễ học:** Trước khi cấp phép một loại vắc-xin, các nhà khoa học phải thử nghiệm trên nhóm tình nguyện viên gồm nhiều độ tuổi, giới tính và tình trạng sức khỏe khác nhau, chứ không thể chỉ thử trên một nhóm vận động viên trẻ khỏe.
 - **Khoa học dữ liệu và trí tuệ nhân tạo:** Khi huấn luyện một mô hình nhận diện giọng nói tiếng Việt, nếu chỉ thu âm giọng nói ở một vùng miền duy nhất, mô hình sẽ gặp lỗi khi nghe người vùng miền khác nói. Dữ liệu huấn luyện bắt buộc phải đa dạng và đại diện cho người dùng thực tế.

@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Ba phương pháp cơ bản phân tích đa thức thành nhân tử: đặt nhân tử chung, dùng hằng đẳng thức và nhóm hạng tử."
 ---
 
-Nếu phép nhân đa thức là "mở gói" một tích thành tổng, thì **phân tích đa thức thành nhân tử** là quá trình đi ngược lại: biến một tổng cồng kềnh thành tích của các đa thức đơn giản hơn. Giống như việc phân tích một số tự nhiên ra thừa số nguyên tố giúp tìm ước chung và rút gọn phân số, phân tích đa thức thành nhân tử là chìa khóa để rút gọn phân thức đại số và giải phương trình bậc cao.
+Nếu phép nhân đa thức là "mở gói" một tích thành tổng, thì **phân tích đa thức thành nhân tử** là quá trình đi ngược lại: biến một tổng cồng kềnh thành tích của các đa thức đơn giản hơn. Giống như việc phân tích một số tự nhiên ra thừa số nguyên tố giúp tìm ước chung và rút gọn phân số, phân tích đa thức thành nhân tử là điều quan trọng để rút gọn phân thức đại số và giải phương trình bậc cao.
 
 <div class="textbook-objectives" markdown="1">
 

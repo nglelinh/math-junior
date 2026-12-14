@@ -38,7 +38,7 @@ Quản lí chuỗi cửa hàng muốn biết cỡ giày $39$ đang "hút khách"
 - Ở **cửa hàng A**, cỡ $39$ chiếm $\dfrac{16}{40} = 40\%$ tổng lượng giày bán ra (cứ $10$ khách mua giày thì có $4$ người chọn cỡ $39$).
 - Ở **cửa hàng B**, cỡ $39$ chỉ chiếm $\dfrac{30}{150} = 20\%$ tổng lượng giày bán ra (cứ $10$ khách mới có $2$ người chọn cỡ $39$).
 
-Như vậy, mỗi phép đếm luôn có **hai góc nhìn bổ trợ nhau**:
+Như vậy, mỗi phép đếm luôn có **hai cách nhìn bổ trợ nhau**:
 1. **Tần số ($m_i$):** Trả lời câu hỏi *"Có bao nhiêu?"* — cho biết quy mô tuyệt đối để chuẩn bị số lượng hàng nhập kho.
 2. **Tần số tương đối ($f_i$):** Trả lời câu hỏi *"Chiếm tỉ trọng bao nhiêu phần trăm?"* — đưa mọi mẫu số liệu về cùng thang $100\%$ để so sánh cơ cấu giữa các tập dữ liệu có kích thước $N$ khác nhau.
 

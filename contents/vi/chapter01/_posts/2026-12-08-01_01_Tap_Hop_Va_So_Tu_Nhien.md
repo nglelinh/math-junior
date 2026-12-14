@@ -24,7 +24,7 @@ Trên bàn học của bạn có chiếc bút mực, quyển vở, thước kẻ
 
 ## Bài toán mở đầu
 
-Vào cuối thế kỉ XIX, nhà toán học Georg Cantor đã đặt nền móng cho lí thuyết tập hợp khi ông tìm cách sắp xếp các đối tượng toán học rời rạc vào chung một "chiếc hộp tư duy". Hãy tưởng tượng bạn được giao quản lí góc sách Toán của lớp 6A. Trên giá sách hiện có $5$ cuốn sách đánh số chương bằng chữ số La Mã từ $\mathrm{I}$ đến $\mathrm{V}$, một bộ thước kẻ và $12$ cuốn vở ô li. Để lập danh mục cho bạn bè dễ mượn, bạn cần phân loại rõ món nào thuộc nhóm "Sách tham khảo", món nào thuộc nhóm "Dụng cụ học tập", đồng thời ghi mã số và số trang của từng cuốn một cách chính xác.
+Vào cuối thế kỉ XIX, nhà toán học Georg Cantor đã làm cơ sở cho lí thuyết tập hợp khi ông tìm cách sắp xếp các đối tượng toán học rời rạc vào chung một "chiếc hộp tư duy". Hãy tưởng tượng bạn được giao quản lí góc sách Toán của lớp 6A. Trên giá sách hiện có $5$ cuốn sách đánh số chương bằng chữ số La Mã từ $\mathrm{I}$ đến $\mathrm{V}$, một bộ thước kẻ và $12$ cuốn vở ô li. Để lập danh mục cho bạn bè dễ mượn, bạn cần phân loại rõ món nào thuộc nhóm "Sách tham khảo", món nào thuộc nhóm "Dụng cụ học tập", đồng thời ghi mã số và số trang của từng cuốn một cách chính xác.
 
 **Câu hỏi:** Làm thế nào để mô tả gọn gàng một nhóm đối tượng mà không bị nhầm lẫn hay lặp lại, và làm sao quy ước cách ghi số sao cho từ một vài chữ số cơ bản ta viết được mọi số lượng lớn tuỳ ý?
 

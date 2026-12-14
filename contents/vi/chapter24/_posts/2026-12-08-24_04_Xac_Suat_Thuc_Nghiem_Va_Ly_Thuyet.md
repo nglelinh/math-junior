@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Mối liên hệ giữa xác suất thực nghiệm (khi số lần thử lớn) và xác suất lí thuyết, ứng dụng ước lượng số lượng tổng thể."
 ---
 
-Nếu một đồng xu cân đối có xác suất lí thuyết ra mặt Ngửa là $0{,}5$, tại sao tung $10$ lần có thể chỉ ra $3$ lần Ngửa ($0{,}3$)? Nhưng nếu tung $10\,000$ lần, tỉ lệ đó gần như chắc chắn nằm rất sát $0{,}5$. Cầu nối giữa lí thuyết và thực nghiệm này chính là quy luật nền tảng của xác suất thống kê: **Luật số lớn**.
+Nếu một đồng xu cân đối có xác suất lí thuyết ra mặt Ngửa là $0{,}5$, tại sao tung $10$ lần có thể chỉ ra $3$ lần Ngửa ($0{,}3$)? Nhưng nếu tung $10\,000$ lần, tỉ lệ đó gần như chắc chắn nằm rất sát $0{,}5$. Liên kết giữa lí thuyết và thực nghiệm này chính là quy luật nền tảng của xác suất thống kê: **Luật số lớn**.
 
 <div class="textbook-objectives" markdown="1">
 
@@ -30,7 +30,7 @@ Trong Chiến tranh thế giới thứ hai, khi bị giam giữ tại Đan Mạc
 
 ## Trực giác và Khám phá
 
-Hãy phân biệt hai góc nhìn về xác suất:
+Hãy phân biệt hai cách nhìn về xác suất:
 - **Xác suất lí thuyết** được tính *trước khi* làm thí nghiệm, dựa trên tính đối xứng của vật (như đồng xu cân đối $2$ mặt, xúc xắc $6$ mặt). Nó là một hằng số cố định (ví dụ $0{,}5$ cho mặt Ngửa).
 - **Xác suất thực nghiệm** được tính *sau khi* thực hiện phép thử lặp đi lặp lại $n$ lần và đếm số lần $k$ biến cố xảy ra: $\dfrac{k}{n}$.
 

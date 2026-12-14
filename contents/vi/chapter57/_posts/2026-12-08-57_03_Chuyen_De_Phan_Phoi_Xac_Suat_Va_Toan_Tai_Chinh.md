@@ -60,7 +60,7 @@ $$E(X) = np, \qquad V(X) = np(1 - p).$$
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Các công thức Toán tài chính cốt lõi:** Với vốn gốc $A_0$, lãi suất $r$/kì hạn:
+**Các công thức Toán tài chính:** Với vốn gốc $A_0$, lãi suất $r$/kì hạn:
 
 - **Lãi kép định kì sau $n$ kì hạn:** $A_n = A_0(1 + r)^n$.
 - **Lãi kép liên tục sau thời gian $t$ năm (lãi suất danh nghĩa năm $r$):** $A(t) = A_0 e^{rt}$.
@@ -128,7 +128,7 @@ Vì $165\text{ triệu} > 158{,}77\text{ triệu}$, nên **nhận ngay $165\text
 
 ## Ứng dụng
 
-- **Định giá bảo hiểm và quản trị rủi ro:** Công thức $E(X)$ và $\sigma(X)$ là xương sống của ngành định phí bảo hiểm (*Actuarial Science*), giúp tính mức phí sao cho doanh nghiệp có lãi kì vọng dương trong khi dự phòng đủ vốn cho độ lệch chuẩn bồi thường.
+- **Định giá bảo hiểm và quản trị rủi ro:** Công thức $E(X)$ và $\sigma(X)$ là phần chính của ngành định phí bảo hiểm (*Actuarial Science*), giúp tính mức phí sao cho doanh nghiệp có lãi kì vọng dương trong khi dự phòng đủ vốn cho độ lệch chuẩn bồi thường.
 - **Kiểm định chất lượng sản xuất bằng lấy mẫu:** Thay vì kiểm tra $100\%$ sản phẩm gây tốn kém, nhà máy lấy mẫu ngẫu nhiên $n$ sản phẩm và dùng phân phối nhị thức $B(n; p)$ để ước lượng tỉ lệ lỗi của cả lô hàng.
 - **Tài chính cá nhân và thẩm định dự án (NPV):** Khái niệm Giá trị hiện tại ($PV$) giúp cá nhân và doanh nghiệp so sánh công bằng giữa các khoản tiền ở những thời điểm khác nhau (trả góp $0\%$ so với trả thẳng được chiết khấu, chọn gói lương hưu hay đầu tư bất động sản).
 

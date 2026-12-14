@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Cách xác định tâm và bán kính đường tròn ngoại tiếp, nội tiếp của tam giác thường, tam giác vuông và tam giác đều."
 ---
 
-Mọi tam giác đều có hai đường tròn gắn bó mật thiết: một đường tròn rộng mở đi qua cả ba đỉnh gọi là **đường tròn ngoại tiếp**, và một đường tròn nằm gọn bên trong tiếp xúc cả ba cạnh gọi là **đường tròn nội tiếp**. Việc xác định đúng tâm và bán kính của hai đường tròn này là chìa khóa cho hàng loạt bài toán tính toán và thiết kế hình học.
+Mọi tam giác đều có hai đường tròn gắn bó mật thiết: một đường tròn rộng mở đi qua cả ba đỉnh gọi là **đường tròn ngoại tiếp**, và một đường tròn nằm gọn bên trong tiếp xúc cả ba cạnh gọi là **đường tròn nội tiếp**. Việc xác định đúng tâm và bán kính của hai đường tròn này là điều quan trọng cho hàng loạt bài toán tính toán và thiết kế hình học.
 
 <div class="textbook-objectives" markdown="1">
 

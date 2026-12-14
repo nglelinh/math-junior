@@ -10,7 +10,7 @@ lesson_type: optional
 excerpt: "Chuyên đề học tập Toán 10 (GDPT 2018): giải hệ phương trình bậc nhất ba ẩn bằng phương pháp khử Gauss và ứng dụng cân bằng phản ứng, tài chính."
 ---
 
-Ở cấp THCS, ta đã quen thuộc với hệ hai phương trình bậc nhất hai ẩn $(x; y)$. Nhưng khi bài toán có ba đại lượng cùng ràng buộc nhau — chẳng hạn pha trộn $3$ loại hợp kim, phân bổ $3$ quỹ đầu tư hay cân bằng một phản ứng hóa học — ta cần giải **hệ ba phương trình bậc nhất ba ẩn** $(x; y; z)$. Kĩ thuật **khử Gauss** (biến đổi đưa hệ về dạng bậc thang tam giác) là chìa khóa giải quyết gọn mọi hệ ba ẩn, đồng thời cũng chính là thuật toán nền tảng của môn **Đại số tuyến tính**.
+Ở cấp THCS, ta đã quen thuộc với hệ hai phương trình bậc nhất hai ẩn $(x; y)$. Nhưng khi bài toán có ba đại lượng cùng ràng buộc nhau — chẳng hạn pha trộn $3$ loại hợp kim, phân bổ $3$ quỹ đầu tư hay cân bằng một phản ứng hóa học — ta cần giải **hệ ba phương trình bậc nhất ba ẩn** $(x; y; z)$. Kĩ thuật **khử Gauss** (biến đổi đưa hệ về dạng bậc thang tam giác) là điều quan trọng giải quyết gọn mọi hệ ba ẩn, đồng thời cũng chính là thuật toán nền tảng của môn **Đại số tuyến tính**.
 
 <div class="textbook-objectives" markdown="1">
 
@@ -35,7 +35,7 @@ Ta thu được một hệ gồm $3$ phương trình bậc nhất với $3$ ẩn
 
 ## Trực giác và Khám phá
 
-Ý tưởng cốt lõi của **phương pháp khử Gauss** (đặt theo tên nhà toán học vĩ đại Carl Friedrich Gauss) cực kỳ tự nhiên: **chia để trị — giảm số ẩn từ $3$ xuống $2$, rồi từ $2$ xuống $1$!**
+Ý chính của **phương pháp khử Gauss** (đặt theo tên nhà toán học vĩ đại Carl Friedrich Gauss) cực kỳ tự nhiên: **chia để trị — giảm số ẩn từ $3$ xuống $2$, rồi từ $2$ xuống $1$!**
 
 Hãy tưởng tượng một hệ phương trình có dạng "bậc thang" (gọi là **hệ tam giác**):
 

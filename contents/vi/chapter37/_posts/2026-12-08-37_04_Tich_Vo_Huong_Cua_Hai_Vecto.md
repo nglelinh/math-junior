@@ -39,7 +39,7 @@ Hãy tưởng tượng bạn kéo một chiếc xe trượt tuyết đi ngang tr
 - Nếu **vuông góc** ($\alpha = 90^\circ$): $\cos 90^\circ = 0 \implies \vec{a} \cdot \vec{b} = 0$.
 - Nếu góc **tù** ($90^\circ < \alpha < 180^\circ$) hoặc **ngược hướng** ($\alpha = 180^\circ$): $\cos\alpha < 0 \implies \vec{a} \cdot \vec{b} < 0$ (hai vector "kéo ngược nhau").
 
-Một chi tiết cực kì mạnh mẽ nữa là **bình phương vô hướng**: khi nhân một vector với chính nó, góc bằng $0^\circ$ nên $\vec{a} \cdot \vec{a} = \lvert \vec{a} \rvert^2$. Nhờ tính chất phân phối, ta có thể tính độ dài của bất kì tổ hợp vector nào bằng cách bình phương lên và khai triển hệt như hằng đẳng thức $(x + y)^2 = x^2 + 2xy + y^2$!
+Một chi tiết rất hữu ích nữa là **bình phương vô hướng**: khi nhân một vector với chính nó, góc bằng $0^\circ$ nên $\vec{a} \cdot \vec{a} = \lvert \vec{a} \rvert^2$. Nhờ tính chất phân phối, ta có thể tính độ dài của bất kì tổ hợp vector nào bằng cách bình phương lên và khai triển hệt như hằng đẳng thức $(x + y)^2 = x^2 + 2xy + y^2$!
 
 ## Định nghĩa và Kết quả chính
 

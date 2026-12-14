@@ -325,7 +325,7 @@ Thay $x = 3$ vào phương trình: $(m - 2) \cdot 3 + 6 = 0 \iff 3m - 6 + 6 = 0 
 <div class="content-box summary-box textbook-block" markdown="1">
 
 - Phương trình bậc nhất một ẩn có dạng $ax + b = 0$ với **$a \neq 0$**, luôn có **một nghiệm duy nhất** $x = -\dfrac{b}{a}$.
-- Hai công cụ biến đổi cốt lõi là **quy tắc chuyển vế** (chuyển vế phải đổi dấu) và **quy tắc nhân** (nhân hoặc chia cả hai vế cho cùng một số khác $0$).
+- Hai công cụ biến đổi chính là **quy tắc chuyển vế** (chuyển vế phải đổi dấu) và **quy tắc nhân** (nhân hoặc chia cả hai vế cho cùng một số khác $0$).
 - Khi giải phương trình có mẫu số hằng, nên nhân cả hai vế với BCNN của các mẫu để khử mẫu ngay từ bước đầu; khi khử dấu ngoặc cần chú ý dấu "$-$" đứng trước ngoặc.
 - Nếu sau khi rút gọn xuất hiện $0x = c$, phương trình vô nghiệm khi $c \neq 0$ và nghiệm đúng với mọi $x$ khi $c = 0$.
 

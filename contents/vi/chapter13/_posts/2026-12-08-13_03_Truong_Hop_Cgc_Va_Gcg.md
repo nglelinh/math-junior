@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Hai trường hợp bằng nhau cạnh - góc - cạnh (c.g.c) và góc - cạnh - góc (g.c.g), lưu ý về góc xen giữa và cạnh xen giữa."
 ---
 
-Không cần biết đủ cả $3$ cạnh, đôi khi ta chỉ đo được $2$ cạnh và góc kẹp giữa (ví dụ khoảng cách từ bờ tới hai cột mốc và góc nhìn), hoặc $1$ cạnh đáy và $2$ góc ở hai đầu. Hai tam giác khi đó vẫn bị khoá chặt duy nhất!
+Không cần biết đủ cả $3$ cạnh, đôi khi ta chỉ đo được $2$ cạnh và góc kẹp giữa (ví dụ khoảng cách từ bờ tới hai cột mốc và cách nhìn), hoặc $1$ cạnh đáy và $2$ góc ở hai đầu. Hai tam giác khi đó vẫn bị khoá chặt duy nhất!
 
 <div class="textbook-objectives" markdown="1">
 
@@ -24,7 +24,7 @@ Không cần biết đủ cả $3$ cạnh, đôi khi ta chỉ đo được $2$ c
 
 ## Bài toán mở đầu
 
-Để đo khoảng cách giữa hai cây cọc $A$ và $B$ nằm bên kia một hồ nước rộng (không thể kéo thước dây trực tiếp qua mặt nước), một người trắc đạc đứng trên bờ tại điểm $O$, đo được hai khoảng cách $OA$, $OB$ và góc nhìn $\widehat{AOB}$. Sau đó, bác đi ra một bãi cỏ phẳng gần đó, đo lại hai đoạn $OA' = OA$, $OB' = OB$ với góc kẹp giữa $\widehat{A'O'B'} = \widehat{AOB}$, rồi dùng thước đo đoạn $A'B'$ trên cỏ.
+Để đo khoảng cách giữa hai cây cọc $A$ và $B$ nằm bên kia một hồ nước rộng (không thể kéo thước dây trực tiếp qua mặt nước), một người trắc đạc đứng trên bờ tại điểm $O$, đo được hai khoảng cách $OA$, $OB$ và cách nhìn $\widehat{AOB}$. Sau đó, bác đi ra một bãi cỏ phẳng gần đó, đo lại hai đoạn $OA' = OA$, $OB' = OB$ với góc kẹp giữa $\widehat{A'O'B'} = \widehat{AOB}$, rồi dùng thước đo đoạn $A'B'$ trên cỏ.
 
 **Câu hỏi:** Vì sao chỉ cần giữ nguyên $2$ cạnh và góc kẹp giữa là độ dài $A'B'$ trên bãi cỏ bằng chính xác khoảng cách $AB$ bên kia hồ nước, trong khi nếu giữ nguyên cả $3$ góc (g.g.g) thì lại không đo được khoảng cách?
 
@@ -158,7 +158,7 @@ Hai tam giác $\triangle ABC$ và $\triangle ABD$ có chung $AB$, chung $\wideha
 
 1. Bảng dưới đây tóm tắt các bộ $3$ yếu tố để xét hai tam giác bằng nhau. Hãy giải thích vì sao thiếu tính "xen giữa" ở **c.c.g** thì sai hẳn, còn nếu biết $2$ góc và $1$ cạnh không xen giữa (**g.g.c**) thì ta vẫn cứu được bằng định lí tổng ba góc?
 
-| Bộ điều kiện | Có chứng minh được bằng nhau không? | Lí do cốt lõi |
+| Bộ điều kiện | Có chứng minh được bằng nhau không? | Lí do chính |
 | :--- | :--- | :--- |
 | c.g.c (góc xen giữa) | Có | Hai đầu mút của hai cạnh cố định tạo ra cạnh thứ ba duy nhất |
 | c.c.g (góc không xen giữa) | Không | Cung tròn có thể cắt cạnh còn lại tại $2$ điểm |

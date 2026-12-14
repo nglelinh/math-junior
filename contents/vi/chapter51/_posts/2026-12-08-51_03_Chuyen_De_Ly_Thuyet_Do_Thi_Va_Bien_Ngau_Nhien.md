@@ -36,7 +36,7 @@ Nhiều người đã đi thử hàng chục lộ trình khác nhau nhưng đề
 
 Bây giờ hãy nghĩ về điều xảy ra tại một đỉnh trung gian trên hành trình đi qua mọi cạnh:
 - Mỗi lần bạn **đi vào** một vùng đất qua $1$ cây cầu rồi lại **đi ra** khỏi vùng đất đó qua $1$ cây cầu khác, bạn đã sử dụng mất **$2$ cây cầu** nối với vùng đất ấy.
-- Do đó, mọi vùng đất *không phải điểm đầu hay điểm cuối* bắt buộc phải có số cây cầu nối tới nó là **một số chẵn** ($2, 4, 6\ldots$)!
+- Do đó, mọi vùng đất *không phải điểm đầu hay điểm cuối* bắt buộc phải có số mối liên hệ giữa tới nó là **một số chẵn** ($2, 4, 6\ldots$)!
 - Chỉ riêng **điểm xuất phát** và **điểm kết thúc** (nếu khác nhau) mới được phép có **số cầu lẻ** (một đầu để bước ra, một đầu để bước vào kết thúc).
 
 Như vậy, một lộ trình đi qua mọi cạnh đúng $1$ lần chỉ có thể tồn tại khi có **tối đa $2$ đỉnh bậc lẻ** (tức $0$ hoặc $2$ đỉnh bậc lẻ). Ở Königsberg, cả $4$ vùng đất đều nối với $3, 3, 3$ và $5$ cây cầu — cả $4$ đỉnh đều có bậc lẻ! Không có cách nào thoát khỏi sự tắc nghẽn tại ít nhất $2$ vùng đất.
@@ -113,7 +113,7 @@ b) Đồ thị $K_5$ có chu trình Euler và chu trình Hamilton không?
 
 ## Ứng dụng
 
-Từ một bài toán đi dạo thế kỉ XVIII, lí thuyết đồ thị đã trở thành xương sống của công nghệ hiện đại:
+Từ một bài toán đi dạo thế kỉ XVIII, lí thuyết đồ thị đã trở thành phần chính của công nghệ hiện đại:
 - **Thuật toán vẽ một nét (One-stroke drawing) và robot quét dọn / in mạch điện:** Đầu phun hoặc robot quét đường phố muốn đi qua mọi tuyến đường (cạnh) đúng $1$ lần để tiết kiệm nhiên liệu tối đa chính là tìm đường đi/chu trình Euler.
 - **Bài toán người giao hàng (TSP) và giao vận (Logistics):** Xe giao hàng muốn ghé qua tất cả các điểm khách hàng (đỉnh) mỗi điểm đúng $1$ lần với tổng quãng đường ngắn nhất — đây là bài toán tìm chu trình Hamilton có trọng số nhỏ nhất.
 - **Mạng xã hội và xếp lịch thi đấu:** Mô hình hóa người dùng là đỉnh, quan hệ bạn bè là cạnh; định lí bắt tay bảo đảm số người có số lượng bạn bè lẻ trong bất kì mạng xã hội nào luôn là số chẵn!

@@ -72,7 +72,7 @@ $$\tan(180^\circ - \alpha) = -\tan\alpha\; (\alpha \neq 90^\circ), \qquad \cot(1
 
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi sai thường gặp cần tránh.**
-1. **Quên xét dấu khi lấy căn:** Từ $\sin^2\alpha + \cos^2\alpha = 1$, nếu biết $\sin\alpha = \dfrac{3}{5}$ thì $\cos\alpha = \pm\dfrac{4}{5}$. Cần căn cứ vào góc $\alpha$ nhọn ($\cos\alpha > 0$) hay tù ($\cos\alpha < 0$) để chọn đúng dấu!
+1. **Quên xét dấu khi lấy căn:** Từ $\sin^2\alpha + \cos^2\alpha = 1$, nếu biết $\sin\alpha = \dfrac{3}{5}$ thì $\cos\alpha = \pm\dfrac{4}{5}$. Cần căn cứ vào góc $\alpha$ nhọn ($\cos\alpha > 0$) hay tù ($\cos\alpha < 0$) để chọn dấu!
 2. **Dùng sai giá trị không xác định:** $\tan 90^\circ$, $\cot 0^\circ$ và $\cot 180^\circ$ **không tồn tại** vì mẫu số tương ứng bằng $0$.
 </div>
 

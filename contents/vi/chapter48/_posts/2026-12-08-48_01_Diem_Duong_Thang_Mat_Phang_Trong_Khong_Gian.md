@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Các tính chất thừa nhận của hình học không gian, cách xác định một mặt phẳng, hình chóp, tứ diện và phương pháp tìm giao tuyến, giao điểm."
 ---
 
-Bước ra khỏi trang giấy phẳng hai chiều, hai đường thẳng không song song chưa chắc đã cắt nhau — chúng có thể **chéo nhau** như hai cây cầu vượt khác độ cao! Để vẽ hình và suy luận chính xác trong không gian ba chiều, ta cần nắm vững các tính chất thừa nhận nền tảng, cách xác định một mặt phẳng và hai bài toán xương sống: tìm **giao tuyến** hai mặt phẳng và tìm **giao điểm** của đường thẳng với mặt phẳng.
+Bước ra khỏi trang giấy phẳng hai chiều, hai đường thẳng không song song chưa chắc đã cắt nhau — chúng có thể **chéo nhau** như hai cây cầu vượt khác độ cao! Để vẽ hình và suy luận chính xác trong không gian ba chiều, ta cần nắm vững các tính chất thừa nhận nền tảng, cách xác định một mặt phẳng và hai bài toán phần chính: tìm **giao tuyến** hai mặt phẳng và tìm **giao điểm** của đường thẳng với mặt phẳng.
 
 <div class="textbook-objectives" markdown="1">
 

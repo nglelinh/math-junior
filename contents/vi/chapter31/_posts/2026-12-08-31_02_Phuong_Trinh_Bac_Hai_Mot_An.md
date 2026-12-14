@@ -34,7 +34,7 @@ $$(14 - 2x)(10 - 2x) = 60 \iff 4x^2 - 48x + 80 = 0 \iff x^2 - 12x + 20 = 0.$$
 
 ## Trực giác và Khám phá
 
-Để giải $ax^2 + bx + c = 0$ ($a \neq 0$), ý tưởng cốt lõi là **biến đổi vế trái thành một bình phương hoàn chỉnh** (còn gọi là phương pháp thêm bớt để tạo hằng đẳng thức), nhằm đưa ẩn $x$ về xuất hiện đúng một lần:
+Để giải $ax^2 + bx + c = 0$ ($a \neq 0$), ý chính là **biến đổi vế trái thành một bình phương hoàn chỉnh** (còn gọi là phương pháp thêm bớt để tạo hằng đẳng thức), nhằm đưa ẩn $x$ về xuất hiện đúng một lần:
 
 Nhân hai vế với $4a$ rồi cộng thêm $b^2$ vào hai vế:
 

@@ -228,7 +228,7 @@ $$ax_0 + by_0 \le c \iff -(ax_0 + by_0) \ge -c \iff -ax_0 - by_0 \ge -c$$
 
 ### Bậc 5: Khám phá mở rộng
 
-**Bài 8.** Trong bài học này, điểm thử $M(x_0; y_0)$ giúp ta chọn đúng một trong hai nửa mặt phẳng. Bây giờ hãy thử nghĩ ngược lại: nếu đường thẳng $d: ax + by = c$ có $b > 0$, ta có thể viết lại $ax + by > c$ thành $y > -\dfrac{a}{b}x + \dfrac{c}{b}$. Khi nhìn dưới dạng $y > mx + k$, liệu em có thể biết ngay nửa mặt phẳng nghiệm nằm **phía trên** hay **phía dưới** đường thẳng $d$ mà không cần thử điểm nào không? Điều gì xảy ra nếu $b < 0$?
+**Bài 8.** Trong bài học này, điểm thử $M(x_0; y_0)$ giúp ta chọn một trong hai nửa mặt phẳng. Bây giờ hãy thử nghĩ ngược lại: nếu đường thẳng $d: ax + by = c$ có $b > 0$, ta có thể viết lại $ax + by > c$ thành $y > -\dfrac{a}{b}x + \dfrac{c}{b}$. Khi nhìn dưới dạng $y > mx + k$, liệu em có thể biết ngay nửa mặt phẳng nghiệm nằm **phía trên** hay **phía dưới** đường thẳng $d$ mà không cần thử điểm nào không? Điều gì xảy ra nếu $b < 0$?
 
 **Luyện tập thêm.**
 

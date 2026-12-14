@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Quy tắc cộng xác suất cho hai biến cố bất kì hoặc xung khắc, quy tắc nhân cho hai biến cố độc lập và sơ đồ hình cây."
 ---
 
-Khi biết xác suất thành công của từng thành phần, làm sao tính xác suất hệ thống gồm $2$ động cơ dự phòng hoạt động tốt (chỉ cần **ít nhất $1$** động cơ chạy), hay xác suất cả hai xạ thủ đều bắn trúng? Hai công thức cốt lõi — **công thức cộng** và **công thức nhân** — kết hợp cùng **sơ đồ hình cây** sẽ giải quyết gọn mọi bài toán này.
+Khi biết xác suất thành công của từng thành phần, làm sao tính xác suất hệ thống gồm $2$ động cơ dự phòng hoạt động tốt (chỉ cần **ít nhất $1$** động cơ chạy), hay xác suất cả hai xạ thủ đều bắn trúng? Hai công thức chính — **công thức cộng** và **công thức nhân** — kết hợp cùng **sơ đồ hình cây** sẽ giải quyết gọn mọi bài toán này.
 
 <div class="textbook-objectives" markdown="1">
 

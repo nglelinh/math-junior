@@ -119,7 +119,7 @@ Bây giờ, xét hình ảnh hai trang vở mở ra $(P)$ và $(Q)$ gặp nhau �
 
 - **Kiến trúc cầu vượt và hệ thống giao thông nhiều tầng:** Hai tuyến đường trên hai tầng cầu vượt khác nhau là hình ảnh trực quan nhất của **hai đường thẳng chéo nhau** — cho phép dòng xe lưu thông liên tục mà không cần đèn đỏ giao cắt.
 - **Thiết kế giàn không gian và kết cấu mái vòm:** Hệ thống thanh giằng thép trên mái nhà ga hoặc sân vận động tận dụng tính chất bắc cầu của song song để truyền lực đồng đều dọc theo các dầm chính song song nhau.
-- **Dựng hình chiếu phối cảnh và đồ họa 3D:** Khi vẽ các cạnh song song của một toà nhà trên màn hình máy tính, phần mềm kiểm tra xem các cạnh có thực sự đồng phẳng hay chéo nhau trước khi áp dụng phép biến đổi góc nhìn.
+- **Dựng hình chiếu phối cảnh và đồ họa 3D:** Khi vẽ các cạnh song song của một toà nhà trên màn hình máy tính, phần mềm kiểm tra xem các cạnh có thực sự đồng phẳng hay chéo nhau trước khi áp dụng phép biến đổi cách nhìn.
 
 ## Bài tập và mở rộng
 

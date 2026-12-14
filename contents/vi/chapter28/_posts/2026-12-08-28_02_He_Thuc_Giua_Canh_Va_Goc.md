@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Công thức tính cạnh góc vuông qua cạnh huyền và cạnh góc vuông còn lại; bài toán giải tam giác vuông."
 ---
 
-Khi đã biết định nghĩa $\sin, \cos, \tan, \cot$, chỉ cần biết một cạnh và một góc nhọn của tam giác vuông (hoặc biết hai cạnh), ta có thể tìm ra **toàn bộ các cạnh và các góc còn lại** — bài toán đó gọi là **giải tam giác vuông**. Đây là cầu nối trực tiếp biến các tỉ số lượng giác trừu tượng thành công cụ tính kích thước trong hình học và kĩ thuật.
+Khi đã biết định nghĩa $\sin, \cos, \tan, \cot$, chỉ cần biết một cạnh và một góc nhọn của tam giác vuông (hoặc biết hai cạnh), ta có thể tìm ra **toàn bộ các cạnh và các góc còn lại** — bài toán đó gọi là **giải tam giác vuông**. Đây là liên kết trực tiếp biến các tỉ số lượng giác trừu tượng thành công cụ tính kích thước trong hình học và kĩ thuật.
 
 <div class="textbook-objectives" markdown="1">
 

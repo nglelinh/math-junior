@@ -27,7 +27,7 @@ Khoá **Toán phổ thông 6–12** đi theo một nguyên tắc đơn giản: *
 Mỗi bài học được trình bày theo trình tự cố định:
 
 1. **Tình huống mở đầu:** một câu chuyện hoặc bài toán thực tế gần gũi (tiền điện, chia bánh, đo chiều cao cột cờ, cổng parabola).
-2. **Ý chính và khung đóng khung:** các khái niệm cốt lõi được đặt trong các khung màu phân biệt rõ vai trò:
+2. **Ý chính và khung đóng khung:** các khái niệm chính được đặt trong các khung màu phân biệt rõ vai trò:
    - Khung xanh dương cho **Định nghĩa** và **Định lí** cần nhớ.
    - Khung tím cho **Ghi nhớ**, **Quy tắc** hoặc **Phát biểu**.
    - Khung ví dụ cho các bài giải mẫu ngắn gọn, đã kiểm tra số liệu.
@@ -67,7 +67,7 @@ Số các số hạng là $(39 + 1) : 2 = 20$, nên tổng bằng $20^2 = 400$.
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Chọn đúng khối lớp ở thanh bên trái để học tuần tự từ Lớp 6 đến Lớp 12.
+- Chọn khối lớp ở thanh bên trái để học tuần tự từ Lớp 6 đến Lớp 12.
 - Luôn thử thao tác trên **Minh hoạ** trước khi ghi nhớ công thức đóng khung.
 - Tự làm bài tập ở cả ba mức độ rồi mới đối chiếu phần **Đáp án**.
 </div>

@@ -200,7 +200,7 @@ Hãy nhận xét: Ở cả hai loại góc $(d, (P))$ và $[P, d, Q]$, yếu t�
 <details markdown="1">
 <summary>Đáp án</summary>
 
-Yếu tố then chốt nhất là **đường vuông góc với mặt phẳng** (chân đường cao $H$): có đường vuông góc mặt phẳng thì mới có hình chiếu vuông góc của đường thẳng (để tìm $(d, (P))$), và cũng từ đó mới áp dụng được định lí ba đường vuông góc để dựng $2$ tia cùng vuông góc với giao tuyến (để tìm góc nhị diện).
+Yếu tố quan trọng nhất là **đường vuông góc với mặt phẳng** (chân đường cao $H$): có đường vuông góc mặt phẳng thì mới có hình chiếu vuông góc của đường thẳng (để tìm $(d, (P))$), và cũng từ đó mới áp dụng được định lí ba đường vuông góc để dựng $2$ tia cùng vuông góc với giao tuyến (để tìm góc nhị diện).
 
 </details>
 

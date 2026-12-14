@@ -37,7 +37,7 @@ Nếu chỉ dùng một ẩn, ta phải xoay xở biểu diễn số chân chó 
 
 ## Trực giác và Khám phá
 
-Bí quyết cốt lõi khi lập hệ phương trình là nguyên tắc: **"Hai ẩn cần hai mối quan hệ độc lập."** Để không bị rối trước đề bài dài, các em hãy rèn thói quen:
+Bí quyết chính khi lập hệ phương trình là nguyên tắc: **"Hai ẩn cần hai mối quan hệ độc lập."** Để không bị rối trước đề bài dài, các em hãy rèn thói quen:
 
 - **Tách dữ kiện thành hai lớp:** Đọc đề và gạch chân hai thông tin số lượng riêng biệt (ví dụ: một thông tin về *tổng* hoặc *hiệu*, thông tin còn lại về *tổng giá trị*, *thời gian* hay *tỉ lệ thay đổi*). Mỗi dữ kiện độc lập sẽ sinh ra đúng một phương trình.
 - **Lập bảng $3$ cột để nhìn thấu cấu trúc:** Với hầu hết các bài toán thực tế, các đại lượng luôn gắn với một công thức tích $A = B \times C$:
@@ -285,7 +285,7 @@ Nhân (1) với $1{,}1$: $1{,}1x + 1{,}1y = 462$. Trừ (2) cho (1'): $0{,}1y = 
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Quy trình $3$ bước:** Chọn $2$ ẩn kèm **điều kiện và đơn vị** $\to$ lập $2$ phương trình từ $2$ dữ kiện độc lập và giải hệ $\to$ **đối chiếu điều kiện** rồi kết luận.
-- **Kĩ thuật then chốt:**
+- **Kĩ thuật Điểm chính:**
   - Chú ý đổi đúng đơn vị (đặc biệt là phút $\to$ giờ).
   - Với bài toán năng suất / chuyển động dòng nước có dạng $\dfrac{a}{x}, \dfrac{b}{y}$ (hoặc $\dfrac{a}{x+y}, \dfrac{b}{x-y}$), đặt **ẩn phụ** để đưa về hệ bậc nhất quen thuộc.
 </div>

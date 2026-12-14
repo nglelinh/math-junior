@@ -30,7 +30,7 @@ Trong giờ thực hành xác suất, thầy giáo chuẩn bị hai trò chơi v
 
 Một bạn học sinh nhận xét: *"Ở Trò chơi 1, $A$ và $B$ hoàn toàn tách biệt nhau ($A \cap B = \varnothing$), nên chắc chắn $A$ và $B$ độc lập với nhau!"*
 
-**Câu hỏi:** Nhận xét của bạn học sinh có đúng không? Khi $A$ xảy ra (rút được số chẵn), liệu xác suất xảy ra $B$ (rút được số lẻ) có giữ nguyên không hay bị thay đổi về $0$? Vậy "xung khắc" và "độc lập" khác nhau ở điểm cốt lõi nào?
+**Câu hỏi:** Nhận xét của bạn học sinh có đúng không? Khi $A$ xảy ra (rút được số chẵn), liệu xác suất xảy ra $B$ (rút được số lẻ) có giữ nguyên không hay bị thay đổi về $0$? Vậy "xung khắc" và "độc lập" khác nhau ở điểm chính nào?
 
 ## Trực giác và Khám phá
 

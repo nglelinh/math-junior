@@ -45,7 +45,7 @@ Hãy thử kiểm tra ý tưởng "cộng thẳng tử với tử, mẫu với m
 
 Để cộng được hai phân số khác mẫu $\dfrac{1}{2}$ và $\dfrac{1}{5}$, ta phải chia nhỏ cả hai về cùng một đơn vị chung là $\dfrac{1}{10}$. Với phân thức đại số, vai trò đó thuộc về **mẫu thức chung (MTC)**.
 
-Điểm mấu chốt để làm gọn phép tính là **phân tích các mẫu thức thành nhân tử trước khi tìm MTC**. Hãy tưởng tượng hai mẫu $x^2 - 4$ và $x^2 + 2x$:
+Điểm chính để làm gọn phép tính là **phân tích các mẫu thức thành nhân tử trước khi tìm MTC**. Hãy tưởng tượng hai mẫu $x^2 - 4$ và $x^2 + 2x$:
 - Nếu nhân thẳng hai mẫu với nhau, ta thu được đa thức bậc $4$ rất cồng kềnh.
 - Nếu phân tích thành nhân tử: $x^2 - 4 = (x - 2)(x + 2)$ và $x^2 + 2x = x(x + 2)$, ta nhận ra chúng đã dùng chung khối $(x + 2)$ rồi! Vậy MTC chỉ cần là $x(x - 2)(x + 2)$ (bậc $3$), gọn hơn nhiều.
 

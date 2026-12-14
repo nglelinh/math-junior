@@ -271,6 +271,6 @@ Số viên gạch cần dùng: $240\,000 : 1\,600 = 150$ viên.
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Chu vi** đo độ dài đường viền ($\text{cm}, \text{m}$); **diện tích** đo phần bề mặt bên trong ($\text{cm}^2, \text{m}^2$). Hai hình có cùng chu vi chưa chắc có cùng diện tích (và ngược lại).
-- **Công thức cốt lõi:** hình bình hành $S = a \cdot h$; hình thoi $S = \dfrac{1}{2} m \cdot n$; hình thang $S = \dfrac{(a + b) \cdot h}{2}$.
+- **Công thức chính:** hình bình hành $S = a \cdot h$; hình thoi $S = \dfrac{1}{2} m \cdot n$; hình thang $S = \dfrac{(a + b) \cdot h}{2}$.
 - Với hình ghép phức tạp, có thể **chia nhỏ** thành các hình quen thuộc rồi cộng lại, hoặc **bù khuyết** thành hình chữ nhật lớn rồi trừ đi phần trống.
 </div>

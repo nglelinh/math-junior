@@ -35,7 +35,7 @@ Cùng lúc đó, nhà sách trường học cần thống kê số sách bán đ
 
 Thay vì đếm từng biểu tượng rời rạc như ở biểu đồ tranh, **biểu đồ cột** quy đổi mỗi con số thành **chiều cao** của một hình chữ nhật dựng trên trục số liên tục. Nhờ có trục số chia vạch rõ ràng, một cột có thể cao tới $137$ hay $248$ đơn vị một cách chính xác mà không cần làm tròn. Mắt người so sánh chiều cao hai cột đứng cạnh nhau cực kì nhạy bén: chỉ cần liếc qua là biết ngay nhóm nào cao nhất, nhóm nào thấp nhất.
 
-Khi muốn so sánh hai bộ số liệu trên cùng các đối tượng (chẳng hạn lớp 6A và lớp 6B ở cùng ba loại huy chương Vàng, Bạc, Đồng), ta chỉ việc đặt hai cột đại diện cho 6A và 6B **đứng sát cạnh nhau** với **hai màu sắc khác nhau**. Sự ghép cặp này tạo thành **biểu đồ cột kép**, giúp ta thấy ngay cả bức tranh tổng thể lẫn sự chênh lệch ở từng mục.
+Khi muốn so sánh hai bộ số liệu trên cùng các đối tượng (chẳng hạn lớp 6A và lớp 6B ở cùng ba loại huy chương Vàng, Bạc, Đồng), ta chỉ việc đặt hai cột đại diện cho 6A và 6B **đứng sát cạnh nhau** với **hai màu sắc khác nhau**. Sự ghép cặp này tạo thành **biểu đồ cột kép**, giúp ta thấy ngay cả tổng quan lẫn sự chênh lệch ở từng mục.
 
 Hãy thử thay đổi tên nhóm và giá trị trong bảng bên trái của công cụ tương tác dưới đây để quan sát chiều cao các cột và tỉ lệ trục đứng tự động cập nhật như thế nào:
 

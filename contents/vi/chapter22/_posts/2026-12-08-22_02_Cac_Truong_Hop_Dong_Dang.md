@@ -142,7 +142,7 @@ Diện tích hình thang $BMNC$ là $S_{BMNC} = S_{\triangle ABC} - S_{\triangle
 
 ## Ứng dụng
 
-Ba trường hợp đồng dạng và tính chất tỉ số diện tích là công cụ cốt lõi trong đo đạc và thiết kế:
+Ba trường hợp đồng dạng và tính chất tỉ số diện tích là công cụ chính trong đo đạc và thiết kế:
 
 - **Đo khoảng cách qua sông không cần bắc cầu:** Để đo bề rộng khúc sông $AB$, người ta chọn điểm $C$ trên bờ bên này sao cho nhìn thẳng tới $A$, rồi dựng hai đoạn thẳng song song hoặc hai góc bằng nhau trên mặt đất để tạo ra một tam giác nhỏ đồng dạng với $\triangle ABC$ theo trường hợp g.g. Chỉ cần đo các đoạn trên bờ là tính được $AB$.
 - **Quy đổi diện tích trên bản đồ địa chính:** Trên bản đồ tỉ lệ $1 : 1\,000$ ($k = \dfrac{1}{1\,000}$), một thửa đất tam giác có diện tích $5\text{ cm}^2$ sẽ có diện tích thực tế là $5 \cdot 1\,000^2 = 5\,000\,000\text{ cm}^2 = 500\text{ m}^2$.

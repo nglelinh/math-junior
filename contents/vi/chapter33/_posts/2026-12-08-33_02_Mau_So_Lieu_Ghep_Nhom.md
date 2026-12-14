@@ -174,7 +174,7 @@ b) Số học sinh đạt từ $6{,}0$ trở lên nằm ở hai nhóm $[6; 8)$ v
 <details markdown="1">
 <summary>Đáp án</summary>
 
-- **Lợi ích:** Bảng gọn gàng, nhìn thấy ngay bức tranh tổng thể về xu hướng tập trung của điểm số (nhóm nào đông nhất, phân bố đều hay lệch).
+- **Lợi ích:** Bảng gọn gàng, nhìn thấy ngay tổng quan về xu hướng tập trung của điểm số (nhóm nào đông nhất, phân bố đều hay lệch).
 - **Thông tin bị mất:** Không còn biết chính xác từng giá trị cụ thể bên trong mỗi nhóm (ví dụ biết nhóm $[8; 10]$ có $12$ bạn nhưng không biết trong đó có bao nhiêu điểm $8{,}5$ và bao nhiêu điểm $9{,}5$).
 
 </details>

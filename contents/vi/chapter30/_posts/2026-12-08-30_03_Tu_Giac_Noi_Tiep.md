@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Định nghĩa tứ giác nội tiếp, định lí tổng hai góc đối bằng 180 độ và bốn dấu hiệu nhận biết tứ giác nội tiếp."
 ---
 
-Mọi tam giác luôn nội tiếp được trong một đường tròn, nhưng không phải tứ giác nào cũng vậy — một hình thoi có góc nhọn $60^\circ$ không thể đặt cả bốn đỉnh nằm cùng lúc trên một đường tròn! Chỉ những tứ giác thoả mãn một điều kiện cực kì thanh lịch về góc mới có đường tròn đi qua cả bốn đỉnh: đó là **tứ giác nội tiếp**, viên gạch nền tảng trong hầu hết các bài toán hình học lớp 9.
+Mọi tam giác luôn nội tiếp được trong một đường tròn, nhưng không phải tứ giác nào cũng vậy — một hình thoi có góc nhọn $60^\circ$ không thể đặt cả bốn đỉnh nằm cùng lúc trên một đường tròn! Chỉ những tứ giác thoả mãn một điều kiện cực kì thanh lịch về góc mới có đường tròn đi qua cả bốn đỉnh: đó là **tứ giác nội tiếp**, thành phần cơ bản trong hầu hết các bài toán hình học lớp 9.
 
 <div class="textbook-objectives" markdown="1">
 

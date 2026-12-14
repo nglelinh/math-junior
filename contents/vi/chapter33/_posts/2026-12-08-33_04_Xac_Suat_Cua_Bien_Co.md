@@ -39,7 +39,7 @@ Thay vì đếm các tổng, ta phải đếm trên không gian mẫu gồm $36$
 - Xác suất tổng bằng $8$ là $\dfrac{5}{36}$ (chứ không phải $\dfrac{1}{11}$).
 - Xác suất tổng bằng $7$ là $\dfrac{6}{36} = \dfrac{1}{6}$, nhỉnh hơn một chút so với tổng $8$.
 
-Nhận diện được **tính đồng khả năng** chính là chìa khóa biến mọi bài toán xác suất ở lớp 9 thành bài toán đếm tỉ lệ $\dfrac{n(A)}{n(\Omega)}$.
+Nhận diện được **tính đồng khả năng** chính là điều quan trọng biến mọi bài toán xác suất ở lớp 9 thành bài toán đếm tỉ lệ $\dfrac{n(A)}{n(\Omega)}$.
 
 ## Định nghĩa và Kết quả chính
 
@@ -109,7 +109,7 @@ b) $B$: *"Quả bóng lấy ra không có màu vàng"*.
 
 ## Ứng dụng
 
-Mô hình xác suất đồng khả năng tuy đơn giản nhưng là nền móng cho nhiều quyết định trong đời sống:
+Mô hình xác suất đồng khả năng tuy đơn giản nhưng là cơ sở cho nhiều quyết định trong đời sống:
 - **Chọn ngẫu nhiên minh bạch (bốc thăm, quay số):** Khi chia bảng đấu thể thao hay bốc thăm thứ tự thuyết trình, việc bảo đảm các lá thăm có kích thước giống hệt nhau giúp mô hình đồng khả năng được thỏa mãn, mọi người đều có xác suất như nhau là $\dfrac{1}{N}$.
 - **Kiểm tra chất lượng lô hàng:** Nếu một lô $100$ sản phẩm có $4$ sản phẩm lỗi, xác suất lấy ngẫu nhiên $1$ sản phẩm bị lỗi là $\dfrac{4}{100} = 4\%$.
 - **Nền tảng cho xác suất bậc cao:** Công thức $P(A) = \dfrac{n(A)}{n(\Omega)}$ ở lớp 9 là bước chuẩn bị trực tiếp cho quy tắc cộng, quy tắc nhân xác suất và xác suất có điều kiện ở THPT.

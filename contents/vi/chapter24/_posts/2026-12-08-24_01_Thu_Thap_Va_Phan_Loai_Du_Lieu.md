@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Phân biệt dữ liệu rời rạc và dữ liệu liên tục, thu thập dữ liệu từ nguồn có sẵn hoặc trực tiếp và kiểm tra tính hợp lí."
 ---
 
-Khi đo chiều cao của các bạn trong lớp ($1{,}52\text{ m}$; $1{,}585\text{ m}$), giá trị có thể nhận bất kì số thực nào trong một khoảng; nhưng khi đếm số quyển sách trên bàn ($0, 1, 2, 3$), ta chỉ đếm bằng số nguyên. Phân biệt **dữ liệu rời rạc** và **dữ liệu liên tục** cùng cách kiểm tra tính hợp lí giúp ta thu thập đúng thông tin và chọn đúng công cụ phân tích sau này.
+Khi đo chiều cao của các bạn trong lớp ($1{,}52\text{ m}$; $1{,}585\text{ m}$), giá trị có thể nhận bất kì số thực nào trong một khoảng; nhưng khi đếm số quyển sách trên bàn ($0, 1, 2, 3$), ta chỉ đếm bằng số nguyên. Phân biệt **dữ liệu rời rạc** và **dữ liệu liên tục** cùng cách kiểm tra tính hợp lí giúp ta thu thập đúng thông tin và chọn công cụ phân tích sau này.
 
 <div class="textbook-objectives" markdown="1">
 
@@ -100,7 +100,7 @@ d) Nhiệt độ cơ thể (tính bằng ${}^\circ\text{C}$) đo được tại 
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Phát hiện lỗi bất hợp lí trong bảng khảo sát).**
-Một nhóm khảo sát $40$ học sinh lớp 8B về *phương tiện chính* đến trường (mỗi bạn chỉ được chọn đúng một phương án) và lập bảng sau:
+Một nhóm khảo sát $40$ học sinh lớp 8B về *phương tiện chính* đến trường (mỗi bạn chỉ được chọn một phương án) và lập bảng sau:
 
 | Phương tiện | Số học sinh | Tỉ lệ phần trăm |
 |---|---|---|
@@ -185,7 +185,7 @@ b) Cột 1 dùng các kí hiệu chữ $\text{S}, \text{M}, \text{L}, \text{XL}$
 
 ### Bậc 3: Phân tích và Chứng minh
 
-Một bảng khảo sát $50$ học sinh về số giờ tự học mỗi ngày (chọn đúng một mức) được ghi lại như sau:
+Một bảng khảo sát $50$ học sinh về số giờ tự học mỗi ngày (chọn một mức) được ghi lại như sau:
 
 | Mức thời gian | Số học sinh | Tỉ lệ phần trăm |
 |---|---|---|

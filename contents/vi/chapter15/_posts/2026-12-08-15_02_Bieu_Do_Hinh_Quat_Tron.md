@@ -33,7 +33,7 @@ Playfair nảy ra một ý tưởng táo bạo: vẽ một hình tròn tượng 
 
 ## Trực giác và Khám phá
 
-Ý tưởng cốt lõi của biểu đồ hình quạt tròn nằm ở phép tỉ lệ thuận cực kỳ tự nhiên: **một vòng tròn đầy đủ luôn có góc ở tâm là $360^\circ$**, tương ứng với **$100\%$** của toàn bộ dữ liệu.
+Ý chính của biểu đồ hình quạt tròn nằm ở phép tỉ lệ thuận cực kỳ tự nhiên: **một vòng tròn đầy đủ luôn có góc ở tâm là $360^\circ$**, tương ứng với **$100\%$** của toàn bộ dữ liệu.
 
 Do đó, nếu ta chia đều hình tròn thành $100$ phần bằng nhau, thì mỗi $1\%$ sẽ ứng với đúng:
 $$\dfrac{360^\circ}{100} = 3{,}6^\circ.$$

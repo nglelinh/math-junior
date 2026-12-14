@@ -35,7 +35,7 @@ Hãy nhìn vào tích của $n$ dấu ngoặc giống hệt nhau:
 
 $$(a + b)^n = \underbrace{(a + b)(a + b)\cdots(a + b)}_{n \text{ dấu ngoặc}}.$$
 
-Theo quy tắc nhân đa thức, mỗi số hạng khi phá ngoặc được tạo ra bằng cách **chọn đúng $1$ chữ ($a$ hoặc $b$) từ mỗi dấu ngoặc** rồi nhân lại với nhau. Muốn thu được đơn thức $a^{n-k}b^k$, ta phải chọn lấy chữ $b$ ở đúng **$k$ dấu ngoặc** trong $n$ dấu ngoặc (còn lại $n - k$ dấu ngoặc tự động lấy chữ $a$).
+Theo quy tắc nhân đa thức, mỗi số hạng khi phá ngoặc được tạo ra bằng cách **chọn hợp lý $1$ chữ ($a$ hoặc $b$) từ mỗi dấu ngoặc** rồi nhân lại với nhau. Muốn thu được đơn thức $a^{n-k}b^k$, ta phải chọn lấy chữ $b$ ở đúng **$k$ dấu ngoặc** trong $n$ dấu ngoặc (còn lại $n - k$ dấu ngoặc tự động lấy chữ $a$).
 
 Số cách chọn $k$ dấu ngoặc từ $n$ dấu ngoặc (không phân biệt thứ tự) chính là **$C_n^k$**! Vì vậy khi gom các đơn thức đồng dạng $a^{n-k}b^k$, hệ số đứng trước nó bắt buộc phải bằng $C_n^k$. Đó chính là lí do đại số và tổ hợp gặp nhau đẹp đẽ tại định lí Nhị thức Newton.
 

@@ -30,7 +30,7 @@ Hai ngôi làng $A$ và $B$ nằm cạnh một tuyến đường sắt thẳng $
 
 ## Trực giác và Khám phá
 
-Hãy cắt một tam giác giấy có hai cạnh bên $AB = AC$, rồi gấp đôi tam giác sao cho đỉnh $B$ chạm khít vào đỉnh $C$. Bạn sẽ thấy nếp gấp đi qua đỉnh $A$ và trung điểm $M$ của cạnh đáy $BC$, đồng thời vuông góc với $BC$ ($AM \perp BC$). Khi gấp đôi như vậy, hai nửa tam giác trùng khít lên nhau — nghĩa là góc $\widehat{B}$ trùng khít lên góc $\widehat{C}$ ($\widehat{B} = \widehat{C}$). Sự đối xứng gương hoàn hảo này chính là linh hồn của **tam giác cân**.
+Hãy cắt một tam giác giấy có hai cạnh bên $AB = AC$, rồi gấp đôi tam giác sao cho đỉnh $B$ chạm khít vào đỉnh $C$. Bạn sẽ thấy nếp gấp đi qua đỉnh $A$ và trung điểm $M$ của cạnh đáy $BC$, đồng thời vuông góc với $BC$ ($AM \perp BC$). Khi gấp đôi như vậy, hai nửa tam giác trùng khít lên nhau — nghĩa là góc $\widehat{B}$ trùng khít lên góc $\widehat{C}$ ($\widehat{B} = \widehat{C}$). Sự đối xứng gương hoàn hảo này chính là phần chính của **tam giác cân**.
 
 Còn nếp gấp $AM$ ấy là gì? Nó đi qua trung điểm của đoạn $BC$ và vuông góc với $BC$ — ta gọi nó là **đường trung trực** của đoạn $BC$. Nhìn từ nếp gấp đó, mọi điểm $P$ nằm trên đường trung trực đều nhìn hai đầu mút $B$ và $C$ hoàn toàn bình đẳng đối xứng qua trục, nên khoảng cách $PB$ luôn bằng $PC$. Ngược lại, chỉ cần bạn bước lệch sang bên phải một chút, bạn lập tức gần $C$ hơn $B$ ngay ($PC < PB$). Vì vậy, đường trung trực là "ranh giới công bằng" tập hợp tất cả các điểm cách đều hai đầu mút của một đoạn thẳng.
 

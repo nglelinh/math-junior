@@ -154,7 +154,7 @@ $$5\,000 \cdot 0{,}96 = 4\,800\text{ (bóng)}.$$
 
 ## Ứng dụng
 
-Xác suất thực nghiệm là cầu nối giữa toán học và thế giới thực bất định:
+Xác suất thực nghiệm nối giữa toán học và thế giới thực bất định:
 
 - **Kiểm định chất lượng sản phẩm (QC):** Trong nhà máy sản xuất hàng triệu linh kiện hay bóng đèn, không thể đập vỡ hay thử hết $100\%$ sản phẩm. Kĩ sư lấy mẫu ngẫu nhiên vài trăm sản phẩm để tính xác suất thực nghiệm hàng lỗi, từ đó quyết định lô hàng có đạt chuẩn hay không.
 - **Y tế và thử nghiệm vắc-xin:** Trước khi cấp phép một loại thuốc hay vắc-xin mới, các nhà khoa học thử nghiệm trên hàng chục nghìn tình nguyện viên để tính xác suất thực nghiệm hiệu quả phòng bệnh và tỉ lệ tác dụng phụ.

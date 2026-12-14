@@ -28,7 +28,7 @@ Trong định dạng đề thi cũ ($50$ câu trắc nghiệm $4$ lựa chọn),
 
 Vậy học sinh cần thay đổi chiến lược ôn tập và làm bài như thế nào để bảo toàn điểm số ở cả ba phần?
 
-**Câu hỏi:** Bốn mạch kiến thức cốt lõi nào xuất hiện xuyên suốt đề thi tốt nghiệp THPT mới, và những lỗi sai nào dễ làm mất điểm nhất ở từng phần?
+**Câu hỏi:** Bốn mạch kiến thức chính nào xuất hiện xuyên suốt đề thi tốt nghiệp THPT mới, và những lỗi sai nào dễ làm mất điểm nhất ở từng phần?
 
 ## Trực giác và Khám phá
 

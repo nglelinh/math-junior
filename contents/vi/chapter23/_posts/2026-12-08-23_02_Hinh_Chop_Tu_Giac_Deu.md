@@ -47,7 +47,7 @@ Bây giờ, hãy "nhấc" $4$ mặt bên lên để dựng lại thành hình ch
 - $OM$ nối tâm hình vuông với trung điểm cạnh đáy nên song song và bằng một nửa cạnh hình vuông: $OM = \dfrac{a}{2}$.
 - $SM$ chính là trung đoạn $d$.
 
-Như vậy, $\triangle SOM$ là một **tam giác vuông tại $O$** với cạnh huyền là trung đoạn $d$ và hai cạnh góc vuông là $h$ và $\dfrac{a}{2}$. Chính chiếc "tam giác vuông ẩn bên trong" này là cầu nối giúp ta tính được đại lượng còn thiếu nhờ định lí Pythagore!
+Như vậy, $\triangle SOM$ là một **tam giác vuông tại $O$** với cạnh huyền là trung đoạn $d$ và hai cạnh góc vuông là $h$ và $\dfrac{a}{2}$. Chính chiếc "tam giác vuông ẩn bên trong" này là liên kết giúp ta tính được đại lượng còn thiếu nhờ định lí Pythagore!
 
 ## Định nghĩa và Kết quả chính
 

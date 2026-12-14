@@ -10,7 +10,7 @@ lesson_type: required
 excerpt: "Phép cộng, trừ, nhân số với vector trong không gian, quy tắc hình hộp và tích vô hướng của hai vector trong không gian."
 ---
 
-Mọi quy tắc cộng, trừ, nhân số và tích vô hướng của vector trong mặt phẳng $2$D đều mở rộng nguyên vẹn sang không gian $3$ chiều! Ngoài quy tắc ba điểm và hình bình hành, không gian $3$D có thêm một quy tắc cực kì mạnh mẽ là **quy tắc hình hộp** để cộng ba vector xuất phát từ cùng một đỉnh.
+Mọi quy tắc cộng, trừ, nhân số và tích vô hướng của vector trong mặt phẳng $2$D đều mở rộng nguyên vẹn sang không gian $3$ chiều! Ngoài quy tắc ba điểm và hình bình hành, không gian $3$D có thêm một quy tắc rất hữu ích là **quy tắc hình hộp** để cộng ba vector xuất phát từ cùng một đỉnh.
 
 <div class="textbook-objectives" markdown="1">
 

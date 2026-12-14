@@ -81,7 +81,7 @@ Bảng dấu của các giá trị lượng giác theo $4$ góc phần tư:
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lưu ý về lỗi sai thường gặp.**
 
-- **Quên chọn dấu khi khai căn:** Từ $\cos^2\alpha = \dfrac{16}{25}$ suy ra $\cos\alpha = \pm\dfrac{4}{5}$. Bắt buộc phải kiểm tra góc phần tư chứa $\alpha$ để chọn đúng dấu `+` hoặc `-`, không được mặc định lấy dấu dương!
+- **Quên chọn dấu khi khai căn:** Từ $\cos^2\alpha = \dfrac{16}{25}$ suy ra $\cos\alpha = \pm\dfrac{4}{5}$. Bắt buộc phải kiểm tra góc phần tư chứa $\alpha$ để chọn dấu `+` hoặc `-`, không được mặc định lấy dấu dương!
 - **Nhầm $\tan\left(\dfrac{\pi}{2}\right)$ bằng $0$:** Tại $\alpha = \dfrac{\pi}{2}$, ta có $\cos\dfrac{\pi}{2} = 0$, nên $\tan\dfrac{\pi}{2}$ **không xác định** (chỉ có $\cot\dfrac{\pi}{2} = 0$).
 - **Nhầm công thức góc hơn kém $\dfrac{\pi}{2}$ ($\alpha + \dfrac{\pi}{2}$):** Muốn tính $\cos\left(\alpha + \dfrac{\pi}{2}\right)$, hãy biến đổi qua góc phụ rồi dùng góc đối, hoặc nhìn vị trí điểm quay thêm $90^\circ$ trên đường tròn: $\sin\left(\alpha + \dfrac{\pi}{2}\right) = \cos\alpha$, còn $\cos\left(\alpha + \dfrac{\pi}{2}\right) = -\sin\alpha$.
 </div>
@@ -258,6 +258,6 @@ $P = \dfrac{3\tan\alpha - 2}{\tan\alpha + 4} = \dfrac{3 \cdot 2 - 2}{2 + 4} = \d
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Trục $\cos$** nằm ngang ($Ox$); **trục $\sin$** thẳng đứng ($Oy$).
-- Luôn xét **góc phần tư** để chọn đúng dấu `+` hay `-` khi khai căn $\cos\alpha = \pm\sqrt{1 - \sin^2\alpha}$.
+- Luôn xét **góc phần tư** để chọn dấu `+` hay `-` khi khai căn $\cos\alpha = \pm\sqrt{1 - \sin^2\alpha}$.
 - Quy tắc góc liên quan đặc biệt: *"Cos đối – Sin bù – Phụ chéo – Khác pi tan cot"*.
 </div>

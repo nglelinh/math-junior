@@ -29,7 +29,7 @@ Khi đọc tin tuyển dụng của một công ty khởi nghiệp gồm $5$ ng�
 
 ## Trực giác và Khám phá
 
-Để tóm tắt một dãy số liệu dài bằng một vài con số đại diện (gọi là **xu thế trung tâm**), thống kê học cung cấp $4$ công cụ với $4$ góc nhìn khác nhau:
+Để tóm tắt một dãy số liệu dài bằng một vài con số đại diện (gọi là **xu thế trung tâm**), thống kê học cung cấp $4$ công cụ với $4$ cách nhìn khác nhau:
 
 1. **Số trung bình cộng ($\overline{x}$)** giống như **điểm cân bằng (trọng tâm)** trên một chiếc cầu bập bênh: mỗi số liệu là một quả cân đặt tại vị trí tương ứng. Nếu có một quả cân $100$ triệu đặt tít ở xa, điểm cân bằng lập tức bị kéo lệch mạnh về phía nó! Đó là lí do số trung bình rất nhạy cảm với các **giá trị bất thường (ngoại lai)**.
 2. **Trung vị ($M_e$)** không quan tâm đến độ lớn của các số ở hai đầu, mà chỉ tìm giá trị đứng **chính giữa** sau khi đã xếp dãy số theo thứ tự tăng dần. Dù người thứ năm nhận $100$ triệu hay $1\,000$ triệu, người đứng chính giữa vẫn nhận $10$ triệu!

@@ -46,7 +46,7 @@ Hãy bấm vào bất kì vị trí nào trên lưới toạ độ dưới đây
 
 {% include interactive-frame.html path="interactives/chapter19/coordinate-plane.html" title="Minh hoạ: Mặt phẳng toạ độ Oxy" description="Bấm lên lưới để xác định toạ độ điểm M(x₀; y₀) và vị trí góc phần tư." height="450px" %}
 
-Từ đây, cầu nối giữa **Đại số** và **Hình học** được mở ra: mỗi cặp $(x; f(x))$ của một hàm số ứng với một điểm trên mặt phẳng $Oxy$. Tập hợp tất cả các điểm ấy tạo thành **đồ thị của hàm số**, giúp ta "nhìn thấy" hàm số tăng, giảm hay đạt giá trị lớn nhất ở đâu chỉ bằng một cái liếc mắt.
+Từ đây, liên kết giữa **Đại số** và **Hình học** được mở ra: mỗi cặp $(x; f(x))$ của một hàm số ứng với một điểm trên mặt phẳng $Oxy$. Tập hợp tất cả các điểm ấy tạo thành **đồ thị của hàm số**, giúp ta "nhìn thấy" hàm số tăng, giảm hay đạt giá trị lớn nhất ở đâu chỉ bằng một cái liếc mắt.
 
 ## Định nghĩa và Kết quả chính
 

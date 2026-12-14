@@ -39,7 +39,7 @@ Ngược lại, nếu hai chiếc xe lửa cùng chạy trên hai đường ray 
 2. **Hướng (Chiều của mũi tên):** Trên cùng một phương (hai đường ray song song hoặc trùng nhau), chỉ có đúng hai lựa chọn: đi về cùng một phía (**cùng hướng**) hoặc đi về hai phía trái ngược nhau (**ngược hướng**). Lưu ý: nếu hai vector **không cùng phương** (hai đường ray cắt nhau), ta **không so sánh** chúng cùng hướng hay ngược hướng!
 3. **Độ dài (Độ lớn):** Chính là khoảng cách giữa điểm đầu và điểm cuối, kí hiệu $\lvert \overrightarrow{AB} \rvert = AB$.
 
-Điểm mấu chốt làm nên sức mạnh của vector là tính **tự do vị trí**: hai vector $\vec{a}$ và $\vec{b}$ được coi là **bằng nhau** ($\vec{a} = \vec{b}$) miễn là chúng có **cùng hướng và cùng độ dài**, bất kể điểm đầu của chúng đặt ở đâu trên mặt phẳng! Nhờ đó, ta có thể "tịnh tiến" một vector đến bất kì điểm gốc thuận tiện nào mà không làm thay đổi bản chất của nó.
+Điểm chính làm nên sức mạnh của vector là tính **tự do vị trí**: hai vector $\vec{a}$ và $\vec{b}$ được coi là **bằng nhau** ($\vec{a} = \vec{b}$) miễn là chúng có **cùng hướng và cùng độ dài**, bất kể điểm đầu của chúng đặt ở đâu trên mặt phẳng! Nhờ đó, ta có thể "tịnh tiến" một vector đến bất kì điểm gốc thuận tiện nào mà không làm thay đổi bản chất của nó.
 
 ## Định nghĩa và Kết quả chính
 

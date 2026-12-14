@@ -30,7 +30,7 @@ Một bác nông dân có một mảnh vườn hình chữ nhật với diện t
 
 ## Trực giác và Khám phá
 
-Mấu chốt của dạng toán lập phương trình là **dịch từ ngôn ngữ đời thường sang ngôn ngữ đại số**. Khi đặt một đại lượng chưa biết là $x$, ta không giải ngay mà dùng các công thức quen thuộc (diện tích $= \text{dài} \cdot \text{rộng}$, quãng đường $= \text{vận tốc} \cdot \text{thời gian}$, khối lượng công việc $= \text{năng suất} \cdot \text{thời gian}$) để biểu diễn mọi đại lượng còn lại theo $x$.
+Điểm chính của dạng toán lập phương trình là **dịch từ ngôn ngữ đời thường sang ngôn ngữ đại số**. Khi đặt một đại lượng chưa biết là $x$, ta không giải ngay mà dùng các công thức quen thuộc (diện tích $= \text{dài} \cdot \text{rộng}$, quãng đường $= \text{vận tốc} \cdot \text{thời gian}$, khối lượng công việc $= \text{năng suất} \cdot \text{thời gian}$) để biểu diễn mọi đại lượng còn lại theo $x$.
 
 Một thói quen cực kì hiệu quả là **lập bảng $2 \times 3$** (gồm hai trạng thái: *Dự định* và *Thực tế*, hoặc *Xuôi dòng* và *Ngược dòng*, *Vòi 1* và *Vòi 2*, cùng $3$ cột đại lượng liên hệ). Khi điền đủ hai cột đầu tiên vào bảng, cột thứ ba tự động cho ra biểu thức cần thiết để nối thành phương trình.
 

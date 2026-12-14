@@ -32,9 +32,9 @@ Trong giờ thực hành, một học sinh vẽ $5$ tam giác khác nhau trên g
 
 Hãy hình dung toàn bộ kiến thức hình học giống như một tòa nhà vững chắc:
 
-- **Tiên đề** là phần *nền móng*: những sự thật cơ bản nhất (như Tiên đề Euclid) mà ta thừa nhận là đúng không cần chứng minh, vì chúng quá hiển nhiên trong thế giới phẳng.
+- **Tiên đề** là phần *cơ sở*: những sự thật cơ bản nhất (như Tiên đề Euclid) mà ta thừa nhận là đúng không cần chứng minh, vì chúng quá hiển nhiên trong thế giới phẳng.
 - **Định nghĩa** là *tên gọi và quy ước*: giúp mọi người hiểu thống nhất thế nào là "góc kề bù", "tia phân giác" hay "hai đường thẳng song song".
-- **Định lí** là các *tầng lầu* được xây dựng từ nền móng đó thông qua một dây chuyền suy luận giống như hiệu ứng domino: khi viên gạch **Giả thiết (GT)** được đặt xuống (những gì đề bài cho), từng bước suy luận hợp lý sẽ đẩy viên gạch tiếp theo, cho đến khi viên gạch cuối cùng là **Kết luận (KL)** chắc chắn ngã xuống!
+- **Định lí** là các *tầng lầu* được xây dựng từ cơ sở đó thông qua một dây chuyền suy luận giống như hiệu ứng domino: khi viên gạch **Giả thiết (GT)** được đặt xuống (những gì đề bài cho), từng bước suy luận hợp lý sẽ đẩy viên gạch tiếp theo, cho đến khi viên gạch cuối cùng là **Kết luận (KL)** chắc chắn ngã xuống!
 
 Mỗi bước suy luận trong bài chứng minh đều phải trả lời được câu hỏi: *"Tại sao lại suy ra được điều này?"* — câu trả lời chỉ có thể là: **theo giả thiết**, **theo định nghĩa**, **theo tiên đề** hoặc **theo định lí đã biết trước đó**.
 

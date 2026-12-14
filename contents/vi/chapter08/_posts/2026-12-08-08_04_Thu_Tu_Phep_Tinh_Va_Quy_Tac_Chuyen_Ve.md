@@ -127,7 +127,7 @@ Vậy $x \in \left\{\dfrac{1}{2}; \; -\dfrac{1}{6}\right\}$.
 
 ## Ứng dụng
 
-Thứ tự phép tính và quy tắc chuyển vế là bộ công cụ cốt lõi trong lập trình và khoa học:
+Thứ tự phép tính và quy tắc chuyển vế là bộ công cụ chính trong lập trình và khoa học:
 
 - **Tin học và bảng tính (Excel/Python):** Mọi ngôn ngữ lập trình và phần mềm bảng tính đều tuân theo thứ tự `Luỹ thừa -> Nhân/Chia -> Cộng/Trừ`. Nếu muốn tính trung bình cộng của $a$ và $b$ mà quên ngoặc tròn thành `=A1+B1/2` thay vì `=(A1+B1)/2`, máy tính sẽ chỉ chia đôi `B1` rồi cộng với `A1`!
 - **Tài chính và lập kế hoạch:** Khi biết ngân sách tổng $T$, chi phí cố định $C$ và đơn giá $p$ cho $x$ sản phẩm ($px + C = T$), quy tắc chuyển vế giúp tìm ngay số lượng sản phẩm tối đa $x = \dfrac{T - C}{p}$.

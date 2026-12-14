@@ -24,7 +24,7 @@ Khác với đường trung tuyến luôn chia đôi cạnh đối diện, đư�
 
 ## Bài toán mở đầu
 
-Hai bạn An và Bình đứng ở hai vị trí $B$ và $C$ trên một con đường thẳng, cùng ngắm về ngọn hải đăng tại điểm $A$. Khoảng cách từ hải đăng đến An là $AB = 600\text{ m}$, đến Bình là $AC = 900\text{ m}$, còn khoảng cách giữa hai bạn dọc theo con đường là $BC = 1\,000\text{ m}$. Một người bạn thứ ba đứng tại điểm $D$ trên đoạn đường $BC$ sao cho hướng nhìn từ hải đăng tới $D$ chia đôi góc nhìn $\widehat{BAC}$.
+Hai bạn An và Bình đứng ở hai vị trí $B$ và $C$ trên một con đường thẳng, cùng ngắm về ngọn hải đăng tại điểm $A$. Khoảng cách từ hải đăng đến An là $AB = 600\text{ m}$, đến Bình là $AC = 900\text{ m}$, còn khoảng cách giữa hai bạn dọc theo con đường là $BC = 1\,000\text{ m}$. Một người bạn thứ ba đứng tại điểm $D$ trên đoạn đường $BC$ sao cho hướng nhìn từ hải đăng tới $D$ chia đôi cách nhìn $\widehat{BAC}$.
 
 **Câu hỏi:** Bạn thứ ba ở $D$ có đứng ở chính giữa đoạn đường $BC$ không? Nếu không, bạn ấy đứng gần An hơn hay gần Bình hơn, và cách An chính xác bao nhiêu mét?
 
@@ -34,7 +34,7 @@ Hãy hình dung bạn đứng tại đỉnh $A$, hai cánh tay giang ra theo hư
 
 Nhưng khi cạnh $AC$ dài hơn cạnh $AB$, cùng một góc quay bằng $\dfrac{\widehat{A}}{2}$ ở đỉnh $A$, tia nhìn vươn ra phía $C$ xa hơn sẽ quét được một đoạn $DC$ **dài hơn** đoạn $DB$ ở phía cạnh ngắn $AB$. Độ dài hai đoạn $DB$ và $DC$ co giãn theo đúng tỉ lệ hai cạnh $AB$ và $AC$.
 
-Làm sao biến trực giác này thành chứng minh chặt chẽ bằng định lí Thalès? Ý tưởng mấu chốt là **tạo ra một đường song song để dựng tam giác cân phụ**: khi kẻ đường thẳng qua $B$ song song với $AC$ cắt đường thẳng $AD$ tại $E$, góc phân giác giúp tạo nên cặp góc so le trong bằng nhau ($\widehat{BEA} = \widehat{EAC} = \widehat{BAE}$). Nhờ vậy, cạnh $AB$ được "sao chép" sang đoạn $BE$, biến bài toán đường phân giác về ngay hệ quả định lí Thalès!
+Làm sao biến trực giác này thành chứng minh chặt chẽ bằng định lí Thalès? Ý tưởng Điểm chính là **tạo ra một đường song song để dựng tam giác cân phụ**: khi kẻ đường thẳng qua $B$ song song với $AC$ cắt đường thẳng $AD$ tại $E$, góc phân giác giúp tạo nên cặp góc so le trong bằng nhau ($\widehat{BEA} = \widehat{EAC} = \widehat{BAE}$). Nhờ vậy, cạnh $AB$ được "sao chép" sang đoạn $BE$, biến bài toán đường phân giác về ngay hệ quả định lí Thalès!
 
 ## Định nghĩa và Kết quả chính
 

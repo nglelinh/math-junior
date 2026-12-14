@@ -133,7 +133,7 @@ Vậy toạ độ giao điểm là $I(2; 3)$.
 
 ## Ứng dụng
 
-Hệ số góc và giao điểm của hai đường thẳng là công cụ phân tích cực kì mạnh mẽ trong thực tế:
+Hệ số góc và giao điểm của hai đường thẳng là công cụ phân tích rất hữu ích trong thực tế:
 
 - **Kĩ thuật xây dựng và Giao thông:** Độ dốc của mái nhà, đường dốc cho xe lăn hay đường đèo được đo bằng tỉ lệ giữa độ cao thay đổi và quãng đường đi ngang — chính là hệ số góc $a$ (thường viết dưới dạng phần trăm, ví dụ dốc $10\%$ ứng với $a = 0{,}1$).
 - **Phân tích điểm hoà vốn trong kinh doanh:** Một tiệm bánh có chi phí sản xuất $x$ hộp bánh là $C(x) = 40x + 600$ (nghìn đồng) và doanh thu bán được là $R(x) = 70x$ (nghìn đồng). Giao điểm của hai đường thẳng xảy ra khi $70x = 40x + 600 \implies x = 20$ hộp (tại doanh thu $1\,400$ nghìn đồng). Đây gọi là **điểm hoà vốn**: bán từ $21$ hộp trở lên tiệm mới bắt đầu có lãi!

@@ -128,7 +128,7 @@ Quan sát hệ số góc tiếp tuyến đổi dấu qua cực đại, cực ti�
 
 ## Ứng dụng
 
-Khảo sát dấu đạo hàm để tìm khoảng tăng/giảm và cực trị là công cụ cốt lõi trong **kinh tế học và khoa học dữ liệu**:
+Khảo sát dấu đạo hàm để tìm khoảng tăng/giảm và cực trị là công cụ chính trong **kinh tế học và khoa học dữ liệu**:
 
 - **Hàm chi phí biên và lợi nhuận cực đại:** Trong kinh tế học, đạo hàm của hàm lợi nhuận $P(x)$ theo sản lượng $x$ gọi là *lợi nhuận biên* $P'(x)$. Khi $P'(x) > 0$, tăng sản lượng sẽ làm tăng lợi nhuận; khi $P'(x) < 0$, sản xuất thêm sẽ làm giảm lợi nhuận (do chi phí vận hành/tồn kho tăng vọt). Điểm sản lượng tối ưu chính là điểm cực đại thỏa mãn $P'(x_0) = 0$ và $P'(x)$ đổi dấu từ $+$ sang $-$.
 - **Thuật toán Gradient Descent trong Trí tuệ nhân tạo (AI):** Để huấn luyện mạng nơ-ron đạt sai số nhỏ nhất, máy tính liên tục tính đạo hàm của hàm mất mát $L(w)$ và cập nhật trọng số $w$ đi **ngược chiều dấu đạo hàm** ($w \leftarrow w - \eta L'(w)$) để trượt xuống đáy cực tiểu!
