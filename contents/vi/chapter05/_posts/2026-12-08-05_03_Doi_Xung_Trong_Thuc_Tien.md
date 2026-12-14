@@ -121,7 +121,7 @@ Liệt kê cụ thể $6$ số đó là: `1001`, `1111`, `1881`, `8008`, `8118`,
 
 Tính đối xứng là liên kết trực tiếp giữa Toán học lớp 6 với nhiều ngành nghề sáng tạo và kỹ thuật:
 
-- **Kiến trúc cổ và hiện đại:** Từ cổng Tam Quan, đình làng Việt Nam đến nhà hát Opera hay các tòa tháp đôi hiện đại, trục đối xứng giúp phân bổ tải trọng đều xuống cơ sở và tạo điểm nhấn thị giác dẫn mắt người nhìn vào chính giữa công trình.
+- **Kiến trúc cổ và hiện đại:** Từ cổng Tam Quan, đình làng Việt Nam đến nhà hát Opera hay các tòa tháp đôi hiện đại, trục đối xứng giúp phân bổ tải trọng đều xuống nền móng và tạo điểm nhấn thị giác dẫn mắt người nhìn vào chính giữa công trình.
 - **Thiết kế logo và nhận diện thương hiệu:** Nhiều logo nổi tiếng của các hãng xe hơi, hàng không, công nghệ (như biểu tượng chữ `X`, các vòng tròn lồng nhau hay cánh hoa đối xứng tâm) được xây dựng trên lưới đối xứng trục và tâm để khách hàng dễ ghi nhớ chỉ trong một giây nhìn lướt qua.
 - **Thủ công mĩ nghệ và dệt may:** Nghệ thuật cắt trổ giấy, đan lát mây tre, thêu họa tiết thổ cẩm Tây Bắc hay gạch bông lát sàn đều sử dụng các mẫu cơ sở nhỏ rồi nhân bản đối xứng qua trục và qua tâm để phủ kín một bề mặt lớn không có khe hở.
 

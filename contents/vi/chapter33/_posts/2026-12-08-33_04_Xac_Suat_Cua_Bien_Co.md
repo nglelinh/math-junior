@@ -39,7 +39,7 @@ Thay vì đếm các tổng, ta phải đếm trên không gian mẫu gồm $36$
 - Xác suất tổng bằng $8$ là $\dfrac{5}{36}$ (chứ không phải $\dfrac{1}{11}$).
 - Xác suất tổng bằng $7$ là $\dfrac{6}{36} = \dfrac{1}{6}$, nhỉnh hơn một chút so với tổng $8$.
 
-Nhận diện được **tính đồng khả năng** chính là điều quan trọng biến mọi bài toán xác suất ở lớp 9 thành bài toán đếm tỉ lệ $\dfrac{n(A)}{n(\Omega)}$.
+Nhận diện được **tính đồng khả năng** chính là bước biến mọi bài toán xác suất ở lớp 9 thành bài toán đếm tỉ lệ $\dfrac{n(A)}{n(\Omega)}$.
 
 ## Định nghĩa và Kết quả chính
 
