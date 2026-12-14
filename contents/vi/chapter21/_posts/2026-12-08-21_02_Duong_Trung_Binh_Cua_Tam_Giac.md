@@ -36,7 +36,7 @@ Hãy hình dung một tam giác $ABC$ được cắt từ tờ giấy cứng. N�
 
 Vì sao lại như vậy? Khi $M$ ở chính giữa $AB$ và $N$ ở chính giữa $AC$, nếp gấp $MN$ cách đều đỉnh $A$ và cạnh đáy $BC$, nên $MN$ bắt buộc phải **song song** với $BC$. Đồng thời, hai mép tam giác nhỏ $AMN$ khi gấp xuống nằm lọt vào phần hình thang bên dưới, và phần cạnh đáy $BC$ dài gấp đúng hai lần nếp gấp $MN$.
 
-Dưới cách nhìn tỉ lệ của bài học trước, chọn hai trung điểm tức là đặt tỉ số trên hai cạnh bên đúng bằng $\dfrac{1}{2}$. Khi đó, tam giác $AMN$ chính là phiên bản "thu nhỏ một nửa" của tam giác $ABC$ — mọi kích thước đều chia $2$, còn hướng của cạnh đáy thì giữ nguyên không đổi.
+Theo cách nhìn tỉ lệ của bài học trước, chọn hai trung điểm tức là đặt tỉ số trên hai cạnh bên đúng bằng $\dfrac{1}{2}$. Khi đó, tam giác $AMN$ chính là phiên bản "thu nhỏ một nửa" của tam giác $ABC$ — mọi kích thước đều chia $2$, còn hướng của cạnh đáy thì giữ nguyên không đổi.
 
 ## Định nghĩa và Kết quả chính
 

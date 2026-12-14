@@ -106,7 +106,7 @@ $$\dfrac{145 + 152 + 149 + 154}{4} = \dfrac{600}{4} = 150\text{ (cm)}.$$
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Kiểm tra tính nhất quán về tổng và phần trăm).**
-Lớp 6C có $40$ học sinh. Mỗi bạn được chọn hợp lý $1$ loại sách yêu thích nhất. Bạn lớp trưởng tổng hợp bảng sau:
+Lớp 6C có $40$ học sinh. Mỗi bạn được chọn đúng $1$ loại sách yêu thích nhất. Bạn lớp trưởng tổng hợp bảng sau:
 
 | Loại sách | Truyện tranh | Khoa học | Văn học | Kĩ năng |
 |---|---|---|---|---|
@@ -120,7 +120,7 @@ a) Tổng số lượt chọn ban đầu là:
 
 $$18 + 10 + 8 + 7 = 43 \ne 40.$$
 
-Vì mỗi học sinh chỉ chọn hợp lý $1$ loại sách nên tổng phải bằng $40$. Vậy dữ liệu ban đầu **chưa hợp lí** (bị thừa $3$ lượt).
+Vì mỗi học sinh chỉ chọn đúng $1$ loại sách nên tổng phải bằng $40$. Vậy dữ liệu ban đầu **chưa hợp lí** (bị thừa $3$ lượt).
 
 b) Sau khi sửa Truyện tranh từ $18$ thành $15$, tổng số bạn chọn là:
 
@@ -212,12 +212,12 @@ Cả hai đều là **dữ liệu không phải là số**. Tuy nhiên, "Xếp l
 
 ### Bậc 3: Phân tích và Chứng minh
 
-**Bài 5.** Một trang tin đăng bảng khảo sát ý kiến $200$ khán giả về một bộ phim mới với kết quả tỉ lệ phần trăm: Rất hay ($45\%$), Bình thường ($38\%$), Không hay ($22\%$). Không cần biết số người cụ thể của từng nhóm, hãy chứng minh số liệu trên chắc chắn có sai sót (giả sử mỗi khán giả chỉ chọn hợp lý $1$ mức đánh giá).
+**Bài 5.** Một trang tin đăng bảng khảo sát ý kiến $200$ khán giả về một bộ phim mới với kết quả tỉ lệ phần trăm: Rất hay ($45\%$), Bình thường ($38\%$), Không hay ($22\%$). Không cần biết số người cụ thể của từng nhóm, hãy chứng minh số liệu trên chắc chắn có sai sót (giả sử mỗi khán giả chỉ chọn đúng $1$ mức đánh giá).
 
 <details markdown="1">
 <summary>Đáp án</summary>
 
-Nếu mỗi khán giả chọn hợp lý $1$ trong $3$ mức đánh giá không trùng nhau, tổng tỉ lệ phần trăm của $3$ nhóm bắt buộc phải bằng $100\%$.
+Nếu mỗi khán giả chọn đúng $1$ trong $3$ mức đánh giá không trùng nhau, tổng tỉ lệ phần trăm của $3$ nhóm bắt buộc phải bằng $100\%$.
 Tuy nhiên, tổng tỉ lệ trong bảng là:
 
 $$45\% + 38\% + 22\% = 105\% > 100\%.$$
