@@ -32,7 +32,7 @@ Nếu vội vàng bỏ dấu căn và viết cạnh sân bằng $x - 3$, ta sẽ
 
 ## Trực giác và Khám phá
 
-Để hiểu hai quy tắc phần chính của căn thức bậc hai, hãy quay lại phép bình phương $x^2$:
+Để hiểu hai quy tắc chính của căn thức bậc hai, hãy quay lại phép bình phương $x^2$:
 1. **Không có số thực nào bình phương lên ra số âm:** Dù $x$ dương hay âm, $x^2$ luôn lớn hơn hoặc bằng $0$. Do đó, tìm $\sqrt{A}$ nghĩa là tìm số không âm có bình phương bằng $A$ — điều này bất khả thi nếu $A < 0$. Đó là lí do $\sqrt{A}$ chỉ xác định khi $A \ge 0$.
 2. **Phép bình phương "xóa mất" dấu âm:** Cả $5^2$ và $(-5)^2$ đều cho cùng kết quả là $25$. Khi đi ngược lại bằng **căn bậc hai số học** $\sqrt{25}$, quy ước toán học chọn duy nhất đại diện **không âm** là $5$. Vì vậy, nếu bắt đầu từ $(-5)$, bình phương lên rồi lấy căn, ta không quay về $-5$ mà nhận được $\lvert -5 \rvert = 5$.
 

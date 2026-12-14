@@ -30,7 +30,7 @@ Trong một phân xưởng, lô hàng gồm $20$ sản phẩm vừa xuất xư�
 
 ## Trực giác và Khám phá
 
-Dù số kết quả của một phép thử lên đến hàng nghìn hay hàng triệu ($C_{20}^4 = 4\,845$), nguyên lí phần chính của **xác suất cổ điển** vẫn giữ nguyên: nếu mọi phần tử trong $\Omega$ đều **đồng khả năng**, xác suất của biến cố $A$ chính là tỉ lệ phần trăm số kết quả nằm trong $A$ trên toàn bộ $\Omega$:
+Dù số kết quả của một phép thử lên đến hàng nghìn hay hàng triệu ($C_{20}^4 = 4\,845$), nguyên lí chính của **xác suất cổ điển** vẫn giữ nguyên: nếu mọi phần tử trong $\Omega$ đều **đồng khả năng**, xác suất của biến cố $A$ chính là tỉ lệ phần trăm số kết quả nằm trong $A$ trên toàn bộ $\Omega$:
 $$P(A) = \dfrac{n(A)}{n(\Omega)}.$$
 
 Để cảm nhận rõ sự phân bố xác suất trên một không gian mẫu hoàn chỉnh, hãy thử tương tác với mô hình $36$ ô khi gieo $2$ con xúc xắc cân đối bên dưới. Kéo thanh chọn tổng $k$ để quan sát số kết quả thuận lợi $n(A)$ và tỉ số $P(A) = \dfrac{n(A)}{36}$ thay đổi ra sao:
@@ -109,7 +109,7 @@ Nhờ công thức này, nếu tính trực tiếp $P(A)$ phải cộng nhiều 
 
 ## Ứng dụng
 
-Xác suất cổ điển kết hợp tổ hợp là công cụ tính toán phần chính của nhiều bài toán thực tiễn:
+Xác suất cổ điển kết hợp tổ hợp là công cụ tính toán chính của nhiều bài toán thực tiễn:
 - **Thống kê kiểm định chất lượng (AQL):** Trong sản xuất công nghiệp, thay vì kiểm tra toàn bộ $100\%$ sản phẩm (tốn kém hoặc phá hủy mẫu), người ta tính toán cỡ mẫu $k$ sao cho xác suất phát hiện lô hàng lỗi vượt ngưỡng cho phép đạt mức tin cậy cao (ví dụ $95\%$).
 - **Phân tích trò chơi và bảo hiểm rủi ro:** Từ xác suất trúng thưởng xổ số kiến thiết ($\dfrac{1}{10^6}$ đối với giải đặc biệt $6$ chữ số) đến việc thiết kế tỉ lệ phần thưởng cân bằng trong trò chơi trực tuyến.
 - **Chuẩn bị cho Toán lớp 11 và bậc Đại học:** Công thức $P(A) = \dfrac{n(A)}{n(\Omega)}$ là cơ sở trực tiếp cho quy tắc cộng, quy tắc nhân xác suất, xác suất có điều kiện và phân phối nhị thức ở lớp 11–12 cũng như khoá **Xác suất và Thống kê**.
