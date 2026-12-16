@@ -99,6 +99,7 @@ exclude:
   - tests
   - MEZON_LOGIN.md
   - scripts/mezon
+  - tools
 
 mezon_login:
   enabled: false
