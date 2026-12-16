@@ -5,6 +5,36 @@ title: Home
 
 {% include mezon-community.html %}
 
+<style>
+.site-preface{max-width:46rem;margin:0 auto 2rem;line-height:1.7}
+.site-preface h2{margin-top:0}
+.site-preface .site-preface-sign{text-align:right;font-style:italic}
+.site-preface details{margin-top:1rem;font-size:.95em;color:#555}
+[data-theme="dark"] .site-preface details{color:#b8c2cc}
+</style>
+
+<section class="site-preface" id="loi-tua" lang="vi">
+<h2>Lời tựa</h2>
+
+<p>Trang này có hai phần. Phần thứ nhất là các bài học Toán phổ thông từ lớp 6 đến lớp 12, soạn theo Chương trình Giáo dục phổ thông 2018, có hình minh họa, minh họa tương tác và bài tập kèm lời giải. Phần thứ hai số hóa các số cũ của Tạp chí Toán học và Tuổi trẻ và Tạp chí Pi: gõ lại văn bản và công thức, vẽ lại hình, để bạn đọc tìm và đọc dễ hơn trên điện thoại hay máy tính.</p>
+
+<p>Đây là việc làm phi lợi nhuận. Trang không có quảng cáo, không thu phí và không có nội dung trả tiền. Mỗi số, mỗi bài số hóa đều ghi rõ tạp chí, số báo và tên tác giả như trong bản in. Bản quyền các bài báo thuộc về Tạp chí Toán học và Tuổi trẻ (Nhà xuất bản Giáo dục Việt Nam), Hội Toán học Việt Nam và Ban biên tập Tạp chí Pi, cùng các tác giả. Trang chỉ lưu giữ và giúp các bài viết đến với nhiều người đọc hơn, không nhận nội dung là của mình.</p>
+
+<p>Trang không lưu hành bản PDF hay bản quét của tạp chí. Các bài chỉ được gõ lại văn bản, công thức và vẽ lại hình để đọc trực tuyến. Bạn đọc muốn có bản in gốc xin tìm đến tòa soạn và đơn vị phát hành của từng tạp chí.</p>
+
+<p>Nếu tòa soạn, Ban biên tập hoặc tác giả muốn gỡ một số báo hay một bài viết nào, xin nhắn cho nhóm qua clan Mezon ở khung phía trên, nhóm sẽ gỡ ngay. Bạn đọc thấy lỗi gõ, lỗi công thức, hình vẽ chưa đúng hay chỗ sai trong bài học cũng xin báo qua đó để nhóm sửa.</p>
+
+<p>Xin cảm ơn những người đã sáng lập và giữ cho Tạp chí Toán học và Tuổi trẻ ra đều đặn từ năm 1964, những người sáng lập Tạp chí Pi, các thầy cô trong tòa soạn, Ban biên tập và các tác giả đã viết nên những bài toán, bài giảng hay cho nhiều thế hệ học sinh. Mong rằng các bài viết ấy sẽ còn đến tay thêm nhiều bạn đọc.</p>
+
+<p class="site-preface-sign">Nhóm thực hiện math-junior</p>
+
+<details lang="en">
+<summary>Preface (English)</summary>
+<p>This site has two parts: mathematics lessons for grades 6 to 12, following the 2018 Vietnamese general education curriculum, with figures, interactive explainers and worked exercises; and digitized back issues of the magazines Toán học và Tuổi trẻ (Mathematics and Youth) and Pi, with the text and formulas retyped and the figures redrawn for easy reading online. It is non-profit: free to read, with no ads, no fees and no paid content. Every digitized issue and article credits the magazine and its authors, and the copyright stays with Toán học và Tuổi trẻ (Vietnam Education Publishing House), the Vietnam Mathematical Society and the editorial board of Pi, and the authors. The site only keeps and shares the content and does not claim it. It does not distribute PDF files or scans of the magazines; readers who want the original printed issues should get them from each magazine and its publisher. If an editorial office or an author wants an issue or article removed, please send a message through the Mezon clan above and it will be taken down promptly. Our thanks go to the founders, editors and authors of both magazines for their many years of work.</p>
+</details>
+</section>
+
+
 {% assign page_list = site.categories.home | sort: "order" %}
 {% for page in page_list %}
     {% if page.order %}
