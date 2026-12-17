@@ -46,6 +46,10 @@ Cụ thể, trong $\triangle ABC$, nếu $AD$ ($D \in BC$) là đường phân g
 $$\dfrac{DB}{DC} = \dfrac{AB}{AC}.$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter21/21_03_duong_phan_giac.svg' | relative_url }}" alt="Tính chất đường phân giác AD" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-proof" markdown="1">
 **Chứng minh định lí.**
 
@@ -127,6 +131,10 @@ Suy ra $DB = 3\text{ cm}$ (và $DC = 5\text{ cm}$).
 
 $$\dfrac{EB}{EC} = \dfrac{AB}{AC} = \dfrac{3}{5} \implies \dfrac{EB}{EB + 8} = \dfrac{3}{5} \implies 5EB = 3EB + 24 \implies 2EB = 24 \implies EB = 12\text{ cm}.$$
 </div>
+
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter21/21_03_vd3_phan_giac_trong_ngoai.svg' | relative_url }}" alt="Phân giác trong AD và phân giác ngoài AE vuông góc" style="max-width:440px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 4 (Kết hợp tính chất đường phân giác và định lí Thalès).** Cho $\triangle ABC$ có $AB = 9\text{ cm}$, $AC = 15\text{ cm}$, đường phân giác $AD$ ($D \in BC$). Qua $D$ kẻ đường thẳng song song với $AB$ cắt $AC$ tại $E$. Tính độ dài $AE$ và $DE$.

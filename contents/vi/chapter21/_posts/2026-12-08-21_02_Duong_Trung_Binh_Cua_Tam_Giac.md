@@ -54,6 +54,10 @@ Trong $\triangle ABC$, nếu $M$ là trung điểm của $AB$ và $N$ là trung 
 $$MN \parallel BC \qquad \text{và} \qquad MN = \dfrac{1}{2}BC.$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter21/21_02_duong_trung_binh.svg' | relative_url }}" alt="Đường trung bình MN của tam giác ABC" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-proof" markdown="1">
 **Chứng minh định lí.**
 
@@ -97,6 +101,10 @@ Chu vi của $\triangle MNP$ là: $5 + 3 + 4 = 12\text{ cm}$ (đúng bằng nử
 
 Kiểm tra: $NP^2 + PM^2 = 3^2 + 4^2 = 9 + 16 = 25 = 5^2 = MN^2$. Theo định lí Pythagore đảo, $\triangle MNP$ vuông tại $P$.
 </div>
+
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter21/21_02_vd1_ba_trung_binh.svg' | relative_url }}" alt="Ba đường trung bình chia tam giác thành 4 tam giác bằng nhau" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Vận dụng đường thẳng đi qua trung điểm và song song).** Cho $\triangle ABC$ có đường trung tuyến $AM$. Gọi $I$ là trung điểm của $AM$. Tia $BI$ cắt cạnh $AC$ tại $D$. Chứng minh rằng $AD = \dfrac{1}{2}DC$.

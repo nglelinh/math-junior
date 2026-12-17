@@ -49,6 +49,10 @@ Còn nếp gấp $AM$ ấy là gì? Nó đi qua trung điểm của đoạn $BC$
 - Trong một tam giác đều, cả **ba góc bằng nhau và đều bằng $60^\circ$**. Một tam giác cân có một góc bằng $60^\circ$ (ở đỉnh hoặc ở đáy) là **tam giác đều**.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_05_tam_giac_can_deu.svg' | relative_url }}" alt="Tam giác cân và tam giác đều" style="max-width:430px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 2 (Đường trung trực).** Đường thẳng **vuông góc** với một đoạn thẳng tại **trung điểm** của nó gọi là **đường trung trực** của đoạn thẳng ấy.
 </div>
@@ -58,6 +62,10 @@ Còn nếp gấp $AM$ ấy là gì? Nó đi qua trung điểm của đoạn $BC$
 - Điểm nằm trên đường trung trực của một đoạn thẳng thì **cách đều hai mút** của đoạn thẳng đó ($MA = MB$).
 - Ngược lại, điểm cách đều hai mút của một đoạn thẳng thì **nằm trên đường trung trực** của đoạn thẳng đó.
 </div>
+
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_05_duong_trung_truc.svg' | relative_url }}" alt="Đường trung trực d của đoạn thẳng AB" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi sai thường gặp.**

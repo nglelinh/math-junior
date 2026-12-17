@@ -82,6 +82,10 @@ $$S_{\text{vành khuyên}} = \pi R^2 - \pi r^2 = \pi (R^2 - r^2).$$
 
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter29/29_03_quat_va_vanh_khuyen.svg' | relative_url }}" alt="Hình quạt tròn và hình vành khuyên" style="max-width:430px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi thường gặp cần tránh:**
 1. **Nhầm mẫu số $180$ và $360$:** Công thức độ dài cung $l = \dfrac{\pi R n}{180}$ có mẫu là **$180$** (vì đã rút gọn $2$ với $360$); còn công thức diện tích hình quạt $S_q = \dfrac{\pi R^2 n}{360}$ có mẫu là **$360$** (và $R$ bình phương!).

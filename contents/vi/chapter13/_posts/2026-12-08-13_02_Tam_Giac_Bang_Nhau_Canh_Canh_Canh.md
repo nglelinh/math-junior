@@ -49,6 +49,10 @@ $$AB = A'B', \quad BC = B'C', \quad CA = C'A', \qquad \widehat{A} = \widehat{A'}
 **Tính chất 1 (Trường hợp bằng nhau cạnh – cạnh – cạnh: c.c.c).** Nếu **ba cạnh** của tam giác này bằng **ba cạnh** của tam giác kia thì hai tam giác đó bằng nhau.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_02_ccc.svg' | relative_url }}" alt="Hai tam giác bằng nhau theo trường hợp c.c.c" style="max-width:420px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi sai thường gặp.**
 1. **Viết sai thứ tự đỉnh tương ứng:** Ví dụ với tứ giác $ABCD$ có $AB = CD$ và $AD = CB$, hai tam giác chia bởi đường chéo $BD$ phải viết là $\triangle ABD = \triangle CDB$ (chứ không phải $\triangle ABD = \triangle CBD$, vì cạnh $AB$ bằng $CD$ chứ không bằng $CB$).
@@ -85,6 +89,10 @@ Từ đó suy ra các cặp góc tương ứng bằng nhau:
 - $\widehat{ABD} = \widehat{CDB}$ (hai góc ở vị trí so le trong) $\implies AB \parallel CD$.
 - $\widehat{ADB} = \widehat{CBD}$ (hai góc ở vị trí so le trong) $\implies AD \parallel BC$.
 </div>
+
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_02_vd2_hinh_binh_hanh.svg' | relative_url }}" alt="Tứ giác ABCD có AB bằng CD và AD bằng CB" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3.** Cho góc $\widehat{xOy}$. Trên tia $Ox$ lấy điểm $A$, trên tia $Oy$ lấy điểm $B$ sao cho $OA = OB$. Lấy điểm $C$ nằm trong góc $\widehat{xOy}$ sao cho $CA = CB$. Chứng minh tia $OC$ là tia phân giác của $\widehat{xOy}$.

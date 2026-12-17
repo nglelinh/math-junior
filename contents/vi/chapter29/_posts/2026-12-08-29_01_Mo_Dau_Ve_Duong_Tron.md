@@ -63,6 +63,10 @@ Muốn chứng minh các điểm $A, B, C, D$ cùng nằm trên một đường 
 
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter29/29_01_duong_tron.svg' | relative_url }}" alt="Đường tròn tâm O bán kính R và vị trí điểm" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Định lí 1 (Tính đối xứng của đường tròn).**
 1. Đường tròn là hình có **tâm đối xứng**: tâm của đường tròn là tâm đối xứng duy nhất của nó.

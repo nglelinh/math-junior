@@ -68,6 +68,10 @@ Còn khi đứng tại một điểm $M$ bên ngoài đường tròn $(O)$ và k
 3. $OM$ là **tia phân giác** của góc $\widehat{AOB}$ (đồng thời $OM$ là đường trung trực của dây $AB$).
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter29/29_04_hai_tiep_tuyen.svg' | relative_url }}" alt="Hai tiếp tuyến MA và MB cắt nhau tại M" style="max-width:380px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi thường gặp cần tránh:**
 1. **Chứng minh tiếp tuyến bị thiếu một trong hai điều kiện:** Để chứng minh đường thẳng $d$ là tiếp tuyến của $(O)$ tại điểm $C$ bằng dấu hiệu hình học, phải chỉ rõ **cả hai** ý: **(i) $C \in (O)$** (tức $OC = R$) **và (ii) $d \perp OC$ tại $C$**. Thiếu ý nào cũng bị trừ điểm!

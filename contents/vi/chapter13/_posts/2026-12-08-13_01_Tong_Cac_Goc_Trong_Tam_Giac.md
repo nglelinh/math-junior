@@ -58,6 +58,10 @@ Thay $\widehat{xAB} = \widehat{B}$ và $\widehat{yAC} = \widehat{C}$ vào, ta đ
 **Định nghĩa 1 (Góc ngoài của tam giác).** **Góc ngoài của tam giác** là góc kề bù với một góc của tam giác ấy.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_01_tong_ba_goc.svg' | relative_url }}" alt="Tam giác ABC và góc ngoài tại đỉnh C" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-statement" markdown="1">
 **Hệ quả và Tính chất góc ngoài.**
 - Trong một **tam giác vuông**, hai góc nhọn **phụ nhau** (có tổng bằng $90^\circ$).
@@ -69,6 +73,10 @@ Thay $\widehat{xAB} = \widehat{B}$ và $\widehat{yAC} = \widehat{C}$ vào, ta đ
 
 $$\lvert b - c \rvert < a < b + c.$$
 </div>
+
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_01_bat_dang_thuc_tam_giac.svg' | relative_url }}" alt="Bất đẳng thức tam giác" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="content-box insight-box textbook-block" markdown="1">
 **Mẹo kiểm tra nhanh.** Cho $3$ đoạn thẳng có độ dài dương, ta chỉ cần sắp xếp chúng và kiểm tra xem tổng của **hai đoạn ngắn nhất** có **lớn hơn hẳn** đoạn dài nhất hay không. Ví dụ: $3\text{ cm}, 4\text{ cm}, 7\text{ cm}$ không lập thành tam giác vì $3 + 4 = 7$ (bị duỗi thẳng hàng!).

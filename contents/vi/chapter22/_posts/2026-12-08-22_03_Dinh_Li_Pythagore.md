@@ -52,6 +52,10 @@ $$c^2 = a^2 + b^2$$
 (trong đó $c$ là độ dài cạnh huyền, $a$ và $b$ là độ dài hai cạnh góc vuông).
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter22/22_03_pythagore.svg' | relative_url }}" alt="Định lí Pythagore" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-proof" markdown="1">
 **Chứng minh (theo diện tích).** Xét hình vuông lớn cạnh $a + b$ có diện tích $(a + b)^2$. Khi đặt bốn tam giác vuông $(a, b, c)$ ở bốn góc, phần ở giữa là hình vuông cạnh $c$ có diện tích $c^2$. Tổng diện tích hình vuông lớn bằng tổng diện tích bốn tam giác vuông cộng với diện tích hình vuông ở giữa:
 
@@ -92,6 +96,10 @@ $$(b')^2 = 5^2 - 4^2 = 25 - 16 = 9 \implies b' = 3\text{ m}.$$
 
 Vậy đầu thang tụt xuống $4 - 3 = 1\text{ m}$.
 </div>
+
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter22/22_03_vd1_thang_dua_tuong.svg' | relative_url }}" alt="Chiếc thang dài 5m dựa tường" style="max-width:380px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Đường cao và diện tích tam giác cân).** Cho $\triangle ABC$ cân tại $A$ có $AB = AC = 13\text{ cm}$ và $BC = 10\text{ cm}$. Kẻ đường cao $AH$ ($H \in BC$). Tính độ dài $AH$ và diện tích $\triangle ABC$.

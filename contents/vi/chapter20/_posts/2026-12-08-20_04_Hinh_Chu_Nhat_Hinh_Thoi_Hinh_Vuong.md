@@ -66,6 +66,10 @@ Hãy bấm qua từng loại tứ giác trong minh hoạ dưới đây để qua
 - **Chiều đảo:** Nếu một tam giác có đường trung tuyến ứng với một cạnh bằng **nửa cạnh ấy** thì tam giác đó là **tam giác vuông**.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter20/20_04_trung_tuyen_huyen.svg' | relative_url }}" alt="Đường trung tuyến ứng với cạnh huyền" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-proof" markdown="1">
 **Chứng minh (ý chính).** Cho $\triangle ABC$ vuông tại $A$, $AM$ là đường trung tuyến ($M$ là trung điểm $BC$). Lấy điểm $D$ đối xứng với $A$ qua $M$. Khi đó tứ giác $ABDC$ có hai đường chéo $AD$ và $BC$ cắt nhau tại trung điểm $M$ của mỗi đường nên là hình bình hành. Lại có $\widehat{BAC} = 90^\circ$ nên $ABDC$ là **hình chữ nhật**. Vì hai đường chéo hình chữ nhật bằng nhau nên $AD = BC$, suy ra $AM = \dfrac{1}{2}AD = \dfrac{1}{2}BC$.
 
@@ -78,6 +82,10 @@ Ngược lại, nếu $AM = \dfrac{1}{2}BC$ thì dựng $D$ tương tự sẽ đ
 - **Hình thoi** là tứ giác có bốn cạnh bằng nhau. Trong hình thoi, hai đường chéo **vuông góc** với nhau và là **đường phân giác** của các góc của hình thoi.
 - **Hình vuông** là tứ giác có bốn góc vuông và bốn cạnh bằng nhau (vừa là hình chữ nhật, vừa là hình thoi).
 </div>
+
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter20/20_04_hcn_thoi_vuong.svg' | relative_url }}" alt="Hình chữ nhật, hình thoi và hình vuông" style="max-width:510px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-theorem" markdown="1">
 **Dấu hiệu nhận biết hình thoi và hình vuông.**

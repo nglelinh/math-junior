@@ -73,6 +73,10 @@ Do đó $\dfrac{A'C'}{AC} = k = \dfrac{A'B'}{AB} = \dfrac{B'C'}{BC}$, suy ra $\t
 $$AB^2 = BH \cdot BC, \qquad AC^2 = CH \cdot BC, \qquad AH^2 = HB \cdot HC, \qquad AB \cdot AC = AH \cdot BC.$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter22/22_04_he_thuc_duong_cao.svg' | relative_url }}" alt="Hệ thức đường cao trong tam giác vuông" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi sai thường gặp.**
 - **Viết sai thứ tự đỉnh khi ghép hai tam giác vuông nhỏ:** Khi $\triangle ABC$ vuông tại $A$ có đường cao $AH$, góc nhọn $\widehat{B}$ của $\triangle HBA$ phụ với $\widehat{BAH}$, còn $\widehat{C}$ cũng phụ với $\widehat{B}$, nên $\widehat{B} = \widehat{HAC}$ và $\widehat{BAH} = \widehat{C}$. Vì vậy phải viết đúng là $\triangle HBA \backsim \triangle HAC$ (tuyệt đối không viết nhầm thành $\triangle HBA \backsim \triangle HCA$).

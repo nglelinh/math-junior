@@ -57,6 +57,10 @@ $$\widehat{A} + \widehat{C} = 180^\circ \qquad \text{và} \qquad \widehat{B} + \
 **Ngược lại**, nếu một tứ giác có tổng số đo hai góc đối diện bằng $180^\circ$ thì tứ giác đó nội tiếp được đường tròn.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter30/30_03_tu_giac_noi_tiep.svg' | relative_url }}" alt="Tứ giác nội tiếp ABCD" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-proof" markdown="1">
 **Chứng minh (chiều thuận).** Xét tứ giác $ABCD$ nội tiếp đường tròn $(O)$. Theo định lí góc nội tiếp, ta có $\widehat{A} = \dfrac{1}{2}\text{sđ}\;\wideparen{BCD}$ và $\widehat{C} = \dfrac{1}{2}\text{sđ}\;\wideparen{BAD}$. Cộng vế theo vế:
 

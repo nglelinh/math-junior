@@ -123,6 +123,10 @@ Suy ra $\triangle ABD \backsim \triangle ACE$ (g.g). Do đó $\dfrac{AB}{AC} = \
 b) Từ $AE \cdot AB = AD \cdot AC$ suy ra $\dfrac{AD}{AB} = \dfrac{AE}{AC}$. Xét $\triangle ADE$ và $\triangle ABC$ có $\dfrac{AD}{AB} = \dfrac{AE}{AC}$ và $\widehat{A}$ chung, nên $\triangle ADE \backsim \triangle ABC$ (c.g.c).
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter22/22_02_vd3_hai_duong_cao.svg' | relative_url }}" alt="Hai đường cao BD và CE tạo cặp tam giác đồng dạng" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-example" markdown="1">
 **Ví dụ 4 (Tính diện tích qua tỉ số $k^2$).** Cho $\triangle ABC$ có $MN \parallel BC$ ($M \in AB, N \in AC$), biết $AM = 2\text{ cm}$, $MB = 3\text{ cm}$ và diện tích $\triangle AMN$ bằng $12\text{ cm}^2$. Tính diện tích $\triangle ABC$ và diện tích hình thang $BMNC$.
 
