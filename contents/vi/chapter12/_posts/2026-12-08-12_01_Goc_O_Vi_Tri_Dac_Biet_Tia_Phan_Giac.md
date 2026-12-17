@@ -132,6 +132,10 @@ Bảng dưới đây giúp phân biệt nhanh bốn loại quan hệ góc thư�
   $$\widehat{x'Oy} = \widehat{xOy'} = 125^\circ.$$
 </div>
 
+<figure style="text-align:center;margin:1.0rem 0;">
+  <img src="{{ '/public/images/chapter12/12_01_vd1_doi_dinh_55.svg' | relative_url }}" alt="Ví dụ 1: hai đường thẳng xx' và yy' cắt nhau tạo góc 55 độ và 125 độ" style="max-width:420px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-example" markdown="1">
 **Ví dụ 2.** Cho hai góc kề bù $\widehat{AOB}$ và $\widehat{BOC}$, biết $\widehat{AOB} - \widehat{BOC} = 40^\circ$. Tính số đo mỗi góc.
 
@@ -142,6 +146,10 @@ Bảng dưới đây giúp phân biệt nhanh bốn loại quan hệ góc thư�
   $$\widehat{AOB} = \frac{180^\circ + 40^\circ}{2} = 110^\circ, \qquad \widehat{BOC} = 180^\circ - 110^\circ = 70^\circ.$$
 - Kiểm tra lại: $110^\circ + 70^\circ = 180^\circ$ và $110^\circ - 70^\circ = 40^\circ$ (đúng).
 </div>
+
+<figure style="text-align:center;margin:1.0rem 0;">
+  <img src="{{ '/public/images/chapter12/12_01_vd2_ke_bu_110_70.svg' | relative_url }}" alt="Ví dụ 2: hai góc kề bù AOB bằng 110 độ và BOC bằng 70 độ" style="max-width:420px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3.** Cho hai góc kề bù $\widehat{xOy}$ và $\widehat{yOx'}$, biết $\widehat{xOy} = 70^\circ$. Gọi $Om$ là tia phân giác của $\widehat{xOy}$ và $On$ là tia phân giác của $\widehat{yOx'}$. Tính $\widehat{mOn}$ và $\widehat{mOx'}$.
@@ -158,6 +166,10 @@ Bảng dưới đây giúp phân biệt nhanh bốn loại quan hệ góc thư�
   $$\widehat{mOx'} = 180^\circ - \widehat{xOm} = 180^\circ - 35^\circ = 145^\circ.$$
 </div>
 
+<figure style="text-align:center;margin:1.0rem 0;">
+  <img src="{{ '/public/images/chapter12/12_01_vd3_phan_giac_70_110.svg' | relative_url }}" alt="Ví dụ 3: tia phân giác Om và On chia hai góc kề bù 70 độ và 110 độ" style="max-width:440px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-example" markdown="1">
 **Ví dụ 4.** Trên cùng một nửa mặt phẳng bờ chứa tia $OA$, vẽ các tia $OB$ và $OC$ sao cho $\widehat{AOB} = 130^\circ$ và $\widehat{AOC} = 40^\circ$. Gọi $OM$ và $ON$ lần lượt là tia phân giác của $\widehat{AOC}$ và $\widehat{COB}$. Tính số đo $\widehat{MON}$.
 
@@ -170,6 +182,10 @@ Bảng dưới đây giúp phân biệt nhanh bốn loại quan hệ góc thư�
   $$\widehat{MON} = \widehat{MOC} + \widehat{CON} = 20^\circ + 45^\circ = 65^\circ.$$
   *(Nhận xét: $\widehat{MON}$ đúng bằng $\dfrac{1}{2}\widehat{AOB} = \dfrac{130^\circ}{2} = 65^\circ$.)*
 </div>
+
+<figure style="text-align:center;margin:1.0rem 0;">
+  <img src="{{ '/public/images/chapter12/12_01_vd4_tia_phan_giac_mon.svg' | relative_url }}" alt="Ví dụ 4: hai tia phân giác OM và ON tạo góc MON bằng 65 độ" style="max-width:420px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 ## Ứng dụng
 

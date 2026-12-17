@@ -111,6 +111,10 @@ Vì $\widehat{A_2}$ và $\widehat{B_2}$ là cặp góc đồng vị bằng nhau 
 Hai góc đã cho nằm ở cùng một phía (bên phải) của đường cắt $c$ và cùng ở phía trên của hai đường thẳng $a, b$, nên chúng là cặp góc **đồng vị**. Vì cặp góc đồng vị này bằng nhau (cùng bằng $70^\circ$), theo dấu hiệu nhận biết hai đường thẳng song song, ta kết luận $a \parallel b$.
 </div>
 
+<figure style="text-align:center;margin:1.0rem 0;">
+  <img src="{{ '/public/images/chapter12/12_02_vd1_dong_vi_70.svg' | relative_url }}" alt="Ví dụ 1: hai góc đồng vị cùng bằng 70 độ suy ra a song song b" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Kết hợp kề bù và so le trong).** Đường thẳng $c$ cắt hai đường thẳng $a, b$ tại $A$ và $B$. Biết tại $A$, góc phía trên bên trái là $\widehat{A_1} = 115^\circ$; tại $B$, góc ở miền trong phía bên phải (cùng phía trên $b$) là $\widehat{B_1} = 65^\circ$, còn góc so le trong với góc kề bù của $\widehat{A_1}$ có số đo $65^\circ$. Hãy chứng minh $a \parallel b$.
 
@@ -120,6 +124,10 @@ Hai góc đã cho nằm ở cùng một phía (bên phải) của đường cắ
 - Xét $\widehat{A_2}$ và $\widehat{B_1}$: đây là hai góc ở vị trí **so le trong** (cùng nằm giữa $a, b$ và ở hai phía của $c$) và có $\widehat{A_2} = \widehat{B_1} = 65^\circ$.
 - Vậy $a \parallel b$.
 </div>
+
+<figure style="text-align:center;margin:1.0rem 0;">
+  <img src="{{ '/public/images/chapter12/12_02_vd2_so_le_trong_65.svg' | relative_url }}" alt="Ví dụ 2: góc kề bù 65 độ và góc so le trong 65 độ suy ra a song song b" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Dùng góc trong cùng phía).** Cho tứ giác $ABCD$ có $\widehat{A} = 128^\circ$ và $\widehat{D} = 52^\circ$. Chứng minh rằng $AB \parallel CD$.
@@ -147,6 +155,10 @@ Hai góc đã cho nằm ở cùng một phía (bên phải) của đường cắ
 - Xét đường thẳng $Ox$ cắt hai tia $Om$ và $An$: hai góc $\widehat{xOm}$ và $\widehat{xAn}$ ở vị trí **đồng vị** và cùng bằng $40^\circ$.
 - Suy ra $Om \parallel An$.
 </div>
+
+<figure style="text-align:center;margin:1.0rem 0;">
+  <img src="{{ '/public/images/chapter12/12_02_vd4_om_an_song_song.svg' | relative_url }}" alt="Ví dụ 4: hai tia phân giác Om và An tạo hai góc đồng vị 40 độ nên song song" style="max-width:440px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 *(Cách vẽ đường thẳng $b$ đi qua điểm $M$ nằm ngoài đường thẳng $a$ sao cho $b \parallel a$: Đặt một cạnh góc vuông của ê ke áp sát đường thẳng $a$, dùng thước thẳng áp sát cạnh góc vuông kia làm đường ray, rồi trượt ê ke dọc theo thước thẳng cho đến khi cạnh góc vuông đi qua $M$ — phương pháp này tạo ra hai góc đồng vị cùng bằng $90^\circ$ nên đảm bảo $b \parallel a$.)*
 

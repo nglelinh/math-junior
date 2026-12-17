@@ -124,6 +124,10 @@ Mỗi định lí thường được phát biểu dưới dạng *"Nếu $A$ th�
   - *Kiểm tra nhanh bằng số:* Nếu $\widehat{z} = 32^\circ$ thì cả $\widehat{x}$ và $\widehat{y}$ đều bằng $90^\circ - 32^\circ = 58^\circ$.
 </div>
 
+<figure style="text-align:center;margin:1.0rem 0;">
+  <img src="{{ '/public/images/chapter12/12_04_vd2_cung_phu.svg' | relative_url }}" alt="Ví dụ 2: hai góc x và y cùng phụ với góc z bằng 32 độ nên đều bằng 58 độ" style="max-width:460px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Chứng minh dấu hiệu trong cùng phía bù nhau).** Chứng minh định lí: *"Nếu một đường thẳng cắt hai đường thẳng và trong các góc tạo thành có một cặp góc trong cùng phía bù nhau thì hai đường thẳng đó song song."*
 
