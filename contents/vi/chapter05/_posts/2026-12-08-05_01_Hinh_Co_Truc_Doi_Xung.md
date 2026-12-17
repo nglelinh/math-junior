@@ -46,6 +46,10 @@ Từ trải nghiệm gấp giấy và soi gương ở trên, ta phát biểu đ�
 **Định nghĩa 1 (Hình có trục đối xứng).** Một hình được gọi là **có trục đối xứng** nếu tồn tại một đường thẳng $d$ sao cho khi gấp hình theo đường thẳng $d$, hai phần của hình chồng khít lên nhau. Đường thẳng $d$ gọi là **trục đối xứng** của hình đó.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter05/05_01_truc_doi_xung.svg' | relative_url }}" alt="Hình có trục đối xứng" style="max-width:430px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 Một hình có thể không có trục đối xứng nào (như hình bình hành tổng quát), có đúng $1$ trục, nhiều trục, hoặc thậm chí **vô số** trục đối xứng. Để xác định nhanh trục đối xứng của một đa giác, ta dựa vào nhận xét quan trọng sau.
 
 <div class="textbook-statement" markdown="1">

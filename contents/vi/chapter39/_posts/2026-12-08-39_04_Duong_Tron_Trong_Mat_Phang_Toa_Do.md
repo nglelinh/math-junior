@@ -50,6 +50,10 @@ Còn về **tiếp tuyến** tại điểm $M_0(x_0; y_0)$ nằm trên đường
 2. **Dạng khai triển:** Phương trình $x^2 + y^2 - 2ax - 2by + c = 0$ là phương trình của một đường tròn khi và chỉ khi **$a^2 + b^2 - c > 0$**. Khi đó, đường tròn có tâm $I(a; b)$ và bán kính $R = \sqrt{a^2 + b^2 - c}$.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter39/39_04_duong_tron_oxy.svg' | relative_url }}" alt="Đường tròn tâm I(a; b) bán kính R trong Oxy" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Quy tắc 1 (Phương trình tiếp tuyến của đường tròn).**
 

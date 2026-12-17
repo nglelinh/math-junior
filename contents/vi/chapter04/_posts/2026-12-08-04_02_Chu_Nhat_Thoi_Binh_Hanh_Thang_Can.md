@@ -58,6 +58,10 @@ Video minh họa trực quan (49 giây) phép biến hình giữa hình chữ nh
 - hai đường chéo bằng nhau ($AC = BD$) và cắt nhau tại trung điểm của mỗi đường.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter04/04_02_tu_giac_lop6.svg' | relative_url }}" alt="Hình chữ nhật, hình thoi, hình bình hành và hình thang cân" style="max-width:460px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 2 (Hình bình hành).** **Hình bình hành** $ABCD$ có:
 - các cạnh đối bằng nhau và song song: $AB = CD$, $AD = BC$, $AB \parallel CD$, $AD \parallel BC$;

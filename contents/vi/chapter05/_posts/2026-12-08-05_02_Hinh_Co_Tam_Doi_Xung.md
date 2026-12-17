@@ -45,6 +45,10 @@ Ta tổng kết trực giác quay nửa vòng thành định nghĩa chính xác 
 **Định nghĩa 1 (Hình có tâm đối xứng).** Một hình được gọi là **có tâm đối xứng** nếu có một điểm $O$ sao cho khi quay hình đó đúng nửa vòng ($180^\circ$) quanh điểm $O$, ta thu được hình trùng khít với hình ở vị trí ban đầu. Điểm $O$ gọi là **tâm đối xứng** của hình.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter05/05_02_tam_doi_xung.svg' | relative_url }}" alt="Tâm đối xứng O của hình bình hành ABCD" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 Từ định nghĩa trên, ta có cách kiểm tra theo từng điểm và một tính chất chia đôi diện tích rất hữu ích:
 
 <div class="textbook-statement" markdown="1">

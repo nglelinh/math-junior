@@ -52,6 +52,10 @@ Một chi tiết rất hữu ích nữa là **bình phương vô hướng**: khi
 Quy ước: nếu $\vec{a} = \vec{0}$ hoặc $\vec{b} = \vec{0}$ thì $\vec{a} \cdot \vec{b} = 0$.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter37/37_04_tich_vo_huong.svg' | relative_url }}" alt="Tích vô hướng và góc giữa hai vector" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Tính chất 1 (Điều kiện vuông góc và các quy tắc đại số).**
 Với mọi vector $\vec{a}, \vec{b}, \vec{c}$ và mọi số thực $k$:

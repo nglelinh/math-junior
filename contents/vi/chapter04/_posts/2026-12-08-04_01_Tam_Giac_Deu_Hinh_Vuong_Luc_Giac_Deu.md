@@ -64,6 +64,10 @@ Video minh họa trực quan (54 giây) cách dựng tam giác đều bằng th�
 - ba góc bằng nhau và cùng bằng $60^\circ$: $\widehat{A} = \widehat{B} = \widehat{C} = 60^\circ$.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter04/04_01_da_giac_deu.svg' | relative_url }}" alt="Tam giác đều, hình vuông và lục giác đều" style="max-width:510px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 **Cách vẽ tam giác đều cạnh $a$ bằng thước thẳng và compa:**
 1. Dùng thước thẳng vẽ đoạn thẳng $AB = a$.
 2. Mở compa có độ mở bằng $a$, vẽ một phần đường tròn tâm $A$ và một phần đường tròn tâm $B$ sao cho chúng cắt nhau tại điểm $C$.

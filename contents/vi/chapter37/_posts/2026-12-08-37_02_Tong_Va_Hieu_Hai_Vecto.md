@@ -53,6 +53,10 @@ Hãy kéo thả đầu mũi tên của hai vector $\vec{u}$ (xanh dương) và $
    $$\overrightarrow{AB} + \overrightarrow{AD} = \overrightarrow{AC}.$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter37/37_02_tong_vecto.svg' | relative_url }}" alt="Quy tắc ba điểm và quy tắc hình bình hành" style="max-width:450px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 Phép cộng vector có đầy đủ các tính chất đại số tương tự phép cộng số thực:
 - **Giao hoán:** $\vec{a} + \vec{b} = \vec{b} + \vec{a}$.
 - **Kết hợp:** $(\vec{a} + \vec{b}) + \vec{c} = \vec{a} + (\vec{b} + \vec{c})$.
