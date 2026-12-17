@@ -62,6 +62,10 @@ Hãy xoay hệ trục tọa độ $Oxyz$ trong mô hình 3D dưới đây để 
    $$R = \sqrt{a^2 + b^2 + c^2 - d}.$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter55/55_04_mat_cau.svg' | relative_url }}" alt="Mặt cầu tâm I bán kính R" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-statement" markdown="1">
 **Vị trí tương đối giữa mặt phẳng $(P)$ và mặt cầu $(S)(I; R)$.** Gọi $d = d(I, (P))$:
 - $d > R \iff (P)$ và $(S)$ không có điểm chung.

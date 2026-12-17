@@ -44,6 +44,10 @@ Nói cách khác, $d$ tự động vuông góc với **mọi** đường thẳng
 **Định nghĩa 1 (Đường thẳng vuông góc với mặt phẳng).** Đường thẳng $d$ gọi là **vuông góc với mặt phẳng $(P)$** (kí hiệu $d \perp (P)$) nếu $d$ vuông góc với **mọi đường thẳng** nằm trong mặt phẳng $(P)$.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter49/49_02_duong_vuong_goc_mat.svg' | relative_url }}" alt="Đường thẳng d vuông góc với mặt phẳng P" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Định lí 1 (Dấu hiệu nhận biết $d \perp (P)$).** Nếu một đường thẳng $d$ **vuông góc với hai đường thẳng cắt nhau** $a$ và $b$ cùng thuộc mặt phẳng $(P)$ thì $d \perp (P)$.
 </div>

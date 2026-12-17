@@ -58,6 +58,10 @@ Từ cấu trúc hình hộp vuông góc này, ta rút ra ngay mẹo ghi nhớ c
 - **Hai vector bằng nhau:** $\vec{u} = \vec{v} \iff (a_1; b_1; c_1) = (a_2; b_2; c_2) \iff \begin{cases} a_1 = a_2, \\ b_1 = b_2, \\ c_1 = c_2. \end{cases}$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter54/54_02_he_truc_oxyz.svg' | relative_url }}" alt="Hệ trục tọa độ vuông góc Oxyz trong không gian" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-statement" markdown="1">
 **Tính chất 1 (Hình chiếu vuông góc và điểm đối xứng của $M(x_0; y_0; z_0)$).**
 

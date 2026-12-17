@@ -59,6 +59,10 @@ Như vậy, $\triangle SOM$ là một **tam giác vuông tại $O$** với cạn
 - **Trung đoạn** là đường cao $SM$ của mỗi mặt bên kẻ từ đỉnh $S$ xuống trung điểm $M$ của cạnh đáy tương ứng. Độ dài $d = SM$ gọi là **độ dài trung đoạn**.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter23/23_02_chop_tu_giac_deu.svg' | relative_url }}" alt="Hình chóp tứ giác đều S.ABCD" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Quy tắc 1 (Đặc điểm đếm và công thức hình chóp tứ giác đều cạnh đáy $a$).**
 - **Số mặt, cạnh, đỉnh:** Hình chóp tứ giác đều có **$5$ mặt** ($1$ mặt đáy hình vuông và $4$ mặt bên tam giác cân), **$8$ cạnh** ($4$ cạnh đáy và $4$ cạnh bên bằng nhau) và **$5$ đỉnh**.

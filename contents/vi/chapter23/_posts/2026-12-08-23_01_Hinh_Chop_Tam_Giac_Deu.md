@@ -55,6 +55,10 @@ Chiều cao $h$ đo khoảng cách *thẳng đứng* từ đỉnh xuống mặt 
 - **Trung đoạn** là đường cao $SI$ của mỗi mặt bên kẻ từ đỉnh $S$ xuống cạnh đáy tương ứng (với $I$ là trung điểm của cạnh đáy đó). Độ dài $d = SI$ gọi là **độ dài trung đoạn**.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter23/23_01_chop_tam_giac_deu.svg' | relative_url }}" alt="Hình chóp tam giác đều S.ABC" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 Từ cấu tạo hình học của hình chóp tam giác đều, ta có đầy đủ các số lượng thành phần và công thức tính như sau:
 
 <div class="textbook-theorem" markdown="1">

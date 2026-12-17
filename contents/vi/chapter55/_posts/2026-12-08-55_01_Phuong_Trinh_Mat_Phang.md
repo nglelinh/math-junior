@@ -56,6 +56,10 @@ Hãy tưởng tượng bạn cầm một tấm kính phẳng trong không gian v
   (với $D = -Ax_0 - By_0 - Cz_0$ và $A^2 + B^2 + C^2 > 0$).
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter55/55_01_mat_phang_phap_tuyen.svg' | relative_url }}" alt="Mặt phẳng P với vector pháp tuyến n" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 - **Phương trình mặt phẳng theo đoạn chắn:** Mặt phẳng đi qua ba điểm trên ba trục tọa độ $A(a; 0; 0)$, $B(0; b; 0)$, $C(0; 0; c)$ (với $a, b, c \neq 0$) có phương trình:
   $$\dfrac{x}{a} + \dfrac{y}{b} + \dfrac{z}{c} = 1.$$
 - **Vị trí tương đối của hai mặt phẳng** $(P_1): A_1x + B_1y + C_1z + D_1 = 0$ (VTPT $\vec{n}_1$) và $(P_2): A_2x + B_2y + C_2z + D_2 = 0$ (VTPT $\vec{n}_2$):

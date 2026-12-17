@@ -57,6 +57,10 @@ Kết quả gộp lại chính là **quy tắc hình hộp**: tổng ba vector c
 - **Góc giữa hai vector** $\vec{u}, \vec{v}$ khác $\vec{0}$, kí hiệu $(\vec{u}, \vec{v})$, là góc $\widehat{AOB}$ ($0^\circ \le \widehat{AOB} \le 180^\circ$) với $\overrightarrow{OA} = \vec{u}$ và $\overrightarrow{OB} = \vec{v}$.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter54/54_01_quy_tac_hinh_hop.svg' | relative_url }}" alt="Quy tắc hình hộp cộng ba vector không đồng phẳng" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Quy tắc 1 (Quy tắc hình hộp và hệ thức trọng tâm).**
 - **Quy tắc hình hộp:** Cho hình hộp $ABCD.A'B'C'D'$. Ta luôn có:

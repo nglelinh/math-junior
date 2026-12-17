@@ -48,6 +48,10 @@ Bây giờ, xét hình ảnh hai trang vở mở ra $(P)$ và $(Q)$ gặp nhau �
 - **Chéo nhau:** Không có mặt phẳng nào chứa cả $a$ và $b$.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter48/48_02_cheo_nhau_song_song.svg' | relative_url }}" alt="Hai đường thẳng song song và chéo nhau trong hình hộp" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Tính chất 1 (Tiên đề Euclid & Tính chất bắc cầu).**
 

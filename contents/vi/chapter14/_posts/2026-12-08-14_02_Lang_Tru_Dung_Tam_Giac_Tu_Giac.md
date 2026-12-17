@@ -69,6 +69,10 @@ Trong thực tế, chiếc lều chữ A hay con đê chắn lũ thường đặ
 
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter14/14_02_lang_tru_dung_tam_giac.svg' | relative_url }}" alt="Hình lăng trụ đứng tam giác ABC.A'B'C'" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 
 **Quy tắc 1 (Công thức chung cho mọi hình lăng trụ đứng).** Gọi $C_{\text{đáy}}$ là chu vi đáy, $S_{\text{đáy}}$ là diện tích một mặt đáy và $h$ là chiều cao của hình lăng trụ đứng (cùng đơn vị đo):

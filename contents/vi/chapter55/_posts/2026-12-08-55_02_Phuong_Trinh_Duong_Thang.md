@@ -60,6 +60,10 @@ Vector $\vec{u} \neq \vec{0}$ có giá song song hoặc trùng với đường t
   $$\dfrac{x - x_0}{a} = \dfrac{y - y_0}{b} = \dfrac{z - z_0}{c}.$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter55/55_02_duong_thang_chi_phuong.svg' | relative_url }}" alt="Đường thẳng d với vector chỉ phương u" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Tính chất 1 (Xét vị trí tương đối của hai đường thẳng).**
 Cho $d_1$ đi qua $M_1$ có VTCP $\vec{u}_1$ và $d_2$ đi qua $M_2$ có VTCP $\vec{u}_2$:

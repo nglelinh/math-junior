@@ -43,6 +43,10 @@ Hãy tưởng tượng một cánh cửa xoay quanh bản lề thẳng đứng $
 Từ một điểm $O \in d$, vẽ hai tia $Ox \subset (P)$ và $Oy \subset (Q)$ cùng **vuông góc với $d$**. Góc $\widehat{xOy}$ gọi là **góc phẳng nhị diện** của góc nhị diện đã cho (có số đo từ $0^\circ$ đến $180^\circ$).
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter49/49_03_goc_nhi_dien.svg' | relative_url }}" alt="Góc nhị diện giữa hai mặt phẳng P và Q" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Định lí 1 (Điều kiện và tính chất hai mặt phẳng vuông góc).**
 
