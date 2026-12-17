@@ -3,3 +3,8 @@
 #   /<old-repo>/*  /:splat  301
 #   /<old-repo>    /        301
 # New courses need no rules here.
+
+# The VMO (HSG Toán Quốc gia) section moved to its own site.
+/vmo https://math-vmo.pages.dev/ 301
+/vmo/ https://math-vmo.pages.dev/ 301
+/vmo/* https://math-vmo.pages.dev/:splat 301
