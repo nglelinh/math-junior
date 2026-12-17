@@ -61,6 +61,10 @@ Từ quy luật tự nhiên ấy, hãy nhìn vào tình huống của nhân viê
 $$AH < AB \quad (\forall B \in d, B \neq H).$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_06_duong_xien_hinh_chieu.svg' | relative_url }}" alt="Đường vuông góc AH và các đường xiên AB, AC" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-proof" markdown="1">
 **Chứng minh.** Xét $\triangle AHB$ vuông tại $H$. Vì $\widehat{H} = 90^\circ$ là góc lớn nhất trong tam giác vuông nên cạnh đối diện với nó là $AB$ (cạnh huyền) dài hơn cạnh $AH$: $AH < AB$.
 </div>

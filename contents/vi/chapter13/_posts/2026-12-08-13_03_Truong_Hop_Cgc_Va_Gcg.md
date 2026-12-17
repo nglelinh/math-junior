@@ -48,6 +48,10 @@ Hãy bấm chọn từng trường hợp (`c.c.c`, `c.g.c`, `g.c.g` và `g.g.g`)
 **Tính chất 2 (Trường hợp góc – cạnh – góc: g.c.g).** Nếu **một cạnh** và **hai góc kề** của tam giác này bằng một cạnh và hai góc kề của tam giác kia thì hai tam giác đó bằng nhau.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_03_cgc_gcg.svg' | relative_url }}" alt="Trường hợp bằng nhau c.g.c và g.c.g" style="max-width:430px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi sai thường gặp (Bẫy c.c.g và vị trí xen giữa).**
 1. **Góc không xen giữa (c.c.g):** Khi biết $AB = DE$, $BC = EF$ và $\widehat{A} = \widehat{D}$, góc $\widehat{A}$ không nằm giữa $AB$ và $BC$. Với một góc nhọn $\widehat{A}$, cung tròn tâm $B$ bán kính $BC$ có thể cắt tia $Ax$ tại **hai** điểm $C_1, C_2$ khác nhau, tạo ra hai tam giác khác hẳn nhau!
@@ -68,6 +72,10 @@ Xét $\triangle OAC$ và $\triangle OBD$ có:
 Suy ra $\triangle OAC = \triangle OBD$ (c.g.c).
 Do đó $AC = BD$ (hai cạnh tương ứng) và $\widehat{OAC} = \widehat{OBD}$ (hai góc tương ứng). Vì hai góc này ở vị trí so le trong nên $AC \parallel BD$.
 </div>
+
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_03_vd1_cgc_cat_nhau.svg' | relative_url }}" alt="Hai đoạn thẳng AB và CD cắt nhau tại trung điểm O" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Trường hợp g.c.g).** Cho góc nhọn $\widehat{xOy}$ có tia phân giác $Oz$. Lấy điểm $M$ thuộc $Oz$ ($M \neq O$). Qua $M$ kẻ đường thẳng vuông góc với $Oz$ cắt $Ox$ tại $A$ và cắt $Oy$ tại $B$. Chứng minh $OA = OB$ và $MA = MB$.

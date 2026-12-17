@@ -52,6 +52,10 @@ $$\widehat{A'} = \widehat{A}, \quad \widehat{B'} = \widehat{B}, \quad \widehat{C
 Số $k > 0$ gọi là **tỉ số đồng dạng** của $\triangle A'B'C'$ đối với $\triangle ABC$.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter22/22_01_dong_dang.svg' | relative_url }}" alt="Hai tam giác đồng dạng" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-statement" markdown="1">
 **Tính chất cơ bản.** Từ định nghĩa hai tam giác đồng dạng, ta suy ra:
 1. **Tính phản xạ:** Mỗi tam giác đồng dạng với chính nó theo tỉ số đồng dạng $k = 1$ (hai tam giác bằng nhau là hai tam giác đồng dạng với $k = 1$).

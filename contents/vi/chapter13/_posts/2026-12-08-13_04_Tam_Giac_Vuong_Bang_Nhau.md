@@ -52,6 +52,10 @@ Thế còn **cạnh huyền – cạnh góc vuông**? Ở bài trước ta biế
 **Tính chất 1 (Cạnh huyền – cạnh góc vuông).** Nếu **cạnh huyền** và **một cạnh góc vuông** của tam giác vuông này bằng cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_04_tam_giac_vuong.svg' | relative_url }}" alt="Hai trường hợp bằng nhau của tam giác vuông" style="max-width:430px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi sai thường gặp.**
 1. **Quên nêu rõ góc vuông:** Khi trình bày, luôn phải viết rõ $\widehat{A} = \widehat{A'} = 90^\circ$ trước khi áp dụng một trong bốn trường hợp của tam giác vuông.
@@ -100,6 +104,10 @@ Xét hai tam giác vuông $\triangle OAM$ ($\widehat{OAM} = 90^\circ$) và $\tri
 Suy ra $\triangle OAM = \triangle OBM$ (cạnh huyền – cạnh góc vuông).
 Do đó $\widehat{AOM} = \widehat{BOM}$ (hai góc tương ứng). Vì $M$ nằm trong $\widehat{xOy}$ nên $OM$ là tia phân giác của $\widehat{xOy}$.
 </div>
+
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_04_vd3_phan_giac_khoang_cach.svg' | relative_url }}" alt="Điểm M cách đều hai cạnh góc xOy nằm trên tia phân giác" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 4 (Kết hợp hai tam giác vuông).** Cho $\triangle ABC$ có $AB = AC$, kẻ $BH \perp AC$ ($H \in AC$) và $CK \perp AB$ ($K \in AB$). Chứng minh $BH = CK$ và $AH = AK$.

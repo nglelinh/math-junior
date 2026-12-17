@@ -57,6 +57,10 @@ Hãy kéo $3$ đỉnh $A, B, C$ (thử tạo tam giác nhọn, tam giác vuông 
 $$GA = \dfrac{2}{3} AM, \qquad GB = \dfrac{2}{3} BN, \qquad GC = \dfrac{2}{3} CP.$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_07_trong_tam.svg' | relative_url }}" alt="Ba đường trung tuyến đồng quy tại trọng tâm G" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Tính chất 2 (Ba đường phân giác).** Ba đường phân giác của một tam giác cùng đi qua một điểm $I$. Điểm $I$ **cách đều ba cạnh** của tam giác (là tâm đường tròn nội tiếp tam giác).
 </div>
@@ -65,9 +69,17 @@ $$GA = \dfrac{2}{3} AM, \qquad GB = \dfrac{2}{3} BN, \qquad GC = \dfrac{2}{3} CP
 **Tính chất 3 (Ba đường trung trực).** Ba đường trung trực của ba cạnh tam giác cùng đi qua một điểm $O$. Điểm $O$ **cách đều ba đỉnh** của tam giác ($OA = OB = OC$, là tâm đường tròn ngoại tiếp tam giác).
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_07_noi_ngoai_tiep.svg' | relative_url }}" alt="Tâm đường tròn nội tiếp I và ngoại tiếp O" style="max-width:430px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Tính chất 4 (Trực tâm — Ba đường cao).** Ba đường cao của một tam giác cùng đi qua một điểm $H$ gọi là **trực tâm** của tam giác.
 </div>
+
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter13/13_07_truc_tam.svg' | relative_url }}" alt="Ba đường cao đồng quy tại trực tâm H" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi sai thường gặp.**

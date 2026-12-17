@@ -112,6 +112,10 @@ $$\alpha = k \cdot \frac{360^\circ}{n} \qquad (k \in \{1, 2, \ldots, n\}).$$
   $$S = 6 \cdot 16\sqrt{3} = 96\sqrt{3}\text{ cm}^2.$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter30/30_04_luc_giac_deu.svg' | relative_url }}" alt="Lục giác đều ABCDEF nội tiếp đường tròn tâm O" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Xác định ảnh của đỉnh qua phép quay).** Cho thập giác đều $A_1A_2\ldots A_{10}$ tâm $O$, các đỉnh được đánh số liên tiếp theo chiều **ngược chiều kim đồng hồ**.
 1. Phép quay tâm $O$ góc $108^\circ$ ngược chiều kim đồng hồ biến đỉnh $A_1$ thành đỉnh nào?

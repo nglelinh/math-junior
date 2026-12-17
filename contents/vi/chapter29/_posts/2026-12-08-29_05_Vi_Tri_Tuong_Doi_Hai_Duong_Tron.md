@@ -66,6 +66,10 @@ Hãy cố định đường tròn lớn $(O; R)$ và cho đường tròn nhỏ $
 2. Nếu hai đường tròn **cắt nhau** tại $A$ và $B$ thì đường nối tâm $OO'$ là **đường trung trực** của dây chung $AB$ (tức $OO' \perp AB$ tại trung điểm của $AB$).
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter29/29_05_hai_duong_tron.svg' | relative_url }}" alt="Hai đường tròn cắt nhau và tiếp xúc ngoài" style="max-width:450px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi thường gặp cần tránh:**
 1. **Nhầm lẫn điều kiện tiếp xúc trong khi $R = r$:** Nếu hai đường tròn bằng nhau ($R = r$), thì $R - r = 0$. Khi $d = 0$, hai đường tròn **trùng nhau** (có vô số điểm chung), không phải tiếp xúc trong! Vì vậy tiếp xúc trong luôn đòi hỏi $R > r$ (tức $d = R - r > 0$).

@@ -64,6 +64,10 @@ với $p$ là nửa chu vi tam giác!
 $$R = \frac{a\sqrt{3}}{3}, \qquad r = \frac{a\sqrt{3}}{6} = \frac{R}{2}.$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter30/30_02_tam_giac_deu_R_r.svg' | relative_url }}" alt="Đường tròn ngoại tiếp và nội tiếp tam giác đều" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-proof" markdown="1">
 **Chứng minh (công thức tam giác đều).** Đường cao của tam giác đều cạnh $a$ là $h = \sqrt{a^2 - \left(\dfrac{a}{2}\right)^2} = \dfrac{a\sqrt{3}}{2}$. Vì trọng tâm $G$ chia đường trung tuyến (đồng thời là đường cao) theo tỉ lệ $2 : 1$ kể từ đỉnh nên:
 
