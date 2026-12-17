@@ -36,6 +36,20 @@
       {% if page_chapter_key == "" and chapters_cache %}{{ chapters_cache }}{% else %}{% include sidebar-chapters.html %}{% endif %}
     </div>
 
+    {% if site.data.vmo_exams.exams.size > 0 %}
+    <div class="sidebar-section sidebar-section-vmo">
+      <h4 class="sidebar-section-heading">{% if current_lang == 'en' %}National Olympiad (VMO){% else %}HSG Quốc gia (VMO){% endif %}</h4>
+      <a class="sidebar-nav-item{% if page.url == '/vmo/' %} active{% endif %}" href="{{ '/vmo/' | relative_url }}">
+        <span class="sidebar-nav-label">{% if current_lang == 'en' %}All exams{% else %}Tất cả các năm{% endif %}</span>
+      </a>
+      {% for exam in site.data.vmo_exams.exams %}
+      <a class="sidebar-nav-item{% if page.url == exam.url %} active{% endif %}" href="{{ exam.url | relative_url }}">
+        <span class="sidebar-nav-label">VMO {{ exam.year }}</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% endif %}
+
     {% if site.data.thtt_issues.issues.size > 0 %}
     <div class="sidebar-section sidebar-section-thtt">
       <h4 class="sidebar-section-heading">{% if current_lang == 'en' %}Math &amp; Youth Magazine{% else %}Toán học &amp; Tuổi trẻ{% endif %}</h4>
