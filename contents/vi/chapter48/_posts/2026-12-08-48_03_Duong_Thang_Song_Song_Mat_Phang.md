@@ -51,6 +51,10 @@ Cũng chính lí luận đó cho ta chiều ngược lại cực kì lợi hại
 - **$d$ song song với $(P)$** ($d \parallel (P)$) nếu $d$ và $(P)$ không có điểm chung nào.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter48/48_03_duong_song_song_mat.svg' | relative_url }}" alt="Đường thẳng d song song mặt phẳng P" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Định lí 1 (Dấu hiệu đường thẳng song song với mặt phẳng).** Nếu đường thẳng $d$ không nằm trong mặt phẳng $(P)$ và $d$ **song song** với một đường thẳng $d'$ nằm trong $(P)$ thì $d$ **song song** với $(P)$:
 

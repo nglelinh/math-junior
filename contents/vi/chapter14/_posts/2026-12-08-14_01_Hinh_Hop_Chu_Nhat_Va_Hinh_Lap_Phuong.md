@@ -75,6 +75,10 @@ Khi $a = b = h$, hình hộp chữ nhật trở nên hoàn toàn cân đối the
 
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter14/14_01_hinh_hop_chu_nhat.svg' | relative_url }}" alt="Hình hộp chữ nhật ABCD.A'B'C'D'" style="max-width:420px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 
 **Quy tắc 1 (Diện tích và thể tích).** Với hình hộp chữ nhật có chiều dài $a$, chiều rộng $b$, chiều cao $h$ (cùng đơn vị đo):

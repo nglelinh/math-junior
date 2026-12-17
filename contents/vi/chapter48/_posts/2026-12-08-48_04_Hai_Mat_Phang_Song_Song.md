@@ -45,6 +45,10 @@ Khi đã có hai mặt phẳng song song $(P) \parallel (Q)$, mọi mặt phẳn
 **Định nghĩa 1 (Hai mặt phẳng song song).** Hai mặt phẳng $(P)$ và $(Q)$ gọi là **song song với nhau** (kí hiệu $(P) \parallel (Q)$) nếu chúng không có điểm chung nào.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter48/48_04_hai_mat_phang_song_song.svg' | relative_url }}" alt="Hai mặt phẳng song song P và Q" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Định lí 1 (Dấu hiệu hai mặt phẳng song song).** Nếu mặt phẳng $(P)$ chứa **hai đường thẳng cắt nhau** $a, b$ và cả $a, b$ đều song song với mặt phẳng $(Q)$ thì $(P) \parallel (Q)$:
 

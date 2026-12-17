@@ -48,6 +48,10 @@ Nhờ quy tắc đó, mọi bài toán tìm góc giữa đường thẳng $d$ (g
 *(Chú ý: Luôn có $0^\circ \le (d, (P)) \le 90^\circ$; nếu $d \parallel (P)$ hoặc $d \subset (P)$ thì góc bằng $0^\circ$.)*
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter49/49_05_goc_duong_va_mat.svg' | relative_url }}" alt="Góc giữa đường thẳng d và mặt phẳng P" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-statement" markdown="1">
 **Quy trình $3$ bước tìm góc giữa $SB$ và $(P)$.**
 

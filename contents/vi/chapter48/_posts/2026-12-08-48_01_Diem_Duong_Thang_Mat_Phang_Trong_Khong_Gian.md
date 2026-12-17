@@ -57,6 +57,10 @@ Hãy quan sát hình chóp tứ giác xoay mượt trong không gian 3D dưới 
   3. Hai đường thẳng cắt nhau.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter48/48_01_mat_phang_khong_gian.svg' | relative_url }}" alt="Mặt phẳng P chứa đường thẳng a và cắt d tại M" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 1 (Hình chóp và Tứ diện).**
 
