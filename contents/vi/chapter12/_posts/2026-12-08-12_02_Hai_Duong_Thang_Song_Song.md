@@ -55,6 +55,10 @@ Hãy kéo thanh trượt trong mô phỏng dưới đây để thay đổi độ
 - **Hai góc trong cùng phía:** nằm ở miền *bên trong* giữa $a$ và $b$ và ở *cùng một phía* của đường cắt $c$ (tạo thành hình chữ **U**).
 </div>
 
+<figure style="text-align:center;margin:1.25rem 0;">
+  <img src="{{ '/public/images/chapter12/12_02_goc_cat_tuyen.svg' | relative_url }}" alt="Đường thẳng c cắt hai đường thẳng a và b tại A và B tạo 8 góc" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Định lí 1 (Dấu hiệu nhận biết hai đường thẳng song song).** Nếu đường thẳng $c$ cắt hai đường thẳng $a, b$ và trong các góc tạo thành có:
 
@@ -85,6 +89,10 @@ Vì $\widehat{A_2}$ và $\widehat{B_2}$ là cặp góc đồng vị bằng nhau 
 | Đồng vị | Chữ **F** (hoặc F lật) | Cùng phía với $c$, cùng trên hoặc dưới $a, b$ | Bằng nhau |
 | Trong cùng phía | Chữ **U** (hoặc C) | Nằm trong $a, b$ và cùng phía với $c$ | Cộng lại bằng $180^\circ$ |
 </div>
+
+<figure style="text-align:center;margin:1.25rem 0;">
+  <img src="{{ '/public/images/chapter12/12_02_z_f_u.svg' | relative_url }}" alt="Mẹo nhận diện nhanh Z F U cho các cặp góc so le trong, đồng vị và trong cùng phía" style="max-width:540px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi sai thường gặp.**
@@ -123,6 +131,10 @@ Hai góc đã cho nằm ở cùng một phía (bên phải) của đường cắ
   $$\widehat{BAD} + \widehat{CDA} = 128^\circ + 52^\circ = 180^\circ.$$
 - Vì hai góc trong cùng phía bù nhau nên suy ra $AB \parallel CD$.
 </div>
+
+<figure style="text-align:center;margin:1.25rem 0;">
+  <img src="{{ '/public/images/chapter12/12_02_tu_giac_128_52.svg' | relative_url }}" alt="Tứ giác ABCD có góc A bằng 128 độ và góc D bằng 52 độ suy ra AB song song CD" style="max-width:380px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 4 (Kết hợp tia phân giác).** Cho $\widehat{xOy} = 80^\circ$. Trên tia $Ox$ lấy điểm $A$ ($A \ne O$), vẽ tia $Az$ nằm trong $\widehat{xOy}$ sao cho $\widehat{OAz} = 100^\circ$. Gọi $Om$ là tia phân giác của $\widehat{xOy}$ và $An$ là tia phân giác của $\widehat{xAz}$. Chứng minh rằng $Om \parallel An$.

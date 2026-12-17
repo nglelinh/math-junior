@@ -47,6 +47,10 @@ Trong xưởng cơ khí, một kỹ sư thiết kế khung nâng chữ X gồm h
   $$\widehat{xOy} + \widehat{yOx'} = 180^\circ.$$
 </div>
 
+<figure style="text-align:center;margin:1.25rem 0;">
+  <img src="{{ '/public/images/chapter12/12_01_goc_ke_bu.svg' | relative_url }}" alt="Hai góc kề bù xOy và yOx' có tổng bằng 180 độ" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 2 (Góc đối đỉnh).** **Hai góc đối đỉnh** là hai góc mà mỗi cạnh của góc này là **tia đối** của một cạnh của góc kia.
 </div>
@@ -66,12 +70,20 @@ Trong xưởng cơ khí, một kỹ sư thiết kế khung nâng chữ X gồm h
 Từ hai đẳng thức trên, suy ra $\widehat{xOy} = \widehat{x'Oy'}$.
 </div>
 
+<figure style="text-align:center;margin:1.25rem 0;">
+  <img src="{{ '/public/images/chapter12/12_01_goc_doi_dinh.svg' | relative_url }}" alt="Hai đường thẳng xx' và yy' cắt nhau tại O tạo hai cặp góc đối đỉnh 52 độ và 128 độ" style="max-width:420px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 3 (Tia phân giác của một góc).** **Tia phân giác** của một góc là tia nằm giữa hai cạnh của góc và tạo với hai cạnh ấy hai góc bằng nhau.
 
 Nếu $Oz$ là tia phân giác của $\widehat{xOy}$ thì:
 $$\widehat{xOz} = \widehat{zOy} = \frac{1}{2}\widehat{xOy}.$$
 </div>
+
+<figure style="text-align:center;margin:1.25rem 0;">
+  <img src="{{ '/public/images/chapter12/12_01_tia_phan_giac.svg' | relative_url }}" alt="Tia phân giác Oz chia góc xOy thành hai góc bằng nhau" style="max-width:380px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-theorem" markdown="1">
 **Tính chất 2 (Tia phân giác của hai góc kề bù).** Hai tia phân giác của hai góc kề bù tạo thành một góc vuông ($90^\circ$).
@@ -84,6 +96,10 @@ $$\widehat{xOz} = \widehat{zOy} = \frac{1}{2}\widehat{xOy}.$$
 - Vì tia $Oy$ nằm giữa hai tia $Om$ và $On$ nên:
   $$\widehat{mOn} = \widehat{mOy} + \widehat{yOn} = \frac{1}{2}\left(\widehat{xOy} + \widehat{yOx'}\right) = \frac{1}{2} \cdot 180^\circ = 90^\circ.$$
 </div>
+
+<figure style="text-align:center;margin:1.25rem 0;">
+  <img src="{{ '/public/images/chapter12/12_01_phan_giac_ke_bu.svg' | relative_url }}" alt="Hai tia phân giác Om và On của hai góc kề bù tạo góc vuông 90 độ" style="max-width:420px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 Bảng dưới đây giúp phân biệt nhanh bốn loại quan hệ góc thường gặp:
 

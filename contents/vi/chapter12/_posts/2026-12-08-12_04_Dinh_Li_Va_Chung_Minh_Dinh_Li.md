@@ -83,6 +83,10 @@ Mỗi định lí thường được phát biểu dưới dạng *"Nếu $A$ th�
 - Vậy $c \perp b$ (theo định nghĩa hai đường thẳng vuông góc).
 </div>
 
+<figure style="text-align:center;margin:1.25rem 0;">
+  <img src="{{ '/public/images/chapter12/12_04_dinh_li_vuong_goc.svg' | relative_url }}" alt="Định lí 2: nếu a song song b và c vuông góc a thì c vuông góc b" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="content-box warning-box textbook-block" markdown="1">
 **Lỗi sai thường gặp khi viết chứng minh.**
 
@@ -133,6 +137,10 @@ Mỗi định lí thường được phát biểu dưới dạng *"Nếu $A$ th�
   - Hai góc $\widehat{A_2}$ và $\widehat{B_1}$ cùng bù với $\widehat{A_1}$ nên $\widehat{A_2} = \widehat{B_1}$ (theo Định lí 1).
   - Vì $\widehat{A_2}$ và $\widehat{B_1}$ là hai góc đồng vị bằng nhau nên $a \parallel b$ (theo dấu hiệu nhận biết hai đường thẳng song song).
 </div>
+
+<figure style="text-align:center;margin:1.25rem 0;">
+  <img src="{{ '/public/images/chapter12/12_04_dinh_li_dong_vi.svg' | relative_url }}" alt="Chứng minh dấu hiệu trong cùng phía bù nhau thông qua góc đồng vị A2 và B1" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 4 (Phát hiện lỗ hổng trong một bài chứng minh).** Một bạn chứng minh khẳng định *"Hai góc bằng nhau thì đối đỉnh"* như sau: *"Xét $\widehat{xOz} = \widehat{zOy} = 45^\circ$ (do $Oz$ là tia phân giác của $\widehat{xOy} = 90^\circ$). Vì chúng chung đỉnh $O$ và bằng nhau nên đối đỉnh."* Hãy chỉ ra lỗi sai của lập luận này.
