@@ -48,6 +48,10 @@ Từ trực giác này, ta cũng hiểu ngay thế nào là **ba điểm thẳng
 **Tiên đề (Đường thẳng đi qua hai điểm).** Có **một và chỉ một** đường thẳng đi qua hai điểm phân biệt $A$ và $B$ cho trước. Ta gọi đường thẳng đó là đường thẳng $AB$ (hoặc đường thẳng $BA$).
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter06/06_01_diem_duong_thang.svg' | relative_url }}" alt="Ba điểm thẳng hàng trên đường thẳng d" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 Khi xét mối quan hệ giữa một điểm và một đường thẳng $d$:
 - Nếu điểm $A$ nằm trên đường thẳng $d$, ta nói điểm $A$ **thuộc** đường thẳng $d$ (hoặc đường thẳng $d$ đi qua $A$), kí hiệu là $A \in d$.
 - Nếu điểm $B$ không nằm trên đường thẳng $d$, ta nói điểm $B$ **không thuộc** đường thẳng $d$ (hoặc đường thẳng $d$ không đi qua $B$), kí hiệu là $B \notin d$.

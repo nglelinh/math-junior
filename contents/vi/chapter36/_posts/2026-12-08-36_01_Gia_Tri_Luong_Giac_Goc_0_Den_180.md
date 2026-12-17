@@ -55,6 +55,10 @@ Bảng giá trị lượng giác của các góc đặc biệt từ $0^\circ$ đ
 $$\sin\alpha = y_0, \qquad \cos\alpha = x_0, \qquad \tan\alpha = \dfrac{y_0}{x_0}\; (\alpha \neq 90^\circ), \qquad \cot\alpha = \dfrac{x_0}{y_0}\; (\alpha \neq 0^\circ, 180^\circ).$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter36/36_01_nua_duong_tron_don_vi.svg' | relative_url }}" alt="Nửa đường tròn đơn vị xác định sin và cos" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Tính chất 1 (Hai góc bù nhau).** Với mọi góc $\alpha$ ($0^\circ \le \alpha \le 180^\circ$):
 

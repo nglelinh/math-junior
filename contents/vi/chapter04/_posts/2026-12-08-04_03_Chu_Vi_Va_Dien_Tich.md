@@ -61,6 +61,10 @@ Video minh họa trực quan (50 giây) bài toán $24\text{ m}$ lưới rào c�
 - **Diện tích** ($S$) đo phần bề mặt nằm bên trong đường bao, tương ứng với số ô vuông đơn vị phủ kín hình đó (đơn vị diện tích: $\text{mm}^2, \text{cm}^2, \text{m}^2, \dots$).
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter04/04_03_dien_tich_hbh_thang.svg' | relative_url }}" alt="Công thức diện tích hình bình hành và hình thang" style="max-width:450px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Quy tắc 1 (Bảng công thức chu vi và diện tích).**
 

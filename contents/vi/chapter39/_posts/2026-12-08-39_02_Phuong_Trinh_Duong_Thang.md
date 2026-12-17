@@ -56,6 +56,10 @@ Vì VTCP $\vec{u}$ song song với $\Delta$ còn VTPT $\vec{n}$ vuông góc vớ
 $$\begin{cases} x = x_0 + u_1 t \\ y = y_0 + u_2 t \end{cases} \quad (t \in \mathbb{R}).$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter39/39_02_duong_thang_oxy.svg' | relative_url }}" alt="Đường thẳng d trong Oxy với vector pháp tuyến n và chỉ phương u" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 2 (VTPT và Phương trình tổng quát).** Vector $\vec{n} = (a; b) \neq \vec{0}$ có giá **vuông góc** với đường thẳng $\Delta$ gọi là **vector pháp tuyến (VTPT)** của $\Delta$.
 

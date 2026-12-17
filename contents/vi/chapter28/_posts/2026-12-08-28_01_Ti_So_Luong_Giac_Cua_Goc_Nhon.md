@@ -69,6 +69,10 @@ Cho góc nhọn $\alpha$ ($0^\circ < \alpha < 90^\circ$). Dựng một tam giác
   $$\cot\alpha = \dfrac{\text{Cạnh kề}}{\text{Cạnh đối}}.$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter28/28_01_ti_so_luong_giac.svg' | relative_url }}" alt="Tỉ số lượng giác của góc nhọn alpha" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Định lí 1 (Tỉ số lượng giác của hai góc phụ nhau).**
 Nếu hai góc nhọn $\alpha$ và $\beta$ phụ nhau ($\alpha + \beta = 90^\circ$) thì:

@@ -57,6 +57,10 @@ $$a^2 = b^2 + c^2 - 2bc\cos A, \qquad b^2 = a^2 + c^2 - 2ac\cos B, \qquad c^2 = 
 $$\cos A = \dfrac{b^2 + c^2 - a^2}{2bc}, \qquad \cos B = \dfrac{a^2 + c^2 - b^2}{2ac}, \qquad \cos C = \dfrac{a^2 + b^2 - c^2}{2ab}.$$
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter36/36_02_cosin_sin.svg' | relative_url }}" alt="Định lí Cosin và Định lí Sin trong tam giác" style="max-width:410px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 <div class="textbook-theorem" markdown="1">
 **Định lí 2 (Định lí Sin).** Trong tam giác $ABC$ bất kì:
 

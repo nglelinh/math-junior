@@ -46,6 +46,10 @@ Còn khi muốn chia đôi một sợi dây hay một thanh gỗ thành hai ph�
 **Định nghĩa 1 (Đoạn thẳng).** **Đoạn thẳng $AB$** là hình gồm điểm $A$, điểm $B$ và tất cả các điểm nằm giữa $A$ và $B$. Hai điểm $A$ và $B$ gọi là hai **mút** (hay **đầu mút**) của đoạn thẳng $AB$.
 </div>
 
+<figure style="text-align:center;margin:1.1rem 0;">
+  <img src="{{ '/public/images/chapter06/06_02_trung_diem.svg' | relative_url }}" alt="Trung điểm M của đoạn thẳng AB" style="max-width:400px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;">
+</figure>
+
 Mỗi đoạn thẳng có một **độ dài**. Độ dài đoạn thẳng là một số lớn hơn $0$ (khi hai đầu mút trùng nhau, độ dài bằng $0$). Ta thường dùng cùng kí hiệu $AB$ để chỉ đoạn thẳng $AB$ hoặc độ dài của nó (chẳng hạn viết $AB = 5\text{ cm}$).
 
 Để so sánh hai đoạn thẳng $AB$ và $CD$, ta so sánh độ dài của chúng:
