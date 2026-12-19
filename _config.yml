@@ -106,6 +106,9 @@ mezon_login:
   auth_base: ""
   public_paths: ["/", "/index.html", "/404.html"]
 
+  # Option B SEO: keep chapter/index/issue/grade pages public while gating individual lessons/articles/exams.
+  public_chapters: true
+  public_layouts: ["thtt_index", "thtt_issue"]
 include:
   - _routes.json
   - _redirects
