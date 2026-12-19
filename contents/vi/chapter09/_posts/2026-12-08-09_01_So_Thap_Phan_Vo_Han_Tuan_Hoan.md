@@ -33,7 +33,7 @@ Nhóm thứ nhất tính ngay được mỗi đoạn dài $\dfrac{1}{8}\text{ m}
 
 ## Trực giác và Khám phá
 
-Để hiểu *vì sao* phép chia hai số nguyên chỉ có thể xảy ra đúng hai kịch bản — hoặc dừng lại, hoặc lặp lại theo chu kì — hãy quan sát cơ chế của phép chia dài.
+Để hiểu *vì sao* phép chia hai số nguyên chỉ có thể xảy ra đúng hai trường hợp — hoặc dừng lại, hoặc lặp lại theo chu kì — hãy quan sát cơ chế của phép chia dài.
 
 Giả sử ta chia tử số nguyên cho mẫu số nguyên dương $b$. Ở mỗi bước chia, **số dư** luôn nhỏ hơn $b$, tức là chỉ có thể nhận một trong $b$ giá trị: $0, 1, 2, \ldots, b - 1$.
 - Nếu tại một bước nào đó số dư bằng $0$, phép chia kết thúc ngay: ta nhận được **số thập phân hữu hạn**.
