@@ -299,8 +299,6 @@ $$\begin{aligned}
 &\iff (x+y)^2(xy - 4)^2 \ge 0 \quad (***).
 \end{aligned}$$
 
-*(Ghi chú số hóa: Bản scan nguồn của Số 528 bị khuyết trang 30, chứa phần kết luận Bài T9/524, toàn bộ Bài T10/524 và phần đề bài Bài T11/524.)*
-
 ---
 
 ## Bài T11/524 *(phần lời giải trên trang 31)*

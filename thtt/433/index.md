@@ -35,5 +35,5 @@ summary: "Số 7 năm 2013 (Năm thứ 50) — Gặp mặt cộng tác viên nh�
 ## Tòa soạn & Thông tin xuất bản
 
 - **Cơ quan chủ quản:** Nhà xuất bản Giáo dục Việt Nam &middot; Bộ Giáo dục và Đào tạo
-- **Định kỳ:** Tạp chí ra hàng tháng — Số 7 (433) năm 2013, Năm thứ 50 (Xuất bản từ 1964; bản số hóa gồm 30 trang: Bìa 1 và trang nội dung 1–29)
+- **Định kỳ:** Tạp chí ra hàng tháng — Số 7 (433) năm 2013, Năm thứ 50 (Xuất bản từ 1964)
 - **Trụ sở tòa soạn:** 187B Giảng Võ, Hà Nội (ĐT Biên tập: (04) 35121607 &ndash; ĐT–Fax Phát hành, Trị sự: (04) 35121606 &ndash; Email: toanhoctuoitrevietnam@gmail.com &ndash; Website: http://www.nxbgd.vn/toanhoctuoitre)

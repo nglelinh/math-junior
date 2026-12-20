@@ -78,8 +78,6 @@ Vậy PT $(1)$ có nghiệm duy nhất $x = 5$.
 Giải phương trình:
 $$\sqrt{3x^2-7x+5} - \sqrt{x^2+2} = \sqrt{3x^2-5x+1} - \sqrt{x^2-x+4} \qquad (1)$$
 
-*(Lưu ý: Bản scan gốc của THTT số 483 bị thiếu trang 2 — chứa lời giải Thí dụ 5 cùng các Thí dụ 6–10 — do trùng lặp trang 47. Phần tiếp theo dưới đây tiếp nối từ đầu trang 3.)*
-
 Ta có:
 $$\begin{aligned}
 (2) &\Leftrightarrow 4\left(\frac{1}{\sqrt{x+2}+1}-\frac{1}{3}\right) - 3\left(\frac{1}{\sqrt{22-3x}+5}-\frac{1}{9}\right) - (x-2) = 0 \\

@@ -47,4 +47,3 @@ summary: "Tạp chí ra hằng tháng, Năm thứ 57 (Số 516, tháng 6/2020) �
 - **Điện thoại:** Biên tập: `(024) 35121607` &middot; ĐT–Fax Phát hành, Trị sự: `(024) 35121606`
 - **Email:** `toanhoctuoitrevietnam@gmail.com` &middot; **Website:** `http://www.nxbgd.vn/toanhoctuoitre`
 - **ISSN:** `0866-8035` &middot; **Chỉ số:** `12884` &middot; **Mã số:** `8BT6M0` &middot; **Giấy phép XB:** số `510/GP-BTTTT` cấp ngày 13/4/2010 &middot; **In tại:** Xí nghiệp Bản đồ 1 – BQP &middot; **Giá bìa:** 15.000 đồng
-- **Ghi chú bản số hóa:** Trọn vẹn 52 trang gồm Bìa 1 (tượng đài nhà toán học lỗi lạc Al-Khorezmi 783–850), Bìa 2 (giới thiệu bộ sách *Tài liệu chuyên Toán THCS* 8 cuốn của NXBGDVN), nội dung Tr. 1–48 (kèm Mục lục & Ban biên tập), Bìa 3 (giới thiệu nền tảng sách giáo khoa điện tử *Hành trang số* và *Tập huấn* của NXBGDVN) và Bìa 4 (giới thiệu Bộ đóng tập Tạp chí Toán học và Tuổi trẻ hằng năm 2010–2019).

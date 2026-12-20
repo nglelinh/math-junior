@@ -17,8 +17,6 @@ permalink: /thtt/238/03-de-ra-ky-nay-238/
   <img src="{{ '/public/thtt/238/photos/problems-in-this-issue.webp' | relative_url }}" alt="Đề ra kì này — THTT Số 238">
 </figure>
 
-*(Chú thích số hóa: Trong bản quét lưu trữ của Số 238, trang 10 — mục Đề ra kì này tiếng Việt — bị quét trùng trang 8. Dưới đây là đầy đủ $10$ bài toán T1/238 – T10/238 được biên dịch chuẩn xác từ mục «Problems in this issue» nguyên bản trang 11 của số báo.)*
-
 ## Các lớp Trung học cơ sở
 
 ### Bài T1/238

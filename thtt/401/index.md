@@ -36,8 +36,6 @@ summary: "Số 11 năm 2010 (Năm thứ 47) — gồm Dành cho Trung học cơ 
 - **Bìa 4** — [Nhà xuất bản Giáo dục Việt Nam chung tay cùng miền Trung "vượt lũ"]({{ '/thtt/401/14-nxbgd-viet-nam-chung-tay-cung-mien-trung-vuot-lu/' | relative_url }}) *(Bạch Kim, Bìa 4)*
 {% endunless %}
 
-> **Ghi chú bản lưu trữ:** Bản số hóa gồm 30 trang (Bìa 1, tr. 1–27, tr. 32 và Bìa 4); các trang 28–31 trong bản in gốc (*Kết quả Cuộc thi giải Toán và Vật lí trên Tạp chí Toán học và Tuổi trẻ năm học 2009 – 2010*) không có trong bản nguồn.
-
 ## Tòa soạn & Thông tin xuất bản
 
 - **Cơ quan chủ quản:** Bộ Giáo dục và Đào tạo &middot; Nhà xuất bản Giáo dục Việt Nam

@@ -46,4 +46,3 @@ summary: "Tạp chí ra hằng tháng, Năm thứ 57 (Số 522, tháng 12/2020) 
 - **Điện thoại:** Biên tập: `(024) 35121607` &middot; Phát hành: `(024) 35142649`, `(024) 35682701` &middot; ĐT–Fax Hành chính: `(024) 35121606`
 - **Email:** `toanhoctuoitrevietnam@gmail.com`
 - **ISSN:** `2734-9284` &middot; **Giấy phép XB:** số `534/GP-BTTTT` cấp ngày 19/11/2020 &middot; **Mã số:** `8BT12M0` &middot; **In tại:** Xí nghiệp Bản đồ 1 – BQP &middot; **Giá bìa:** 15.000 đồng
-- **Ghi chú bản số hóa:** Bản scan 54 trang gồm Bìa 1 (nhà toán học Ba Lan Wacław Sierpiński 1882–1969, Tam giác Sierpiński và Tấm thảm Sierpiński), Bìa 2 (giới thiệu bộ sách *Tài liệu chuyên Toán THCS*), nội dung Tr. 1–48 (kèm Mục lục & Ban biên tập, cộng 2 trang phụ từ số 521 gồm Đề thi chuyên Bắc Ninh 2020–2021 và trang 47 số 521), Bìa 3 (giới thiệu bộ đóng tập THTT hàng năm 2010–2019) và Bìa 4 (NXBGDVN đảm bảo đủ sách giáo khoa phục vụ năm học 2020–2021).

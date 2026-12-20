@@ -93,8 +93,6 @@ Mặt khác, $\widehat{DAC} = \widehat{ACB} = 60^\circ$ nên $AD$ là tiếp tuy
 
 Gọi $H'$ là giao điểm thứ hai của đường tròn $(AME)$ với $EF$, ta có $\widehat{MH'E} = \widehat{MAB} = \widehat{MCF} \Rightarrow$ tứ giác $MCFH'$ nội tiếp. Mặt khác, $\widehat{ACM} = \widehat{CFM}$ nên $AC$ là tiếp tuyến của đường tròn $(MCF)$; ...
 
-> *Lưu ý về bản lưu trữ:* Trang 25 của bản in gốc (gồm phần cuối lời giải Bài T4/519, lời giải Bài T5/519 và Bài T6/519) bị thiếu trong bản quét lưu trữ (thay thế nhầm bằng trang 22 của Số 519). Phần nhận xét Bài T6/519 ở đầu trang 26 cho biết đây là bài toán giải hệ phương trình chứa căn thức, thường đặt ẩn phụ để chuyển về phương trình không còn chứa căn thức (nhiều bạn đọc tại Hà Nội, Quảng Bình, Thừa Thiên Huế, Quảng Nam, Đồng Tháp, Phú Yên, Bình Định có lời giải tốt — **Phạm Thị Bạch Ngọc**).
-
 ## Bài T7/519
 
 *Cho hàm số $f(x) = x^2 - x + 1$. Đặt $f_1(x) = f(x)$ và $f_n(x) = f(f_{n-1}(x))$, $\forall n \ge 2$ và $n$ là số nguyên dương. Tìm hệ số của $x^2$ trong khai triển thành đa thức của $f_{2021}(x)$.*

@@ -13,8 +13,6 @@ lang: vi
 permalink: /thtt/363/05-hoi-thao-vai-tro-sach-bao-toan-doi-moi-phuong-phap-day-hoc/
 ---
 
-*Ghi chú số hóa: Bản lưu trữ gốc của số 363 bị thiếu trang Bìa 2 (phần mở đầu bài viết). Dưới đây là phần tiếp theo được in ở trang 6 của tạp chí.*
-
 Các ý kiến tiếp theo của các thầy giáo Nguyễn Đức Tấn, Nguyễn Trọng Tuấn xoay quanh vấn đề ý nghĩa của tạp chí Toán học và Tuổi trẻ trong việc hình thành niềm say mê toán học, dẫn dắt các học sinh phổ thông học và làm toán dựa trên việc giải toán và tham khảo các bài viết hết sức tâm huyết của các thầy cô giáo, của các nhà toán học và các nhà nghiên cứu giáo dục.
 
 Phần giới thiệu sách của công ti Cổ phần đầu tư và phát triển giáo dục Phương Nam cho thấy sự quan tâm sâu sắc của xã hội đến thị trường sản phẩm giáo dục. Một sự cạnh tranh lành mạnh trong thị trường này dẫn đến sự đa dạng về sản phẩm, sự phong phú đầy tính sáng tạo của các sản phẩm giáo dục. Điều này chỉ có lợi cho người sử dụng sản phẩm.

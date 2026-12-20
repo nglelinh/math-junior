@@ -53,8 +53,6 @@ Bảng sau đây liệt kê các bộ ba Pythagore $(a, b, c)$ sao cho $a \le 10
 | $(61, 60, 11)$ | $(65, 56, 33)$ | $(65, 63, 16)$ | $(73, 55, 48)$ |
 | $(85, 84, 13)$ | $(85, 77, 36)$ | $(81, 80, 39)$ | $(97, 72, 65)$ |
 
-*(Ghi chú số hóa: Bảng giữ nguyên theo bản in; trong đó $(13, 12, 5)$ và $(89, 80, 39)$ là các bộ ba Pythagore tương ứng.)*
-
 Nhà toán học Hy Lạp *Diophantus* ở Alexandria (khoảng $325 - 409$) trong tác phẩm *Số học* của mình đã nghiên cứu phương trình Pythagore. Trong bài toán 8 của sách, khi bình luận về bài toán này, nhà toán học Pháp *Pierre Fermat* ($1601 - 1665$) viết những suy nghĩ của mình xung quanh bài toán đó vào lề cuốn sách như sau:
 
 > "Trái lại, không thể chia một lập phương thành tổng hai lập phương, một lũy thừa bậc 4 thành tổng hai lũy thừa bậc 4, một cách tổng quát, một lũy thừa bất kỳ thành tổng của hai lũy thừa cùng bậc. Tôi đã phát minh ra một phép chứng minh tuyệt diệu (của định lí tổng quát này), nhưng lề này nhỏ quá không thể ghi ra được."

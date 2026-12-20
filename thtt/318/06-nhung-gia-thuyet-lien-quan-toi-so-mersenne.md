@@ -68,8 +68,6 @@ Sau đây là **bảng tất cả các số nguyên tố Mersenne** $M_p = 2^p -
 | 38 | 6972593 | 2098960 | 1999 | Hajratwala, Woltman, Kurowski,... (GIMPS, PrimeNet) |
 | 39 | 13466917 | 4053946 | 2001 | Cameron, Woltman, Kurowski |
 
-*(Ghi chú số hóa: Trong bản in gốc, dòng 16 in nhầm số chữ số của $M_{2203}$ là 644 và dòng 37 in nhầm năm là 1988; bản số hóa giữ chuẩn toán học là 664 và 1998.)*
-
 ---
 
 Sau đây là một số bài toán hóc búa liên quan tới số Mersenne mà vẫn chưa có ai giải quyết được (cho tới giữa năm 2003):

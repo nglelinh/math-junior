@@ -41,7 +41,7 @@ summary: "Số 2 năm 2018 (Năm thứ 55 — Số Xuân Mậu Tuất). Gồm D�
 ## Tòa soạn & Thông tin xuất bản
 
 - **Cơ quan chủ quản:** Bộ Giáo dục và Đào tạo &middot; Nhà xuất bản Giáo dục Việt Nam
-- **Định kỳ:** Tạp chí ra hàng tháng — Số 2 (488) năm 2018, Năm thứ 55 (Xuất bản từ 1964; bản số hóa gồm 52 trang: Bìa 1, Bìa 2, 48 trang nội dung, Bìa 3 và Bìa 4)
+- **Định kỳ:** Tạp chí ra hàng tháng — Số 2 (488) năm 2018, Năm thứ 55 (Xuất bản từ 1964)
 - **Ban Cố vấn Khoa học:** GS.TSKH. Trần Văn Nhung, TS. Nguyễn Văn Vọng, GS. Đoàn Quỳnh, PGS.TS. Trần Văn Hạo
 - **Chịu trách nhiệm xuất bản:** Chủ tịch Hội đồng Thành viên NXBGD Việt Nam: Nguyễn Đức Thái &middot; **Tổng Giám đốc NXBGD Việt Nam:** Hoàng Lê Bách &middot; **Phó Tổng Giám đốc kiêm Tổng biên tập NXBGD Việt Nam:** Phan Xuân Thành
 - **Hội đồng Biên tập:** Tổng biên tập: TS. Trần Hữu Nam &middot; Thư kí Tòa soạn: ThS. Hồ Quang Vinh

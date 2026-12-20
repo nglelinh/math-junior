@@ -234,4 +234,4 @@ $$r'(i) = \frac{\cos i}{n\cos r} = \frac{\cos i}{\sqrt{n^2 - \sin^2 i}} = \frac{
 
 Giải phương trình thu được $\sin i = \sqrt{\dfrac{97}{99}} \Rightarrow i = \arcsin\left(\sqrt{\dfrac{97}{99}}\right) \approx 81^\circ 49' 43{,}18''$.
 
-*(Các danh sách dài tên học sinh giải tốt đã được rút gọn theo quy ước số hóa.)*
+**

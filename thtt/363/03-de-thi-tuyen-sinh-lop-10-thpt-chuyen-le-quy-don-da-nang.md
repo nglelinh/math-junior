@@ -13,8 +13,6 @@ lang: vi
 permalink: /thtt/363/03-de-thi-tuyen-sinh-lop-10-thpt-chuyen-le-quy-don-da-nang/
 ---
 
-*Ghi chú số hóa: Bản lưu trữ gốc của số 363 bị thiếu trang 4 (chứa phần mở đầu đề thi từ Bài 1 đến Bài 8). Dưới đây là phần tiếp theo được in ở trang 12 của tạp chí.*
-
 **Bài 9.** *(2 điểm).* Cho $m, n, p, q \in \mathbb{Z}$; $n > 0, q > 0$ và $\dfrac{m}{n} < \dfrac{p}{q}$.
 
 a) Chứng minh rằng

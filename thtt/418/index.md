@@ -38,7 +38,7 @@ summary: "Số 4 năm 2012 (Năm thứ 49) — Kỉ niệm ngày Giải phóng m
 ## Tòa soạn & Thông tin xuất bản
 
 - **Cơ quan chủ quản:** Bộ Giáo dục và Đào tạo &middot; Nhà xuất bản Giáo dục Việt Nam
-- **Định kỳ:** Tạp chí ra hàng tháng — Số 4 (418) năm 2012, Năm thứ 49 (bản số hóa gồm 35 trang: Bìa 1, 32 trang nội dung, Bìa 3 và Bìa 4)
+- **Định kỳ:** Tạp chí ra hàng tháng — Số 4 (418) năm 2012, Năm thứ 49
 - **Ảnh Bìa 1:** Cảnh đẹp Quảng trường Trụ sở UBND TP. Hồ Chí Minh (Nguồn: www.google.com)
 - **Ban Cố vấn Khoa học:** GS.TSKH. Nguyễn Cảnh Toàn, GS.TSKH. Trần Văn Nhung, TS. Nguyễn Văn Vọng, GS. Đoàn Quỳnh, PGS.TS. Trần Văn Hạo
 - **Chịu trách nhiệm xuất bản:** Chủ tịch Hội đồng Thành viên kiêm Tổng Giám đốc NXB Giáo dục Việt Nam: NGƯT. Ngô Trần Ái &middot; **Phó Tổng Giám đốc kiêm Tổng biên tập NXB Giáo dục Việt Nam:** TS. Nguyễn Quý Thao

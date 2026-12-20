@@ -72,4 +72,3 @@ $$\begin{cases} a = c = \alpha \\ b = \beta/4 \\ a + b + c = 3 \end{cases} \Righ
 
 Mặt khác để biểu diễn vế phải của $(*)$ theo $a + b + c$, thì các hệ số $3\alpha^2$, $3 \times 4\beta^2$, $3\alpha^2$ phải bằng nhau, lúc đó $\alpha, \beta$ phải thỏa mãn...
 
-*(Ghi chú số hóa: Trong bản lưu trữ ảnh quét của THTT số 325, trang 2 gốc bị quét lặp trang 27 nên phần tiếp theo của bài viết ở trang 2 hiện chưa có trong nguồn số hóa.)*

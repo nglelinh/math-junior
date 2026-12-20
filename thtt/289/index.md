@@ -35,7 +35,6 @@ summary: "Số 7 năm 2001 (Năm thứ 38) — gồm chuyên mục Dành cho Tru
 - **Giải trí toán học** — [Giải trí toán học & Cuộc thi Vui hè 2001 — Đề thi vòng thứ hai]({{ '/thtt/289/13-giai-tri-toan-hoc-va-cuoc-thi-vui-he-2001/' | relative_url }}) *(Ngọc Mai, Bìa 3 & tr. 21)*
 - **Bìa 4** — [Chúc mừng GS. Nguyễn Thúc Hào thượng thọ 90]({{ '/thtt/289/14-chuc-mung-gs-nguyen-thuc-hao-thuong-tho-90/' | relative_url }}) *(Bìa 4 & tr. 23)*
 
-*(Lưu ý lưu trữ: Trong bản quét gốc của số 289, trang Bìa 2 «Toán học muôn màu — Đong ít lần nhất» bị trùng lặp với trang Bìa 3 nên không có nội dung Bìa 2 trong bản số hóa này.)*
 {% endunless %}
 
 ## Tòa soạn & Thông tin xuất bản

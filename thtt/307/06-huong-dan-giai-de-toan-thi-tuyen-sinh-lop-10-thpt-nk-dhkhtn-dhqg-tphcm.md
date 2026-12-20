@@ -13,8 +13,6 @@ lang: vi
 permalink: /thtt/307/06-huong-dan-giai-de-toan-thi-tuyen-sinh-lop-10-thpt-nk-dhkhtn-dhqg-tphcm/
 ---
 
-*Ghi chú số hóa:* Trang 8 của bản in gốc (phần đầu hướng dẫn giải từ Câu I đến đầu Câu VI) bị thiếu trong bản quét lưu trữ (bị trùng trang 17). Dưới đây là toàn bộ nội dung trang 9 (phần cuối Câu VI đến Câu X).
-
 **Câu VI.** *(phần cuối)*
 $$\iff \begin{cases} a \ne 0 \\ \Delta > 0 \\ S > 0 \\ P \ge 0 \end{cases} \iff -\frac{5}{4} < m \le -1.$$
 

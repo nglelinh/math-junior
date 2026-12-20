@@ -39,7 +39,7 @@ summary: "Số 11 năm 2009 (Năm thứ 46) — gồm Thư chúc mừng nhân d�
 ## Tòa soạn & Thông tin xuất bản
 
 - **Cơ quan chủ quản:** Bộ Giáo dục và Đào tạo &middot; Nhà xuất bản Giáo dục Việt Nam
-- **Định kỳ:** Tạp chí ra hàng tháng — Số 11 (389) năm 2009, Năm thứ 46 (34 trang trong bản số hóa)
+- **Định kỳ:** Tạp chí ra hàng tháng — Số 11 (389) năm 2009, Năm thứ 46
 - **Ban Cố vấn Khoa học:** GS.TSKH. Nguyễn Cảnh Toàn, GS.TSKH. Trần Văn Nhung, TS. Nguyễn Văn Vọng, GS. Đoàn Quỳnh, PGS.TS. Trần Văn Hạo
 - **Chịu trách nhiệm xuất bản:** Chủ tịch Hội đồng Quản trị kiêm Tổng Giám đốc NXB Giáo dục Việt Nam: Ngô Trần Ái &middot; **Phó Tổng Giám đốc kiêm Tổng biên tập NXB Giáo dục Việt Nam:** Nguyễn Quý Thao
 - **Hội đồng Biên tập:** TS. Trần Đình Châu, ThS. Nguyễn Anh Dũng, TS. Trần Nam Dũng, TS. Nguyễn Minh Đức, TS. Nguyễn Minh Hà, TS. Nguyễn Việt Hải, PGS.TS. Lê Quốc Hán, ThS. Phạm Văn Hùng, PGS.TS. Vũ Thanh Khiết, GS.TSKH. Nguyễn Văn Mậu, Ông Nguyễn Khắc Minh, TS. Trần Hữu Nam, PGS.TS. Nguyễn Đăng Phất, PGS.TS. Tạ Duy Phượng, ThS. Nguyễn Thế Thạch, GS.TSKH. Đặng Hùng Thắng, ThS. Vũ Kim Thủy, PGS.TS. Vũ Dương Thụy, GS.TSKH. Ngô Việt Trung

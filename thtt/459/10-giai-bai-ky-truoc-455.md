@@ -113,7 +113,6 @@ Vậy hệ có nghiệm duy nhất $(x; y; z) = (2; 2; 2)$. $\blacksquare$
 
 *Nhận xét:* Tuyên dương các bạn có lời giải chặt chẽ ở Nam Định, Hà Nội, Hải Dương, Yên Bái, Hà Tĩnh, Bình Thuận, Cà Mau, Bình Phước, Vĩnh Long. *(Trần Hữu Nam)*
 
-
 ## Bài T7/455
 
 *Bài toán:* Cho $\triangle ABC$ có độ dài các cạnh $a, b, c$ và ba đường trung tuyến tương ứng $m_a, m_b, m_c$. Chứng minh bất đẳng thức $(a^2 + b^2 + c^2)\left(\dfrac{1}{a} + \dfrac{1}{b} + \dfrac{1}{c}\right) \ge 2\sqrt{3}(m_a + m_b + m_c)$.
@@ -204,7 +203,6 @@ Cuối cùng, do $BFXM$ nội tiếp, $EQ \parallel IM$ và $IM = IE = IF$, ta t
 $$\widehat{FXB} = \widehat{FMB} = \widehat{MEQ} = \widehat{EMI} = \widehat{IEM} = \widehat{IEX} + \widehat{MEX} = \widehat{FEX} + \widehat{BCX}. \tag{3}$$
 
 Từ (1), (2), (3) suy ra hai đường tròn $(AEF)$ và $(T)$ tiếp xúc nhau tại $X$. *(Phụ trách: Nguyễn Minh Hà.)* $\blacksquare$
-
 
 ## Bài L1/455
 

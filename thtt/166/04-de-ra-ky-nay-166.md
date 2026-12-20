@@ -16,8 +16,6 @@ permalink: /thtt/166/04-de-ra-ky-nay-166/
   <figcaption>Tiêu đề chuyên mục Đề ra kỳ này (THTT Số 166, tr. 11)</figcaption>
 </figure>
 
-*(Ghi chú số hóa: Trong bản in gốc của Số 166, các bài toán mục «Đề ra kỳ này» được in số hiệu `/167` ở các bài 1, 2, 4–12 và `/166` ở bài 3; chúng tôi giữ nguyên số hiệu theo bản in gốc để tiện tra cứu.)*
-
 ## Lớp cuối cấp PTCS
 
 **Bài 1/167.** Ghi lên bảng các số $1, 2, 3, \dots, 1987, 1988, 1989$. Sau đó xóa đi một số số và thay vào đó ta ghi số dư của phép chia tổng các số vừa xóa cho $25$. Sau một số lần làm như vậy trên bảng còn lại hai số. Biết rằng một trong hai số đó là $1964$. Hãy tìm số kia.

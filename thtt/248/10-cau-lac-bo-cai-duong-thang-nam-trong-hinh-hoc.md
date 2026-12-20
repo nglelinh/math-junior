@@ -27,4 +27,3 @@ Bài thơ *«Cái đường thẳng nằm trong hình học»* (sáng tác năm 
 
 Tác phẩm gồm 10 khổ thơ tự do giàu hình ảnh, mượn khái niệm *đường thẳng* trừu tượng trong hình học — từ Ơ-cơ-lit đến Lô-ba-sép-xki — để gửi gắm suy tư về sự trung thực, thẳng thắn, khát vọng vươn xa và tình bạn, tình người bền chặt nối liền quá khứ với tương lai trong đời sống và chiến đấu.
 
-*(Ghi chú số hóa: Toàn văn tác phẩm văn học được lưu tại Bìa 3 bản in gốc của số báo.)*

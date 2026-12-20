@@ -183,7 +183,6 @@ Những sự khác nhau về kết quả ở các đẳng thức trên là *tấ
 - **Trong không gian:**
   - Hai đường thẳng cùng vuông góc với đường thẳng thứ ba thì có thể không song song với nhau.
   - Hai mặt phẳng cùng vuông góc với mặt phẳng thứ ba thì có thể không song song với nhau.
-  - *(Ghi chú số hóa: Dòng cuối góc dưới bên phải trang 3 ở bản in gốc bị khuất mép giấy về tính chất giao điểm trong không gian.)*
 
 ---
 

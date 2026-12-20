@@ -38,7 +38,7 @@ summary: "Số 12 năm 2013 (Năm thứ 50). Gồm Dành cho THCS «Một số d
 ## Tòa soạn & Thông tin xuất bản
 
 - **Cơ quan chủ quản:** Bộ Giáo dục và Đào tạo &middot; Nhà xuất bản Giáo dục Việt Nam
-- **Định kỳ:** Tạp chí ra hàng tháng — Số 12 (438) năm 2013, Năm thứ 50 (Xuất bản từ 1964; bản số hóa gồm 34 trang: Bìa 1, 32 trang nội dung và Bìa 4)
+- **Định kỳ:** Tạp chí ra hàng tháng — Số 12 (438) năm 2013, Năm thứ 50 (Xuất bản từ 1964)
 - **Ảnh bìa 1:** Sinh viên trường Cao đẳng Sư phạm Hà Giang
 - **Ban Cố vấn Khoa học:** GS.TSKH. Nguyễn Cảnh Toàn, GS.TSKH. Trần Văn Nhung, TS. Nguyễn Văn Vọng, GS. Đoàn Quỳnh, PGS.TS. Trần Văn Hạo
 - **Chịu trách nhiệm xuất bản:** Chủ tịch Hội đồng Thành viên kiêm Tổng Giám đốc NXB Giáo dục Việt Nam: NGƯT. Ngô Trần Ái &middot; **Phó Tổng Giám đốc kiêm Tổng biên tập NXB Giáo dục Việt Nam:** GS.TS. Vũ Văn Hùng

@@ -9,7 +9,7 @@ pages: 52
 cover: /public/thtt/538/photos/cover.webp
 lang: vi
 permalink: /thtt/538/
-summary: "Tạp chí ra hằng tháng, Năm thứ 59 (Số 538, tháng 4/2022, 52 trang ảnh số hóa) với chuyên đề khai thác bài toán hình học TST Việt Nam 2015, hướng dẫn giải đề thi vào lớp 10 chuyên Bắc Giang 2021–2022 & đề thi chuyên Trần Phú (Hải Phòng) 2021–2022, phương trình chứa hàm hợp ôn thi THPT Quốc gia, phương pháp thế biến chứng minh bất đẳng thức, tổng quát một bài toán vectơ và ứng dụng, Đề ra kỳ 538 & Giải bài kỳ 534, Chứng minh Cauchy cho bài toán Basel, cùng các chuyên mục Tiếng Anh qua các bài toán, Nhiều cách giải, Du lịch thế giới và Sai lầm ở đâu?."
+summary: "Tạp chí ra hằng tháng, Năm thứ 59 (Số 538, tháng 4/2022) với chuyên đề khai thác bài toán hình học TST Việt Nam 2015, hướng dẫn giải đề thi vào lớp 10 chuyên Bắc Giang 2021–2022 & đề thi chuyên Trần Phú (Hải Phòng) 2021–2022, phương trình chứa hàm hợp ôn thi THPT Quốc gia, phương pháp thế biến chứng minh bất đẳng thức, tổng quát một bài toán vectơ và ứng dụng, Đề ra kỳ 538 & Giải bài kỳ 534, Chứng minh Cauchy cho bài toán Basel, cùng các chuyên mục Tiếng Anh qua các bài toán, Nhiều cách giải, Du lịch thế giới và Sai lầm ở đâu?."
 ---
 
 <figure class="thtt-fig thtt-cover">

@@ -58,4 +58,4 @@ Which of the following statements is true?
 - (D) A loaf of bread costs \\$0.60 less than a bottle of milk.
 - (E) A loaf of bread costs \\$1.40 less than a bottle of milk.
 
-**17.** Starting with the number $0$ on my calculator, ... *(Lưu ý: Bản quét PDF gốc bị thiếu trang 25 của tạp chí nên phần tiếp theo của câu 17 và các câu kế tiếp không có trong tư liệu nguồn.)*
+**17.** Starting with the number $0$ on my calculator, ...

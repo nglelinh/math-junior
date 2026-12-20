@@ -13,8 +13,6 @@ lang: vi
 permalink: /thtt/409/10-giai-bai-ky-truoc-405/
 ---
 
-*(Ghi chú: Bản scan gốc của số 409 bị khuyết trang 18 — chứa lời giải Bài T1/405 và phần đầu Bài T2/405. Dưới đây giữ trọn vẹn từ phần tiếp theo của Bài T2/405 trên trang 19 đến hết Bài L2/405 trên trang 26.)*
-
 ### Bài T2/405 *(tiếp từ trang 18)*
 
 $$\widehat{NAP} = \widehat{BAC} - \widehat{BAN} - \widehat{CAP} = 96^\circ - 18^\circ - 18^\circ = 60^\circ.$$

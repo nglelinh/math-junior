@@ -36,7 +36,7 @@ summary: "Số 7 năm 2015 (Năm thứ 52). Gồm Dành cho THCS «Một dấu h
 ## Tòa soạn & Thông tin xuất bản
 
 - **Cơ quan chủ quản:** Bộ Giáo dục và Đào tạo &middot; Nhà xuất bản Giáo dục Việt Nam
-- **Định kỳ:** Tạp chí ra hàng tháng — Số 7 (457) năm 2015, Năm thứ 52 (Xuất bản từ 1964; bản số hóa gồm 36 trang: Bìa 1, Bìa 2, 32 trang nội dung, Bìa 3 và Bìa 4)
+- **Định kỳ:** Tạp chí ra hàng tháng — Số 7 (457) năm 2015, Năm thứ 52 (Xuất bản từ 1964)
 - **Ban Cố vấn Khoa học:** GS.TSKH. Nguyễn Cảnh Toàn, GS.TSKH. Trần Văn Nhung, TS. Nguyễn Văn Vọng, GS. Đoàn Quỳnh, PGS.TS. Trần Văn Hạo
 - **Chịu trách nhiệm xuất bản:** Chủ tịch Hội đồng Thành viên NXB Giáo dục Việt Nam: Mạc Văn Thiện &middot; **Tổng Giám đốc kiêm Tổng biên tập NXB Giáo dục Việt Nam:** GS.TS. Vũ Văn Hùng
 - **Hội đồng Biên tập:** Tổng biên tập: TS. Trần Hữu Nam &middot; Thư kí Tòa soạn: ThS. Hồ Quang Vinh &middot; Các ủy viên: TS. Trần Đình Châu, ThS. Nguyễn Anh Dũng, TS. Trần Nam Dũng, TS. Nguyễn Minh Đức, TS. Nguyễn Minh Hà, TS. Nguyễn Việt Hải, PGS.TS. Lê Quốc Hán, ThS. Phạm Văn Hùng, PGS.TS. Vũ Thanh Khiết, GS.TSKH. Nguyễn Văn Mậu, Ông Nguyễn Khắc Minh, TS. Phạm Thị Bạch Ngọc, PGS.TS. Nguyễn Đăng Phất, PGS.TS. Tạ Duy Phượng, ThS. Nguyễn Thế Thạch, GS.TSKH. Đặng Hùng Thắng, PGS.TS. Phan Doãn Thoại, ThS. Vũ Kim Thủy, PGS.TS. Vũ Dương Thụy, GS.TSKH. Ngô Việt Trung

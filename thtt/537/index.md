@@ -9,7 +9,7 @@ pages: 53
 cover: /public/thtt/537/photos/cover.webp
 lang: vi
 permalink: /thtt/537/
-summary: "Tạp chí ra hằng tháng, Năm thứ 59 (Số 537, tháng 3/2022, 53 trang ảnh số hóa) với chuyên đề khai thác hằng đẳng thức bình phương giải phương trình vô tỷ, hướng dẫn giải đề thi vào lớp 10 chuyên Lê Quý Đôn (Bình Định) 2020–2021 & đề thi chuyên Bắc Giang 2021–2022, phát triển tư duy qua khai thác lời giải bài toán hình học, một tính chất của đường cao trong tam giác, Đề ra kỳ 537 & Giải bài kỳ 533, Học toán có ích gì?, Định lý Chvátal về phòng trưng bày nghệ thuật, ứng dụng một đẳng thức trong chứng minh bất đẳng thức, cùng các chuyên mục Tiếng Anh qua các bài toán, Nhiều cách giải, Du lịch thế giới và Sai lầm ở đâu?."
+summary: "Tạp chí ra hằng tháng, Năm thứ 59 (Số 537, tháng 3/2022) với chuyên đề khai thác hằng đẳng thức bình phương giải phương trình vô tỷ, hướng dẫn giải đề thi vào lớp 10 chuyên Lê Quý Đôn (Bình Định) 2020–2021 & đề thi chuyên Bắc Giang 2021–2022, phát triển tư duy qua khai thác lời giải bài toán hình học, một tính chất của đường cao trong tam giác, Đề ra kỳ 537 & Giải bài kỳ 533, Học toán có ích gì?, Định lý Chvátal về phòng trưng bày nghệ thuật, ứng dụng một đẳng thức trong chứng minh bất đẳng thức, cùng các chuyên mục Tiếng Anh qua các bài toán, Nhiều cách giải, Du lịch thế giới và Sai lầm ở đâu?."
 ---
 
 <figure class="thtt-fig thtt-cover">

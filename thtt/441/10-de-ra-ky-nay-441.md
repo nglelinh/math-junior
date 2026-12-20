@@ -13,8 +13,6 @@ lang: vi
 permalink: /thtt/441/10-de-ra-ky-nay-441/
 ---
 
-*Ghi chú lưu trữ: Trong bản scan nguồn Số 441, trang 16 (bản tiếng Việt của mục Đề ra kì này gồm T1/441 – T8/441 và L1/441 – L2/441) bị scan trùng với trang 17. Dưới đây là toàn văn nguyên bản tiếng Anh (trang 27) do Lê Minh Hà dịch, kèm bản Việt hóa tương ứng để bạn đọc tiện tra cứu.*
-
 ## Problems in This Issue
 
 ### For Lower Secondary Schools

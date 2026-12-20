@@ -38,7 +38,7 @@ summary: "Số 4 năm 2011 (Năm thứ 48, Ảnh bìa 1: Đoàn cán bộ Tạp 
 ## Tòa soạn & Thông tin xuất bản
 
 - **Cơ quan chủ quản:** Bộ Giáo dục và Đào tạo &middot; Nhà xuất bản Giáo dục Việt Nam
-- **Định kỳ:** Tạp chí ra hàng tháng — Số 4 (406) năm 2011, Năm thứ 48 (32 trang trong bản số hóa; bản scan thiếu tờ đôi tr. 24–25)
+- **Định kỳ:** Tạp chí ra hàng tháng — Số 4 (406) năm 2011, Năm thứ 48
 - **Ban Cố vấn Khoa học:** GS.TSKH. Nguyễn Cảnh Toàn, GS.TSKH. Trần Văn Nhung, TS. Nguyễn Văn Vọng, GS. Đoàn Quỳnh, PGS.TS. Trần Văn Hạo
 - **Chịu trách nhiệm xuất bản:** Chủ tịch Hội đồng Quản trị kiêm Tổng Giám đốc NXB Giáo dục Việt Nam: NGƯT. Ngô Trần Ái &middot; **Phó Tổng Giám đốc kiêm Tổng biên tập NXB Giáo dục Việt Nam:** TS. Nguyễn Quý Thao
 - **Hội đồng Biên tập:** Tổng biên tập: TS. Phạm Thị Bạch Ngọc &middot; Thư kí Tòa soạn: ThS. Hồ Quang Vinh &middot; Các ủy viên: TS. Trần Đình Châu, ThS. Nguyễn Anh Dũng, TS. Trần Nam Dũng, TS. Nguyễn Minh Đức, TS. Nguyễn Minh Hà, TS. Nguyễn Việt Hải, PGS.TS. Lê Quốc Hán, ThS. Phạm Văn Hùng, PGS.TS. Vũ Thanh Khiết, GS.TSKH. Nguyễn Văn Mậu, Ông Nguyễn Khắc Minh, TS. Trần Hữu Nam, PGS.TS. Nguyễn Đăng Phất, PGS.TS. Tạ Duy Phượng, ThS. Nguyễn Thế Thạch, GS.TSKH. Đặng Hùng Thắng, PGS.TS. Phan Doãn Thoại, ThS. Vũ Kim Thủy, PGS.TS. Vũ Dương Thụy, GS.TSKH. Ngô Việt Trung

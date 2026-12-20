@@ -9,7 +9,7 @@ pages: 52
 cover: /public/thtt/546/photos/cover.webp
 permalink: /thtt/546/
 lang: vi
-summary: "Số hóa đầy đủ Tạp chí Toán học & Tuổi trẻ Số 546 (Tháng 12 năm 2022, Tập 59): Quan hệ giữa số hữu tỷ và vô tỷ trong giải toán; Đề thi tuyển sinh lớp 10 chuyên Trần Phú (Hải Phòng) và chuyên Bắc Giang 2022–2023; Khai thác GTLN–GTNN biểu thức hai biến mũ–lôgarit; Đề ra kỳ này (T1–T12, L1–L2); Giải bài kỳ trước số 542; Rèn luyện kĩ năng khai thác, mở rộng bài toán hình học lớp 9; Cách tìm lời giải hệ phương trình chứa căn thức; và các chuyên mục Tiếng Anh, Nhiều cách giải, Du lịch thế giới, Sai lầm ở đâu?."
+summary: "Tạp chí Toán học & Tuổi trẻ Số 546 (Tháng 12 năm 2022, Tập 59): Quan hệ giữa số hữu tỷ và vô tỷ trong giải toán; Đề thi tuyển sinh lớp 10 chuyên Trần Phú (Hải Phòng) và chuyên Bắc Giang 2022–2023; Khai thác GTLN–GTNN biểu thức hai biến mũ–lôgarit; Đề ra kỳ này (T1–T12, L1–L2); Giải bài kỳ trước số 542; Rèn luyện kĩ năng khai thác, mở rộng bài toán hình học lớp 9; Cách tìm lời giải hệ phương trình chứa căn thức; và các chuyên mục Tiếng Anh, Nhiều cách giải, Du lịch thế giới, Sai lầm ở đâu?."
 ---
 
 <figure class="thtt-fig">

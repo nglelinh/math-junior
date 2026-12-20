@@ -42,4 +42,3 @@ summary: "Tạp chí ra hằng tháng, Năm thứ 57 (Số 515, tháng 5/2020) �
 - **Trụ sở:** 187B Giảng Võ, Hà Nội
 - **Điện thoại:** Biên tập: `(024) 35121607` &middot; ĐT – Fax Phát hành, Trị sự: `(024) 35121606`
 - **Email:** `toanhoctuoitrevietnam@gmail.com` &middot; **Website:** `http://www.nxbgd.vn/toanhoctuoitre`
-- **Ghi chú bản số hóa:** Số hóa trọn vẹn 48 trang gồm Bìa 1 (chân dung Napoléon Bonaparte 1769–1821 và các tranh lịch sử) cùng 47 trang nội dung chính (Tr. 1–47) với đầy đủ 14 chuyên mục, đề bài, lời giải và hình vẽ toán học.

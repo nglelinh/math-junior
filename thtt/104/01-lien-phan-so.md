@@ -66,7 +66,7 @@ a_5 &= 1 + 1/a_6 \\
 &\;\;\dots
 \end{aligned}$$
 
-trong đó tất cả các $a_i$ đều là các số dương lớn hơn $1$ *(chú thích số hóa: bản in gốc ghi nhầm là «số nguyên dương»)*.
+trong đó tất cả các $a_i$ đều là các số dương lớn hơn $1$.
 
 Từ các kết quả trên đây, ta có thể tìm phân số biểu diễn gần đúng $\sqrt{3}$ với độ chính xác ngày càng cao. Chẳng hạn nếu ta lấy $a_1 \approx 1$ thì $\sqrt{3} \approx 1 + 1/1 = 2$.
 

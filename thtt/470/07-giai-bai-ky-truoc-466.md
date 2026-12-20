@@ -434,8 +434,6 @@ $$(SNBC) = A(SNBC) = A(GQFE) = P(GQFE) = P(MSFE) = (MSFE) = (SMEF).$$
 ## Bài L1/465
 Một bình hình trụ cách nhiệt, kín hai đầu, đặt thẳng đứng, được ngăn làm hai phần bởi một pittông mỏng, nặng dẫn nhiệt lý tưởng. Ban đầu hai phần có thể tích bằng nhau, chứa cùng một lượng khí lý tưởng đơn nguyên tử ở áp suất $p$, nhiệt độ $T$. Buông pittông, nó dịch chuyển xuống dưới một khoảng nào đó và dừng lại ở vị trí cân bằng khi mà hiệu áp suất của khí ở trên và ở dưới bằng $\Delta p$. Tính độ biến thiên nhiệt độ của khí khi đó. Nhiệt dung của pittông và của thành bình không đáng kể.
 
-*(Ghi chú số hóa: Trong bản in gốc của THTT Số 470, phần hình vẽ và lời giải dưới đây bị in nhầm từ bài cơ – điện từ thanh dẫn trượt trên khung có lò xo và tụ điện; văn bản được giữ nguyên theo bản in gốc).*
-
 <figure class="thtt-fig">
   <img src="{{ '/public/thtt/470/figures/giai-l1-465.svg' | relative_url }}" alt="Hình vẽ mạch điện thanh dẫn MN, lò xo k, tụ điện C (Bài L1/465 bản in gốc)">
 </figure>
@@ -468,8 +466,6 @@ Vậy từ $(4)$, suy ra $MN$ dao động điều hòa với tần số góc $\o
 
 ## Bài L2/465
 Cho hệ thống như hình dưới. Thanh dẫn $MN = l$ nằm ngang, có khối lượng $m$ và có thể trượt không ma sát dọc theo hai thanh ray song song. Đầu dưới của hai ray nối với một cuộn dây có độ tự cảm $L$. Bỏ qua điện trở của mạch. Hệ thống được đặt trong một từ trường đều có vectơ cảm ứng từ $\vec{B}$ thẳng đứng hướng xuống, ở thời điểm ban đầu thanh $MN$ có vận tốc $\vec{v}_0$ như hình vẽ. Viết phương trình chuyển động của thanh $MN$.
-
-*(Ghi chú số hóa: Trong bản in gốc của THTT Số 470, lời giải dưới đây bị in nhầm từ bài toán quỹ đạo parabol; văn bản được giữ nguyên theo bản in gốc).*
 
 <figure class="thtt-fig">
   <img src="{{ '/public/thtt/470/figures/giai-l2-465.svg' | relative_url }}" alt="Hình vẽ hệ thống thanh dẫn MN, cuộn cảm L, từ trường B (Bài L2/465)">

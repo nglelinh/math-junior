@@ -38,7 +38,7 @@ summary: "Số 5 năm 2013 (Năm thứ 50) — Chúc một mùa thi thắng lợ
 ## Tòa soạn & Thông tin xuất bản
 
 - **Cơ quan chủ quản:** Bộ Giáo dục và Đào tạo &middot; Nhà xuất bản Giáo dục Việt Nam
-- **Định kỳ:** Tạp chí ra hàng tháng — Số 5 (431) năm 2013, Năm thứ 50 (Xuất bản từ 1964; bản số hóa gồm 36 trang: Bìa 1, Bìa 2, 32 trang nội dung, Bìa 3 và Bìa 4)
+- **Định kỳ:** Tạp chí ra hàng tháng — Số 5 (431) năm 2013, Năm thứ 50 (Xuất bản từ 1964)
 - **Ảnh bìa 1:** Đoàn Cán bộ Tạp chí Toán học và Tuổi trẻ giao lưu với thầy, cô giáo và các em học sinh Trường THPT chuyên Lê Quý Đôn, Quảng Trị
 - **Ban Cố vấn Khoa học:** GS.TSKH. Nguyễn Cảnh Toàn, GS.TSKH. Trần Văn Nhung, TS. Nguyễn Văn Vọng, GS. Đoàn Quỳnh, PGS.TS. Trần Văn Hạo
 - **Chịu trách nhiệm xuất bản:** Chủ tịch Hội đồng Thành viên kiêm Tổng Giám đốc NXB Giáo dục Việt Nam: NGƯT. Ngô Trần Ái &middot; **Tổng biên tập kiêm Phó Tổng Giám đốc NXB Giáo dục Việt Nam:** TS. Nguyễn Quý Thao

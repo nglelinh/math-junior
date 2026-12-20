@@ -39,7 +39,7 @@ summary: "Số 6 năm 2016 (Năm thứ 53). Gồm Cuộc thi đố vui ngày hè
 ## Tòa soạn & Thông tin xuất bản
 
 - **Cơ quan chủ quản:** Bộ Giáo dục và Đào tạo &middot; Nhà xuất bản Giáo dục Việt Nam
-- **Định kỳ:** Tạp chí ra hàng tháng — Số 6 (468) năm 2016, Năm thứ 53 (Xuất bản từ 1964; bản số hóa gồm 44 trang: Bìa 1, Bìa 2, 40 trang nội dung, Bìa 3 và Bìa 4)
+- **Định kỳ:** Tạp chí ra hàng tháng — Số 6 (468) năm 2016, Năm thứ 53 (Xuất bản từ 1964)
 - **Ảnh bìa 1:** Nhà Toán học cổ Hy Lạp *Euclid* (khoảng 330 – 275 Trước Công Nguyên) — Nguồn Internet (*"There is no royal road to Geometry." — Euclid*)
 - **Ban Cố vấn Khoa học:** GS.TSKH. Nguyễn Cảnh Toàn, GS.TSKH. Trần Văn Nhung, TS. Nguyễn Văn Vọng, GS. Đoàn Quỳnh, PGS.TS. Trần Văn Hạo
 - **Chịu trách nhiệm xuất bản:** Chủ tịch Hội đồng Thành viên NXB Giáo dục Việt Nam: Mạc Văn Thiện &middot; **Tổng Giám đốc NXB Giáo dục Việt Nam:** GS.TS. Vũ Văn Hùng &middot; **Phó Tổng Giám đốc kiêm Tổng biên tập NXB Giáo dục Việt Nam:** TS. Phan Xuân Thành

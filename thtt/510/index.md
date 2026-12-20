@@ -14,7 +14,7 @@ summary: "Số 510 (tháng 12/2019) gồm chuyên đề nguyên lý Dirichlet ch
 
 ## Thông tin tòa soạn & xuất bản
 
-- **Tạp chí:** *Toán học và Tuổi trẻ* — Số **510**, Năm thứ **56**, Tháng **12 năm 2019** (bản số hóa 57 trang).
+- **Tạp chí:** *Toán học và Tuổi trẻ* — Số **510**, Năm thứ **56**, Tháng **12 năm 2019**.
 - **Ảnh bìa:** Nhà toán học Pháp Émile Michel Hyacinthe Lemoine (1840 – 1912) và Trường Bách khoa Paris (*The École Polytechnique*).
 - **Tòa soạn:** 187B Giảng Võ, Đống Đa, Hà Nội · ĐT Biên tập: `024.35121607` · ĐT–Fax Phát hành, Trị sự: `024.35121606` · Email: `toanhoctuoitrevietnam@gmail.com`.
 - **Ban Cố vấn Khoa học:** GS.TSKH. Trần Văn Nhung, TS. Nguyễn Văn Vọng, GS. Đoàn Quỳnh, PGS.TS. Trần Văn Hạo.

@@ -36,6 +36,6 @@ summary: "Số 3 năm 2013 (Năm thứ 50) — Kết quả Kì thi chọn Học 
 ## Tòa soạn & Thông tin xuất bản
 
 - **Cơ quan chủ quản:** Bộ Giáo dục và Đào tạo &middot; Nhà xuất bản Giáo dục Việt Nam
-- **Định kỳ:** Tạp chí ra hàng tháng — Số 3 (429) năm 2013, Năm thứ 50 (Xuất bản từ 1964; dành cho Trung học phổ thông và Trung học cơ sở; bản số hóa gồm 32 trang: Bìa 1, Bìa 2 và 30 trang nội dung)
+- **Định kỳ:** Tạp chí ra hàng tháng — Số 3 (429) năm 2013, Năm thứ 50 (Xuất bản từ 1964; dành cho Trung học phổ thông và Trung học cơ sở)
 - **Trụ sở tòa soạn:** 187B, phố Giảng Võ, Hà Nội (ĐT Biên tập: (04) 35121607 &ndash; ĐT–Fax Phát hành, Trị sự: (04) 35121606 &ndash; Email: toanhoctuoitrevietnam@gmail.com &ndash; Website: http://www.nxbgd.vn/toanhoctuoitre)
 - **Bìa 2:** Giới thiệu bộ sách *Ôn thi vào lớp 10 Trung học phổ thông chuyên* (NXB Giáo dục Việt Nam – Công ty Cổ phần Dịch vụ Xuất bản Giáo dục Hà Nội, HEPS).

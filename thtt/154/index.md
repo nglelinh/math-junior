@@ -7,7 +7,7 @@ month: "12"
 year: 2015
 lang: vi
 permalink: /thtt/154/
-summary: "Lưu ý tư liệu: Tệp lưu trữ mang nhãn Số 154 gồm 34 trang thực chất là Tạp chí Toán Tuổi thơ 2 (Trung học cơ sở) — Số 154, tháng 12/2015 (Năm thứ mười sáu, thiếu trang 25 của bản in gốc). Nội dung gồm chân dung PGS. TSKH. Vũ Đình Hòa, các chuyên đề toán THCS của Tạ Ngọc Trí, Tạ Duy Phượng – Nguyễn Văn Hoàn – Phùng Kim Dung, Nguyễn Việt Hải, Vũ Đô Quan, lời giải đề thi CIMC 2015, đề thi HSG Trần Đại Nghĩa và Quận 9 TP.HCM, đề IMSO 2015 và AMC 2013, Kết quả Giải toán qua thư số 152, Thi giải toán qua thư số 154 (song ngữ Việt–Anh), cùng các chuyên mục Đo trí thông minh, Com pa vui tính, Thám tử Sêlôccôc, Học Vật lí bằng tiếng Anh, Góc Olympic, Cuộc thi giải toán dành cho nữ sinh, Thế cờ, Trang thơ và Tin hoạt động."
+summary: "Tạp chí Toán Tuổi thơ 2 — Số 154, tháng 12/2015. Nội dung gồm chân dung PGS. TSKH. Vũ Đình Hòa, các chuyên đề toán THCS của Tạ Ngọc Trí, Tạ Duy Phượng – Nguyễn Văn Hoàn – Phùng Kim Dung, Nguyễn Việt Hải, Vũ Đô Quan, lời giải đề thi CIMC 2015, đề thi HSG Trần Đại Nghĩa và Quận 9 TP.HCM, đề IMSO 2015 và AMC 2013, Kết quả Giải toán qua thư số 152, Thi giải toán qua thư số 154 (song ngữ Việt–Anh), cùng các chuyên mục Đo trí thông minh, Com pa vui tính, Thám tử Sêlôccôc, Học Vật lí bằng tiếng Anh, Góc Olympic, Cuộc thi giải toán dành cho nữ sinh, Thế cờ, Trang thơ và Tin hoạt động."
 ---
 
 {% unless issue_data %}
@@ -52,4 +52,3 @@ summary: "Lưu ý tư liệu: Tệp lưu trữ mang nhãn Số 154 gồm 34 tran
 - **Tòa soạn:** Tầng 5, số 361 đường Trường Chinh, quận Thanh Xuân, Hà Nội &middot; **ĐT:** 04.35682701 &middot; **Fax:** 04.35682702 &middot; **Email:** toantuoitho@vnn.vn &middot; **Website:** http://www.toantuoitho.vn
 - **Đại diện tại miền Nam:** Nguyễn Viết Xuân — 55/12 Trần Đình Xu, P. Cầu Kho, Q. 1, TP. HCM (ĐT: 08.66821199)
 - **Ấn hành:** Giấy phép xuất bản số 31/GP-BVHTT (23/1/2003). Mã số: 8BTT154M15. In tại Công ty cổ phần in Công Đoàn Việt Nam, 167 Tây Sơn, Đống Đa, Hà Nội. In xong và nộp lưu chiểu tháng 12 năm 2015 &middot; **Giá:** 10.000đ.
-- **Ghi chú số hóa:** Bản PDF nguồn có 34 trang, gồm Bìa 1, Bìa 2, trang 1–24, trang 26–32 và Bìa 4 (thiếu trang 25 và Bìa 3 so với bản in đầy đủ).

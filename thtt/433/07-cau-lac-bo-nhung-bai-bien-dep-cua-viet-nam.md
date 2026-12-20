@@ -72,4 +72,3 @@ Bạn hãy cho biết các bãi biển dưới đây thuộc các tỉnh, thành
 20. Bãi Dài, H. Cam Lâm
 21. Bãi Dài\*\*, H. Phú Quốc
 
-*(Ghi chú: Phần tiếp theo ở trang 30 không có trong bản quét 30 trang của số này.)*

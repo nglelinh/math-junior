@@ -13,8 +13,6 @@ lang: vi
 permalink: /thtt/368/10-giai-bai-ky-truoc-364/
 ---
 
-*(Lưu ý số hóa: Trong bản lưu gốc của số 368, trang 18 bị quét trùng trang 16, nên phần lời giải Bài T1/364 và đầu Bài T2/364 không có trong bản scan. Dưới đây là toàn bộ nội dung từ phần tiếp theo của Bài T2/364 ở trang 19 đến hết Bài L2/364 ở trang 27.)*
-
 ### Bài T2/364 *(phần tiếp theo)*
 
 $$\frac{2^3}{101^{2^2} + 1} = \frac{2^3}{101^{2^2} - 1} - \frac{2^4}{101^{2^3} - 1},$$

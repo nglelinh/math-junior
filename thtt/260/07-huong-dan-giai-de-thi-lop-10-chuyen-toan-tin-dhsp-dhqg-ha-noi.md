@@ -13,8 +13,6 @@ lang: vi
 permalink: /thtt/260/07-huong-dan-giai-de-thi-lop-10-chuyen-toan-tin-dhsp-dhqg-ha-noi/
 ---
 
-> **Ghi chú số hóa:** Trong bản quét (scan) gốc của Tạp chí *Toán học và Tuổi trẻ* số 260, trang 14 gốc (chứa lời giải Câu 1 và phần đầu Câu 2) bị quét trùng thành trang 12 (*Đề ra kì này*). Dưới đây là toàn văn phần hướng dẫn giải in ở trang 15 (phần cuối Câu 2 và trọn vẹn Câu 3, Câu 4, Câu 5).
-
 **Câu 2** *(phần cuối, tiếp theo trang 14).*
 
 $$\Rightarrow a_2^2 + b_2^2 = 3 \cdot 5 \cdot 3 \cdot 7 + 4k \Rightarrow a_2^2 + b_2^2 \text{ chia } 4 \text{ dư } 3,\text{ vô lý.}$$

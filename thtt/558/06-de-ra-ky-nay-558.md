@@ -92,7 +92,6 @@ Do sơ suất khi chọn bài nên bài T12/557 (tháng 11/2023) đã trùng v�
 - **Problem T5/558.** Solve the equation $\sqrt{16 - x^2} + \sqrt[3]{19683 - x^3} = 31$.
 - **Problem T6/558.** Given polynomials $P(x)$ and $Q(x)$ with integral coefficients. Assume that both $a$ and $a + 2023$ are solutions of $P(x)$ ($a$ is an integer). Given that $Q(2022) = 2024$. Prove that there does not exist an integer $b$ such that $Q(P(b)) = 1$.
 
-
 ---
 
 ## Problems in English *(Tiếp theo trang 24 — tr. 43)*
