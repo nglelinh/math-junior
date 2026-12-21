@@ -1,28 +1,28 @@
 ---
 layout: post
-title: "Giới thiệu khoá Toán phổ thông 6–12"
+title: "Giới thiệu khoá Toán THPT 10–12"
 order: 1
 chapter: home
 ---
 
-# Toán Phổ thông 6–12: Hiểu Bản chất trước khi Ghi nhớ Công thức
+# Toán THPT 10–12: Hiểu Bản chất trước khi Ghi nhớ Công thức
 
-Từ chiếc cân thăng bằng của phương trình bậc nhất lớp 7, định lý Pythagore và đường tròn lớp 9, đến tọa độ vector lớp 10, đạo hàm lớp 11 và tích phân – xác suất Bayes lớp 12, toàn bộ Toán học phổ thông thực chất là một mạch phát triển liên tục của **tư duy định lượng, suy luận hình học và mô hình hóa dữ liệu**.
+Từ mệnh đề, vector và tọa độ phẳng lớp 10, lượng giác, giới hạn và đạo hàm lớp 11 đến tích phân, không gian $Oxyz$ và xác suất Bayes lớp 12, Toán học bậc THPT kết nối trực tiếp nền tảng phổ thông với các môn Toán đại học (*Giải tích*, *Đại số tuyến tính*, *Xác suất thống kê*).
 
-Khoá **Toán phổ thông 6–12** gồm **58 chương (Chương 00 hướng dẫn và Chương 01–57 xuyên suốt 7 khối lớp)** với **215 bài giảng tiếng Việt**, **69 Minh hoạ tương tác** chạy trực tiếp trên trình duyệt và hệ thống bài tập phân tầng kèm lời giải đóng/mở. Khóa học được biên soạn theo Chương trình Giáo dục Phổ thông 2018, phục vụ học sinh tự học, phụ huynh hướng dẫn con và người học ôn tập nền tảng trước khi bước vào các khóa Toán đại học (*Giải tích*, *Đại số tuyến tính*, *Xác suất thống kê*).
+Khoá **Toán THPT 10–12** gồm **24 chương (Chương 34–57 xuyên suốt 3 khối lớp 10, 11, 12)** cùng Chương 00 hướng dẫn học, kèm **29 minh họa tương tác** chạy trực tiếp trên trình duyệt và bài tập có lời giải. Tài liệu Toán **Lớp 1 đến Lớp 9** (Tiểu học và THCS) đã được chuyển sang [math-lover](https://math-lover.pages.dev/).
 
 <div class="content-box insight-box textbook-block" markdown="1">
 
-**Ba mạch kiến thức xuyên suốt từ Lớp 6 đến Lớp 12:**
+**Ba mạch kiến thức xuyên suốt từ Lớp 10 đến Lớp 12:**
 
-1. **Số học, Đại số & Giải tích:** Từ số tự nhiên, số nguyên, phân số, tỷ lệ thức đến đa thức, phương trình, hàm số bậc hai, lũy thừa – logarit, dãy số, giới hạn, đạo hàm và tích phân.
-2. **Hình học & Đo lường:** Từ hình phẳng trực quan, tính đối xứng, tam giác bằng nhau, định lý Thalès, định lý Pythagore, đường tròn đến hình học không gian và phương pháp tọa độ $Oxyz$.
-3. **Thống kê & Xác suất:** Từ thu thập dữ liệu và biểu đồ lớp 6, mẫu số liệu ghép nhóm lớp 11–12 đến xác suất thực nghiệm, xác suất cổ điển và công thức Bayes.
+1. **Đại số & Giải tích:** Từ mệnh đề, bất phương trình hai ẩn, hàm số bậc hai, đại số tổ hợp, lượng giác, dãy số, giới hạn, lũy thừa – logarit đến đạo hàm, khảo sát hàm số, nguyên hàm và tích phân.
+2. **Hình học & Đo lường:** Từ hệ thức lượng trong tam giác, vector và tọa độ phẳng $Oxy$ đến quan hệ song song, vuông góc trong không gian và phương pháp tọa độ $Oxyz$.
+3. **Thống kê & Xác suất:** Từ thống kê, xác suất cổ điển lớp 10 đến mẫu số liệu ghép nhóm, quy tắc xác suất lớp 11 và xác suất có điều kiện, công thức Bayes lớp 12.
 
 </div>
 
-## Phương pháp học và cách sử dụng
+## Cách sử dụng khóa học
 
-- **Hiểu *vì sao* trước khi học *làm thế nào*:** Mỗi khái niệm mở đầu từ một tình huống gần gũi trong đời sống Việt Nam (tính tiền điện bậc thang, đo chiều cao cột cờ bằng bóng nắng, bản đồ, xác suất tung đồng xu) trước khi đóng khung định nghĩa và định lý.
-- **Khám phá qua 69 Minh hoạ tương tác:** Tự kéo thanh trượt, di chuyển điểm trên trục số hoặc mặt phẳng tọa độ để tự phát hiện quy luật trước khi đọc công thức.
-- **Lộ trình học nhanh:** Bắt đầu từ [Chương 00: Hướng dẫn học khoá Toán phổ thông 6–12]({{ site.baseurl }}/contents/vi/chapter00/) hoặc chọn thẳng khối lớp của bạn ở thanh bên trái. Tự giải từng bài tập theo 3 mức (*Nhận biết – Thông hiểu – Vận dụng*) trước khi mở phần **Đáp án**.
+- **Bắt đầu từ [Chương 00: Hướng dẫn học]({{ site.baseurl }}/contents/vi/chapter00/)** hoặc chọn thẳng khối lớp 10, 11, 12 ở thanh bên trái.
+- **Tương tác trực tiếp:** Kéo thanh trượt, đổi tham số trên mặt phẳng tọa độ hoặc đồ thị hàm số để kiểm chứng kết quả trước khi đọc chứng minh.
+- **Cần ôn lại kiến thức Lớp 1–9 (Tiểu học & THCS)?** Truy cập [math-lover.pages.dev](https://math-lover.pages.dev/).
