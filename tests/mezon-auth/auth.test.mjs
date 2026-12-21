@@ -161,7 +161,7 @@ test('_redirects: static 301 rules only, and Jekyll publishes it', () => {
   const lines = readFileSync(new URL('_redirects', ROOT), 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
   for (const l of lines) {
     const [from, to, code, extra] = l.split(/\s+/);
-    assert.ok(from.startsWith('/') && (to.startsWith('/') || to.startsWith('https://math-vmo.pages.dev/')) && code === '301' && extra === undefined, l);
+    assert.ok(from.startsWith('/') && (to.startsWith('/') || to.startsWith('https://math-vmo.pages.dev/') || to.startsWith('https://math-lover.pages.dev/')) && code === '301' && extra === undefined, l);
   }
   assert.match(readFileSync(new URL('_config.yml', ROOT), 'utf8'), /^\s*-\s*_redirects\s*$/m);
 });
