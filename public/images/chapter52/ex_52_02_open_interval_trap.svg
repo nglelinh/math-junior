@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310">
+  <title>Bẫy khoảng mở: y = 1/x trên (0; 1) không có Max và Min</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="392.4" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <rect x="145" y="58" width="165" height="192" fill="rgba(190,18,60,0.09)" stroke="none" stroke-width="0"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="85.5" y1="250" x2="456" y2="250" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="145" y1="260" x2="145" y2="43.8" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="310" y1="246.5" x2="310" y2="253.5" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="141.5" y1="219" x2="148.5" y2="219" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="141.5" y1="188" x2="148.5" y2="188" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="141.5" y1="126" x2="148.5" y2="126" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="141.5" y1="64" x2="148.5" y2="64" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M 310 219 L 316.6 220.19 L 323.2 221.3 L 329.8 222.32 L 336.4 223.28 L 343 224.17 L 349.6 225 L 356.2 225.78 L 362.8 226.52 L 369.4 227.21 L 376 227.86 L 382.6 228.47 L 389.2 229.05 L 395.8 229.61 L 402.4 230.13 L 409 230.62 L 415.6 231.1 L 422.2 231.55 L 428.8 231.98 L 435.4 232.39" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4,4"/>
+    <line x1="310" y1="219" x2="310" y2="250" stroke="#be123c" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="310" y1="219" x2="145" y2="219" stroke="#be123c" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <path d="M 172.22 62.12 L 175.03 79.67 L 177.84 94.22 L 180.64 106.48 L 183.44 116.95 L 186.25 126 L 189.06 133.9 L 191.86 140.85 L 194.67 147.01 L 197.47 152.52 L 200.28 157.46 L 203.08 161.93 L 205.88 165.99 L 208.69 169.69 L 211.5 173.08 L 214.3 176.19 L 217.11 179.06 L 219.91 181.72 L 222.72 184.18 L 225.52 186.48 L 228.32 188.61 L 231.13 190.61 L 233.94 192.49 L 236.74 194.24 L 239.55 195.9 L 242.35 197.46 L 245.16 198.93 L 247.96 200.32 L 250.76 201.64 L 253.57 202.89 L 256.38 204.07 L 259.18 205.2 L 261.99 206.28 L 264.79 207.3 L 267.6 208.28 L 270.4 209.21 L 273.21 210.1 L 276.01 210.96 L 278.81 211.78 L 281.62 212.56 L 284.43 213.31 L 287.23 214.04 L 290.04 214.73 L 292.84 215.4 L 295.64 216.05 L 298.45 216.67 L 301.25 217.27 L 304.06 217.84 L 306.87 218.4 L 309.67 218.94" fill="none" stroke="#be123c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="310" cy="219" r="5.0" fill="#ffffff" stroke="#be123c" stroke-width="2.0"/>
+  </g>
+  <g id="labels">
+    <text x="214.2" y="26" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bẫy khoảng mở (0; 1): y = 1/x không có Max &amp; Min!</text>
+    <text x="464" y="251" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="157" y="43.8" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="134" y="263" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="310" y="264" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">1</text>
+    <text x="132" y="219" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">1</text>
+    <text x="132" y="188" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2</text>
+    <text x="132" y="126" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4</text>
+    <text x="132" y="64" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">6</text>
+    <text x="215" y="78" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Tiến ra +∞ khi x → 0⁺</text>
+    <text x="355" y="210" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Không chạm mốc y = 1</text>
+    <text x="355" y="228" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">(vì x = 1 ∉ (0; 1))</text>
+    <text x="320" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Định lí Weierstrass chỉ đảm bảo có GTLN &amp; GTNN trên đoạn ĐÓNG [a; b], không đảm bảo trên khoảng mở</text>
+  </g>
+</svg>

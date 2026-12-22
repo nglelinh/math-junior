@@ -148,6 +148,8 @@ Giải ra $x = 0$ hoặc $x = 6$. Vậy có hai điểm thỏa mãn là $M_1(0; 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tích có hướng hai vectơ trong không gian]({{ site.baseurl }}/public/images/chapter54/ex_54_03_cross_product.svg)
+
 1. Cho $\vec{u} = (2; -1; 3)$ và $\vec{v} = (1; 4; -2)$. Tính:
    a) $2\vec{u} - \vec{v}$; $\qquad$ b) $\lvert \vec{u} \rvert$ và $\vec{u} \cdot \vec{v}$; $\qquad$ c) $[\vec{u}, \vec{v}]$.
 2. Cho $A(2; -1; 4)$, $B(0; 3; -2)$, $C(4; 1; 1)$. Tìm toạ độ trọng tâm $G$ của $\triangle ABC$.
@@ -163,6 +165,8 @@ Giải ra $x = 0$ hoặc $x = 6$. Vậy có hai điểm thỏa mãn là $M_1(0; 
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa trọng tâm tam giác và điểm đối xứng trong Oxyz]({{ site.baseurl }}/public/images/chapter54/ex_54_03_centroid_3d.svg)
 
 1. Cho hai vector $\vec{a} = (1; -2; 3)$ và $\vec{b} = (-2; 4; m)$. Tìm $m$ để $\vec{a}$ và $\vec{b}$ cùng phương.
 2. Cho $A(1; 2; 3)$ và $B(3; -2; 1)$. Nếu $I$ là trung điểm $AB$ thì $B$ có phải là điểm đối xứng của $A$ qua $I$ không? Tìm điểm $C$ sao cho $B$ là trung điểm của $AC$.

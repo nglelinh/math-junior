@@ -133,6 +133,8 @@ Tính đạo hàm $C'(x) = -\dfrac{180\,000}{x^2} + 20 = 0 \iff x^2 = 9\,000 \if
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa GTLN và GTNN của hàm trùng phương trên đoạn]({{ site.baseurl }}/public/images/chapter52/ex_52_02_minmax_quartic.svg)
+
 **Câu 1.** Tìm GTLN và GTNN của hàm số $y = x^4 - 2x^2 + 3$ trên đoạn $[0; 2]$.
 
 <details markdown="1">
@@ -155,6 +157,8 @@ Vậy $\max_{[2; 4]} y = y(2) = 4$ và $\min_{[2; 4]} y = y(4) = \dfrac{6}{3} = 
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa bẫy GTLN-GTNN trên khoảng mở]({{ site.baseurl }}/public/images/chapter52/ex_52_02_open_interval_trap.svg)
 
 **Câu 3.** Hàm số $y = \dfrac{1}{x}$ có giá trị lớn nhất và nhỏ nhất trên khoảng $(0; 1)$ hay không? Giải thích.
 

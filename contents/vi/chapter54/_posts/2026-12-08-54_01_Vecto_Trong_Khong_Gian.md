@@ -148,6 +148,8 @@ Chọn bộ ba vector cạnh chung gốc $A$ đôi một vuông góc: $\overrigh
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa quy tắc hình hộp vectơ trong không gian]({{ site.baseurl }}/public/images/chapter54/ex_54_01_box_rule.svg)
+
 1. Cho hình hộp $ABCD.A'B'C'D'$. Rút gọn biểu thức vector: $\vec{u} = \overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{CC'}$.
 2. Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Tính các tích vô hướng sau:
    a) $\overrightarrow{AB} \cdot \overrightarrow{B'C'}$; $\qquad$ b) $\overrightarrow{AC} \cdot \overrightarrow{BD}$.
@@ -162,6 +164,8 @@ Chọn bộ ba vector cạnh chung gốc $A$ đôi một vuông góc: $\overrigh
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa vectơ nối hai trung điểm trong tứ diện]({{ site.baseurl }}/public/images/chapter54/ex_54_01_tetra_midvec.svg)
 
 1. Cho hình lập phương $ABCD.A'B'C'D'$. Tìm góc giữa các cặp vector sau:
    a) $(\overrightarrow{AB}, \overrightarrow{A'D'})$; $\qquad$ b) $(\overrightarrow{AB}, \overrightarrow{C'A'})$.

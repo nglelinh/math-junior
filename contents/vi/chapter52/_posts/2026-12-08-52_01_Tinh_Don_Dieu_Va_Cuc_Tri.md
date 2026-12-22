@@ -137,6 +137,8 @@ Khảo sát dấu đạo hàm để tìm khoảng tăng/giảm và cực trị l
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tính đơn điệu và cực trị hàm bậc ba]({{ site.baseurl }}/public/images/chapter52/ex_52_01_cubic_extrema.svg)
+
 **Câu 1.** Tìm các khoảng đồng biến, nghịch biến của hàm số $y = x^3 - 6x^2 + 9x + 2$.
 
 <details markdown="1">
@@ -161,6 +163,8 @@ Tính $y'' = 6x - 6$:
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa quy tắc đạo hàm cấp hai tìm cực trị]({{ site.baseurl }}/public/images/chapter52/ex_52_01_second_deriv.svg)
 
 **Câu 3.** Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x(x - 1)^2(x + 2)^3$ với mọi $x \in \mathbb{R}$. Hàm số $f(x)$ có bao nhiêu điểm cực trị?
 

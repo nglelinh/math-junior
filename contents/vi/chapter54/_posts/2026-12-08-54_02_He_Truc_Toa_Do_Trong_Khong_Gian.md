@@ -134,6 +134,8 @@ $$\begin{cases} m + 1 = 3 \\ -2 = n - 1 \\ 5 = 5 \end{cases} \iff \begin{cases} 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa hình chiếu vuông góc trong hệ trục Oxyz]({{ site.baseurl }}/public/images/chapter54/ex_54_02_oxyz_proj.svg)
+
 1. Tìm toạ độ của các vector sau:
    a) $\vec{u} = 3\vec{i} - 5\vec{j} + \vec{k}$; $\qquad$ b) $\vec{v} = 4\vec{j} - 2\vec{k}$; $\qquad$ c) $\overrightarrow{ON}$ với $N(-2; 0; 9)$.
 2. Cho điểm $P(5; -3; 2)$. Tìm hình chiếu vuông góc của $P$ lên trục $Ox$, mặt phẳng $(Oxy)$ và mặt phẳng $(Oyz)$.
@@ -147,6 +149,8 @@ $$\begin{cases} m + 1 = 3 \\ -2 = n - 1 \\ 5 = 5 \end{cases} \iff \begin{cases} 
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa khoảng cách từ điểm đến mặt phẳng và trục tọa độ]({{ site.baseurl }}/public/images/chapter54/ex_54_02_oxyz_dist.svg)
 
 1. Điểm $M(x; y; z)$ nằm trên mặt phẳng $(Oxz)$ khi thành phần nào bằng $0$? Nằm trên trục $Oy$ khi hai thành phần nào bằng $0$?
 2. Khoảng cách từ điểm $M(3; -4; 12)$ đến mặt phẳng $(Oxy)$ và đến trục $Oz$ lần lượt bằng bao nhiêu?

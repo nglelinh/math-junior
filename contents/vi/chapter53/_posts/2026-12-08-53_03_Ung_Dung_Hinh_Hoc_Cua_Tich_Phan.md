@@ -136,6 +136,8 @@ V &= \pi \int_0^4 \left(\sqrt{x} + 1\right)^2 dx = \pi \int_0^4 \left(x + 2\sqrt
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa diện tích hình phẳng giới hạn bởi hai đường cong]({{ site.baseurl }}/public/images/chapter53/ex_53_03_area_ex_parabola.svg)
+
 **Bài 1.** Tính diện tích hình phẳng giới hạn bởi đồ thị $y = e^x$, trục hoành $y = 0$ và hai đường thẳng $x = 0, x = 2$.
 
 <details markdown="1">
@@ -157,6 +159,8 @@ $$V = \pi \int_0^2 (x + 1)^2\,dx = \pi \cdot \frac{(x + 1)^3}{3}\Bigg|_0^2 = \pi
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa thể tích khối tròn xoay quanh trục Ox]({{ site.baseurl }}/public/images/chapter53/ex_53_03_solid_revolution.svg)
 
 **Bài 3.** Tính diện tích hình phẳng giới hạn bởi hai đường $y = x^2 - 2x$ và $y = x$.
 
