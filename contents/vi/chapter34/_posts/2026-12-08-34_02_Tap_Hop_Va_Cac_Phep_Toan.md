@@ -144,6 +144,8 @@ Các phép toán tập hợp là nền tảng của **truy vấn cơ sở dữ l
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa biểu đồ Venn và các phép toán tập hợp trên trục số]({{ site.baseurl }}/public/images/chapter34/ex_34_02_set_ops.svg)
+
 **Câu 1.** Cho $A = \{x \in \mathbb{N} \mid x < 6\}$ và $B = \{2; 4; 6; 8\}$. Tìm $A \cap B$, $A \cup B$, $A \setminus B$ và $B \setminus A$.
 
 <details markdown="1">

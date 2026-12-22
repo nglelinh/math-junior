@@ -138,6 +138,8 @@ Chọn ngẫu nhiên $1$ sinh viên. Tính $P(K \mid N)$ và $P(N \mid K)$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa xác suất có điều kiện bằng biểu đồ Venn]({{ site.baseurl }}/public/images/chapter57/ex_57_01_cond_prob.svg)
+
 Cho hai biến cố $A$ và $B$ biết $P(A) = 0{,}4$, $P(B) = 0{,}5$ và $P(B \mid A) = 0{,}75$. Tính $P(AB)$ và $P(A \mid B)$.
 
 <details markdown="1">
