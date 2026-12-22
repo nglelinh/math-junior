@@ -150,6 +150,8 @@ Khoảng biến thiên và khoảng tứ phân vị được dùng rộng rãi t
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa khoảng biến thiên và khoảng tứ phân vị mẫu ghép nhóm]({{ site.baseurl }}/public/images/chapter56/ex_56_01_grouped_iqr.svg)
+
 **Bài 1.** Tính khoảng biến thiên $R$ và khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm sau (thời gian chạy cự li $100\text{ m}$ của $40$ học sinh, tính bằng giây):
 
 | Thời gian (giây) | $[10; 20)$ | $[20; 30)$ | $[30; 40)$ | $[40; 50)$ |

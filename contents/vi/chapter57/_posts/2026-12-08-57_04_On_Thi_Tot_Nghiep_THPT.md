@@ -109,6 +109,8 @@ Vậy học sinh cần thay đổi chiến lược ôn tập và làm bài như 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa vị trí điểm với mặt cầu và bảng xét dấu cực trị nghiệm bội chẵn]({{ site.baseurl }}/public/images/chapter57/ex_57_04_sphere_extrema.svg)
+
 Trong không gian $Oxyz$, cho mặt cầu $(S): (x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 16$ và điểm $A(1; 2; 3)$. Tính khoảng cách từ tâm $I$ của $(S)$ đến điểm $A$ và xác định xem $A$ nằm trong, nằm trên hay nằm ngoài mặt cầu.
 
 <details markdown="1">

@@ -135,6 +135,8 @@ Gọi $H_1$: "chọn Hộp I" ($P(H_1) = \dfrac{2}{6} = \dfrac{1}{3}$), $H_2 = \
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa sơ đồ cây công thức xác suất toàn phần và Bayes]({{ site.baseurl }}/public/images/chapter57/ex_57_02_bayes_tree.svg)
+
 Cho hai biến cố $A$ và $B$ với $P(B) = 0{,}4$, $P(A \mid B) = 0{,}7$ và $P(A \mid \overline{B}) = 0{,}2$. Tính $P(A)$ và $P(B \mid A)$.
 
 <details markdown="1">

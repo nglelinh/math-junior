@@ -46,6 +46,8 @@ Thử kéo thanh trượt $n$ từ $1$ đến $10$. Mỗi màu là một lớp h
 
 ## Bài tập làm quen
 
+![Minh họa hình vuông 6x6 và quy luật tổng các số lẻ liên tiếp]({{ site.baseurl }}/public/images/chapter00/ex_00_01_odd_squares.svg)
+
 **Bài tập 1 (Nhận biết).** Quan sát Minh hoạ trên với $n = 6$. Lớp chữ L ngoài cùng có bao nhiêu ô vuông?
 
 <details>

@@ -135,6 +135,8 @@ Phương sai và độ lệch chuẩn là thước đo phân tán quan trọng n
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tính phương sai và độ lệch chuẩn mẫu ghép nhóm]({{ site.baseurl }}/public/images/chapter56/ex_56_02_grouped_sd.svg)
+
 **Bài 1.** Tính số trung bình $\bar{x}$, phương sai $s^2$ và độ lệch chuẩn $s$ của mẫu số liệu ghép nhóm sau (làm tròn đến hàng phần trăm):
 
 | Nhóm | $[0; 10)$ | $[10; 20)$ | $[20; 30)$ | $[30; 40)$ |

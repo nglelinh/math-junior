@@ -136,6 +136,8 @@ Vì $165\text{ triệu} > 158{,}77\text{ triệu}$, nên **nhận ngay $165\text
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa phân phối nhị thức B(200; 0,15) và bảng phân phối rời rạc]({{ site.baseurl }}/public/images/chapter57/ex_57_03_binomial_dist.svg)
+
 Cho biến ngẫu nhiên rời rạc $X \sim B(200; 0{,}15)$. Tính kì vọng $E(X)$, phương sai $V(X)$ và độ lệch chuẩn $\sigma(X)$ (làm tròn đến hàng phần trăm).
 
 <details markdown="1">
