@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305">
+  <title>Hai tiếp tuyến của y = (x-1)/(x+1) song song với một đường thẳng cho trước</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="514" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <rect x="390" y="78" width="230" height="146" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="54" y1="166" x2="366" y2="166" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="186" y1="250" x2="186" y2="62" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="146" y1="66" x2="146" y2="246" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="58" y1="138" x2="360" y2="138" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <path d="M 62 111.33 L 65.2 110.28 L 68.4 109.13 L 71.6 107.89 L 74.8 106.54 L 78 105.06 L 81.2 103.43 L 84.4 101.64 L 87.6 99.64 L 90.8 97.42 L 94 94.92 L 97.2 92.1 L 100.4 88.88 L 103.6 85.17 L 106.8 80.86 L 110 75.78 L 113.2 69.71" fill="none" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 172 224.15 L 175.2 214.71 L 178.4 207.14 L 181.6 200.92 L 184.8 195.73 L 188 191.33 L 191.2 187.56 L 194.4 184.28 L 197.6 181.41 L 200.8 178.88 L 204 176.62 L 207.2 174.6 L 210.4 172.78 L 213.6 171.14 L 216.8 169.64 L 220 168.27 L 223.2 167.02 L 226.4 165.86 L 229.6 164.79 L 232.8 163.81 L 236 162.89 L 239.2 162.03 L 242.4 161.24 L 245.6 160.49 L 248.8 159.79 L 252 159.13 L 255.2 158.51 L 258.4 157.93 L 261.6 157.38 L 264.8 156.86 L 268 156.36 L 271.2 155.89 L 274.4 155.45 L 277.6 155.02 L 280.8 154.62 L 284 154.23 L 287.2 153.86 L 290.4 153.51 L 293.6 153.18 L 296.8 152.85 L 300 152.55 L 303.2 152.25 L 306.4 151.97 L 309.6 151.69 L 312.8 151.43 L 316 151.18 L 319.2 150.93 L 322.4 150.7 L 325.6 150.47 L 328.8 150.25 L 332 150.04 L 335.2 149.84 L 338.4 149.64 L 341.6 149.45 L 344.8 149.27 L 348 149.09" fill="none" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="170" y1="185.6" x2="290" y2="143.6" stroke="#be123c" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="10" y1="129.6" x2="130" y2="87.6" stroke="#be123c" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="226" cy="166" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="66" cy="110" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="275" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Tiếp tuyến song song đường thẳng d (hệ số góc k): giải y&#x27;(x₀) = k</text>
+    <text x="248" y="182" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">M₁(1; 0)</text>
+    <text x="58" y="94" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">M₂(−3; 2)</text>
+    <text x="505" y="102" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Quy trình 3 bước:</text>
+    <text x="505" y="130" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">1. Tính y&#x27; = 2 / (x + 1)²</text>
+    <text x="505" y="158" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2. Giải y&#x27;(x₀) = k tìm x₀</text>
+    <text x="505" y="186" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3. Viết tiếp tuyến &amp; loại</text>
+    <text x="505" y="206" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">nếu trùng với đường thẳng d</text>
+    <text x="320" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Hàm nhất biến thường có 2 tiếp tuyến song song đối xứng nhau qua tâm đối xứng I(−1; 1)</text>
+  </g>
+</svg>

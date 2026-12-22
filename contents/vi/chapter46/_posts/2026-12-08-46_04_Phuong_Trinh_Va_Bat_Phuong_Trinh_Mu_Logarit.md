@@ -144,6 +144,8 @@ Vậy tập nghiệm là $S = (0; 2) \cup (16; +\infty)$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa giải bất phương trình logarit kết hợp điều kiện xác định]({{ site.baseurl }}/public/images/chapter46/ex_46_04_exp_log_eq.svg)
+
 1. Giải các phương trình sau:
    a) $2^{x^2 - 3x} = 16$ $\qquad$ b) $\log_3(2x - 1) = 2$
 
@@ -169,6 +171,8 @@ b) Điều kiện $3x - 6 > 0 \iff x > 2$. Vì cơ số $2 > 1$: $3x - 6 \le 2^3
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa phương trình 2^x = -4 vô nghiệm vì đồ thị luôn nằm trên Ox]({{ site.baseurl }}/public/images/chapter46/ex_46_04_exp_trap.svg)
 
 3. Giải phương trình: $2^x = -4$ và $\log_2(x - 1) = -3$. Phương trình nào vô nghiệm, phương trình nào có nghiệm?
 

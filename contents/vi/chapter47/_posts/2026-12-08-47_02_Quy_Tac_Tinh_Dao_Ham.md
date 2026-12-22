@@ -146,6 +146,8 @@ Bộ quy tắc tính đạo hàm giúp tự động hoá việc phân tích tố
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa sơ đồ quy tắc đạo hàm hàm hợp từ ngoài vào trong]({{ site.baseurl }}/public/images/chapter47/ex_47_02_chain_rule.svg)
+
 **Bài 1.** Tính đạo hàm của các hàm số sau:
 a) $y = \dfrac{1}{3}x^3 - \dfrac{5}{2}x^2 + 7x - 2026$; $\qquad$ b) $y = 2^x - 3\ln x + \tan x$.
 
@@ -170,6 +172,8 @@ c) $y' = (-3x)' e^{-3x} = -3e^{-3x}$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa tiếp tuyến song song đường thẳng cho trước]({{ site.baseurl }}/public/images/chapter47/ex_47_02_parallel_tangent.svg)
 
 **Bài 3.** Viết phương trình tiếp tuyến của đồ thị hàm số $y = \dfrac{x - 1}{x + 1}$ biết tiếp tuyến đó song song với đường thẳng $d: y = 2x + 5$.
 
