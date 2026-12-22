@@ -124,6 +124,8 @@ Nhờ tính chất của hai đường thẳng song song và định lí Thalès
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa phép chiếu song song hình bình hành ABCD lên (P)]({{ site.baseurl }}/public/images/chapter48/ex_48_05_parallel_projection.svg)
+
 Cho hình bình hành $ABCD$ có tâm $O$ (giao điểm hai đường chéo) không song song với phương chiếu $l$. Qua phép chiếu song song lên $(P)$, ảnh của $A, B, C, D, O$ lần lượt là $A', B', C', D', O'$. Biết $A'B' = 8\text{ cm}$ và $B'C' = 5\text{ cm}$. Tính chu vi tứ giác $A'B'C'D'$ và tỉ số $\dfrac{O'A'}{O'C'}$.
 
 <details markdown="1">
@@ -147,6 +149,8 @@ Là **một đoạn thẳng**! Vì toàn bộ mặt phẳng $(ABCD)$ chứa tia 
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh
+
+![Minh họa chiếu lăng trụ tam giác theo phương cạnh bên AA']({{ site.baseurl }}/public/images/chapter48/ex_48_05_prism_proj.svg)
 
 Cho hình lăng trụ tam giác $ABC.A'B'C'$. Xét phép chiếu song song lên mặt phẳng đáy $(ABC)$ theo phương chiếu là đường thẳng $AA'$. Chứng minh rằng hình chiếu của trọng tâm $G'$ của tam giác đáy trên $\triangle A'B'C'$ chính là trọng tâm $G$ của tam giác đáy dưới $\triangle ABC$.
 

@@ -129,6 +129,8 @@ Bây giờ, xét hình ảnh hai trang vở mở ra $(P)$ và $(Q)$ gặp nhau �
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đường thẳng song song và chéo nhau trên hình lập phương]({{ site.baseurl }}/public/images/chapter48/ex_48_02_cube_parallel_skew.svg)
+
 Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $a$. Hãy kể tên:
 1. $3$ đường thẳng song song với cạnh $AB$;
 2. $2$ đường thẳng chéo nhau với cạnh $AB$.
@@ -153,6 +155,8 @@ Xét tính đúng/sai của phát biểu sau và giải thích: *"Trong không g
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh
+
+![Minh họa chứng minh tứ giác MNPQ là hình thang trong hình chóp]({{ site.baseurl }}/public/images/chapter48/ex_48_02_trapezoid_mnpq.svg)
 
 Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $SD$; $P, Q$ lần lượt là trung điểm của $AB$ và $CD$. Chứng minh $MN \parallel PQ$ và cho biết tứ giác $MNPQ$ là hình gì.
 

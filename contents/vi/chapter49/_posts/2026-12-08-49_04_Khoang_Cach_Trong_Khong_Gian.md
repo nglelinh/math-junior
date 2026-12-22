@@ -118,6 +118,8 @@ Do đó $d(AA', BD) = AO = \dfrac{AC}{2} = \dfrac{a\sqrt{2}}{2}$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa khoảng cách trong hình hộp chữ nhật 3x4x5]({{ site.baseurl }}/public/images/chapter49/ex_49_04_dist_box.svg)
+
 1. Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = 3$, $AD = 4$, $AA' = 5$. Tính $d(A, (BCC'B'))$ và $d(AA', CC')$.
 
 <details markdown="1">
@@ -140,6 +142,8 @@ $$d(A, (SBC)) = AH = \dfrac{SA \cdot AB}{\sqrt{SA^2 + AB^2}} = \dfrac{3a \cdot 4
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa khoảng cách từ A đến (SBC) qua đường cao AH]({{ site.baseurl }}/public/images/chapter49/ex_49_04_dist_pyramid.svg)
 
 1. Vì sao khi đường thẳng $AB$ song song với mặt phẳng $(P)$ thì $d(A, (P)) = d(B, (P))$?
 

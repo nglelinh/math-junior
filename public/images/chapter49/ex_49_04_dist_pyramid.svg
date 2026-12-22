@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 315" width="640" height="315">
+  <title>Khoảng cách từ A đến (SBC): kẻ AH vuông góc SB</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="314" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="313" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="255.6" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <polygon points="165,72 335,246 430,182" fill="rgba(29,78,216,0.09)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <polygon points="165,214 165,202 176.79,204.22 176.79,216.22" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <polygon points="335,246 323.21,243.78 333.16,237.08 344.95,239.3" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <polygon points="235.98,144.65 228.11,152.34 220.43,144.47 228.29,136.78" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <rect x="456" y="80" width="166" height="114" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="7"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="165" y1="214" x2="430" y2="182" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <line x1="165" y1="214" x2="335" y2="246" stroke="#334155" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="335" y1="246" x2="430" y2="182" stroke="#334155" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="165" y1="72" x2="165" y2="214" stroke="#334155" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="165" y1="72" x2="335" y2="246" stroke="#334155" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="165" y1="72" x2="430" y2="182" stroke="#334155" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="165" y1="214" x2="235.98" y2="144.65" stroke="#be123c" stroke-width="3.0" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <path d="M 165 202 L 176.79 204.22 L 176.79 216.22" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="miter"/>
+    <path d="M 323.21 243.78 L 333.16 237.08 L 344.95 239.3" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linejoin="miter"/>
+    <path d="M 228.11 152.34 L 220.43 144.47 L 228.29 136.78" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="miter"/>
+    <circle cx="165" cy="72" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="165" cy="214" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="335" cy="246" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="430" cy="182" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="235.98" cy="144.65" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="145.8" y="26" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">d(A, (SBC)) = AH = 12a/5 = 2,4a</text>
+    <text x="165" y="58" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">S</text>
+    <text x="150" y="220" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A</text>
+    <text x="335" y="262" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">B</text>
+    <text x="444" y="182" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">C</text>
+    <text x="249.98" y="136.65" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">H</text>
+    <text x="149" y="143" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3a</text>
+    <text x="247.04" y="245.72" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4a</text>
+    <text x="539" y="102" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">BC ⊥ (SAB) ⇒ BC ⊥ AH</text>
+    <text x="539" y="126" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">AH ⊥ SB ⇒ AH ⊥ (SBC)</text>
+    <text x="539" y="154" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">AH = (3a·4a)/5a</text>
+    <text x="539" y="176" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">= 2,4a</text>
+    <text x="320" y="298" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Khi đáy vuông tại B và SA ⊥ đáy, chỉ cần kẻ 1 đường AH ⊥ SB là thu ngay d(A, (SBC))</text>
+  </g>
+</svg>

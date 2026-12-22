@@ -122,6 +122,8 @@ $$\cos\widehat{SMO} = \dfrac{OM}{SM} = \dfrac{\dfrac{a}{2}}{\dfrac{a\sqrt{3}}{2}
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa góc phẳng nhị diện [S, BC, A] bằng 45 độ]({{ site.baseurl }}/public/images/chapter49/ex_49_03_dihedral_45.svg)
+
 1. Cho hình lập phương $ABCD.A'B'C'D'$. Hãy chỉ ra một mặt phẳng vuông góc với $(ABCD)$ và đi qua đường chéo $AC$.
 
 <details markdown="1">
@@ -142,6 +144,8 @@ Trong $\triangle SAB$ vuông cân tại $A$ ($SA = AB = a$), ta được $\wideh
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa giao tuyến d của hai mặt phẳng cùng vuông góc (R)]({{ site.baseurl }}/public/images/chapter49/ex_49_03_two_planes_perp.svg)
 
 1. Phân biệt sự khác nhau về khoảng giá trị giữa **góc giữa hai mặt phẳng** và **góc nhị diện**.
 

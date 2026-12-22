@@ -133,6 +133,8 @@ Nếu hai đường thẳng $a, b$ nằm trong $(P)$ cùng song song với $(Q)$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa lăng trụ lục giác và kiểm tra công thức Euler]({{ site.baseurl }}/public/images/chapter48/ex_48_04_hex_prism_euler.svg)
+
 Một hình lăng trụ lục giác (hai đáy là lục giác) có bao nhiêu mặt, bao nhiêu cạnh và bao nhiêu đỉnh? Kiểm tra xem công thức Euler $V - E + F = 2$ (với $V$ là số đỉnh, $E$ là số cạnh, $F$ là số mặt) có đúng cho hình lăng trụ này không.
 
 <details markdown="1">
@@ -160,6 +162,8 @@ Cho hai mặt phẳng song song $(P) \parallel (Q)$. Khẳng định nào sau đ
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh
+
+![Minh họa chứng minh hai mặt phẳng (BDA') và (B'D'C) song song]({{ site.baseurl }}/public/images/chapter48/ex_48_04_parallel_planes_box.svg)
 
 Cho hình hộp $ABCD.A'B'C'D'$. Chứng minh rằng hai mặt phẳng $(BDA')$ và $(B'D'C)$ song song với nhau.
 
