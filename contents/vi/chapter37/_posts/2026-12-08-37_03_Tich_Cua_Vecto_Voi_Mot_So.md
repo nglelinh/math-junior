@@ -178,6 +178,8 @@ $2x - 4 = 0 \implies x = 2$; $\quad y + 5 = 0 \implies y = -5$.
 
 </details>
 
+![Minh họa Bậc 1 & Bậc 2: Đường trung bình, trung tuyến và điểm M chia đoạn AB theo tỉ số -4]({{ site.baseurl }}/public/images/chapter37/ex_37_03_b1_b2_scalar_div.svg)
+
 ### Bậc 3: Phân tích và Chứng minh
 
 5. Cho $\triangle ABC$, gọi $G$ là trọng tâm và $O$ là một điểm bất kì trên mặt phẳng. Chứng minh rằng:
@@ -203,6 +205,8 @@ $\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} = 3\overrightar
   $\overrightarrow{OA} + \overrightarrow{OB} + \overrightarrow{OC} + \overrightarrow{OD} = 2(\overrightarrow{OM} + \overrightarrow{ON}) = 2(2\overrightarrow{OI}) = 4\overrightarrow{OI}$.
 
 </details>
+
+![Minh họa Bậc 3: Hệ thức trọng tâm OG và trung điểm đoạn nối trung điểm tứ giác 4OI]({{ site.baseurl }}/public/images/chapter37/ex_37_03_b3_quad_midpoint.svg)
 
 ### Bậc 4: So sánh và Tư duy phản biện
 
@@ -241,6 +245,8 @@ Từ $\overrightarrow{AB} = 2\overrightarrow{CD}$ mới suy ra hai vector cùng 
 $\overrightarrow{AB} = 2\overrightarrow{AI}$ đúng (cùng hướng và dài gấp đôi). Còn $\overrightarrow{AB} = -2\overrightarrow{IA} = 2\overrightarrow{AI}$ cũng đúng!
 
 </details>
+
+![Minh họa Luyện tập thêm: Điểm D chia cạnh BC và chứng minh ba điểm B, I, K thẳng hàng]({{ site.baseurl }}/public/images/chapter37/ex_37_03_lt_collinear.svg)
 
 **Bài tập 2 (Thông hiểu).** Cho $\triangle ABC$, gọi $D$ là điểm thoả mãn $\overrightarrow{BD} = \dfrac{1}{3}\overrightarrow{BC}$. Biểu diễn $\overrightarrow{AD}$ theo $\overrightarrow{AB}$ và $\overrightarrow{AC}$.
 

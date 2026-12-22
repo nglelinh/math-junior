@@ -186,6 +186,8 @@ Dựng hình bình hành $ABDC$. Khi đó $\overrightarrow{AB} + \overrightarrow
 
 </details>
 
+![Minh họa Bậc 1 & Bậc 2: Tổng hiệu vector trong tam giác vuông và cực trị |a + b|]({{ site.baseurl }}/public/images/chapter37/ex_37_02_b1_b2_sum_diff.svg)
+
 ### Bậc 3: Phân tích và Chứng minh
 
 5. Cho $\triangle ABC$ có trọng tâm $G$, gọi $I$ là trung điểm của cạnh $BC$. Chứng minh rằng $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0}$ (gợi ý: dựng hình bình hành $BGCD$).
@@ -212,6 +214,8 @@ Vậy $\overrightarrow{MA} + \overrightarrow{MC} = \overrightarrow{MB} + \overri
 
 </details>
 
+![Minh họa Bậc 3 & Bậc 5: Dựng hình bình hành BGCD chứng minh trọng tâm và vòng gấp khúc khép kín]({{ site.baseurl }}/public/images/chapter37/ex_37_02_b3_centroid_para.svg)
+
 ### Bậc 4: So sánh và Tư duy phản biện
 
 7. Khi chứng minh $\overrightarrow{AB} + \overrightarrow{CD} = \overrightarrow{AD} + \overrightarrow{CB}$, bạn Hùng chuyển vế để dùng quy tắc hiệu ($\overrightarrow{AB} - \overrightarrow{AD} = \overrightarrow{DB}$), còn bạn Mai giữ nguyên vế trái rồi chèn điểm $D$ vào $\overrightarrow{AB}$ ($\overrightarrow{AB} = \overrightarrow{AD} + \overrightarrow{DB}$) và chèn điểm $B$ vào $\overrightarrow{CD}$. So sánh hai cách tiếp cận này khi gặp biểu thức có nhiều vector hơn (ví dụ $6$ vector).
@@ -231,6 +235,8 @@ Cả hai cách đều đúng, nhưng **chuyển vế kết hợp quy tắc hiệ
 Với $\lvert \vec{F}_1 \rvert = \lvert \vec{F}_2 \rvert = 50\text{ N}$ và góc $120^\circ$: hình bình hành tạo bởi hai lực là hình thoi gồm hai tam giác đều ghép lại, nên đường chéo nối hai đỉnh có góc $120^\circ$ bằng đúng cạnh hình thoi: $\lvert \vec{F}_1 + \vec{F}_2 \rvert = 50\text{ N}$ (bằng đúng lực thành phần). Nếu góc giữa hai lực **lớn hơn $120^\circ$** (tới gần $180^\circ$), hợp lực sẽ **nhỏ hơn** hẳn từng lực thành phần (và bằng $0$ khi góc là $180^\circ$).
 
 </details>
+
+![Minh họa Bậc 4 & Luyện tập thêm: Hợp lực của hai lực bằng nhau góc 120° và góc 60°]({{ site.baseurl }}/public/images/chapter37/ex_37_02_b4_lt_forces.svg)
 
 ### Bậc 5: Khám phá mở rộng
 

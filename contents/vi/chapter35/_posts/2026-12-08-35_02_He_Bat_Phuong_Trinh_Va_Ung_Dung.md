@@ -187,6 +187,8 @@ Vậy miền nghiệm là tứ giác $OABC$ với $4$ đỉnh $O(0; 0), A(5; 0),
 
 </details>
 
+![Minh họa Bậc 1 & Bậc 2: Miền tứ giác lồi và xác định tọa độ 4 đỉnh OABC]({{ site.baseurl }}/public/images/chapter35/ex_35_02_b1_b2_polygons.svg)
+
 **Bài 4.** Tại sao hệ bất phương trình $\begin{cases} x + y \le 2 \\ x + y \ge 5 \end{cases}$ không có nghiệm nào (miền nghiệm là tập rỗng)? Mô tả vị trí hình học của hai nửa mặt phẳng đó.
 
 <details markdown="1">
@@ -216,6 +218,8 @@ Tính $F = 5x + 6y$:
 Vậy lãi lớn nhất là **$54$ triệu đồng** khi trồng $6\text{ ha}$ dứa và $4\text{ ha}$ củ đậu.
 
 </details>
+
+![Minh họa Bậc 2 & Bậc 3: Hệ vô nghiệm tách rời và bài toán trồng dứa – củ đậu]({{ site.baseurl }}/public/images/chapter35/ex_35_02_b2_b3_empty_and_farm.svg)
 
 **Bài 6.** Tìm GTNN của $F = x + y$ trên miền nghiệm không bị chặn $\begin{cases} x \ge 0 \\ y \ge 0 \\ 2x + y \ge 4. \end{cases}$ Biểu thức $F$ có GTLN trên miền này không? Vì sao?
 
@@ -248,6 +252,8 @@ Vì $x, y$ có thể tăng tùy ý về $+\infty$ (miền không bị chặn ph�
 Với $F_2 = 2x + y$, đường đồng mức $2x + y = 8$ trùng đúng với cạnh $BC$ của tam giác! Do đó không chỉ $B$ và $C$ mà **mọi điểm nằm trên đoạn thẳng $BC$** đều cho cùng giá trị lớn nhất bằng $8$.
 
 </details>
+
+![Minh họa Bậc 3 & Bậc 4: Miền không bị chặn và đường đồng mức 2x + y = 8 trùng cạnh BC]({{ site.baseurl }}/public/images/chapter35/ex_35_02_b3_b4_unbounded_level.svg)
 
 ### Bậc 5: Khám phá mở rộng
 

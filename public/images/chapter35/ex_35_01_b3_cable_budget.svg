@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" width="620" height="300">
+  <title>Miền nghiệm bài toán chi phí lắp cáp viễn thông — Bài 5</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="619" height="299" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="618" height="298" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="316.4" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <polygon points="88,240 368,240 88,82.5" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <rect x="438" y="72" width="164" height="130" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="60" y1="240" x2="429.6" y2="240" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="88" y1="252.6" x2="88" y2="66.75" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+  </g>
+  <g id="main">
+    <line x1="88" y1="82.5" x2="368" y2="240" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="6,4"/>
+    <line x1="256" y1="240" x2="256" y2="177" stroke="#be123c" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="4,3"/>
+  </g>
+  <g id="markers">
+    <circle cx="256" cy="229.5" r="3.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="256" cy="219" r="3.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="256" cy="208.5" r="3.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="256" cy="198" r="3.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="256" cy="187.5" r="3.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="256" cy="177" r="4.2" fill="#ffffff" stroke="#be123c" stroke-width="2.0"/>
+    <circle cx="368" cy="240" r="3.8" fill="#334155" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="88" cy="82.5" r="3.8" fill="#334155" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="176.2" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 5: 3x + 2y &lt; 30 (x, y &gt; 0) và x = 6</text>
+    <text x="425.6" y="254" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="75" y="72.75" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="77" y="253" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="368" y="255" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">10</text>
+    <text x="72" y="82.5" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">15</text>
+    <text x="256" y="255" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">6</text>
+    <text x="292" y="173" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">(6; 6) loại</text>
+    <text x="302" y="191.5" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y_max = 5 ngày</text>
+    <text x="520" y="94" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Chi phí &lt; 30 triệu</text>
+    <text x="520" y="118" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Thợ chính: x = 6 ngày</text>
+    <text x="520" y="138" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• 18 + 2y &lt; 30 ⇒ y &lt; 6</text>
+    <text x="520" y="160" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Điểm (6; 6) trên biên</text>
+    <text x="520" y="180" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">⇒ Tối đa 5 ngày!</text>
+    <text x="310" y="283" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Vì dấu ngặt (&lt;) không lấy điểm biên (6; 6) nên số ngày nguyên dương lớn nhất của thợ phụ là y = 5</text>
+  </g>
+</svg>

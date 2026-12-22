@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 295" width="620" height="295">
+  <title>Parabol y = 2x² + 1 đi qua 3 điểm A, B, C — Bài 2</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="619" height="294" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="618" height="293" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="498.8" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <rect x="425" y="76" width="174" height="134" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="40" y1="232" x2="417.4" y2="232" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="225" y1="252.4" x2="225" y2="55.2" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="299" y1="232" x2="299" y2="130" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="151" y1="232" x2="151" y2="130" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="151" y1="130" x2="299" y2="130" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <path d="M 119.9 60.9 L 123.4 69.9 L 126.9 78.6 L 130.4 86.9 L 133.9 95.0 L 137.4 102.8 L 140.9 110.2 L 144.4 117.4 L 147.9 124.3 L 151.4 130.8 L 154.9 137.1 L 158.4 143.0 L 162.0 148.6 L 165.5 154.0 L 169.0 159.0 L 172.5 163.7 L 176.0 168.1 L 179.5 172.3 L 183.0 176.1 L 186.5 179.6 L 190.0 182.8 L 193.5 185.7 L 197.0 188.2 L 200.5 190.5 L 204.0 192.5 L 207.5 194.2 L 211.0 195.6 L 214.5 196.6 L 218.0 197.4 L 221.5 197.8 L 225.0 198.0 L 228.5 197.8 L 232.0 197.4 L 235.5 196.6 L 239.0 195.6 L 242.5 194.2 L 246.0 192.5 L 249.5 190.5 L 253.0 188.2 L 256.5 185.7 L 260.0 182.8 L 263.5 179.6 L 267.0 176.1 L 270.5 172.3 L 274.0 168.1 L 277.5 163.7 L 281.0 159.0 L 284.5 154.0 L 288.0 148.6 L 291.6 143.0 L 295.1 137.1 L 298.6 130.8 L 302.1 124.3 L 305.6 117.4 L 309.1 110.2 L 312.6 102.8 L 316.1 95.0 L 319.6 86.9 L 323.1 78.6 L 326.6 69.9 L 330.1 60.9" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="225" cy="198" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="299" cy="130" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="151" cy="130" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="267.4" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 2: Tìm parabol y = ax² + bx + c qua A(0;1), B(1;3), C(−1;3)</text>
+    <text x="413.4" y="246" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="212" y="61.2" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="214" y="245" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="255" y="204" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A(0; 1)</text>
+    <text x="329" y="130" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">B(1; 3)</text>
+    <text x="117" y="130" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">C(−1; 3)</text>
+    <text x="512" y="98" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Hệ 3 phương trình</text>
+    <text x="512" y="122" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• c = 1</text>
+    <text x="512" y="142" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• a + b + 1 = 3</text>
+    <text x="512" y="162" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• a − b + 1 = 3</text>
+    <text x="512" y="188" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">⇒ y = 2x² + 1</text>
+    <text x="310" y="278" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Ba điểm không thẳng hàng xác định duy nhất một parabol qua hệ phương trình bậc nhất ba ẩn</text>
+  </g>
+</svg>
