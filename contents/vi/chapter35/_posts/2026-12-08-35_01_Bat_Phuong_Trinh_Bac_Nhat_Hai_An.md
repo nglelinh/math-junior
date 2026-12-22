@@ -179,6 +179,8 @@ $$x + 2y \le 4.$$
 
 </details>
 
+![Minh họa Bậc 1 & Bậc 2: Kiểm tra điểm nghiệm và xác định bất phương trình từ miền nghiệm]({{ site.baseurl }}/public/images/chapter35/ex_35_01_b1_b2_halfplane.svg)
+
 ### Bậc 3: Phân tích và Chứng minh
 
 **Bài 5.** Một công ty viễn thông cần lắp đặt đường dây cáp nối hai trạm, chi phí nhân công là $3$ triệu đồng/ngày cho nhóm thợ chính ($x$ ngày) và $2$ triệu đồng/ngày cho nhóm thợ phụ ($y$ ngày). Biết tổng chi phí nhân công phải nhỏ hơn $30$ triệu đồng. Viết bất phương trình biểu diễn mối liên hệ giữa $x$ và $y$, và cho biết nếu nhóm thợ chính làm $6$ ngày thì nhóm thợ phụ có thể làm tối đa bao nhiêu ngày (biết $y$ là số nguyên dương)?
@@ -205,6 +207,8 @@ $$ax_0 + by_0 \le c \iff -(ax_0 + by_0) \ge -c \iff -ax_0 - by_0 \ge -c$$
 
 </details>
 
+![Minh họa Bậc 3: Miền nghiệm bài toán chi phí lắp đặt cáp viễn thông 3x + 2y < 30]({{ site.baseurl }}/public/images/chapter35/ex_35_01_b3_cable_budget.svg)
+
 ### Bậc 4: So sánh và Tư duy phản biện
 
 **Bài 7.** Bảng sau liệt kê bốn dạng bất phương trình bậc nhất hai ẩn có chung đường biên $d: x + y = 2$. Hãy điền thông tin về nét vẽ đường biên và việc có chứa gốc $O(0; 0)$ hay không:
@@ -225,6 +229,8 @@ $$ax_0 + by_0 \le c \iff -(ax_0 + by_0) \ge -c \iff -ax_0 - by_0 \ge -c$$
 - $x + y > 2$: nét đứt, **không** chứa $O(0; 0)$ (vì $0 > 2$ sai).
 
 </details>
+
+![Minh họa Bậc 4: Bốn dạng miền nghiệm chung đường biên x + y = 2]({{ site.baseurl }}/public/images/chapter35/ex_35_01_b4_four_regions.svg)
 
 ### Bậc 5: Khám phá mở rộng
 

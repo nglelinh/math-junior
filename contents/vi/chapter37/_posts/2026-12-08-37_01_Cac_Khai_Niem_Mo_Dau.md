@@ -169,6 +169,8 @@ Vì $B$ nằm giữa $A$ và $C$ nên theo thứ tự trên đường thẳng l�
 
 </details>
 
+![Minh họa Bậc 1 & Bậc 2: Độ dài vector trong hình chữ nhật 6×8 và ba điểm thẳng hàng A, B, C]({{ site.baseurl }}/public/images/chapter37/ex_37_01_b1_rect_vectors.svg)
+
 ### Bậc 3: Phân tích và Chứng minh
 
 5. Cho $\triangle ABC$ có $M, N, P$ lần lượt là trung điểm của các cạnh $BC, CA, AB$. Chứng minh rằng $\overrightarrow{AP} = \overrightarrow{PB} = \overrightarrow{NM}$.
@@ -193,6 +195,8 @@ Do đó $\overrightarrow{MN} = \overrightarrow{QP}$ (suy ra $MNPQ$ là hình bì
 
 </details>
 
+![Minh họa Bậc 3: Vector bằng nhau qua đường trung bình tam giác và hình bình hành trung điểm MNPQ]({{ site.baseurl }}/public/images/chapter37/ex_37_01_b3_midpoints.svg)
+
 ### Bậc 4: So sánh và Tư duy phản biện
 
 7. Trong Định nghĩa 1, người ta quy ước vector-không $\vec{0}$ **cùng hướng với mọi vector**. Nếu bỏ quy ước này và coi $\vec{0}$ không cùng hướng với vector nào cả, thì tính chất bắc cầu *"Nếu $\vec{a}$ cùng hướng với $\vec{b}$ và $\vec{b}$ cùng hướng với $\vec{c}$ thì..."* có gặp vấn đề gì không?
@@ -215,6 +219,8 @@ Nếu $\vec{0}$ không cùng hướng với vector khác $\vec{0}$, ta không th
 Nếu chỉ xét $AB = DC$ và $AB \parallel DC$, điều đó mới cho thấy $ABCD$ là hình bình hành *hoặc* là tứ giác tự cắt (hình thang chéo nếu đổi thứ tự $C, D$). Ngay cả khi $A, B, C, D$ là tứ giác lồi, $AB \parallel CD$ và $AB = CD$ có thể ứng với $ABCD$ là hình bình hành (lúc đó $\overrightarrow{AB} = \overrightarrow{DC}$) hoặc $ABDC$ là hình bình hành (lúc đó $\overrightarrow{AB} = \overrightarrow{CD}$). Do đó, đẳng thức vector $\overrightarrow{AB} = \overrightarrow{DC}$ **chặt chẽ hơn**, vừa khẳng định song song, bằng nhau, vừa khóa chặt đúng thứ tự hướng đỉnh của hình bình hành $ABCD$.
 
 </details>
+
+![Minh họa Bậc 4: Phân biệt thứ tự đỉnh giữa AB = DC và AB = CD]({{ site.baseurl }}/public/images/chapter37/ex_37_01_b4_order_matters.svg)
 
 ### Bậc 5: Khám phá mở rộng
 

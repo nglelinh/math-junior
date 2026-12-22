@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 305" width="660" height="305">
+  <title>Chứng minh GA + GB + GC = 0 và đường gấp khúc khép kín — Bài 5 &amp; Bài 10</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="659" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="658" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="255.6" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <rect x="360" y="14" width="263.2" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <polygon points="415,220 392,128 485,76 595,118 568,224" fill="rgba(190,18,60,0.09)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="340" y1="22" x2="340" y2="272" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+  </g>
+  <g id="main">
+    <polygon points="166,62 62,186 270,186" fill="rgba(15,118,110,0.09)" stroke="#334155" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="62,186 166,144.67 270,186 166,227.33" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="5,4"/>
+    <line x1="166" y1="144.67" x2="166" y2="62" stroke="#be123c" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+    <line x1="166" y1="144.67" x2="62" y2="186" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr-teal)"/>
+    <line x1="166" y1="144.67" x2="270" y2="186" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr-teal)"/>
+    <line x1="166" y1="144.67" x2="166" y2="227.33" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+    <line x1="415" y1="220" x2="392" y2="128" stroke="#be123c" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+    <line x1="392" y1="128" x2="485" y2="76" stroke="#be123c" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+    <line x1="485" y1="76" x2="595" y2="118" stroke="#be123c" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+    <line x1="595" y1="118" x2="568" y2="224" stroke="#be123c" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+    <line x1="568" y1="224" x2="415" y2="220" stroke="#be123c" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+  </g>
+  <g id="markers">
+    <circle cx="166" cy="62" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="62" cy="186" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="270" cy="186" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="166" cy="144.67" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="166" cy="186" r="3.0" fill="#334155" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="166" cy="227.33" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="415" cy="220" r="3.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="392" cy="128" r="3.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="485" cy="76" r="3.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="595" cy="118" r="3.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="568" cy="224" r="3.4" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="145.8" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 5: Dựng hình bình hành BGCD</text>
+    <text x="180" y="58" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A</text>
+    <text x="48" y="190" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">B</text>
+    <text x="284" y="190" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">C</text>
+    <text x="151" y="136.67" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">G</text>
+    <text x="178" y="176" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">I</text>
+    <text x="180" y="231.33" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">D</text>
+    <text x="248" y="232" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">GD = −GA</text>
+    <text x="491.6" y="26" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 10: Vòng khép kín ⇒ tổng = 0</text>
+    <text x="399" y="230" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A₁</text>
+    <text x="376" y="122" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A₂</text>
+    <text x="485" y="61" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A₃</text>
+    <text x="611" y="114" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A₄</text>
+    <text x="584" y="234" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A₅</text>
+    <text x="496" y="156" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">∑ AᵢAᵢ₊₁ = 0</text>
+    <text x="330" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Hình trái: GB + GC = GD = −GA ⇒ GA + GB + GC = 0  |  Hình phải: Khép vòng trắc địa tổng dịch chuyển bằng 0</text>
+  </g>
+</svg>

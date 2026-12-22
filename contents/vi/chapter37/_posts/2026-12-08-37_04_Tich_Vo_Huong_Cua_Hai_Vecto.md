@@ -175,6 +175,8 @@ Do đó công cơ học $A = \vec{F} \cdot \vec{d} = 20 \cdot 15 \cdot \cos 90^\
 
 </details>
 
+![Minh họa Bậc 1 & Bậc 2: Tích vô hướng trong tam giác vuông 3-4-5 và công bằng 0 khi F vuông góc d]({{ site.baseurl }}/public/images/chapter37/ex_37_04_b1_b2_dot_work.svg)
+
 ### Bậc 3: Phân tích và Chứng minh
 
 5. Cho hình vuông $ABCD$ cạnh $a$. Gọi $M$ là trung điểm $BC$ và $N$ là trung điểm $CD$. Dùng tích vô hướng để chứng minh rằng $AM \perp BN$.
@@ -206,6 +208,8 @@ $$= (\overrightarrow{AB}\cdot\overrightarrow{AD} - \overrightarrow{AD}\cdot\over
 
 </details>
 
+![Minh họa Bậc 3: Chứng minh AM vuông góc BN trong hình vuông và trực tâm tam giác]({{ site.baseurl }}/public/images/chapter37/ex_37_04_b3_square_ortho.svg)
+
 ### Bậc 4: So sánh và Tư duy phản biện
 
 7. Trong phép nhân số thực thông thường, từ $a \cdot b = a \cdot c$ (với $a \neq 0$) ta luôn suy ra $b = c$. Với tích vô hướng của vector, nếu $\vec{a} \cdot \vec{b} = \vec{a} \cdot \vec{c}$ (với $\vec{a} \neq \vec{0}$), ta có suy ra được $\vec{b} = \vec{c}$ không? Hãy lấy một ví dụ hình học minh họa!
@@ -229,6 +233,8 @@ $$= (\overrightarrow{AB}\cdot\overrightarrow{AD} - \overrightarrow{AD}\cdot\over
 **Cách 2** nhanh và gọn hơn hẳn: $\overrightarrow{BA} \cdot \overrightarrow{BC} = \overrightarrow{BA} \cdot (\overrightarrow{BA} + \overrightarrow{AC}) = BA^2 + 0 = 3^2 = 9$ (thậm chí không cần tính cạnh huyền $BC = 5$ hay $\cos B$!). Ý nghĩa hình học: tích vô hướng bằng độ dài $BA$ nhân với **hình chiếu vuông góc** của $\overrightarrow{BC}$ lên phương $BA$ (chính là $BA$).
 
 </details>
+
+![Minh họa Bậc 4 & Luyện tập thêm: Phản ví dụ cùng hình chiếu vuông góc và công kéo vật góc 30°]({{ site.baseurl }}/public/images/chapter37/ex_37_04_b4_lt_proj_work.svg)
 
 ### Bậc 5: Khám phá mở rộng
 

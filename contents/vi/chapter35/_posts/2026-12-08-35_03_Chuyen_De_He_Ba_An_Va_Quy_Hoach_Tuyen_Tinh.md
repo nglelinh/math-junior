@@ -161,6 +161,8 @@ Vậy parabol là $y = 2x^2 + 1$.
 
 </details>
 
+![Minh họa Bậc 1: Parabol y = 2x² + 1 đi qua ba điểm A(0;1), B(1;3), C(-1;3)]({{ site.baseurl }}/public/images/chapter35/ex_35_03_b1_parabola_3pts.svg)
+
 ### Bậc 2: Hiểu khái niệm
 
 **Bài 3.** Không cần giải toàn bộ hệ, hãy giải thích vì sao hệ phương trình sau **vô nghiệm**:
@@ -246,6 +248,8 @@ Vậy $(x; y; z) = (3; 4; 5)$.
 ### Bậc 5: Khám phá mở rộng
 
 **Bài 8.** Trong hình học không gian, mỗi phương trình bậc nhất ba ẩn $ax + by + cz = d$ (với $a, b, c$ không đồng thời bằng $0$) biểu diễn một **mặt phẳng** trong không gian $Oxyz$. Vậy giải một hệ $3$ phương trình bậc nhất ba ẩn thực chất là đi tìm **giao điểm chung của $3$ mặt phẳng**! Em hãy thử hình dung bằng lời xem $3$ mặt phẳng trong căn phòng (như $2$ bức tường và $1$ trần nhà) có thể cắt nhau theo những cách nào để minh họa trực quan cho cả $3$ trường hợp: (1) có đúng $1$ nghiệm, (2) vô nghiệm, và (3) vô số nghiệm (tạo thành một đường thẳng chung)?
+
+![Minh họa Bậc 5: Ba vị trí tương đối của 3 mặt phẳng trong không gian Oxyz]({{ site.baseurl }}/public/images/chapter35/ex_35_03_b5_three_planes.svg)
 
 **Luyện tập thêm.**
 
