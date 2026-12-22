@@ -125,6 +125,8 @@ Khái niệm hợp, giao và độc lập là ngôn ngữ thiết kế của nhi
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa biểu đồ Venn phân biệt biến cố xung khắc và độc lập]({{ site.baseurl }}/public/images/chapter51/ex_51_01_venn_indep.svg)
+
 **Bài 1.** Chọn ngẫu nhiên một số tự nhiên từ $1$ đến $12$. Gọi $A$: *"Số chia hết cho $3$"* và $B$: *"Số chia hết cho $4$"*. Tìm $A \cup B$, $AB$ và kiểm tra xem $A, B$ có xung khắc không, có độc lập không.
 
 <details markdown="1">

@@ -148,6 +148,8 @@ Làm tròn đến hàng phần nghìn ta được $(1{,}02)^4 \approx 1{,}082$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tam giác Pascal và khai triển nhị thức Newton]({{ site.baseurl }}/public/images/chapter40/ex_40_03_pascal_newton.svg)
+
 1. Khai triển $(x + 3)^4$.
 
 <details markdown="1">

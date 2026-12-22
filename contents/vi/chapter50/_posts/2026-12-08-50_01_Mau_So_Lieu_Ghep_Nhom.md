@@ -129,6 +129,8 @@ Giảm đầu mút trái $0{,}5$ và tăng đầu mút phải $0{,}5$, ta thu đ
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa biểu đồ tần số mẫu số liệu ghép nhóm]({{ site.baseurl }}/public/images/chapter50/ex_50_01_grouped_hist.svg)
+
 Cho bảng thống kê quãng đường ($\text{km}$) đi được của một mẫu xe điện sau mỗi lần sạc:
 $[180; 200)$ ($5$ xe), $[200; 220)$ ($12$ xe), $[220; 240)$ ($18$ xe), $[240; 260)$ ($5$ xe).
 Tìm cỡ mẫu $n$, độ dài của mỗi nhóm và giá trị đại diện của từng nhóm.

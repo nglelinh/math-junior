@@ -137,6 +137,8 @@ Khi cộng thêm $10$ vào mọi phần tử $x_i$, số trung bình $\overline{
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa khoảng biến thiên, tứ phân vị và độ lệch chuẩn]({{ site.baseurl }}/public/images/chapter41/ex_41_03_dispersion_sd.svg)
+
 Tính khoảng biến thiên $R$, khoảng tứ phân vị $\Delta_Q$, phương sai $s^2$ và độ lệch chuẩn $s$ của mẫu số liệu: `4, 6, 8, 8, 10, 12` ($n = 6$, làm tròn $s$ đến $2$ chữ số thập phân).
 
 <details markdown="1">

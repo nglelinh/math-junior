@@ -138,6 +138,8 @@ Tổng cộng: $30 + 40 + 10 = 80$ cách.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa phân biệt hoán vị, chỉnh hợp và tổ hợp]({{ site.baseurl }}/public/images/chapter40/ex_40_02_perm_comb.svg)
+
 1. Tính giá trị của $P_6$, $A_8^3$ và $C_9^4$.
 
 <details markdown="1">

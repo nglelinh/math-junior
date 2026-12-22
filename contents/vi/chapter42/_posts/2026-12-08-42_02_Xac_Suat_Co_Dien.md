@@ -118,6 +118,8 @@ Xác suất cổ điển kết hợp tổ hợp là công cụ tính toán chín
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa bài toán xác suất cổ điển rút bi trong hộp]({{ site.baseurl }}/public/images/chapter42/ex_42_02_classical_prob.svg)
+
 **Bài 1.** Một hộp có $5$ viên bi đỏ và $4$ viên bi xanh cùng kích thước. Lấy ngẫu nhiên đồng thời $3$ viên bi. Tính xác suất để cả $3$ viên bi lấy ra có **cùng màu**.
 
 <details markdown="1">

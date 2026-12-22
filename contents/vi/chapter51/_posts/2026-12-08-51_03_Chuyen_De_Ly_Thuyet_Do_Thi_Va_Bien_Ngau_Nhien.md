@@ -122,6 +122,8 @@ Từ một bài toán đi dạo thế kỉ XVIII, lí thuyết đồ thị đã 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa định lí bắt tay trong đồ thị]({{ site.baseurl }}/public/images/chapter51/ex_51_03_handshake_graph.svg)
+
 **Bài 1.** Một đồ thị có $7$ đỉnh và $11$ cạnh. Tính tổng bậc của tất cả $7$ đỉnh trong đồ thị đó.
 
 <details markdown="1">

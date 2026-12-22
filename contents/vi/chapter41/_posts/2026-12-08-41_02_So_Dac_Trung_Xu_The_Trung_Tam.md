@@ -130,6 +130,8 @@ Khi thay $12$ bằng giá trị ngoại lai $100$, số trung bình tăng vọt 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa biểu đồ hộp và tứ phân vị đo xu thế trung tâm]({{ site.baseurl }}/public/images/chapter41/ex_41_02_box_quartiles.svg)
+
 Số giờ tự học trong một tuần của $9$ học sinh lần lượt là: `8, 12, 10, 14, 9, 10, 15, 11, 10`. Tìm số trung bình cộng, trung vị, tứ phân vị và mốt của mẫu số liệu trên.
 
 <details markdown="1">
