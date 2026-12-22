@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 295" width="640" height="295">
+  <title>Giải BPT log_2(3x - 6) &lt;= 3: nhớ kết hợp điều kiện 3x - 6 &gt; 0</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="294" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="293" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="506.4" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <rect x="54" y="196" width="532" height="54" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="7"/>
+  </g>
+  <g id="main">
+    <line x1="54" y1="148" x2="586" y2="148" stroke="#334155" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="220" y1="148" x2="440" y2="148" stroke="#0f766e" stroke-width="6.0" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="220" cy="148" r="5.5" fill="#ffffff" stroke="#be123c" stroke-width="2.0"/>
+    <circle cx="440" cy="148" r="5.5" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="271.2" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Giải bất phương trình log₂(3x − 6) ≤ 3: giao điều kiện xác định!</text>
+    <text x="220" y="172" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2 (ĐK: x &gt; 2)</text>
+    <text x="440" y="172" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">14/3 (x ≤ 14/3)</text>
+    <text x="330" y="126" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Tập nghiệm S = (2; 14/3]</text>
+    <text x="320" y="215" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Cơ số 2 &gt; 1 → GIỮ CHIỀU:  0 &lt; 3x − 6 ≤ 2³ = 8</text>
+    <text x="320" y="237" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">⇔ 6 &lt; 3x ≤ 14 ⇔ 2 &lt; x ≤ 14/3  (Không bao giờ bỏ chặn dưới 0!)</text>
+    <text x="320" y="278" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Khi giải bất phương trình logarit, luôn kẹp 0 &lt; u(x) ≤ aᵇ để không bị sót điều kiện xác định</text>
+  </g>
+</svg>

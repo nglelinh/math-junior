@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305">
+  <title>Tiếp tuyến tại M(2; 4) của đồ thị y = x³ - 2x có hệ số góc k = 10</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="521.6" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <rect x="392" y="78" width="228" height="146" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="54" y1="206" x2="368" y2="206" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="152" y1="250" x2="152" y2="62" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+  </g>
+  <g id="main">
+    <path d="M 68 212 L 71.36 207.7 L 74.72 203.89 L 78.08 200.56 L 81.44 197.69 L 84.8 195.25 L 88.16 193.22 L 91.52 191.6 L 94.88 190.34 L 98.24 189.44 L 101.6 188.86 L 104.96 188.6 L 108.32 188.63 L 111.68 188.93 L 115.04 189.48 L 118.4 190.26 L 121.76 191.24 L 125.12 192.41 L 128.48 193.75 L 131.84 195.23 L 135.2 196.83 L 138.56 198.54 L 141.92 200.33 L 145.28 202.19 L 148.64 204.08 L 152 206 L 155.36 207.92 L 158.72 209.81 L 162.08 211.67 L 165.44 213.46 L 168.8 215.17 L 172.16 216.77 L 175.52 218.25 L 178.88 219.59 L 182.24 220.76 L 185.6 221.74 L 188.96 222.52 L 192.32 223.07 L 195.68 223.37 L 199.04 223.4 L 202.4 223.14 L 205.76 222.56 L 209.12 221.66 L 212.48 220.4 L 215.84 218.78 L 219.2 216.75 L 222.56 214.31 L 225.92 211.44 L 229.28 208.11 L 232.64 204.3 L 236 200 L 239.36 195.18 L 242.72 189.82 L 246.08 183.89 L 249.44 177.39 L 252.8 170.29 L 256.16 162.56 L 259.52 154.19 L 262.88 145.16 L 266.24 135.45 L 269.6 125.02 L 272.96 113.88 L 276.32 101.98 L 279.68 89.32 L 283.04 75.87" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="227.6" y1="246" x2="289.2" y2="70" stroke="#be123c" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="264" cy="142" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="278.8" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Ý nghĩa hình học đạo hàm: tiếp tuyến tại M(2; 4) có k = f&#x27;(2) = 10</text>
+    <text x="232" y="130" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">M(2; 4)</text>
+    <text x="314" y="96" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y = 10x − 16</text>
+    <text x="506" y="102" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.8px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Phương trình tiếp tuyến tại M:</text>
+    <text x="506" y="132" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y = f&#x27;(x₀)(x − x₀) + y₀</text>
+    <text x="506" y="162" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Thay x₀ = 2, y₀ = 4, f&#x27;(2) = 10:</text>
+    <text x="506" y="192" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.8px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y = 10(x − 2) + 4 = 10x − 16</text>
+    <text x="320" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Đạo hàm f&#x27;(x₀) chính là hệ số góc (độ dốc) của đường tiếp tuyến với đồ thị tại x₀</text>
+  </g>
+</svg>

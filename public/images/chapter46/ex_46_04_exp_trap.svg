@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 295" width="640" height="295">
+  <title>Bẫy phương trình 2^x = -4 vô nghiệm vì 2^x luôn dương</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="294" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="293" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="498.8" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <rect x="390" y="78" width="228" height="142" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="54" y1="174" x2="362" y2="174" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="186" y1="250" x2="186" y2="62" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="58" y1="231.6" x2="356" y2="231.6" stroke="#be123c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <path d="M 62.8 171.42 L 67.2 171.23 L 71.6 171.03 L 76 170.82 L 80.4 170.59 L 84.8 170.34 L 89.2 170.08 L 93.6 169.8 L 98 169.5 L 102.4 169.18 L 106.8 168.83 L 111.2 168.46 L 115.6 168.06 L 120 167.64 L 124.4 167.18 L 128.8 166.69 L 133.2 166.17 L 137.6 165.6 L 142 165 L 146.4 164.35 L 150.8 163.66 L 155.2 162.92 L 159.6 162.12 L 164 161.27 L 168.4 160.36 L 172.8 159.38 L 177.2 158.33 L 181.6 157.21 L 186 156 L 190.4 154.71 L 194.8 153.32 L 199.2 151.84 L 203.6 150.25 L 208 148.54 L 212.4 146.72 L 216.8 144.76 L 221.2 142.66 L 225.6 140.41 L 230 138 L 234.4 135.42 L 238.8 132.65 L 243.2 129.68 L 247.6 126.5 L 252 123.09 L 256.4 119.43 L 260.8 115.52 L 265.2 111.32 L 269.6 106.82 L 274 102 L 278.4 96.83 L 282.8 91.29 L 287.2 85.36 L 291.6 79" fill="none" stroke="#0f766e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="labels">
+    <text x="267.4" y="26" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bẫy Bậc 2: Phương trình 2ˣ = −4 VÔ NGHIỆM (vì 2ˣ &gt; 0 với mọi x)</text>
+    <text x="286" y="94" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y = 2ˣ &gt; 0</text>
+    <text x="294" y="219.6" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y = −4 (không cắt!)</text>
+    <text x="504" y="104" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.8px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Hai điều cần phân biệt rõ:</text>
+    <text x="504" y="136" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• aˣ = b: chỉ có nghiệm khi b &gt; 0</text>
+    <text x="504" y="162" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">(nên 2ˣ = −4 VÔ NGHIỆM!)</text>
+    <text x="504" y="194" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• log_a x = b: có nghiệm MỌI b ∈ ℝ</text>
+    <text x="320" y="278" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Đường cong y = 2ˣ nằm hoàn toàn phía trên trục hoành nên không bao giờ cắt đường y = −4</text>
+  </g>
+</svg>

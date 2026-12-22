@@ -122,6 +122,8 @@ Thay $a + a^{-1} = 7$ vào ta được $S^2 = 7 + 2 = 9$. Vì $S > 0$ nên $S = 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa biến đổi lũy thừa số mũ âm và phân số về cùng cơ số]({{ site.baseurl }}/public/images/chapter46/ex_46_01_power_rules.svg)
+
 1. Tính giá trị biểu thức: $M = \left(\dfrac{1}{27}\right)^{-\frac{2}{3}} + 64^{\frac{1}{2}} - 2026^0$.
 
 <details markdown="1">
@@ -142,6 +144,8 @@ $$B = \dfrac{a^{\frac{3}{4}} \cdot a^{\frac{3}{4}}}{a^{\frac{1}{2}}} = a^{\frac{
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa 3 tầng điều kiện xác định của hàm lũy thừa]({{ site.baseurl }}/public/images/chapter46/ex_46_01_power_domain.svg)
 
 3. Tìm tập xác định (điều kiện của $x$) cho các biểu thức sau:
    a) $(x - 2)^{-3}$ $\qquad$ b) $(x - 2)^{\frac{1}{3}}$ $\qquad$ c) $(x^2 - 4)^{\sqrt{2}}$

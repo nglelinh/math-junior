@@ -112,6 +112,8 @@ $$\text{pH} = -\log(10^{-5}) = -(-5) = 5$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa giao điểm đồ thị hàm mũ và hàm logarit với đường thẳng ngang]({{ site.baseurl }}/public/images/chapter46/ex_46_03_exp_log_intersect.svg)
+
 1. Tìm tập xác định của các hàm số sau:
    a) $y = \log_2(x^2 - 4x + 3)$ $\qquad$ b) $y = \ln(x + 1) + 3^{\sqrt{x}}$
 
@@ -134,6 +136,8 @@ $$\text{pH} = -\log(10^{-5}) = -(-5) = 5$$
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa tính đơn điệu của hàm mũ và logarit theo cơ số a]({{ site.baseurl }}/public/images/chapter46/ex_46_03_exp_log_mono.svg)
 
 3. Trong các hàm số sau, hàm số nào **đồng biến**, hàm số nào **nghịch biến** trên tập xác định của nó?
    a) $y = \left(\dfrac{\pi}{3}\right)^x$ $\qquad$ b) $y = \left(\dfrac{e}{3}\right)^x$ $\qquad$ c) $y = \log_{\sqrt{2}} x$ $\qquad$ d) $y = \log_{0{,}2} x$

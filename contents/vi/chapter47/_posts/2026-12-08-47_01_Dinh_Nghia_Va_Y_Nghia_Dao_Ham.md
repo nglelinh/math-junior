@@ -143,6 +143,8 @@ Khái niệm đạo hàm là công cụ mô tả mọi sự biến đổi trong 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa ý nghĩa hình học của đạo hàm là hệ số góc tiếp tuyến]({{ site.baseurl }}/public/images/chapter47/ex_47_01_tangent_line.svg)
+
 **Bài 1.** Dùng định nghĩa, tính đạo hàm của hàm số $f(x) = x^2 - 4x + 1$ tại điểm $x_0 = 3$.
 
 <details markdown="1">
@@ -166,6 +168,8 @@ $$y = 10(x - 2) + 4 \iff y = 10x - 16.$$
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa ý nghĩa vật lí của đạo hàm là vận tốc tức thời]({{ site.baseurl }}/public/images/chapter47/ex_47_01_velocity_deriv.svg)
 
 **Bài 3.** Một chất điểm chuyển động có phương trình $s(t) = 2t^2 + 5t$ ($s$ tính bằng mét, $t$ tính bằng giây).
 a) Tính vận tốc trung bình của chất điểm trong khoảng thời gian từ $t = 2\text{ s}$ đến $t = 2{,}5\text{ s}$.
