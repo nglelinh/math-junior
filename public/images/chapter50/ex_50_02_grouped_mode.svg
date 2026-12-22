@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305">
+  <title>Nhóm chứa mốt [300; 400) và trung bình tiền điện 360 nghìn đồng</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="506.4" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <rect x="394" y="76" width="226" height="148" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="229.6" y1="95" x2="229.6" y2="230" stroke="#be123c" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <line x1="54" y1="230" x2="376" y2="230" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="76" y1="242" x2="76" y2="64" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <rect x="92" y="176" width="86" height="54" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="2.0"/>
+    <rect x="178" y="95" width="86" height="135" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="2.0"/>
+    <rect x="264" y="149" width="86" height="81" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.0"/>
+  </g>
+  <g id="labels">
+    <text x="271.2" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Tiền điện 20 hộ: nhóm chứa mốt [300; 400) ⇒ M_o = x̄ = 360 nghìn</text>
+    <text x="135" y="166" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4 hộ</text>
+    <text x="135" y="246" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">[200;300)</text>
+    <text x="221" y="85" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">10 hộ</text>
+    <text x="221" y="246" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">[300;400)</text>
+    <text x="307" y="139" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">6 hộ</text>
+    <text x="307" y="246" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">[400;500)</text>
+    <text x="229.6" y="168" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">M_o = 360</text>
+    <text x="507" y="100" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Công thức nội suy Mốt:</text>
+    <text x="507" y="130" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">M_o = 300 + (10−4)/[(10−4)+(10−6)]·100</text>
+    <text x="507" y="158" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">= 300 + 60 = 360 nghìn</text>
+    <text x="507" y="192" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.8px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x̄ = (4·250+10·350+6·450)/20 = 360</text>
+    <text x="320" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Mốt nằm trong nhóm có tần số cao nhất và bị kéo lệch về phía nhóm lân cận có tần số lớn hơn</text>
+  </g>
+</svg>

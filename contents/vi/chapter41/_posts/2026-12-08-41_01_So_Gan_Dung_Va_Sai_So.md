@@ -122,6 +122,8 @@ Với giá trị trung tâm $P_0 = 2(12{,}4 + 8{,}2) = 41{,}2\text{ m}$, sai s�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa quy tắc quy tròn số gần đúng và sai số]({{ site.baseurl }}/public/images/chapter41/ex_41_01_rounding_err.svg)
+
 Viết số quy tròn của mỗi số gần đúng sau:
 1. $a = 17{,}284$ với độ chính xác $d = 0{,}03$.
 2. $a = 842\,910$ với độ chính xác $d = 400$.

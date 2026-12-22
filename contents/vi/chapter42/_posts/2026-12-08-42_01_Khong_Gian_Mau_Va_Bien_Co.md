@@ -118,6 +118,8 @@ Việc mô tả không gian mẫu bằng tổ hợp và biến cố đối đư�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa không gian mẫu và biến cố đối]({{ site.baseurl }}/public/images/chapter42/ex_42_01_sample_space.svg)
+
 **Bài 1.** Từ một hộp gồm $5$ tấm thẻ đánh số từ $1$ đến $5$, rút ngẫu nhiên lần lượt $2$ thẻ (không hoàn lại) để lập thành một số có $2$ chữ số. Tính $n(\Omega)$ và mô tả biến cố $A$: *"Số lập được chia hết cho $5$"*.
 
 <details markdown="1">

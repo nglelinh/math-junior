@@ -148,6 +148,8 @@ Theo quy tắc nhân, số $360$ có tất cả $4 \cdot 3 \cdot 2 = 24$ ước 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa quy tắc cộng và quy tắc nhân]({{ site.baseurl }}/public/images/chapter40/ex_40_01_add_mul_rule.svg)
+
 1. Trong tủ đồ có $5$ chiếc áo sơ mi và $3$ chiếc áo phông (các áo đều khác nhau). Có bao nhiêu cách chọn $1$ chiếc áo để mặc? Nếu có thêm $4$ chiếc quần tây khác nhau, có bao nhiêu cách chọn một bộ gồm $1$ áo và $1$ quần?
 
 <details markdown="1">

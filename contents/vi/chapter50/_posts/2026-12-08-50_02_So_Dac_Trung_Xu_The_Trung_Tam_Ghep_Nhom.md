@@ -147,6 +147,8 @@ $$M_e = 2{,}5 + \dfrac{15 - 10}{15} \cdot 3 = 2{,}5 + 1 = 3{,}5\text{ ngày}.$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa nội suy mốt của mẫu số liệu ghép nhóm]({{ site.baseurl }}/public/images/chapter50/ex_50_02_grouped_mode.svg)
+
 Cho bảng thống kê tiền điện hằng tháng (nghìn đồng) của $20$ hộ gia đình:
 $[200; 300)$ ($4$ hộ), $[300; 400)$ ($10$ hộ), $[400; 500)$ ($6$ hộ).
 Tính số tiền điện trung bình $\overline{x}$ và mốt $M_o$ của mẫu số liệu ghép nhóm trên.

@@ -128,6 +128,8 @@ Công thức cộng và công thức nhân là nền tảng của kĩ thuật th
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa công thức cộng và nhân xác suất]({{ site.baseurl }}/public/images/chapter51/ex_51_02_prob_add_mul.svg)
+
 **Bài 1.** Cho hai biến cố độc lập $A$ và $B$ với $P(A) = 0{,}6$ và $P(B) = 0{,}5$. Tính $P(AB)$ và $P(A \cup B)$.
 
 <details markdown="1">
