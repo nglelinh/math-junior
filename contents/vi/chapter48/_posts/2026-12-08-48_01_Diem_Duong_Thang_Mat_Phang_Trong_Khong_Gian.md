@@ -138,6 +138,8 @@ Khi vẽ hình trên giấy phẳng, nhiều bạn thấy hai đoạn thẳng v�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa hình chóp ngũ giác S.ABCDE]({{ site.baseurl }}/public/images/chapter48/ex_48_01_pentagonal_pyramid.svg)
+
 Cho một hình chóp ngũ giác $S.ABCDE$ (đáy là ngũ giác $ABCDE$). Hỏi hình chóp này có tất cả bao nhiêu mặt, bao nhiêu cạnh và bao nhiêu đỉnh?
 
 <details markdown="1">
@@ -162,6 +164,8 @@ Số mặt phẳng là $C_5^3 = \dfrac{5 \cdot 4}{2} = 10$ mặt phẳng.
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh
+
+![Minh họa tìm giao tuyến (ABM) và (SCD) trong hình chóp S.ABCD]({{ site.baseurl }}/public/images/chapter48/ex_48_01_plane_intersection.svg)
 
 Cho hình chóp $S.ABCD$ có đáy $ABCD$ là tứ giác lồi ($AB$ không song song $CD$, $AD$ không song song $BC$). Gọi $M$ là một điểm thuộc cạnh $SC$ ($M \ne S, C$). Tìm giao điểm của đường thẳng $SD$ với mặt phẳng $(ABM)$.
 

@@ -133,6 +133,8 @@ $$\begin{cases} d \not\subset (P) \\ d' \subset (P) \\ d \parallel d' \end{cases
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa chứng minh đường thẳng IJ song song mặt phẳng (ABCD)]({{ site.baseurl }}/public/images/chapter48/ex_48_03_line_parallel_plane.svg)
+
 Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $I, J$ lần lượt là trung điểm của $SA$ và $SB$. Chứng minh $IJ \parallel (ABCD)$.
 
 <details markdown="1">
@@ -157,6 +159,8 @@ Ví dụ trong hình hộp chữ nhật $ABCD.A'B'C'D'$: cạnh $A'B' \parallel 
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh
+
+![Minh họa hai hình bình hành không đồng phẳng và OO' song song (ADF)]({{ site.baseurl }}/public/images/chapter48/ex_48_03_two_parallelograms.svg)
 
 Cho hai hình bình hành $ABCD$ và $ABEF$ không cùng nằm trong một mặt phẳng. Gọi $O, O'$ lần lượt là tâm của $ABCD$ và $ABEF$. Chứng minh $OO' \parallel (ADF)$ và $OO' \parallel (BCE)$.
 

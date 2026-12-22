@@ -121,6 +121,8 @@ $$\tan\widehat{A'BA} = \dfrac{AA'}{AB} = \dfrac{a\sqrt{3}}{a} = \sqrt{3} \implie
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa góc giữa đường thẳng và mặt phẳng đáy trong chóp và hộp]({{ site.baseurl }}/public/images/chapter49/ex_49_05_line_plane_angle.svg)
+
 1. Cho hình chóp $S.ABC$ có $SA \perp (ABC)$, $SA = 2a$ và $AC = 2a$. Tính góc giữa đường thẳng $SC$ và mặt phẳng $(ABC)$.
 
 <details markdown="1">
@@ -143,6 +145,8 @@ Trong $\triangle ACC'$ vuông cân tại $C$: $\tan\widehat{C'AC} = \dfrac{CC'}{
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa quy tắc 3 bước xác định góc giữa đường thẳng và mặt phẳng]({{ site.baseurl }}/public/images/chapter49/ex_49_05_proj_trap.svg)
 
 1. Trong Ví dụ 2 (tìm góc giữa $SC$ và $(SAB)$), vì sao không được lấy góc $\widehat{CSA}$ làm đáp số?
 

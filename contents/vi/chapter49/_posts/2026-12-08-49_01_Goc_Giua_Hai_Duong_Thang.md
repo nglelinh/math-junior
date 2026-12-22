@@ -112,6 +112,8 @@ $$(AB, CD) = 180^\circ - 120^\circ = 60^\circ.$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa góc giữa các đường thẳng trong hình hộp chữ nhật]({{ site.baseurl }}/public/images/chapter49/ex_49_01_angle_lines_box.svg)
+
 1. Cho hình hộp chữ nhật $ABCD.A'B'C'D'$. Tính góc giữa $AD$ và $B'C'$, và góc giữa $AB$ và $CC'$.
 
 <details markdown="1">
@@ -132,6 +134,8 @@ $\triangle ABC$ là tam giác đều nên $(AB, BC) = \widehat{ABC} = 60^\circ$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa tứ diện đều và quy tắc lấy góc nhọn giữa hai đường thẳng]({{ site.baseurl }}/public/images/chapter49/ex_49_01_tetra_angle.svg)
 
 1. Trong Ví dụ 3, sau khi tính được $\widehat{MPN} = 120^\circ$, tại sao ta lại kết luận $(AB, CD) = 60^\circ$ thay vì $120^\circ$?
 

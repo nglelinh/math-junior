@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 315" width="640" height="315">
+  <title>Hình lăng trụ lục giác và công thức Euler</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="314" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="313" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="392.4" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <polygon points="123.51,237.63 188.06,257.95 294.42,252.05 326.49,214.37 261.94,194.05 155.58,199.95" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <rect x="390" y="78" width="224" height="158" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="326.49" y1="214.37" x2="261.94" y2="194.05" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="261.94" y1="194.05" x2="155.58" y2="199.95" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="155.58" y1="199.95" x2="123.51" y2="237.63" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="261.94" y1="194.05" x2="261.94" y2="66.05" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="155.58" y1="199.95" x2="155.58" y2="71.95" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <polygon points="123.51,109.63 188.06,129.95 294.42,124.05 326.49,86.37 261.94,66.05 155.58,71.95" fill="rgba(15,118,110,0.16)" stroke="#0f766e" stroke-width="2.3" stroke-linejoin="round"/>
+    <line x1="123.51" y1="237.63" x2="188.06" y2="257.95" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="188.06" y1="257.95" x2="294.42" y2="252.05" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="294.42" y1="252.05" x2="326.49" y2="214.37" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="123.51" y1="237.63" x2="123.51" y2="109.63" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="188.06" y1="257.95" x2="188.06" y2="129.95" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="294.42" y1="252.05" x2="294.42" y2="124.05" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="326.49" y1="214.37" x2="326.49" y2="86.37" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+  <g id="labels">
+    <text x="214.2" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Lăng trụ lục giác &amp; Công thức Euler V − E + F = 2</text>
+    <text x="502" y="102" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Kiểm tra công thức Euler:</text>
+    <text x="502" y="130" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Đỉnh (V): 6 + 6 = 12</text>
+    <text x="502" y="154" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Cạnh (E): 6 + 6 + 6 = 18</text>
+    <text x="502" y="178" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Mặt (F): 2 đáy + 6 bên = 8</text>
+    <text x="502" y="210" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">V − E + F = 12 − 18 + 8 = 2 ✓</text>
+    <text x="320" y="298" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Mọi khối đa diện lồi đều thỏa mãn định lí Euler: V − E + F = 2</text>
+  </g>
+</svg>

@@ -122,6 +122,8 @@ Xét mặt phẳng đáy $(ABCD)$:
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa mặt phẳng vuông góc với AA' và BC trong hình lập phương]({{ site.baseurl }}/public/images/chapter49/ex_49_02_cube_perp_planes.svg)
+
 1. Cho hình lập phương $ABCD.A'B'C'D'$. Hãy kể tên hai mặt phẳng vuông góc với đường thẳng $AA'$ và hai mặt phẳng vuông góc với đường thẳng $BC$.
 
 <details markdown="1">
@@ -142,6 +144,8 @@ Vì $SA \perp (ABCD)$ nên $SA$ vuông góc với **mọi** đường thẳng n�
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa SA vuông góc mặt đáy và điều kiện hai đường cắt nhau]({{ site.baseurl }}/public/images/chapter49/ex_49_02_line_perp_plane.svg)
 
 1. Vì sao trong Định lí 1 ($d \perp (P)$), hai đường thẳng $a$ và $b$ nằm trong $(P)$ bắt buộc phải **cắt nhau**?
 
