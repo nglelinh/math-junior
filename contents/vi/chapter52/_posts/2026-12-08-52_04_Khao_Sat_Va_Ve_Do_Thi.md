@@ -135,6 +135,8 @@ Kĩ năng đọc và phân tích đồ thị hàm số được dùng trực ti�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đồ thị hàm nhất biến và tâm đối xứng]({{ site.baseurl }}/public/images/chapter52/ex_52_04_rational_sym.svg)
+
 **Câu 1.** Tìm giao điểm của đồ thị hàm số $y = \dfrac{2x + 4}{x - 1}$ với hai trục tọa độ $Ox$, $Oy$ và xác định tâm đối xứng của đồ thị.
 
 <details markdown="1">
@@ -158,6 +160,8 @@ $y' = -3x^2 + 3 = 0 \iff x = -1$ hoặc $x = 1$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa đồ thị hàm bậc ba hệ số a âm]({{ site.baseurl }}/public/images/chapter52/ex_52_04_cubic_neg.svg)
 
 **Câu 3.** Đồ thị hàm số $y = \dfrac{ax + b}{cx + d}$ có TCĐ là $x = -2$, TCN là $y = 3$ và đi qua điểm $M(0; 1)$. Biết $c = 1$, hãy tìm $a, b, d$.
 

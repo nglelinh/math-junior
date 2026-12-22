@@ -121,6 +121,8 @@ Bài toán tối ưu bằng đạo hàm là nền tảng của **thiết kế k�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa bài toán tối ưu hàng rào 100 m]({{ site.baseurl }}/public/images/chapter52/ex_52_05_fence_100m.svg)
+
 **Câu 1.** Một người nông dân có $100\text{ m}$ lưới B40 muốn rào một khu đất hình chữ nhật sát một bức tường gạch sẵn có (bức tường làm một cạnh, chỉ cần rào $3$ cạnh còn lại). Tìm diện tích lớn nhất của khu đất có thể rào được.
 
 <details markdown="1">
@@ -145,6 +147,8 @@ $h_{\max} = -4{,}9(4) + 19{,}6(2) + 1{,}5 = -19{,}6 + 39{,}2 + 1{,}5 = 21{,}1\te
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa quỹ đạo ném đứng và độ cao cực đại]({{ site.baseurl }}/public/images/chapter52/ex_52_05_projectile_h.svg)
 
 **Câu 3.** Trong bài toán cắt góc tấm bìa vuông cạnh $12\text{ cm}$ (Ví dụ 1), nếu ta đổi kích thước tấm bìa thành cạnh $a\text{ cm}$ tùy ý ($a > 0$), thì cạnh hình vuông cắt bỏ $x$ bằng bao nhiêu phần của $a$ để thể tích hộp lớn nhất?
 

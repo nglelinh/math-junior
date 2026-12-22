@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305">
+  <title>Tích phân từ 0 đến pi/3 của (2cos x + 1) dx</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="316.4" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <polygon points="115,246 115,96 120.5,96.03 126,96.14 131.49,96.31 136.99,96.55 142.49,96.86 147.99,97.23 153.48,97.67 158.98,98.19 164.48,98.76 169.98,99.41 175.48,100.12 180.97,100.89 186.47,101.74 191.97,102.64 197.47,103.61 202.96,104.65 208.46,105.74 213.96,106.9 219.46,108.12 224.96,109.4 230.45,110.74 235.95,112.13 241.45,113.59 246.95,115.1 252.44,116.66 257.94,118.29 263.44,119.96 268.94,121.69 274.44,123.46 279.93,125.29 285.43,127.16 290.93,129.09 296.43,131.06 301.92,133.07 307.42,135.12 312.92,137.22 318.42,139.36 323.92,141.54 329.41,143.75 334.91,146 334.91,246" fill="rgba(29,78,216,0.09)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="63" y1="246" x2="465" y2="246" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="115" y1="256" x2="115" y2="57" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="111.5" y1="196" x2="118.5" y2="196" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="111.5" y1="146" x2="118.5" y2="146" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="111.5" y1="96" x2="118.5" y2="96" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="334.91" y1="146" x2="334.91" y2="246" stroke="#be123c" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <path d="M 115 96 L 123.4 96.08 L 131.8 96.32 L 140.2 96.72 L 148.6 97.28 L 157 97.99 L 165.4 98.87 L 173.8 99.89 L 182.2 101.08 L 190.6 102.41 L 199 103.89 L 207.4 105.52 L 215.8 107.3 L 224.2 109.22 L 232.6 111.27 L 241 113.47 L 249.4 115.79 L 257.8 118.24 L 266.2 120.82 L 274.6 123.52 L 283 126.33 L 291.4 129.25 L 299.8 132.28 L 308.2 135.42 L 316.6 138.65 L 325 141.97 L 333.4 145.38 L 341.8 148.87 L 350.2 152.43 L 358.6 156.07 L 367 159.76 L 375.4 163.52 L 383.8 167.33 L 392.2 171.18 L 400.6 175.08 L 409 179 L 417.4 182.96 L 425.8 186.93" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="334.91" cy="246" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="334.91" cy="146" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="176.2" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">J = ∫₀^(π/3) (2cos x + 1) dx = √3 + π/3</text>
+    <text x="473" y="247" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="127" y="57" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="104" y="259" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="102" y="196" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">1</text>
+    <text x="102" y="146" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2</text>
+    <text x="102" y="96" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3</text>
+    <text x="334.91" y="262" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">π/3</text>
+    <text x="368.91" y="138" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">(π/3; 2)</text>
+    <text x="224.2" y="188.5" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">J = √3 + π/3 ≈ 2,78</text>
+    <text x="320" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Diện tích hình thang cong dưới đồ thị y = 2cos x + 1 trên [0; π/3] bằng [2sin x + x]₀^(π/3)</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 295" width="640" height="295">
+  <title>Quy tắc 2: Dấu đạo hàm cấp hai y&#x27;&#x27; quyết định cực đại hay cực tiểu</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="294" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="293" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="12" width="286" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <rect x="338" y="12" width="293.6" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="320" y1="20" x2="320" y2="260" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+    <line x1="80" y1="108" x2="240" y2="108" stroke="#334155" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="400" y1="182" x2="560" y2="182" stroke="#334155" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <path d="M 72 182.8 L 76.4 175.51 L 80.8 168.59 L 85.2 162.04 L 89.6 155.87 L 94 150.07 L 98.4 144.65 L 102.8 139.6 L 107.2 134.93 L 111.6 130.63 L 116 126.7 L 120.4 123.15 L 124.8 119.97 L 129.2 117.16 L 133.6 114.73 L 138 112.67 L 142.4 110.99 L 146.8 109.68 L 151.2 108.75 L 155.6 108.19 L 160 108 L 164.4 108.19 L 168.8 108.75 L 173.2 109.68 L 177.6 110.99 L 182 112.67 L 186.4 114.73 L 190.8 117.16 L 195.2 119.97 L 199.6 123.15 L 204 126.7 L 208.4 130.63 L 212.8 134.93 L 217.2 139.6 L 221.6 144.65 L 226 150.07 L 230.4 155.87 L 234.8 162.04 L 239.2 168.59 L 243.6 175.51 L 248 182.8" fill="none" stroke="#be123c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 392 107.2 L 396.4 114.49 L 400.8 121.41 L 405.2 127.96 L 409.6 134.13 L 414 139.93 L 418.4 145.35 L 422.8 150.4 L 427.2 155.07 L 431.6 159.37 L 436 163.3 L 440.4 166.85 L 444.8 170.03 L 449.2 172.84 L 453.6 175.27 L 458 177.32 L 462.4 179.01 L 466.8 180.32 L 471.2 181.25 L 475.6 181.81 L 480 182 L 484.4 181.81 L 488.8 181.25 L 493.2 180.32 L 497.6 179.01 L 502 177.32 L 506.4 175.27 L 510.8 172.84 L 515.2 170.03 L 519.6 166.85 L 524 163.3 L 528.4 159.37 L 532.8 155.07 L 537.2 150.4 L 541.6 145.35 L 546 139.93 L 550.4 134.13 L 554.8 127.96 L 559.2 121.41 L 563.6 114.49 L 568 107.2" fill="none" stroke="#0f766e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="160" cy="108" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="480" cy="182" r="3.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="161" y="24" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">y&#x27;(x₀) = 0 và y&#x27;&#x27;(x₀) &lt; 0 → Cực đại</text>
+    <text x="160" y="92" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x = −1 (CĐ)</text>
+    <text x="160" y="212" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Bề lõm hướng xuống (y&#x27;&#x27; = −12 &lt; 0)</text>
+    <text x="160" y="234" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Đỉnh vòm → Giá trị cực đại</text>
+    <text x="484.8" y="24" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">y&#x27;(x₀) = 0 và y&#x27;&#x27;(x₀) &gt; 0 → Cực tiểu</text>
+    <text x="480" y="200" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x = 3 (CT)</text>
+    <text x="480" y="218" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Bề lõm hướng lên (y&#x27;&#x27; = +12 &gt; 0)</text>
+    <text x="480" y="240" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Đáy thung lũng → Giá trị cực tiểu</text>
+    <text x="320" y="278" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Quy tắc đạo hàm cấp hai cho biết ngay dáng cong lồi/lõm tại điểm dừng mà không cần lập bảng biến thiên</text>
+  </g>
+</svg>
