@@ -148,6 +148,8 @@ $$Q = \left(\sin^2 10^\circ + \cos^2 10^\circ\right) + \left(\cos 35^\circ - \co
    a) $A = \sin 30^\circ + \cos 120^\circ - \tan 135^\circ$; $\qquad$ b) $B = 2\sin 150^\circ - \sqrt{3}\cos 150^\circ$.
 2. Cho $\sin\alpha = \dfrac{3}{5}$ và $90^\circ < \alpha < 180^\circ$. Tính $\cos\alpha$ và $\cot\alpha$.
 
+![Minh họa Bậc 1: Góc đặc biệt và góc tù trên nửa đường tròn đơn vị]({{ site.baseurl }}/public/images/chapter36/ex_36_01_b1_unit_semicircle.svg)
+
 <details markdown="1">
 <summary>Đáp án</summary>
 
@@ -163,6 +165,8 @@ $$Q = \left(\sin^2 10^\circ + \cos^2 10^\circ\right) + \left(\cos 35^\circ - \co
 1. Không dùng máy tính, hãy xác định dấu (dương, âm hay bằng $0$) của các giá trị sau:
    $\sin 170^\circ$, $\cos 95^\circ$, $\tan 110^\circ$, $\cot 90^\circ$.
 2. Trong $\triangle ABC$, chứng minh rằng $\sin(A + B) = \sin C$ và $\cos(A + B) = -\cos C$.
+
+![Minh họa Bậc 2: Xét dấu góc phần tư II và hai góc bù nhau trong tam giác ABC]({{ site.baseurl }}/public/images/chapter36/ex_36_01_b2_signs_and_triangle.svg)
 
 <details markdown="1">
 <summary>Đáp án</summary>
@@ -197,6 +201,8 @@ $$Q = \left(\sin^2 10^\circ + \cos^2 10^\circ\right) + \left(\cos 35^\circ - \co
 1. Bạn An giải phương trình $\cos\alpha = -\dfrac{1}{2}$ với $0^\circ \le \alpha \le 180^\circ$ được duy nhất $\alpha = 120^\circ$. Sau đó bạn giải tiếp $\sin\alpha = \dfrac{1}{2}$ và cũng ghi duy nhất $\alpha = 30^\circ$. Bạn An đúng ở câu nào, thiếu ở câu nào? Vì sao?
 2. So sánh $\cos 100^\circ$ và $\cos 150^\circ$ mà không dùng máy tính. Khi góc $\alpha$ tăng từ $0^\circ$ lên $180^\circ$, giá trị $\cos\alpha$ tăng hay giảm?
 
+![Minh họa Bậc 4: Hai nghiệm sin α = 1/2 và tính nghịch biến của cos α]({{ site.baseurl }}/public/images/chapter36/ex_36_01_b4_two_solutions.svg)
+
 <details markdown="1">
 <summary>Đáp án</summary>
 
@@ -209,6 +215,8 @@ $$Q = \left(\sin^2 10^\circ + \cos^2 10^\circ\right) + \left(\cos 35^\circ - \co
 
 1. Nếu ta cho điểm $M(x_0; y_0)$ đi hết cả **đường tròn đơn vị** (tức góc $\alpha$ từ $0^\circ$ đến $360^\circ$, đi cả xuống nửa dưới $y_0 < 0$), dấu của $\sin\alpha$ và $\cos\alpha$ ở góc phần tư thứ III ($180^\circ < \alpha < 270^\circ$) và thứ IV ($270^\circ < \alpha < 360^\circ$) sẽ như thế nào?
 2. Trong $\triangle ABC$, giá trị của $\sin\left(\dfrac{A + B}{2}\right)$ có liên hệ gì với $\cos\dfrac{C}{2}$? (Gợi ý: $\dfrac{A + B}{2} = 90^\circ - \dfrac{C}{2}$).
+
+![Minh họa Bậc 5 & Luyện tập thêm: Đường tròn đơn vị 360° và các cặp góc bù triệt tiêu]({{ site.baseurl }}/public/images/chapter36/ex_36_01_b5_full_circle.svg)
 
 **Luyện tập thêm.**
 

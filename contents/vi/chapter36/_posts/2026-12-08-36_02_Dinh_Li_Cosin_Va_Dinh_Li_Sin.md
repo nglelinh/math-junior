@@ -152,6 +152,8 @@ $$\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C} = 2R.$$
 1. Cho $\triangle ABC$ có $a = 6, b = 10$ và $\widehat{C} = 60^\circ$. Tính cạnh $c$ và diện tích $S$.
 2. Cho $\triangle ABC$ có $b = 12$ và $\widehat{B} = 45^\circ$. Tính bán kính đường tròn ngoại tiếp $R$.
 
+![Minh họa Bậc 1: Định lí Cosin (c.g.c) và Định lí Sin với đường tròn ngoại tiếp]({{ site.baseurl }}/public/images/chapter36/ex_36_02_b1_cosin_sin.svg)
+
 <details markdown="1">
 <summary>Đáp án</summary>
 
@@ -165,6 +167,8 @@ $$\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C} = 2R.$$
 
 1. Cho $\triangle ABC$ có $a^2 > b^2 + c^2$. Không cần tính số đo cụ thể, hãy cho biết góc $\widehat{A}$ là góc nhọn, góc vuông hay góc tù? Giải thích.
 2. Từ định lí Sin $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C} = 2R$, hãy chứng minh rằng tỉ số chu vi $a + b + c$ trên $\sin A + \sin B + \sin C$ cũng đúng bằng $2R$.
+
+![Minh họa Bậc 2: Nhận dạng góc nhọn, vuông, tù bằng so sánh a² với b² + c²]({{ site.baseurl }}/public/images/chapter36/ex_36_02_b2_obtuse_check.svg)
 
 <details markdown="1">
 <summary>Đáp án</summary>
@@ -180,6 +184,8 @@ $$\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C} = 2R.$$
 
 1. Chứng minh công thức đường trung tuyến tổng quát: $m_a^2 = \dfrac{2(b^2 + c^2) - a^2}{4}$.
 2. Cho $\triangle ABC$ thỏa mãn $a\cos B = b\cos A$. Chứng minh $\triangle ABC$ là tam giác cân.
+
+![Minh họa Bậc 3: Đường trung tuyến trong tam giác và tam giác cân từ a cos B = b cos A]({{ site.baseurl }}/public/images/chapter36/ex_36_02_b3_median_isosceles.svg)
 
 <details markdown="1">
 <summary>Đáp án</summary>
@@ -201,6 +207,8 @@ $$\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C} = 2R.$$
 
 1. Để tính góc $\widehat{B}$ trong $\triangle ABC$ khi biết $a = 4\sqrt{3}, b = 4, \widehat{A} = 60^\circ$, bạn Nam dùng định lí Sin: $\sin B = \dfrac{b\sin A}{a} = \dfrac{4 \cdot \frac{\sqrt{3}}{2}}{4\sqrt{3}} = \dfrac{1}{2}$, rồi kết luận "có hai tam giác thỏa mãn ứng với $\widehat{B} = 30^\circ$ và $\widehat{B} = 150^\circ$". Bạn Nam kết luận đúng không? Vì sao?
 2. Khi biết $3$ cạnh của một tam giác, giữa hai cách tính diện tích: (1) dùng hệ quả Cosin tìm $\cos A \to \sin A \to \dfrac{1}{2}bc\sin A$, và (2) dùng thẳng công thức Heron, khi nào cách (2) nhanh hơn và khi nào cách (1) lại tiện hơn?
+
+![Minh họa Bậc 4: Kiểm tra điều kiện loại góc tù 150° khi dùng định lí Sin]({{ site.baseurl }}/public/images/chapter36/ex_36_02_b4_ssa_check.svg)
 
 <details markdown="1">
 <summary>Đáp án</summary>
@@ -225,6 +233,8 @@ $$\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C} = 2R.$$
 $2R = \dfrac{a}{\sin A} = \dfrac{10}{\sin 30^\circ} = 20 \implies R = 10$.
 
 </details>
+
+![Minh họa Luyện tập thêm: Tam giác (5, 6, 7) tính diện tích Heron và tam giác (7, 8, 13) góc tù]({{ site.baseurl }}/public/images/chapter36/ex_36_02_lt_heron_obtuse.svg)
 
 **Bài tập 2 (Thông hiểu).** Cho $\triangle ABC$ có ba cạnh $a = 5, b = 6, c = 7$. Tính diện tích tam giác bằng công thức Heron.
 
