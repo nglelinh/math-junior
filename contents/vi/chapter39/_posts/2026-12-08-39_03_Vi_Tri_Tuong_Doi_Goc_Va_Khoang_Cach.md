@@ -147,6 +147,8 @@ $$d(A, d) = \frac{\lvert 6(-2) - 8(3) + 16 \rvert}{\sqrt{6^2 + (-8)^2}} = \frac{
 
 ### Bậc 2: Hiểu khái niệm
 
+![Minh họa khoảng cách từ điểm và khoảng cách hai đường song song]({{ site.baseurl }}/public/images/chapter39/ex_39_03_parallel_dist.svg)
+
 Cho hai đường thẳng song song $d_1: 4x - 3y + 1 = 0$ và $d_2: 4x - 3y - 9 = 0$. Nếu một điểm $M$ chạy dọc trên $d_1$ thì khoảng cách từ $M$ đến $d_2$ có thay đổi theo vị trí của $M$ không? Tính khoảng cách giữa $d_1$ và $d_2$.
 
 <details markdown="1">
@@ -159,6 +161,8 @@ $$d(M, d_2) = \frac{\lvert 4(2) - 3(3) - 9 \rvert}{\sqrt{4^2 + (-3)^2}} = \frac{
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh
+
+![Minh họa góc 45 độ và hai đường phân giác vuông góc]({{ site.baseurl }}/public/images/chapter39/ex_39_03_angle_bisectors.svg)
 
 Tìm tất cả các giá trị của tham số $m$ để hai đường thẳng $\Delta_1: 2x + y - 3 = 0$ và $\Delta_2: mx + 2y + 1 = 0$:
 1. Song song với nhau;

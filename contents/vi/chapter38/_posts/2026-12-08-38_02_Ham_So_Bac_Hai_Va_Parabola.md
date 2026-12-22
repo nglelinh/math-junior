@@ -151,6 +151,8 @@ Parabola là một trong những đường cong xuất hiện dày đặc nhất
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đỉnh và trục đối xứng parabol]({{ site.baseurl }}/public/images/chapter38/ex_38_02_parabola_vertex.svg)
+
 **Bài 1.** Tìm toạ độ đỉnh, trục đối xứng và các khoảng đồng biến, nghịch biến của hàm số $y = 2x^2 - 8x + 3$.
 
 <details markdown="1">
@@ -227,6 +229,8 @@ $$MN = \sqrt{(3 - (-1))^2 + (2 - 6)^2} = \sqrt{4^2 + (-4)^2} = \sqrt{32} = 4\sqr
 
 ### Bậc 4: So sánh và Tư duy phản biện
 
+![Minh họa bẫy tìm giá trị nhỏ nhất khi đỉnh nằm ngoài đoạn]({{ site.baseurl }}/public/images/chapter38/ex_38_02_minmax_trap.svg)
+
 **Bài 6.** Tìm giá trị nhỏ nhất của hàm số $y = x^2 - 6x + 10$ trên đoạn $[4; 7]$. Một bạn giải nhanh bằng cách lấy ngay tung độ đỉnh $y_I = 1$ rồi kết luận $y_{\min} = 1$. Cách làm đó đúng hay sai? Nếu sai, hãy chỉ ra lỗi và tìm kết quả đúng.
 
 <details markdown="1">
@@ -238,6 +242,8 @@ $y_{\min} = y(4) = 4^2 - 6 \cdot 4 + 10 = 16 - 24 + 10 = 2$ (không phải $1$).
 </details>
 
 ### Bậc 5: Khám phá mở rộng
+
+![Minh họa bài toán rào 40m lưới sát tường gạch]({{ site.baseurl }}/public/images/chapter38/ex_38_02_fence_wall.svg)
 
 **Bài 7 (Câu hỏi mở).** Khi một vận động viên ném tạ hoặc bắn pháo hoa từ mặt đất với vận tốc ban đầu cố định, góc bắn $\alpha$ thay đổi sẽ tạo ra các quỹ đạo parabola khác nhau. Em hãy tìm hiểu xem trong Vật lí (bỏ qua sức cản không khí), góc bắn $\alpha$ bằng bao nhiêu độ thì tầm xa đạt lớn nhất, và vì sao đỉnh quỹ đạo luôn nằm đúng ở nửa tầm xa đó!
 

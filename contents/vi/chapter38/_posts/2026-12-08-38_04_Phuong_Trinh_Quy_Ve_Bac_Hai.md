@@ -211,6 +211,8 @@ Vậy phương trình có nghiệm khi và chỉ khi $m > 1$.
 
 ### Bậc 4: So sánh và Tư duy phản biện
 
+![Minh họa giải mã nghiệm ngoại lai x = 2]({{ site.baseurl }}/public/images/chapter38/ex_38_04_extraneous_root.svg)
+
 **Bài 6.** Khi giải phương trình $\sqrt{x - 1} = x - 3$, bạn Minh đặt điều kiện xác định của căn là $x - 1 \ge 0 \iff x \ge 1$, rồi bình phương hai vế giải ra $x = 2$ và $x = 5$. Thấy cả $2$ và $5$ đều lớn hơn $1$, Minh kết luận $S = \{2; 5\}$.
 Bạn Minh đã sai ở đâu? Tại sao điều kiện $x \ge 1$ là **chưa đủ**?
 
@@ -223,6 +225,8 @@ Khi $x = 2$, vế trái là $\sqrt{2 - 1} = 1$, còn vế phải là $2 - 3 = -1
 </details>
 
 ### Bậc 5: Khám phá mở rộng
+
+![Minh họa mô hình chạy dọc bờ và chèo thuyền ra đảo]({{ site.baseurl }}/public/images/chapter38/ex_38_04_boat_island.svg)
 
 **Bài 7 (Câu hỏi mở).** Một người chèo thuyền từ điểm $A$ trên bờ biển thẳng đến điểm $B$ ngoài khơi cách bờ $3\text{ km}$, rồi chạy bộ dọc bờ đến điểm $C$... *(hoặc ngược lại: chạy bộ dọc bờ từ điểm $A$ một đoạn $x\text{ km}$ với vận tốc $8\text{ km/h}$, rồi chèo thuyền thẳng ra đảo $B$ cách bờ $3\text{ km}$ với vận tốc $4\text{ km/h}$, biết hình chiếu của $B$ trên bờ cách $A$ là $6\text{ km}$)*. Tổng thời gian di chuyển là:
 

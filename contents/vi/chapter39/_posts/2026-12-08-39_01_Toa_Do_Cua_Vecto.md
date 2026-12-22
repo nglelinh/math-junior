@@ -150,6 +150,8 @@ Cho ba điểm $A(2; -1)$, $B(-4; 3)$, $C(5; 7)$. Tính toạ độ các vector 
 
 ### Bậc 2: Hiểu khái niệm
 
+![Minh họa tam giác ABC vuông cân và hình vuông ABCD]({{ site.baseurl }}/public/images/chapter39/ex_39_01_square_abcd.svg)
+
 Cho $\vec{u} = (2; -4)$ và $\vec{v} = (-1; k)$.
 1. Tìm $k$ để $\vec{u}$ và $\vec{v}$ cùng phương.
 2. Tìm $k$ để $\vec{u}$ và $\vec{v}$ vuông góc với nhau.
@@ -194,6 +196,8 @@ Phương pháp kiểm tra **cùng phương bằng tích chéo** $x_1 y_2 - x_2 y
 </details>
 
 ### Bậc 5: Khám phá mở rộng
+
+![Minh họa định lí Varignon về trung điểm 4 cạnh tứ giác]({{ site.baseurl }}/public/images/chapter39/ex_39_01_varignon.svg)
 
 Nếu định nghĩa trọng tâm $G$ của tam giác có toạ độ là trung bình cộng $3$ đỉnh, hãy dự đoán toạ độ tâm đối xứng $O'$ của một hình bình hành $ABCD$ khi biết $4$ đỉnh, và chứng minh bằng toạ độ rằng nếu $M, N, P, Q$ là trung điểm bốn cạnh của một tứ giác bất kì $ABCD$ trong $Oxy$ thì tứ giác $MNPQ$ luôn là một hình bình hành (định lí Varignon)!
 

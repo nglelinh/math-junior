@@ -141,6 +141,8 @@ Tìm tâm $I$ và bán kính $R$ của đường tròn $(C): x^2 + y^2 - 8x + 10
 
 ### Bậc 2: Hiểu khái niệm
 
+![Minh họa đường tròn ngoại tiếp tam giác vuông ABC]({{ site.baseurl }}/public/images/chapter39/ex_39_04_circumcircle_right.svg)
+
 Tìm tất cả các giá trị nguyên của tham số $m$ sao cho phương trình $x^2 + y^2 - 2mx + 4y + 5m = 0$ là phương trình của một đường tròn.
 
 <details markdown="1">
@@ -153,6 +155,8 @@ Suy ra $m < 1$ hoặc $m > 4$. Vì $m \in \mathbb{Z}$ nên $m \in \mathbb{Z} \se
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh
+
+![Minh họa khoảng cách ngắn nhất và dài nhất tới đường tròn]({{ site.baseurl }}/public/images/chapter39/ex_39_04_min_max_dist.svg)
 
 Viết phương trình đường tròn $(C)$ đi qua ba điểm $A(1; 2)$, $B(5; 2)$, $C(1; -2)$ bằng cách sử dụng phương trình khai triển (hoặc tìm tâm ngoại tiếp).
 
@@ -185,6 +189,8 @@ Khi viết phương trình đường tròn $(C)$ đi qua ba điểm $A(1; 2), B(
 </details>
 
 ### Bậc 5: Khám phá mở rộng
+
+![Minh họa điều kiện tiếp xúc giữa đường tròn và đường thẳng]({{ site.baseurl }}/public/images/chapter39/ex_39_04_tangent_line.svg)
 
 Cho đường tròn $(C): (x - 2)^2 + (y + 1)^2 = 9$ và điểm $A(6; 2)$ nằm bên ngoài đường tròn. Nếu nối một điểm $M$ chạy khắp đường tròn $(C)$ tới $A$, đoạn thẳng $AM$ đạt **độ dài nhỏ nhất** và **độ dài lớn nhất** bằng bao nhiêu, và điểm $M$ nằm ở vị trí nào trên đường nối tâm $IA$?
 
