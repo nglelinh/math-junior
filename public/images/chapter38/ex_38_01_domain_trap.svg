@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290">
+  <title>So sánh tập xác định hai biểu thức chứa căn</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="289" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="288" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="141.6" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="60" y1="102" x2="580" y2="102" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="240" y1="97" x2="240" y2="107" stroke="#334155" stroke-width="1.3" stroke-linecap="round"/>
+    <line x1="300" y1="97" x2="300" y2="107" stroke="#334155" stroke-width="1.3" stroke-linecap="round"/>
+    <line x1="360" y1="97" x2="360" y2="107" stroke="#334155" stroke-width="1.3" stroke-linecap="round"/>
+    <line x1="80" y1="95" x2="88" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="96" y1="95" x2="104" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="112" y1="95" x2="120" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="128" y1="95" x2="136" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="144" y1="95" x2="152" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="160" y1="95" x2="168" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="176" y1="95" x2="184" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="192" y1="95" x2="200" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="208" y1="95" x2="216" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="224" y1="95" x2="232" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="240" y1="95" x2="248" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="256" y1="95" x2="264" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="272" y1="95" x2="280" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="288" y1="95" x2="296" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="304" y1="95" x2="312" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="320" y1="95" x2="328" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="336" y1="95" x2="344" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="352" y1="95" x2="360" y2="109" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="60" y1="205" x2="580" y2="205" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="240" y1="200" x2="240" y2="210" stroke="#334155" stroke-width="1.3" stroke-linecap="round"/>
+    <line x1="300" y1="200" x2="300" y2="210" stroke="#334155" stroke-width="1.3" stroke-linecap="round"/>
+    <line x1="360" y1="200" x2="360" y2="210" stroke="#334155" stroke-width="1.3" stroke-linecap="round"/>
+    <line x1="248" y1="198" x2="256" y2="212" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="262" y1="198" x2="270" y2="212" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="276" y1="198" x2="284" y2="212" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="290" y1="198" x2="298" y2="212" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="304" y1="198" x2="312" y2="212" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="318" y1="198" x2="326" y2="212" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="332" y1="198" x2="340" y2="212" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+    <line x1="346" y1="198" x2="354" y2="212" stroke="#be123c" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+  </g>
+  <g id="main">
+    <line x1="360" y1="102" x2="572" y2="102" stroke="#0f766e" stroke-width="4.2" stroke-linecap="round"/>
+    <line x1="64" y1="205" x2="240" y2="205" stroke="#1d4ed8" stroke-width="4.2" stroke-linecap="round"/>
+    <line x1="360" y1="205" x2="572" y2="205" stroke="#1d4ed8" stroke-width="4.2" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="360" cy="102" r="5.0" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="240" cy="205" r="5.0" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="360" cy="205" r="5.0" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="88.8" y="26" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bẫy tập xác định</text>
+    <text x="44" y="72" fill="#0f766e" text-anchor="start" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">f(x) = √(x − 1) · √(x + 1)  ⇒  x ≥ 1 và x ≥ −1  ⇒  D₁ = [1; +∞)</text>
+    <text x="240" y="120" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">-1</text>
+    <text x="300" y="120" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">0</text>
+    <text x="360" y="120" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">1</text>
+    <text x="470" y="87" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Nhận [1; +∞)</text>
+    <text x="44" y="175" fill="#1d4ed8" text-anchor="start" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">g(x) = √(x² − 1)  ⇒  x² − 1 ≥ 0  ⇒  D₂ = (−∞; −1] ∪ [1; +∞)</text>
+    <text x="240" y="223" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">-1</text>
+    <text x="300" y="223" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">0</text>
+    <text x="360" y="223" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">1</text>
+    <text x="150" y="190" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Nhận (−∞; −1]</text>
+    <text x="470" y="190" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Nhận [1; +∞)</text>
+    <text x="320" y="273" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">D₁ ≠ D₂ nên hai hàm số không đồng nhất — cần xét điều kiện từng căn trước khi gộp</text>
+  </g>
+</svg>

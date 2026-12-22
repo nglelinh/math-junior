@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <title>Parabol y^2 = 8x và Hyperbol a=4, c=5</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="319" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="318" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="12" width="194.8" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <polygon points="89,84 98,84 98,93 89,93" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <rect x="338" y="12" width="210" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="320" y1="20" x2="320" y2="285" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+    <line x1="56.6" y1="168" x2="304.6" y2="168" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="145" y1="276" x2="145" y2="56" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="89" y1="164.5" x2="89" y2="171.5" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="201" y1="164.5" x2="201" y2="171.5" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="89" y1="263.2" x2="89" y2="72.8" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="341.8" y1="168" x2="626.2" y2="168" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="482" y1="274.6" x2="482" y2="57.4" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="360.2" y1="268.05" x2="603.8" y2="67.95" stroke="#64748b" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="360.2" y1="67.95" x2="603.8" y2="268.05" stroke="#64748b" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <path d="M 185.46 263.2 L 183.12 260.4 L 180.84 257.6 L 178.63 254.8 L 176.5 252 L 174.44 249.2 L 172.44 246.4 L 170.51 243.6 L 168.66 240.8 L 166.88 238 L 165.16 235.2 L 163.51 232.4 L 161.94 229.6 L 160.44 226.8 L 159 224 L 157.63 221.2 L 156.34 218.4 L 155.12 215.6 L 153.96 212.8 L 152.88 210 L 151.86 207.2 L 150.91 204.4 L 150.04 201.6 L 149.23 198.8 L 148.5 196 L 147.84 193.2 L 147.24 190.4 L 146.72 187.6 L 146.26 184.8 L 145.88 182 L 145.56 179.2 L 145.31 176.4 L 145.14 173.6 L 145.03 170.8 L 145 168 L 145.03 165.2 L 145.14 162.4 L 145.31 159.6 L 145.56 156.8 L 145.88 154 L 146.26 151.2 L 146.72 148.4 L 147.24 145.6 L 147.84 142.8 L 148.5 140 L 149.24 137.2 L 150.04 134.4 L 150.91 131.6 L 151.86 128.8 L 152.88 126 L 153.96 123.2 L 155.12 120.4 L 156.34 117.6 L 157.64 114.8 L 159 112 L 160.44 109.2 L 161.94 106.4 L 163.52 103.6 L 165.16 100.8 L 166.88 98 L 168.66 95.2 L 170.52 92.4 L 172.44 89.6 L 174.44 86.8 L 176.5 84 L 178.63 81.2 L 180.84 78.4 L 183.12 75.6 L 185.46 72.8" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="176.5" y1="84" x2="201" y2="168" stroke="#be123c" stroke-width="2.0" stroke-linecap="round"/>
+    <line x1="176.5" y1="84" x2="89" y2="84" stroke="#be123c" stroke-width="2.0" stroke-linecap="round"/>
+    <path d="M 616.72 254.52 L 610.64 248.03 L 605.02 241.83 L 599.85 235.89 L 595.1 230.21 L 590.75 224.74 L 586.8 219.48 L 583.23 214.4 L 580.02 209.49 L 577.16 204.74 L 574.65 200.11 L 572.47 195.6 L 570.62 191.19 L 569.08 186.86 L 567.86 182.6 L 566.95 178.39 L 566.34 174.22 L 566.04 170.07 L 566.04 165.93 L 566.34 161.78 L 566.95 157.61 L 567.86 153.4 L 569.08 149.14 L 570.62 144.81 L 572.47 140.4 L 574.65 135.89 L 577.16 131.26 L 580.02 126.51 L 583.23 121.6 L 586.8 116.52 L 590.75 111.26 L 595.1 105.79 L 599.85 100.11 L 605.02 94.17 L 610.64 87.97 L 616.72 81.48" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 347.28 254.52 L 353.36 248.03 L 358.98 241.83 L 364.15 235.89 L 368.9 230.21 L 373.25 224.74 L 377.2 219.48 L 380.77 214.4 L 383.98 209.49 L 386.84 204.74 L 389.35 200.11 L 391.53 195.6 L 393.38 191.19 L 394.92 186.86 L 396.14 182.6 L 397.05 178.39 L 397.66 174.22 L 397.96 170.07 L 397.96 165.93 L 397.66 161.78 L 397.05 157.61 L 396.14 153.4 L 394.92 149.14 L 393.38 144.81 L 391.53 140.4 L 389.35 135.89 L 386.84 131.26 L 383.98 126.51 L 380.77 121.6 L 377.2 116.52 L 373.25 111.26 L 368.9 105.79 L 364.15 100.11 L 358.98 94.17 L 353.36 87.97 L 347.28 81.48" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="markers">
+    <line x1="194.03" y1="124.46" x2="183.47" y2="127.54" stroke="#be123c" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="132.75" y1="89.5" x2="132.75" y2="78.5" stroke="#be123c" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 98 84 L 98 93 L 89 93" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="miter"/>
+    <circle cx="201" cy="168" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="176.5" cy="84" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="377" cy="168" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="587" cy="168" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="398" cy="168" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="566" cy="168" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="115.4" y="24" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Parabol y² = 8x (p = 4)</text>
+    <text x="312.6" y="169" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="157" y="56" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="134" y="181" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="89" y="182" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">-2</text>
+    <text x="201" y="182" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2</text>
+    <text x="65" y="81.2" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x = −2</text>
+    <text x="217" y="182" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">F(2; 0)</text>
+    <text x="186.5" y="74" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">M</text>
+    <text x="443" y="24" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Hyperbol x²/16 − y²/9 = 1</text>
+    <text x="634.2" y="169" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="494" y="57.4" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="471" y="181" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="367" y="154" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">F₁</text>
+    <text x="597" y="154" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">F₂</text>
+    <text x="408" y="182" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">−4</text>
+    <text x="556" y="182" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4</text>
+    <text x="320" y="303" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Parabol: MF = d(M, Δ) với p = 4 | Hyperbol: |MF₁ − MF₂| = 2a = 8 và c² = a² + b²</text>
+  </g>
+</svg>

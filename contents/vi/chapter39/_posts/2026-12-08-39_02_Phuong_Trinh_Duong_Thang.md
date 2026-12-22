@@ -142,6 +142,8 @@ $$a(x - x_0) + b(y - y_0) = 0 \iff ax + by + c = 0 \quad (a^2 + b^2 > 0).$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa vectơ pháp tuyến n và đường thẳng đứng x = 5]({{ site.baseurl }}/public/images/chapter39/ex_39_02_line_normal.svg)
+
 Viết phương trình tổng quát của đường thẳng $d$ đi qua điểm $M(3; -2)$ và nhận $\vec{n} = (4; -1)$ làm vector pháp tuyến. Đường thẳng $d$ có đi qua điểm $N(2; -6)$ không?
 
 <details markdown="1">
@@ -166,6 +168,8 @@ Cho đường thẳng $\Delta$ có phương trình $x = 5$ (đường thẳng đ
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh
+
+![Minh họa đường thẳng chắn trục qua trung điểm và đường trung trực AB]({{ site.baseurl }}/public/images/chapter39/ex_39_02_midpoint_intercept.svg)
 
 Viết phương trình tổng quát của đường thẳng $\Delta$ đi qua $M(2; 1)$ và cắt hai tia $Ox, Oy$ tại hai điểm $A, B$ sao cho $M$ là trung điểm của đoạn $AB$.
 

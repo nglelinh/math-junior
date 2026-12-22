@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310">
+  <title>Cổng vòm nửa elip rộng 12m cao 4m</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="293.6" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <polygon points="104,232 104,232 108.32,203.34 112.64,191.68 116.96,182.87 121.28,175.56 125.6,169.23 129.92,163.6 134.24,158.52 138.56,153.87 142.88,149.58 147.2,145.6 151.52,141.89 155.84,138.41 160.16,135.14 164.48,132.07 168.8,129.16 173.12,126.42 177.44,123.82 181.76,121.35 186.08,119.02 190.4,116.8 194.72,114.7 199.04,112.7 203.36,110.8 207.68,109 212,107.29 216.32,105.67 220.64,104.14 224.96,102.69 229.28,101.32 233.6,100.02 237.92,98.8 242.24,97.65 246.56,96.58 250.88,95.57 255.2,94.63 259.52,93.76 263.84,92.95 268.16,92.21 272.48,91.53 276.8,90.91 281.12,90.35 285.44,89.86 289.76,89.42 294.08,89.04 298.4,88.72 302.72,88.46 307.04,88.26 311.36,88.12 315.68,88.03 320,88 324.32,88.03 328.64,88.12 332.96,88.26 337.28,88.46 341.6,88.72 345.92,89.04 350.24,89.42 354.56,89.86 358.88,90.35 363.2,90.91 367.52,91.53 371.84,92.21 376.16,92.95 380.48,93.76 384.8,94.63 389.12,95.57 393.44,96.58 397.76,97.65 402.08,98.8 406.4,100.02 410.72,101.32 415.04,102.69 419.36,104.14 423.68,105.67 428,107.29 432.32,109 436.64,110.8 440.96,112.7 445.28,114.7 449.6,116.8 453.92,119.02 458.24,121.35 462.56,123.82 466.88,126.42 471.2,129.16 475.52,132.07 479.84,135.14 484.16,138.41 488.48,141.89 492.8,145.6 497.12,149.58 501.44,153.87 505.76,158.52 510.08,163.6 514.4,169.23 518.72,175.56 523.04,182.87 527.36,191.68 531.68,203.34 536,232 536,232" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <polygon points="428,232 417,232 417,221 428,221" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="75" y1="232" x2="570" y2="232" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="320" y1="246" x2="320" y2="64" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="104" y1="236" x2="104" y2="267" stroke="#64748b" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="536" y1="236" x2="536" y2="267" stroke="#64748b" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="104" y1="262" x2="536" y2="262" stroke="#64748b" stroke-width="1.3" stroke-linecap="round" marker-end="url(#arr-muted)" marker-start="url(#arr-muted)"/>
+  </g>
+  <g id="main">
+    <path d="M 104 232 L 108.32 203.34 L 112.64 191.68 L 116.96 182.87 L 121.28 175.56 L 125.6 169.23 L 129.92 163.6 L 134.24 158.52 L 138.56 153.87 L 142.88 149.58 L 147.2 145.6 L 151.52 141.89 L 155.84 138.41 L 160.16 135.14 L 164.48 132.07 L 168.8 129.16 L 173.12 126.42 L 177.44 123.82 L 181.76 121.35 L 186.08 119.02 L 190.4 116.8 L 194.72 114.7 L 199.04 112.7 L 203.36 110.8 L 207.68 109 L 212 107.29 L 216.32 105.67 L 220.64 104.14 L 224.96 102.69 L 229.28 101.32 L 233.6 100.02 L 237.92 98.8 L 242.24 97.65 L 246.56 96.58 L 250.88 95.57 L 255.2 94.63 L 259.52 93.76 L 263.84 92.95 L 268.16 92.21 L 272.48 91.53 L 276.8 90.91 L 281.12 90.35 L 285.44 89.86 L 289.76 89.42 L 294.08 89.04 L 298.4 88.72 L 302.72 88.46 L 307.04 88.26 L 311.36 88.12 L 315.68 88.03 L 320 88 L 324.32 88.03 L 328.64 88.12 L 332.96 88.26 L 337.28 88.46 L 341.6 88.72 L 345.92 89.04 L 350.24 89.42 L 354.56 89.86 L 358.88 90.35 L 363.2 90.91 L 367.52 91.53 L 371.84 92.21 L 376.16 92.95 L 380.48 93.76 L 384.8 94.63 L 389.12 95.57 L 393.44 96.58 L 397.76 97.65 L 402.08 98.8 L 406.4 100.02 L 410.72 101.32 L 415.04 102.69 L 419.36 104.14 L 423.68 105.67 L 428 107.29 L 432.32 109 L 436.64 110.8 L 440.96 112.7 L 445.28 114.7 L 449.6 116.8 L 453.92 119.02 L 458.24 121.35 L 462.56 123.82 L 466.88 126.42 L 471.2 129.16 L 475.52 132.07 L 479.84 135.14 L 484.16 138.41 L 488.48 141.89 L 492.8 145.6 L 497.12 149.58 L 501.44 153.87 L 505.76 158.52 L 510.08 163.6 L 514.4 169.23 L 518.72 175.56 L 523.04 182.87 L 527.36 191.68 L 531.68 203.34 L 536 232" fill="none" stroke="#0f766e" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="428" y1="232" x2="428" y2="107.29" stroke="#be123c" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <path d="M 417 232 L 417 221 L 428 221" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="miter"/>
+    <circle cx="428" cy="107.29" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="320" cy="88" r="3.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="536" cy="232" r="3.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="104" cy="232" r="3.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="428" cy="232" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="164.8" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Cổng vòm nửa elip: x²/36 + y²/16 = 1</text>
+    <text x="578" y="232" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="332" y="66" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="492" y="97.29" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">h = 2√3 ≈ 3,46 m</text>
+    <text x="296" y="80" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">(0; 4)</text>
+    <text x="552" y="247" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">(6; 0)</text>
+    <text x="86" y="247" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">(−6; 0)</text>
+    <text x="428" y="247" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x = 3</text>
+    <text x="320" y="275" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Chiều rộng 2a = 12 m</text>
+    <text x="320" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Tại vị trí cách tâm 3 m, chiều cao vòm là y = 4√(1 − 3²/6²) = 2√3 ≈ 3,46 m</text>
+  </g>
+</svg>

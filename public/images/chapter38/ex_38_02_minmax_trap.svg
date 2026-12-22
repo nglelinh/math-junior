@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <title>Bẫy GTNN trên đoạn [4; 7]</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="319" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="318" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="248" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <rect x="318" y="58" width="174" height="192" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="76" y1="250" x2="564" y2="250" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="86" y1="260" x2="86" y2="47" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="144" y1="246.5" x2="144" y2="253.5" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="202" y1="246.5" x2="202" y2="253.5" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="260" y1="246.5" x2="260" y2="253.5" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="318" y1="246.5" x2="318" y2="253.5" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="376" y1="246.5" x2="376" y2="253.5" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="434" y1="246.5" x2="434" y2="253.5" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="492" y1="246.5" x2="492" y2="253.5" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="82.5" y1="229" x2="89.5" y2="229" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="82.5" y1="145" x2="89.5" y2="145" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="82.5" y1="71.5" x2="89.5" y2="71.5" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M 115 173.88 L 120.8 179.02 L 126.6 183.95 L 132.4 188.68 L 138.2 193.19 L 144 197.5 L 149.8 201.59 L 155.6 205.48 L 161.4 209.16 L 167.2 212.62 L 173 215.88 L 178.8 218.92 L 184.6 221.75 L 190.4 224.38 L 196.2 226.8 L 202 229 L 207.8 231 L 213.6 232.78 L 219.4 234.35 L 225.2 235.72 L 231 236.88 L 236.8 237.82 L 242.6 238.56 L 248.4 239.08 L 254.2 239.4 L 260 239.5 L 265.8 239.4 L 271.6 239.08 L 277.4 238.55 L 283.2 237.82 L 289 236.88 L 294.8 235.72 L 300.6 234.36 L 306.4 232.78 L 312.2 231 L 318 229 L 323.8 226.79 L 329.6 224.38 L 335.4 221.75 L 341.2 218.92 L 347 215.88 L 352.8 212.62 L 358.6 209.16 L 364.4 205.48 L 370.2 201.59 L 376 197.5 L 381.8 193.19 L 387.6 188.68 L 393.4 183.95 L 399.2 179.02 L 405 173.88 L 410.8 168.52 L 416.6 162.96 L 422.4 157.18 L 428.2 151.2 L 434 145 L 439.8 138.59 L 445.6 131.98 L 451.4 125.15 L 457.2 118.12 L 463 110.88 L 468.8 103.42 L 474.6 95.76 L 480.4 87.88 L 486.2 79.79 L 492 71.5 L 497.8 62.99" fill="none" stroke="#64748b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
+    <line x1="318" y1="229" x2="318" y2="250" stroke="#0f766e" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="492" y1="71.5" x2="492" y2="250" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <path d="M 318 229 L 321.48 227.7 L 324.96 226.33 L 328.44 224.88 L 331.92 223.36 L 335.4 221.75 L 338.88 220.08 L 342.36 218.33 L 345.84 216.5 L 349.32 214.6 L 352.8 212.62 L 356.28 210.57 L 359.76 208.44 L 363.24 206.23 L 366.72 203.95 L 370.2 201.59 L 373.68 199.16 L 377.16 196.66 L 380.64 194.07 L 384.12 191.41 L 387.6 188.68 L 391.08 185.87 L 394.56 182.98 L 398.04 180.02 L 401.52 176.99 L 405 173.88 L 408.48 170.69 L 411.96 167.42 L 415.44 164.08 L 418.92 160.67 L 422.4 157.18 L 425.88 153.61 L 429.36 149.97 L 432.84 146.26 L 436.32 142.46 L 439.8 138.59 L 443.28 134.65 L 446.76 130.63 L 450.24 126.54 L 453.72 122.37 L 457.2 118.12 L 460.68 113.8 L 464.16 109.4 L 467.64 104.93 L 471.12 100.38 L 474.6 95.76 L 478.08 91.06 L 481.56 86.28 L 485.04 81.43 L 488.52 76.5 L 492 71.5" fill="none" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="260" cy="239.5" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="318" cy="229" r="3.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="492" cy="71.5" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="142" y="26" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bẫy đỉnh nằm ngoài đoạn [4; 7]</text>
+    <text x="572" y="251" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="98" y="47" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="75" y="263" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="144" y="264" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">1</text>
+    <text x="202" y="264" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2</text>
+    <text x="260" y="264" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3</text>
+    <text x="318" y="264" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4</text>
+    <text x="376" y="264" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">5</text>
+    <text x="434" y="264" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">6</text>
+    <text x="492" y="264" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">7</text>
+    <text x="73" y="229" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2</text>
+    <text x="73" y="145" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">10</text>
+    <text x="73" y="71.5" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">17</text>
+    <text x="232" y="221.5" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">I(3; 1) ∉ [4; 7]</text>
+    <text x="362" y="233" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Min: (4; 2)</text>
+    <text x="444" y="65.5" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Max: (7; 17)</text>
+    <text x="320" y="303" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">f(x) = x² − 6x + 10 đồng biến trên [4; 7] nên min f = f(4) = 2 (không phải y_I = 1)</text>
+  </g>
+</svg>

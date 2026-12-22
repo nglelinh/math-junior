@@ -139,6 +139,8 @@ Bất phương trình bậc hai và xét dấu tam thức bậc hai là công c�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa 3 trường hợp dấu tam thức bậc hai]({{ site.baseurl }}/public/images/chapter38/ex_38_03_quadratic_sign.svg)
+
 **Bài 1.** Xét dấu của mỗi tam thức bậc hai sau:
 a) $f(x) = x^2 - 7x + 10$; $\qquad$ b) $g(x) = -2x^2 + 3x - 5$.
 
@@ -221,6 +223,8 @@ Vậy tập nghiệm đúng là $S = [1; 2) \cup [3; +\infty)$.
 </details>
 
 ### Bậc 5: Khám phá mở rộng
+
+![Minh họa đồ thị diện tích vườn chu vi 24m]({{ site.baseurl }}/public/images/chapter38/ex_38_03_garden_area.svg)
 
 **Bài 7 (Câu hỏi mở).** Một mảnh vườn hình chữ nhật có chu vi cố định $24\text{ m}$. Gọi một cạnh là $x$ ($0 < x < 12$). Hãy thiết lập bất phương trình bậc hai để tìm các kích thước $x$ sao cho diện tích mảnh vườn **không nhỏ hơn $32\text{ m}^2$**, rồi kiểm tra xem có tồn tại kích thước nào để diện tích vượt quá $40\text{ m}^2$ không!
 
