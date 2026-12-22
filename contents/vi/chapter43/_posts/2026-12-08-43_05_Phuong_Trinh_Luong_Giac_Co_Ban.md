@@ -126,6 +126,8 @@ Quay lại **bài toán vòng đu quay** ở phần mở đầu: tìm thời đi
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa nghiệm phương trình cos và sin trên đường tròn lượng giác]({{ site.baseurl }}/public/images/chapter43/ex_43_05_trig_eq_circle.svg)
+
 **Câu 1.** Giải các phương trình lượng giác sau:
 a) $\cos x = -\dfrac{\sqrt{2}}{2}$; \qquad b) $\sin\left(x - \dfrac{\pi}{4}\right) = \dfrac{\sqrt{3}}{2}$.
 
@@ -148,6 +150,8 @@ $$\cot 2x = \dfrac{1}{\sqrt{3}} = \cot\dfrac{\pi}{3} \iff 2x = \dfrac{\pi}{3} + 
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa 4 điểm biểu diễn nghiệm x = π/6 + kπ/2 trên đường tròn]({{ site.baseurl }}/public/images/chapter43/ex_43_05_cot_period.svg)
 
 **Câu 3.** Trong các phương trình sau, phương trình nào **vô nghiệm**? Giải thích nhanh không cần giải chi tiết:
 a) $\sin 5x = \dfrac{\pi}{3}$; \qquad b) $\tan 2x = 100$; \qquad c) $\cos x + \sin x = 2$.

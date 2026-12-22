@@ -122,6 +122,8 @@ Hàm số dạng $y = A\sin(\omega t + \varphi) + d$ là mô hình chuẩn cho m
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tập xác định hàm cot(x + π/3) và các đường tiệm cận đứng]({{ site.baseurl }}/public/images/chapter43/ex_43_04_cot_domain.svg)
+
 **Câu 1.** Tìm tập xác định của hàm số $y = \sqrt{1 - \cos x}$ và hàm số $y = \cot\left(x + \dfrac{\pi}{3}\right)$.
 
 <details markdown="1">
@@ -143,6 +145,8 @@ Vậy $y_{\max} = 6$ (khi $\cos 3x = -1$) và $y_{\min} = 2$ (khi $\cos 3x = 1$)
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa đồ thị hàm y = 4 - 2cos(3x) dao động trong [2; 6]]({{ site.baseurl }}/public/images/chapter43/ex_43_04_cos_wave_minmax.svg)
 
 **Câu 3.** Xác định tính chẵn – lẻ của các hàm số sau:
 a) $y = \sin x + \tan x$; \qquad b) $y = \cos 2x + x^2$.

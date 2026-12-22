@@ -128,6 +128,8 @@ Vậy $d_1$ và $d_2$ **cắt nhau** tại điểm $I(2; 1; 3)$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đường thẳng qua điểm M₀ có VTCP u và kiểm tra điểm A]({{ site.baseurl }}/public/images/chapter55/ex_55_02_line_param.svg)
+
 1. Chuyển phương trình tham số $d: \begin{cases} x = -3 + 2t \\ y = 1 - 4t \\ z = 5 + t \end{cases}$ sang phương trình chính tắc.
 
 <details markdown="1">
@@ -150,6 +152,8 @@ Cả ba tỉ số đều bằng $2$ nên $A \in \Delta$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa trục Oz và đường thẳng qua M(1;2;3) song song trục Ox]({{ site.baseurl }}/public/images/chapter55/ex_55_02_line_axes.svg)
 
 3. Viết phương trình tham số của trục tọa độ $Oz$ và của đường thẳng đi qua $M(1; 2; 3)$ song song với trục $Ox$.
 

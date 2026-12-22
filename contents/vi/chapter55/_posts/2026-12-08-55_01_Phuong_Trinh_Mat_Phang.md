@@ -124,6 +124,8 @@ $$d(M_0, (P)) = \dfrac{\lvert A x_0 + B y_0 + C z_0 + D \rvert}{\sqrt{A^2 + B^2 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa mặt phẳng qua điểm A có vectơ pháp tuyến n và khoảng cách từ M]({{ site.baseurl }}/public/images/chapter55/ex_55_01_plane_normal.svg)
+
 1. Viết phương trình mặt phẳng $(P)$ đi qua $A(2; -1; 4)$ và nhận $\vec{n} = (1; 3; -2)$ làm vector pháp tuyến.
 
 <details markdown="1">
@@ -143,6 +145,8 @@ $$d(M, (P)) = \dfrac{\lvert 2(2) - 2(-1) + 3 - 1 \rvert}{\sqrt{2^2 + (-2)^2 + 1^
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa mặt phẳng tọa độ (Oxy) và mặt phẳng song song qua M(1;2;3)]({{ site.baseurl }}/public/images/chapter55/ex_55_01_coord_planes.svg)
 
 3. Chỉ ra phương trình của các mặt phẳng tọa độ $(Oxy)$, $(Oyz)$, $(Oxz)$ và mặt phẳng đi qua $M(1; 2; 3)$ song song với $(Oxy)$.
 

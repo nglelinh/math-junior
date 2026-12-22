@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305">
+  <title>Tập xác định y = cot(x + π/3) bỏ các tiệm cận đứng x = -π/3 + kπ</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="483.6" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="54" y1="168" x2="586" y2="168" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="300" y1="254" x2="300" y2="60" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="220.41" y1="64" x2="220.41" y2="250" stroke="#be123c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="459.17" y1="64" x2="459.17" y2="250" stroke="#be123c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <path d="M 10.72 93.43 L 14.41 102.76 L 18.09 110.31 L 21.78 116.56 L 25.47 121.86 L 29.15 126.42 L 32.84 130.41 L 36.53 133.93 L 40.21 137.09 L 43.9 139.95 L 47.58 142.56 L 51.27 144.97 L 54.96 147.2 L 58.64 149.28 L 62.33 151.25 L 66.01 153.11 L 69.7 154.88 L 73.39 156.58 L 77.07 158.22 L 80.76 159.8 L 84.44 161.35 L 88.13 162.86 L 91.82 164.34 L 95.5 165.81 L 99.19 167.27 L 102.88 168.73 L 106.56 170.19 L 110.25 171.66 L 113.93 173.14 L 117.62 174.65 L 121.31 176.2 L 124.99 177.78 L 128.68 179.42 L 132.36 181.12 L 136.05 182.89 L 139.74 184.75 L 143.42 186.72 L 147.11 188.8 L 150.8 191.03 L 154.48 193.44 L 158.17 196.05 L 161.85 198.91 L 165.54 202.07 L 169.23 205.59 L 172.91 209.58 L 176.6 214.14 L 180.28 219.44 L 183.97 225.69 L 187.66 233.24 L 191.34 242.57" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 249.48 93.43 L 253.17 102.76 L 256.86 110.31 L 260.54 116.56 L 264.23 121.86 L 267.91 126.42 L 271.6 130.41 L 275.29 133.93 L 278.97 137.09 L 282.66 139.95 L 286.34 142.56 L 290.03 144.97 L 293.72 147.2 L 297.4 149.28 L 301.09 151.25 L 304.78 153.11 L 308.46 154.88 L 312.15 156.58 L 315.83 158.22 L 319.52 159.8 L 323.21 161.35 L 326.89 162.86 L 330.58 164.34 L 334.26 165.81 L 337.95 167.27 L 341.64 168.73 L 345.32 170.19 L 349.01 171.66 L 352.69 173.14 L 356.38 174.65 L 360.07 176.2 L 363.75 177.78 L 367.44 179.42 L 371.13 181.12 L 374.81 182.89 L 378.5 184.75 L 382.18 186.72 L 385.87 188.8 L 389.56 191.03 L 393.24 193.44 L 396.93 196.05 L 400.61 198.91 L 404.3 202.07 L 407.99 205.59 L 411.67 209.58 L 415.36 214.14 L 419.05 219.44 L 422.73 225.69 L 426.42 233.24 L 430.1 242.57" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="labels">
+    <text x="259.8" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Tập xác định y = cot(x + π/3): loại các điểm sin(x + π/3) = 0</text>
+    <text x="594" y="168" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="312" y="64" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="240.41" y="244" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">−π/3</text>
+    <text x="479.17" y="244" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2π/3</text>
+    <text x="320" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Hàm y = cot(x + π/3) không xác định tại các đường tiệm cận đứng x = −π/3 + kπ</text>
+  </g>
+</svg>

@@ -123,6 +123,8 @@ Vậy $(S)$ là mặt cầu có tâm $I(1; -2; 3)$ và bán kính $R = \sqrt{16}
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa mặt cầu tâm I đi qua A và hai dạng phương trình mặt cầu]({{ site.baseurl }}/public/images/chapter55/ex_55_04_sphere_center_r.svg)
+
 1. Tìm tâm và bán kính của mặt cầu $(S): x^2 + y^2 + z^2 + 6x - 2y - 4z - 11 = 0$.
 
 <details markdown="1">
@@ -144,6 +146,8 @@ Phương trình mặt cầu: $(x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 9$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa điều kiện tồn tại mặt cầu a² + b² + c² - d > 0]({{ site.baseurl }}/public/images/chapter55/ex_55_04_sphere_cond.svg)
 
 3. Trong các phương trình sau, phương trình nào là phương trình của một mặt cầu? Nếu là mặt cầu, hãy tìm tâm và bán kính:
    a) $x^2 + y^2 + z^2 - 2x + 4y + 2z + 10 = 0$

@@ -126,6 +126,8 @@ Công thức lượng giác là công cụ không thể thiếu trong **kĩ thu�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tách góc 15° = 45° - 30° và công thức hạ bậc]({{ site.baseurl }}/public/images/chapter43/ex_43_03_angle_diff.svg)
+
 **Câu 1.** Tính giá trị đúng của $\sin 15^\circ$ và $\cos 75^\circ$.
 
 <details markdown="1">
@@ -147,6 +149,8 @@ $$\sin^2 a = \dfrac{1 - \cos 2a}{2} = \dfrac{1 - 1/3}{2} = \dfrac{1}{3}; \qquad 
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa sơ đồ chọn công thức nhân đôi cos 2a]({{ site.baseurl }}/public/images/chapter43/ex_43_03_double_angle.svg)
 
 **Câu 3.** Biết $\sin x + \cos x = \dfrac{1}{3}$. Không tính riêng $\sin x$ và $\cos x$, hãy tính $\sin 2x$.
 

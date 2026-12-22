@@ -143,6 +143,8 @@ Vậy $1{,}3(18) = \dfrac{13}{10} + \dfrac{1}{55} = \dfrac{143 + 2}{110} = \dfra
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa giới hạn dãy số và tổng cấp số nhân lùi vô hạn]({{ site.baseurl }}/public/images/chapter45/ex_45_01_seq_limit.svg)
+
 1. Tính các giới hạn sau:
    a) $\lim \dfrac{5n^3 - 2n + 1}{2n^3 + n^2}$; $\qquad$ b) $\lim \dfrac{2n + 1}{n^2 + 3}$; $\qquad$ c) $\lim \dfrac{3 \cdot 2^n - 5^n}{5^n + 1}$.
 2. Tính tổng của cấp số nhân lùi vô hạn: $S = 4 - \dfrac{4}{3} + \dfrac{4}{9} - \dfrac{4}{27} + \ldots$
@@ -160,6 +162,8 @@ Vậy $1{,}3(18) = \dfrac{13}{10} + \dfrac{1}{55} = \dfrac{143 + 2}{110} = \dfra
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa ba kiểu hành vi của dãy số khi n tiến ra vô cực]({{ site.baseurl }}/public/images/chapter45/ex_45_01_seq_types.svg)
 
 1. Trong các dãy số sau, dãy nào có giới hạn hữu hạn, dãy nào có giới hạn vô cực, và dãy nào **không có giới hạn** khi $n \to +\infty$?
    a) $u_n = \left(-\dfrac{2}{3}\right)^n$; $\qquad$ b) $v_n = (-1)^n$; $\qquad$ c) $w_n = \dfrac{n^2 + 1}{n + 2}$.
