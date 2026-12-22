@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 310" width="660" height="310">
+  <title>Xét dấu góc tù và hai góc bù nhau — Bậc 2</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="659" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="658" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="240.4" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <path d="M 180 232 L 180 117 A 115 115 0 0 0 65 232 Z" fill="rgba(190,18,60,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <rect x="365" y="14" width="293.6" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <path d="M 405 230 L 429 230 A 24 24 0 0 0 418.16 209.93 Z" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 485 108 L 471.84 128.07 A 24 24 0 0 0 495.59 129.54 Z" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 545 230 L 534.41 208.46 A 24 24 0 0 0 521 230 Z" fill="rgba(29,78,216,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 545 230 L 573 230 A 28 28 0 0 0 532.64 204.87 Z" fill="rgba(190,18,60,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="345" y1="22" x2="345" y2="276" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+    <line x1="39" y1="232" x2="323" y2="232" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="180" y1="248" x2="180" y2="91" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="545" y1="230" x2="625" y2="230" stroke="#334155" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <path d="M 295 232 A 115 115 0 0 0 65 232" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="180" y1="232" x2="180" y2="117" stroke="#0f766e" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="180" y1="232" x2="169.98" y2="117.44" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="180" y1="232" x2="140.67" y2="123.94" stroke="#b45309" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="180" y1="232" x2="66.75" y2="212.03" stroke="#be123c" stroke-width="1.6" stroke-linecap="round"/>
+    <polygon points="405,230 485,108 545,230" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.3" stroke-linejoin="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="180" cy="117" r="3.3" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="169.98" cy="117.44" r="3.3" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="140.67" cy="123.94" r="3.3" fill="#b45309" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="66.75" cy="212.03" r="3.3" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <path d="M 429 230 A 24 24 0 0 0 418.16 209.93" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 471.84 128.07 A 24 24 0 0 0 495.59 129.54" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 534.41 208.46 A 24 24 0 0 0 521 230" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 573 230 A 28 28 0 0 0 532.64 204.87" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="405" cy="230" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="485" cy="108" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="545" cy="230" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="138.2" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Câu 1: Xét dấu góc phần tư II</text>
+    <text x="315" y="247" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="166" y="99" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="169" y="246" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="299" y="247" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">1</text>
+    <text x="57" y="247" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">-1</text>
+    <text x="192" y="113" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">1</text>
+    <text x="198" y="103" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">90°</text>
+    <text x="145.98" y="102.44" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">95°</text>
+    <text x="116.67" y="111.94" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">110°</text>
+    <text x="42.75" y="200.03" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">170°</text>
+    <text x="124" y="194" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">cos &lt; 0</text>
+    <text x="124" y="210" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">sin &gt; 0</text>
+    <text x="511.8" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Câu 2: Trong ΔABC (A + B = 180° − C)</text>
+    <text x="438.44" y="211.94" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A</text>
+    <text x="482.66" y="145.93" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">B</text>
+    <text x="512.74" y="209.92" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">C</text>
+    <text x="571.43" y="187.55" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">180°−C</text>
+    <text x="391" y="236" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A</text>
+    <text x="485" y="93" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">B</text>
+    <text x="545" y="246" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">C</text>
+    <text x="598" y="245" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="330" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Góc ngoài tại đỉnh C bằng A + B = 180° − C (bù với góc C)</text>
+  </g>
+</svg>

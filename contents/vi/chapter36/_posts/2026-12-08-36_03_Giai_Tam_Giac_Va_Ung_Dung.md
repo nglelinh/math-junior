@@ -139,6 +139,8 @@ Suy ra $AB = \sqrt{18\,900} = 30\sqrt{21} \approx 137{,}48\text{ m}$.
 1. Giải tam giác $\triangle ABC$ biết $b = 8, c = 3, \widehat{A} = 60^\circ$ (tính chính xác $a$ và làm tròn $\widehat{B}, \widehat{C}$ đến hàng phần trăm của độ).
 2. Cho $\triangle ABC$ có $a = 12, \widehat{B} = 50^\circ, \widehat{C} = 70^\circ$. Tính độ dài cạnh $b$ (làm tròn đến hàng phần trăm).
 
+![Minh họa Bậc 1: Giải tam giác trường hợp c.g.c và g.c.g]({{ site.baseurl }}/public/images/chapter36/ex_36_03_b1_solve_triangles.svg)
+
 <details markdown="1">
 <summary>Đáp án</summary>
 
@@ -154,6 +156,8 @@ Suy ra $AB = \sqrt{18\,900} = 30\sqrt{21} \approx 137{,}48\text{ m}$.
 1. Một học sinh dùng máy đo góc tại hai điểm $A, B$ thẳng hàng với chân tháp $C$ ($AB = 40\text{ m}$), ghi được góc nâng tại $A$ là $35^\circ$ và góc nâng tại $B$ (gần tháp hơn) là $25^\circ$. Không cần tính toán, hãy chỉ ra lỗi sai trong số liệu ghi chép này.
 2. Cho $\triangle ABC$ biết $a = 5, b = 10$ và $\widehat{A} = 30^\circ$. Có bao nhiêu tam giác thỏa mãn dữ kiện trên? (Gợi ý: tính $\sin B$ bằng định lí Sin).
 
+![Minh họa Bậc 2: Góc nâng tăng khi tiến lại gần chân tháp]({{ site.baseurl }}/public/images/chapter36/ex_36_03_b2_elevation_error.svg)
+
 <details markdown="1">
 <summary>Đáp án</summary>
 
@@ -166,6 +170,8 @@ Suy ra $AB = \sqrt{18\,900} = 30\sqrt{21} \approx 137{,}48\text{ m}$.
 
 1. Một chiếc tàu đánh cá xuất phát từ cảng $A$, đi theo hướng $N30^\circ E$ (lệch về phía Đông $30^\circ$ so với hướng Bắc) với vận tốc $12\text{ hải lí/giờ}$ trong $2$ giờ đến $B$, rồi chuyển hướng $S60^\circ E$ (lệch về phía Đông $60^\circ$ so với hướng Nam) với vận tốc $10\text{ hải lí/giờ}$ trong $1{,}5$ giờ đến $C$. Tính khoảng cách $AC$.
 2. Chứng minh rằng trong mô hình đo chiều cao tháp $CD$ với hai điểm ngắm $A, B$ thẳng hàng ($AB = d$, góc nâng $\alpha < \beta$), khoảng cách từ điểm $B$ tới chân tháp $C$ là $BC = \dfrac{d\sin\alpha\cos\beta}{\sin(\beta - \alpha)}$.
+
+![Minh họa Bậc 3: Hành trình tàu đánh cá và mô hình đo chiều cao tháp]({{ site.baseurl }}/public/images/chapter36/ex_36_03_b3_ship_and_tower.svg)
 
 <details markdown="1">
 <summary>Đáp án</summary>
@@ -195,6 +201,8 @@ Suy ra $AB = \sqrt{18\,900} = 30\sqrt{21} \approx 137{,}48\text{ m}$.
 1. Nếu hai điểm quan sát $A$ và $B$ nằm **ở hai phía đối diện** của chân tháp $C$ (tức $C$ nằm giữa $A$ và $B$, $AB = d$) thay vì cùng một phía, công thức tính chiều cao $CD$ theo $d, \alpha, \beta$ sẽ thay đổi như thế nào?
 2. Tìm hiểu cách ứng dụng GPS trên điện thoại định vị vị trí của bạn: thực chất GPS cần đo khoảng cách tới ít nhất mấy vệ tinh trong không gian 3D (tương tự bài toán giao điểm đường tròn/mặt cầu trong trắc địa)?
 
+![Minh họa Bậc 4 & Bậc 5: Chân đế giác kế 1,5 m và hai điểm ngắm ở hai phía chân tháp]({{ site.baseurl }}/public/images/chapter36/ex_36_03_b4_theodolite_height.svg)
+
 **Luyện tập thêm.**
 
 **Bài tập 1 (Nhận biết).** Giải tam giác $\triangle ABC$ biết $\widehat{A} = 60^\circ, \widehat{B} = 45^\circ$ và $b = 10$. Tính cạnh $a$ (làm tròn đến hàng phần trăm).
@@ -206,6 +214,8 @@ $\widehat{C} = 180^\circ - 60^\circ - 45^\circ = 75^\circ$.
 Theo định lí sin: $\dfrac{a}{\sin 60^\circ} = \dfrac{10}{\sin 45^\circ} \implies a = \dfrac{10 \cdot \frac{\sqrt{3}}{2}}{\frac{\sqrt{2}}{2}} = 5\sqrt{6} \approx 12{,}25$.
 
 </details>
+
+![Minh họa Luyện tập thêm: Hai tàu rời cảng lệch 60° và khu đất tam giác 100-120-140 m]({{ site.baseurl }}/public/images/chapter36/ex_36_03_lt_ships_and_land.svg)
 
 **Bài tập 2 (Thông hiểu).** Hai chiếc tàu thuỷ cùng xuất phát từ cảng $O$ lúc $8$ giờ sáng. Tàu thứ nhất đi theo hướng thẳng với vận tốc $20\text{ hải lí/giờ}$, tàu thứ hai đi theo hướng lệch góc $60^\circ$ so với tàu thứ nhất với vận tốc $15\text{ hải lí/giờ}$. Hỏi lúc $10$ giờ sáng cùng ngày, hai tàu cách nhau bao xa?
 
