@@ -137,6 +137,8 @@ $$L = \lim_{x \to -\infty} \dfrac{2}{-\sqrt{1 + \dfrac{2}{x}} - 1} = \dfrac{2}{-
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa giới hạn một phía tiến ra vô cực của hàm phân thức]({{ site.baseurl }}/public/images/chapter45/ex_45_02_one_sided_inf.svg)
+
 1. Tính các giới hạn sau:
    a) $\lim_{x \to -3} \dfrac{x^2 - 9}{x + 3}$; $\qquad$ b) $\lim_{x \to 2} \dfrac{x^3 - 8}{x - 2}$; $\qquad$ c) $\lim_{x \to +\infty} \dfrac{3x^2 - x + 2}{x^2 + 5}$.
 2. Tính giới hạn một phía: $\lim_{x \to 2^+} \dfrac{x + 1}{x - 2}$ và $\lim_{x \to 2^-} \dfrac{x + 1}{x - 2}$.
@@ -153,6 +155,8 @@ $$L = \lim_{x \to -\infty} \dfrac{2}{-\sqrt{1 + \dfrac{2}{x}} - 1} = \dfrac{2}{-
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa hàm giá trị tuyệt đối nhảy bậc có giới hạn trái khác phải]({{ site.baseurl }}/public/images/chapter45/ex_45_02_abs_jump.svg)
 
 1. Cho hàm số $g(x) = \dfrac{\lvert x - 3 \rvert}{x - 3}$. Tính $\lim_{x \to 3^+} g(x)$ và $\lim_{x \to 3^-} g(x)$. Hàm số có giới hạn tại $x = 3$ không?
 2. Nếu biết $\lim_{x \to 1} \dfrac{f(x) - 5}{x - 1} = 3$, hãy tính $\lim_{x \to 1} f(x)$.

@@ -116,6 +116,8 @@ Vậy góc giữa $(P)$ và $(Q)$ bằng $45^\circ$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa góc giữa đường thẳng và mặt phẳng dùng công thức sin]({{ site.baseurl }}/public/images/chapter55/ex_55_03_angle_line_plane.svg)
+
 1. Tính góc giữa đường thẳng $d$ có VTCP $\vec{u} = (1; 0; 0)$ và mặt phẳng $(P): x + y + \sqrt{2}z - 3 = 0$.
 
 <details markdown="1">
@@ -137,6 +139,8 @@ $\cos((P), (Oxy)) = \dfrac{\lvert 2 \rvert}{3 \cdot 1} = \dfrac{2}{3} \implies$ 
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa góc giữa hai mặt phẳng dùng công thức cos giữa hai VTPT]({{ site.baseurl }}/public/images/chapter55/ex_55_03_angle_two_planes.svg)
 
 3. Cho đường thẳng $d$ có VTCP $\vec{u} = (1; -2; 3)$ và mặt phẳng $(P): 2x + y + 0z - 1 = 0$. Đường thẳng $d$ có vuông góc với mặt phẳng $(P)$ không? Góc giữa chúng bằng bao nhiêu?
 

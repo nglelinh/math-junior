@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305">
+  <title>Công thức cộng sin(45° - 30°) và công thức hạ bậc</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="12" width="286" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <polygon points="88,224 202.32,158 181.34,130.66" fill="rgba(190,18,60,0.09)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <path d="M 88 224 L 130 224 A 42 42 0 0 0 124.37 203 Z" fill="none" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 88 224 L 153.82 186 A 76 76 0 0 0 141.74 170.26 Z" fill="none" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <rect x="332" y="12" width="210" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <rect x="340" y="62" width="276" height="84" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.4" rx="7"/>
+    <rect x="340" y="162" width="276" height="86" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.4" rx="7"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="314" y1="20" x2="314" y2="264" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+  </g>
+  <g id="main">
+    <line x1="88" y1="224" x2="220" y2="224" stroke="#334155" stroke-width="2.0" stroke-linecap="round"/>
+    <line x1="88" y1="224" x2="202.32" y2="158" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="88" y1="224" x2="181.34" y2="130.66" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <path d="M 130 224 A 42 42 0 0 0 124.37 203" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 153.82 186 A 76 76 0 0 0 141.74 170.26" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g id="labels">
+    <text x="161" y="24" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Tách 15° = 45° − 30° (góc đặc biệt)</text>
+    <text x="145.96" y="208.47" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">30°</text>
+    <text x="164.16" y="165.56" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">15°</text>
+    <text x="162" y="248" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">sin 15° = cos 75° = (√6 − √2)/4</text>
+    <text x="437" y="24" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Hạ bậc &amp; Bình phương tổng</text>
+    <text x="478" y="86" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Công thức hạ bậc (cos 2a = 1/3):</text>
+    <text x="478" y="110" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">sin²a = (1 − cos 2a)/2 = 1/3</text>
+    <text x="478" y="132" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">cos²a = (1 + cos 2a)/2 = 2/3</text>
+    <text x="478" y="186" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Mẹo: (sin x + cos x)² = 1 + sin 2x</text>
+    <text x="478" y="210" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Biết sin x + cos x = 1/3 ⇒ 1/9 = 1 + sin 2x</text>
+    <text x="478" y="232" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">⇒ sin 2x = −8/9 (không cần giải từng góc!)</text>
+    <text x="320" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Biến đổi về góc đặc biệt hoặc dùng hằng đẳng thức giúp tính nhanh giá trị lượng giác</text>
+  </g>
+</svg>

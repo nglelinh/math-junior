@@ -129,6 +129,8 @@ Trong **đồ họa máy tính và phát triển game 2D**, mọi chuyển độ
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa xác định dấu sin và cos theo góc phần tư trên đường tròn lượng giác]({{ site.baseurl }}/public/images/chapter43/ex_43_02_unit_circle_vals.svg)
+
 **Câu 1.** Tính giá trị đúng của $\sin\dfrac{7\pi}{6}$, $\cos\dfrac{3\pi}{4}$ và $\cot\left(-\dfrac{\pi}{4}\right)$.
 
 <details markdown="1">
@@ -151,6 +153,8 @@ Suy ra $\tan\alpha = \dfrac{-4/5}{3/5} = -\dfrac{4}{3}$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa miền giá trị [-1; 1] và điều kiện tồn tại góc lượng giác]({{ site.baseurl }}/public/images/chapter43/ex_43_02_sin_cos_bounds.svg)
 
 **Câu 3.** Có tồn tại góc $\alpha$ nào thỏa mãn đồng thời $\sin\alpha = \dfrac{1}{2}$ và $\cos\alpha = \dfrac{1}{2}$ không? Vì sao?
 
