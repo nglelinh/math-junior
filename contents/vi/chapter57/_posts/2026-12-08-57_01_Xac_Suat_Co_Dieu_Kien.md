@@ -42,6 +42,13 @@ $$P(A \mid B) = \frac{n(AB)}{n(B)} = \frac{\dfrac{n(AB)}{n(\Omega)}}{\dfrac{n(B)
 
 Còn khi một phép thử gồm nhiều bước liên tiếp (như rút bi không hoàn lại), **sơ đồ cây** giúp ta theo dõi từng bước: xác suất ở nhánh thứ hai chính là xác suất có điều kiện $P(B \mid A)$, và xác suất đi hết một con đường từ gốc tới ngọn bằng tích các xác suất ghi dọc trên các nhánh của con đường đó!
 
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5701-conditional-probability.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5701-conditional-probability.vtt">
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">

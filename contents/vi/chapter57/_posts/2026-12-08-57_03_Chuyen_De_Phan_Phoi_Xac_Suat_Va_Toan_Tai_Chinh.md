@@ -38,6 +38,13 @@ Tuy nhiên, chỉ nhìn kì vọng $E(X)$ thôi là chưa đủ! Hai phương á
 
 Còn đối với **phân phối nhị thức $B(n; p)$**: khi bạn lặp đi lặp lại $n$ lần một phép thử độc lập chỉ có hai kết quả "Thành công" (xác suất $p$) hoặc "Thất bại" (xác suất $1 - p$), xác suất có đúng $k$ lần thành công là $C_n^k p^k (1 - p)^{n - k}$ — trong đó $C_n^k$ đếm số cách chọn vị trí cho $k$ lần thành công đó!
 
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5703-distributions-finance.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5703-distributions-finance.vtt">
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">

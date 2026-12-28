@@ -48,3 +48,18 @@ Vertical 9:16 (`1080×1920`, `30 fps`, H.264 + AAC 256k stereo, VieNeu-TTS v3tur
 | `55_02` | `mj_5502_line_equation.py` | `mj-5502-line-equation.mp4` + `.vtt` |
 | `55_03` | `mj_5503_angle_formulas.py` | `mj-5503-angle-formulas.mp4` + `.vtt` |
 | `55_04` | `mj_5504_sphere_equation.py` | `mj-5504-sphere-equation.mp4` + `.vtt` |
+### Chương 56 — Các số đặc trưng đo mức độ phân tán mẫu ghép nhóm (Lớp 12, 2/2 bài)
+
+| Bài | Script | Video & Phụ đề |
+| :--- | :--- | :--- |
+| `56_01` | `mj_5601_range_iqr.py` | `mj-5601-range-iqr.mp4` + `.vtt` |
+| `56_02` | `mj_5602_variance_stddev.py` | `mj-5602-variance-stddev.mp4` + `.vtt` |
+
+### Chương 57 — Xác suất có điều kiện, Công thức Bayes & Ôn thi THPT (Lớp 12, 4/4 bài)
+
+| Bài | Script | Video & Phụ đề |
+| :--- | :--- | :--- |
+| `57_01` | `mj_5701_conditional_probability.py` | `mj-5701-conditional-probability.mp4` + `.vtt` |
+| `57_02` | `mj_5702_total_prob_bayes.py` | `mj-5702-total-prob-bayes.mp4` + `.vtt` |
+| `57_03` | `mj_5703_distributions_finance.py` | `mj-5703-distributions-finance.mp4` + `.vtt` |
+| `57_04` | `mj_5704_thpt_exam_review.py` | `mj-5704-thpt-exam-review.mp4` + `.vtt` |

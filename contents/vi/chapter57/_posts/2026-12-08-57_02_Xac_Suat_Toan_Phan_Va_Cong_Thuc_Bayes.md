@@ -50,6 +50,13 @@ Hãy kéo các thanh trượt độ nhạy (True Positive), dương tính giả 
 
 {% include interactive-frame.html path="interactives/chapter57/bayes-tree.html" title="Minh hoạ: Công thức Bayes với 300 người" description="Thay đổi độ nhạy, dương tính giả và tỉ lệ bệnh nền để tính xác suất mắc bệnh thực sự khi dương tính." height="450px" %}
 
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5702-total-prob-bayes.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5702-total-prob-bayes.vtt">
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-theorem" markdown="1">

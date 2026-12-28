@@ -37,6 +37,13 @@ Vậy học sinh cần thay đổi chiến lược ôn tập và làm bài như 
 - **Phần II ($4$ câu Đúng / Sai, mỗi câu $4$ ý — $4{,}0$ điểm):** Mỗi câu thực chất là $4$ bài toán nhỏ xoay quanh một tình huống (hàm số thực tế, bài toán chuyển động/tích phân, hình học $Oxyz$, xác suất có điều kiện/Bayes). Chỉ cần cẩu thả $1$ ý, bạn mất ngay $0{,}5$ điểm! Vì vậy phải kiểm chứng **độc lập từng ý** như làm $4$ câu tự luận ngắn.
 - **Phần III ($6$ câu Trả lời ngắn — $3{,}0$ điểm):** Đây là phần phân hoá điểm $8$–$10$, thường gắn với bài toán tối ưu thực tế, thể tích vật thể tròn xoay, khoảng cách hai đường chéo nhau trong $Oxyz$ và bài toán xác suất. Kết quả là số nguyên hoặc số thập phân tối đa $4$ kí tự (tính cả dấu trừ và dấu phẩy), nên kĩ năng **đổi đơn vị** và **làm tròn chuẩn** mang tính sống còn.
 
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5704-thpt-exam-review.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5704-thpt-exam-review.vtt">
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-statement" markdown="1">

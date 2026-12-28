@@ -44,6 +44,13 @@ Một công ty thống kê mức lương hằng tháng (triệu đồng) của $
 Trong công thức $Q_r = u_m + \dfrac{\frac{rn}{4} - C}{n_m}\cdot (u_{m+1} - u_m)$, ta giả sử $n_m$ phần tử trong nhóm $[u_m; u_{m+1})$ phân bố **đều** trên đoạn có độ dài $(u_{m+1} - u_m)$. Ta đã có $C$ phần tử ở các nhóm trước, cần lấy thêm $\left(\dfrac{rn}{4} - C\right)$ phần tử trong tổng số $n_m$ phần tử của nhóm này, nên vị trí $Q_r$ tiến thêm đúng tỉ lệ đó vào bên trong khoảng $[u_m; u_{m+1})$.
 </div>
 
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5601-range-iqr.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5601-range-iqr.vtt">
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">

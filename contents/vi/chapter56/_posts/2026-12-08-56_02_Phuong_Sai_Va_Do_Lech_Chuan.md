@@ -42,6 +42,13 @@ Hãy điều chỉnh độ phân tán của hai quỹ đầu tư có cùng mức
 
 {% include interactive-frame.html path="interactives/chapter56/variance-compare.html" title="Minh hoạ: So sánh phương sai hai quỹ" description="Điều chỉnh độ trải rộng của hai quỹ để quan sát thay đổi của phương sai và độ lệch chuẩn." height="450px" %}
 
+<div class="reel-video-card" style="max-width:420px;margin:1.25rem auto;">
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;background:#060914;box-shadow:0 10px 30px rgba(0,0,0,0.35);">
+    <source src="{{ site.baseurl }}/public/videos/reels/mj-5602-variance-stddev.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ site.baseurl }}/public/videos/reels/mj-5602-variance-stddev.vtt">
+  </video>
+</div>
+
 ## Định nghĩa và Kết quả chính
 
 <div class="textbook-definition" markdown="1">
