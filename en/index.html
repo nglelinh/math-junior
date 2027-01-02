@@ -1,0 +1,33 @@
+---
+layout: default
+title: Home
+lang: en
+permalink: /en/
+---
+
+{% include mezon-community.html %}
+
+<style>
+.site-preface{max-width:46rem;margin:0 auto 2rem;line-height:1.7}
+.site-preface h2{margin-top:0}
+.site-preface .site-preface-sign{text-align:right;font-style:italic}
+</style>
+
+<section class="site-preface" id="preface" lang="en">
+<h2>Preface</h2>
+
+<p>This site has two parts: upper secondary mathematics lessons for Grades 10 to 12, following the 2018 Vietnamese general education curriculum, with figures, interactive explainers, and worked exercises (materials for Grades 1 to 9 are hosted on <a href="https://math-lover.pages.dev/en/">math-lover</a>); and back issues of the magazine <em>Toán học và Tuổi trẻ</em> (Mathematics and Youth) for easy reading online.</p>
+
+<p>This is a non-profit project: free to read, with no ads, no fees, and no paid content. Every issue and article credits the magazine and its authors, and copyright remains with <em>Toán học và Tuổi trẻ</em> (Vietnam Education Publishing House) and the original authors. The site does not distribute PDF files or scans; readers seeking printed originals should obtain them from the publisher.</p>
+
+<p>If the editorial office or an author wishes to remove an issue or article, or if you spot a typo or formula error, please message us via the Mezon clan above. Our warm thanks go to the founders, editors, and authors of <em>Toán học và Tuổi trẻ</em> for keeping the magazine alive since 1964.</p>
+
+<p class="site-preface-sign">The math-junior team</p>
+</section>
+
+{% assign page_list = site.categories.home | where: "lang", "en" | sort: "order" %}
+{% for p in page_list %}
+    {% if p.order %}
+        {{ p.content }}
+    {% endif %}
+{% endfor %}
