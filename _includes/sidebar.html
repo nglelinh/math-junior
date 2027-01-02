@@ -29,7 +29,10 @@
       <span class="sidebar-nav-label">{% t home %}</span>
     </a>
 
-    <div class="sidebar-section">
+        <a class="sidebar-nav-item{% if page.url contains '/explore/' %} active{% endif %}" href="{{ '/explore/' | relative_url }}">
+      <span class="sidebar-nav-label">{% if current_lang == 'en' or page.lang == 'en' %}Interactive Explorer{% else %}Khám phá tương tác{% endif %}</span>
+    </a>
+<div class="sidebar-section">
       <h4 class="sidebar-section-heading">{% t chapters %}</h4>
 
       {% assign chapters_cache = site.data.chapter_sidebar_html[current_lang] %}
